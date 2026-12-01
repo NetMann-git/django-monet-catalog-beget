@@ -12,3 +12,5 @@ from .car_model import CarModel
 
 from .equipment import EquipmentGroup, EquipmentOption
 from .import_source import VehicleImportSource
+
+from .coin import CoinIssue, CoinSpecimen

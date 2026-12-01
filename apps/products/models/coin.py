@@ -1,0 +1,76 @@
+from decimal import Decimal
+
+from django.core.validators import MinValueValidator
+from django.db import models
+
+
+class CoinIssue(models.Model):
+    title = models.CharField("Название выпуска", max_length=255)
+    issuer = models.CharField("Страна или эмитент", max_length=150)
+    denomination = models.CharField("Номинал", max_length=100)
+    year = models.IntegerField("Год выпуска", null=True, blank=True, db_index=True)
+    metal = models.CharField("Металл", max_length=100, blank=True)
+    catalog_number = models.CharField("Каталожный номер", max_length=100, blank=True)
+    mintage = models.PositiveBigIntegerField("Тираж", null=True, blank=True)
+    weight_g = models.DecimalField(
+        "Масса, г", max_digits=10, decimal_places=4, null=True, blank=True,
+        validators=[MinValueValidator(Decimal("0.0001"))],
+    )
+    diameter_mm = models.DecimalField(
+        "Диаметр, мм", max_digits=8, decimal_places=3, null=True, blank=True,
+        validators=[MinValueValidator(Decimal("0.001"))],
+    )
+    thickness_mm = models.DecimalField(
+        "Толщина, мм", max_digits=8, decimal_places=3, null=True, blank=True,
+        validators=[MinValueValidator(Decimal("0.001"))],
+    )
+    shape = models.CharField("Форма", max_length=100, blank=True)
+    edge = models.CharField("Гурт", max_length=150, blank=True)
+    composition = models.CharField("Состав сплава", max_length=150, blank=True)
+
+    class Meta:
+        verbose_name = "выпуск монеты"
+        verbose_name_plural = "выпуски монет"
+        ordering = ["title", "pk"]
+
+    def __str__(self):
+        return self.title
+
+
+class CoinSpecimen(models.Model):
+    class Condition(models.TextChoices):
+        UNC = "UNC", "UNC"
+        AU = "AU", "AU"
+        XF = "XF", "XF"
+        VF = "VF", "VF"
+        F = "F", "F"
+        VG = "VG", "VG"
+        G = "G", "G"
+        PR = "PR", "PR"
+
+    issue = models.ForeignKey(
+        CoinIssue, on_delete=models.PROTECT, related_name="specimens",
+        verbose_name="Выпуск",
+    )
+    condition = models.CharField("Состояние", max_length=3, choices=Condition.choices, blank=True)
+    purchase_date = models.DateField("Дата покупки", null=True, blank=True)
+    purchase_price = models.DecimalField(
+        "Цена покупки", max_digits=14, decimal_places=2, null=True, blank=True,
+        validators=[MinValueValidator(Decimal("0"))],
+    )
+    estimated_value = models.DecimalField(
+        "Оценочная стоимость", max_digits=14, decimal_places=2, null=True, blank=True,
+        validators=[MinValueValidator(Decimal("0"))],
+    )
+    source = models.CharField("Источник покупки", max_length=255, blank=True)
+    notes = models.TextField("Личные заметки", blank=True)
+    created_at = models.DateTimeField("Добавлен", auto_now_add=True)
+    updated_at = models.DateTimeField("Обновлён", auto_now=True)
+
+    class Meta:
+        verbose_name = "экземпляр монеты"
+        verbose_name_plural = "экземпляры монет"
+        ordering = ["-pk"]
+
+    def __str__(self):
+        return f"{self.issue} · №{self.pk}" if self.pk else str(self.issue)
