@@ -1,7 +1,25 @@
 from django.db import models
 
 
+class Continent(models.Model):
+    name = models.CharField("Название", max_length=100)
+    slug = models.SlugField("URL", max_length=100, unique=True)
+    sort_order = models.PositiveSmallIntegerField("Порядок", default=0)
+
+    class Meta:
+        verbose_name = "континент"
+        verbose_name_plural = "континенты"
+        ordering = ["sort_order", "name", "pk"]
+
+    def __str__(self):
+        return self.name
+
+
 class Country(models.Model):
+    continent = models.ForeignKey(
+        Continent, on_delete=models.PROTECT, related_name="countries",
+        verbose_name="Континент", null=True, blank=True,
+    )
     name = models.CharField("Название", max_length=150)
     slug = models.SlugField("URL", max_length=100, unique=True)
 

@@ -1,7 +1,7 @@
 from django.contrib import admin
 from django.forms import ModelChoiceField
 
-from .models import Country, CurrencySystem, Denomination, Period
+from .models import Continent, Country, CurrencySystem, Denomination, Period
 
 
 class PeriodChoiceField(ModelChoiceField):
@@ -14,9 +14,16 @@ class CurrencySystemChoiceField(ModelChoiceField):
         return f"{obj.period.country} / {obj.period} / {obj.name}"
 
 
+@admin.register(Continent)
+class ContinentAdmin(admin.ModelAdmin):
+    list_display = ("name", "slug", "sort_order")
+
+
 @admin.register(Country)
 class CountryAdmin(admin.ModelAdmin):
-    list_display = ("name", "slug")
+    list_display = ("name", "continent", "slug")
+    list_filter = ("continent",)
+    list_select_related = ("continent",)
     search_fields = ("name", "slug")
 
 

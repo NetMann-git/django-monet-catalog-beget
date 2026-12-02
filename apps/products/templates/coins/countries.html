@@ -1,0 +1,18 @@
+<div class="countries">
+  {% for country in countries %}
+    <article>
+      <h3>{{ country.name }}</h3>
+      {% with periods=country.periods.all %}
+        {% if periods %}
+          <ul>
+            {% for period in periods %}
+              <li><a href="{% url 'coin_period' country.slug period.slug %}">{{ period.name }}</a></li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      {% endwith %}
+    </article>
+  {% empty %}
+    <p>Страны и территории ещё не добавлены.</p>
+  {% endfor %}
+</div>

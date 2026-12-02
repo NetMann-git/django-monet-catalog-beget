@@ -1,0 +1,22 @@
+{% extends "coins/base.html" %}
+{% block content %}
+<h1>Справочник монет</h1>
+<nav aria-label="Континенты">
+  <ul>
+    {% for continent in continents %}<li><a href="#continent-{{ continent.slug }}">{{ continent.name }}</a></li>{% endfor %}
+    {% if unassigned %}<li><a href="#unassigned">Без континента</a></li>{% endif %}
+  </ul>
+</nav>
+{% for continent in continents %}
+  <section id="continent-{{ continent.slug }}">
+    <h2>{{ continent.name }}</h2>
+    {% include "coins/countries.html" with countries=continent.countries.all only %}
+  </section>
+{% endfor %}
+{% if unassigned %}
+  <section id="unassigned">
+    <h2>Без континента</h2>
+    {% include "coins/countries.html" with countries=unassigned only %}
+  </section>
+{% endif %}
+{% endblock %}

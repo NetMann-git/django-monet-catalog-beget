@@ -1,0 +1,18 @@
+{% extends "coins/base.html" %}
+{% block title %}{{ period.name }} · {{ period.country.name }}{% endblock %}
+{% block content %}
+<a href="{% url 'coin_directory' %}{% if period.country.continent %}#continent-{{ period.country.continent.slug }}{% else %}#unassigned{% endif %}">Справочник монет</a>
+<p>{{ period.country.name }}</p>
+<h1>{{ period.name }}</h1>
+{% for currency in period.currency_systems.all %}
+  <section>
+    <h2>{{ currency.name }}</h2>
+    <ul>
+      {% for denomination in currency.denominations.all %}<li>{{ denomination.name }}</li>
+      {% empty %}<li>Номиналы ещё не добавлены.</li>{% endfor %}
+    </ul>
+  </section>
+{% empty %}
+  <p>Денежные системы ещё не добавлены.</p>
+{% endfor %}
+{% endblock %}
