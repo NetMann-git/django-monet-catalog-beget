@@ -17,6 +17,7 @@ urlpatterns = [
     path('privacy/', privacy_policy, name='privacy_policy'),
     path('consent/', personal_data_consent, name='personal_data_consent'),
     path('coins/', coin_directory.index, name='coin_directory'),
+    path('coins/type/<int:pk>/details/', coin_directory.type_detail, name='coin_type'),
     path('coins/<slug:country_slug>/<slug:period_slug>/', coin_directory.period_detail, name='coin_period'),
     path('catalog/', include('apps.products.urls')),
     path('wishlist/', include('apps.wishlist.urls')),

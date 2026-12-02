@@ -1,7 +1,7 @@
 from django.contrib import admin
 from django.forms import ModelChoiceField
 
-from .models import Continent, Country, CurrencySystem, Denomination, Period
+from .models import CoinIssue, CoinType, Continent, Country, CurrencySystem, Denomination, Period
 
 
 class PeriodChoiceField(ModelChoiceField):
@@ -79,3 +79,32 @@ class DenominationAdmin(admin.ModelAdmin):
     )
     def country_name(self, obj):
         return obj.currency_system.period.country.name
+
+
+class DenominationChoiceField(ModelChoiceField):
+    def label_from_instance(self, obj):
+        system = obj.currency_system
+        return f"{system.period.country} / {system.period} / {system} / {obj.name}"
+
+
+class CoinIssueInline(admin.TabularInline):
+    model = CoinIssue
+    fields = ("title", "year", "mint", "variety", "mintage")
+    ordering = ("year", "mint", "variety", "pk")
+    extra = 0
+
+
+@admin.register(CoinType)
+class CoinTypeAdmin(admin.ModelAdmin):
+    list_display = ("title", "denomination", "metal", "catalog_number")
+    list_select_related = ("denomination",)
+    search_fields = ("title", "catalog_number")
+    inlines = (CoinIssueInline,)
+
+    def formfield_for_foreignkey(self, db_field, request, **kwargs):
+        if db_field.name == "denomination":
+            kwargs["form_class"] = DenominationChoiceField
+            kwargs["queryset"] = Denomination.objects.select_related(
+                "currency_system__period__country"
+            ).order_by("currency_system__period__country__name", "name", "pk")
+        return super().formfield_for_foreignkey(db_field, request, **kwargs)

@@ -4,7 +4,47 @@ from django.core.validators import MinValueValidator
 from django.db import models
 
 
+class CoinType(models.Model):
+    denomination = models.ForeignKey(
+        "Denomination", on_delete=models.PROTECT, related_name="coin_types",
+        verbose_name="Номинал",
+    )
+    title = models.CharField("Название типа", max_length=255)
+    description = models.TextField("Описание дизайна", blank=True)
+    metal = models.CharField("Металл", max_length=100, blank=True)
+    catalog_number = models.CharField("Каталожный номер", max_length=100, blank=True)
+    weight_g = models.DecimalField(
+        "Масса, г", max_digits=10, decimal_places=4, null=True, blank=True,
+        validators=[MinValueValidator(Decimal("0.0001"))],
+    )
+    diameter_mm = models.DecimalField(
+        "Диаметр, мм", max_digits=8, decimal_places=3, null=True, blank=True,
+        validators=[MinValueValidator(Decimal("0.001"))],
+    )
+    thickness_mm = models.DecimalField(
+        "Толщина, мм", max_digits=8, decimal_places=3, null=True, blank=True,
+        validators=[MinValueValidator(Decimal("0.001"))],
+    )
+    shape = models.CharField("Форма", max_length=100, blank=True)
+    edge = models.CharField("Гурт", max_length=150, blank=True)
+    composition = models.CharField("Состав сплава", max_length=150, blank=True)
+
+    class Meta:
+        verbose_name = "тип монеты"
+        verbose_name_plural = "типы монет"
+        ordering = ["title", "pk"]
+
+    def __str__(self):
+        return self.title
+
+
 class CoinIssue(models.Model):
+    coin_type = models.ForeignKey(
+        CoinType, on_delete=models.PROTECT, related_name="issues",
+        verbose_name="Тип монеты", null=True, blank=True,
+    )
+    mint = models.CharField("Монетный двор", max_length=150, blank=True)
+    variety = models.CharField("Разновидность", max_length=255, blank=True)
     title = models.CharField("Название выпуска", max_length=255)
     issuer = models.CharField("Страна или эмитент", max_length=150)
     denomination = models.CharField("Номинал", max_length=100)

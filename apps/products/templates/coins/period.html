@@ -8,7 +8,17 @@
   <section>
     <h2>{{ currency.name }}</h2>
     <ul>
-      {% for denomination in currency.denominations.all %}<li>{{ denomination.name }}</li>
+      {% for denomination in currency.denominations.all %}<li>{{ denomination.name }}
+        {% with types=denomination.coin_types.all %}
+          {% if types %}
+            <ul>
+              {% for coin_type in types %}
+                <li><a href="{% url 'coin_type' coin_type.pk %}">{{ coin_type.title }}</a></li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        {% endwith %}
+      </li>
       {% empty %}<li>Номиналы ещё не добавлены.</li>{% endfor %}
     </ul>
   </section>

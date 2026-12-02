@@ -1,0 +1,31 @@
+{% extends "coins/base.html" %}
+{% block title %}{{ coin_type.title }}{% endblock %}
+{% block content %}
+<a href="{% url 'coin_period' period.country.slug period.slug %}">{{ period.country.name }} · {{ period.name }}</a>
+<p>{{ coin_type.denomination.currency_system }} · {{ coin_type.denomination }}</p>
+<h1>{{ coin_type.title }}</h1>
+{% if coin_type.description %}{{ coin_type.description|linebreaks }}{% endif %}
+<dl>
+  {% if coin_type.catalog_number %}<dt>Каталожный номер</dt><dd>{{ coin_type.catalog_number }}</dd>{% endif %}
+  {% if coin_type.metal %}<dt>Металл</dt><dd>{{ coin_type.metal }}</dd>{% endif %}
+  {% if coin_type.composition %}<dt>Состав сплава</dt><dd>{{ coin_type.composition }}</dd>{% endif %}
+  {% if coin_type.weight_g %}<dt>Масса</dt><dd>{{ coin_type.weight_g }} г</dd>{% endif %}
+  {% if coin_type.diameter_mm %}<dt>Диаметр</dt><dd>{{ coin_type.diameter_mm }} мм</dd>{% endif %}
+  {% if coin_type.thickness_mm %}<dt>Толщина</dt><dd>{{ coin_type.thickness_mm }} мм</dd>{% endif %}
+  {% if coin_type.shape %}<dt>Форма</dt><dd>{{ coin_type.shape }}</dd>{% endif %}
+  {% if coin_type.edge %}<dt>Гурт</dt><dd>{{ coin_type.edge }}</dd>{% endif %}
+</dl>
+<h2>Выпуски</h2>
+{% if issues %}
+  <table>
+    <thead><tr><th scope="col">Год</th><th scope="col">Монетный двор</th><th scope="col">Разновидность</th><th scope="col">Тираж</th></tr></thead>
+    <tbody>
+      {% for issue in issues %}
+        <tr><td>{{ issue.year|default_if_none:"—" }}</td><td>{{ issue.mint|default:"—" }}</td><td>{{ issue.variety|default:"—" }}</td><td>{{ issue.mintage|default_if_none:"—" }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% else %}
+  <p>Выпуски ещё не добавлены.</p>
+{% endif %}
+{% endblock %}
