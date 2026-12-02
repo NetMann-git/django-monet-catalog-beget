@@ -2,10 +2,176 @@
   {
     "country_slug": "abkhazia",
     "period_slug": "ucoin-1190",
-    "currency": {"slug": "abkhazian-apsar", "name": "Абхазский апсар"},
+    "currency": {
+      "slug": "abkhazian-apsar",
+      "name": "Абхазский апсар"
+    },
     "denominations": [
-      {"slug": "1-apsar", "name": "1 апсар", "source": "https://ru.ucoin.net/coin/abkhazia-1-apsar-2016/?tid=100256"},
-      {"slug": "2-apsars", "name": "2 апсара", "source": "https://ru.ucoin.net/coin/abkhazia-2-apsark-2020/?tid=103959"}
+      {
+        "slug": "1-apsar",
+        "name": "1 апсар",
+        "source": "https://ru.ucoin.net/coin/abkhazia-1-apsar-2016/?tid=100256"
+      },
+      {
+        "slug": "2-apsars",
+        "name": "2 апсара",
+        "source": "https://ru.ucoin.net/coin/abkhazia-2-apsark-2020/?tid=103959"
+      }
+    ]
+  },
+  {
+    "country_slug": "austria",
+    "period_slug": "ucoin-59",
+    "currency": {
+      "slug": "austrian-schilling",
+      "name": "Австрийский шиллинг"
+    },
+    "denominations": [
+      {
+        "slug": "ucoin-7401",
+        "name": "1 грош",
+        "source": "https://ru.ucoin.net/coin/austria-1-groschen-1947/?tid=7401"
+      },
+      {
+        "slug": "ucoin-7402",
+        "name": "2 гроша",
+        "source": "https://ru.ucoin.net/coin/austria-2-groschen-1950-1994/?tid=7402"
+      },
+      {
+        "slug": "ucoin-7443",
+        "name": "5 грошей",
+        "source": "https://ru.ucoin.net/coin/austria-5-groschen-1948-1994/?tid=7443"
+      },
+      {
+        "slug": "ucoin-7483",
+        "name": "10 грошей",
+        "source": "https://ru.ucoin.net/coin/austria-10-groschen-1947-1949/?tid=7483"
+      },
+      {
+        "slug": "ucoin-7533",
+        "name": "20 грошей",
+        "source": "https://ru.ucoin.net/coin/austria-20-groschen-1950-1954/?tid=7533"
+      },
+      {
+        "slug": "ucoin-7536",
+        "name": "50 грошей",
+        "source": "https://ru.ucoin.net/coin/austria-50-groschen-1946-1955/?tid=7536"
+      },
+      {
+        "slug": "ucoin-7583",
+        "name": "1 шиллинг",
+        "source": "https://ru.ucoin.net/coin/austria-1-schilling-1946-1957/?tid=7583"
+      },
+      {
+        "slug": "ucoin-7630",
+        "name": "2 шиллинга",
+        "source": "https://ru.ucoin.net/coin/austria-2-schilling-1946-1952/?tid=7630"
+      },
+      {
+        "slug": "ucoin-7633",
+        "name": "5 шиллингов",
+        "source": "https://ru.ucoin.net/coin/austria-5-schilling-1952-1957/?tid=7633"
+      },
+      {
+        "slug": "ucoin-7680",
+        "name": "10 шиллингов",
+        "source": "https://ru.ucoin.net/coin/austria-10-schilling-1957-1973/?tid=7680"
+      }
+    ]
+  },
+  {
+    "country_slug": "latvia",
+    "period_slug": "ucoin-48",
+    "currency": {
+      "slug": "latvian-lats",
+      "name": "Латвийский лат"
+    },
+    "denominations": [
+      {
+        "slug": "ucoin-5702",
+        "name": "1 сантим",
+        "source": "https://ru.ucoin.net/coin/latvia-1-santims-1992-2008/?tid=5702"
+      },
+      {
+        "slug": "ucoin-5708",
+        "name": "2 сантима",
+        "source": "https://ru.ucoin.net/coin/latvia-2-santimi-1992-2009/?tid=5708"
+      },
+      {
+        "slug": "ucoin-5712",
+        "name": "5 сантимов",
+        "source": "https://ru.ucoin.net/coin/latvia-5-santimi-1992-2009/?tid=5712"
+      },
+      {
+        "slug": "ucoin-5715",
+        "name": "10 сантимов",
+        "source": "https://ru.ucoin.net/coin/latvia-10-santimu-1992-2008/?tid=5715"
+      },
+      {
+        "slug": "ucoin-5717",
+        "name": "20 сантимов",
+        "source": "https://ru.ucoin.net/coin/latvia-20-santimu-1992-2009/?tid=5717"
+      },
+      {
+        "slug": "ucoin-5719",
+        "name": "50 сантимов",
+        "source": "https://ru.ucoin.net/coin/latvia-50-santimu-1992-2009/?tid=5719"
+      },
+      {
+        "slug": "ucoin-5721",
+        "name": "1 лат",
+        "source": "https://ru.ucoin.net/coin/latvia-1-lats-1992-2008/?tid=5721"
+      },
+      {
+        "slug": "ucoin-5724",
+        "name": "2 лата",
+        "source": "https://ru.ucoin.net/coin/latvia-2-lati-1992/?tid=5724"
+      }
+    ]
+  },
+  {
+    "country_slug": "slovakia",
+    "period_slug": "ucoin-23",
+    "currency": {
+      "slug": "slovak-koruna",
+      "name": "Словацкая крона"
+    },
+    "denominations": [
+      {
+        "slug": "ucoin-3085",
+        "name": "10 геллеров",
+        "source": "https://ru.ucoin.net/coin/slovakia-10-halierov-1993-2003/?tid=3085"
+      },
+      {
+        "slug": "ucoin-3096",
+        "name": "20 геллеров",
+        "source": "https://ru.ucoin.net/coin/slovakia-20-halierov-1993-2003/?tid=3096"
+      },
+      {
+        "slug": "ucoin-3113",
+        "name": "50 геллеров",
+        "source": "https://ru.ucoin.net/coin/slovakia-50-halierov-1993-1995/?tid=3113"
+      },
+      {
+        "slug": "ucoin-3129",
+        "name": "1 крона",
+        "source": "https://ru.ucoin.net/coin/slovakia-1-koruna-1993-2008/?tid=3129"
+      },
+      {
+        "slug": "ucoin-3193",
+        "name": "2 кроны",
+        "source": "https://ru.ucoin.net/coin/slovakia-2-koruny-1993-2008/?tid=3193"
+      },
+      {
+        "slug": "ucoin-3177",
+        "name": "5 крон",
+        "source": "https://ru.ucoin.net/coin/slovakia-5-korun-1993-2008/?tid=3177"
+      },
+      {
+        "slug": "ucoin-3209",
+        "name": "10 крон",
+        "source": "https://ru.ucoin.net/coin/slovakia-10-korun-1993-2008/?tid=3209"
+      }
     ]
   }
 ]
