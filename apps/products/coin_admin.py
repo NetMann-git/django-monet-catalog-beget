@@ -1,0 +1,74 @@
+from django.contrib import admin
+from django.forms import ModelChoiceField
+
+from .models import Country, CurrencySystem, Denomination, Period
+
+
+class PeriodChoiceField(ModelChoiceField):
+    def label_from_instance(self, obj):
+        return f"{obj.country} / {obj.name}"
+
+
+class CurrencySystemChoiceField(ModelChoiceField):
+    def label_from_instance(self, obj):
+        return f"{obj.period.country} / {obj.period} / {obj.name}"
+
+
+@admin.register(Country)
+class CountryAdmin(admin.ModelAdmin):
+    list_display = ("name", "slug")
+    search_fields = ("name", "slug")
+
+
+@admin.register(Period)
+class PeriodAdmin(admin.ModelAdmin):
+    list_display = ("name", "country", "slug")
+    list_filter = ("country",)
+    search_fields = ("name", "slug", "country__name")
+    list_select_related = ("country",)
+    autocomplete_fields = ("country",)
+
+
+@admin.register(CurrencySystem)
+class CurrencySystemAdmin(admin.ModelAdmin):
+    list_display = ("name", "period", "country_name", "slug")
+    list_filter = ("period__country",)
+    search_fields = ("name", "slug", "period__name", "period__country__name")
+    list_select_related = ("period__country",)
+    def formfield_for_foreignkey(self, db_field, request, **kwargs):
+        if db_field.name == "period":
+            kwargs["form_class"] = PeriodChoiceField
+            kwargs["queryset"] = Period.objects.select_related("country").order_by("country__name", "name")
+        return super().formfield_for_foreignkey(db_field, request, **kwargs)
+
+    @admin.display(description="Страна или территория", ordering="period__country__name")
+    def country_name(self, obj):
+        return obj.period.country.name
+
+
+@admin.register(Denomination)
+class DenominationAdmin(admin.ModelAdmin):
+    list_display = ("name", "currency_system", "period_name", "country_name", "slug")
+    list_filter = ("currency_system__period__country",)
+    search_fields = (
+        "name", "slug", "currency_system__name", "currency_system__period__name",
+        "currency_system__period__country__name",
+    )
+    list_select_related = ("currency_system__period__country",)
+    def formfield_for_foreignkey(self, db_field, request, **kwargs):
+        if db_field.name == "currency_system":
+            kwargs["form_class"] = CurrencySystemChoiceField
+            kwargs["queryset"] = CurrencySystem.objects.select_related("period__country").order_by(
+                "period__country__name", "period__name", "name",
+            )
+        return super().formfield_for_foreignkey(db_field, request, **kwargs)
+
+    @admin.display(description="Период", ordering="currency_system__period__name")
+    def period_name(self, obj):
+        return obj.currency_system.period.name
+
+    @admin.display(
+        description="Страна или территория", ordering="currency_system__period__country__name",
+    )
+    def country_name(self, obj):
+        return obj.currency_system.period.country.name
