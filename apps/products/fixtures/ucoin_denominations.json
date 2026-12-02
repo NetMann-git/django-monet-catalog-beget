@@ -1,0 +1,11 @@
+[
+  {
+    "country_slug": "abkhazia",
+    "period_slug": "ucoin-1190",
+    "currency": {"slug": "abkhazian-apsar", "name": "Абхазский апсар"},
+    "denominations": [
+      {"slug": "1-apsar", "name": "1 апсар", "source": "https://ru.ucoin.net/coin/abkhazia-1-apsar-2016/?tid=100256"},
+      {"slug": "2-apsars", "name": "2 апсара", "source": "https://ru.ucoin.net/coin/abkhazia-2-apsark-2020/?tid=103959"}
+    ]
+  }
+]
