@@ -173,5 +173,90 @@
         "source": "https://ru.ucoin.net/coin/slovakia-10-korun-1993-2008/?tid=3209"
       }
     ]
+  },
+  {
+    "country_slug": "switzerland",
+    "period_slug": "ucoin-7",
+    "currency": {
+      "slug": "swiss-franc",
+      "name": "Швейцарский франк"
+    },
+    "denominations": [
+      {
+        "slug": "ucoin-1105",
+        "name": "1 франк",
+        "source": "https://ru.ucoin.net/coin/switzerland-1-franc-1968-2026/?tid=1105"
+      },
+      {
+        "slug": "ucoin-1101",
+        "name": "5 раппенов",
+        "source": "https://ru.ucoin.net/coin/switzerland-5-rappen-1981-2026/?tid=1101"
+      },
+      {
+        "slug": "ucoin-1446",
+        "name": "5 франков",
+        "source": "https://ru.ucoin.net/coin/switzerland-5-francs-1985/?tid=1446"
+      }
+    ]
+  },
+  {
+    "country_slug": "australia",
+    "period_slug": "ucoin-2936",
+    "currency": {
+      "slug": "australian-dollar",
+      "name": "Австралийский доллар"
+    },
+    "denominations": [
+      {
+        "slug": "ucoin-161134",
+        "name": "1 доллар",
+        "source": "https://ru.ucoin.net/coin/australia-1-dollar-2023-2026/?tid=161134"
+      },
+      {
+        "slug": "ucoin-165480",
+        "name": "2 доллара",
+        "source": "https://ru.ucoin.net/coin/australia-2-dollars-2024-2026/?tid=165480"
+      }
+    ]
+  },
+  {
+    "country_slug": "japan",
+    "period_slug": "ucoin-1064",
+    "currency": {
+      "slug": "japanese-yen",
+      "name": "Японская йена"
+    },
+    "denominations": [
+      {
+        "slug": "ucoin-91777",
+        "name": "5 йен",
+        "source": "https://ru.ucoin.net/coin/japan-5-yen-2019-2026/?tid=91777"
+      },
+      {
+        "slug": "ucoin-109307",
+        "name": "500 йен",
+        "source": "https://ru.ucoin.net/coin/japan-500-yen-2021-2026/?tid=109307"
+      }
+    ]
+  },
+  {
+    "country_slug": "canada",
+    "period_slug": "ucoin-2919",
+    "currency": {
+      "slug": "canadian-dollar",
+      "name": "Канадский доллар"
+    },
+    "denominations": [
+      {
+        "slug": "ucoin-170596",
+        "name": "1 доллар",
+        "source": "https://ru.ucoin.net/coin/canada-1-dollar-2024/?tid=170596"
+      },
+      {
+        "slug": "ucoin-160035",
+        "name": "5 центов",
+        "source": "https://ru.ucoin.net/coin/canada-5-cents-2023-2026/?tid=160035"
+      }
+    ]
   }
 ]
