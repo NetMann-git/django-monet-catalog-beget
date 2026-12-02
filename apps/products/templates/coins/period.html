@@ -4,6 +4,8 @@
 <a href="{% url 'coin_directory' %}{% if period.country.continent %}#continent-{{ period.country.continent.slug }}{% else %}#unassigned{% endif %}">Справочник монет</a>
 <p>{{ period.country.name }}</p>
 <h1>{{ period.name }}</h1>
+{% if period.catalog_years %}<p>Годы по данным каталога: {{ period.catalog_years }}</p>{% endif %}
+{% if period.source_url %}<p><a href="{{ period.source_url }}">Источник</a></p>{% endif %}
 {% for currency in period.currency_systems.all %}
   <section>
     <h2>{{ currency.name }}</h2>

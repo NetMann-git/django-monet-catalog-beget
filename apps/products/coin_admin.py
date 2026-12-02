@@ -29,7 +29,7 @@ class CountryAdmin(admin.ModelAdmin):
 
 @admin.register(Period)
 class PeriodAdmin(admin.ModelAdmin):
-    list_display = ("name", "country", "slug")
+    list_display = ("name", "country", "catalog_years", "slug")
     list_filter = ("country",)
     search_fields = ("name", "slug", "country__name")
     list_select_related = ("country",)

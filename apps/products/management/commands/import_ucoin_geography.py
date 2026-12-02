@@ -26,6 +26,7 @@ class Command(BaseCommand):
             (period.country_id, period.slug): period
             for period in Period.objects.all()
         }
+        updates = []
         names = {
             (period.country_id, period.name.strip().casefold())
             for period in periods.values()
@@ -48,13 +49,31 @@ class Command(BaseCommand):
             for entry in row["periods"]:
                 slug = f"ucoin-{entry['id']}"
                 name = entry["name"]
-                if country and ((country.pk, slug) in periods or
-                                (country.pk, name.strip().casefold()) in names):
+                existing = periods.get((country.pk, slug)) if country else None
+                if existing:
+                    changed = False
+                    if not existing.catalog_years and entry["years"]:
+                        existing.catalog_years = entry["years"]
+                        changed = True
+                    if not existing.source_url and entry["url"]:
+                        existing.source_url = entry["url"]
+                        changed = True
+                    if changed:
+                        updates.append(existing)
+                    continue
+                if country and (country.pk, name.strip().casefold()) in names:
                     continue
                 counts["периодов"] += 1
                 if apply:
-                    pending.append(Period(country=country, slug=slug, name=name))
+                    pending.append(Period(
+                        country=country, slug=slug, name=name,
+                        catalog_years=entry["years"], source_url=entry["url"],
+                    ))
             if pending:
                 Period.objects.bulk_create(pending)
+        if apply and updates:
+            Period.objects.bulk_update(updates, ["catalog_years", "source_url"], batch_size=250)
+        label = "Обновлено" if apply else "Будет обновлено"
+        self.stdout.write(f"{label} периодов: {len(updates)}")
         mode = "Добавлено" if apply else "Будет добавлено"
         self.stdout.write(f"{mode}: " + ", ".join(f"{key} — {value}" for key, value in counts.items()))

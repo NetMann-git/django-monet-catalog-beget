@@ -40,6 +40,9 @@ class Period(models.Model):
     name = models.CharField("Название", max_length=150)
     slug = models.SlugField("URL", max_length=100)
 
+    catalog_years = models.CharField("Годы в источнике", max_length=40, blank=True)
+    source_url = models.URLField("Источник", blank=True)
+
     class Meta:
         verbose_name = "период"
         verbose_name_plural = "периоды"

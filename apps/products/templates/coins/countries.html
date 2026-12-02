@@ -6,7 +6,7 @@
         {% if periods %}
           <ul>
             {% for period in periods %}
-              <li><a href="{% url 'coin_period' country.slug period.slug %}">{{ period.name }}</a></li>
+              <li><a href="{% url 'coin_period' country.slug period.slug %}">{{ period.name }}</a>{% if period.catalog_years %} <span>({{ period.catalog_years }})</span>{% endif %}</li>
             {% endfor %}
           </ul>
         {% endif %}
