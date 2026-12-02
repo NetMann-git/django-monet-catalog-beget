@@ -453,5 +453,70 @@
         "source": "https://ru.ucoin.net/catalog/?country=austria&period=311&type=3&page=8"
       }
     ]
+  },
+  {
+    "country_slug": "austria",
+    "period_slug": "ucoin-242",
+    "currency": {
+      "slug": "austrian-schilling",
+      "name": "Австрийский шиллинг"
+    },
+    "denominations": [
+      {
+        "slug": "1-groschen",
+        "name": "1 грош",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "2-groschen",
+        "name": "2 гроша",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "5-groschen",
+        "name": "5 грошей",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "10-groschen",
+        "name": "10 грошей",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "50-groschen",
+        "name": "50 грошей",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "half-schilling",
+        "name": "½ шиллинга",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "1-schilling",
+        "name": "1 шиллинг",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "2-schilling",
+        "name": "2 шиллинга",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242&type=2"
+      },
+      {
+        "slug": "5-schilling",
+        "name": "5 шиллингов",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "25-schilling",
+        "name": "25 шиллингов",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "100-schilling",
+        "name": "100 шиллингов",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      }
+    ]
   }
 ]
