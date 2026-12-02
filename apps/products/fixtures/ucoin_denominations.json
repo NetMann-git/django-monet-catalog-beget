@@ -258,5 +258,70 @@
         "source": "https://ru.ucoin.net/coin/canada-5-cents-2023-2026/?tid=160035"
       }
     ]
+  },
+  {
+    "country_slug": "new_zealand",
+    "period_slug": "ucoin-152",
+    "currency": {
+      "slug": "new-zealand-dollar",
+      "name": "Новозеландский доллар"
+    },
+    "denominations": [
+      {
+        "slug": "ucoin-20827",
+        "name": "10 центов",
+        "source": "https://ru.ucoin.net/coin/new_zealand-10-cents-1967-1969/?tid=20827"
+      },
+      {
+        "slug": "ucoin-20901",
+        "name": "20 центов",
+        "source": "https://ru.ucoin.net/coin/new_zealand-20-cents-1990-1998/?tid=20901"
+      },
+      {
+        "slug": "ucoin-174085",
+        "name": "50 центов",
+        "source": "https://ru.ucoin.net/coin/new_zealand-50-cents-2024-2026/?tid=174085"
+      },
+      {
+        "slug": "ucoin-174086",
+        "name": "1 доллар",
+        "source": "https://ru.ucoin.net/coin/new_zealand-1-dollar-2024-2026/?tid=174086"
+      },
+      {
+        "slug": "ucoin-174087",
+        "name": "2 доллара",
+        "source": "https://ru.ucoin.net/coin/new_zealand-2-dollars-2024-2026/?tid=174087"
+      }
+    ]
+  },
+  {
+    "country_slug": "japan",
+    "period_slug": "ucoin-484",
+    "currency": {
+      "slug": "japanese-yen",
+      "name": "Японская йена"
+    },
+    "denominations": [
+      {
+        "slug": "ucoin-57664",
+        "name": "1 рин",
+        "source": "https://ru.ucoin.net/coin/japan-1-rin-1873-1884/?tid=57664"
+      },
+      {
+        "slug": "ucoin-57673",
+        "name": "½ сена",
+        "source": "https://ru.ucoin.net/coin/japan-1-2-sen-1873-1888/?tid=57673"
+      },
+      {
+        "slug": "ucoin-57688",
+        "name": "1 сен",
+        "source": "https://ru.ucoin.net/coin/japan-1-sen-1873-1888/?tid=57688"
+      },
+      {
+        "slug": "ucoin-57707",
+        "name": "2 сена",
+        "source": "https://ru.ucoin.net/coin/japan-2-sen-1873-1884/?tid=57707"
+      }
+    ]
   }
 ]
