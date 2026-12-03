@@ -1,6 +1,10 @@
+import re
+from fractions import Fraction
+
 from django.core.paginator import Paginator
-from django.db.models import Count, F, Prefetch
+from django.db.models import Case, Count, F, IntegerField, Prefetch, When
 from django.shortcuts import get_object_or_404, render
+from django.utils.cache import patch_vary_headers
 
 from .coin_photos import coin_photos
 from .models import CoinType, Continent, Country, Period
@@ -13,6 +17,35 @@ def index(request):
         "continents": continents,
         "unassigned": countries.filter(continent__isnull=True),
     })
+
+
+def denomination_value(name):
+    amount, _, unit = name.casefold().strip().partition(" ")
+    match = re.fullmatch(r"(\d+(?:[.,]\d+)?)?([¼½¾⅓⅔⅛⅜⅝⅞])?", amount)
+    if not match or not amount:
+        return None
+    whole, fraction = match.groups()
+    value = Fraction((whole or "0").replace(",", "."))
+    if fraction:
+        value += {
+            "¼": Fraction(1, 4), "½": Fraction(1, 2), "¾": Fraction(3, 4),
+            "⅓": Fraction(1, 3), "⅔": Fraction(2, 3), "⅛": Fraction(1, 8),
+            "⅜": Fraction(3, 8), "⅝": Fraction(5, 8), "⅞": Fraction(7, 8),
+        }[fraction]
+    if unit.startswith(("евроцент", "цент", "сантим", "раппен", "геллер", "грош", "сен")):
+        return value / 100
+    if unit == "рин":
+        return value / 1000
+    return value
+
+
+def denomination_order(denomination, descending):
+    value = denomination_value(denomination.name)
+    return (
+        denomination.currency_system_id, value is None,
+        -value if descending and value is not None else value,
+        denomination.name.casefold(), denomination.pk,
+    )
 
 
 def period_detail(request, country_slug, period_slug):
@@ -32,6 +65,7 @@ def period_detail(request, country_slug, period_slug):
     active = request.GET.get("type")
     if active not in dict(categories):
         active = CoinType.Category.REGULAR
+    sort = "desc" if request.GET.get("sort") == "desc" else "asc"
     denomination_id = request.GET.get("denomination", "")
     currencies = period.currency_systems.all()
     denomination_options = [
@@ -43,6 +77,14 @@ def period_detail(request, country_slug, period_slug):
     if denomination_id in denominations_by_id:
         visible_types = visible_types.filter(denomination_id=denomination_id)
 
+    if denomination_options:
+        ordered = sorted(denomination_options, key=lambda item: denomination_order(item, sort == "desc"))
+        rank = Case(
+            *(When(denomination_id=item.pk, then=index) for index, item in enumerate(ordered)),
+            default=len(ordered), output_field=IntegerField(),
+        )
+        visible_types = visible_types.order_by(rank, "title", "pk")
+
     page = Paginator(visible_types.select_related("denomination__currency_system"), 48).get_page(
         request.GET.get("page")
     )
@@ -53,7 +95,11 @@ def period_detail(request, country_slug, period_slug):
     page_filters = request.GET.copy()
     page_filters.pop("page", None)
 
-    return render(request, "coins/period.html", {
+    template = (
+        "coins/_period_workspace.html" if request.headers.get("X-Catalog-Mode") == "replace"
+        else "coins/period.html"
+    )
+    response = render(request, template, {
         "period": period,
         "currencies": currencies,
         "euro_conversion": any(currency.slug == "euro" for currency in currencies)
@@ -68,6 +114,7 @@ def period_detail(request, country_slug, period_slug):
             for code, label in categories
         ],
         "active": active,
+        "sort": sort,
         "denomination_options": denomination_options,
         "selected_denomination": denominations_by_id.get(denomination_id),
         "cards": cards,
@@ -75,6 +122,8 @@ def period_detail(request, country_slug, period_slug):
         "page_filters": page_filters.urlencode(),
     })
 
+    patch_vary_headers(response, ("X-Catalog-Mode",))
+    return response
 
 
 def type_detail(request, pk):

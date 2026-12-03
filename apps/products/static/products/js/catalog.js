@@ -3,6 +3,8 @@ document.addEventListener('DOMContentLoaded', () => {
     'use strict';
     const workspace = document.getElementById('catalog-workspace');
     if (!workspace || !window.fetch || !window.AbortController) return;
+    const isCoinPeriod = workspace.hasAttribute('data-catalog-period');
+    const filterSelector = isCoinPeriod ? '[data-catalog-sort-form]' : '#catalog-filter-form';
     const status = document.getElementById('catalog-request-status');
     const error = document.getElementById('catalog-request-error');
     const fallback = document.getElementById('catalog-fallback');
@@ -16,11 +18,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const mobileLayout = window.matchMedia('(max-width: 700px)');
     function updatePanel() {
         const panel = workspace.querySelector('#catalog-filter-panel');
-        panel.open = !mobileLayout.matches || !!workspace.querySelector('.catalog-filter-errors');
+        if (panel) panel.open = !mobileLayout.matches || !!workspace.querySelector('.catalog-filter-errors');
     }
     if (mobileLayout.addEventListener) mobileLayout.addEventListener('change', updatePanel);
 
     function initialize() {
+        if (isCoinPeriod) {
+            workspace.querySelector('.catalog-sort-submit').hidden = true;
+            return;
+        }
         updatePanel();
         const form = workspace.querySelector('#catalog-filter-form');
         const brand = form.elements.brand;
@@ -58,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
         loading = true;
         error.hidden = true;
         workspace.setAttribute('aria-busy', 'true');
-        status.textContent = append ? 'Загружаем ещё автомобили…' : 'Обновляем подборку…';
+        status.textContent = append ? 'Загружаем ещё автомобили…' : (isCoinPeriod ? 'Обновляем список монет…' : 'Обновляем подборку…');
         const intent = {url: url.href, append, historyMode};
         try {
             const response = await fetch(url, {
@@ -80,13 +86,13 @@ document.addEventListener('DOMContentLoaded', () => {
             } else {
                 const fragment = document.createElement('template');
                 fragment.innerHTML = data;
-                if (!fragment.content.querySelector('#catalog-filter-form') || !fragment.content.querySelector('#catalog-results')) throw new Error('Invalid response');
+                if (!fragment.content.querySelector(filterSelector) || !fragment.content.querySelector('#catalog-results')) throw new Error('Invalid response');
                 workspace.replaceChildren(fragment.content);
                 appliedURL = new URL(url);
                 if (historyMode === 'push' && location.href !== url.href) history.pushState(null, '', url);
                 initialize();
-                if (window.matchMedia('(max-width: 700px)').matches && !workspace.querySelector('.catalog-filter-errors')) workspace.querySelector('#catalog-filter-panel').open = false;
-                status.textContent = workspace.querySelector('.catalog-count').textContent.trim();
+                if (!isCoinPeriod && window.matchMedia('(max-width: 700px)').matches && !workspace.querySelector('.catalog-filter-errors')) workspace.querySelector('#catalog-filter-panel').open = false;
+                status.textContent = isCoinPeriod ? 'Список монет обновлён.' : workspace.querySelector('.catalog-count').textContent.trim();
                 workspace.querySelector('#catalog-results').focus({preventScroll: true});
             }
             retry = null;
@@ -131,7 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     workspace.addEventListener('click', event => {
         if (event.target.closest('#load-more-btn')) { loadMore(); return; }
-        const link = event.target.closest('.filter-chip, .catalog-filter-reset, .clear-filters, .pagination a');
+        const link = event.target.closest('.filter-chip, .catalog-filter-reset, .clear-filters, .pagination a, [data-catalog-replace-links] a');
         if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
         event.preventDefault();
         request(new URL(link.href));

@@ -1,78 +1,17 @@
 {% extends "coins/base.html" %}
 {% block title %}{{ period.name }} · {{ period.country.name }}{% endblock %}
 {% load static %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}">{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}"><script defer src="{% static 'products/js/catalog.js' %}"></script>{% endblock %}
 {% block content %}
 <a href="{% url 'coin_directory' %}{% if period.country.continent %}#continent-{{ period.country.continent.slug }}{% else %}#unassigned{% endif %}">Справочник монет</a>
 <h1>{{ period.country.name }} › {{ period.name }}{% if period.catalog_years %} › {{ period.catalog_years }}{% endif %}</h1>
 {% if euro_conversion %}<p>1 евро = 100 центов</p>{% endif %}
 
-<nav class="coin-tabs" aria-label="Категории чекана">
-  <ul>
-    {% for tab in tabs %}
-      <li><a href="?type={{ tab.code }}{% if selected_denomination %}&amp;denomination={{ selected_denomination.pk }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
-    {% endfor %}
-  </ul>
-</nav>
-
-{% if denomination_options %}
-  <form method="get" class="coin-filter">
-    <input type="hidden" name="type" value="{{ active }}">
-    <label for="coin-denomination">Номинал</label>
-    <select name="denomination" id="coin-denomination">
-      <option value="">Все номиналы</option>
-      {% for currency in currencies %}
-        {% if currency.denominations.all %}
-          <optgroup label="{{ currency.name }}">
-            {% for denomination in currency.denominations.all %}
-              <option value="{{ denomination.pk }}"{% if denomination == selected_denomination %} selected{% endif %}>{{ denomination.name }}</option>
-            {% endfor %}
-          </optgroup>
-        {% endif %}
-      {% endfor %}
-    </select>
-    <button type="submit">Показать</button>
-  </form>
-{% endif %}
-
-<div class="countries coin-period-grid">
-  {% for card in cards %}
-    {% with coin_type=card.coin %}
-      <article>
-        <a class="coin-period-card__link" href="{% url 'coin_type' coin_type.pk %}">
-          {% if card.photos %}
-            <div class="coin-period-card__photos">
-              {% for photo in card.photos %}
-                <img src="{{ photo.url }}" alt="{{ photo.label }}{% if photo.note %} · {{ photo.note }}{% endif %}" loading="lazy" decoding="async">
-              {% endfor %}
-            </div>
-          {% endif %}
-          <h2>{{ coin_type.title }}</h2>
-        </a>
-        <p>{{ coin_type.denomination.name }}{% if coin_type.issue_range %} · {{ coin_type.issue_range }}{% endif %}{% if coin_type.metal %} · {{ coin_type.metal }}{% endif %}</p>
-        {% if card.photos %}
-          <ul class="coin-period-card__credits">
-            {% for photo in card.photos %}
-              {% if photo.credit %}<li>{{ photo.label }} · <a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></li>{% endif %}
-            {% endfor %}
-          </ul>
-        {% endif %}
-      </article>
-    {% endwith %}
-  {% empty %}
-    <p>{% if selected_denomination %}В этой категории пока нет монет выбранного номинала.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
-  {% endfor %}
+<p id="catalog-request-status" role="status" aria-live="polite"></p>
+<div id="catalog-request-error" role="alert" hidden>Не удалось обновить список монет. <button id="catalog-retry" type="button">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
+<div id="catalog-workspace" data-catalog-period>
+  {% include "coins/_period_workspace.html" %}
 </div>
-
-{% if page.has_other_pages %}
-  <nav aria-label="Страницы каталога">
-    <ul class="coin-period-pages">
-      {% if page.has_previous %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.previous_page_number }}">Назад</a></li>{% endif %}
-      <li>Страница {{ page.number }} из {{ page.paginator.num_pages }}</li>
-      {% if page.has_next %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.next_page_number }}">Вперёд</a></li>{% endif %}
-    </ul>
-  </nav>
-{% endif %}
 
 {% if currencies %}
   <details>
