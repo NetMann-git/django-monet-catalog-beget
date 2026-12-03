@@ -1,0 +1,24 @@
+.coin-period-grid { align-items: start; }
+.coin-period-card__link { display: block; }
+.coin-period-card__photos {
+  display: flex;
+  justify-content: center;
+  gap: .5rem;
+  padding: .65rem;
+  margin-bottom: .75rem;
+  border-radius: .5rem;
+  background: #f7f6f1;
+}
+.coin-period-card__photos img {
+  min-width: 0;
+  width: min(48%, 7.5rem);
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.coin-period-card__credits {
+  margin-bottom: 0;
+  color: #475b52;
+  font-size: .75rem;
+}
+.coin-period-pages { align-items: center; }

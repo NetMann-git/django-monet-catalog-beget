@@ -1,3 +1,4 @@
+from django.core.paginator import Paginator
 from django.db.models import Count, F, Prefetch
 from django.shortcuts import get_object_or_404, render
 
@@ -42,6 +43,16 @@ def period_detail(request, country_slug, period_slug):
     if denomination_id in denominations_by_id:
         visible_types = visible_types.filter(denomination_id=denomination_id)
 
+    page = Paginator(visible_types.select_related("denomination__currency_system"), 48).get_page(
+        request.GET.get("page")
+    )
+    cards = []
+    for coin in page:
+        photos = [photo for photo in coin_photos(coin, period) if photo["side"] != "edge"]
+        cards.append({"coin": coin, "photos": photos})
+    page_filters = request.GET.copy()
+    page_filters.pop("page", None)
+
     return render(request, "coins/period.html", {
         "period": period,
         "currencies": currencies,
@@ -59,7 +70,9 @@ def period_detail(request, country_slug, period_slug):
         "active": active,
         "denomination_options": denomination_options,
         "selected_denomination": denominations_by_id.get(denomination_id),
-        "coin_types": visible_types.select_related("denomination"),
+        "cards": cards,
+        "page": page,
+        "page_filters": page_filters.urlencode(),
     })
 
 

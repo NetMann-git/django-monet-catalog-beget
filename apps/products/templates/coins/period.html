@@ -1,5 +1,7 @@
 {% extends "coins/base.html" %}
 {% block title %}{{ period.name }} · {{ period.country.name }}{% endblock %}
+{% load static %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}">{% endblock %}
 {% block content %}
 <a href="{% url 'coin_directory' %}{% if period.country.continent %}#continent-{{ period.country.continent.slug }}{% else %}#unassigned{% endif %}">Справочник монет</a>
 <h1>{{ period.country.name }} › {{ period.name }}{% if period.catalog_years %} › {{ period.catalog_years }}{% endif %}</h1>
@@ -33,16 +35,44 @@
   </form>
 {% endif %}
 
-<div class="countries">
-  {% for coin_type in coin_types %}
-    <article>
-      <h2><a href="{% url 'coin_type' coin_type.pk %}">{{ coin_type.title }}</a></h2>
-      <p>{{ coin_type.denomination.name }}{% if coin_type.metal %} · {{ coin_type.metal }}{% endif %}</p>
-    </article>
+<div class="countries coin-period-grid">
+  {% for card in cards %}
+    {% with coin_type=card.coin %}
+      <article>
+        <a class="coin-period-card__link" href="{% url 'coin_type' coin_type.pk %}">
+          {% if card.photos %}
+            <div class="coin-period-card__photos">
+              {% for photo in card.photos %}
+                <img src="{{ photo.url }}" alt="{{ photo.label }}{% if photo.note %} · {{ photo.note }}{% endif %}" loading="lazy" decoding="async">
+              {% endfor %}
+            </div>
+          {% endif %}
+          <h2>{{ coin_type.title }}</h2>
+        </a>
+        <p>{{ coin_type.denomination.name }}{% if coin_type.issue_range %} · {{ coin_type.issue_range }}{% endif %}{% if coin_type.metal %} · {{ coin_type.metal }}{% endif %}</p>
+        {% if card.photos %}
+          <ul class="coin-period-card__credits">
+            {% for photo in card.photos %}
+              {% if photo.credit %}<li>{{ photo.label }} · <a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></li>{% endif %}
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </article>
+    {% endwith %}
   {% empty %}
     <p>{% if selected_denomination %}В этой категории пока нет монет выбранного номинала.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
   {% endfor %}
 </div>
+
+{% if page.has_other_pages %}
+  <nav aria-label="Страницы каталога">
+    <ul class="coin-period-pages">
+      {% if page.has_previous %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.previous_page_number }}">Назад</a></li>{% endif %}
+      <li>Страница {{ page.number }} из {{ page.paginator.num_pages }}</li>
+      {% if page.has_next %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.next_page_number }}">Вперёд</a></li>{% endif %}
+    </ul>
+  </nav>
+{% endif %}
 
 {% if currencies %}
   <details>
