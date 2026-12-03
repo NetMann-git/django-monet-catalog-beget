@@ -518,5 +518,115 @@
         "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
       }
     ]
+  },
+  {
+    "country_slug": "austria",
+    "period_slug": "ucoin-298",
+    "currency": {
+      "slug": "austrian-krone",
+      "name": "Австрийская крона"
+    },
+    "denominations": [
+      {
+        "slug": "20-krone",
+        "name": "20 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=298"
+      },
+      {
+        "slug": "100-krone",
+        "name": "100 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=298"
+      },
+      {
+        "slug": "200-krone",
+        "name": "200 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=298"
+      },
+      {
+        "slug": "1000-krone",
+        "name": "1000 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=298"
+      }
+    ]
+  },
+  {
+    "country_slug": "austria",
+    "period_slug": "ucoin-299",
+    "currency": {
+      "slug": "austro-hungarian-krone",
+      "name": "Австро-венгерская крона (Австрия)"
+    },
+    "denominations": [
+      {
+        "slug": "1-heller",
+        "name": "1 геллер",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "2-heller",
+        "name": "2 геллера",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "10-heller",
+        "name": "10 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "20-heller",
+        "name": "20 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "1-krone",
+        "name": "1 крона",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "2-krone",
+        "name": "2 кроны",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "5-krone",
+        "name": "5 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "10-krone",
+        "name": "10 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "20-krone",
+        "name": "20 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "100-krone",
+        "name": "100 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      },
+      {
+        "slug": "1-ducat",
+        "name": "1 дукат",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=299"
+      }
+    ]
+  },
+  {
+    "country_slug": "austria",
+    "period_slug": "ucoin-299",
+    "currency": {
+      "slug": "austro-hungarian-gulden",
+      "name": "Австро-венгерский гульден"
+    },
+    "denominations": [
+      {
+        "slug": "4-ducats",
+        "name": "4 дуката",
+        "source": "https://ru.ucoin.net/coin/austria-4-ducat-1872-1915/?tid=71858"
+      }
+    ]
   }
 ]
