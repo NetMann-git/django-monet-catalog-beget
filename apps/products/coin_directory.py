@@ -72,4 +72,5 @@ def type_detail(request, pk):
         "coin_type": coin_type,
         "period": coin_type.denomination.currency_system.period,
         "issues": coin_type.issues.order_by("year", "mint", "variety", "pk"),
+        "other_types": coin_type.denomination.coin_types.exclude(pk=coin_type.pk),
     })

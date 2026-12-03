@@ -1,32 +1,101 @@
 {% extends "coins/base.html" %}
-{% block title %}{{ coin_type.title }}{% endblock %}
+{% load static %}
+{% block title %}{{ coin_type.title }} · {{ period.country.name }}{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'products/css/coin-detail.css' %}">
+{% endblock %}
 {% block content %}
-<a href="{% url 'coin_period' period.country.slug period.slug %}?type={{ coin_type.category|default:"uncategorized" }}">{{ period.country.name }} · {{ period.name }}</a>
-<p>{{ coin_type.denomination.currency_system }} · {{ coin_type.denomination }}</p>
-<h1>{{ coin_type.title }}</h1>
-{% if coin_type.description %}{{ coin_type.description|linebreaks }}{% endif %}
-<dl>
-  {% if coin_type.catalog_number %}<dt>Каталожный номер</dt><dd>{{ coin_type.catalog_number }}</dd>{% endif %}
-  {% if coin_type.metal %}<dt>Металл</dt><dd>{{ coin_type.metal }}</dd>{% endif %}
-  {% if coin_type.composition %}<dt>Состав сплава</dt><dd>{{ coin_type.composition }}</dd>{% endif %}
-  {% if coin_type.weight_g %}<dt>Масса</dt><dd>{{ coin_type.weight_g }} г</dd>{% endif %}
-  {% if coin_type.diameter_mm %}<dt>Диаметр</dt><dd>{{ coin_type.diameter_mm }} мм</dd>{% endif %}
-  {% if coin_type.thickness_mm %}<dt>Толщина</dt><dd>{{ coin_type.thickness_mm }} мм</dd>{% endif %}
-  {% if coin_type.shape %}<dt>Форма</dt><dd>{{ coin_type.shape }}</dd>{% endif %}
-  {% if coin_type.edge %}<dt>Гурт</dt><dd>{{ coin_type.edge }}</dd>{% endif %}
-</dl>
-{% if coin_type.source_url %}<p><a href="{{ coin_type.source_url }}">Источник сведений о монете</a></p>{% endif %}
-<h2>Выпуски</h2>
-{% if issues %}
-  <table>
-    <thead><tr><th scope="col">Год</th><th scope="col">Монетный двор</th><th scope="col">Разновидность</th><th scope="col">Тираж</th></tr></thead>
-    <tbody>
-      {% for issue in issues %}
-        <tr><td>{{ issue.year|default_if_none:"—" }}</td><td>{{ issue.mint|default:"—" }}</td><td>{{ issue.variety|default:"—" }}</td><td>{{ issue.mintage|default_if_none:"—" }}</td></tr>
-      {% endfor %}
-    </tbody>
-  </table>
-{% else %}
-  <p>Выпуски ещё не добавлены.</p>
-{% endif %}
+<div class="coin-detail">
+  <header>
+    <nav class="coin-detail__breadcrumbs" aria-label="Путь в каталоге">
+      <a href="{% url 'coin_directory' %}">Каталог монет</a>
+      <a href="{% url 'coin_period' period.country.slug period.slug %}?type={{ coin_type.category|default:'uncategorized' }}&amp;denomination={{ coin_type.denomination_id }}">{{ period.country.name }} · {{ period.name }}</a>
+    </nav>
+    <h1>{{ coin_type.title }}</h1>
+    {% if coin_type.category or coin_type.catalog_number %}
+      <p class="coin-detail__meta">
+        {% if coin_type.category %}<span>{{ coin_type.get_category_display }}</span>{% endif %}
+        {% if coin_type.catalog_number %}<span>{{ coin_type.catalog_number }}</span>{% endif %}
+      </p>
+    {% endif %}
+  </header>
+
+  <nav class="coin-detail__sections" aria-label="Разделы карточки">
+    <ul>
+      <li><a href="#overview">О монете</a></li>
+      <li><a href="#issues">Выпуски и тиражи</a></li>
+      {% if other_types %}<li><a href="#other-types">Другие монеты номинала</a></li>{% endif %}
+    </ul>
+  </nav>
+
+  <section id="overview" aria-labelledby="coin-overview-title" class="coin-detail__panel">
+    <h2 id="coin-overview-title">О монете</h2>
+    <div class="coin-detail__overview">
+      {% if coin_type.obverse_image or coin_type.reverse_image %}
+        <div class="coin-detail__images">
+          {% if coin_type.obverse_image %}
+            <figure>
+              <a href="{{ coin_type.obverse_image.url }}"><img src="{{ coin_type.obverse_image.url }}" alt="Аверс монеты {{ coin_type.title }}"></a>
+              <figcaption>Аверс</figcaption>
+            </figure>
+          {% endif %}
+          {% if coin_type.reverse_image %}
+            <figure>
+              <a href="{{ coin_type.reverse_image.url }}"><img src="{{ coin_type.reverse_image.url }}" alt="Реверс монеты {{ coin_type.title }}"></a>
+              <figcaption>Реверс</figcaption>
+            </figure>
+          {% endif %}
+        </div>
+      {% endif %}
+      <div>
+        {% if coin_type.description %}{{ coin_type.description|linebreaks }}{% endif %}
+        <h3>Характеристики</h3>
+        <dl class="coin-detail__facts">
+          <dt>Номинал</dt><dd>{{ coin_type.denomination }}</dd>
+          <dt>Денежная система</dt><dd>{{ coin_type.denomination.currency_system }}</dd>
+          {% if coin_type.metal %}<dt>Металл</dt><dd>{{ coin_type.metal }}</dd>{% endif %}
+          {% if coin_type.composition %}<dt>Состав сплава</dt><dd>{{ coin_type.composition }}</dd>{% endif %}
+          {% if coin_type.weight_g %}<dt>Масса</dt><dd>{{ coin_type.weight_g|floatformat:"-4" }} г</dd>{% endif %}
+          {% if coin_type.diameter_mm %}<dt>Диаметр</dt><dd>{{ coin_type.diameter_mm|floatformat:"-3" }} мм</dd>{% endif %}
+          {% if coin_type.thickness_mm %}<dt>Толщина</dt><dd>{{ coin_type.thickness_mm|floatformat:"-3" }} мм</dd>{% endif %}
+          {% if coin_type.shape %}<dt>Форма</dt><dd>{{ coin_type.shape }}</dd>{% endif %}
+          {% if coin_type.edge %}<dt>Гурт</dt><dd>{{ coin_type.edge }}</dd>{% endif %}
+        </dl>
+        {% if coin_type.source_url %}<a href="{{ coin_type.source_url }}">Источник сведений о монете</a>{% endif %}
+      </div>
+    </div>
+  </section>
+
+  <section id="issues" aria-labelledby="coin-issues-title" class="coin-detail__panel">
+    <h2 id="coin-issues-title">Выпуски и тиражи</h2>
+    {% if issues %}
+      <div class="coin-detail__table" role="region" aria-labelledby="coin-issues-title" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Год</th><th scope="col">Монетный двор</th><th scope="col">Разновидность</th><th scope="col">Тираж</th></tr></thead>
+          <tbody>
+            {% for issue in issues %}
+              <tr><th scope="row">{{ issue.year|default_if_none:"—" }}</th><td>{{ issue.mint|default:"—" }}</td><td>{{ issue.variety|default:"—" }}</td><td>{{ issue.mintage|default_if_none:"—" }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% else %}
+      <p>Выпуски ещё не добавлены.</p>
+    {% endif %}
+  </section>
+
+  {% if other_types %}
+    <section id="other-types" aria-labelledby="coin-other-types-title" class="coin-detail__panel">
+      <h2 id="coin-other-types-title">Другие монеты этого номинала</h2>
+      <ul class="coin-detail__related">
+        {% for other in other_types %}
+          <li>
+            <a href="{% url 'coin_type' other.pk %}">{{ other.title }}</a>
+            {% if other.category %}<span>{{ other.get_category_display }}</span>{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+</div>
 {% endblock %}

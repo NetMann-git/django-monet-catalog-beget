@@ -18,6 +18,8 @@ class CoinType(models.Model):
         verbose_name="Номинал",
     )
     source_url = models.URLField("Источник", blank=True)
+    obverse_image = models.ImageField("Аверс", upload_to="coins/obverse/", blank=True)
+    reverse_image = models.ImageField("Реверс", upload_to="coins/reverse/", blank=True)
     title = models.CharField("Название типа", max_length=255)
     description = models.TextField("Описание дизайна", blank=True)
     metal = models.CharField("Металл", max_length=100, blank=True)
