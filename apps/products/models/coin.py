@@ -17,6 +17,7 @@ class CoinType(models.Model):
         "Denomination", on_delete=models.PROTECT, related_name="coin_types",
         verbose_name="Номинал",
     )
+    source_url = models.URLField("Источник", blank=True)
     title = models.CharField("Название типа", max_length=255)
     description = models.TextField("Описание дизайна", blank=True)
     metal = models.CharField("Металл", max_length=100, blank=True)

@@ -15,6 +15,7 @@
   {% if coin_type.shape %}<dt>Форма</dt><dd>{{ coin_type.shape }}</dd>{% endif %}
   {% if coin_type.edge %}<dt>Гурт</dt><dd>{{ coin_type.edge }}</dd>{% endif %}
 </dl>
+{% if coin_type.source_url %}<p><a href="{{ coin_type.source_url }}">Источник сведений о монете</a></p>{% endif %}
 <h2>Выпуски</h2>
 {% if issues %}
   <table>
