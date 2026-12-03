@@ -48,7 +48,7 @@ class Command(BaseCommand):
                     obverse_description=description,
                     obverse_legend="2007\n50 JAHRE\nEUROPA\nREPUBLIK ÖSTERREICH\nVERTRAG VON ROM",
                     obverse_designer="Хельмут Андекслингер",
-                    reverse_description="Карта стран Евросоюза на общей стороне.",
+                    reverse_description="Карта Европы без государственных границ на общей стороне.",
                 )
             else:
                 details.update(

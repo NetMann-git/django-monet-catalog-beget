@@ -1,0 +1,50 @@
+from django.templatetags.static import static
+
+
+ECB_TERMS = "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html"
+SUTTNER = (
+    "suttner.jpg", "Европейский центральный банк",
+    "https://www.ecb.europa.eu/euro/coins/html/at.en.html", "Условия ЕЦБ", ECB_TERMS,
+)
+ROME = (
+    "rome.jpg", "Европейский центральный банк",
+    "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html", "Условия ЕЦБ", ECB_TERMS,
+)
+FIRST_MAP = (
+    "first-map.jpg", "Mark Morgan",
+    "https://commons.wikimedia.org/wiki/File:2_Euro_common_face_(Old_Design)_(5133941308).jpg",
+    "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/",
+)
+SECOND_MAP = (
+    "second-map.jpg", "Colitem", "https://commons.wikimedia.org/wiki/File:2_euro_stempelglans_1.jpg",
+    "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/",
+)
+AUSTRIA_EURO_PHOTOS = {
+    "KM# 3089": {"obverse": (SUTTNER, "Экземпляр 2003 года"), "reverse": (FIRST_MAP, "Первая карта")},
+    "KM# 3143": {
+        "obverse": (SUTTNER, "Дизайн аверса на примере монеты 2003 года"),
+        "reverse": (SECOND_MAP, "Вторая карта"),
+    },
+    "KM# 3150": {"obverse": (ROME, ""), "reverse": (SECOND_MAP, "Вторая карта")},
+}
+
+
+def coin_photos(coin_type, period):
+    denomination = coin_type.denomination
+    stock = {}
+    if (period.country.slug, period.slug, denomination.currency_system.slug, denomination.slug) == (
+        "austria", "ucoin-311", "euro", "2-euro",
+    ):
+        stock = AUSTRIA_EURO_PHOTOS.get(coin_type.catalog_number, {})
+
+    for side, label in (("obverse", "Аверс"), ("reverse", "Реверс"), ("edge", "Гурт")):
+        uploaded = getattr(coin_type, f"{side}_image")
+        if uploaded:
+            yield {"side": side, "label": label, "url": uploaded.url}
+        elif side in stock:
+            asset, note = stock[side]
+            filename, credit, source, terms, terms_url = asset
+            yield {
+                "side": side, "label": label, "url": static(f"products/coins/austria/{filename}"),
+                "note": note, "credit": credit, "source": source, "terms": terms, "terms_url": terms_url,
+            }

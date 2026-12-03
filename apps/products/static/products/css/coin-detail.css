@@ -20,9 +20,12 @@
 .coin-detail__overview p:first-child { margin-top: 0; }
 .coin-detail__images { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: .75rem; align-items: start; }
 .coin-detail__images figure { margin: 0; text-align: center; }
-.coin-detail__images a { display: block; background: #f7f6f1; border-radius: .5rem; }
+.coin-detail__photo > a { display: block; background: #f7f6f1; border-radius: .5rem; }
 .coin-detail__images img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; }
 .coin-detail__images figcaption { margin-top: .35rem; }
+.coin-detail__images figcaption :is(span, small) { display: block; }
+.coin-detail__photo--edge { grid-column: 1 / -1; }
+.coin-detail__photo--edge img { aspect-ratio: auto; max-height: 12rem; }
 .coin-detail__facts { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: .5rem 1rem; }
 .coin-detail__facts dt { color: #475b52; }
 .coin-detail__facts dd { margin: 0; overflow-wrap: anywhere; }

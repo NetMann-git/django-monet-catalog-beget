@@ -29,6 +29,7 @@ class CoinType(models.Model):
     reverse_designer = models.CharField("Автор реверса", max_length=150, blank=True)
     obverse_image = models.ImageField("Аверс", upload_to="coins/obverse/", blank=True)
     reverse_image = models.ImageField("Реверс", upload_to="coins/reverse/", blank=True)
+    edge_image = models.ImageField("Гурт", upload_to="coins/edge/", blank=True)
     title = models.CharField("Название типа", max_length=255)
     description = models.TextField("Описание дизайна", blank=True)
     metal = models.CharField("Металл", max_length=100, blank=True)
