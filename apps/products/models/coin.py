@@ -27,6 +27,7 @@ class CoinType(models.Model):
     reverse_description = models.TextField("Описание реверса", blank=True)
     reverse_legend = models.TextField("Надписи реверса", blank=True)
     reverse_designer = models.CharField("Автор реверса", max_length=150, blank=True)
+    catalog_photos = models.JSONField("Фотографии из пакета", default=dict, blank=True, editable=False)
     obverse_image = models.ImageField("Аверс", upload_to="coins/obverse/", blank=True)
     reverse_image = models.ImageField("Реверс", upload_to="coins/reverse/", blank=True)
     edge_image = models.ImageField("Гурт", upload_to="coins/edge/", blank=True)

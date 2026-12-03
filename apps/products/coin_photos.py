@@ -41,6 +41,9 @@ def coin_photos(coin_type, period):
         uploaded = getattr(coin_type, f"{side}_image")
         if uploaded:
             yield {"side": side, "label": label, "url": uploaded.url}
+        elif side in coin_type.catalog_photos:
+            photo = coin_type.catalog_photos[side]
+            yield {**photo, "side": side, "label": label, "url": static(photo["path"])}
         elif side in stock:
             asset, note = stock[side]
             filename, credit, source, terms, terms_url = asset
