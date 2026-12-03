@@ -1,18 +1,27 @@
-<div class="countries">
+{% load static %}
+<ul class="coin-country-list">
   {% for country in countries %}
-    <article>
-      <h3>{{ country.name }}</h3>
-      {% with periods=country.periods.all %}
-        {% if periods %}
-          <ul>
-            {% for period in periods %}
-              <li><a href="{% url 'coin_period' country.slug period.slug %}">{{ period.name }}</a>{% if period.catalog_years %} <span>({{ period.catalog_years }})</span>{% endif %}</li>
-            {% endfor %}
-          </ul>
-        {% endif %}
-      {% endwith %}
-    </article>
-  {% empty %}
-    <p>Страны и территории ещё не добавлены.</p>
+    <li class="coin-country-list__item" id="country-{{ country.slug }}">
+      <details>
+        <summary class="coin-country-list__row">
+          {% if country.flag_code %}
+            {% with asset="products/flags/"|add:country.flag_code|add:".png" %}
+              <img class="coin-country-list__flag" src="{% static asset %}" alt="" loading="lazy" decoding="async">
+            {% endwith %}
+          {% else %}
+            <span class="coin-country-list__flag coin-country-list__flag--unknown" title="Флаг не добавлен" aria-hidden="true">⚑</span>
+          {% endif %}
+          <span>{{ country.name }}</span>
+          <span class="coin-country-list__count" aria-label="Типов монет: {{ country.coin_count }}">{{ country.coin_count }}</span>
+        </summary>
+        <ul class="coin-country-list__periods">
+          {% for period in country.periods.all %}
+            <li><a href="{% url 'coin_period' country.slug period.slug %}">{{ period.name }}</a>{% if period.catalog_years %} <span>({{ period.catalog_years }})</span>{% endif %}</li>
+          {% empty %}
+            <li>Периоды ещё не добавлены.</li>
+          {% endfor %}
+        </ul>
+      </details>
+    </li>
   {% endfor %}
-</div>
+</ul>

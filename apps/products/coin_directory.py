@@ -2,20 +2,34 @@ import re
 from fractions import Fraction
 
 from django.core.paginator import Paginator
-from django.db.models import Case, Count, F, IntegerField, Prefetch, When
+from django.db.models import Case, Count, F, IntegerField, When
 from django.shortcuts import get_object_or_404, render
 from django.utils.cache import patch_vary_headers
 
+from .coin_flags import COUNTRY_FLAGS
 from .coin_photos import coin_photos
 from .models import CoinType, Continent, Country, Period
 
 
 def index(request):
-    countries = Country.objects.prefetch_related("periods")
-    continents = Continent.objects.prefetch_related(Prefetch("countries", queryset=countries))
+    continents = list(Continent.objects.all())
+    countries = Country.objects.annotate(
+        coin_count=Count("periods__currency_systems__denominations__coin_types")
+    ).prefetch_related("periods")
+    grouped = {continent.pk: [] for continent in continents}
+    unassigned = []
+    for country in sorted(countries, key=lambda item: (
+        item.name.casefold().replace("ё", "е"), item.name.casefold(), item.pk,
+    )):
+        country.flag_code = COUNTRY_FLAGS.get(country.slug)
+        grouped.get(country.continent_id, unassigned).append(country)
+
     return render(request, "coins/index.html", {
-        "continents": continents,
-        "unassigned": countries.filter(continent__isnull=True),
+        "groups": [
+            {"continent": continent, "countries": grouped[continent.pk]}
+            for continent in continents if grouped[continent.pk]
+        ],
+        "unassigned": unassigned,
     })
 
 

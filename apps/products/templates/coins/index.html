@@ -1,16 +1,18 @@
 {% extends "coins/base.html" %}
+{% load static %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}">{% endblock %}
 {% block content %}
 <h1>Справочник монет</h1>
-<nav aria-label="Континенты">
+<nav aria-label="Континенты" class="coin-continent-nav">
   <ul>
-    {% for continent in continents %}<li><a href="#continent-{{ continent.slug }}">{{ continent.name }}</a></li>{% endfor %}
+    {% for group in groups %}<li><a href="#continent-{{ group.continent.slug }}">{{ group.continent.name }}</a></li>{% endfor %}
     {% if unassigned %}<li><a href="#unassigned">Без континента</a></li>{% endif %}
   </ul>
 </nav>
-{% for continent in continents %}
-  <section id="continent-{{ continent.slug }}">
-    <h2>{{ continent.name }}</h2>
-    {% include "coins/countries.html" with countries=continent.countries.all only %}
+{% for group in groups %}
+  <section id="continent-{{ group.continent.slug }}">
+    <h2>{{ group.continent.name }}</h2>
+    {% include "coins/countries.html" with countries=group.countries only %}
   </section>
 {% endfor %}
 {% if unassigned %}
@@ -19,4 +21,8 @@
     {% include "coins/countries.html" with countries=unassigned only %}
   </section>
 {% endif %}
+{% if not groups and not unassigned %}
+  <p>Страны и территории ещё не добавлены.</p>
+{% endif %}
+<p class="coin-flag-source">Флаги стран — <a href="https://flagpedia.net/">Flagpedia</a></p>
 {% endblock %}
