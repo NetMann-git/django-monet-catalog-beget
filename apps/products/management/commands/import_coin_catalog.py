@@ -2,12 +2,13 @@ import json
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
-from django.contrib.staticfiles import finders
+from django.core.files.storage import default_storage
 from django.core.exceptions import ValidationError
 from django.core.management.base import BaseCommand, CommandError
 from django.core.validators import URLValidator
 from django.db import models, transaction
 
+from apps.products.coin_photos import media_photo_path
 from apps.products.models import CoinIssue, CoinType, Denomination
 
 
@@ -56,13 +57,13 @@ def photos_data(data):
         record(item, ("path", "credit", "source", "terms", "terms_url"), ("note",))
         if any(not isinstance(value, str) for value in item.values()):
             raise ValueError("Поля фотографии должны быть строками.")
-        path = PurePosixPath(item["path"])
+        path = PurePosixPath(media_photo_path(item["path"]))
         if (
-            path.parts[:2] != ("products", "coins") or ".." in path.parts
+            path.parts[:1] != ("coins",) or ".." in path.parts
             or "\\" in item["path"] or path.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp"}
-            or not finders.find(path.as_posix())
+            or not default_storage.exists(path.as_posix())
         ):
-            raise ValueError(f"Файл фотографии не найден в products/coins: {path}.")
+            raise ValueError(f"Файл фотографии не найден в media/coins: {path}.")
         if not item["credit"].strip() or not item["terms"].strip():
             raise ValueError("Укажите источник подписи и условия использования фотографии.")
         for field in ("source", "terms_url"):

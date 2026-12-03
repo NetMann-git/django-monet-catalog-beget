@@ -1,4 +1,9 @@
-from django.templatetags.static import static
+from django.core.files.storage import default_storage
+
+
+def media_photo_path(path):
+    # Older import manifests include the former static namespace.
+    return path.removeprefix("products/")
 
 
 ECB_TERMS = "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html"
@@ -43,11 +48,11 @@ def coin_photos(coin_type, period):
             yield {"side": side, "label": label, "url": uploaded.url}
         elif side in coin_type.catalog_photos:
             photo = coin_type.catalog_photos[side]
-            yield {**photo, "side": side, "label": label, "url": static(photo["path"])}
+            yield {**photo, "side": side, "label": label, "url": default_storage.url(media_photo_path(photo["path"]))}
         elif side in stock:
             asset, note = stock[side]
             filename, credit, source, terms, terms_url = asset
             yield {
-                "side": side, "label": label, "url": static(f"products/coins/austria/{filename}"),
+                "side": side, "label": label, "url": default_storage.url(f"coins/austria/{filename}"),
                 "note": note, "credit": credit, "source": source, "terms": terms, "terms_url": terms_url,
             }
