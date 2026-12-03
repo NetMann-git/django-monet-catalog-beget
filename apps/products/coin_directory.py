@@ -55,7 +55,7 @@ def denomination_value(name):
             "⅓": Fraction(1, 3), "⅔": Fraction(2, 3), "⅛": Fraction(1, 8),
             "⅜": Fraction(3, 8), "⅝": Fraction(5, 8), "⅞": Fraction(7, 8),
         }[fraction]
-    if unit.startswith(("евроцент", "цент", "сантим", "раппен", "геллер", "грош", "сен")):
+    if unit.startswith(("евроцент", "цент", "сантим", "раппен", "геллер", "грош", "сен", "гяпик")):
         return value / 100
     if unit == "рин":
         return value / 1000
@@ -127,6 +127,7 @@ def period_detail(request, country_slug, period_slug):
         "currencies": currencies,
         "euro_conversion": any(currency.slug == "euro" for currency in currencies)
         or (country_slug, period_slug) == ("austria", "ucoin-311"),
+        "manat_conversion": (country_slug, period_slug) == ("azerbaijan", "ucoin-210"),
         "tabs": [
             {
                 "code": code,

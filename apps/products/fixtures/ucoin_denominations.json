@@ -638,5 +638,130 @@
         "source": "https://ru.ucoin.net/coin/austria-4-ducat-1872-1915/?tid=71858"
       }
     ]
+  },
+  {
+    "country_slug": "azerbaijan",
+    "period_slug": "ucoin-210",
+    "currency": {
+      "slug": "azerbaijani-manat-azm",
+      "name": "Азербайджанский манат (AZM)"
+    },
+    "denominations": [
+      {
+        "name": "5 гяпиков",
+        "slug": "5-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-5-qapik-1992/?tid=29047"
+      },
+      {
+        "name": "10 гяпиков",
+        "slug": "10-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-10-qapik-1992/?tid=29049"
+      },
+      {
+        "name": "20 гяпиков",
+        "slug": "20-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-20-qapik-1992/?tid=29050"
+      },
+      {
+        "name": "50 гяпиков",
+        "slug": "50-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-50-qapik-1992/?tid=29054"
+      },
+      {
+        "name": "50 манатов",
+        "slug": "50-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-50-manat-1996/?tid=100716"
+      },
+      {
+        "name": "100 манатов",
+        "slug": "100-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-100-manat-1996/?tid=100714"
+      },
+      {
+        "name": "500 манатов",
+        "slug": "500-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-500-manat-2004/?tid=132460"
+      }
+    ]
+  },
+  {
+    "country_slug": "azerbaijan",
+    "period_slug": "ucoin-210",
+    "currency": {
+      "slug": "azerbaijani-manat",
+      "name": "Азербайджанский манат (AZN)"
+    },
+    "denominations": [
+      {
+        "name": "1 гяпик",
+        "slug": "1-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-1-qapik-2006/?tid=29059"
+      },
+      {
+        "name": "3 гяпика",
+        "slug": "3-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-3-qapik-2006/?tid=29061"
+      },
+      {
+        "name": "5 гяпиков",
+        "slug": "5-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-5-qapik-2006/?tid=29062"
+      },
+      {
+        "name": "10 гяпиков",
+        "slug": "10-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-10-qapik-2006/?tid=29064"
+      },
+      {
+        "name": "20 гяпиков",
+        "slug": "20-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-20-qapik-2006/?tid=29067"
+      },
+      {
+        "name": "50 гяпиков",
+        "slug": "50-qapik",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-50-qapik-2006/?tid=29069"
+      },
+      {
+        "name": "1 манат",
+        "slug": "1-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-1-manat-2015/?tid=65920"
+      },
+      {
+        "name": "5 манатов",
+        "slug": "5-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-5-manat-2009/?tid=132453"
+      },
+      {
+        "name": "10 манатов",
+        "slug": "10-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-10-manat-2022/?tid=165472"
+      },
+      {
+        "name": "20 манатов",
+        "slug": "20-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-20-manat-2018/?tid=117302"
+      },
+      {
+        "name": "50 манатов",
+        "slug": "50-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-50-manat-2018/?tid=117303"
+      },
+      {
+        "name": "100 манатов",
+        "slug": "100-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-100-manat-2008/?tid=132341"
+      },
+      {
+        "name": "500 манатов",
+        "slug": "500-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-500-manat-2013/?tid=132335"
+      },
+      {
+        "name": "1000 манатов",
+        "slug": "1000-manat",
+        "source": "https://ru.ucoin.net/coin/azerbaijan-1000-manat-2013/?tid=132336"
+      }
+    ]
   }
 ]

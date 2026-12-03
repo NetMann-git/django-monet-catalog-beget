@@ -6,6 +6,7 @@
 <a href="{% url 'coin_directory' %}{% if period.country.continent %}#continent-{{ period.country.continent.slug }}{% else %}#unassigned{% endif %}">Справочник монет</a>
 <h1>{{ period.country.name }} › {{ period.name }}{% if period.catalog_years %} › {{ period.catalog_years }}{% endif %}</h1>
 {% if euro_conversion %}<p>1 евро = 100 центов</p>{% endif %}
+{% if manat_conversion %}<p>1 манат = 100 гяпиков. С 1 января 2006 года 5 000 старых манатов (AZM) = 1 новый манат (AZN).</p>{% endif %}
 
 <p id="catalog-request-status" role="status" aria-live="polite"></p>
 <div id="catalog-request-error" role="alert" hidden>Не удалось обновить список монет. <button id="catalog-retry" type="button">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
