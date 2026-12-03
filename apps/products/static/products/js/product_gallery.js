@@ -15,6 +15,8 @@ document.addEventListener("DOMContentLoaded", function () {
     const totalPhotos = document.getElementById("total-photos");
 
     const lightbox = document.getElementById("lightbox");
+    const photoLinks = Array.from(document.querySelectorAll("[data-gallery-photo]"));
+    const isDialog = lightbox?.tagName === "DIALOG";
     const lightboxImage = document.getElementById("lightbox-image");
     const lightboxCurrent = document.getElementById("lightbox-current");
     const lightboxTotal = document.getElementById("lightbox-total");
@@ -29,14 +31,19 @@ document.addEventListener("DOMContentLoaded", function () {
     // =========================
     // Проверка наличия главного изображения
     // =========================
-    if (!mainImage) {
+    if (!lightbox || (!mainImage && (!photoLinks.length || !lightbox.showModal))) {
         return;
     }
 
     // =========================
     // Формируем список изображений
     // =========================
-    if (thumbs.length > 0) {
+    if (photoLinks.length) {
+        imageList = photoLinks.map(link => ({
+            src: link.href,
+            alt: link.querySelector("img").alt
+        }));
+    } else if (thumbs.length > 0) {
         // Если есть миниатюры — используем их
         thumbs.forEach(function(thumb) {
             imageList.push({
@@ -130,16 +137,24 @@ document.addEventListener("DOMContentLoaded", function () {
         }
         updateCounter();
         renderLightboxThumbs();
-        lightbox.classList.add("show");
-        document.body.style.overflow = "hidden";
+        if (isDialog) {
+            if (!lightbox.open) lightbox.showModal();
+        } else {
+            lightbox.classList.add("show");
+            document.body.style.overflow = "hidden";
+        }
     }
 
     // =========================
     // Закрытие лайтбокса
     // =========================
     function closeLightbox() {
-        lightbox.classList.remove("show");
-        document.body.style.overflow = "";
+        if (isDialog) {
+            lightbox.close();
+        } else {
+            lightbox.classList.remove("show");
+            document.body.style.overflow = "";
+        }
     }
 
 
@@ -147,6 +162,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // Рендер миниатюр внутри лайтбокса
     // =========================
     function renderLightboxThumbs() {
+        const restoreThumbnailFocus = isDialog && lightboxThumbs.contains(document.activeElement);
         lightboxThumbs.innerHTML = "";
 
         // Если всего одно фото — не показываем миниатюры в лайтбоксе
@@ -166,6 +182,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
             img.addEventListener("click", function (e) {
+                if (isDialog) return;
                 e.stopPropagation();
                 currentIndex = index;
                 lightboxImage.src = imageList[index].src;
@@ -174,8 +191,21 @@ document.addEventListener("DOMContentLoaded", function () {
                 renderLightboxThumbs();
             });
 
-            lightboxThumbs.appendChild(img);
+            if (isDialog) {
+                const button = document.createElement("button");
+                button.type = "button";
+                button.setAttribute("aria-label", imgData.alt);
+                button.setAttribute("aria-current", index === currentIndex ? "true" : "false");
+                button.appendChild(img);
+                button.addEventListener("click", function () {
+                    openLightbox(index);
+                });
+                lightboxThumbs.appendChild(button);
+            } else {
+                lightboxThumbs.appendChild(img);
+            }
         });
+        if (restoreThumbnailFocus) lightboxThumbs.children[currentIndex].focus();
     }
 
     // =========================
@@ -212,8 +242,15 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // Клик по главному изображению – открытие лайтбокса
-    mainImage.addEventListener("click", function () {
+    mainImage?.addEventListener("click", function () {
         openLightbox(currentIndex);
+    });
+    photoLinks.forEach(function (link, index) {
+        link.addEventListener("click", function (event) {
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            openLightbox(index);
+        });
     });
 
     // Крестик закрытия
@@ -246,16 +283,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Клавиши
     document.addEventListener("keydown", function (e) {
-        if (lightbox.classList.contains("show")) {
+        if (isDialog ? lightbox.open : lightbox.classList.contains("show")) {
             if (e.key === "Escape") {
-                closeLightbox();
+                if (!isDialog) closeLightbox();
             } else if (e.key === "ArrowLeft") {
                 openLightbox(currentIndex - 1);
             } else if (e.key === "ArrowRight") {
                 openLightbox(currentIndex + 1);
             }
         } else {
-            if (imageList.length > 1) {
+            if (mainImage && imageList.length > 1) {
                 if (e.key === "ArrowLeft") {
                     showImage(currentIndex - 1);
                 } else if (e.key === "ArrowRight") {
@@ -269,6 +306,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // Инициализация
     // =========================
     // Определяем активную миниатюру
+    if (!mainImage) return;
     const activeThumb = document.querySelector(".gallery-thumb-vertical.active");
     if (activeThumb) {
         const allThumbsArray = Array.from(document.querySelectorAll(".gallery-thumb-vertical"));

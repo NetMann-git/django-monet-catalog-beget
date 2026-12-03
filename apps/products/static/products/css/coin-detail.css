@@ -26,9 +26,20 @@
 .coin-detail__images figcaption :is(span, small) { display: block; }
 .coin-detail__photo--edge { grid-column: 1 / -1; }
 .coin-detail__photo--edge img { aspect-ratio: auto; max-height: 12rem; }
-.coin-detail__facts { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: .5rem 1rem; }
+.coin-detail__facts {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  margin: .75rem 0 1rem;
+  border: 1px solid #dfe5df;
+  border-radius: .6rem;
+  overflow: hidden;
+  line-height: 1.4;
+}
+.coin-detail__facts :is(dt, dd) { padding: .6rem .75rem; border-bottom: 1px solid #e4ebe4; overflow-wrap: anywhere; }
 .coin-detail__facts dt { color: #475b52; }
-.coin-detail__facts dd { margin: 0; overflow-wrap: anywhere; }
+.coin-detail__facts dd { margin: 0; font-weight: 600; }
+.coin-detail__facts :is(dt, dd):nth-of-type(odd) { background: #f1f5f0; }
+.coin-detail__facts :is(dt, dd):last-of-type { border-bottom: 0; }
 .coin-detail__table { overflow-x: auto; }
 .coin-detail__table table { border-collapse: collapse; width: 100%; text-align: left; }
 .coin-detail__table :is(th, td) { padding: .5rem .75rem; border-bottom: 1px solid #dfe5df; }
@@ -42,3 +53,33 @@
 }
 
 .coin-detail__side { border-top: 1px solid #dfe5df; margin-top: 1.25rem; padding-top: 1rem; }
+
+.coin-detail__photo > a { cursor: zoom-in; }
+.coin-lightbox[open] {
+  display: flex;
+  box-sizing: border-box;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 4.5rem .75rem 6rem;
+  border: 0;
+  background: #101914;
+}
+.coin-lightbox[open] .lightbox-image { max-width: 100%; max-height: 100%; }
+.coin-lightbox .lightbox-top { top: .75rem; gap: .35rem; }
+.coin-lightbox .lightbox-close { top: .75rem; right: .75rem; }
+.coin-lightbox .lightbox-thumbs { bottom: .5rem; }
+.coin-lightbox button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+.coin-lightbox button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.coin-lightbox .lightbox-thumb { width: 64px; height: 52px; object-fit: contain; }
+.coin-lightbox .lightbox-counter { white-space: nowrap; font-size: .95rem; }

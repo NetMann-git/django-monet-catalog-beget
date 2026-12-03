@@ -2,6 +2,10 @@
 {% load static l10n %}
 {% block title %}{{ coin_type.title }} · {{ period.country.name }}{% endblock %}
 {% block extra_head %}
+{% if photos %}
+<link rel="stylesheet" href="{% static 'products/css/product/_gallery.css' %}">
+<script src="{% static 'products/js/product_gallery.js' %}" defer></script>
+{% endif %}
 <link rel="stylesheet" href="{% static 'products/css/coin-detail.css' %}">
 {% endblock %}
 {% block content %}
@@ -35,7 +39,7 @@
         <div class="coin-detail__images">
           {% for photo in photos %}
             <figure class="coin-detail__photo coin-detail__photo--{{ photo.side }}">
-              <a href="{{ photo.url }}"><img src="{{ photo.url }}" alt="{{ photo.label }} монеты {{ coin_type.title }}{% if photo.note %} · {{ photo.note }}{% endif %}"></a>
+              <a href="{{ photo.url }}" data-gallery-photo><img src="{{ photo.url }}" alt="{{ photo.label }} монеты {{ coin_type.title }}{% if photo.note %} · {{ photo.note }}{% endif %}"></a>
               <figcaption>
                 <strong>{{ photo.label }}</strong>
                 {% if photo.note %}<span>{{ photo.note }}</span>{% endif %}
@@ -51,6 +55,7 @@
         <dl class="coin-detail__facts">
           <dt>Страна</dt><dd>{{ period.country.name }}</dd>
           <dt>Период</dt><dd>{{ period.name }}</dd>
+          {% if coin_type.category %}<dt>Вид чекана</dt><dd>{{ coin_type.get_category_display }}</dd>{% endif %}
           {% if coin_type.issue_range %}<dt>Годы типа</dt><dd>{{ coin_type.issue_range }}</dd>{% endif %}
           <dt>Номинал</dt><dd>{{ coin_type.denomination }}</dd>
           <dt>Денежная система</dt><dd>{{ coin_type.denomination.currency_system }}</dd>
@@ -135,4 +140,18 @@
     </section>
   {% endif %}
 </div>
+{% if photos %}
+  <dialog id="lightbox" class="lightbox coin-lightbox" aria-label="Фотографии монеты">
+    <button class="lightbox-close" type="button" aria-label="Закрыть" autofocus>×</button>
+    <div class="lightbox-top">
+      {% if photos|length > 1 %}<button class="lightbox-prev" type="button" aria-label="Предыдущее фото">‹</button>{% endif %}
+      <div class="lightbox-counter" aria-live="polite">
+        Фото <span id="lightbox-current">1</span> из <span id="lightbox-total">{{ photos|length }}</span>
+      </div>
+      {% if photos|length > 1 %}<button class="lightbox-next" type="button" aria-label="Следующее фото">›</button>{% endif %}
+    </div>
+    <img id="lightbox-image" class="lightbox-image" alt="">
+    <div id="lightbox-thumbs" class="lightbox-thumbs"></div>
+  </dialog>
+{% endif %}
 {% endblock %}
