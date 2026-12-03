@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "austria",
+      "period": "ucoin-311",
+      "currency": "euro",
+      "denomination": "3-euro",
+      "catalog_number": "UC# 418",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse": {
+          "path": "coins/austria/mint-luminescence/uc-418-obverse.webp",
+          "credit": "Münze Österreich",
+          "source": "https://www.muenzeoesterreich.at/sammeln/fuer-sammler/muenzkatalog/3-euro-muenzen",
+          "terms": "Оригинал в каталоге монетного двора",
+          "terms_url": "https://www.muenzeoesterreich.at/var/storage/images/_aliases/medium/4/3/1/5/9635134-1-ger-DE/f435f0b922de-2025_3E_Leuchtkalmar_Bu_NP_VS_RS_2D.png.webp",
+          "note": "Изображение монетного двора."
+        },
+        "reverse": {
+          "path": "coins/austria/mint-luminescence/uc-418-reverse.webp",
+          "credit": "Münze Österreich",
+          "source": "https://www.muenzeoesterreich.at/sammeln/fuer-sammler/muenzkatalog/3-euro-muenzen",
+          "terms": "Оригинал в каталоге монетного двора",
+          "terms_url": "https://www.muenzeoesterreich.at/var/storage/images/_aliases/medium/4/3/1/5/9635134-1-ger-DE/f435f0b922de-2025_3E_Leuchtkalmar_Bu_NP_VS_RS_2D.png.webp",
+          "note": "Реверс снят при свечении люминесцентного покрытия."
+        }
+      }
+    },
+    {
+      "country": "austria",
+      "period": "ucoin-311",
+      "currency": "euro",
+      "denomination": "3-euro",
+      "catalog_number": "UC# 360",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse": {
+          "path": "coins/austria/mint-luminescence/uc-360-obverse.webp",
+          "credit": "Münze Österreich",
+          "source": "https://www.muenzeoesterreich.at/sammeln/fuer-sammler/muenzkatalog/3-euro-muenzen",
+          "terms": "Оригинал в каталоге монетного двора",
+          "terms_url": "https://www.muenzeoesterreich.at/var/storage/images/_aliases/medium/0/5/8/9/9449850-1-ger-DE/329506a84b8b-2023_3E_Tiefsee_Anglerfisch_Bu_NP_RS_2D_leuchtend.png.webp",
+          "note": "Изображение монетного двора."
+        },
+        "reverse": {
+          "path": "coins/austria/mint-luminescence/uc-360-reverse.webp",
+          "credit": "Münze Österreich",
+          "source": "https://www.muenzeoesterreich.at/sammeln/fuer-sammler/muenzkatalog/3-euro-muenzen",
+          "terms": "Оригинал в каталоге монетного двора",
+          "terms_url": "https://www.muenzeoesterreich.at/var/storage/images/_aliases/medium/0/5/8/9/9449850-1-ger-DE/329506a84b8b-2023_3E_Tiefsee_Anglerfisch_Bu_NP_RS_2D_leuchtend.png.webp",
+          "note": "Реверс снят при свечении люминесцентного покрытия."
+        }
+      }
+    }
+  ]
+}

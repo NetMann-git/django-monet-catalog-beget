@@ -368,6 +368,16 @@
     },
     "denominations": [
       {
+        "name": "2000 евро",
+        "slug": "2000-euro",
+        "source": "https://en.numista.com/92480"
+      },
+      {
+        "name": "100000 евро",
+        "slug": "100000-euro",
+        "source": "https://en.numista.com/23518"
+      },
+      {
         "name": "1 евроцент",
         "slug": "1-eurocent",
         "source": "https://ru.ucoin.net/catalog/?country=austria&period=311&type=1"
