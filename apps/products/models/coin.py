@@ -77,6 +77,9 @@ class CoinIssue(models.Model):
     mintage_unc = models.PositiveBigIntegerField("Тираж UNC", null=True, blank=True)
     mintage_bu = models.PositiveBigIntegerField("Тираж BU", null=True, blank=True)
     mintage_proof = models.PositiveBigIntegerField("Тираж Proof", null=True, blank=True)
+    mintage_unc_unknown = models.BooleanField("Количество UNC неизвестно", default=False)
+    mintage_bu_unknown = models.BooleanField("Количество BU неизвестно", default=False)
+    mintage_proof_unknown = models.BooleanField("Количество Proof неизвестно", default=False)
     mintage_note = models.CharField("Примечание к тиражу", max_length=255, blank=True)
     weight_g = models.DecimalField(
         "Масса, г", max_digits=10, decimal_places=4, null=True, blank=True,

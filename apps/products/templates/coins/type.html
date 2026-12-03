@@ -111,16 +111,16 @@
                 <th scope="row">{{ issue.year|default_if_none:"—"|unlocalize }}</th>
                 <td>{{ issue.mint|default:"—" }}</td>
                 <td>{{ issue.variety|default:"—" }}</td>
-                <td>{% if issue.mintage_unc is not None %}{{ issue.mintage_unc|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_note %}{{ issue.mintage_note }}{% else %}—{% endif %}</td>
-                <td>{% if issue.mintage_bu is not None %}{{ issue.mintage_bu|stringformat:"s"|floatformat:"0g" }}{% else %}—{% endif %}</td>
-                <td>{% if issue.mintage_proof is not None %}{{ issue.mintage_proof|stringformat:"s"|floatformat:"0g" }}{% else %}—{% endif %}</td>
+                <td>{% if issue.mintage_unc is not None %}{{ issue.mintage_unc|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_unc_unknown or issue.mintage_note == "Количество неизвестно" %}+{% elif issue.mintage_note %}{{ issue.mintage_note }}{% else %}—{% endif %}</td>
+                <td>{% if issue.mintage_bu is not None %}{{ issue.mintage_bu|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_bu_unknown %}+{% else %}—{% endif %}</td>
+                <td>{% if issue.mintage_proof is not None %}{{ issue.mintage_proof|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_proof_unknown %}+{% else %}—{% endif %}</td>
                 {% if has_legacy_mintage %}<td>{{ issue.mintage|default_if_none:"—" }}</td>{% endif %}
               </tr>
             {% endfor %}
           </tbody>
         </table>
       </div>
-      <p>Прочерк означает, что числовой тираж не указан.</p>
+      <p>«+» означает, что выпуск в этом качестве подтверждён, а количество неизвестно. Прочерк означает, что сведений о тираже в этом качестве нет.</p>
     {% else %}
       <p>Выпуски ещё не добавлены.</p>
     {% endif %}

@@ -12,6 +12,7 @@ from apps.products.coin_photos import media_photo_path
 from apps.products.models import CoinIssue, CoinType, Denomination
 
 
+UNKNOWN_MINTAGE_FIELDS = {"mintage_unc_unknown", "mintage_bu_unknown", "mintage_proof_unknown"}
 TYPE_KEY = ("country", "period", "currency", "denomination", "catalog_number")
 ISSUE_KEY = ("year", "mint", "variety")
 
@@ -41,6 +42,8 @@ def attributes(model, data, excluded):
         field = fields[name]
         if isinstance(field, (models.CharField, models.TextField)) and not isinstance(value, str):
             raise ValueError(f"Поле {name} должно быть строкой.")
+        if isinstance(field, models.BooleanField) and type(value) is not bool:
+            raise ValueError(f"Поле {name} должно быть логическим значением.")
         if isinstance(field, models.IntegerField) and value is not None and type(value) is not int:
             raise ValueError(f"Поле {name} должно быть целым числом.")
         if isinstance(field, models.DecimalField) and value is not None and not (
@@ -171,8 +174,9 @@ class Command(BaseCommand):
             current = getattr(obj, field)
             if field == "catalog_photos" and not self.overwrite:
                 value = {**value, **current}
+            missing = current in (None, "", {}) or (field in UNKNOWN_MINTAGE_FIELDS and current is False)
             if value not in (None, "", {}) and value != current and (
-                self.overwrite or current in (None, "", {}) or field == "catalog_photos"
+                self.overwrite or missing or field == "catalog_photos"
             ):
                 changes[field] = value
         if changes:
