@@ -12,6 +12,14 @@
     section { margin-block: 2rem; }
     .countries { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
     article { padding: 1rem; background: white; border: 1px solid #dfe5df; border-radius: .5rem; }
+    .coin-tabs ul { gap: .5rem; border-bottom: 1px solid #dfe5df; }
+    .coin-tabs a { display: block; padding: .5rem .75rem; border-bottom: .2rem solid transparent; }
+    .coin-tabs [aria-current="page"] { font-weight: 700; border-color: #245c48; }
+    .coin-tabs span { margin-inline-start: .25rem; }
+    .coin-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block: 1rem; }
+    .coin-filter select, .coin-filter button { font: inherit; }
+    main > details { margin-top: 1rem; }
+    article h2 { margin: 0; font-size: 1.15rem; }
     h3 { margin-top: 0; }
     article ul { padding-inline-start: 1.25rem; }
   </style>

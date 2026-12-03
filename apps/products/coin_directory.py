@@ -1,4 +1,4 @@
-from django.db.models import Prefetch
+from django.db.models import Count, Prefetch
 from django.shortcuts import get_object_or_404, render
 
 from .models import CoinType, Continent, Country, Period
@@ -15,11 +15,52 @@ def index(request):
 
 def period_detail(request, country_slug, period_slug):
     period = get_object_or_404(
-        Period.objects.select_related("country").prefetch_related("currency_systems__denominations__coin_types"),
+        Period.objects.select_related("country__continent").prefetch_related("currency_systems__denominations"),
         country__slug=country_slug,
         slug=period_slug,
     )
-    return render(request, "coins/period.html", {"period": period})
+    coin_types = CoinType.objects.filter(denomination__currency_system__period=period)
+    counts = dict(
+        coin_types.order_by().values_list("category").annotate(total=Count("pk"))
+    )
+    categories = list(CoinType.Category.choices)
+    if counts.get(""):
+        categories.append(("uncategorized", "Без категории"))
+
+    active = request.GET.get("type")
+    if active not in dict(categories):
+        active = CoinType.Category.REGULAR
+    denomination_id = request.GET.get("denomination", "")
+    currencies = period.currency_systems.all()
+    denomination_options = [
+        denomination for currency in currencies for denomination in currency.denominations.all()
+    ]
+    denominations_by_id = {str(item.pk): item for item in denomination_options}
+
+    visible_types = coin_types.filter(category="" if active == "uncategorized" else active)
+    if denomination_id in denominations_by_id:
+        visible_types = visible_types.filter(denomination_id=denomination_id)
+
+    return render(request, "coins/period.html", {
+        "period": period,
+        "currencies": currencies,
+        "euro_conversion": any(currency.slug == "euro" for currency in currencies)
+        or (country_slug, period_slug) == ("austria", "ucoin-311"),
+        "tabs": [
+            {
+                "code": code,
+                "label": label,
+                "count": counts.get("" if code == "uncategorized" else code, 0),
+                "active": code == active,
+            }
+            for code, label in categories
+        ],
+        "active": active,
+        "denomination_options": denomination_options,
+        "selected_denomination": denominations_by_id.get(denomination_id),
+        "coin_types": visible_types.select_related("denomination"),
+    })
+
 
 
 def type_detail(request, pk):

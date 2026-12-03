@@ -96,7 +96,8 @@ class CoinIssueInline(admin.TabularInline):
 
 @admin.register(CoinType)
 class CoinTypeAdmin(admin.ModelAdmin):
-    list_display = ("title", "denomination", "metal", "catalog_number")
+    list_display = ("title", "denomination", "category", "metal", "catalog_number")
+    list_filter = ("category",)
     list_select_related = ("denomination",)
     search_fields = ("title", "catalog_number")
     inlines = (CoinIssueInline,)

@@ -1,7 +1,7 @@
 {% extends "coins/base.html" %}
 {% block title %}{{ coin_type.title }}{% endblock %}
 {% block content %}
-<a href="{% url 'coin_period' period.country.slug period.slug %}">{{ period.country.name }} · {{ period.name }}</a>
+<a href="{% url 'coin_period' period.country.slug period.slug %}?type={{ coin_type.category|default:"uncategorized" }}">{{ period.country.name }} · {{ period.name }}</a>
 <p>{{ coin_type.denomination.currency_system }} · {{ coin_type.denomination }}</p>
 <h1>{{ coin_type.title }}</h1>
 {% if coin_type.description %}{{ coin_type.description|linebreaks }}{% endif %}

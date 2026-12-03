@@ -2,29 +2,64 @@
 {% block title %}{{ period.name }} · {{ period.country.name }}{% endblock %}
 {% block content %}
 <a href="{% url 'coin_directory' %}{% if period.country.continent %}#continent-{{ period.country.continent.slug }}{% else %}#unassigned{% endif %}">Справочник монет</a>
-<p>{{ period.country.name }}</p>
-<h1>{{ period.name }}</h1>
-{% if period.catalog_years %}<p>Годы по данным каталога: {{ period.catalog_years }}</p>{% endif %}
+<h1>{{ period.country.name }} › {{ period.name }}{% if period.catalog_years %} › {{ period.catalog_years }}{% endif %}</h1>
+{% if euro_conversion %}<p>1 евро = 100 центов</p>{% endif %}
+
+<nav class="coin-tabs" aria-label="Категории чекана">
+  <ul>
+    {% for tab in tabs %}
+      <li><a href="?type={{ tab.code }}{% if selected_denomination %}&amp;denomination={{ selected_denomination.pk }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
+    {% endfor %}
+  </ul>
+</nav>
+
+{% if denomination_options %}
+  <form method="get" class="coin-filter">
+    <input type="hidden" name="type" value="{{ active }}">
+    <label for="coin-denomination">Номинал</label>
+    <select name="denomination" id="coin-denomination">
+      <option value="">Все номиналы</option>
+      {% for currency in currencies %}
+        {% if currency.denominations.all %}
+          <optgroup label="{{ currency.name }}">
+            {% for denomination in currency.denominations.all %}
+              <option value="{{ denomination.pk }}"{% if denomination == selected_denomination %} selected{% endif %}>{{ denomination.name }}</option>
+            {% endfor %}
+          </optgroup>
+        {% endif %}
+      {% endfor %}
+    </select>
+    <button type="submit">Показать</button>
+  </form>
+{% endif %}
+
+<div class="countries">
+  {% for coin_type in coin_types %}
+    <article>
+      <h2><a href="{% url 'coin_type' coin_type.pk %}">{{ coin_type.title }}</a></h2>
+      <p>{{ coin_type.denomination.name }}{% if coin_type.metal %} · {{ coin_type.metal }}{% endif %}</p>
+    </article>
+  {% empty %}
+    <p>{% if selected_denomination %}В этой категории пока нет монет выбранного номинала.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
+  {% endfor %}
+</div>
+
+{% if currencies %}
+  <details>
+    <summary>Денежные системы и номиналы периода</summary>
+    {% for currency in currencies %}
+      <section>
+        <h2>{{ currency.name }}</h2>
+        <ul>
+          {% for denomination in currency.denominations.all %}
+            <li>{{ denomination.name }}</li>
+          {% empty %}
+            <li>Номиналы ещё не добавлены.</li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </details>
+{% endif %}
 {% if period.source_url %}<p><a href="{{ period.source_url }}">Источник</a></p>{% endif %}
-{% for currency in period.currency_systems.all %}
-  <section>
-    <h2>{{ currency.name }}</h2>
-    <ul>
-      {% for denomination in currency.denominations.all %}<li>{{ denomination.name }}
-        {% with types=denomination.coin_types.all %}
-          {% if types %}
-            <ul>
-              {% for coin_type in types %}
-                <li><a href="{% url 'coin_type' coin_type.pk %}">{{ coin_type.title }}</a></li>
-              {% endfor %}
-            </ul>
-          {% endif %}
-        {% endwith %}
-      </li>
-      {% empty %}<li>Номиналы ещё не добавлены.</li>{% endfor %}
-    </ul>
-  </section>
-{% empty %}
-  <p>Денежные системы ещё не добавлены.</p>
-{% endfor %}
 {% endblock %}

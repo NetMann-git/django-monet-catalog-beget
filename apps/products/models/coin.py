@@ -5,6 +5,14 @@ from django.db import models
 
 
 class CoinType(models.Model):
+    class Category(models.TextChoices):
+        REGULAR = "1", "Регулярный чекан"
+        COMMEMORATIVE = "2", "Юбилейные монеты"
+        COLLECTOR = "3", "Коллекционные монеты"
+
+    category = models.CharField(
+        "Категория чекана", max_length=1, choices=Category.choices, blank=True,
+    )
     denomination = models.ForeignKey(
         "Denomination", on_delete=models.PROTECT, related_name="coin_types",
         verbose_name="Номинал",
