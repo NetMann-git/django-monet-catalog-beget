@@ -70,3 +70,5 @@
 - [Заир](https://commons.wikimedia.org/wiki/File:Flag_of_Zaire_(1971%E2%80%931997).svg)
 - [Занзибар](https://commons.wikimedia.org/wiki/File:Flag_of_the_Sultanate_of_Zanzibar_(1963).svg)
 - [Цюрих](https://commons.wikimedia.org/wiki/File:Flag_of_Canton_of_Z%C3%BCrich.svg)
+
+Шаг 30 добавляет флаги из [спрайта uCoin](https://i.ucoin.net/flags/flags-20261115.png). Каждый флаг извлечён из ячейки 24 × 18 по координатам селектора `.sprite-<slug>` из предоставленного `flags.css`. Файлы имеют префикс `ucoin-`.
