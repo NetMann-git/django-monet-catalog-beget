@@ -89,8 +89,8 @@ class DenominationChoiceField(ModelChoiceField):
 
 class CoinIssueInline(admin.TabularInline):
     model = CoinIssue
-    fields = ("title", "year", "mint", "variety", "mintage")
-    ordering = ("year", "mint", "variety", "pk")
+    fields = ("title", "year", "mint", "variety", "mintage_unc", "mintage_bu", "mintage_proof", "mintage", "mintage_note")
+    ordering = ("-year", "mint", "variety", "pk")
     extra = 0
 
 

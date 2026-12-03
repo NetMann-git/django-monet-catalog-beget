@@ -1,5 +1,5 @@
 {% extends "coins/base.html" %}
-{% load static %}
+{% load static l10n %}
 {% block title %}{{ coin_type.title }} · {{ period.country.name }}{% endblock %}
 {% block extra_head %}
 <link rel="stylesheet" href="{% static 'products/css/coin-detail.css' %}">
@@ -51,6 +51,9 @@
         {% if coin_type.description %}{{ coin_type.description|linebreaks }}{% endif %}
         <h3>Характеристики</h3>
         <dl class="coin-detail__facts">
+          <dt>Страна</dt><dd>{{ period.country.name }}</dd>
+          <dt>Период</dt><dd>{{ period.name }}</dd>
+          {% if coin_type.issue_range %}<dt>Годы типа</dt><dd>{{ coin_type.issue_range }}</dd>{% endif %}
           <dt>Номинал</dt><dd>{{ coin_type.denomination }}</dd>
           <dt>Денежная система</dt><dd>{{ coin_type.denomination.currency_system }}</dd>
           {% if coin_type.metal %}<dt>Металл</dt><dd>{{ coin_type.metal }}</dd>{% endif %}
@@ -59,11 +62,29 @@
           {% if coin_type.diameter_mm %}<dt>Диаметр</dt><dd>{{ coin_type.diameter_mm|floatformat:"-3" }} мм</dd>{% endif %}
           {% if coin_type.thickness_mm %}<dt>Толщина</dt><dd>{{ coin_type.thickness_mm|floatformat:"-3" }} мм</dd>{% endif %}
           {% if coin_type.shape %}<dt>Форма</dt><dd>{{ coin_type.shape }}</dd>{% endif %}
+          {% if coin_type.orientation %}<dt>Соотношение сторон</dt><dd>{{ coin_type.orientation }}</dd>{% endif %}
+          {% if coin_type.edge_inscription %}<dt>Надпись на гурте</dt><dd>{{ coin_type.edge_inscription }}</dd>{% endif %}
           {% if coin_type.edge %}<dt>Гурт</dt><dd>{{ coin_type.edge }}</dd>{% endif %}
         </dl>
         {% if coin_type.source_url %}<a href="{{ coin_type.source_url }}">Источник сведений о монете</a>{% endif %}
       </div>
     </div>
+    {% if coin_type.obverse_description or coin_type.obverse_legend or coin_type.obverse_designer %}
+      <div class="coin-detail__side">
+        <h3>Аверс</h3>
+        {% if coin_type.obverse_description %}{{ coin_type.obverse_description|linebreaks }}{% endif %}
+        {% if coin_type.obverse_legend %}<p><strong>Надписи</strong><br>{{ coin_type.obverse_legend|linebreaksbr }}</p>{% endif %}
+        {% if coin_type.obverse_designer %}<p><strong>Автор</strong> · {{ coin_type.obverse_designer }}</p>{% endif %}
+      </div>
+    {% endif %}
+    {% if coin_type.reverse_description or coin_type.reverse_legend or coin_type.reverse_designer %}
+      <div class="coin-detail__side">
+        <h3>Реверс</h3>
+        {% if coin_type.reverse_description %}{{ coin_type.reverse_description|linebreaks }}{% endif %}
+        {% if coin_type.reverse_legend %}<p><strong>Надписи</strong><br>{{ coin_type.reverse_legend|linebreaksbr }}</p>{% endif %}
+        {% if coin_type.reverse_designer %}<p><strong>Автор</strong> · {{ coin_type.reverse_designer }}</p>{% endif %}
+      </div>
+    {% endif %}
   </section>
 
   <section id="issues" aria-labelledby="coin-issues-title" class="coin-detail__panel">
@@ -71,14 +92,32 @@
     {% if issues %}
       <div class="coin-detail__table" role="region" aria-labelledby="coin-issues-title" tabindex="0">
         <table>
-          <thead><tr><th scope="col">Год</th><th scope="col">Монетный двор</th><th scope="col">Разновидность</th><th scope="col">Тираж</th></tr></thead>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2" aria-sort="descending">Год</th>
+              <th scope="col" rowspan="2">Монетный двор</th>
+              <th scope="col" rowspan="2">Разновидность</th>
+              <th scope="colgroup" colspan="3">Тираж</th>
+              {% if has_legacy_mintage %}<th scope="col" rowspan="2">Тираж без разбивки</th>{% endif %}
+            </tr>
+            <tr><th scope="col">UNC</th><th scope="col">BU</th><th scope="col">Proof</th></tr>
+          </thead>
           <tbody>
             {% for issue in issues %}
-              <tr><th scope="row">{{ issue.year|default_if_none:"—" }}</th><td>{{ issue.mint|default:"—" }}</td><td>{{ issue.variety|default:"—" }}</td><td>{{ issue.mintage|default_if_none:"—" }}</td></tr>
+              <tr>
+                <th scope="row">{{ issue.year|default_if_none:"—"|unlocalize }}</th>
+                <td>{{ issue.mint|default:"—" }}</td>
+                <td>{{ issue.variety|default:"—" }}</td>
+                <td>{% if issue.mintage_unc is not None %}{{ issue.mintage_unc|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_note %}{{ issue.mintage_note }}{% else %}—{% endif %}</td>
+                <td>{% if issue.mintage_bu is not None %}{{ issue.mintage_bu|stringformat:"s"|floatformat:"0g" }}{% else %}—{% endif %}</td>
+                <td>{% if issue.mintage_proof is not None %}{{ issue.mintage_proof|stringformat:"s"|floatformat:"0g" }}{% else %}—{% endif %}</td>
+                {% if has_legacy_mintage %}<td>{{ issue.mintage|default_if_none:"—" }}</td>{% endif %}
+              </tr>
             {% endfor %}
           </tbody>
         </table>
       </div>
+      <p>Прочерк означает, что числовой тираж не указан.</p>
     {% else %}
       <p>Выпуски ещё не добавлены.</p>
     {% endif %}

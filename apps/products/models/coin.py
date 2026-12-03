@@ -18,6 +18,15 @@ class CoinType(models.Model):
         verbose_name="Номинал",
     )
     source_url = models.URLField("Источник", blank=True)
+    issue_range = models.CharField("Годы типа по источнику", max_length=50, blank=True)
+    orientation = models.CharField("Соотношение сторон", max_length=100, blank=True)
+    edge_inscription = models.CharField("Надпись на гурте", max_length=255, blank=True)
+    obverse_description = models.TextField("Описание аверса", blank=True)
+    obverse_legend = models.TextField("Надписи аверса", blank=True)
+    obverse_designer = models.CharField("Автор аверса", max_length=150, blank=True)
+    reverse_description = models.TextField("Описание реверса", blank=True)
+    reverse_legend = models.TextField("Надписи реверса", blank=True)
+    reverse_designer = models.CharField("Автор реверса", max_length=150, blank=True)
     obverse_image = models.ImageField("Аверс", upload_to="coins/obverse/", blank=True)
     reverse_image = models.ImageField("Реверс", upload_to="coins/reverse/", blank=True)
     title = models.CharField("Название типа", max_length=255)
@@ -63,6 +72,10 @@ class CoinIssue(models.Model):
     metal = models.CharField("Металл", max_length=100, blank=True)
     catalog_number = models.CharField("Каталожный номер", max_length=100, blank=True)
     mintage = models.PositiveBigIntegerField("Тираж", null=True, blank=True)
+    mintage_unc = models.PositiveBigIntegerField("Тираж UNC", null=True, blank=True)
+    mintage_bu = models.PositiveBigIntegerField("Тираж BU", null=True, blank=True)
+    mintage_proof = models.PositiveBigIntegerField("Тираж Proof", null=True, blank=True)
+    mintage_note = models.CharField("Примечание к тиражу", max_length=255, blank=True)
     weight_g = models.DecimalField(
         "Масса, г", max_digits=10, decimal_places=4, null=True, blank=True,
         validators=[MinValueValidator(Decimal("0.0001"))],

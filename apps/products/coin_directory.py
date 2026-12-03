@@ -1,4 +1,4 @@
-from django.db.models import Count, Prefetch
+from django.db.models import Count, F, Prefetch
 from django.shortcuts import get_object_or_404, render
 
 from .models import CoinType, Continent, Country, Period
@@ -68,9 +68,11 @@ def type_detail(request, pk):
         CoinType.objects.select_related("denomination__currency_system__period__country"),
         pk=pk,
     )
+    issues = list(coin_type.issues.order_by(F("year").desc(nulls_last=True), "mint", "variety", "pk"))
     return render(request, "coins/type.html", {
         "coin_type": coin_type,
         "period": coin_type.denomination.currency_system.period,
-        "issues": coin_type.issues.order_by("year", "mint", "variety", "pk"),
+        "issues": issues,
+        "has_legacy_mintage": any(issue.mintage is not None for issue in issues),
         "other_types": coin_type.denomination.coin_types.exclude(pk=coin_type.pk),
     })

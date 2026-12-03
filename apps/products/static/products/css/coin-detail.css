@@ -30,10 +30,12 @@
 .coin-detail__table table { border-collapse: collapse; width: 100%; text-align: left; }
 .coin-detail__table :is(th, td) { padding: .5rem .75rem; border-bottom: 1px solid #dfe5df; }
 .coin-detail__table thead { background: #edf2ed; }
-.coin-detail__table :is(th, td):last-child { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.coin-detail__table tbody td:nth-child(n+4), .coin-detail__table thead tr:nth-child(2) th { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .coin-detail__related { list-style: none; padding: 0; margin: 0; }
 .coin-detail__related li + li { margin-top: .75rem; }
 .coin-detail__related span { display: block; color: #475b52; font-size: .9rem; }
 @media (min-width: 48rem) {
   .coin-detail__overview:has(.coin-detail__images) { grid-template-columns: 1fr 1.15fr; }
 }
+
+.coin-detail__side { border-top: 1px solid #dfe5df; margin-top: 1.25rem; padding-top: 1rem; }
