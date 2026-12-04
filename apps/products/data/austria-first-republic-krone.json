@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "austria",
+      "period": "ucoin-298",
+      "currency": "austrian-krone",
+      "denomination": "20-krone",
+      "catalog_number": "KM# 2830",
+      "fields": {
+        "title": "20 крон",
+        "category": "1",
+        "issue_range": "1923–1924",
+        "metal": "Золото",
+        "composition": "Золото 0.900",
+        "weight_g": "6.78",
+        "diameter_mm": "21",
+        "shape": "Круглая",
+        "source_url": "https://en.ucoin.net/coin/austria-20-kroner-1923-1924/?tid=128052",
+        "thickness_mm": "1",
+        "edge": "Рифлёный с желобком"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "Вена",
+          "fields": {
+            "title": "20 крон · 1923",
+            "mintage": 6988
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Вена",
+          "fields": {
+            "title": "20 крон · 1924",
+            "mintage": 10337
+          }
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "period": "ucoin-298",
+      "currency": "austrian-krone",
+      "denomination": "100-krone",
+      "catalog_number": "KM# 2831",
+      "fields": {
+        "title": "100 крон · золото",
+        "category": "1",
+        "issue_range": "1923–1924",
+        "metal": "Золото",
+        "composition": "Золото 0.900",
+        "weight_g": "33.87",
+        "diameter_mm": "37",
+        "shape": "Круглая",
+        "source_url": "https://en.ucoin.net/coin/austria-100-kroner-1923-1924/?tid=128053",
+        "thickness_mm": "2.3"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "Вена",
+          "fields": {
+            "title": "100 крон · золото · 1923",
+            "mintage": 617,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Вена",
+          "fields": {
+            "title": "100 крон · золото · 1924",
+            "mintage": 2851,
+            "mintage_proof_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "period": "ucoin-298",
+      "currency": "austrian-krone",
+      "denomination": "100-krone",
+      "catalog_number": "KM# 2832",
+      "fields": {
+        "title": "100 крон · бронза",
+        "category": "1",
+        "issue_range": "1923–1924",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "1.67",
+        "diameter_mm": "17",
+        "shape": "Круглая",
+        "source_url": "https://en.ucoin.net/coin/austria-100-kroner-1923-1924/?tid=43998",
+        "thickness_mm": "1",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "Вена",
+          "fields": {
+            "title": "100 крон · бронза · 1923",
+            "mintage": 5603680,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Вена",
+          "fields": {
+            "title": "100 крон · бронза · 1924",
+            "mintage": 43813820,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "period": "ucoin-298",
+      "currency": "austrian-krone",
+      "denomination": "200-krone",
+      "catalog_number": "KM# 2833",
+      "fields": {
+        "title": "200 крон",
+        "category": "1",
+        "issue_range": "1924",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "3.33",
+        "diameter_mm": "19",
+        "shape": "Круглая",
+        "source_url": "https://en.numista.com/5319",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "Вена",
+          "fields": {
+            "title": "200 крон · 1924",
+            "mintage": 57160000
+          }
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "period": "ucoin-298",
+      "currency": "austrian-krone",
+      "denomination": "1000-krone",
+      "catalog_number": "KM# 2834",
+      "fields": {
+        "title": "1000 крон",
+        "category": "1",
+        "issue_range": "1924",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "4.5",
+        "diameter_mm": "22",
+        "shape": "Круглая",
+        "source_url": "https://en.ucoin.net/coin/austria-1000-kroner-1924/?tid=44001",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "Вена",
+          "fields": {
+            "title": "1000 крон · 1924",
+            "mintage": 72353000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    }
+  ]
+}
