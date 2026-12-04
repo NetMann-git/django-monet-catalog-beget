@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "austria",
+      "period": "ucoin-59",
+      "currency": "austrian-schilling",
+      "denomination": "100-schilling",
+      "catalog_number": "KM# 2928",
+      "fields": {},
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "Вена",
+          "variety": "Герб Вены",
+          "fields": {
+            "title": "100 шиллингов · 1975 · Вена",
+            "mintage_unc": 2516000,
+            "mintage_bu": 124800,
+            "mintage_proof": 184200
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Халль-ин-Тироль",
+          "variety": "Тирольский орёл",
+          "fields": {
+            "title": "100 шиллингов · 1975 · Халль-ин-Тироль",
+            "mintage_unc": 2516000,
+            "mintage_bu": 120000,
+            "mintage_proof": 179000
+          }
+        }
+      ]
+    },
+    {
+      "country": "austria",
+      "period": "ucoin-59",
+      "currency": "austrian-schilling",
+      "denomination": "100-schilling",
+      "catalog_number": "KM# 2929",
+      "fields": {},
+      "issues": [
+        {
+          "year": 1976,
+          "mint": "Вена",
+          "variety": "Герб Вены",
+          "fields": {
+            "title": "100 шиллингов · 1976 · Вена",
+            "mintage_unc": 2508000,
+            "mintage_bu": 119000,
+            "mintage_proof": 188000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Халль-ин-Тироль",
+          "variety": "Тирольский орёл",
+          "fields": {
+            "title": "100 шиллингов · 1976 · Халль-ин-Тироль",
+            "mintage_unc": 2505000,
+            "mintage_bu": 105600,
+            "mintage_proof": 179400
+          }
+        }
+      ]
+    }
+  ]
+}
