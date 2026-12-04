@@ -1,13 +1,22 @@
+<form method="get" class="coin-filter" role="search" aria-label="Поиск монет периода">
+  <label for="coin-search">Название или номер KM</label>
+  <input type="search" name="q" id="coin-search" value="{{ query }}" maxlength="100">
+  <input type="hidden" name="sort" value="{{ sort }}">
+  <button type="submit">Найти</button>
+  {% if query %}<a href="?sort={{ sort }}">Сбросить поиск</a>{% endif %}
+</form>
+
 <nav class="coin-tabs" data-catalog-replace-links aria-label="Категории чекана">
   <ul>
     {% for tab in tabs %}
-      <li><a href="?type={{ tab.code }}&amp;sort={{ sort }}{% if selected_denomination %}&amp;denomination={{ selected_denomination.pk }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
+      <li><a href="?type={{ tab.code }}&amp;sort={{ sort }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_denomination %}&amp;denomination={{ selected_denomination.pk }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
     {% endfor %}
   </ul>
 </nav>
 
   <form method="get" class="coin-filter" data-catalog-sort-form>
     <input type="hidden" name="type" value="{{ active }}">
+    {% if query %}<input type="hidden" name="q" value="{{ query }}">{% endif %}
     {% if denomination_options %}
     <label for="coin-denomination">Номинал</label>
     <select name="denomination" id="coin-denomination">
@@ -56,7 +65,7 @@
       </article>
     {% endwith %}
   {% empty %}
-    <p>{% if selected_denomination %}В этой категории пока нет монет выбранного номинала.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
+    <p>{% if query %}По этому запросу с выбранными фильтрами ничего не найдено.{% elif selected_denomination %}В этой категории пока нет монет выбранного номинала.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
   {% endfor %}
 </div>
 

@@ -71,6 +71,18 @@ def denomination_order(denomination, descending):
     )
 
 
+def matches_coin_query(title, catalog_number, query):
+    folded_title = title.casefold().replace("ё", "е")
+    folded_query = query.casefold().replace("ё", "е")
+    if all(word in folded_title for word in folded_query.split()):
+        return True
+    number = re.fullmatch(r"(?:km\s*#?\s*|#\s*)?(\d+[a-z]?)", folded_query)
+    if number:
+        normalized = re.sub(r"[\s#]+", "", catalog_number.casefold())
+        return normalized == f"km{number[1]}"
+    return folded_query in catalog_number.casefold()
+
+
 def period_detail(request, country_slug, period_slug):
     period = get_object_or_404(
         Period.objects.select_related("country__continent").prefetch_related("currency_systems__denominations"),
@@ -78,6 +90,13 @@ def period_detail(request, country_slug, period_slug):
         slug=period_slug,
     )
     coin_types = CoinType.objects.filter(denomination__currency_system__period=period)
+    query = request.GET.get("q", "").strip()[:100]
+    if query:
+        matching_ids = [
+            pk for pk, title, number in coin_types.values_list("pk", "title", "catalog_number")
+            if matches_coin_query(title, number, query)
+        ]
+        coin_types = coin_types.filter(pk__in=matching_ids)
     counts = dict(
         coin_types.order_by().values_list("category").annotate(total=Count("pk"))
     )
@@ -86,8 +105,10 @@ def period_detail(request, country_slug, period_slug):
         categories.append(("uncategorized", "Без категории"))
 
     active = request.GET.get("type")
+    if query:
+        categories.insert(0, ("all", "Все категории"))
     if active not in dict(categories):
-        active = CoinType.Category.REGULAR
+        active = "all" if query else CoinType.Category.REGULAR
     sort = "desc" if request.GET.get("sort") == "desc" else "asc"
     denomination_id = request.GET.get("denomination", "")
     currencies = period.currency_systems.all()
@@ -96,7 +117,9 @@ def period_detail(request, country_slug, period_slug):
     ]
     denominations_by_id = {str(item.pk): item for item in denomination_options}
 
-    visible_types = coin_types.filter(category="" if active == "uncategorized" else active)
+    visible_types = coin_types
+    if active != "all":
+        visible_types = coin_types.filter(category="" if active == "uncategorized" else active)
     if denomination_id in denominations_by_id:
         visible_types = visible_types.filter(denomination_id=denomination_id)
 
@@ -132,12 +155,13 @@ def period_detail(request, country_slug, period_slug):
             {
                 "code": code,
                 "label": label,
-                "count": counts.get("" if code == "uncategorized" else code, 0),
+                "count": sum(counts.values()) if code == "all" else counts.get("" if code == "uncategorized" else code, 0),
                 "active": code == active,
             }
             for code, label in categories
         ],
         "active": active,
+        "query": query,
         "sort": sort,
         "denomination_options": denomination_options,
         "selected_denomination": denominations_by_id.get(denomination_id),
