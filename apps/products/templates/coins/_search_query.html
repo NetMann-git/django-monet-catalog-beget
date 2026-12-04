@@ -1,8 +1,8 @@
   <div class="coin-search-form__query">
     <label for="coin-global-query">Название или каталожный номер</label>
     <div class="coin-search-form__input">
-      <input type="search" id="coin-global-query" name="q" value="{{ query }}" maxlength="100" autocomplete="off" aria-controls="coin-search-suggestions">
+      <input type="search" id="coin-global-query" name="q"{% if form_id %} form="{{ form_id }}"{% endif %} value="{{ query }}" maxlength="100" autocomplete="off" aria-controls="coin-search-suggestions">
       <div id="coin-search-suggestions" class="coin-search-suggestions" hidden></div>
     </div>
-    {% if not hide_button %}<button type="submit">Найти</button>{% endif %}
+    {% if not hide_button %}<button type="submit"{% if form_id %} form="{{ form_id }}"{% endif %}>Найти</button>{% endif %}
   </div>

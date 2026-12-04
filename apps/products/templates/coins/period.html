@@ -1,7 +1,7 @@
 {% extends "coins/base.html" %}
 {% block title %}{{ period.name }} · {{ period.country.name }}{% endblock %}
 {% load static %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}?v=56"><script defer src="{% static 'products/js/catalog.js' %}?v=57"></script>{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}?v=61"><script defer src="{% static 'products/js/catalog.js' %}?v=61"></script>{% endblock %}
 {% block coin_search %}{% endblock %}
 {% block content %}
 <a href="{% url 'coin_directory' %}{% if period.country.continent %}#continent-{{ period.country.continent.slug }}{% else %}#unassigned{% endif %}">Справочник монет</a>
@@ -12,7 +12,7 @@
 <p id="catalog-request-status" role="status" aria-live="polite"></p>
 <div id="catalog-request-error" role="alert" hidden>Не удалось обновить список монет. <button id="catalog-retry" type="button">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
 <div class="coin-catalog-columns">
-  {% include "coins/_catalog_sidebar.html" with query="" %}
+  {% include "coins/_catalog_sidebar.html" with query_outside=True %}
   <div id="catalog-workspace" class="coin-catalog-content" data-catalog-period>
     {% include "coins/_period_workspace.html" %}
   </div>

@@ -88,6 +88,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 const fragment = document.createElement('template');
                 fragment.innerHTML = data;
                 if (!fragment.content.querySelector(filterSelector) || !fragment.content.querySelector('#catalog-results')) throw new Error('Invalid response');
+                const searchField = workspace.querySelector('[data-period-global-search]');
+                const nextSearchField = fragment.content.querySelector('[data-period-global-search]');
+                if (searchField && nextSearchField) nextSearchField.replaceWith(searchField);
                 workspace.replaceChildren(fragment.content);
                 appliedURL = new URL(url);
                 if (historyMode === 'push' && location.href !== url.href) history.pushState(null, '', url);

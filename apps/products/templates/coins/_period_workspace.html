@@ -1,12 +1,17 @@
 {% load l10n %}
-<div class="coin-period-sort">
-  <label for="coin-sort">Сортировка</label>
-  <select name="sort" id="coin-sort" form="coin-period-filter-form">
-    <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
-    <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
-    <option value="year-asc"{% if sort == "year-asc" %} selected{% endif %}>Год по возрастанию</option>
-    <option value="year-desc"{% if sort == "year-desc" %} selected{% endif %}>Год по убыванию</option>
-  </select>
+<div class="coin-period-toolbar">
+  <div class="coin-period-sort">
+    <label for="coin-sort">Сортировка</label>
+    <select name="sort" id="coin-sort" form="coin-period-filter-form">
+      <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
+      <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
+      <option value="year-asc"{% if sort == "year-asc" %} selected{% endif %}>Год по возрастанию</option>
+      <option value="year-desc"{% if sort == "year-desc" %} selected{% endif %}>Год по убыванию</option>
+    </select>
+  </div>
+  <div class="coin-search-form coin-period-toolbar__search" data-period-global-search>
+    {% include "coins/_search_query.html" with query="" form_id="coin-period-global-search-form" %}
+  </div>
 </div>
 
 <nav class="coin-tabs" data-catalog-replace-links aria-label="Категории чекана">

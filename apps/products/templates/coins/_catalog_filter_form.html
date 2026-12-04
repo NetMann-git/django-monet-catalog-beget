@@ -1,5 +1,5 @@
-<form method="get" action="{% url 'coin_search' %}" class="coin-search-form" role="search" aria-label="Поиск и фильтры монет"{% if live %} data-catalog-sort-form{% endif %}>
-  {% include "coins/_search_query.html" with hide_button=True %}
+<form method="get" action="{% url 'coin_search' %}" class="coin-search-form" role="search" aria-label="Поиск и фильтры монет"{% if live %} data-catalog-sort-form{% endif %}{% if query_outside %} id="coin-period-global-search-form"{% endif %}>
+  {% if not query_outside %}{% include "coins/_search_query.html" with hide_button=True %}{% endif %}
   <div class="coin-search-form__filters">
     {% for filter in filters %}
       <div>

@@ -36,3 +36,40 @@
 @media (max-width: 44rem) {
   .coin-period-sort { flex-basis: 100%; order: -1; }
 }
+
+.coin-period-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: end;
+  gap: .75rem 1rem;
+}
+.coin-period-toolbar .coin-period-sort {
+  display: grid;
+  justify-content: start;
+  gap: .4rem;
+  margin: 0;
+  order: 0;
+  flex: 0 1 auto;
+}
+.coin-period-toolbar .coin-period-sort label {
+  font-size: .9rem;
+  font-weight: 650;
+}
+.coin-period-toolbar select {
+  min-height: 2.65rem;
+  max-width: 100%;
+  padding: .35rem .65rem;
+  border: 1px solid #9aafa3;
+  border-radius: .375rem;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+.coin-period-toolbar__search {
+  flex: 0 1 24rem;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
