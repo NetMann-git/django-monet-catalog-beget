@@ -1,13 +1,14 @@
 <div class="coin-catalog-columns">
-  {% include "coins/_catalog_sidebar.html" with live=True %}
+  {% include "coins/_catalog_sidebar.html" with live=True query_outside=True %}
   <div class="coin-catalog-content">
+    {% include "coins/_sort_search_toolbar.html" with live=True %}
 {% if chips %}
   <nav aria-label="Применённые фильтры" class="coin-search-chips" data-catalog-replace-links>
     <ul>
       {% for chip in chips %}
         <li><a href="?{{ chip.query }}" aria-label="Убрать фильтр {{ chip.title }}">{{ chip.title }} <span aria-hidden="true">×</span></a></li>
       {% endfor %}
-      <li><a href="?">Сбросить всё</a></li>
+      <li><a href="?{% if sort %}sort={{ sort }}{% endif %}">Сбросить всё</a></li>
     </ul>
   </nav>
 {% endif %}

@@ -1,0 +1,15 @@
+<div class="coin-period-toolbar">
+  <div class="coin-search-form coin-period-toolbar__search"{% if not live %} data-period-global-search{% endif %}>
+    {% include "coins/_search_query.html" with form_id="coin-period-global-search-form" %}
+  </div>
+  <div class="coin-period-sort">
+    <label for="coin-sort">Сортировка</label>
+    <select name="sort" id="coin-sort" form="{% if live %}coin-period-global-search-form{% else %}coin-period-filter-form{% endif %}"{% if live %} data-catalog-sort-control{% endif %}>
+      {% if live %}<option value="">По стране и названию</option>{% endif %}
+      <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
+      <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
+      <option value="year-asc"{% if sort == "year-asc" %} selected{% endif %}>Год по возрастанию</option>
+      <option value="year-desc"{% if sort == "year-desc" %} selected{% endif %}>Год по убыванию</option>
+    </select>
+  </div>
+</div>

@@ -100,6 +100,24 @@ def coin_year_order(coin, descending):
     return year is None, -(year or 0) if descending else (year or 0), coin.title, coin.pk
 
 
+def order_coins_by_year(coins, descending):
+    aggregate = Max if descending else Min
+    return sorted(
+        coins.annotate(sort_year=aggregate("issues__year")),
+        key=lambda coin: coin_year_order(coin, descending),
+    )
+
+
+def search_denomination_order(coin, descending):
+    denomination = coin.denomination
+    return (
+        denomination.currency_system.name.casefold(),
+        *denomination_order(denomination, descending)[1:],
+        coin.title,
+        coin.pk,
+    )
+
+
 def period_detail(request, country_slug, period_slug):
     period = get_object_or_404(
         Period.objects.select_related("country__continent").prefetch_related("currency_systems__denominations"),
@@ -157,12 +175,7 @@ def period_detail(request, country_slug, period_slug):
 
     visible_types = visible_types.select_related("denomination__currency_system")
     if sort in {"year-asc", "year-desc"}:
-        descending = sort == "year-desc"
-        aggregate = Max if descending else Min
-        visible_types = sorted(
-            visible_types.annotate(sort_year=aggregate("issues__year")),
-            key=lambda coin: coin_year_order(coin, descending),
-        )
+        visible_types = order_coins_by_year(visible_types, sort == "year-desc")
     elif denomination_options:
         ordered = sorted(denomination_options, key=lambda item: denomination_order(item, sort == "desc"))
         rank = Case(
@@ -319,9 +332,17 @@ def search(request):
 
     order = ("denomination__currency_system__period__country__name", "title", "pk")
     coins = coins.select_related("denomination__currency_system__period__country").order_by(*order)
+    sort = request.GET.get("sort", "")
+    if sort not in {"asc", "desc", "year-asc", "year-desc"}:
+        sort = ""
+
     if mode == "suggest":
         selected_coins = coins[:8]
     else:
+        if sort in {"year-asc", "year-desc"}:
+            coins = order_coins_by_year(coins, sort == "year-desc")
+        elif sort:
+            coins = sorted(coins, key=lambda coin: search_denomination_order(coin, sort == "desc"))
         page = Paginator(coins, 24).get_page(request.GET.get("page"))
         selected_coins = page
     cards = []
@@ -342,6 +363,8 @@ def search(request):
     params.clear()
     for name, (value, _) in active.items():
         params[name] = value
+    if sort:
+        params["sort"] = sort
     chips = []
     for name, (_, title) in active.items():
         remaining = params.copy()
@@ -358,7 +381,7 @@ def search(request):
     )
     response = render(request, template, {
         "query": query, "filters": filters, "chips": chips, "page": page,
-        "cards": cards, "page_filters": params.urlencode(),
+        "cards": cards, "page_filters": params.urlencode(), "sort": sort,
     })
     patch_vary_headers(response, ("X-Catalog-Mode",))
     return response
