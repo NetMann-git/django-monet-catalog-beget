@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "austria",
+      "period": "ucoin-59",
+      "currency": "austrian-schilling",
+      "denomination": "100-schilling",
+      "catalog_number": "KM# 2927",
+      "fields": {},
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "Вена",
+          "variety": "Герб Вены",
+          "fields": {
+            "title": "100 шиллингов · 1975 · Вена",
+            "mintage_unc": 2516000,
+            "mintage_bu": 202000,
+            "mintage_proof": 232000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Халль-ин-Тироль",
+          "variety": "Тирольский орёл",
+          "fields": {
+            "title": "100 шиллингов · 1975 · Халль-ин-Тироль",
+            "mintage_unc": 2515000,
+            "mintage_bu": 177000,
+            "mintage_proof": 223000
+          }
+        }
+      ]
+    }
+  ]
+}
