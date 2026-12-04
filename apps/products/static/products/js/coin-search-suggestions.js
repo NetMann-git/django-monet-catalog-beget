@@ -1,20 +1,20 @@
-const coinSearchWorkspace = document.getElementById('catalog-workspace');
+const coinCatalog = document.querySelector('[data-coin-catalog]');
 
-if (coinSearchWorkspace) {
+if (coinCatalog) {
     let timer;
     let pending;
 
     function clearSuggestions() {
         clearTimeout(timer);
         pending?.abort();
-        const panel = coinSearchWorkspace.querySelector('#coin-search-suggestions');
+        const panel = coinCatalog.querySelector('#coin-search-suggestions');
         if (panel) {
             panel.hidden = true;
             panel.replaceChildren();
         }
     }
 
-    coinSearchWorkspace.addEventListener('input', ({target: input}) => {
+    coinCatalog.addEventListener('input', ({target: input}) => {
         if (input.id !== 'coin-global-query') return;
         clearSuggestions();
         const query = input.value.trim();
@@ -48,18 +48,20 @@ if (coinSearchWorkspace) {
         }, 200);
     });
 
-    coinSearchWorkspace.addEventListener('submit', clearSuggestions);
-    coinSearchWorkspace.addEventListener('change', event => {
+    coinCatalog.addEventListener('submit', event => {
+        if (event.target.matches('.coin-search-form')) clearSuggestions();
+    });
+    coinCatalog.addEventListener('change', event => {
         if (event.target.matches('.coin-search-form select')) clearSuggestions();
     });
-    coinSearchWorkspace.addEventListener('focusout', event => {
+    coinCatalog.addEventListener('focusout', event => {
         const area = event.target.closest('.coin-search-form__input');
         if (area && !area.contains(event.relatedTarget) && event.relatedTarget) clearSuggestions();
     });
     document.addEventListener('pointerdown', event => {
         if (!event.target.closest('.coin-search-form__input')) clearSuggestions();
     });
-    coinSearchWorkspace.addEventListener('keydown', event => {
+    coinCatalog.addEventListener('keydown', event => {
         const area = event.target.closest('.coin-search-form__input');
         if (!area) return;
         if (event.key === 'Escape') {

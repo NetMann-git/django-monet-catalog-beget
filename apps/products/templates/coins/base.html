@@ -1,3 +1,4 @@
+{% load static %}
 <!doctype html>
 <html lang="ru">
 <head>
@@ -23,7 +24,18 @@
     h3 { margin-top: 0; }
     article ul { padding-inline-start: 1.25rem; }
   </style>
+  <link rel="stylesheet" href="{% static 'products/css/coin-search.css' %}?v=55">
+  <script defer src="{% static 'products/js/coin-search-suggestions.js' %}?v=55"></script>
   {% block extra_head %}{% endblock %}
 </head>
-<body><main>{% block content %}{% endblock %}</main></body>
+<body>
+  <main data-coin-catalog>
+    {% block coin_search %}
+      <form method="get" action="{% url 'coin_search' %}" class="coin-search-form coin-search-form--compact" role="search" aria-label="Поиск по каталогу монет">
+        {% include "coins/_search_query.html" with query="" %}
+      </form>
+    {% endblock %}
+    {% block content %}{% endblock %}
+  </main>
+</body>
 </html>

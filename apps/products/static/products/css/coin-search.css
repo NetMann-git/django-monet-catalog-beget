@@ -6,6 +6,11 @@
   border-radius: .75rem;
   background: #fff;
 }
+.coin-search-form--compact {
+  max-width: 40rem;
+  margin-bottom: 1.25rem;
+  padding: .75rem 1rem;
+}
 .coin-search-form__query {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
