@@ -1,7 +1,10 @@
-<form method="get" class="coin-search-form" data-catalog-sort-form>
+<form method="get" action="{% url 'coin_search' %}" class="coin-search-form" data-catalog-sort-form>
   <div class="coin-search-form__query">
     <label for="coin-global-query">Название или каталожный номер</label>
-    <input type="search" id="coin-global-query" name="q" value="{{ query }}" maxlength="100">
+    <div class="coin-search-form__input">
+      <input type="search" id="coin-global-query" name="q" value="{{ query }}" maxlength="100" autocomplete="off" aria-controls="coin-search-suggestions">
+      <div id="coin-search-suggestions" class="coin-search-suggestions" hidden></div>
+    </div>
     <button type="submit">Найти</button>
   </div>
   <div class="coin-search-form__filters">

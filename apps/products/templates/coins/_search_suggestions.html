@@ -1,0 +1,17 @@
+{% if cards %}
+<ul>
+  {% for card in cards %}
+    <li>
+      <a href="{% url 'coin_type' card.coin.pk %}">
+        {% with photo=card.photos.0 %}
+          {% if photo %}<img src="{{ photo.url }}" alt="" width="44" height="44">{% endif %}
+        {% endwith %}
+        <span>
+          <strong>{{ card.coin.title }}</strong>
+          <small>{{ card.period.country.name }} · {{ card.period.name }}{% if card.coin.catalog_number %} · {{ card.coin.catalog_number }}{% endif %}</small>
+        </span>
+      </a>
+    </li>
+  {% endfor %}
+</ul>
+{% endif %}

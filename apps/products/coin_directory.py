@@ -207,6 +207,13 @@ def type_detail(request, pk):
 
 
 def search(request):
+    mode = request.headers.get("X-Catalog-Mode")
+    query = request.GET.get("q", "").strip()[:100]
+    if mode == "suggest" and not (query and (query[0].isdecimal() or len(query) >= 2)):
+        response = render(request, "coins/_search_suggestions.html")
+        patch_vary_headers(response, ("X-Catalog-Mode",))
+        return response
+
     coins = CoinType.objects.all()
     hierarchy = (
         ("country", "Страна", "denomination__currency_system__period__country__slug",
@@ -255,7 +262,6 @@ def search(request):
     if metal is not None:
         coins = coins.filter(metal=metal)
 
-    query = request.GET.get("q", "").strip()[:100]
     if query:
         matching = [
             pk for pk, title, number in coins.values_list("pk", "title", "catalog_number")
@@ -266,15 +272,24 @@ def search(request):
 
     order = ("denomination__currency_system__period__country__name", "title", "pk")
     coins = coins.select_related("denomination__currency_system__period__country").order_by(*order)
-    page = Paginator(coins, 24).get_page(request.GET.get("page"))
+    if mode == "suggest":
+        selected_coins = coins[:8]
+    else:
+        page = Paginator(coins, 24).get_page(request.GET.get("page"))
+        selected_coins = page
     cards = []
-    for coin in page:
+    for coin in selected_coins:
         period = coin.denomination.currency_system.period
         photos = [
             photo for photo in coin_photos(coin, period)
             if photo["side"] in {"obverse", "reverse"}
         ][:2]
         cards.append({"coin": coin, "photos": photos, "period": period})
+
+    if mode == "suggest":
+        response = render(request, "coins/_search_suggestions.html", {"cards": cards})
+        patch_vary_headers(response, ("X-Catalog-Mode",))
+        return response
 
     params = request.GET.copy()
     params.clear()
@@ -291,7 +306,7 @@ def search(request):
         chips.append({"title": title, "query": remaining.urlencode()})
 
     template = (
-        "coins/_search_workspace.html" if request.headers.get("X-Catalog-Mode") == "replace"
+        "coins/_search_workspace.html" if mode == "replace"
         else "coins/search.html"
     )
     response = render(request, template, {
