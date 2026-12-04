@@ -1,15 +1,17 @@
+{% load l10n %}
 <form method="get" class="coin-filter" role="search" aria-label="Поиск монет периода">
   <label for="coin-search">Название или номер KM</label>
   <input type="search" name="q" id="coin-search" value="{{ query }}" maxlength="100">
   <input type="hidden" name="sort" value="{{ sort }}">
   <button type="submit">Найти</button>
-  {% if query %}<a href="?sort={{ sort }}">Сбросить поиск</a>{% endif %}
+  {% if selected_year is not None %}<input type="hidden" name="year" value="{{ selected_year|unlocalize }}">{% endif %}
+  {% if query %}<a href="?sort={{ sort }}{% if selected_year is not None %}&amp;year={{ selected_year|unlocalize }}{% endif %}">Сбросить поиск</a>{% endif %}
 </form>
 
 <nav class="coin-tabs" data-catalog-replace-links aria-label="Категории чекана">
   <ul>
     {% for tab in tabs %}
-      <li><a href="?type={{ tab.code }}&amp;sort={{ sort }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_denomination %}&amp;denomination={{ selected_denomination.pk }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
+      <li><a href="?type={{ tab.code }}&amp;sort={{ sort }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_year is not None %}&amp;year={{ selected_year|unlocalize }}{% endif %}{% if selected_denomination %}&amp;denomination={{ selected_denomination.pk }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
     {% endfor %}
   </ul>
 </nav>
@@ -29,6 +31,15 @@
             {% endfor %}
           </optgroup>
         {% endif %}
+      {% endfor %}
+    </select>
+    {% endif %}
+    {% if issue_years %}
+    <label for="coin-year">Год выпуска</label>
+    <select name="year" id="coin-year">
+      <option value="">Все годы</option>
+      {% for year in issue_years %}
+        <option value="{{ year|unlocalize }}"{% if year == selected_year %} selected{% endif %}>{{ year|unlocalize }}</option>
       {% endfor %}
     </select>
     {% endif %}
@@ -65,7 +76,7 @@
       </article>
     {% endwith %}
   {% empty %}
-    <p>{% if query %}По этому запросу с выбранными фильтрами ничего не найдено.{% elif selected_denomination %}В этой категории пока нет монет выбранного номинала.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
+    <p>{% if query or selected_year is not None %}С выбранными фильтрами ничего не найдено.{% elif selected_denomination %}В этой категории пока нет монет выбранного номинала.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
   {% endfor %}
 </div>
 

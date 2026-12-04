@@ -8,7 +8,7 @@ from django.utils.cache import patch_vary_headers
 
 from .coin_flags import COUNTRY_FLAGS
 from .coin_photos import coin_photos
-from .models import CoinType, Continent, Country, Period
+from .models import CoinIssue, CoinType, Continent, Country, Period
 
 
 def period_order(period):
@@ -90,6 +90,18 @@ def period_detail(request, country_slug, period_slug):
         slug=period_slug,
     )
     coin_types = CoinType.objects.filter(denomination__currency_system__period=period)
+    period_issues = CoinIssue.objects.filter(
+        coin_type__denomination__currency_system__period=period,
+        year__isnull=False,
+    )
+    issue_years = list(period_issues.order_by("-year").values_list("year", flat=True).distinct())
+    year_options = {str(year): year for year in issue_years}
+    year = year_options.get(request.GET.get("year", ""))
+    if year is not None:
+        coin_types = coin_types.filter(
+            pk__in=period_issues.filter(year=year).order_by().values("coin_type_id"),
+        )
+
     query = request.GET.get("q", "").strip()[:100]
     if query:
         matching_ids = [
@@ -105,10 +117,11 @@ def period_detail(request, country_slug, period_slug):
         categories.append(("uncategorized", "Без категории"))
 
     active = request.GET.get("type")
-    if query:
+    has_search_filters = bool(query) or year is not None
+    if has_search_filters:
         categories.insert(0, ("all", "Все категории"))
     if active not in dict(categories):
-        active = "all" if query else CoinType.Category.REGULAR
+        active = "all" if has_search_filters else CoinType.Category.REGULAR
     sort = "desc" if request.GET.get("sort") == "desc" else "asc"
     denomination_id = request.GET.get("denomination", "")
     currencies = period.currency_systems.all()
@@ -162,6 +175,8 @@ def period_detail(request, country_slug, period_slug):
         ],
         "active": active,
         "query": query,
+        "issue_years": issue_years,
+        "selected_year": year,
         "sort": sort,
         "denomination_options": denomination_options,
         "selected_denomination": denominations_by_id.get(denomination_id),
