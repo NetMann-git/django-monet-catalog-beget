@@ -11,18 +11,22 @@ class SearchService:
     LIMIT = 8
 
     @staticmethod
-    def _thumbnail_url(image, size=(80, 120)):
-        """Возвращает URL миниатюры для изображения."""
-        if not image:
-            return None
-        try:
-            thumbnail = get_thumbnailer(image).get_thumbnail({
-                'size': size,
-                'crop': True,
-            })
-            return thumbnail.url
-        except Exception:
-            return image.url
+    def _thumbnail_url(product):
+        """Use the cover, then the first available gallery photo."""
+        candidates = [product.image]
+        if not product.image or not product.image.storage.exists(product.image.name):
+            candidates = [photo.image for photo in product.gallery.all()]
+        for photo in candidates:
+            if not photo or not photo.storage.exists(photo.name):
+                continue
+            try:
+                return get_thumbnailer(photo).get_thumbnail({
+                    'size': (144, 108),
+                    'crop': True,
+                }).url
+            except (OSError, ValueError):
+                return photo.url
+        return None
 
     @staticmethod
     def search(query):
@@ -42,7 +46,7 @@ class SearchService:
 
     @staticmethod
     def suggest(query, request=None):
-        cache_key = f"search_suggest_{query.lower()}"
+        cache_key = f"search_suggest_photos_{query.casefold()}"
         results = cache.get(cache_key)
         if results is not None:
             return results
@@ -71,7 +75,7 @@ class SearchService:
                 'price': str(product.price),
                 'currency': product.currency,
                 'url': product.get_absolute_url(),
-                'image': SearchService._thumbnail_url(product.image),
+                'image': SearchService._thumbnail_url(product),
                 'badges': [{'title': b.title, 'slug': b.slug} for b in product.badges.all()],
                 'category': product.category.title if product.category else None,
                 'brand': product.brand.name if product.brand else None,
@@ -124,7 +128,7 @@ class SearchService:
                 'title': f"{attr.attribute_type.name}: {attr.attribute_value.value}",
                 'product_title': product.title,
                 'url': product.get_absolute_url(),
-                'image': SearchService._thumbnail_url(product.image),
+                'image': SearchService._thumbnail_url(product),
                 'price': str(product.price),
                 'currency': product.currency,
             })

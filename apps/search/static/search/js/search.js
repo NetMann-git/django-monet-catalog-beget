@@ -32,11 +32,15 @@ document.addEventListener('DOMContentLoaded', () => {
             const row = list.appendChild(document.createElement('li'));
             const link = append(row, 'a', 'search-item');
             link.href = url.href;
+            if (item.type === 'product') link.classList.add('product');
             if (item.image) {
                 const picture = append(link, 'span', 'search-item-image');
                 const image = append(picture, 'img', '');
                 image.src = item.image;
                 image.alt = '';
+                image.width = 72;
+                image.height = 54;
+                image.addEventListener('error', () => picture.remove(), {once: true});
             }
             const content = append(link, 'span', 'search-item-content');
             append(content, 'span', 'search-item-title', item.product_title || item.title);
@@ -45,6 +49,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (item.price) append(meta, 'span', 'price', `${formatter.format(item.price)} ${item.currency}`);
                 const subtitle = item.product_title ? item.title : item.category;
                 if (subtitle) append(meta, 'span', 'category', subtitle);
+            }
+            if (item.badges?.length) {
+                const badges = append(content, 'span', 'search-item-badges');
+                for (const badge of item.badges) append(badges, 'span', 'search-result-badge', badge.title);
             }
         }
         if (!list.children.length) {
