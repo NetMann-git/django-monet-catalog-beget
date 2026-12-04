@@ -1,179 +1,106 @@
-// apps/search/static/search/js/search.js
-document.addEventListener('DOMContentLoaded', function() {
-    const searchInput = document.getElementById('search-input');
-    const resultsContainer = document.getElementById('search-results');
+document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('search-container');
+    const input = document.getElementById('search-input');
+    const results = document.getElementById('search-results');
+    if (!form || !input || !results) return;
 
-    if (!searchInput) return;
-
-    const priceFormatter = new Intl.NumberFormat('ru-RU', {maximumFractionDigits: 2});
-    const formatPrice = value => {
-        const number = Number(value);
-        return Number.isFinite(number) ? priceFormatter.format(number) : '';
+    const formatter = new Intl.NumberFormat('ru-RU', {maximumFractionDigits: 2});
+    const append = (parent, tag, className, value) => {
+        const node = document.createElement(tag);
+        node.className = className;
+        if (value) node.textContent = value;
+        parent.append(node);
+        return node;
     };
+    let timer;
+    let pending;
 
-    let debounceTimer;
-
-    // Показываем популярные запросы при фокусе (если поле пустое)
-    searchInput.addEventListener('focus', function() {
-        const query = this.value.trim();
-        if (query.length === 0 && resultsContainer.children.length === 0) {
-            fetch('/search/popular/')
-                .then(response => response.json())
-                .then(data => {
-                    renderPopular(data.popular);
-                })
-                .catch(error => console.error('Ошибка загрузки популярных запросов:', error));
-        }
-    });
-
-    // Поиск по вводу (с debounce)
-    searchInput.addEventListener('input', function() {
-        clearTimeout(debounceTimer);
-        const query = this.value.trim();
-
-        if (query.length < 2) {
-            resultsContainer.style.display = 'none';
-            return;
-        }
-
-        debounceTimer = setTimeout(() => {
-            fetch(`/search/suggest/?q=${encodeURIComponent(query)}`, {
-                headers: {
-                    'X-Requested-With': 'XMLHttpRequest'
-                }
-            })
-            .then(response => response.json())
-            .then(data => {
-                renderResults(data.results, query);
-            })
-            .catch(error => console.error('Ошибка поиска:', error));
-        }, 250);
-    });
-
-    function renderResults(results, query) {
-        if (!results || results.length === 0) {
-            resultsContainer.innerHTML = '<div class="search-empty">Ничего не найдено</div>';
-            resultsContainer.style.display = 'block';
-            return;
-        }
-
-        let html = '<ul class="search-dropdown">';
-        results.forEach(item => {
-            if (item.type === 'product') {
-                html += `
-                    <li class="search-item product" data-url="${item.url}">
-                        <div class="search-item-image">
-                            ${item.image ? `<img src="${item.image}" alt="${item.title}">` : ''}
-                        </div>
-                        <div class="search-item-content">
-                            <div class="search-item-title">${highlightText(item.title, query)}</div>
-                            <div class="search-item-meta">
-                                ${item.price ? `<span class="price">${formatPrice(item.price)} ${item.currency}</span>` : ''}
-                                ${item.category ? `<span class="category">${item.category}</span>` : ''}
-                            </div>
-                            ${item.badges && item.badges.length ? `<div class="search-item-badges">${item.badges.map(b => `<span class="badge badge-${b.slug}">${b.title}</span>`).join('')}</div>` : ''}
-                        </div>
-                    </li>
-                `;
-            } else if (item.type === 'attribute') {
-                html += `
-                    <li class="search-item attribute" data-url="${item.url}">
-                        <div class="search-item-image">
-                            ${item.image ? `<img src="${item.image}" alt="${item.product_title}">` : ''}
-                        </div>
-                        <div class="search-item-content">
-                            <div class="search-item-title">${highlightText(item.title, query)}</div>
-                            <div class="search-item-meta">
-                                ${item.price ? `<span class="price">${formatPrice(item.price)} ${item.currency}</span>` : ''}
-                                <span class="search-item-type">Характеристика</span>
-                            </div>
-                        </div>
-                    </li>
-                `;
-            } else {
-                html += `
-                    <li class="search-item category" data-url="${item.url}">
-                        <span class="search-item-title">${highlightText(item.title, query)}</span>
-                        <span class="search-item-type">${item.type === 'category' ? 'Категория' : 'Бейдж'}</span>
-                    </li>
-                `;
-            }
-        });
-        html += '</ul>';
-        resultsContainer.innerHTML = html;
-        resultsContainer.style.display = 'block';
+    function close() {
+        clearTimeout(timer);
+        pending?.abort();
+        results.style.display = 'none';
+        results.replaceChildren();
     }
 
-    function renderPopular(queries) {
-        if (!queries || queries.length === 0) {
-            resultsContainer.style.display = 'none';
+    function show(items, emptyMessage) {
+        if (!items.length && !emptyMessage) return;
+        results.replaceChildren();
+        const list = append(results, 'ul', 'search-dropdown');
+        for (const item of items) {
+            const url = new URL(item.url, location.origin);
+            if (url.origin !== location.origin) continue;
+            const row = list.appendChild(document.createElement('li'));
+            const link = append(row, 'a', 'search-item');
+            link.href = url.href;
+            if (item.image) {
+                const picture = append(link, 'span', 'search-item-image');
+                const image = append(picture, 'img', '');
+                image.src = item.image;
+                image.alt = '';
+            }
+            const content = append(link, 'span', 'search-item-content');
+            append(content, 'span', 'search-item-title', item.product_title || item.title);
+            if (item.price || item.category || item.product_title) {
+                const meta = append(content, 'span', 'search-item-meta');
+                if (item.price) append(meta, 'span', 'price', `${formatter.format(item.price)} ${item.currency}`);
+                const subtitle = item.product_title ? item.title : item.category;
+                if (subtitle) append(meta, 'span', 'category', subtitle);
+            }
+        }
+        if (!list.children.length) {
+            list.remove();
+            if (!emptyMessage) return;
+            append(results, 'p', 'search-empty', emptyMessage);
+        }
+        results.style.display = 'block';
+    }
+
+    async function request(url, render) {
+        const current = new AbortController();
+        pending = current;
+        try {
+            const response = await fetch(url, {signal: current.signal});
+            if (!response.ok) return;
+            const data = await response.json();
+            if (pending === current && !current.signal.aborted) render(data);
+        } catch (error) {
+            if (error.name !== 'AbortError') console.error('Ошибка поиска по каталогу:', error);
+        }
+    }
+
+    input.addEventListener('input', () => {
+        close();
+        const query = input.value.trim();
+        if (query.length < 3) return;
+        const url = new URL(form.dataset.suggestUrl, location.origin);
+        url.searchParams.set('q', query);
+        timer = setTimeout(() => request(url, data => show(data.results || [], 'Ничего не найдено')), 250);
+    });
+    input.addEventListener('focus', () => {
+        if (input.value.trim()) return;
+        close();
+        request(form.dataset.popularUrl, data => show((data.popular || []).map(title => {
+            const url = new URL(form.action);
+            url.searchParams.set('q', title);
+            return {title, url: url.href};
+        })));
+    });
+    form.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+            if (results.contains(document.activeElement)) input.focus();
+            close();
             return;
         }
-        let html = '<ul class="search-dropdown popular">';
-        queries.forEach(q => {
-            html += `<li class="search-item popular" data-query="${q}">🔍 ${q}</li>`;
-        });
-        html += '</ul>';
-        resultsContainer.innerHTML = html;
-        resultsContainer.style.display = 'block';
-    }
-
-    // Подсветка совпадений
-    function highlightText(text, query) {
-        if (!query) return text;
-        const regex = new RegExp(`(${query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
-        return text.replace(regex, '<mark>$1</mark>');
-    }
-
-    // Клик по результату – переход по ссылке
-    document.addEventListener('click', function(e) {
-        const item = e.target.closest('.search-item');
-        if (item) {
-            if (item.classList.contains('popular')) {
-                const query = item.dataset.query;
-                window.location.href = `/catalog/?q=${encodeURIComponent(query)}`;
-                return;
-            }
-            if (item.dataset.url) {
-                window.location.href = item.dataset.url;
-            }
-        } else if (!e.target.closest('#search-container')) {
-            resultsContainer.style.display = 'none';
-        }
+        if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+        const links = Array.from(results.querySelectorAll('a'));
+        if (!links.length) return;
+        event.preventDefault();
+        const index = links.indexOf(document.activeElement);
+        const next = index === -1 ? (event.key === 'ArrowDown' ? 0 : links.length - 1)
+            : (index + (event.key === 'ArrowDown' ? 1 : -1) + links.length) % links.length;
+        links[next].focus();
     });
-
-    // Клавиатура (↓ ↑ Enter Esc)
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape') {
-            resultsContainer.style.display = 'none';
-            searchInput.blur();
-        }
-        if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-            e.preventDefault();
-            const items = resultsContainer.querySelectorAll('.search-item');
-            if (!items.length) return;
-            let currentIndex = Array.from(items).findIndex(el => el.classList.contains('active'));
-            if (e.key === 'ArrowDown') {
-                if (currentIndex < items.length - 1) currentIndex++;
-                else currentIndex = 0;
-            } else {
-                if (currentIndex > 0) currentIndex--;
-                else currentIndex = items.length - 1;
-            }
-            items.forEach(el => el.classList.remove('active'));
-            items[currentIndex].classList.add('active');
-            items[currentIndex].scrollIntoView({ block: 'nearest' });
-        }
-        if (e.key === 'Enter') {
-            const active = resultsContainer.querySelector('.search-item.active');
-            if (active) {
-                if (active.classList.contains('popular')) {
-                    const query = active.dataset.query;
-                    window.location.href = `/catalog/?q=${encodeURIComponent(query)}`;
-                } else if (active.dataset.url) {
-                    window.location.href = active.dataset.url;
-                }
-            }
-        }
+    form.addEventListener('focusout', event => {
+        if (!form.contains(event.relatedTarget)) close();
     });
 });

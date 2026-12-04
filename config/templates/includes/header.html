@@ -31,10 +31,10 @@
 
         <div class="header-actions">
             <div class="calc-nav-desktop">{% include 'includes/calculator_menu.html' %}</div>
-            <div id="search-container" class="header-search">
-                <input type="text" id="search-input" placeholder="Поиск по каталогу..." autocomplete="off" aria-label="Поиск по каталогу">
-                <div id="search-results" class="search-results" style="display:none;"></div>
-            </div>
+            <form id="search-container" class="header-search" role="search" method="get" action="{% url 'catalog:catalog' %}" data-suggest-url="{% url 'search:suggest' %}" data-popular-url="{% url 'search:popular' %}">
+                <input type="search" name="q" id="search-input" placeholder="Поиск по каталогу..." autocomplete="off" maxlength="255" aria-label="Поиск автомобилей" aria-controls="search-results">
+                <div id="search-results" class="search-results" aria-live="polite"></div>
+            </form>
 
             <button type="button" class="mobile-menu-toggle" aria-label="Открыть меню" aria-expanded="false" data-mobile-menu-toggle>
                 <span></span>

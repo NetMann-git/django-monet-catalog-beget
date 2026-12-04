@@ -23,8 +23,8 @@ def suggest(request):
     AJAX-эндпоинт для автодополнения поиска.
     Возвращает JSON со списком товаров, категорий, бейджей.
     """
-    query = request.GET.get('q', '').strip()
-    if len(query) < 2:
+    query = request.GET.get('q', '').strip()[:255]
+    if len(query) < 3:
         return JsonResponse({'results': []}, status=200)
 
     # Вызываем сервис
