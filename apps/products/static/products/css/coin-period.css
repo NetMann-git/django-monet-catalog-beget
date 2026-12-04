@@ -22,3 +22,17 @@
   font-size: .75rem;
 }
 .coin-period-pages { align-items: center; }
+
+.coin-period-sort {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: .5rem;
+  margin-inline-start: auto;
+  max-width: 100%;
+}
+.coin-period-sort select { max-width: 100%; }
+@media (max-width: 44rem) {
+  .coin-period-sort { flex-basis: 100%; order: -1; }
+}

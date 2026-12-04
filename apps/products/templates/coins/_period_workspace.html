@@ -1,11 +1,44 @@
 {% load l10n %}
-<form method="get" class="coin-filter" role="search" aria-label="Поиск монет периода">
-  <label for="coin-search">Название или номер KM</label>
-  <input type="search" name="q" id="coin-search" value="{{ query }}" maxlength="100">
-  <input type="hidden" name="sort" value="{{ sort }}">
-  <button type="submit">Найти</button>
-  {% if selected_year is not None %}<input type="hidden" name="year" value="{{ selected_year|unlocalize }}">{% endif %}
-  {% if query %}<a href="?sort={{ sort }}{% if selected_year is not None %}&amp;year={{ selected_year|unlocalize }}{% endif %}">Сбросить поиск</a>{% endif %}
+<form method="get" class="coin-filter" data-catalog-sort-form>
+  <input type="hidden" name="type" value="{{ active }}">
+  {% if query %}
+    <input type="hidden" name="q" value="{{ query }}">
+    <a href="?type={{ active }}&amp;sort={{ sort }}{% if selected_year is not None %}&amp;year={{ selected_year|unlocalize }}{% endif %}{% if selected_denomination %}&amp;denomination={{ selected_denomination.pk }}{% endif %}">Сбросить поиск</a>
+  {% endif %}
+  {% if denomination_options %}
+  <label for="coin-denomination">Номинал</label>
+  <select name="denomination" id="coin-denomination">
+    <option value="">Все номиналы</option>
+    {% for currency in currencies %}
+      {% if currency.denominations.all %}
+        <optgroup label="{{ currency.name }}">
+          {% for denomination in currency.denominations.all %}
+            <option value="{{ denomination.pk }}"{% if denomination == selected_denomination %} selected{% endif %}>{{ denomination.name }}</option>
+          {% endfor %}
+        </optgroup>
+      {% endif %}
+    {% endfor %}
+  </select>
+  {% endif %}
+  {% if issue_years %}
+  <label for="coin-year">Год выпуска</label>
+  <select name="year" id="coin-year">
+    <option value="">Все годы</option>
+    {% for year in issue_years %}
+      <option value="{{ year|unlocalize }}"{% if year == selected_year %} selected{% endif %}>{{ year|unlocalize }}</option>
+    {% endfor %}
+  </select>
+  {% endif %}
+  <div class="coin-period-sort">
+    <label for="coin-sort">Сортировка</label>
+    <select name="sort" id="coin-sort">
+      <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
+      <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
+      <option value="year-asc"{% if sort == "year-asc" %} selected{% endif %}>Год по возрастанию</option>
+      <option value="year-desc"{% if sort == "year-desc" %} selected{% endif %}>Год по убыванию</option>
+    </select>
+  </div>
+  <button type="submit" class="catalog-sort-submit">Показать</button>
 </form>
 
 <nav class="coin-tabs" data-catalog-replace-links aria-label="Категории чекана">
@@ -15,41 +48,6 @@
     {% endfor %}
   </ul>
 </nav>
-
-  <form method="get" class="coin-filter" data-catalog-sort-form>
-    <input type="hidden" name="type" value="{{ active }}">
-    {% if query %}<input type="hidden" name="q" value="{{ query }}">{% endif %}
-    {% if denomination_options %}
-    <label for="coin-denomination">Номинал</label>
-    <select name="denomination" id="coin-denomination">
-      <option value="">Все номиналы</option>
-      {% for currency in currencies %}
-        {% if currency.denominations.all %}
-          <optgroup label="{{ currency.name }}">
-            {% for denomination in currency.denominations.all %}
-              <option value="{{ denomination.pk }}"{% if denomination == selected_denomination %} selected{% endif %}>{{ denomination.name }}</option>
-            {% endfor %}
-          </optgroup>
-        {% endif %}
-      {% endfor %}
-    </select>
-    {% endif %}
-    {% if issue_years %}
-    <label for="coin-year">Год выпуска</label>
-    <select name="year" id="coin-year">
-      <option value="">Все годы</option>
-      {% for year in issue_years %}
-        <option value="{{ year|unlocalize }}"{% if year == selected_year %} selected{% endif %}>{{ year|unlocalize }}</option>
-      {% endfor %}
-    </select>
-    {% endif %}
-    <label for="coin-sort">Сортировка</label>
-    <select name="sort" id="coin-sort">
-      <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
-      <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
-    </select>
-    <button type="submit" class="catalog-sort-submit">Показать</button>
-  </form>
 
 <div id="catalog-results" class="countries coin-period-grid" tabindex="-1">
   {% for card in cards %}

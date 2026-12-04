@@ -2,7 +2,7 @@ import re
 from fractions import Fraction
 
 from django.core.paginator import Paginator
-from django.db.models import Case, Count, F, IntegerField, When
+from django.db.models import Case, Count, F, IntegerField, Max, Min, When
 from django.shortcuts import get_object_or_404, render
 from django.utils.cache import patch_vary_headers
 
@@ -83,6 +83,15 @@ def matches_coin_query(title, catalog_number, query):
     return folded_query in catalog_number.casefold()
 
 
+def coin_year_order(coin, descending):
+    year = coin.sort_year
+    if year is None:
+        years = [int(value) for value in re.findall(r"(?<!\d)\d{1,4}(?!\d)", coin.issue_range)]
+        if years:
+            year = max(years) if descending else min(years)
+    return year is None, -(year or 0) if descending else (year or 0), coin.title, coin.pk
+
+
 def period_detail(request, country_slug, period_slug):
     period = get_object_or_404(
         Period.objects.select_related("country__continent").prefetch_related("currency_systems__denominations"),
@@ -122,7 +131,9 @@ def period_detail(request, country_slug, period_slug):
         categories.insert(0, ("all", "Все категории"))
     if active not in dict(categories):
         active = "all" if has_search_filters else CoinType.Category.REGULAR
-    sort = "desc" if request.GET.get("sort") == "desc" else "asc"
+    sort = request.GET.get("sort", "asc")
+    if sort not in {"asc", "desc", "year-asc", "year-desc"}:
+        sort = "asc"
     denomination_id = request.GET.get("denomination", "")
     currencies = period.currency_systems.all()
     denomination_options = [
@@ -136,7 +147,15 @@ def period_detail(request, country_slug, period_slug):
     if denomination_id in denominations_by_id:
         visible_types = visible_types.filter(denomination_id=denomination_id)
 
-    if denomination_options:
+    visible_types = visible_types.select_related("denomination__currency_system")
+    if sort in {"year-asc", "year-desc"}:
+        descending = sort == "year-desc"
+        aggregate = Max if descending else Min
+        visible_types = sorted(
+            visible_types.annotate(sort_year=aggregate("issues__year")),
+            key=lambda coin: coin_year_order(coin, descending),
+        )
+    elif denomination_options:
         ordered = sorted(denomination_options, key=lambda item: denomination_order(item, sort == "desc"))
         rank = Case(
             *(When(denomination_id=item.pk, then=index) for index, item in enumerate(ordered)),
@@ -144,7 +163,7 @@ def period_detail(request, country_slug, period_slug):
         )
         visible_types = visible_types.order_by(rank, "title", "pk")
 
-    page = Paginator(visible_types.select_related("denomination__currency_system"), 48).get_page(
+    page = Paginator(visible_types, 48).get_page(
         request.GET.get("page")
     )
     cards = []
