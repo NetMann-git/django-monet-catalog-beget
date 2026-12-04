@@ -1,0 +1,23 @@
+{% for group in navigation_groups %}
+  <details name="coin-sidebar-continent"{% if group.expanded %} open{% endif %}>
+    <summary>{{ group.continent.name|default:"Без континента" }}</summary>
+    {% for country in group.countries %}
+      <details class="coin-sidebar__country" name="coin-sidebar-country"{% if country.pk == current_period.country_id %} open{% endif %}>
+        <summary>{{ country.name }}</summary>
+        <ul>
+          {% for period in country.catalog_periods %}
+            <li>
+              <a href="{% url 'coin_period' country.slug period.slug %}"{% if period.pk == current_period.pk %} aria-current="true"{% endif %}>
+                {{ period.name }}{% if period.catalog_years %}<small>{{ period.catalog_years }}</small>{% endif %}
+              </a>
+            </li>
+          {% empty %}
+            <li>Периодов пока нет.</li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endfor %}
+  </details>
+{% empty %}
+  <p>Стран пока нет.</p>
+{% endfor %}

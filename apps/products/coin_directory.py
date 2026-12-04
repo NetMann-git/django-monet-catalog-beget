@@ -20,11 +20,11 @@ def period_order(period):
     return (False, -start, -end, period.name.casefold(), period.pk)
 
 
-def index(request):
+def catalog_country_groups(include_counts=False):
     continents = list(Continent.objects.all())
-    countries = Country.objects.annotate(
-        coin_count=Count("periods__currency_systems__denominations__coin_types")
-    ).prefetch_related("periods")
+    countries = Country.objects.prefetch_related("periods")
+    if include_counts:
+        countries = countries.annotate(coin_count=Count("periods__currency_systems__denominations__coin_types"))
     grouped = {continent.pk: [] for continent in continents}
     unassigned = []
     for country in sorted(countries, key=lambda item: (
@@ -34,11 +34,17 @@ def index(request):
         country.flag_code = COUNTRY_FLAGS.get(country.slug)
         grouped.get(country.continent_id, unassigned).append(country)
 
+    groups = [
+        {"continent": continent, "countries": grouped[continent.pk]}
+        for continent in continents if grouped[continent.pk]
+    ]
+    return groups, unassigned
+
+
+def index(request):
+    groups, unassigned = catalog_country_groups(include_counts=True)
     return render(request, "coins/index.html", {
-        "groups": [
-            {"continent": continent, "countries": grouped[continent.pk]}
-            for continent in continents if grouped[continent.pk]
-        ],
+        "groups": groups,
         "unassigned": unassigned,
         "filters": catalog_filters({})[1],
     })

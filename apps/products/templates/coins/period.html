@@ -12,9 +12,7 @@
 <p id="catalog-request-status" role="status" aria-live="polite"></p>
 <div id="catalog-request-error" role="alert" hidden>Не удалось обновить список монет. <button id="catalog-retry" type="button">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
 <div class="coin-catalog-columns">
-  <aside class="coin-catalog-sidebar" aria-label="Фильтры монет">
-    {% include "coins/_catalog_filter_form.html" with query="" %}
-  </aside>
+  {% include "coins/_catalog_sidebar.html" with query="" %}
   <div id="catalog-workspace" class="coin-catalog-content" data-catalog-period>
     {% include "coins/_period_workspace.html" %}
   </div>

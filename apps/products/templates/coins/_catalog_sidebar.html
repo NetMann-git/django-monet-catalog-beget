@@ -1,0 +1,15 @@
+{% load coin_navigation %}
+<aside class="coin-catalog-sidebar coin-sidebar" aria-label="Навигация и фильтры монет">
+  <div class="coin-sidebar__switcher" role="group" aria-label="Панель каталога">
+    <input type="radio" name="coin-sidebar-panel" id="coin-sidebar-navigation" aria-controls="coin-sidebar-navigation-panel"{% if not live %} checked{% endif %}>
+    <input type="radio" name="coin-sidebar-panel" id="coin-sidebar-filters" aria-controls="coin-sidebar-filter-panel"{% if live %} checked{% endif %}>
+    <label for="coin-sidebar-navigation">Страны и периоды</label>
+    <label for="coin-sidebar-filters">Фильтры</label>
+    <nav id="coin-sidebar-navigation-panel" class="coin-sidebar__navigation" aria-label="Страны и периоды">
+      {% coin_catalog_navigation %}
+    </nav>
+    <div id="coin-sidebar-filter-panel">
+      {% include "coins/_catalog_filter_form.html" %}
+    </div>
+  </div>
+</aside>

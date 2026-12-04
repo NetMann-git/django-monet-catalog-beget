@@ -4,9 +4,7 @@
 {% block coin_search %}{% endblock %}
 {% block content %}
 <div class="coin-catalog-columns">
-  <aside class="coin-catalog-sidebar" aria-label="Фильтры монет">
-    {% include "coins/_catalog_filter_form.html" %}
-  </aside>
+  {% include "coins/_catalog_sidebar.html" %}
   <div class="coin-catalog-content">
 <h1>Справочник монет</h1>
 <p><a href="{% url 'coin_search' %}">Поиск монет и фильтры</a></p>
