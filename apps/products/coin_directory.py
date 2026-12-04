@@ -2,6 +2,7 @@ import re
 from fractions import Fraction
 
 from django.core.paginator import Paginator
+from django.http import JsonResponse
 from django.db.models import Case, Count, F, IntegerField, Max, Min, When
 from django.shortcuts import get_object_or_404, render
 from django.utils.cache import patch_vary_headers
@@ -268,14 +269,19 @@ def catalog_filters(params):
     years = CoinIssue.objects.filter(coin_type__in=coins, year__isnull=False)
     year_options = years.order_by("-year").values_list("year", flat=True).distinct()
     year = add_filter("year", "Год выпуска", ((year, str(year)) for year in year_options))
-    categories = [*CoinType.Category.choices, ("uncategorized", "Без категории")]
-    category = add_filter("type", "Вид чекана", categories)
-    metals = coins.exclude(metal="").order_by("metal").values_list("metal", flat=True).distinct()
-    metal = add_filter("metal", "Материал", ((metal, metal) for metal in metals))
     if year is not None:
         coins = coins.filter(pk__in=years.filter(year=year).order_by().values("coin_type_id"))
+
+    available_categories = set(coins.order_by().values_list("category", flat=True).distinct())
+    categories = [(code, label) for code, label in CoinType.Category.choices if code in available_categories]
+    if "" in available_categories:
+        categories.append(("uncategorized", "Без категории"))
+    category = add_filter("type", "Вид чекана", categories)
     if category is not None:
         coins = coins.filter(category="" if category == "uncategorized" else category)
+
+    metals = coins.exclude(metal="").order_by("metal").values_list("metal", flat=True).distinct()
+    metal = add_filter("metal", "Материал", ((metal, metal) for metal in metals))
     if metal is not None:
         coins = coins.filter(metal=metal)
 
@@ -291,6 +297,11 @@ def search(request):
         return response
 
     coins, filters, active = catalog_filters(request.GET)
+    if mode == "filters":
+        response = JsonResponse({"filters": filters})
+        patch_vary_headers(response, ("X-Catalog-Mode",))
+        return response
+
 
     if query:
         matching = [

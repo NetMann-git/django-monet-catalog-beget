@@ -13,5 +13,6 @@
       </div>
     {% endfor %}
   </div>
+  {% if not live %}<p data-coin-filter-status role="status" hidden></p>{% endif %}
   <button type="submit">Применить фильтры</button>
 </form>
