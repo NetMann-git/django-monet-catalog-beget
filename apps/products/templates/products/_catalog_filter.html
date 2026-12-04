@@ -5,6 +5,7 @@
 {% for key, value in preserved_filters %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
 <input type="hidden" name="sort" value="{{ selected_sort }}">
 <div class="catalog-compact__primary">
+<div><label for="catalog-query">Поиск авто</label><input type="search" name="q" id="catalog-query" value="{{ search_query }}" placeholder="Название, модель, год или артикул"></div>
 <div><label for="catalog-brand">Марка</label><select id="catalog-brand" name="brand"><option value="">Все марки</option>{% for brand in brands %}<option value="{{ brand.pk }}" {% if selected_brand|stringformat:'s' == brand.pk|stringformat:'s' %}selected{% endif %}>{{ brand.name }}</option>{% endfor %}</select></div>
 <div><label for="catalog-model">Модель</label><select id="catalog-model" name="model"><option value="">Все модели</option>{% for model in catalog_models %}<option value="{{ model.pk }}" data-brand="{{ model.brand_id }}" {% if selected_model|stringformat:'s' == model.pk|stringformat:'s' %}selected{% endif %}>{{ model.brand.name }} {{ model.name }}</option>{% endfor %}</select></div>
 <div><label for="catalog-year">Год выпуска</label><select id="catalog-year" name="year"><option value="">Любой год</option>{% for year in catalog_years %}<option value="{{ year }}" {% if selected_year|stringformat:'s' == year|stringformat:'s' %}selected{% endif %}>{{ year }}</option>{% endfor %}</select></div>
@@ -15,7 +16,6 @@
 <fieldset><legend>Объём двигателя, л</legend><div class="catalog-compact__range"><input type="number" min="0" step="any" name="engine_volume_min" placeholder="от" aria-label="Объём двигателя, л от" value="{{ selected_engine_volume_min }}"><input type="number" min="0" step="any" name="engine_volume_max" placeholder="до" aria-label="Объём двигателя, л до" value="{{ selected_engine_volume_max }}"></div></fieldset>
 <fieldset><legend>Мощность, л.с.</legend><div class="catalog-compact__range"><input type="number" min="0" step="any" name="power_min" placeholder="от" aria-label="Мощность, л.с. от" value="{{ selected_power_min }}"><input type="number" min="0" step="any" name="power_max" placeholder="до" aria-label="Мощность, л.с. до" value="{{ selected_power_max }}"></div></fieldset>
 <div><label for="catalog-fuel">Тип топлива</label><select id="catalog-fuel" name="fuel_type"><option value="">Любой тип</option>{% for value in fuel_values %}<option value="{{ value.pk }}" {% if selected_fuel_type|stringformat:'s' == value.pk|stringformat:'s' %}selected{% endif %}>{{ value.value }}</option>{% endfor %}</select></div>
-<div><label for="catalog-query">Поиск по названию</label><input type="search" name="q" id="catalog-query" value="{{ search_query }}" placeholder="Название автомобиля"></div>
 </div></details>
 {% if filter_errors %}<div class="catalog-filter-errors" role="alert">{% for error in filter_errors %}<p>{{ error }}</p>{% endfor %}</div>{% endif %}
 <div class="catalog-compact__actions"><button type="submit">Показать автомобили</button><a class="catalog-filter-reset" href="?">Сбросить</a></div>

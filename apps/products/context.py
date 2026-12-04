@@ -60,7 +60,7 @@ class CatalogContextBuilder:
             filters.power_min or filters.power_max,
         ))
         context["advanced_filters_open"] = any((
-            filters.query, filters.fuel_type, filters.engine_volume_min,
+            filters.fuel_type, filters.engine_volume_min,
             filters.engine_volume_max, filters.power_min, filters.power_max,
         ))
         context["preserved_filters"] = [

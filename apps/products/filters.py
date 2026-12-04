@@ -1,8 +1,8 @@
 """Проверка и применение параметров фильтра каталога автомобилей."""
 
+from collections import defaultdict
 from decimal import Decimal, InvalidOperation
 
-from django.db import connection
 from django.db.models.functions import Lower
 
 from apps.products.models import AttributeValue, Brand, CarModel, ProductAttribute
@@ -68,6 +68,30 @@ class CatalogFilter:
         "price": "цена", "mileage": "пробег",
         "engine_volume": "объём двигателя", "power": "мощность",
     }
+
+    def _filter_search(self, queryset):
+        words = self.query.casefold().replace("ё", "е").split()
+        year_words = {word for word in words if len(word) == 4 and word.isascii() and word.isdecimal()}
+        found_years = defaultdict(set)
+        if year_words:
+            years = ProductAttribute.objects.filter(
+                product_id__in=queryset.order_by().values("pk"),
+                attribute_type__slug="year",
+                attribute_value__value__in=year_words,
+            ).values_list("product_id", "attribute_value__value")
+            for product_id, year in years:
+                found_years[product_id].add(year)
+
+        matching_ids = []
+        rows = queryset.order_by().values_list(
+            "pk", "title", "brand__name", "car_model__name", "article",
+            "short_description", "description",
+        )
+        for product_id, *fields in rows.iterator(chunk_size=2000):
+            text = " ".join(field for field in fields if field).casefold().replace("ё", "е")
+            if all(word in text or word in found_years.get(product_id, ()) for word in words):
+                matching_ids.append(product_id)
+        return queryset.filter(pk__in=matching_ids)
 
     @staticmethod
     def _attribute_products(slug, value_ids):
@@ -148,15 +172,7 @@ class CatalogFilter:
                 ))
 
         if self.query:
-            if connection.vendor == "sqlite" and not self.query.isascii():
-                # SQLite LIKE ignores case only for ASCII. Compare Unicode
-                # titles in Python, preserving the remaining queryset filters.
-                needle = self.query.casefold()
-                matching_ids = [pk for pk, title in queryset.values_list("pk", "title")
-                                if needle in title.casefold()]
-                queryset = queryset.filter(pk__in=matching_ids)
-            else:
-                queryset = queryset.filter(title__icontains=self.query)
+            queryset = self._filter_search(queryset)
 
         if self.sort == "price_asc":
             queryset = queryset.order_by("price", "pk")
