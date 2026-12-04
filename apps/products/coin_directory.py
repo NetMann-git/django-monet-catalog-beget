@@ -147,7 +147,10 @@ def period_detail(request, country_slug, period_slug):
     counts = dict(
         coin_types.order_by().values_list("category").annotate(total=Count("pk"))
     )
-    categories = list(CoinType.Category.choices)
+    categories = [
+        (code, label) for code, label in CoinType.Category.choices
+        if code != CoinType.Category.PATTERN or counts.get(code)
+    ]
     if counts.get(""):
         categories.append(("uncategorized", "Без категории"))
 

@@ -531,6 +531,11 @@
         "slug": "100-schilling",
         "name": "100 шиллингов",
         "source": "https://ru.ucoin.net/catalog/?country=austria&period=242"
+      },
+      {
+        "slug": "unspecified-pattern",
+        "name": "Номинал не указан",
+        "source": "https://ru.ucoin.net/catalog/?country=austria&period=242&type=4"
       }
     ]
   },

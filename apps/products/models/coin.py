@@ -9,6 +9,7 @@ class CoinType(models.Model):
         REGULAR = "1", "Регулярный чекан"
         COMMEMORATIVE = "2", "Юбилейные монеты"
         COLLECTOR = "3", "Коллекционные монеты"
+        PATTERN = "4", "Пробные монеты"
 
     category = models.CharField(
         "Категория чекана", max_length=1, choices=Category.choices, blank=True,
