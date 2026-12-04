@@ -1,7 +1,23 @@
 {% load l10n %}
-<div class="coin-catalog-columns">
-  <aside class="coin-catalog-sidebar" aria-label="Фильтры монет">
-<form method="get" class="coin-filter coin-search-form" id="coin-period-filter-form" data-catalog-sort-form>
+<div class="coin-period-sort">
+  <label for="coin-sort">Сортировка</label>
+  <select name="sort" id="coin-sort" form="coin-period-filter-form">
+    <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
+    <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
+    <option value="year-asc"{% if sort == "year-asc" %} selected{% endif %}>Год по возрастанию</option>
+    <option value="year-desc"{% if sort == "year-desc" %} selected{% endif %}>Год по убыванию</option>
+  </select>
+</div>
+
+<nav class="coin-tabs" data-catalog-replace-links aria-label="Категории чекана">
+  <ul>
+    {% for tab in tabs %}
+      <li><a href="?type={{ tab.code }}&amp;sort={{ sort }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_year is not None %}&amp;year={{ selected_year|unlocalize }}{% endif %}{% if selected_denomination %}&amp;denomination={{ selected_denomination.pk }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
+    {% endfor %}
+  </ul>
+</nav>
+
+<form method="get" class="coin-filter" id="coin-period-filter-form" data-catalog-sort-form>
   <input type="hidden" name="type" value="{{ active }}">
   {% if query %}
     <input type="hidden" name="q" value="{{ query }}">
@@ -34,26 +50,6 @@
   <button type="submit" class="catalog-sort-submit">Показать</button>
 </form>
 
-<nav class="coin-tabs" data-catalog-replace-links aria-label="Категории чекана">
-  <ul>
-    {% for tab in tabs %}
-      <li><a href="?type={{ tab.code }}&amp;sort={{ sort }}{% if query %}&amp;q={{ query|urlencode }}{% endif %}{% if selected_year is not None %}&amp;year={{ selected_year|unlocalize }}{% endif %}{% if selected_denomination %}&amp;denomination={{ selected_denomination.pk }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
-    {% endfor %}
-  </ul>
-</nav>
-
-
-  </aside>
-  <div class="coin-catalog-content">
-  <div class="coin-period-sort">
-    <label for="coin-sort">Сортировка</label>
-    <select name="sort" id="coin-sort" form="coin-period-filter-form">
-      <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
-      <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
-      <option value="year-asc"{% if sort == "year-asc" %} selected{% endif %}>Год по возрастанию</option>
-      <option value="year-desc"{% if sort == "year-desc" %} selected{% endif %}>Год по убыванию</option>
-    </select>
-  </div>
 <div id="catalog-results" class="countries coin-period-grid" tabindex="-1">
   {% for card in cards %}
     {% with coin_type=card.coin %}
@@ -73,5 +69,3 @@
     </ul>
   </nav>
 {% endif %}
-  </div>
-</div>
