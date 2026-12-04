@@ -17,7 +17,12 @@
         "weight_g": "1.6",
         "diameter_mm": "17",
         "thickness_mm": "1",
-        "edge": "Гладкий"
+        "edge": "Гладкий",
+        "obverse_description": "Голова австрийского гербового орла в башенной короне, вправо.",
+        "reverse_description": "Крупная цифра 1, под ней название денежной единицы и год чеканки.",
+        "obverse_designer": "Генрих Цита",
+        "reverse_designer": "Генрих Цита",
+        "orientation": "Медальное (↑↑)"
       },
       "issues": [
         {
@@ -136,7 +141,12 @@
         "weight_g": "3.3",
         "diameter_mm": "19",
         "thickness_mm": "1.41",
-        "edge": "Гладкий"
+        "edge": "Гладкий",
+        "obverse_description": "Костыльный крест в центре. По краю название страны, внизу год чеканки.",
+        "reverse_description": "Крупная цифра 2. Название денежной единицы расположено по нижней дуге.",
+        "obverse_designer": "Филипп Хойслер",
+        "reverse_designer": "Филипп Хойслер",
+        "orientation": "Медальное (↑↑)"
       },
       "issues": [
         {
@@ -234,7 +244,12 @@
         "weight_g": "3",
         "diameter_mm": "17",
         "thickness_mm": "1.5",
-        "edge": "Гладкий"
+        "edge": "Гладкий",
+        "obverse_description": "Костыльный крест в центре. По краю название страны, внизу год чеканки.",
+        "reverse_description": "Крупная цифра 5. Название денежной единицы расположено по нижней дуге.",
+        "obverse_designer": "Филипп Хойслер",
+        "reverse_designer": "Филипп Хойслер",
+        "orientation": "Медальное (↑↑)"
       },
       "issues": [
         {
@@ -297,7 +312,12 @@
         "weight_g": "4.5",
         "diameter_mm": "22",
         "thickness_mm": "1.54",
-        "edge": "Гладкий"
+        "edge": "Гладкий",
+        "obverse_description": "Тиролька в шляпе смотрит вправо. На заднем плане горы.",
+        "reverse_description": "Номинал и год чеканки в венке из горечавки и эдельвейса.",
+        "obverse_designer": "Генрих Цита",
+        "reverse_designer": "Генрих Цита",
+        "orientation": "Медальное (↑↑)"
       },
       "issues": [
         {
@@ -339,7 +359,11 @@
         "weight_g": "5.5",
         "diameter_mm": "24",
         "thickness_mm": "1.6",
-        "edge": "Гладкий"
+        "edge": "Гладкий",
+        "obverse_description": "Двуглавый орёл с нимбами и австрийским щитком на груди. Год чеканки разделён хвостом орла.",
+        "reverse_description": "Цифра 50 в квадратной рамке. Название страны и номинал идут по окружности.",
+        "obverse_designer": "Гудрун Баудиш",
+        "reverse_designer": "Михаэль Повольни"
       },
       "issues": [
         {
@@ -369,7 +393,12 @@
         "weight_g": "5.5",
         "diameter_mm": "24",
         "thickness_mm": "1.5",
-        "edge": "Гладкий"
+        "edge": "Гладкий",
+        "obverse_description": "Двуглавый орёл с австрийским щитком на груди. Внизу сокращённое обозначение номинала.",
+        "reverse_description": "Крупная цифра 50, сверху название денежной единицы, снизу год чеканки.",
+        "obverse_designer": "Гудрун Баудиш",
+        "reverse_designer": "Михаэль Повольни",
+        "orientation": "Медальное (↑↑)"
       },
       "issues": [
         {
@@ -405,7 +434,13 @@
         "composition": "Серебро 0.640",
         "weight_g": "3",
         "diameter_mm": "19",
-        "thickness_mm": "1.3"
+        "thickness_mm": "1.3",
+        "obverse_description": "Австрийский щит в центре. Название республики идёт по окружности.",
+        "reverse_description": "Дробь ½ в ромбовидной рамке. Вокруг указан номинал словами, внизу год чеканки.",
+        "obverse_designer": "Филипп Хойслер",
+        "reverse_designer": "Филипп Хойслер",
+        "edge": "Рифлёный",
+        "orientation": "Медальное (↑↑)"
       },
       "issues": [
         {
@@ -439,7 +474,13 @@
         "composition": "Серебро 0.800",
         "weight_g": "7",
         "diameter_mm": "26",
-        "thickness_mm": "1.65"
+        "thickness_mm": "1.65",
+        "obverse_description": "Здание австрийского парламента в Вене. Внизу год чеканки и подпись автора.",
+        "reverse_description": "Австрийский щит на фоне ветвей. Номинал написан словами над и под щитом.",
+        "obverse_designer": "Генрих Цита",
+        "reverse_designer": "Генрих Цита",
+        "edge": "Рифлёный",
+        "orientation": "Медальное (↑↑)"
       },
       "issues": [
         {
@@ -467,7 +508,13 @@
         "composition": "Серебро 0.640",
         "weight_g": "6",
         "diameter_mm": "25",
-        "thickness_mm": "1.5"
+        "thickness_mm": "1.5",
+        "obverse_description": "Здание австрийского парламента в Вене. Название республики по окружности, год чеканки внизу.",
+        "reverse_description": "Австрийский щит на фоне ветвей. Номинал написан словами над и под щитом.",
+        "obverse_designer": "Генрих Цита",
+        "reverse_designer": "Генрих Цита",
+        "edge": "Рифлёный",
+        "orientation": "Медальное (↑↑)"
       },
       "issues": [
         {
@@ -508,7 +555,13 @@
         "composition": "Медно-никелевый сплав",
         "weight_g": "7",
         "diameter_mm": "26",
-        "thickness_mm": "1.7"
+        "thickness_mm": "1.7",
+        "obverse_description": "Крупная цифра 1 на фоне двух колосьев.",
+        "reverse_description": "Двуглавый орёл с нимбами и австрийским щитком на груди. Год чеканки разделён хвостом орла.",
+        "obverse_designer": "Михаэль Повольни",
+        "reverse_designer": "Гудрун Баудиш",
+        "edge": "Рифлёный",
+        "orientation": "Медальное (↑↑)"
       },
       "issues": [
         {
@@ -543,7 +596,14 @@
         "composition": "Серебро 0.835",
         "weight_g": "15",
         "diameter_mm": "31",
-        "thickness_mm": "2.3"
+        "thickness_mm": "2.3",
+        "obverse_description": "Двуглавый орёл с нимбами и австрийским щитком на груди. Название страны и номинал идут по окружности.",
+        "reverse_description": "Богоматерь Мариацелльская в богато украшенном одеянии. Год чеканки внизу.",
+        "obverse_designer": "Михаэль Повольни",
+        "reverse_designer": "Эдвин Гринауэр",
+        "edge": "Гладкий с надписью",
+        "orientation": "Медальное (↑↑)",
+        "edge_inscription": "FUENF SCHILLING"
       },
       "issues": [
         {
@@ -585,7 +645,11 @@
         "composition": "Золото 0.900",
         "weight_g": "5.88",
         "diameter_mm": "21",
-        "thickness_mm": "1.2"
+        "thickness_mm": "1.2",
+        "obverse_description": "Номинал под ветвями, внизу год чеканки и подпись автора.",
+        "reverse_description": "Гербовый орёл с серпом и молотом. Название республики разделено между верхней и нижней частями монеты.",
+        "obverse_designer": "Арнольд Хартиг",
+        "reverse_designer": "Арнольд Хартиг"
       },
       "issues": [
         {
@@ -661,7 +725,11 @@
         "composition": "Золото 0.900",
         "weight_g": "5.88",
         "diameter_mm": "21",
-        "thickness_mm": "1.2"
+        "thickness_mm": "1.2",
+        "obverse_description": "Двуглавый орёл с нимбами и австрийским щитком на груди. Название страны и номинал идут по окружности.",
+        "reverse_description": "Святой Леопольд держит модель церкви и знамя. Год чеканки внизу.",
+        "obverse_designer": "Йозеф Принц",
+        "reverse_designer": "Эдвин Гринауэр"
       },
       "issues": [
         {
@@ -708,7 +776,12 @@
         "metal": "Золото",
         "composition": "Золото 0.900",
         "weight_g": "23.52",
-        "diameter_mm": "33"
+        "diameter_mm": "33",
+        "obverse_description": "Гербовый орёл с серпом и молотом. Название республики разделено между верхней и нижней частями монеты.",
+        "reverse_description": "Номинал в обрамлении двух ветвей. Год чеканки внизу.",
+        "obverse_designer": "Арнольд Хартиг",
+        "reverse_designer": "Арнольд Хартиг",
+        "edge": "Рифлёный"
       },
       "issues": [
         {
@@ -783,7 +856,11 @@
         "metal": "Золото",
         "composition": "Золото 0.900",
         "weight_g": "23.52",
-        "diameter_mm": "33"
+        "diameter_mm": "33",
+        "obverse_description": "Двуглавый орёл с нимбами и австрийским щитком на груди. Название страны и номинал идут по окружности.",
+        "reverse_description": "Богоматерь Мариацелльская в богато украшенном одеянии. Год чеканки внизу.",
+        "obverse_designer": "Йозеф Принц",
+        "reverse_designer": "Эдвин Гринауэр"
       },
       "issues": [
         {
