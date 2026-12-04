@@ -1,0 +1,17 @@
+<form method="get" action="{% url 'coin_search' %}" class="coin-search-form" role="search" aria-label="Поиск и фильтры монет"{% if live %} data-catalog-sort-form{% endif %}>
+  {% include "coins/_search_query.html" with hide_button=True %}
+  <div class="coin-search-form__filters">
+    {% for filter in filters %}
+      <div>
+        <label for="coin-filter-{{ filter.name }}">{{ filter.label }}</label>
+        <select id="coin-filter-{{ filter.name }}" name="{{ filter.name }}">
+          <option value="">Любой вариант</option>
+          {% for value, label in filter.options %}
+            <option value="{{ value }}"{% if value == filter.selected %} selected{% endif %}>{{ label }}</option>
+          {% endfor %}
+        </select>
+      </div>
+    {% endfor %}
+  </div>
+  <button type="submit">Применить фильтры</button>
+</form>

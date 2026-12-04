@@ -1,20 +1,8 @@
-<form method="get" action="{% url 'coin_search' %}" class="coin-search-form" data-catalog-sort-form>
-  {% include "coins/_search_query.html" %}
-  <div class="coin-search-form__filters">
-    {% for filter in filters %}
-      <div>
-        <label for="coin-filter-{{ filter.name }}">{{ filter.label }}</label>
-        <select id="coin-filter-{{ filter.name }}" name="{{ filter.name }}">
-          <option value="">Любой вариант</option>
-          {% for value, label in filter.options %}
-            <option value="{{ value }}"{% if value == filter.selected %} selected{% endif %}>{{ label }}</option>
-          {% endfor %}
-        </select>
-      </div>
-    {% endfor %}
-  </div>
-</form>
-
+<div class="coin-catalog-columns">
+  <aside class="coin-catalog-sidebar" aria-label="Фильтры монет">
+    {% include "coins/_catalog_filter_form.html" with live=True %}
+  </aside>
+  <div class="coin-catalog-content">
 {% if chips %}
   <nav aria-label="Применённые фильтры" class="coin-search-chips" data-catalog-replace-links>
     <ul>
@@ -46,3 +34,5 @@
     </ul>
   </nav>
 {% endif %}
+  </div>
+</div>

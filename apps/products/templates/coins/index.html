@@ -1,7 +1,13 @@
 {% extends "coins/base.html" %}
 {% load static %}
 {% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}">{% endblock %}
+{% block coin_search %}{% endblock %}
 {% block content %}
+<div class="coin-catalog-columns">
+  <aside class="coin-catalog-sidebar" aria-label="Фильтры монет">
+    {% include "coins/_catalog_filter_form.html" %}
+  </aside>
+  <div class="coin-catalog-content">
 <h1>Справочник монет</h1>
 <p><a href="{% url 'coin_search' %}">Поиск монет и фильтры</a></p>
 <nav aria-label="Континенты" class="coin-continent-nav">
@@ -26,4 +32,6 @@
   <p>Страны и территории ещё не добавлены.</p>
 {% endif %}
 <p class="coin-flag-source">Флаги стран — <a href="https://flagpedia.net/">Flagpedia</a> и <a href="https://commons.wikimedia.org/wiki/Category:Flags_by_former_country">Wikimedia Commons</a> и <a href="https://ru.ucoin.net/">uCoin</a></p>
+  </div>
+</div>
 {% endblock %}

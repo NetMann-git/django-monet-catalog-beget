@@ -1,7 +1,7 @@
 {% extends "coins/base.html" %}
 {% block title %}{{ period.name }} · {{ period.country.name }}{% endblock %}
 {% load static %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}?v=56"><script defer src="{% static 'products/js/catalog.js' %}"></script>{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}?v=56"><script defer src="{% static 'products/js/catalog.js' %}?v=57"></script>{% endblock %}
 {% block content %}
 <a href="{% url 'coin_directory' %}{% if period.country.continent %}#continent-{{ period.country.continent.slug }}{% else %}#unassigned{% endif %}">Справочник монет</a>
 <h1>{{ period.country.name }} › {{ period.name }}{% if period.catalog_years %} › {{ period.catalog_years }}{% endif %}</h1>

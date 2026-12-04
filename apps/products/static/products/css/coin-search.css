@@ -75,3 +75,25 @@
 .coin-search-suggestions a:focus-visible { background: #eef4f0; }
 .coin-search-suggestions img { flex: 0 0 auto; object-fit: contain; }
 .coin-search-suggestions small { display: block; color: #435b50; }
+
+.coin-catalog-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+  align-items: start;
+  gap: 1.25rem;
+}
+.coin-catalog-sidebar, .coin-catalog-content { min-width: 0; }
+.coin-catalog-sidebar .coin-search-form {
+  margin: 0;
+  gap: .75rem;
+  padding: .85rem;
+}
+.coin-catalog-sidebar .coin-search-form__query,
+.coin-catalog-sidebar .coin-search-form__filters {
+  grid-template-columns: minmax(0, 1fr);
+}
+.coin-catalog-sidebar .coin-tabs ul { display: grid; }
+.coin-catalog-content > .coin-period-sort { margin-bottom: 1rem; }
+@media (max-width: 45rem) {
+  .coin-catalog-columns { grid-template-columns: minmax(0, 1fr); }
+}

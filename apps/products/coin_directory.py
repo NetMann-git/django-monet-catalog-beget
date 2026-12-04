@@ -39,6 +39,7 @@ def index(request):
             for continent in continents if grouped[continent.pk]
         ],
         "unassigned": unassigned,
+        "filters": catalog_filters({})[1],
     })
 
 
@@ -217,6 +218,7 @@ def type_detail(request, pk):
     issues = list(coin_type.issues.order_by(F("year").desc(nulls_last=True), "mint", "variety", "pk"))
     return render(request, "coins/type.html", {
         "coin_type": coin_type,
+        "filters": catalog_filters({})[1],
         "period": period,
         "photos": list(coin_photos(coin_type, period)),
         "issues": issues,
@@ -225,29 +227,24 @@ def type_detail(request, pk):
     })
 
 
-def search(request):
-    mode = request.headers.get("X-Catalog-Mode")
-    query = request.GET.get("q", "").strip()[:100]
-    if mode == "suggest" and not (query and (query[0].isdecimal() or len(query) >= 2)):
-        response = render(request, "coins/_search_suggestions.html")
-        patch_vary_headers(response, ("X-Catalog-Mode",))
-        return response
+COIN_FILTER_HIERARCHY = (
+    ("country", "Страна", "denomination__currency_system__period__country__slug",
+     "denomination__currency_system__period__country__name"),
+    ("period", "Период", "denomination__currency_system__period_id",
+     "denomination__currency_system__period__name"),
+    ("currency", "Денежная система", "denomination__currency_system_id",
+     "denomination__currency_system__name"),
+    ("denomination", "Номинал", "denomination_id", "denomination__name"),
+)
 
+
+def catalog_filters(params):
     coins = CoinType.objects.all()
-    hierarchy = (
-        ("country", "Страна", "denomination__currency_system__period__country__slug",
-         "denomination__currency_system__period__country__name"),
-        ("period", "Период", "denomination__currency_system__period_id",
-         "denomination__currency_system__period__name"),
-        ("currency", "Денежная система", "denomination__currency_system_id",
-         "denomination__currency_system__name"),
-        ("denomination", "Номинал", "denomination_id", "denomination__name"),
-    )
     filters = []
     active = {}
 
     def add_filter(name, label, options):
-        selected = request.GET.get(name, "")
+        selected = params.get(name, "")
         choices = [(str(value), value, title) for value, title in options]
         valid = {key: (value, title) for key, value, title in choices}
         if selected in valid:
@@ -261,7 +258,7 @@ def search(request):
         })
         return value
 
-    for name, label, field, title_field in hierarchy:
+    for name, label, field, title_field in COIN_FILTER_HIERARCHY:
         options = coins.order_by(title_field, field).values_list(field, title_field).distinct()
         value = add_filter(name, label, options)
         if value is not None:
@@ -280,6 +277,19 @@ def search(request):
         coins = coins.filter(category="" if category == "uncategorized" else category)
     if metal is not None:
         coins = coins.filter(metal=metal)
+
+    return coins, filters, active
+
+
+def search(request):
+    mode = request.headers.get("X-Catalog-Mode")
+    query = request.GET.get("q", "").strip()[:100]
+    if mode == "suggest" and not (query and (query[0].isdecimal() or len(query) >= 2)):
+        response = render(request, "coins/_search_suggestions.html")
+        patch_vary_headers(response, ("X-Catalog-Mode",))
+        return response
+
+    coins, filters, active = catalog_filters(request.GET)
 
     if query:
         matching = [
@@ -319,7 +329,7 @@ def search(request):
         remaining = params.copy()
         remaining.pop(name)
         if name in {"country", "period", "currency"}:
-            fields = [key for key, *_ in hierarchy]
+            fields = [key for key, *_ in COIN_FILTER_HIERARCHY]
             for field in fields[fields.index(name) + 1:]:
                 remaining.pop(field, None)
         chips.append({"title": title, "query": remaining.urlencode()})

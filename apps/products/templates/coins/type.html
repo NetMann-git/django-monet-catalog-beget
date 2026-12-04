@@ -8,7 +8,13 @@
 {% endif %}
 <link rel="stylesheet" href="{% static 'products/css/coin-detail.css' %}">
 {% endblock %}
+{% block coin_search %}{% endblock %}
 {% block content %}
+<div class="coin-catalog-columns">
+  <aside class="coin-catalog-sidebar" aria-label="Фильтры монет">
+    {% include "coins/_catalog_filter_form.html" %}
+  </aside>
+  <div class="coin-catalog-content">
 <div class="coin-detail">
   <header>
     <nav class="coin-detail__breadcrumbs" aria-label="Путь в каталоге">
@@ -154,4 +160,6 @@
     <div id="lightbox-thumbs" class="lightbox-thumbs"></div>
   </dialog>
 {% endif %}
+  </div>
+</div>
 {% endblock %}

@@ -4,5 +4,5 @@
       <input type="search" id="coin-global-query" name="q" value="{{ query }}" maxlength="100" autocomplete="off" aria-controls="coin-search-suggestions">
       <div id="coin-search-suggestions" class="coin-search-suggestions" hidden></div>
     </div>
-    <button type="submit">Найти</button>
+    {% if not hide_button %}<button type="submit">Найти</button>{% endif %}
   </div>

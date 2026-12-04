@@ -131,6 +131,7 @@ document.addEventListener('DOMContentLoaded', () => {
     workspace.addEventListener('change', event => {
         // Brand's own change handler has already cleared an incompatible model.
         const autoSubmit = '[data-catalog-sort-form] select, ' +
+            'select[form="coin-period-filter-form"], ' +
             '#catalog-filter-form select[name="brand"], ' +
             '#catalog-filter-form select[name="model"], ' +
             '#catalog-filter-form select[name="year"]';
