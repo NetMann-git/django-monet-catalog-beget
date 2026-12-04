@@ -1,0 +1,17 @@
+{% extends "coins/base.html" %}
+{% load static %}
+{% block title %}Поиск монет{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}">
+<link rel="stylesheet" href="{% static 'products/css/coin-search.css' %}">
+<script defer src="{% static 'products/js/catalog.js' %}"></script>
+{% endblock %}
+{% block content %}
+<a href="{% url 'coin_directory' %}">Справочник монет</a>
+<h1>Поиск монет</h1>
+<p id="catalog-request-status" role="status" aria-live="polite"></p>
+<div id="catalog-request-error" role="alert" hidden>Не удалось обновить список монет. <button id="catalog-retry" type="button">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
+<div id="catalog-workspace" data-catalog-period>
+  {% include "coins/_search_workspace.html" %}
+</div>
+{% endblock %}

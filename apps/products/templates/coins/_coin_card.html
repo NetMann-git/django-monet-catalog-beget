@@ -1,0 +1,21 @@
+      <article>
+        <a class="coin-period-card__link" href="{% url 'coin_type' coin_type.pk %}">
+          {% if card.photos %}
+            <div class="coin-period-card__photos">
+              {% for photo in card.photos %}
+                <img src="{{ photo.url }}" alt="{{ photo.label }}{% if photo.note %} · {{ photo.note }}{% endif %}" loading="lazy" decoding="async">
+              {% endfor %}
+            </div>
+          {% endif %}
+          <h2>{{ coin_type.title }}</h2>
+        </a>
+        {% if card.period %}<p><a href="{% url 'coin_period' card.period.country.slug card.period.slug %}">{{ card.period.country.name }} · {{ card.period.name }}</a>{% if coin_type.catalog_number %} · {{ coin_type.catalog_number }}{% endif %}</p>{% endif %}
+        <p>{{ coin_type.denomination.name }}{% if coin_type.issue_range %} · {{ coin_type.issue_range }}{% endif %}{% if coin_type.metal %} · {{ coin_type.metal }}{% endif %}</p>
+        {% if card.photos %}
+          <ul class="coin-period-card__credits">
+            {% for photo in card.photos %}
+              {% if photo.credit %}<li>{{ photo.label }} · <a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></li>{% endif %}
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </article>

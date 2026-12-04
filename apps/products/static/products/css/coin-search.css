@@ -1,0 +1,45 @@
+.coin-search-form {
+  display: grid;
+  gap: 1.25rem;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid #dfe5df;
+  border-radius: .75rem;
+  background: #fff;
+}
+.coin-search-form__query {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .4rem .65rem;
+}
+.coin-search-form__query label { grid-column: 1 / -1; }
+.coin-search-form__filters {
+  display: grid;
+  gap: .85rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}
+.coin-search-form label { display: block; font-size: .9rem; font-weight: 650; }
+.coin-search-form input, .coin-search-form select, .coin-search-form button {
+  min-width: 0;
+  min-height: 2.65rem;
+  padding: .35rem .65rem;
+  border: 1px solid #9aafa3;
+  border-radius: .375rem;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+.coin-search-form select { width: 100%; }
+.coin-search-form button {
+  background: #245c48;
+  color: #fff;
+  cursor: pointer;
+}
+.coin-search-chips ul { gap: .5rem; }
+.coin-search-chips a {
+  display: block;
+  padding: .2rem .65rem;
+  border: 1px solid #afc5b7;
+  border-radius: 1rem;
+  background: #fff;
+}
+#catalog-results > h2 { font-size: 1rem; }

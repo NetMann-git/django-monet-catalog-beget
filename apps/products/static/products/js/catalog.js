@@ -24,7 +24,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function initialize() {
         if (isCoinPeriod) {
-            workspace.querySelector('.catalog-sort-submit').hidden = true;
+            const submit = workspace.querySelector('.catalog-sort-submit');
+            if (submit) submit.hidden = true;
             return;
         }
         updatePanel();

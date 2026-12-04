@@ -3,6 +3,7 @@
 {% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}">{% endblock %}
 {% block content %}
 <h1>Справочник монет</h1>
+<p><a href="{% url 'coin_search' %}">Поиск монет и фильтры</a></p>
 <nav aria-label="Континенты" class="coin-continent-nav">
   <ul>
     {% for group in groups %}<li><a href="#continent-{{ group.continent.slug }}">{{ group.continent.name }}</a></li>{% endfor %}

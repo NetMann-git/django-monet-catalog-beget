@@ -1,0 +1,52 @@
+<form method="get" class="coin-search-form" data-catalog-sort-form>
+  <div class="coin-search-form__query">
+    <label for="coin-global-query">Название или каталожный номер</label>
+    <input type="search" id="coin-global-query" name="q" value="{{ query }}" maxlength="100">
+    <button type="submit">Найти</button>
+  </div>
+  <div class="coin-search-form__filters">
+    {% for filter in filters %}
+      <div>
+        <label for="coin-filter-{{ filter.name }}">{{ filter.label }}</label>
+        <select id="coin-filter-{{ filter.name }}" name="{{ filter.name }}">
+          <option value="">Любой вариант</option>
+          {% for value, label in filter.options %}
+            <option value="{{ value }}"{% if value == filter.selected %} selected{% endif %}>{{ label }}</option>
+          {% endfor %}
+        </select>
+      </div>
+    {% endfor %}
+  </div>
+</form>
+
+{% if chips %}
+  <nav aria-label="Применённые фильтры" class="coin-search-chips" data-catalog-replace-links>
+    <ul>
+      {% for chip in chips %}
+        <li><a href="?{{ chip.query }}" aria-label="Убрать фильтр {{ chip.title }}">{{ chip.title }} <span aria-hidden="true">×</span></a></li>
+      {% endfor %}
+      <li><a href="?">Сбросить всё</a></li>
+    </ul>
+  </nav>
+{% endif %}
+
+<div id="catalog-results" tabindex="-1">
+  <h2>Найдено типов монет: {{ page.paginator.count }}</h2>
+  <div class="countries coin-period-grid">
+    {% for card in cards %}
+      {% include "coins/_coin_card.html" with coin_type=card.coin %}
+    {% empty %}
+      <p>По выбранным условиям ничего не найдено.</p>
+    {% endfor %}
+  </div>
+</div>
+
+{% if page.has_other_pages %}
+  <nav aria-label="Страницы каталога" data-catalog-replace-links>
+    <ul class="coin-period-pages">
+      {% if page.has_previous %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.previous_page_number }}">Назад</a></li>{% endif %}
+      <li>Страница {{ page.number }} из {{ page.paginator.num_pages }}</li>
+      {% if page.has_next %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.next_page_number }}">Вперёд</a></li>{% endif %}
+    </ul>
+  </nav>
+{% endif %}

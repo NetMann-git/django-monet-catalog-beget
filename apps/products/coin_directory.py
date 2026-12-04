@@ -204,3 +204,99 @@ def type_detail(request, pk):
         "has_legacy_mintage": any(issue.mintage is not None for issue in issues),
         "other_types": coin_type.denomination.coin_types.exclude(pk=coin_type.pk),
     })
+
+
+def search(request):
+    coins = CoinType.objects.all()
+    hierarchy = (
+        ("country", "Страна", "denomination__currency_system__period__country__slug",
+         "denomination__currency_system__period__country__name"),
+        ("period", "Период", "denomination__currency_system__period_id",
+         "denomination__currency_system__period__name"),
+        ("currency", "Денежная система", "denomination__currency_system_id",
+         "denomination__currency_system__name"),
+        ("denomination", "Номинал", "denomination_id", "denomination__name"),
+    )
+    filters = []
+    active = {}
+
+    def add_filter(name, label, options):
+        selected = request.GET.get(name, "")
+        choices = [(str(value), value, title) for value, title in options]
+        valid = {key: (value, title) for key, value, title in choices}
+        if selected in valid:
+            value, title = valid[selected]
+            active[name] = (selected, title)
+        else:
+            selected, value = "", None
+        filters.append({
+            "name": name, "label": label, "selected": selected,
+            "options": [(key, title) for key, _, title in choices],
+        })
+        return value
+
+    for name, label, field, title_field in hierarchy:
+        options = coins.order_by(title_field, field).values_list(field, title_field).distinct()
+        value = add_filter(name, label, options)
+        if value is not None:
+            coins = coins.filter(**{field: value})
+
+    years = CoinIssue.objects.filter(coin_type__in=coins, year__isnull=False)
+    year_options = years.order_by("-year").values_list("year", flat=True).distinct()
+    year = add_filter("year", "Год выпуска", ((year, str(year)) for year in year_options))
+    categories = [*CoinType.Category.choices, ("uncategorized", "Без категории")]
+    category = add_filter("type", "Вид чекана", categories)
+    metals = coins.exclude(metal="").order_by("metal").values_list("metal", flat=True).distinct()
+    metal = add_filter("metal", "Материал", ((metal, metal) for metal in metals))
+    if year is not None:
+        coins = coins.filter(pk__in=years.filter(year=year).order_by().values("coin_type_id"))
+    if category is not None:
+        coins = coins.filter(category="" if category == "uncategorized" else category)
+    if metal is not None:
+        coins = coins.filter(metal=metal)
+
+    query = request.GET.get("q", "").strip()[:100]
+    if query:
+        matching = [
+            pk for pk, title, number in coins.values_list("pk", "title", "catalog_number")
+            if matches_coin_query(title, number, query)
+        ]
+        coins = coins.filter(pk__in=matching)
+        active["q"] = (query, query)
+
+    order = ("denomination__currency_system__period__country__name", "title", "pk")
+    coins = coins.select_related("denomination__currency_system__period__country").order_by(*order)
+    page = Paginator(coins, 24).get_page(request.GET.get("page"))
+    cards = []
+    for coin in page:
+        period = coin.denomination.currency_system.period
+        photos = [
+            photo for photo in coin_photos(coin, period)
+            if photo["side"] in {"obverse", "reverse"}
+        ][:2]
+        cards.append({"coin": coin, "photos": photos, "period": period})
+
+    params = request.GET.copy()
+    params.clear()
+    for name, (value, _) in active.items():
+        params[name] = value
+    chips = []
+    for name, (_, title) in active.items():
+        remaining = params.copy()
+        remaining.pop(name)
+        if name in {"country", "period", "currency"}:
+            fields = [key for key, *_ in hierarchy]
+            for field in fields[fields.index(name) + 1:]:
+                remaining.pop(field, None)
+        chips.append({"title": title, "query": remaining.urlencode()})
+
+    template = (
+        "coins/_search_workspace.html" if request.headers.get("X-Catalog-Mode") == "replace"
+        else "coins/search.html"
+    )
+    response = render(request, template, {
+        "query": query, "filters": filters, "chips": chips, "page": page,
+        "cards": cards, "page_filters": params.urlencode(),
+    })
+    patch_vary_headers(response, ("X-Catalog-Mode",))
+    return response
