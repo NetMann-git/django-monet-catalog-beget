@@ -3,6 +3,7 @@
 from django.core.cache import cache
 from django.db.models import Q
 from easy_thumbnails.files import get_thumbnailer
+from apps.products.filters import filter_car_search
 from apps.products.models import Product, Category, Badge, ProductAttribute
 from .models import SearchQuery
 
@@ -46,7 +47,7 @@ class SearchService:
 
     @staticmethod
     def suggest(query, request=None):
-        cache_key = f"search_suggest_photos_{query.casefold()}"
+        cache_key = f"search_suggest_car_{query.casefold()}"
         results = cache.get(cache_key)
         if results is not None:
             return results
@@ -54,17 +55,13 @@ class SearchService:
         # Нормализуем запрос (регистронезависимое сравнение)
         q = query.casefold()
 
-        # 1. Товары – фильтрация в Python
-        products = Product.objects.filter(is_active=True).select_related('category', 'brand').prefetch_related('badges')
-        matched_products = []
-        for product in products:
-            if (q in (product.title or "").casefold() or
-                q in (product.article or "").casefold() or
-                q in (product.short_description or "").casefold() or
-                q in (product.description or "").casefold()):
-                matched_products.append(product)
-            if len(matched_products) >= SearchService.LIMIT:
-                break
+        # 1. Автомобили по тем же полям, что и на странице каталога.
+        products = Product.objects.filter(is_active=True)
+        matched_products = (
+            filter_car_search(products, query)
+            .select_related('category', 'brand')
+            .prefetch_related('badges', 'gallery')[:SearchService.LIMIT]
+        )
 
         product_results = []
         for product in matched_products:

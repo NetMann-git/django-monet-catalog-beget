@@ -44,3 +44,6 @@ except ImportError:
     pass
 
 DEBUG = True
+
+# Каталог журналов отсутствует после нового клонирования репозитория.
+LOGGING['handlers']['file']['filename'].parent.mkdir(exist_ok=True)

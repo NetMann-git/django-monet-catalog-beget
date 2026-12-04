@@ -236,7 +236,6 @@ body.sticky-header .site-header {
     }
 
     .site-header .main-nav,
-    .header-search,
     .header-actions .desktop-action {
         display: none;
     }
@@ -294,5 +293,25 @@ body.sticky-header .site-header {
     .header-actions .btn-primary {
         padding-inline: 12px;
         font-size: 0.78rem;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    .site-header .header-actions {
+        min-width: 0;
+        gap: 8px;
+    }
+
+    .site-header .header-search {
+        width: min(220px, calc(100vw - 180px));
+        min-width: 0;
+    }
+
+    .site-header .header-search #search-input {
+        box-sizing: border-box;
+    }
+
+    .site-header .header-search .search-results {
+        width: min(22rem, calc(100vw - 80px));
     }
 }

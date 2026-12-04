@@ -42,7 +42,7 @@
 }
 @media (min-width: 901px) and (max-width: 1199.98px) {
     .site-header .header-inner { grid-template-columns: auto auto; justify-content: space-between; }
-    .site-header .main-nav, .site-header .header-search { display: none; }
+    .site-header .main-nav { display: none; }
     .site-header .mobile-menu-toggle { display: block; }
     .site-header .mobile-nav { display: none; padding: 0 16px 16px; }
     .site-header.mobile-open .mobile-nav { display: grid; gap: 6px; }

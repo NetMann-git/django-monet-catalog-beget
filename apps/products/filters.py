@@ -27,6 +27,32 @@ def parse_number(value):
     return number if number.is_finite() and number >= 0 else None
 
 
+def filter_car_search(queryset, query):
+    """Match the same car fields in the catalog and its autocomplete."""
+    words = query.casefold().replace("ё", "е").split()
+    year_words = {word for word in words if len(word) == 4 and word.isascii() and word.isdecimal()}
+    found_years = defaultdict(set)
+    if year_words:
+        years = ProductAttribute.objects.filter(
+            product_id__in=queryset.order_by().values("pk"),
+            attribute_type__slug="year",
+            attribute_value__value__in=year_words,
+        ).values_list("product_id", "attribute_value__value")
+        for product_id, year in years:
+            found_years[product_id].add(year)
+
+    matching_ids = []
+    rows = queryset.order_by().values_list(
+        "pk", "title", "brand__name", "car_model__name", "article",
+        "short_description", "description",
+    )
+    for product_id, *fields in rows.iterator(chunk_size=2000):
+        text = " ".join(field for field in fields if field).casefold().replace("ё", "е")
+        if all(word in text or word in found_years.get(product_id, ()) for word in words):
+            matching_ids.append(product_id)
+    return queryset.filter(pk__in=matching_ids)
+
+
 class CatalogFilter:
     """Читает параметры GET и возвращает отфильтрованный queryset."""
 
@@ -68,30 +94,6 @@ class CatalogFilter:
         "price": "цена", "mileage": "пробег",
         "engine_volume": "объём двигателя", "power": "мощность",
     }
-
-    def _filter_search(self, queryset):
-        words = self.query.casefold().replace("ё", "е").split()
-        year_words = {word for word in words if len(word) == 4 and word.isascii() and word.isdecimal()}
-        found_years = defaultdict(set)
-        if year_words:
-            years = ProductAttribute.objects.filter(
-                product_id__in=queryset.order_by().values("pk"),
-                attribute_type__slug="year",
-                attribute_value__value__in=year_words,
-            ).values_list("product_id", "attribute_value__value")
-            for product_id, year in years:
-                found_years[product_id].add(year)
-
-        matching_ids = []
-        rows = queryset.order_by().values_list(
-            "pk", "title", "brand__name", "car_model__name", "article",
-            "short_description", "description",
-        )
-        for product_id, *fields in rows.iterator(chunk_size=2000):
-            text = " ".join(field for field in fields if field).casefold().replace("ё", "е")
-            if all(word in text or word in found_years.get(product_id, ()) for word in words):
-                matching_ids.append(product_id)
-        return queryset.filter(pk__in=matching_ids)
 
     @staticmethod
     def _attribute_products(slug, value_ids):
@@ -172,7 +174,7 @@ class CatalogFilter:
                 ))
 
         if self.query:
-            queryset = self._filter_search(queryset)
+            queryset = filter_car_search(queryset, self.query)
 
         if self.sort == "price_asc":
             queryset = queryset.order_by("price", "pk")
