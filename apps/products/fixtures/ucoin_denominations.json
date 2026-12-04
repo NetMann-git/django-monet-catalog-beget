@@ -813,5 +813,25 @@
         "source": "https://ru.ucoin.net/coin/azerbaijan-1000-manat-2013/?tid=132336"
       }
     ]
+  },
+  {
+    "country_slug": "azores",
+    "period_slug": "ucoin-755",
+    "currency": {
+      "slug": "portuguese-escudo",
+      "name": "Португальское эскудо"
+    },
+    "denominations": [
+      {
+        "slug": "25-escudos",
+        "name": "25 эскудо",
+        "source": "https://en.numista.com/11162"
+      },
+      {
+        "slug": "100-escudos",
+        "name": "100 эскудо",
+        "source": "https://en.numista.com/17156"
+      }
+    ]
   }
 ]
