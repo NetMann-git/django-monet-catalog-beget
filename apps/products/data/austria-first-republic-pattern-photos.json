@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "austria",
+      "period": "ucoin-242",
+      "currency": "austrian-schilling",
+      "denomination": "half-schilling",
+      "catalog_number": "KM# Pn96",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse": {
+          "path": "coins/austria/first-republic/patterns/pn96-obverse.jpg",
+          "credit": "Dorotheum",
+          "source": "https://numismatik.univie.ac.at/fileadmin/user_upload/i_numismatik/publikationen/ming/Mitteilungsblatt_69_Homepage.pdf#page=30",
+          "terms": "Условия источника",
+          "terms_url": "https://numismatik.univie.ac.at/fileadmin/user_upload/i_numismatik/publikationen/ming/Mitteilungsblatt_69_Homepage.pdf#page=30"
+        },
+        "reverse": {
+          "path": "coins/austria/first-republic/patterns/pn96-reverse.jpg",
+          "credit": "Dorotheum",
+          "source": "https://numismatik.univie.ac.at/fileadmin/user_upload/i_numismatik/publikationen/ming/Mitteilungsblatt_69_Homepage.pdf#page=30",
+          "terms": "Условия источника",
+          "terms_url": "https://numismatik.univie.ac.at/fileadmin/user_upload/i_numismatik/publikationen/ming/Mitteilungsblatt_69_Homepage.pdf#page=30"
+        }
+      }
+    },
+    {
+      "country": "austria",
+      "period": "ucoin-242",
+      "currency": "austrian-schilling",
+      "denomination": "1-schilling",
+      "catalog_number": "KM# Pn97",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse": {
+          "path": "coins/austria/first-republic/patterns/pn97-obverse.jpg",
+          "credit": "Auktionen Frühwald",
+          "source": "https://fruehwald.bidinside.com/en/lot/15196/1-republik-1918-1938-schilling-1924-/",
+          "terms": "Условия источника",
+          "terms_url": "https://fruehwald.bidinside.com/en/lot/15196/1-republik-1918-1938-schilling-1924-/"
+        },
+        "reverse": {
+          "path": "coins/austria/first-republic/patterns/pn97-reverse.jpg",
+          "credit": "Auktionen Frühwald",
+          "source": "https://fruehwald.bidinside.com/en/lot/15196/1-republik-1918-1938-schilling-1924-/",
+          "terms": "Условия источника",
+          "terms_url": "https://fruehwald.bidinside.com/en/lot/15196/1-republik-1918-1938-schilling-1924-/"
+        }
+      }
+    },
+    {
+      "country": "austria",
+      "period": "ucoin-242",
+      "currency": "austrian-schilling",
+      "denomination": "25-schilling",
+      "catalog_number": "UC# 403",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse": {
+          "path": "coins/austria/first-republic/patterns/403-obverse.jpg",
+          "credit": "Chaponnière & Firmenich SA",
+          "source": "https://d3lp9lrk02pi7n.cloudfront.net/media/pdfs/01105a85362d3d7ccc940c905d1e15dc.pdf#page=22",
+          "terms": "Условия источника",
+          "terms_url": "https://d3lp9lrk02pi7n.cloudfront.net/media/pdfs/01105a85362d3d7ccc940c905d1e15dc.pdf#page=22"
+        },
+        "reverse": {
+          "path": "coins/austria/first-republic/patterns/403-reverse.jpg",
+          "credit": "Chaponnière & Firmenich SA",
+          "source": "https://d3lp9lrk02pi7n.cloudfront.net/media/pdfs/01105a85362d3d7ccc940c905d1e15dc.pdf#page=22",
+          "terms": "Условия источника",
+          "terms_url": "https://d3lp9lrk02pi7n.cloudfront.net/media/pdfs/01105a85362d3d7ccc940c905d1e15dc.pdf#page=22"
+        }
+      }
+    },
+    {
+      "country": "austria",
+      "period": "ucoin-242",
+      "currency": "austrian-schilling",
+      "denomination": "25-schilling",
+      "catalog_number": "UC# 317",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse": {
+          "path": "coins/austria/first-republic/patterns/317-obverse.jpg",
+          "credit": "V.L. Nummus Numismatic Auctions",
+          "source": "https://vl-nummus.bidinside.com/en/lot/43847/25-schilling-pattern-1935-world-coins-/",
+          "terms": "Условия источника",
+          "terms_url": "https://vl-nummus.bidinside.com/en/lot/43847/25-schilling-pattern-1935-world-coins-/"
+        },
+        "reverse": {
+          "path": "coins/austria/first-republic/patterns/317-reverse.jpg",
+          "credit": "V.L. Nummus Numismatic Auctions",
+          "source": "https://vl-nummus.bidinside.com/en/lot/43847/25-schilling-pattern-1935-world-coins-/",
+          "terms": "Условия источника",
+          "terms_url": "https://vl-nummus.bidinside.com/en/lot/43847/25-schilling-pattern-1935-world-coins-/"
+        }
+      }
+    }
+  ]
+}
