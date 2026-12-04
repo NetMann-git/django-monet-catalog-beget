@@ -24,7 +24,8 @@ if (coinCatalog) {
         timer = setTimeout(async () => {
             if (!input.isConnected || document.activeElement !== input) return;
             const form = input.form;
-            const panel = form.querySelector('#coin-search-suggestions');
+            const panel = document.getElementById(input.getAttribute('aria-controls'));
+            if (!form || !panel) return;
             const url = new URL(form.action);
             url.search = new URLSearchParams(new FormData(form)).toString();
             const controller = new AbortController();
