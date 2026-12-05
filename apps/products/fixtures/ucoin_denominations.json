@@ -1103,5 +1103,70 @@
         "source": "https://en.numista.com/95094"
       }
     ]
+  },
+  {
+    "country_slug": "andorra",
+    "period_slug": "ucoin-305",
+    "currency": {
+      "slug": "euro",
+      "name": "Евро"
+    },
+    "denominations": [
+      {
+        "slug": "1-eurocent",
+        "name": "1 евроцент",
+        "source": "https://en.ucoin.net/coin/andorra-1-euro-cent-2014-2026/?tid=42262"
+      },
+      {
+        "slug": "2-eurocent",
+        "name": "2 евроцента",
+        "source": "https://en.ucoin.net/coin/andorra-2-euro-cent-2014-2026/?tid=42263"
+      },
+      {
+        "slug": "5-eurocent",
+        "name": "5 евроцентов",
+        "source": "https://en.ucoin.net/coin/andorra-5-euro-cent-2014-2026/?tid=42264"
+      },
+      {
+        "slug": "10-eurocent",
+        "name": "10 евроцентов",
+        "source": "https://en.ucoin.net/coin/andorra-10-euro-cent-2014-2026/?tid=42265"
+      },
+      {
+        "slug": "20-eurocent",
+        "name": "20 евроцентов",
+        "source": "https://en.ucoin.net/coin/andorra-20-euro-cent-2014-2026/?tid=42266"
+      },
+      {
+        "slug": "50-eurocent",
+        "name": "50 евроцентов",
+        "source": "https://en.ucoin.net/coin/andorra-50-euro-cent-2014-2026/?tid=42267"
+      },
+      {
+        "slug": "1-euro",
+        "name": "1 евро",
+        "source": "https://en.ucoin.net/coin/andorra-1-euro-2014-2026/?tid=42268"
+      },
+      {
+        "slug": "2-euro",
+        "name": "2 евро",
+        "source": "https://en.ucoin.net/coin/andorra-2-euro-2014-2026/?tid=42269"
+      },
+      {
+        "slug": "1-25-euro",
+        "name": "1,25 евро",
+        "source": "https://en.numista.com/318651"
+      },
+      {
+        "slug": "5-euro",
+        "name": "5 евро",
+        "source": "https://en.numista.com/221843"
+      },
+      {
+        "slug": "50-euro",
+        "name": "50 евро",
+        "source": "https://en.numista.com/221844"
+      }
+    ]
   }
 ]
