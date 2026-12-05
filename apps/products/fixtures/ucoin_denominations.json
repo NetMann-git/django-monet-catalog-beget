@@ -968,5 +968,55 @@
         "source": "https://en.numista.com/40720"
       }
     ]
+  },
+  {
+    "country_slug": "albania",
+    "period_slug": "ucoin-523",
+    "currency": {
+      "slug": "albanian-lek",
+      "name": "Албанский лек"
+    },
+    "denominations": [
+      {
+        "slug": "005-lek",
+        "name": "0,05 лека",
+        "source": "https://en.ucoin.net/coin/albania-0.05-lek-1940-1941/?tid=62180"
+      },
+      {
+        "slug": "010-lek",
+        "name": "0,10 лека",
+        "source": "https://en.ucoin.net/coin/albania-0.1-lek-1940-1941/?tid=62181"
+      },
+      {
+        "slug": "020-lek",
+        "name": "0,20 лека",
+        "source": "https://en.ucoin.net/coin/albania-0.2-lek-1939-1941/?tid=62182"
+      },
+      {
+        "slug": "050-lek",
+        "name": "0,50 лека",
+        "source": "https://en.ucoin.net/coin/albania-0.5-lek-1939-1941/?tid=62183"
+      },
+      {
+        "slug": "1-lek",
+        "name": "1 лек",
+        "source": "https://en.ucoin.net/coin/albania-1-lek-1939-1941/?tid=62184"
+      },
+      {
+        "slug": "2-leke",
+        "name": "2 лека",
+        "source": "https://en.ucoin.net/coin/albania-2-leke-1939-1941/?tid=62185"
+      },
+      {
+        "slug": "5-leke",
+        "name": "5 леков",
+        "source": "https://en.ucoin.net/coin/albania-5-leke-1939/?tid=62186"
+      },
+      {
+        "slug": "10-leke",
+        "name": "10 леков",
+        "source": "https://en.ucoin.net/coin/albania-10-leke-1939/?tid=62187"
+      }
+    ]
   }
 ]

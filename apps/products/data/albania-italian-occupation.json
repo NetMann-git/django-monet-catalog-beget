@@ -1,0 +1,740 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "005-lek",
+      "catalog_number": "KM# 27",
+      "fields": {
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "weight_g": "3.1",
+        "diameter_mm": "20",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Дубовая ветвь. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "0,05 лека",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-0.05-lek-1940-1941/?tid=62180",
+        "shape": "Круглая",
+        "issue_range": "1940–1941"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,05 лека · 1940",
+            "mintage_unc": 1400000
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,05 лека · 1941",
+            "mintage_unc": 200000
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "010-lek",
+      "catalog_number": "KM# 28",
+      "fields": {
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "weight_g": "4.9",
+        "diameter_mm": "22.5",
+        "thickness_mm": "1",
+        "edge": "Гладкий",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Лавровая ветвь. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "0,10 лека",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-0.1-lek-1940-1941/?tid=62181",
+        "shape": "Круглая",
+        "issue_range": "1940–1941"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,10 лека · 1940",
+            "mintage_unc": 550000
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,10 лека · 1941",
+            "mintage_unc": 250000
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "020-lek",
+      "catalog_number": "KM# 29",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "4",
+        "diameter_mm": "21.7",
+        "thickness_mm": "1.7",
+        "edge": "Рифлёный",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл между фасциями. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "0,20 лека",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-0.2-lek-1939-1941/?tid=62182",
+        "shape": "Круглая",
+        "issue_range": "1939–1941"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,20 лека · 1939",
+            "mintage_unc": 900000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,20 лека · 1940",
+            "mintage_unc": 700000
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,20 лека · 1941",
+            "mintage_unc": 1400000
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "020-lek",
+      "catalog_number": "KM# 29a",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь (немагнитная)",
+        "weight_g": "4",
+        "diameter_mm": "21.7",
+        "thickness_mm": "1.5",
+        "edge": "Рифлёный",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл между фасциями. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "0,20 лека · Немагнитная сталь",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-0.2-lek-1939/?tid=63260",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,20 лека · Немагнитная сталь · 1939",
+            "mintage_unc_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "050-lek",
+      "catalog_number": "KM# 30",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "1.97",
+        "edge": "Рифлёный",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл между фасциями. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "0,50 лека",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-0.5-lek-1939-1941/?tid=62183",
+        "shape": "Круглая",
+        "issue_range": "1939–1941"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,50 лека · 1939",
+            "mintage_unc": 100000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,50 лека · 1940",
+            "mintage_unc": 500000
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,50 лека · 1941",
+            "mintage_unc_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "050-lek",
+      "catalog_number": "KM# 30a",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь (немагнитная)",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "1.97",
+        "edge": "Рифлёный",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл между фасциями. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "0,50 лека · Немагнитная сталь",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-0.5-lek-1939/?tid=63261",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,50 лека · Немагнитная сталь · 1939",
+            "mintage_unc_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "1-lek",
+      "catalog_number": "KM# 31",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "8",
+        "diameter_mm": "26.7",
+        "thickness_mm": "2.1",
+        "edge": "Рифлёный",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл между фасциями. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "1 лек",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-1-lek-1939-1941/?tid=62184",
+        "shape": "Круглая",
+        "issue_range": "1939–1941"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "1 лек · 1939",
+            "mintage_unc": 2100000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "1 лек · 1940",
+            "mintage_unc": 1500000
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "1 лек · 1941",
+            "mintage_unc": 1000000
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "1-lek",
+      "catalog_number": "KM# 31a",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь (немагнитная)",
+        "weight_g": "8",
+        "diameter_mm": "26.7",
+        "thickness_mm": "2.1",
+        "edge": "Рифлёный",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл между фасциями. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "1 лек · Немагнитная сталь",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-1-lek-1939/?tid=63262",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "1 лек · Немагнитная сталь · 1939",
+            "mintage_unc_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "2-leke",
+      "catalog_number": "KM# 32",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "10",
+        "diameter_mm": "30",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл между фасциями. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "2 лека",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-2-leke-1939-1941/?tid=62185",
+        "shape": "Круглая",
+        "issue_range": "1939–1941"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "2 лека · 1939",
+            "mintage_unc": 1300000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "2 лека · 1940",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "2 лека · 1941",
+            "mintage_unc_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "2-leke",
+      "catalog_number": "KM# 32a",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь (немагнитная)",
+        "weight_g": "10",
+        "diameter_mm": "29",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл между фасциями. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "title": "2 лека · Немагнитная сталь",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-2-leke-1939/?tid=63263",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "2 лека · Немагнитная сталь · 1939",
+            "mintage_unc_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "5-leke",
+      "catalog_number": "KM# 33",
+      "fields": {
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "5",
+        "diameter_mm": "23.1",
+        "thickness_mm": "1.4",
+        "edge": "С надписью",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "edge_inscription": "SHQIPTARE MBRETNIA",
+        "title": "5 леков",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-5-leke-1939/?tid=62186",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "5 леков · 1939",
+            "mintage_unc": 1350000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "10-leke",
+      "catalog_number": "KM# 34",
+      "fields": {
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "thickness_mm": "1.9",
+        "edge": "С надписью",
+        "orientation": "Монетная (180°)",
+        "obverse_description": "Портрет Виктора Эммануила III.",
+        "reverse_description": "Двуглавый орёл. Здесь также указан номинал.",
+        "obverse_designer": "Giuseppe Romagnoli",
+        "reverse_designer": "Giuseppe Romagnoli",
+        "edge_inscription": "MBRETNIA SHQIPTARE",
+        "title": "10 леков",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/albania-10-leke-1939/?tid=62187",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "10 леков · 1939",
+            "mintage_unc": 175000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "005-lek",
+      "catalog_number": "KM# Pr56",
+      "fields": {
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "weight_g": "3.1",
+        "diameter_mm": "19.5",
+        "title": "0,05 лека · Пробная монета",
+        "category": "4",
+        "source_url": "https://en.numista.com/95111",
+        "shape": "Круглая",
+        "issue_range": "1940"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,05 лека · Пробная монета · 1940",
+            "mintage": 50
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "010-lek",
+      "catalog_number": "KM# Pr57",
+      "fields": {
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "weight_g": "4.9",
+        "diameter_mm": "22.5",
+        "thickness_mm": "1",
+        "title": "0,10 лека · Пробная монета",
+        "category": "4",
+        "source_url": "https://en.numista.com/95120",
+        "shape": "Круглая",
+        "issue_range": "1940"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,10 лека · Пробная монета · 1940",
+            "mintage": 50
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "020-lek",
+      "catalog_number": "KM# Pr58",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "4",
+        "diameter_mm": "21.7",
+        "thickness_mm": "1.59",
+        "title": "0,20 лека · Пробная монета",
+        "category": "4",
+        "source_url": "https://en.numista.com/95122",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,20 лека · Пробная монета · 1939",
+            "mintage": 50
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "050-lek",
+      "catalog_number": "KM# Pr59",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "1.97",
+        "title": "0,50 лека · Пробная монета",
+        "category": "4",
+        "source_url": "https://en.numista.com/95123",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "0,50 лека · Пробная монета · 1939",
+            "mintage": 50
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "1-lek",
+      "catalog_number": "KM# Pr60",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "8.1",
+        "diameter_mm": "27",
+        "thickness_mm": "2.1",
+        "title": "1 лек · Пробная монета",
+        "category": "4",
+        "source_url": "https://en.numista.com/95124",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "1 лек · Пробная монета · 1939",
+            "mintage": 50
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "2-leke",
+      "catalog_number": "KM# Pr61",
+      "fields": {
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "10",
+        "diameter_mm": "30",
+        "thickness_mm": "2.5",
+        "title": "2 лека · Пробная монета",
+        "category": "4",
+        "source_url": "https://en.numista.com/95125",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "2 лека · Пробная монета · 1939",
+            "mintage": 50
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "5-leke",
+      "catalog_number": "KM# Pr62",
+      "fields": {
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.6",
+        "title": "5 леков · Пробная монета",
+        "category": "4",
+        "source_url": "https://en.numista.com/95126",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "5 леков · Пробная монета · 1939",
+            "mintage": 50
+          }
+        }
+      ]
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "10-leke",
+      "catalog_number": "KM# Pr63",
+      "fields": {
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "thickness_mm": "2.8",
+        "title": "10 леков · Пробная монета",
+        "category": "4",
+        "source_url": "https://en.numista.com/95127",
+        "shape": "Круглая",
+        "issue_range": "1939"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим (R)",
+          "fields": {
+            "title": "10 леков · Пробная монета · 1939",
+            "mintage": 50
+          }
+        }
+      ]
+    }
+  ]
+}
