@@ -833,5 +833,50 @@
         "source": "https://en.numista.com/17156"
       }
     ]
+  },
+  {
+    "country_slug": "albania",
+    "period_slug": "ucoin-199",
+    "currency": {
+      "slug": "albanian-lek",
+      "name": "Албанский лек"
+    },
+    "denominations": [
+      {
+        "slug": "1-lek",
+        "name": "1 лек",
+        "source": "https://ru.ucoin.net/coin/albania-1-lek-1996/?tid=27102"
+      },
+      {
+        "slug": "5-leke",
+        "name": "5 леков",
+        "source": "https://ru.ucoin.net/coin/albania-5-leke-1995-2024/?tid=27103"
+      },
+      {
+        "slug": "10-leke",
+        "name": "10 леков",
+        "source": "https://ru.ucoin.net/coin/albania-10-leke-1996-2000/?tid=27104"
+      },
+      {
+        "slug": "20-leke",
+        "name": "20 леков",
+        "source": "https://ru.ucoin.net/coin/albania-20-leke-1996-2000/?tid=27107"
+      },
+      {
+        "slug": "50-leke",
+        "name": "50 леков",
+        "source": "https://ru.ucoin.net/coin/albania-50-leke-1996-2024/?tid=27109"
+      },
+      {
+        "slug": "100-leke",
+        "name": "100 леков",
+        "source": "https://ru.ucoin.net/coin/albania-100-leke-2000-2023/?tid=27111"
+      },
+      {
+        "slug": "200-leke",
+        "name": "200 леков",
+        "source": "https://www.bankofalbania.org/Currency/Numismatics/Commemorative_issues_since_1968_-2019/200_Leke_500th_anniversary_of_David_s_statue_year_2001_without_legal_course.html"
+      }
+    ]
   }
 ]
