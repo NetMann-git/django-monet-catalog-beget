@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "armenia",
+      "period": "ucoin-134",
+      "currency": "armenian-dram",
+      "denomination": "100-dram",
+      "catalog_number": "KM# 71",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/armenia/republic/km-71.png",
+          "credit": "Armenian Numismatic Research Organization",
+          "source": "https://armnumres.org/items/show/11",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://armnumres.org/files/original/383/11/4.png",
+          "note": "Аверс с гербом справа, реверс с животным слева."
+        }
+      }
+    },
+    {
+      "country": "armenia",
+      "period": "ucoin-134",
+      "currency": "armenian-dram",
+      "denomination": "100-dram",
+      "catalog_number": "KM# 78",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/armenia/republic/km-78.jpg",
+          "credit": "Armenian Numismatic Research Organization",
+          "source": "https://armnumres.org/items/show/12",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://armnumres.org/files/original/383/12/11.jpg",
+          "note": "Аверс с гербом справа, реверс с животным слева."
+        }
+      }
+    }
+  ]
+}
