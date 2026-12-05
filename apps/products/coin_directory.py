@@ -8,7 +8,7 @@ from django.shortcuts import get_object_or_404, render
 from django.utils.cache import patch_vary_headers
 
 from .coin_flags import COUNTRY_FLAGS
-from .coin_photos import coin_photos
+from .coin_photos import COMBINED_PHOTO_SIDE, coin_photos
 from .models import CoinIssue, CoinType, Continent, Country, Period
 
 
@@ -353,7 +353,7 @@ def search(request):
         period = coin.denomination.currency_system.period
         photos = [
             photo for photo in coin_photos(coin, period)
-            if photo["side"] in {"obverse", "reverse"}
+            if photo["side"] in {"obverse", "reverse", COMBINED_PHOTO_SIDE}
         ][:2]
         cards.append({"coin": coin, "photos": photos, "period": period})
 

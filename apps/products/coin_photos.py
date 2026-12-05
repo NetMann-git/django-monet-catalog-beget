@@ -35,6 +35,7 @@ AUSTRIA_EURO_PHOTOS = {
 
 
 PHOTO_SIDES = {"obverse": "Аверс", "reverse": "Реверс", "edge": "Гурт"}
+COMBINED_PHOTO_SIDE = "obverse_reverse"
 ALTERNATE_PHOTO_SIDES = {f"{side}_alternate": label for side, label in PHOTO_SIDES.items()}
 
 
@@ -60,6 +61,12 @@ def coin_photos(coin_type, period):
                 "side": side, "label": label, "url": default_storage.url(f"coins/austria/{filename}"),
                 "note": note, "credit": credit, "source": source, "terms": terms, "terms_url": terms_url,
             }
+
+    if photo := coin_type.catalog_photos.get(COMBINED_PHOTO_SIDE):
+        yield {
+            **photo, "side": COMBINED_PHOTO_SIDE, "label": "Аверс и реверс",
+            "url": default_storage.url(media_photo_path(photo["path"])),
+        }
 
     for key, label in ALTERNATE_PHOTO_SIDES.items():
         if photo := coin_type.catalog_photos.get(key):

@@ -8,7 +8,9 @@ from django.core.management.base import BaseCommand, CommandError
 from django.core.validators import URLValidator
 from django.db import models, transaction
 
-from apps.products.coin_photos import ALTERNATE_PHOTO_SIDES, PHOTO_SIDES, media_photo_path
+from apps.products.coin_photos import (
+    ALTERNATE_PHOTO_SIDES, COMBINED_PHOTO_SIDE, PHOTO_SIDES, media_photo_path,
+)
 from apps.products.models import CoinIssue, CoinType, Denomination
 
 
@@ -55,7 +57,7 @@ def attributes(model, data, excluded):
 
 
 def photos_data(data):
-    record(data, (), (*PHOTO_SIDES, *ALTERNATE_PHOTO_SIDES))
+    record(data, (), (*PHOTO_SIDES, *ALTERNATE_PHOTO_SIDES, COMBINED_PHOTO_SIDE))
     for item in data.values():
         record(item, ("path", "credit", "source", "terms", "terms_url"), ("note",))
         if any(not isinstance(value, str) for value in item.values()):
