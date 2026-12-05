@@ -1273,5 +1273,150 @@
         "source": "https://en.numista.com/526152"
       }
     ]
+  },
+  {
+    "country_slug": "armenia",
+    "period_slug": "ucoin-134",
+    "currency": {
+      "slug": "armenian-dram",
+      "name": "Армянский драм"
+    },
+    "denominations": [
+      {
+        "slug": "10-luma",
+        "name": "10 лум",
+        "source": "https://en.numista.com/3151"
+      },
+      {
+        "slug": "20-luma",
+        "name": "20 лум",
+        "source": "https://en.numista.com/3177"
+      },
+      {
+        "slug": "50-luma",
+        "name": "50 лум",
+        "source": "https://en.numista.com/3176"
+      },
+      {
+        "slug": "1-dram",
+        "name": "1 драм",
+        "source": "https://en.numista.com/3175"
+      },
+      {
+        "slug": "3-dram",
+        "name": "3 драма",
+        "source": "https://en.numista.com/3150"
+      },
+      {
+        "slug": "5-dram",
+        "name": "5 драмов",
+        "source": "https://en.numista.com/3174"
+      },
+      {
+        "slug": "10-dram",
+        "name": "10 драмов",
+        "source": "https://en.numista.com/3068"
+      },
+      {
+        "slug": "20-dram",
+        "name": "20 драмов",
+        "source": "https://en.numista.com/6726"
+      },
+      {
+        "slug": "50-dram",
+        "name": "50 драмов",
+        "source": "https://en.numista.com/3558"
+      },
+      {
+        "slug": "100-dram",
+        "name": "100 драмов",
+        "source": "https://en.numista.com/6527"
+      },
+      {
+        "slug": "200-dram",
+        "name": "200 драмов",
+        "source": "https://en.numista.com/6727"
+      },
+      {
+        "slug": "500-dram",
+        "name": "500 драмов",
+        "source": "https://en.numista.com/6728"
+      },
+      {
+        "slug": "25-dram",
+        "name": "25 драмов",
+        "source": "https://en.numista.com/44166"
+      },
+      {
+        "slug": "75-dram",
+        "name": "75 драмов",
+        "source": "https://en.numista.com/catalogue/armenie-2.html"
+      },
+      {
+        "slug": "1000-dram",
+        "name": "1000 драмов",
+        "source": "https://en.numista.com/57318"
+      },
+      {
+        "slug": "1957-dram",
+        "name": "1957 драмов",
+        "source": "https://en.numista.com/68678"
+      },
+      {
+        "slug": "2000-dram",
+        "name": "2000 драмов",
+        "source": "https://en.numista.com/43751"
+      },
+      {
+        "slug": "3000-dram",
+        "name": "3000 драмов",
+        "source": "https://www.cba.am/en/News/issuance-of-a-new-collector-coin-of-the-republic-of-armenia/655"
+      },
+      {
+        "slug": "5000-dram",
+        "name": "5000 драмов",
+        "source": "https://en.numista.com/114677"
+      },
+      {
+        "slug": "10000-dram",
+        "name": "10000 драмов",
+        "source": "https://en.numista.com/114685"
+      },
+      {
+        "slug": "20000-dram",
+        "name": "20000 драмов",
+        "source": "https://en.numista.com/174530"
+      },
+      {
+        "slug": "25000-dram",
+        "name": "25000 драмов",
+        "source": "https://en.numista.com/89192"
+      },
+      {
+        "slug": "50000-dram",
+        "name": "50000 драмов",
+        "source": "https://en.numista.com/114684"
+      },
+      {
+        "slug": "100000-dram",
+        "name": "100000 драмов",
+        "source": "https://en.numista.com/89190"
+      },
+      {
+        "slug": "200000-dram",
+        "name": "200000 драмов",
+        "source": "https://www.cba.am/file_manager/Collector_Coins/Collector_Coins_2016_eng.pdf#page=10"
+      },
+      {
+        "slug": "1000000-dram",
+        "name": "1000000 драмов",
+        "source": "https://en.numista.com/174529"
+      },
+      {
+        "slug": "unconfirmed-denomination",
+        "name": "Номинал не уточнён",
+        "source": "https://en.ucoin.net/catalog/?country=armenia&period=134&type=4"
+      }
+    ]
   }
 ]
