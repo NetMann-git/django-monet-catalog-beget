@@ -1018,5 +1018,90 @@
         "source": "https://en.ucoin.net/coin/albania-10-leke-1939/?tid=62187"
       }
     ]
+  },
+  {
+    "country_slug": "albania",
+    "period_slug": "ucoin-522",
+    "currency": {
+      "slug": "albanian-lek",
+      "name": "Албанский лек и золотой франг"
+    },
+    "denominations": [
+      {
+        "slug": "5-qindar-leku",
+        "name": "5 киндаров лека",
+        "source": "https://en.ucoin.net/coin/albania-5-qindar-leku-1926/?tid=62188"
+      },
+      {
+        "slug": "1-qindar-ar",
+        "name": "1 киндар ар",
+        "source": "https://en.ucoin.net/coin/albania-1-qindar-ar-1935/?tid=62225"
+      },
+      {
+        "slug": "10-qindar-leku",
+        "name": "10 киндаров лека",
+        "source": "https://en.ucoin.net/coin/albania-10-qindar-leku-1926/?tid=62189"
+      },
+      {
+        "slug": "2-qindar-ari",
+        "name": "2 киндара ари",
+        "source": "https://en.ucoin.net/coin/albania-2-qindar-ari-1935/?tid=62226"
+      },
+      {
+        "slug": "quarter-lek",
+        "name": "¼ лек",
+        "source": "https://en.ucoin.net/coin/albania-1-4-lek-1926-1927/?tid=62227"
+      },
+      {
+        "slug": "half-lek",
+        "name": "½ лек",
+        "source": "https://en.ucoin.net/coin/albania-1-2-lek-1926/?tid=62229"
+      },
+      {
+        "slug": "1-lek",
+        "name": "1 лек",
+        "source": "https://en.ucoin.net/coin/albania-1-lek-1926-1931/?tid=62232"
+      },
+      {
+        "slug": "1-frang-ar",
+        "name": "1 франг ар",
+        "source": "https://en.ucoin.net/coin/albania-1-frang-ar-1927-1928/?tid=62236"
+      },
+      {
+        "slug": "2-franga-ari",
+        "name": "2 франга ари",
+        "source": "https://en.ucoin.net/coin/albania-2-franga-ari-1926-1928/?tid=62241"
+      },
+      {
+        "slug": "5-franga-ari",
+        "name": "5 франгов ари",
+        "source": "https://en.ucoin.net/coin/albania-5-franga-ari-1926-1927/?tid=62246"
+      },
+      {
+        "slug": "10-franga-ari",
+        "name": "10 франгов ари",
+        "source": "https://en.ucoin.net/coin/albania-10-franga-ari-1927/?tid=88052"
+      },
+      {
+        "slug": "20-franga-ari",
+        "name": "20 франгов ари",
+        "source": "https://en.ucoin.net/coin/albania-20-franga-ari-1926-1927/?tid=88053"
+      },
+      {
+        "slug": "100-franga-ari",
+        "name": "100 франгов ари",
+        "source": "https://en.ucoin.net/coin/albania-100-franga-ari-1926/?tid=88061"
+      },
+      {
+        "slug": "50-franga-ari",
+        "name": "50 франгов ари",
+        "source": "https://en.numista.com/24323"
+      },
+      {
+        "slug": "2-leke",
+        "name": "2 лека",
+        "source": "https://en.numista.com/95094"
+      }
+    ]
   }
 ]
