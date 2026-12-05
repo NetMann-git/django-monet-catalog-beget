@@ -1168,5 +1168,110 @@
         "source": "https://en.numista.com/221844"
       }
     ]
+  },
+  {
+    "country_slug": "andorra",
+    "period_slug": "ucoin-415",
+    "currency": {
+      "slug": "andorran-diner",
+      "name": "Андоррский динер"
+    },
+    "denominations": [
+      {
+        "slug": "1-centim",
+        "name": "1 сантим",
+        "source": "https://en.ucoin.net/coin/andorra-1-centim-2005-2008/?tid=51887"
+      },
+      {
+        "slug": "2-centim",
+        "name": "2 сантима",
+        "source": "https://en.ucoin.net/coin/andorra-2-centims-2005-2008/?tid=51888"
+      },
+      {
+        "slug": "5-centim",
+        "name": "5 сантимов",
+        "source": "https://en.ucoin.net/coin/andorra-5-centims-2005-2008/?tid=51889"
+      },
+      {
+        "slug": "10-centim",
+        "name": "10 сантимов",
+        "source": "https://en.ucoin.net/coin/andorra-10-centims-2005-2008/?tid=51890"
+      },
+      {
+        "slug": "25-centim",
+        "name": "25 сантимов",
+        "source": "https://en.ucoin.net/coin/andorra-25-centims-1986/?tid=51931"
+      },
+      {
+        "slug": "50-centim",
+        "name": "50 сантимов",
+        "source": "https://en.ucoin.net/coin/andorra-50-centims-2005-2008/?tid=51892"
+      },
+      {
+        "slug": "1-diner",
+        "name": "1 динер",
+        "source": "https://en.numista.com/12311"
+      },
+      {
+        "slug": "2-diner",
+        "name": "2 динера",
+        "source": "https://en.ucoin.net/coin/andorra-2-diners-1986/?tid=51943"
+      },
+      {
+        "slug": "5-diner",
+        "name": "5 динеров",
+        "source": "https://en.ucoin.net/coin/andorra-5-diners-1984/?tid=52043"
+      },
+      {
+        "slug": "10-diner",
+        "name": "10 динеров",
+        "source": "https://en.numista.com/41337"
+      },
+      {
+        "slug": "15-diner",
+        "name": "15 динеров",
+        "source": "https://en.numista.com/45059"
+      },
+      {
+        "slug": "20-diner",
+        "name": "20 динеров",
+        "source": "https://en.numista.com/144376"
+      },
+      {
+        "slug": "25-diner",
+        "name": "25 динеров",
+        "source": "https://en.numista.com/24600"
+      },
+      {
+        "slug": "50-diner",
+        "name": "50 динеров",
+        "source": "https://en.numista.com/24601"
+      },
+      {
+        "slug": "100-diner",
+        "name": "100 динеров",
+        "source": "https://en.numista.com/322667"
+      },
+      {
+        "slug": "1-escut",
+        "name": "1 эскут",
+        "source": "https://en.numista.com/525245"
+      },
+      {
+        "slug": "250-diner",
+        "name": "250 динеров",
+        "source": "https://en.numista.com/24599"
+      },
+      {
+        "slug": "1-sobirana",
+        "name": "1 золотая собирана",
+        "source": "https://en.numista.com/323603"
+      },
+      {
+        "slug": "1500-diner",
+        "name": "1500 динеров",
+        "source": "https://en.numista.com/526152"
+      }
+    ]
   }
 ]
