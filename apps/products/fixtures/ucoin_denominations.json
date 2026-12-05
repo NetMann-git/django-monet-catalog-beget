@@ -1418,5 +1418,105 @@
         "source": "https://en.ucoin.net/catalog/?country=armenia&period=134&type=4"
       }
     ]
+  },
+  {
+    "country_slug": "belarus",
+    "period_slug": "ucoin-122",
+    "currency": {
+      "slug": "belarusian-ruble",
+      "name": "Белорусский рубль"
+    },
+    "denominations": [
+      {
+        "slug": "1-ruble",
+        "name": "1 рубль",
+        "source": "https://en.numista.com/11092"
+      },
+      {
+        "slug": "2-ruble",
+        "name": "2 рубля",
+        "source": "https://ru.ucoin.net/catalog/?country=belarus&page=6&period=122&type=2"
+      },
+      {
+        "slug": "unconfirmed-denomination",
+        "name": "Номинал не уточнён",
+        "source": "https://en.ucoin.net/catalog/?country=belarus&period=122&type=3"
+      },
+      {
+        "slug": "5-ruble",
+        "name": "5 рублей",
+        "source": "https://en.numista.com/124050"
+      },
+      {
+        "slug": "10-ruble",
+        "name": "10 рублей",
+        "source": "https://en.numista.com/128129"
+      },
+      {
+        "slug": "20-ruble",
+        "name": "20 рублей",
+        "source": "https://en.numista.com/128226"
+      },
+      {
+        "slug": "50-ruble",
+        "name": "50 рублей",
+        "source": "https://en.numista.com/128253"
+      },
+      {
+        "slug": "100-ruble",
+        "name": "100 рублей",
+        "source": "https://en.numista.com/127423"
+      },
+      {
+        "slug": "200-ruble",
+        "name": "200 рублей",
+        "source": "https://en.numista.com/26318"
+      },
+      {
+        "slug": "500-ruble",
+        "name": "500 рублей",
+        "source": "https://en.numista.com/124864"
+      },
+      {
+        "slug": "1000-ruble",
+        "name": "1000 рублей",
+        "source": "https://en.numista.com/105979"
+      },
+      {
+        "slug": "5000-ruble",
+        "name": "5000 рублей",
+        "source": "https://en.numista.com/123928"
+      },
+      {
+        "slug": "1-kopek",
+        "name": "1 копейка",
+        "source": "https://en.ucoin.net/catalog/?country=belarus&period=122"
+      },
+      {
+        "slug": "2-kopek",
+        "name": "2 копейки",
+        "source": "https://en.ucoin.net/catalog/?country=belarus&period=122"
+      },
+      {
+        "slug": "5-kopek",
+        "name": "5 копеек",
+        "source": "https://en.ucoin.net/catalog/?country=belarus&period=122"
+      },
+      {
+        "slug": "10-kopek",
+        "name": "10 копеек",
+        "source": "https://en.ucoin.net/catalog/?country=belarus&period=122"
+      },
+      {
+        "slug": "20-kopek",
+        "name": "20 копеек",
+        "source": "https://en.ucoin.net/catalog/?country=belarus&period=122"
+      },
+      {
+        "slug": "50-kopek",
+        "name": "50 копеек",
+        "source": "https://en.ucoin.net/catalog/?country=belarus&period=122"
+      }
+    ]
   }
 ]
