@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "albania",
+      "period": "ucoin-523",
+      "currency": "albanian-lek",
+      "denomination": "5-leke",
+      "catalog_number": "KM# Pr62",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/albania/italian-occupation/km-pr62-obverse-reverse.jpg",
+          "credit": "Katz Auction",
+          "source": "https://katzauction.com/lot/1052273",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://katzauction.b-cdn.net/imgs/177/177p_msal2.jpg",
+          "note": "На реверсе читаются дата 1939, знак R и отметка PROVA слева от фасции."
+        }
+      }
+    }
+  ]
+}
