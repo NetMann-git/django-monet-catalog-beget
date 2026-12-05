@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "albania",
+      "period": "ucoin-522",
+      "currency": "albanian-lek",
+      "denomination": "10-franga-ari",
+      "catalog_number": "KM# 9",
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/albania/kingdom/km-9-obverse-reverse.jpg",
+          "credit": "Künker",
+          "source": "https://www.kuenker.de/de/albanien-zogu-i.-1925-1928-1939.-10-franken-1927-r-rom./697447",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://kuenker.s3.eu-central-1.amazonaws.com/images/auction/05088/697447q00.jpg"
+        }
+      },
+      "fields": {},
+      "issues": []
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-522",
+      "currency": "albanian-lek",
+      "denomination": "20-franga-ari",
+      "catalog_number": "KM# 20",
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/albania/kingdom/km-20-obverse-reverse.jpg",
+          "credit": "CoinsTrail",
+          "source": "https://coinstrail.com/catalog/albania/zog-i/gold-20-franga-ari/62444d59f83f066b7c8e2940",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://mdv.fra1.cdn.digitaloceanspaces.com/images/nb-63723ad0a6ec743c10e2addc/nb-6983fa0f20f8b120aa0b9ab1/nb-1566-0-O.jpg"
+        }
+      },
+      "fields": {},
+      "issues": []
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-522",
+      "currency": "albanian-lek",
+      "denomination": "100-franga-ari",
+      "catalog_number": "KM# 11",
+      "photos": {
+        "obverse": {
+          "path": "coins/albania/kingdom/km-11-obverse.jpg",
+          "credit": "Stash of Coins",
+          "source": "https://stashofcoins.com/coin/81228-albania-100-franga-ari-1926",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://static.stashofcoins.com/52025r-200.jpg",
+          "note": "Экземпляр 1926 года с двумя звёздами под портретом."
+        },
+        "reverse": {
+          "path": "coins/albania/kingdom/km-11-reverse.jpg",
+          "credit": "Stash of Coins",
+          "source": "https://stashofcoins.com/coin/81228-albania-100-franga-ari-1926",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://static.stashofcoins.com/52025o-200.jpg",
+          "note": "Экземпляр 1926 года с двумя звёздами под портретом."
+        }
+      },
+      "fields": {},
+      "issues": []
+    },
+    {
+      "country": "albania",
+      "period": "ucoin-522",
+      "currency": "albanian-lek",
+      "denomination": "100-franga-ari",
+      "catalog_number": "KM# 11a",
+      "photos": {
+        "obverse": {
+          "path": "coins/albania/kingdom/km-11a-obverse.jpg",
+          "credit": "Stash of Coins",
+          "source": "https://stashofcoins.com/coin/34175-albania-100-franga-ari-1927",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://static.stashofcoins.com/968r_34175_MK-200.jpg",
+          "note": "Экземпляр 1927 года с двумя звёздами под портретом."
+        },
+        "reverse": {
+          "path": "coins/albania/kingdom/km-11a-reverse.jpg",
+          "credit": "Stash of Coins",
+          "source": "https://stashofcoins.com/coin/34175-albania-100-franga-ari-1927",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://static.stashofcoins.com/968o_34175_MK-200.jpg",
+          "note": "Экземпляр 1927 года с двумя звёздами под портретом."
+        }
+      },
+      "fields": {},
+      "issues": []
+    }
+  ]
+}
