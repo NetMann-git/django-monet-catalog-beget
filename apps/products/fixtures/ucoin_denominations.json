@@ -1778,5 +1778,70 @@
         "source": "https://en.ucoin.net/coin/belgium-50-francs-1939-1940/?tid=33514"
       }
     ]
+  },
+  {
+    "country_slug": "belgium",
+    "period_slug": "ucoin-269",
+    "currency": {
+      "slug": "belgian-franc",
+      "name": "Бельгийский франк"
+    },
+    "denominations": [
+      {
+        "slug": "1-centime",
+        "name": "1 сантим",
+        "source": "https://en.ucoin.net/coin/belgium-1-centime-1912-1914/?tid=36819"
+      },
+      {
+        "slug": "2-centime",
+        "name": "2 сантима",
+        "source": "https://en.ucoin.net/coin/belgium-2-centimes-1910-1919/?tid=36823"
+      },
+      {
+        "slug": "5-centime",
+        "name": "5 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-5-centimes-1910-1932/?tid=36830"
+      },
+      {
+        "slug": "10-centime",
+        "name": "10 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-10-centimes-1915-1917/?tid=36924"
+      },
+      {
+        "slug": "25-centime",
+        "name": "25 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-25-centimes-1910-1929/?tid=36950"
+      },
+      {
+        "slug": "50-centime",
+        "name": "50 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-50-centimes-1910-1914/?tid=36971"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://en.ucoin.net/coin/belgium-1-franc-1910-1918/?tid=36997"
+      },
+      {
+        "slug": "2-franc",
+        "name": "2 франка",
+        "source": "https://en.ucoin.net/coin/belgium-2-francs-1910-1912/?tid=37067"
+      },
+      {
+        "slug": "5-franc",
+        "name": "5 франков",
+        "source": "https://en.ucoin.net/coin/belgium-5-francs-1930-1934/?tid=37077"
+      },
+      {
+        "slug": "20-franc",
+        "name": "20 франков",
+        "source": "https://en.ucoin.net/coin/belgium-20-francs-1914/?tid=37154"
+      },
+      {
+        "slug": "10-franc",
+        "name": "10 франков",
+        "source": "https://en.ucoin.net/coin/belgium-10-francs-1930/?tid=37087"
+      }
+    ]
   }
 ]
