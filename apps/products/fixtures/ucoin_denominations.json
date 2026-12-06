@@ -2323,5 +2323,80 @@
         "source": "https://en.ucoin.net/coin/bulgaria-100-leva-1912/?tid=31379"
       }
     ]
+  },
+  {
+    "country_slug": "bosnia_herzegovina",
+    "period_slug": "ucoin-223",
+    "currency": {
+      "slug": "convertible-mark",
+      "name": "Конвертируемая марка"
+    },
+    "denominations": [
+      {
+        "slug": "5-feninga",
+        "name": "5 фенингов",
+        "source": "https://en.ucoin.net/coin/bosnia_herzegovina-5-feninga-2005-2025/?tid=30692"
+      },
+      {
+        "slug": "10-feninga",
+        "name": "10 фенингов",
+        "source": "https://en.ucoin.net/coin/bosnia_herzegovina-10-feninga-1998-2025/?tid=30686"
+      },
+      {
+        "slug": "20-feninga",
+        "name": "20 фенингов",
+        "source": "https://en.ucoin.net/coin/bosnia_herzegovina-20-feninga-1998-2025/?tid=30695"
+      },
+      {
+        "slug": "50-feninga",
+        "name": "50 фенингов",
+        "source": "https://en.ucoin.net/coin/bosnia_herzegovina-50-feninga-1998-2025/?tid=30701"
+      },
+      {
+        "slug": "1-marka",
+        "name": "1 марка",
+        "source": "https://en.ucoin.net/coin/bosnia_herzegovina-1-marka-2000-2025/?tid=30704"
+      },
+      {
+        "slug": "2-marka",
+        "name": "2 марки",
+        "source": "https://en.ucoin.net/coin/bosnia_herzegovina-2-marka-2000-2022/?tid=30712"
+      },
+      {
+        "slug": "5-marka",
+        "name": "5 марок",
+        "source": "https://en.ucoin.net/coin/bosnia_herzegovina-5-marka-2005-2026/?tid=30716"
+      },
+      {
+        "slug": "10-marka",
+        "name": "10 марок",
+        "source": "https://en.numista.com/99617"
+      },
+      {
+        "slug": "20-marka",
+        "name": "20 марок",
+        "source": "https://en.numista.com/99619"
+      },
+      {
+        "slug": "50-marka",
+        "name": "50 марок",
+        "source": "https://en.numista.com/99620"
+      },
+      {
+        "slug": "100-marka",
+        "name": "100 марок",
+        "source": "https://en.numista.com/99622"
+      },
+      {
+        "slug": "250-marka",
+        "name": "250 марок",
+        "source": "https://en.numista.com/99621"
+      },
+      {
+        "slug": "no-face-value",
+        "name": "Без номинала",
+        "source": "https://www.cbbh.ba/Content/Read/21?title=Numizmatika"
+      }
+    ]
   }
 ]
