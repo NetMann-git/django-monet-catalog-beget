@@ -2398,5 +2398,45 @@
         "source": "https://www.cbbh.ba/Content/Read/21?title=Numizmatika"
       }
     ]
+  },
+  {
+    "country_slug": "bosnia_herzegovina",
+    "period_slug": "ucoin-296",
+    "currency": {
+      "slug": "bosnian-dinar",
+      "name": "Боснийский динар"
+    },
+    "denominations": [
+      {
+        "slug": "500-dinara",
+        "name": "500 динаров",
+        "source": "https://en.numista.com/15852"
+      },
+      {
+        "slug": "750-dinara",
+        "name": "750 динаров",
+        "source": "https://en.numista.com/20657"
+      },
+      {
+        "slug": "10000-dinara",
+        "name": "10 000 динаров",
+        "source": "https://en.numista.com/99593"
+      }
+    ]
+  },
+  {
+    "country_slug": "bosnia_herzegovina",
+    "period_slug": "ucoin-296",
+    "currency": {
+      "slug": "suverena",
+      "name": "Суверена"
+    },
+    "denominations": [
+      {
+        "slug": "1-suverena",
+        "name": "1 суверена",
+        "source": "https://en.numista.com/32796"
+      }
+    ]
   }
 ]
