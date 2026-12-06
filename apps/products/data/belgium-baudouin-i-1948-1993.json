@@ -1,0 +1,4545 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "20-centime",
+      "catalog_number": "KM# 146",
+      "fields": {
+        "title": "20 сантимов · BELGIQUE",
+        "category": "1",
+        "issue_range": "1953–1963",
+        "source_url": "https://en.ucoin.net/coin/belgium-20-centimes-1953-1963/?tid=13891",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2",
+        "diameter_mm": "17",
+        "thickness_mm": "1.32",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · BELGIQUE · 1953",
+            "mintage_unc": 14150000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · BELGIQUE · 1954",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · BELGIQUE · 1957",
+            "mintage_unc": 13300000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · BELGIQUE · 1958",
+            "mintage_unc": 8700000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · BELGIQUE · 1959",
+            "mintage_unc": 19670000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · BELGIQUE · 1962",
+            "mintage_unc": 410000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · BELGIQUE · 1963",
+            "mintage_unc": 2550000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-146-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-146&desc=Belgium%20km146%2020%20Centimes%20%281953-1963%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-146.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "20-centime",
+      "catalog_number": "KM# 147",
+      "fields": {
+        "title": "20 сантимов · BELGIE",
+        "category": "1",
+        "issue_range": "1954–1960",
+        "source_url": "https://en.ucoin.net/coin/belgium-20-centimes-1954-1960/?tid=13896",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2",
+        "diameter_mm": "17",
+        "thickness_mm": "1.32",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · BELGIE · 1954",
+            "mintage_unc": 50130000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · BELGIE · 1960",
+            "mintage_unc": 7530000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-147-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-147&desc=Belgium%20km147.1%2020%20Centimes%20%281954%2C1960%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-147.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "25-centime",
+      "catalog_number": "KM# 153",
+      "fields": {
+        "title": "25 сантимов · BELGIQUE",
+        "category": "1",
+        "issue_range": "1964–1975",
+        "source_url": "https://en.ucoin.net/coin/belgium-25-centimes-1964-1975/?tid=13901",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "1.8",
+        "diameter_mm": "16",
+        "thickness_mm": "1.28",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1964",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1964",
+            "mintage_unc": 21770000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1965",
+            "mintage_unc": 11440000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1965",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1966",
+            "mintage_unc": 19990000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1967",
+            "mintage_unc": 6820000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1967",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1968",
+            "mintage_unc": 25250000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1969",
+            "mintage_unc": 7670000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1970",
+            "mintage_unc": 27000000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1970",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1971",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1971",
+            "mintage_unc": 16000000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1972",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1973",
+            "mintage_unc": 12500000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1974",
+            "mintage_unc": 20000000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1974",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIQUE · 1975",
+            "mintage_unc": 12000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-153-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-153&desc=Belgium%20km153.1%2025%20Centimes%20%281964-1975%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-153.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "25-centime",
+      "catalog_number": "KM# 154",
+      "fields": {
+        "title": "25 сантимов · BELGIE",
+        "category": "1",
+        "issue_range": "1964–1975",
+        "source_url": "https://en.ucoin.net/coin/belgium-25-centimes-1964-1975/?tid=37655",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "1.8",
+        "diameter_mm": "16",
+        "thickness_mm": "1.28",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1964",
+            "mintage_unc": 21300000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1964",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1965",
+            "mintage_unc": 7900000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1965",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1966",
+            "mintage_unc": 23420000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1966",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1967",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1967",
+            "mintage_unc": 7720000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1968",
+            "mintage_unc": 22750000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1969",
+            "mintage_unc": 25190000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1969",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1970",
+            "mintage_unc": 12000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1971",
+            "mintage_unc": 16000000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1971",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1972",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1972",
+            "mintage_unc": 20000000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1973",
+            "mintage_unc": 12500000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1974",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · BELGIE · 1975",
+            "mintage_unc": 12000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-154-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-154&desc=Belgium%20km154.1%2025%20Centimes%20%281964-1975%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-154.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 144",
+      "fields": {
+        "title": "50 сантимов · BELGIQUE",
+        "category": "1",
+        "issue_range": "1952–1955",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-centimes-1952-1955/?tid=13873",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2.75",
+        "diameter_mm": "19",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1952,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1952",
+            "mintage_unc": 3520000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1953",
+            "mintage_unc": 22620000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1955",
+            "mintage_unc": 29160000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-144-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-144&desc=Belgium%20km144%2050%20Centimes%20%281952-1955%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-144.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 145",
+      "fields": {
+        "title": "50 сантимов · BELGIE",
+        "category": "1",
+        "issue_range": "1952–1954",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-centimes-1952-1954/?tid=13994",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2.75",
+        "diameter_mm": "19",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1952,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1952",
+            "mintage_unc": 5830000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1953",
+            "mintage_unc": 22930000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1954",
+            "mintage_unc": 15730000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-145-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-145&desc=Belgium%20km145%2050%20Centimes%20%281952-1954%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-145.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 142",
+      "fields": {
+        "title": "1 франк · BELGIQUE",
+        "category": "1",
+        "issue_range": "1950–1988",
+        "source_url": "https://en.ucoin.net/coin/belgium-1-franc-1950-1988/?tid=14043",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.6",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1950",
+            "mintage_unc": 13630000
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1951",
+            "mintage_unc": 51025000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1952",
+            "mintage_unc": 53205000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1954",
+            "mintage_unc": 4980000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1955",
+            "mintage_unc": 3960000
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1956",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1958",
+            "mintage_unc": 31750000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1959",
+            "mintage_unc": 9000000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1960",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1961",
+            "mintage_unc": 5030000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1962",
+            "mintage_unc": 12250000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1963",
+            "mintage_unc": 18700000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1964",
+            "mintage_unc": 10110000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1965",
+            "mintage_unc": 10185000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1966",
+            "mintage_unc": 16430000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1967",
+            "mintage_unc": 32945000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1968",
+            "mintage_unc": 8000000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1969",
+            "mintage_unc": 21950000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1970",
+            "mintage_unc": 35500000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1971",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1972",
+            "mintage_unc": 35000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1973",
+            "mintage_unc": 42500000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1974",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1975",
+            "mintage_unc": 80000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1976",
+            "mintage_unc": 18000000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1977",
+            "mintage_unc": 68500000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1978",
+            "mintage_unc": 47500000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1979",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1980",
+            "mintage_unc": 66500000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1981",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1988",
+            "mintage_unc": 17500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-142-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-142&desc=Belgium%20km142.1%201%20Franc%20%281950-1988%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-142.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 143",
+      "fields": {
+        "title": "1 франк · BELGIË",
+        "category": "1",
+        "issue_range": "1950–1988",
+        "source_url": "https://en.ucoin.net/coin/belgium-1-franc-1950-1988/?tid=14046",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.6",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1950",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1951",
+            "mintage_unc": 53750000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1952",
+            "mintage_unc": 49145000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1953",
+            "mintage_unc": 9915000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1954",
+            "mintage_unc": 4940000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1955",
+            "mintage_unc": 3960000
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1956",
+            "mintage_unc": 10040000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1957",
+            "mintage_unc": 18315000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1958",
+            "mintage_unc": 17365000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1959",
+            "mintage_unc": 5830000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1960",
+            "mintage_unc": 5555000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1961",
+            "mintage_unc": 9350000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1962",
+            "mintage_unc": 10720000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1963",
+            "mintage_unc": 23460000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1964",
+            "mintage_unc": 7430000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1965",
+            "mintage_unc": 11190000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1966",
+            "mintage_unc": 20990000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1967",
+            "mintage_unc": 27470000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1968",
+            "mintage_unc": 8170000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1969",
+            "mintage_unc": 21730000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1970",
+            "mintage_unc": 35730000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1971",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1972",
+            "mintage_unc": 35000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1973",
+            "mintage_unc": 42500000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1974",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1975",
+            "mintage_unc": 80000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1976",
+            "mintage_unc": 18000000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1977",
+            "mintage_unc": 68500000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1978",
+            "mintage_unc": 47500000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1979",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1980",
+            "mintage_unc": 66500000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1981",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1988",
+            "mintage_unc": 17500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-143-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-143&desc=Belgium%20km143.1%201%20Franc%20%281950-1988%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-143.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 170",
+      "fields": {
+        "title": "1 франк · BELGIQUE",
+        "category": "1",
+        "issue_range": "1989–1993",
+        "source_url": "https://en.ucoin.net/coin/belgium-1-franc-1989-1993/?tid=14106",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "2.75",
+        "diameter_mm": "18",
+        "thickness_mm": "1.7",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1989",
+            "mintage_unc": 200060000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1990",
+            "mintage_unc": 200060000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1991",
+            "mintage_unc": 200060000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1992",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIQUE · 1993",
+            "mintage_unc": 15060000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-170-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-170&desc=Belgium%20km170%201%20Franc%20%281989-1993%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-170.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 171",
+      "fields": {
+        "title": "1 франк · BELGIË",
+        "category": "1",
+        "issue_range": "1989–1993",
+        "source_url": "https://en.ucoin.net/coin/belgium-1-franc-1989-1993/?tid=38010",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "weight_g": "2.75",
+        "diameter_mm": "18",
+        "thickness_mm": "1.7",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1989",
+            "mintage_unc": 200060000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1990",
+            "mintage_unc": 200060000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1991",
+            "mintage_unc": 200060000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1992",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · BELGIË · 1993",
+            "mintage_unc": 15060000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-171-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-171&desc=Belgium%20km171%201%20Frank%20%281989-1993%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-171.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "5-franc",
+      "catalog_number": "KM# 134",
+      "fields": {
+        "title": "5 франков · BELGIQUE",
+        "category": "1",
+        "issue_range": "1948–1981",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-francs-1948-1981/?tid=14158",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "1.74",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1948",
+            "mintage_unc": 5304000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1949",
+            "mintage_unc": 38752000
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1950",
+            "mintage_unc": 23948000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1958",
+            "mintage_unc": 9088000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1961",
+            "mintage_unc": 6000000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1962",
+            "mintage_unc": 6576000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1963",
+            "mintage_unc": 11144000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1964",
+            "mintage_unc": 3520000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1965",
+            "mintage_unc": 11988000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1966",
+            "mintage_unc": 6772000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1967",
+            "mintage_unc": 13268000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1968",
+            "mintage_unc": 5192000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1969",
+            "mintage_unc": 22235000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1970",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1971",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1972",
+            "mintage_unc": 17500000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1973",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1974",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1975",
+            "mintage_unc": 34000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1976",
+            "mintage_unc": 7500000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1977",
+            "mintage_unc": 22500000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1978",
+            "mintage_unc": 27500000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1979",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1980",
+            "mintage_unc": 11000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1981",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-134-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-134&desc=Belgium%20km134.1%205%20Francs%20%281948-1981%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-134.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "5-franc",
+      "catalog_number": "KM# 135",
+      "fields": {
+        "title": "5 франков · BELGIË",
+        "category": "1",
+        "issue_range": "1948–1981",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-francs-1948-1981/?tid=14255",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "1.74",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1948",
+            "mintage_unc": 4800000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1949",
+            "mintage_unc": 31500000
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1950",
+            "mintage_unc": 34728000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1958",
+            "mintage_unc": 2672000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1960",
+            "mintage_unc": 5896000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1961",
+            "mintage_unc": 4120000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1962",
+            "mintage_unc": 7624000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1963",
+            "mintage_unc": 6136000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1964",
+            "mintage_unc": 8128000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1965",
+            "mintage_unc": 9956000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1966",
+            "mintage_unc": 7136000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1967",
+            "mintage_unc": 16132000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1968",
+            "mintage_unc": 3200000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1969",
+            "mintage_unc": 21500000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1970",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1971",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1972",
+            "mintage_unc": 17500000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1973",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1974",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1975",
+            "mintage_unc": 34000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1976",
+            "mintage_unc": 7500000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1977",
+            "mintage_unc": 22500000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1978",
+            "mintage_unc": 27500000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1979",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1980",
+            "mintage_unc": 11000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1981",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-135-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-135&desc=Belgium%20km135.1%205%20Francs%20%281948-1981%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-135.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "5-franc",
+      "catalog_number": "KM# 163",
+      "fields": {
+        "title": "5 франков · BELGIQUE",
+        "category": "1",
+        "issue_range": "1986–1993",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-francs-1986-1993/?tid=14277",
+        "metal": "Медь-алюминий-никель",
+        "composition": "Медь-алюминий-никель",
+        "weight_g": "5.51",
+        "diameter_mm": "24",
+        "thickness_mm": "1.72",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1986",
+            "mintage_unc": 208400000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1987",
+            "mintage_unc": 22500000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1988",
+            "mintage_unc": 26500000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1989",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1990",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1991",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1992",
+            "mintage_unc": 5060000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIQUE · 1993",
+            "mintage_unc": 15060000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-163-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-163&desc=Belgium%20km163%205%20Francs%20%281986-1993%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-163.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "5-franc",
+      "catalog_number": "KM# 164",
+      "fields": {
+        "title": "5 франков · BELGIË",
+        "category": "1",
+        "issue_range": "1986–1993",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-francs-1986-1993/?tid=38077",
+        "metal": "Медь-алюминий-никель",
+        "composition": "Медь-алюминий-никель",
+        "weight_g": "5.51",
+        "diameter_mm": "24",
+        "thickness_mm": "1.72",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1986",
+            "mintage_unc": 208400000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1987",
+            "mintage_unc": 22500000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1988",
+            "mintage_unc": 26500000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1989",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1990",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1991",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1992",
+            "mintage_unc": 5080000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · BELGIË · 1993",
+            "mintage_unc": 15060000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-164-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-164&desc=Belgium%20km164%205%20Francs%20%281986-1993%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-164.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "10-franc",
+      "catalog_number": "KM# 155",
+      "fields": {
+        "title": "10 франков · BELGIQUE",
+        "category": "1",
+        "issue_range": "1969–1979",
+        "source_url": "https://en.ucoin.net/coin/belgium-10-francs-1969-1979/?tid=14297",
+        "metal": "Никель",
+        "composition": "Никель",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "2.02",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1969",
+            "mintage_unc": 22235000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1970",
+            "mintage_unc": 9500000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1971",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1972",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1973",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1974",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1975",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1976",
+            "mintage_unc": 7500000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1977",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1978",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIQUE · 1979",
+            "mintage_unc": 5000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-155-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-155&desc=Belgium%20km155.1%2010%20Francs%20%281969-1979%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-155.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "10-franc",
+      "catalog_number": "KM# 156",
+      "fields": {
+        "title": "10 франков · BELGIE",
+        "category": "1",
+        "issue_range": "1969–1979",
+        "source_url": "https://en.ucoin.net/coin/belgium-10-francs-1969-1979/?tid=38085",
+        "metal": "Никель",
+        "composition": "Никель",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "2.02",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1969",
+            "mintage_unc": 21500000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1970",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1971",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1972",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1973",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1974",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1975",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1976",
+            "mintage_unc": 7500000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1977",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1978",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · BELGIE · 1979",
+            "mintage_unc": 10000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-156-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-156&desc=Belgium%20km156.1%2010%20Francs%20%281969-1979%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-156.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "20-franc",
+      "catalog_number": "KM# 140",
+      "fields": {
+        "title": "20 франков · BELGIQUE",
+        "category": "1",
+        "issue_range": "1949–1955",
+        "source_url": "https://en.ucoin.net/coin/belgium-20-francs-1949-1955/?tid=14308",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "1.6",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1949",
+            "mintage_unc": 4600000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1949",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1950",
+            "mintage_unc": 12957000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1950",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1953",
+            "mintage_unc": 3953000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1954",
+            "mintage_unc": 4835000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1955",
+            "mintage_unc": 1730000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-140-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-140&desc=Belgium%20km140.1%2020%20Francs%20%281949-1955%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-140.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "20-franc",
+      "catalog_number": "KM# 141",
+      "fields": {
+        "title": "20 франков · BELGIE",
+        "category": "1",
+        "issue_range": "1949–1955",
+        "source_url": "https://en.ucoin.net/coin/belgium-20-francs-1949-1955/?tid=14310",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "1.6",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "20 франков · BELGIE · 1949",
+            "mintage_unc": 5545000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "20 франков · BELGIE · 1949",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIE · 1950",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "20 франков · BELGIE · 1951",
+            "mintage_unc_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "20 франков · BELGIE · 1951",
+            "mintage_unc": 7885000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIE · 1953",
+            "mintage_unc": 6625000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIE · 1954",
+            "mintage_unc": 5322000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIE · 1955",
+            "mintage_unc": 3760000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-141-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-141&desc=Belgium%20km141.1%2020%20Francs%20%281949-1955%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-141.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "20-franc",
+      "catalog_number": "KM# 159",
+      "fields": {
+        "title": "20 франков · BELGIQUE",
+        "category": "1",
+        "issue_range": "1980–1993",
+        "source_url": "https://en.ucoin.net/coin/belgium-20-francs-1980-1993/?tid=14314",
+        "metal": "Никелевая латунь",
+        "composition": "Никелевая латунь",
+        "weight_g": "8.63",
+        "diameter_mm": "25.6",
+        "thickness_mm": "2.27",
+        "edge": "Орнамент"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1980",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1981",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1982",
+            "mintage_unc": 54000000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1989",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1990",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1991",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1992",
+            "mintage_unc": 2610000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIQUE · 1993",
+            "mintage_unc": 7540000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-159-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-159&desc=Belgium%20km159%2020%20Francs%20%281980-1993%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-159.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "20-franc",
+      "catalog_number": "KM# 160",
+      "fields": {
+        "title": "20 франков · BELGIË",
+        "category": "1",
+        "issue_range": "1980–1993",
+        "source_url": "https://en.ucoin.net/coin/belgium-20-francs-1980-1993/?tid=38120",
+        "metal": "Никелевая латунь",
+        "composition": "Никелевая латунь",
+        "weight_g": "8.63",
+        "diameter_mm": "25.6",
+        "thickness_mm": "2.27",
+        "edge": "Орнамент"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIË · 1980",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIË · 1981",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIË · 1982",
+            "mintage_unc": 54000000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIË · 1989",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIË · 1990",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIË · 1991",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIË · 1992",
+            "mintage_unc": 2610000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · BELGIË · 1993",
+            "mintage_unc": 7540000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-160-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-160&desc=Belgium%20km160%2020%20Francs%20%281980-1993%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-160.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-franc",
+      "catalog_number": "KM# 136",
+      "fields": {
+        "title": "50 франков · BELGIQUE",
+        "category": "1",
+        "issue_range": "1948–1954",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-francs-1948-1954/?tid=14322",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2.05",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1948",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1949",
+            "mintage_unc": 4354000
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1950",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1951",
+            "mintage_unc": 2904000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1954",
+            "mintage_unc": 3232000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-136-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-136&desc=Belgium%20km136.1%2050%20Francs%20%281948-1954%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-136.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-franc",
+      "catalog_number": "KM# 137",
+      "fields": {
+        "title": "50 франков · BELGIE",
+        "category": "1",
+        "issue_range": "1948–1954",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-francs-1948-1954/?tid=38128",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2.05",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1948",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1950",
+            "mintage_unc": 4110000
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1951",
+            "mintage_unc": 1698000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1954",
+            "mintage_unc": 2978000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-137-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img18&image=19368&desc=Belgium%20km137%2050%20Francs%20%281948-1954%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img18/19368.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-franc",
+      "catalog_number": "KM# 168",
+      "fields": {
+        "title": "50 франков · BELGIQUE",
+        "category": "1",
+        "issue_range": "1987–1993",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-francs-1987-1993/?tid=14328",
+        "metal": "Никель",
+        "composition": "Никель",
+        "weight_g": "7",
+        "diameter_mm": "22.5",
+        "thickness_mm": "2.35",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1987,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1987",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1988",
+            "mintage_unc": 3500000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1989",
+            "mintage_unc": 15060000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1990",
+            "mintage_unc": 15060000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1991",
+            "mintage_unc": 3500000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1992",
+            "mintage_unc": 15060000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIQUE · 1993",
+            "mintage_unc": 15060000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-168-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-168&desc=Belgium%20km168%2050%20Francs%20%281987-1993%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-168.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-franc",
+      "catalog_number": "KM# 169",
+      "fields": {
+        "title": "50 франков · BELGIE",
+        "category": "1",
+        "issue_range": "1987–1993",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-francs-1987-1993/?tid=38149",
+        "metal": "Никель",
+        "composition": "Никель",
+        "weight_g": "7",
+        "diameter_mm": "22.5",
+        "thickness_mm": "2.35",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1987,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1987",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1988",
+            "mintage_unc": 3500000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1989",
+            "mintage_unc": 15060000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1990",
+            "mintage_unc": 15060000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1991",
+            "mintage_unc": 3500000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1992",
+            "mintage_unc": 15060000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · BELGIE · 1993",
+            "mintage_unc": 15060000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-169-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-169&desc=Belgium%20km169%2050%20Francs%20%281987-1993%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-169.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "100-franc",
+      "catalog_number": "KM# 138",
+      "fields": {
+        "title": "100 франков · BELGIQUE",
+        "category": "1",
+        "issue_range": "1948–1954",
+        "source_url": "https://en.ucoin.net/coin/belgium-100-francs-1948-1954/?tid=36216",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "18",
+        "diameter_mm": "33",
+        "thickness_mm": "2.5",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "100 франков · BELGIQUE · 1948",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "100 франков · BELGIQUE · 1948",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "100 франков · BELGIQUE · 1949",
+            "mintage_unc": 106000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "100 франков · BELGIQUE · 1950",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "100 франков · BELGIQUE · 1950",
+            "mintage_unc": 2807000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "100 франков · BELGIQUE · 1954",
+            "mintage_unc": 2517000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-138-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img23&image=50453&desc=Belgium%20km138.1%20100%20Francs%20%281948-1954%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img23/50453.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "100-franc",
+      "catalog_number": "KM# 139",
+      "fields": {
+        "title": "100 франков · BELGIË",
+        "category": "1",
+        "issue_range": "1948–1951",
+        "source_url": "https://en.ucoin.net/coin/belgium-100-francs-1948-1951/?tid=36270",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "18",
+        "diameter_mm": "33",
+        "thickness_mm": "2.5",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "100 франков · BELGIË · 1948",
+            "mintage_unc": 1000000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "100 франков · BELGIË · 1948",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "100 франков · BELGIË · 1949",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "100 франков · BELGIË · 1949",
+            "mintage_unc": 2271000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "100 франков · BELGIË · 1950",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "100 франков · BELGIË · 1951",
+            "mintage_unc": 4691000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-139-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-139&desc=Belgium%20km139.1%20100%20Francs%20%281948-1951%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-139.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 149",
+      "fields": {
+        "title": "50 сантимов · BELGIE",
+        "category": "1",
+        "issue_range": "1956–2001",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-centimes-1956-2001/?tid=5739",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2.75",
+        "diameter_mm": "19",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1956,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1956",
+            "mintage_unc": 5640000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1957",
+            "mintage_unc": 13800000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1958",
+            "mintage_unc": 19480000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1962",
+            "mintage_unc": 4150000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1963",
+            "mintage_unc": 1110000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1964",
+            "mintage_unc": 10340000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1965",
+            "mintage_unc": 9590000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1966",
+            "mintage_unc": 6930000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1967",
+            "mintage_unc": 6970000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1968",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1969",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1970",
+            "mintage_unc": 12000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1971",
+            "mintage_unc": 1250000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1972",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1973",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1974",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1975",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1976",
+            "mintage_unc": 8000000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1977",
+            "mintage_unc": 13000000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1978",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1979",
+            "mintage_unc": 40000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1980",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1981",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1982",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1983",
+            "mintage_unc": 14100000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1985",
+            "mintage_unc": 6000000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1987",
+            "mintage_unc": 9000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1988",
+            "mintage_unc": 9000000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1989",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1990",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1991",
+            "mintage_unc": 6000000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1992",
+            "mintage_unc": 7060000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIE · 1993",
+            "mintage_unc": 10000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-149-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img14&image=18-149_1&desc=Belgium%20km149.1%2050%20Centimes%20%281956-2001%29%20Belgie&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img14/18-149_1.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 148",
+      "fields": {
+        "title": "50 сантимов · BELGIQUE",
+        "category": "1",
+        "issue_range": "1958–2001",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-centimes-1958-2001/?tid=13998",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2.75",
+        "diameter_mm": "19",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1958",
+            "mintage_unc": 9750000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1959",
+            "mintage_unc": 17350000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1962",
+            "mintage_unc": 6160000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1964",
+            "mintage_unc": 5860000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1965",
+            "mintage_unc": 10320000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1966",
+            "mintage_unc": 11040000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1967",
+            "mintage_unc": 7200000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1968",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1969",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1970",
+            "mintage_unc": 16000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1971",
+            "mintage_unc": 1250000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1972",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1973",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1974",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1975",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1976",
+            "mintage_unc": 8000000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1977",
+            "mintage_unc": 13000000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1978",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1979",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1980",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1981",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1982",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1983",
+            "mintage_unc": 14100000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1985",
+            "mintage_unc": 6000000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1987",
+            "mintage_unc": 9000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1988",
+            "mintage_unc": 4500000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1989",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1990",
+            "mintage_bu": 60000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1991",
+            "mintage_unc": 6000000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1992",
+            "mintage_unc": 7060000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · BELGIQUE · 1993",
+            "mintage_unc": 10000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-148-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=18-148&desc=Belgium%20km148.1%2050%20Centimes%20%281958-2001%29%20Belgique&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-148.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-franc",
+      "catalog_number": "KM# 150",
+      "fields": {
+        "title": "50 франков · Всемирная выставка в Брюсселе · DES BELGES",
+        "category": "2",
+        "issue_range": "1958",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-francs-1958/?tid=14326",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · Всемирная выставка в Брюсселе · DES BELGES · 1958",
+            "mintage_unc": 476000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-150-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img19&image=27865&desc=Belgium%20km150.1%2050%20Francs%20%281958%29&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img19/27865.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-franc",
+      "catalog_number": "KM# 151",
+      "fields": {
+        "title": "50 франков · Всемирная выставка в Брюсселе · DER BELGEN",
+        "category": "2",
+        "issue_range": "1958",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-francs-1958/?tid=41604",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · Всемирная выставка в Брюсселе · DER BELGEN · 1958",
+            "mintage_unc": 382000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-151-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img10&image=18-151&desc=Belgium%20km151.1%2050%20Francs%20%281958%29%20Der%20Belgen&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img10/18-151.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "50-franc",
+      "catalog_number": "KM# 152",
+      "fields": {
+        "title": "50 франков · Свадьба Бодуэна и Фабиолы",
+        "category": "2",
+        "issue_range": "1960",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-francs-1960/?tid=14327",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2.1",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1960,
+          "mint": "Брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · Свадьба Бодуэна и Фабиолы · 1960",
+            "mintage_unc": 500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-152-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img10&image=18-152&desc=Belgium%20km152.1%2050%20Francs%20%281960%29&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img10/18-152.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "250-franc",
+      "catalog_number": "KM# 157",
+      "fields": {
+        "title": "250 франков · 25 лет правления Бодуэна I · DES BELGES",
+        "category": "3",
+        "issue_range": "1976",
+        "source_url": "https://en.ucoin.net/coin/belgium-250-francs-1976/?tid=36417",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "2.85",
+        "edge": "Варианты гурта"
+      },
+      "issues": [
+        {
+          "year": 1976,
+          "mint": "Брюссель",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "250 франков · 25 лет правления Бодуэна I · DES BELGES · 1976",
+            "mintage_bu": 1000000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Брюссель",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "250 франков · 25 лет правления Бодуэна I · DES BELGES · 1976",
+            "mintage_proof": 75000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-157-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img17&image=18-157&desc=Belgium%20km157.1%20250%20Francs%20%281976%29%20Belges&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img17/18-157.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "250-franc",
+      "catalog_number": "KM# 158",
+      "fields": {
+        "title": "250 франков · 25 лет правления Бодуэна I · DER BELGEN",
+        "category": "3",
+        "issue_range": "1976",
+        "source_url": "https://en.ucoin.net/coin/belgium-250-francs-1976/?tid=75732",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "2.3",
+        "edge": "Варианты гурта"
+      },
+      "issues": [
+        {
+          "year": 1976,
+          "mint": "Брюссель",
+          "variety": "Строка 1 в таблице тиражей",
+          "fields": {
+            "title": "250 франков · 25 лет правления Бодуэна I · DER BELGEN · 1976",
+            "mintage_bu": 1000000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Брюссель",
+          "variety": "Строка 2 в таблице тиражей",
+          "fields": {
+            "title": "250 франков · 25 лет правления Бодуэна I · DER BELGEN · 1976",
+            "mintage_proof": 75000,
+            "mintage_note": "В источнике за этот год несколько строк без названий разновидностей."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-158-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img25&image=52783&desc=Belgium%20km158.1%20250%20Francs%20%281976%29%20Belgen&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img25/52783.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 161",
+      "fields": {
+        "title": "500 франков · 150 лет независимости · BELGIQUE",
+        "category": "3",
+        "issue_range": "1980",
+        "source_url": "https://en.ucoin.net/coin/belgium-500-francs-1980/?tid=51246",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав с серебряным покрытием",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "3",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Брюссель",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 150 лет независимости · BELGIQUE · 1980",
+            "mintage_bu": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-161-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img17&image=18-161&desc=Belgium%20km161%20500%20Francs%20%281980%29%20Belgique%20-%20150%20yrs%20Independence&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img17/18-161.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 161a",
+      "fields": {
+        "title": "500 франков · 150 лет независимости · BELGIQUE",
+        "category": "3",
+        "issue_range": "1980",
+        "source_url": "https://en.ucoin.net/coin/belgium-500-francs-1980/?tid=41701",
+        "metal": "Серебро",
+        "composition": "Серебро 510-й пробы",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "3",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Брюссель",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 150 лет независимости · BELGIQUE · 1980",
+            "mintage_proof": 53000
+          }
+        }
+      ]
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 162",
+      "fields": {
+        "title": "500 франков · 150 лет независимости · BELGIË",
+        "category": "3",
+        "issue_range": "1980",
+        "source_url": "https://en.ucoin.net/coin/belgium-500-francs-1980/?tid=51247",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав с серебряным покрытием",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "3",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Брюссель",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 150 лет независимости · BELGIË · 1980",
+            "mintage_bu": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-162-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img11&image=18-162&desc=Belgium%20km162%20500%20Francs%20%281980%29%20Belgie%20-%20150%20yrs%20Independence&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img11/18-162.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 162a",
+      "fields": {
+        "title": "500 франков · 150 лет независимости · BELGIË",
+        "category": "3",
+        "issue_range": "1980",
+        "source_url": "https://en.ucoin.net/coin/belgium-500-francs-1980/?tid=51248",
+        "metal": "Серебро",
+        "composition": "Серебро 510-й пробы",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "3",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Брюссель",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 150 лет независимости · BELGIË · 1980",
+            "mintage_proof": 52000
+          }
+        }
+      ]
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 178",
+      "fields": {
+        "title": "500 франков · 60-летие Бодуэна I · BELGIË",
+        "category": "3",
+        "issue_range": "1990",
+        "source_url": "https://en.ucoin.net/coin/belgium-500-francs-1990/?tid=76717",
+        "metal": "Серебро",
+        "composition": "Серебро 833-й пробы",
+        "weight_g": "22.85",
+        "diameter_mm": "37",
+        "thickness_mm": "2.3",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Брюссель",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 60-летие Бодуэна I · BELGIË · 1990",
+            "mintage_bu": 340000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/baudouin-i/km-178-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img18&image=19316&desc=Belgium%20km178%20500%20Francs%20%281990%29%20Belgique%20-%2060th%20Birthday%20of%20King%20Baudouin&query=Belgium",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img18/19316.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 179",
+      "fields": {
+        "title": "500 франков · 60-летие Бодуэна I · BELGIQUE",
+        "category": "3",
+        "issue_range": "1990",
+        "source_url": "https://en.ucoin.net/coin/belgium-500-francs-1990/?tid=76718",
+        "metal": "Серебро",
+        "composition": "Серебро 833-й пробы",
+        "weight_g": "22.85",
+        "diameter_mm": "37",
+        "thickness_mm": "2.3",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Брюссель",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 60-летие Бодуэна I · BELGIQUE · 1990",
+            "mintage_bu": 340000,
+            "mintage_proof": 10000
+          }
+        }
+      ]
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 180",
+      "fields": {
+        "title": "500 франков · 60-летие Бодуэна I · BELGIEN",
+        "category": "3",
+        "issue_range": "1990",
+        "source_url": "https://en.numista.com/11182",
+        "metal": "Серебро",
+        "composition": "Серебро 833-й пробы",
+        "weight_g": "22.85",
+        "diameter_mm": "37"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 60-летие Бодуэна I · BELGIEN · 1990",
+            "mintage": 50000,
+            "mintage_proof": 10000,
+            "mintage_note": "Для тиража 50 000 в таблице Numista качество чекана не указано."
+          }
+        }
+      ]
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 196",
+      "fields": {
+        "title": "500 франков · 40 лет правления Бодуэна I · BELGIE",
+        "category": "3",
+        "issue_range": "1991",
+        "source_url": "https://en.numista.com/26217",
+        "metal": "Серебро",
+        "composition": "Серебро 833-й пробы",
+        "weight_g": "22.85",
+        "diameter_mm": "37"
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 40 лет правления Бодуэна I · BELGIE · 1991",
+            "mintage_bu": 250000,
+            "mintage_proof": 10000
+          }
+        }
+      ]
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 197",
+      "fields": {
+        "title": "500 франков · 40 лет правления Бодуэна I · BELGIQUE",
+        "category": "3",
+        "issue_range": "1991",
+        "source_url": "https://en.numista.com/26218",
+        "metal": "Серебро",
+        "composition": "Серебро 833-й пробы",
+        "weight_g": "22.85",
+        "diameter_mm": "37"
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 40 лет правления Бодуэна I · BELGIQUE · 1991",
+            "mintage_bu": 250000,
+            "mintage_proof": 10000
+          }
+        }
+      ]
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-107",
+      "currency": "belgian-franc",
+      "denomination": "500-franc",
+      "catalog_number": "KM# 198",
+      "fields": {
+        "title": "500 франков · 40 лет правления Бодуэна I · BELGIEN",
+        "category": "3",
+        "issue_range": "1991",
+        "source_url": "https://en.numista.com/26219",
+        "metal": "Серебро",
+        "composition": "Серебро 833-й пробы",
+        "weight_g": "22.85",
+        "diameter_mm": "37"
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "500 франков · 40 лет правления Бодуэна I · BELGIEN · 1991",
+            "mintage_bu": 50000,
+            "mintage_proof": 10000
+          }
+        }
+      ]
+    }
+  ]
+}

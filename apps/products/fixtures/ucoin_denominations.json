@@ -1663,5 +1663,70 @@
         "source": "https://en.numista.com/26232"
       }
     ]
+  },
+  {
+    "country_slug": "belgium",
+    "period_slug": "ucoin-107",
+    "currency": {
+      "slug": "belgian-franc",
+      "name": "Бельгийский франк"
+    },
+    "denominations": [
+      {
+        "slug": "20-centime",
+        "name": "20 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-20-centimes-1953-1963/?tid=13891"
+      },
+      {
+        "slug": "25-centime",
+        "name": "25 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-25-centimes-1964-1975/?tid=13901"
+      },
+      {
+        "slug": "50-centime",
+        "name": "50 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-50-centimes-1952-1955/?tid=13873"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://en.ucoin.net/coin/belgium-1-franc-1950-1988/?tid=14043"
+      },
+      {
+        "slug": "5-franc",
+        "name": "5 франков",
+        "source": "https://en.ucoin.net/coin/belgium-5-francs-1948-1981/?tid=14158"
+      },
+      {
+        "slug": "10-franc",
+        "name": "10 франков",
+        "source": "https://en.ucoin.net/coin/belgium-10-francs-1969-1979/?tid=14297"
+      },
+      {
+        "slug": "20-franc",
+        "name": "20 франков",
+        "source": "https://en.ucoin.net/coin/belgium-20-francs-1949-1955/?tid=14308"
+      },
+      {
+        "slug": "50-franc",
+        "name": "50 франков",
+        "source": "https://en.ucoin.net/coin/belgium-50-francs-1948-1954/?tid=14322"
+      },
+      {
+        "slug": "100-franc",
+        "name": "100 франков",
+        "source": "https://en.ucoin.net/coin/belgium-100-francs-1948-1954/?tid=36216"
+      },
+      {
+        "slug": "250-franc",
+        "name": "250 франков",
+        "source": "https://en.ucoin.net/coin/belgium-250-francs-1976/?tid=36417"
+      },
+      {
+        "slug": "500-franc",
+        "name": "500 франков",
+        "source": "https://en.ucoin.net/coin/belgium-500-francs-1980/?tid=51246"
+      }
+    ]
   }
 ]
