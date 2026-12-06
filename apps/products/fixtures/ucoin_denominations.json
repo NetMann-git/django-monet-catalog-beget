@@ -1728,5 +1728,55 @@
         "source": "https://en.ucoin.net/coin/belgium-500-francs-1980/?tid=51246"
       }
     ]
+  },
+  {
+    "country_slug": "belgium",
+    "period_slug": "ucoin-245",
+    "currency": {
+      "slug": "belgian-franc",
+      "name": "Бельгийский франк"
+    },
+    "denominations": [
+      {
+        "slug": "5-centime",
+        "name": "5 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-5-centimes-1938/?tid=33489"
+      },
+      {
+        "slug": "10-centime",
+        "name": "10 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-10-centimes-1938-1939/?tid=33722"
+      },
+      {
+        "slug": "25-centime",
+        "name": "25 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-25-centimes-1938-1939/?tid=33734"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://en.ucoin.net/coin/belgium-1-franc-1939/?tid=33490"
+      },
+      {
+        "slug": "2-franc",
+        "name": "2 франка",
+        "source": "https://en.ucoin.net/coin/belgium-2-francs-1944/?tid=33503"
+      },
+      {
+        "slug": "5-franc",
+        "name": "5 франков",
+        "source": "https://en.ucoin.net/coin/belgium-5-francs-1936-1937/?tid=39671"
+      },
+      {
+        "slug": "20-franc",
+        "name": "20 франков",
+        "source": "https://en.ucoin.net/coin/belgium-20-francs-1934-1935/?tid=33510"
+      },
+      {
+        "slug": "50-franc",
+        "name": "50 франков",
+        "source": "https://en.ucoin.net/coin/belgium-50-francs-1939-1940/?tid=33514"
+      }
+    ]
   }
 ]
