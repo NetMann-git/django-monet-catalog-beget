@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "belgium",
+      "period": "ucoin-49",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 149",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/albert-ii/km-149-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/Belgium.html",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img14/18-149_1.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-49",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 148",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/belgium/albert-ii/km-148-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/Belgium.html",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/18-148.jpg"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-49",
+      "currency": "belgian-franc",
+      "denomination": "50-franc",
+      "catalog_number": "KM# 213",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/albert-ii/km-213-obverse.jpg",
+          "source": "https://www.hobbyofkings.eu/products/belgium-50-francs-coin-soccer-championship-km-213-2000",
+          "credit": "Hobby of Kings",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/af26e9aa-c2a1-43fa-bef9-3d35c4368fd3.jpg?v=1773827398&width=650"
+        },
+        "reverse": {
+          "path": "coins/belgium/albert-ii/km-213-reverse.jpg",
+          "source": "https://www.hobbyofkings.eu/products/belgium-50-francs-coin-soccer-championship-km-213-2000",
+          "credit": "Hobby of Kings",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/c5a729b2-3424-4649-8ddf-287f8b3d1068.jpg?v=1773827398&width=650"
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-49",
+      "currency": "belgian-franc",
+      "denomination": "50-franc",
+      "catalog_number": "KM# 214",
+      "fields": {},
+      "issues": [],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/albert-ii/km-214-obverse.jpg",
+          "source": "https://www.hobbyofkings.eu/products/belgium-50-francs-coin-soccer-championship-km-214-2000",
+          "credit": "Hobby of Kings",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/b2d4fbeb-1f42-4fa9-b2b8-7b35ea6f841b.jpg?v=1773836467&width=650"
+        },
+        "reverse": {
+          "path": "coins/belgium/albert-ii/km-214-reverse.jpg",
+          "source": "https://www.hobbyofkings.eu/products/belgium-50-francs-coin-soccer-championship-km-214-2000",
+          "credit": "Hobby of Kings",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/bbf34bea-66ac-4578-a048-d1b2ddc80a74.jpg?v=1773836466&width=650"
+        }
+      }
+    }
+  ]
+}
