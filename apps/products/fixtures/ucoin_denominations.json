@@ -1843,5 +1843,70 @@
         "source": "https://en.ucoin.net/coin/belgium-10-francs-1930/?tid=37087"
       }
     ]
+  },
+  {
+    "country_slug": "bulgaria",
+    "period_slug": "ucoin-3268",
+    "currency": {
+      "slug": "euro",
+      "name": "Евро"
+    },
+    "denominations": [
+      {
+        "slug": "1-eurocent",
+        "name": "1 евроцент",
+        "source": "https://en.ucoin.net/coin/bulgaria-1-euro-cent-2026/?tid=188501"
+      },
+      {
+        "slug": "2-eurocent",
+        "name": "2 евроцента",
+        "source": "https://en.ucoin.net/coin/bulgaria-2-euro-cent-2026/?tid=188502"
+      },
+      {
+        "slug": "5-eurocent",
+        "name": "5 евроцентов",
+        "source": "https://en.ucoin.net/coin/bulgaria-5-euro-cent-2026/?tid=188503"
+      },
+      {
+        "slug": "10-eurocent",
+        "name": "10 евроцентов",
+        "source": "https://en.ucoin.net/coin/bulgaria-10-euro-cent-2026/?tid=188504"
+      },
+      {
+        "slug": "20-eurocent",
+        "name": "20 евроцентов",
+        "source": "https://en.ucoin.net/coin/bulgaria-20-euro-cent-2026/?tid=188505"
+      },
+      {
+        "slug": "50-eurocent",
+        "name": "50 евроцентов",
+        "source": "https://en.ucoin.net/coin/bulgaria-50-euro-cent-2026/?tid=188506"
+      },
+      {
+        "slug": "1-euro",
+        "name": "1 евро",
+        "source": "https://en.ucoin.net/coin/bulgaria-1-euro-2026/?tid=188507"
+      },
+      {
+        "slug": "2-euro",
+        "name": "2 евро",
+        "source": "https://en.ucoin.net/coin/bulgaria-2-euro-2026/?tid=188508"
+      },
+      {
+        "slug": "10-euro",
+        "name": "10 евро",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_1_10EURO_BG"
+      },
+      {
+        "slug": "5-euro",
+        "name": "5 евро",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_2_5EURO_BG"
+      },
+      {
+        "slug": "100-euro",
+        "name": "100 евро",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_5_100EURO_BG"
+      }
+    ]
   }
 ]

@@ -1,0 +1,672 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "UC# 249",
+      "fields": {
+        "title": "1 евроцент · Мадарский всадник",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-1-euro-cent-2026/?tid=188501",
+        "category": "1",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Сталь с медным покрытием",
+        "composition": "Стальная основа с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Мадарский всадник",
+        "reverse_description": "Общая сторона евро с номиналом и картой.",
+        "reverse_designer": "Люк Люикс"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-249-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/bg/Bulgaria_1cent.jpg"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-249-reverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/html/index.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/common_1cent_800.jpg"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "1 евроцент · Мадарский всадник · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "UC# 250",
+      "fields": {
+        "title": "2 евроцента · Мадарский всадник",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-2-euro-cent-2026/?tid=188502",
+        "category": "1",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Сталь с медным покрытием",
+        "composition": "Стальная основа с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий с желобком",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Мадарский всадник",
+        "reverse_description": "Общая сторона евро с номиналом и картой.",
+        "reverse_designer": "Люк Люикс"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-250-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/bg/Bulgaria_2cent.jpg"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-250-reverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/html/index.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/common_2cent_800.jpg"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "2 евроцента · Мадарский всадник · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "UC# 251",
+      "fields": {
+        "title": "5 евроцентов · Мадарский всадник",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-5-euro-cent-2026/?tid=188503",
+        "category": "1",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Сталь с медным покрытием",
+        "composition": "Стальная основа с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Мадарский всадник",
+        "reverse_description": "Общая сторона евро с номиналом и картой.",
+        "reverse_designer": "Люк Люикс"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-251-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/bg/Bulgaria_5cent.jpg"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-251-reverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/html/index.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/common_5cent_800.jpg"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "5 евроцентов · Мадарский всадник · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "UC# 252",
+      "fields": {
+        "title": "10 евроцентов · Мадарский всадник",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-10-euro-cent-2026/?tid=188504",
+        "category": "1",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Северное золото",
+        "composition": "Медь, алюминий, цинк и олово",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "thickness_mm": "1.93",
+        "edge": "Мелкое рифление",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Мадарский всадник",
+        "reverse_description": "Общая сторона евро с номиналом и картой.",
+        "reverse_designer": "Люк Люикс"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-252-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/bg/Bulgaria_10cent.jpg"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-252-reverse.png",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/html/index.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/new10common.png"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "10 евроцентов · Мадарский всадник · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "UC# 253",
+      "fields": {
+        "title": "20 евроцентов · Мадарский всадник",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-20-euro-cent-2026/?tid=188505",
+        "category": "1",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Северное золото",
+        "composition": "Медь, алюминий, цинк и олово",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "thickness_mm": "2.14",
+        "edge": "Гладкий с семью выемками",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Мадарский всадник",
+        "reverse_description": "Общая сторона евро с номиналом и картой.",
+        "reverse_designer": "Люк Люикс"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-253-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/bg/Bulgaria_20cent.jpg"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-253-reverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/html/index.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/newcommon_20cent_800.jpg"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "20 евроцентов · Мадарский всадник · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "UC# 254",
+      "fields": {
+        "title": "50 евроцентов · Мадарский всадник",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-50-euro-cent-2026/?tid=188506",
+        "category": "1",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Северное золото",
+        "composition": "Медь, алюминий, цинк и олово",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "thickness_mm": "2.38",
+        "edge": "Мелкое рифление",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Мадарский всадник",
+        "reverse_description": "Общая сторона евро с номиналом и картой.",
+        "reverse_designer": "Люк Люикс"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-254-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/bg/Bulgaria_50cent.jpg"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-254-reverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/html/index.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/newcommon_50cent_800.jpg"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "50 евроцентов · Мадарский всадник · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "UC# 255",
+      "fields": {
+        "title": "1 евро · Святой Иван Рильский",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-1-euro-2026/?tid=188507",
+        "category": "1",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Биметалл",
+        "composition": "Центр из никеля с медно-никелевым покрытием, кольцо из никелевой латуни",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "thickness_mm": "2.33",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Святой Иван Рильский",
+        "reverse_description": "Общая сторона евро с номиналом и картой.",
+        "reverse_designer": "Люк Люикс"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-255-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/bg/Bulgaria_1euro.jpg"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-255-reverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/html/index.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/newcommon_1euro_800.jpg"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "1 евро · Святой Иван Рильский · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 256",
+      "fields": {
+        "title": "2 евро · Паисий Хилендарский",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-2-euro-2026/?tid=188508",
+        "category": "1",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Биметалл",
+        "composition": "Центр из никеля с покрытием из никелевой латуни, медно-никелевое кольцо",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.32",
+        "edge": "Рифлёный с надписью",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Паисий Хилендарский",
+        "reverse_description": "Общая сторона евро с номиналом и картой.",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "БОЖЕ, ПАЗИ БЪЛГАРИЯ • БОЖЕ, ПАЗИ БЪЛГАРИЯ •"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-256-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/bg.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/bg/Bulgaria_2euro.jpg"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-256-reverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/html/index.en.html",
+          "credit": "Европейский центральный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/common/shared/img/newcommon_2euro_800.jpg"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · Паисий Хилендарский · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "10-euro",
+      "catalog_number": "UC# 261",
+      "fields": {
+        "title": "10 евро · 125 лет электрическому трамваю в Болгарии",
+        "source_url": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_1_10EURO_BG",
+        "category": "3",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Серебро",
+        "composition": "Серебро 999-й пробы",
+        "weight_g": "23.33",
+        "diameter_mm": "38.61",
+        "edge": "Гладкий",
+        "obverse_description": "Городской фонарь, эмблема Болгарского народного банка, год и номинал.",
+        "reverse_description": "Первый электрический трамвай и дата 1901.",
+        "obverse_designer": "Светлин Балездров",
+        "reverse_designer": "Светлин Балездров"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-261-obverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_1_10EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_1_10EURO_BG%7E1%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/222708-1.gif"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-261-reverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_1_10EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_1_10EURO_BG%7E1%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/222708-2.gif"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "10 евро · 125 лет электрическому трамваю в Болгарии · 2026",
+            "mintage_proof": 5000
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "5-euro",
+      "catalog_number": "UC# 262",
+      "fields": {
+        "title": "5 евро · 150 лет со дня рождения Крыстю Сарафова",
+        "source_url": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_2_5EURO_BG",
+        "category": "3",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Медь",
+        "composition": "Медь 999-й пробы",
+        "weight_g": "16.4",
+        "diameter_mm": "34.2",
+        "edge": "Гладкий",
+        "obverse_description": "Эмблема Болгарского народного банка, лавровый венок, год и номинал.",
+        "reverse_description": "Портрет актёра на фоне киноплёнки и театральных масок.",
+        "obverse_designer": "Пламен Чернев и Преслав Чернев",
+        "reverse_designer": "Пламен Чернев и Преслав Чернев"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-262-obverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_2_5EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_2_5EURO_BG%7E2%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/226226-1.gif"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-262-reverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_2_5EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_2_5EURO_BG%7E2%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/226226-2.gif"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "5 евро · 150 лет со дня рождения Крыстю Сарафова · 2026",
+            "mintage_proof": 6000
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "10-euro",
+      "catalog_number": "UC# 263",
+      "fields": {
+        "title": "10 евро · 150 лет Апрельскому восстанию",
+        "source_url": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_3_10EURO_BG",
+        "category": "3",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Серебро",
+        "composition": "Серебро 999-й пробы",
+        "weight_g": "23.33",
+        "diameter_mm": "38.61",
+        "edge": "Гладкий",
+        "obverse_description": "Мост Первого выстрела в Копривштице, эмблема банка, год и номинал.",
+        "reverse_description": "Знамя восставших с коронованным львом и дата 1876.",
+        "obverse_designer": "Светлин Балездров",
+        "reverse_designer": "Светлин Балездров"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-263-obverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_3_10EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_3_10EURO_BG%7E1%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/226495-1.gif"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-263-reverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_3_10EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_3_10EURO_BG%7E1%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/226495-2.gif"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "10 евро · 150 лет Апрельскому восстанию · 2026",
+            "mintage_proof": 5000
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "10-euro",
+      "catalog_number": "UC# 264",
+      "fields": {
+        "title": "10 евро · Преображенский монастырь",
+        "source_url": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_4_10EURO_BG",
+        "category": "3",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Серебро",
+        "composition": "Серебро 999-й пробы",
+        "weight_g": "23.33",
+        "diameter_mm": "38.61",
+        "edge": "Гладкий",
+        "obverse_description": "Мотив фрески «Колесо жизни» Захария Зографа, эмблема банка, год и номинал.",
+        "reverse_description": "Монастырский комплекс и орнаментированный крест.",
+        "obverse_designer": "Светлин Балездров",
+        "reverse_designer": "Светлин Балездров"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-264-obverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_4_10EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_4_10EURO_BG%7E1%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/229469-1.gif"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-264-reverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_4_10EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_4_10EURO_BG%7E1%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/229469-2.gif"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "10 евро · Преображенский монастырь · 2026",
+            "mintage_proof": 5000
+          }
+        }
+      ]
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-3268",
+      "currency": "euro",
+      "denomination": "100-euro",
+      "catalog_number": "UC# 265",
+      "fields": {
+        "title": "100 евро · Святой Иван Рильский",
+        "source_url": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_5_100EURO_BG",
+        "category": "3",
+        "issue_range": "2026",
+        "shape": "Круглая",
+        "metal": "Золото",
+        "composition": "Золото 999-й пробы",
+        "weight_g": "8.64",
+        "diameter_mm": "24",
+        "edge": "Гладкий",
+        "obverse_description": "Эмблема Болгарского народного банка, год и номинал.",
+        "reverse_description": "Изображение святого Ивана Рильского.",
+        "obverse_designer": "Симеон Цинцарски",
+        "reverse_designer": "Симеон Цинцарски"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/euro/uc-265-obverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_5_100EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_5_100EURO_BG%7E1%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/231159-1.gif"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/euro/uc-265-reverse.png",
+          "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_5_100EURO_BG",
+          "credit": "Болгарский народный банк",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.bnb.bg/bnbweb/groups/public/documents/bnb_notes_coins/%7Eexport/NC_2026_5_100EURO_BG%7E1%7EWORD_TEMPLATE_TABLE%7EDEFAULT_LAYOUT_TEMPLATE/231159-2.gif"
+        }
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "София",
+          "variety": "",
+          "fields": {
+            "title": "100 евро · Святой Иван Рильский · 2026",
+            "mintage_proof": 3000
+          }
+        }
+      ]
+    }
+  ]
+}
