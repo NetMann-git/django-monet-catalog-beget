@@ -2213,5 +2213,55 @@
         "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACCommemorativeEmissions/NC_1981_1000BGL_MC_BG"
       }
     ]
+  },
+  {
+    "country_slug": "bulgaria",
+    "period_slug": "ucoin-229",
+    "currency": {
+      "slug": "first-bulgarian-lev",
+      "name": "Болгарский лев (до реформы 1952 года)"
+    },
+    "denominations": [
+      {
+        "slug": "50-stotinka",
+        "name": "50 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-50-stotinki-1937/?tid=31292"
+      },
+      {
+        "slug": "1-lev",
+        "name": "1 лев",
+        "source": "https://en.ucoin.net/coin/bulgaria-1-lev-1923/?tid=31311"
+      },
+      {
+        "slug": "2-lev",
+        "name": "2 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-2-leva-1923/?tid=31324"
+      },
+      {
+        "slug": "5-lev",
+        "name": "5 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-5-leva-1930/?tid=31331"
+      },
+      {
+        "slug": "10-lev",
+        "name": "10 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-10-leva-1930/?tid=31334"
+      },
+      {
+        "slug": "20-lev",
+        "name": "20 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-20-leva-1930/?tid=31337"
+      },
+      {
+        "slug": "50-lev",
+        "name": "50 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-50-leva-1930/?tid=31340"
+      },
+      {
+        "slug": "100-lev",
+        "name": "100 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-100-leva-1930/?tid=31344"
+      }
+    ]
   }
 ]
