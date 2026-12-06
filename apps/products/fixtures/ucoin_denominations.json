@@ -2263,5 +2263,65 @@
         "source": "https://en.ucoin.net/coin/bulgaria-100-leva-1930/?tid=31344"
       }
     ]
+  },
+  {
+    "country_slug": "bulgaria",
+    "period_slug": "ucoin-230",
+    "currency": {
+      "slug": "first-bulgarian-lev",
+      "name": "Болгарский лев (до реформы 1952 года)"
+    },
+    "denominations": [
+      {
+        "slug": "1-stotinka",
+        "name": "1 стотинка",
+        "source": "https://en.ucoin.net/coin/bulgaria-1-stotinka-1912/?tid=31356"
+      },
+      {
+        "slug": "2-stotinka",
+        "name": "2 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-2-stotinki-1912/?tid=31380"
+      },
+      {
+        "slug": "5-stotinka",
+        "name": "5 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-5-stotinki-1906-1913/?tid=31357"
+      },
+      {
+        "slug": "10-stotinka",
+        "name": "10 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-10-stotinki-1906-1913/?tid=31360"
+      },
+      {
+        "slug": "20-stotinka",
+        "name": "20 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-20-stotinki-1906-1913/?tid=31363"
+      },
+      {
+        "slug": "50-stotinka",
+        "name": "50 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-50-stotinki-1910/?tid=31366"
+      },
+      {
+        "slug": "1-lev",
+        "name": "1 лев",
+        "source": "https://en.ucoin.net/coin/bulgaria-1-lev-1910/?tid=31370"
+      },
+      {
+        "slug": "2-lev",
+        "name": "2 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-2-leva-1910/?tid=31374"
+      },
+      {
+        "slug": "20-lev",
+        "name": "20 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-20-leva-1912/?tid=31378"
+      },
+      {
+        "slug": "100-lev",
+        "name": "100 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-100-leva-1912/?tid=31379"
+      }
+    ]
   }
 ]

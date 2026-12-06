@@ -1,0 +1,806 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "1-stotinka",
+      "catalog_number": "KM# 22.2",
+      "fields": {
+        "title": "1 стотинка",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-1-stotinka-1912/?tid=31356",
+        "issue_range": "1912",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "1",
+        "diameter_mm": "15",
+        "thickness_mm": "0.8",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 стотинка · 1912",
+            "mintage_unc": 20000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-22.2-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-22&desc=Bulgaria%20km22.2%201%20Stotinka%20%281912%29%20w/o%20privy%20marks%20and%20designer%20name&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-22.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "2-stotinka",
+      "catalog_number": "KM# 23.2",
+      "fields": {
+        "title": "2 стотинки",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-2-stotinki-1912/?tid=31380",
+        "issue_range": "1912",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2",
+        "diameter_mm": "20",
+        "thickness_mm": "0.9",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 стотинки · 1912",
+            "mintage_unc": 40000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-23.2-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-23_2&desc=Bulgaria%20km23.2%202%20Stotinki%20%281912%29%20w/o%20privy%20marks%20and%20designer%20name&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-23_2.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "5-stotinka",
+      "catalog_number": "KM# 24",
+      "fields": {
+        "title": "5 стотинки",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-5-stotinki-1906-1913/?tid=31357",
+        "issue_range": "1906–1913",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "3",
+        "diameter_mm": "17",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 стотинки · 1912",
+            "mintage_unc": 14000000
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "5 стотинки · 1913",
+            "mintage_unc": 20000000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-24-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-24&desc=Bulgaria%20km24%205%20Stotinki%20%281906%2C1912%2C1913%29&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-24.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "5-stotinka",
+      "catalog_number": "KM# 24a",
+      "fields": {
+        "title": "5 стотинки",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-5-stotinki-1917/?tid=31359",
+        "issue_range": "1917",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Цинк",
+        "composition": "Цинк",
+        "weight_g": "2",
+        "diameter_mm": "17",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1917,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 стотинки · 1917",
+            "mintage_unc": 53200000,
+            "mintage_note": "Тираж Кремницы по каталогу БНБ."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "5 стотинки · 1917",
+            "mintage_unc": 798000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-24a-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-24a&desc=Bulgaria%20km24a%205%20Stotinki%20%281917%29%20zinc&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-24a.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "10-stotinka",
+      "catalog_number": "KM# 25",
+      "fields": {
+        "title": "10 стотинки",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-10-stotinki-1906-1913/?tid=31360",
+        "issue_range": "1906–1913",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "4",
+        "diameter_mm": "19",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 стотинки · 1912",
+            "mintage_unc": 13000000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "10 стотинки · 1913",
+            "mintage_unc": 20000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-25-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-25&desc=Bulgaria%20km25%2010%20Stotinki%20%281906%2C1912%2C1913%29&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-25.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "10-stotinka",
+      "catalog_number": "KM# 25a",
+      "fields": {
+        "title": "10 стотинки",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-10-stotinki-1917/?tid=31362",
+        "issue_range": "1917",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Цинк",
+        "composition": "Цинк",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1917,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 стотинки · 1917",
+            "mintage_unc": 59100000,
+            "mintage_note": "Тираж Кремницы по каталогу БНБ."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "10 стотинки · 1917",
+            "mintage_unc": 2590000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-25a-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-25a&desc=Bulgaria%20km25a%2010%20Stotinki%20%281917%29%20zinc&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-25a.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "20-stotinka",
+      "catalog_number": "KM# 26",
+      "fields": {
+        "title": "20 стотинки",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-20-stotinki-1906-1913/?tid=31363",
+        "issue_range": "1906–1913",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "5",
+        "diameter_mm": "21",
+        "thickness_mm": "1.7",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 стотинки · 1912",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "20 стотинки · 1913",
+            "mintage_unc": 5000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-26-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-26&desc=Bulgaria%20km26%2020%20Stotinki%20%281906%2C1912%2C1913%29&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-26.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "20-stotinka",
+      "catalog_number": "KM# 26a",
+      "fields": {
+        "title": "20 стотинки",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-20-stotinki-1917/?tid=31365",
+        "issue_range": "1917",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Цинк",
+        "composition": "Цинк",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.9",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1917,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 стотинки · 1917",
+            "mintage_unc": 40000000,
+            "mintage_note": "Тираж Кремницы по каталогу БНБ."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "20 стотинки · 1917",
+            "mintage_unc": 2740980,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-26a-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-26a&desc=Bulgaria%20km26a%2020%20Stotinki%20%281917%29%20zinc&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-26a.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "50-stotinka",
+      "catalog_number": "KM# 27",
+      "fields": {
+        "title": "50 стотинки",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-50-stotinki-1910/?tid=31366",
+        "issue_range": "1910",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "thickness_mm": "1.2",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1910,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 стотинки · 1910",
+            "mintage_unc": 400000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-27-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-27&desc=Bulgaria%20km27%2050%20Stotinki%20%281910%29&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-27.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "50-stotinka",
+      "catalog_number": "KM# 30",
+      "fields": {
+        "title": "50 стотинки",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-50-stotinki-1912-1916/?tid=31367",
+        "issue_range": "1912–1916",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "thickness_mm": "1.2",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 стотинки · 1912",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 стотинки · 1913",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Вена",
+          "variety": "Мелкий бусовый ободок аверса",
+          "fields": {
+            "title": "50 стотинки · 1916",
+            "mintage_unc": 4562051,
+            "mintage_note": "Тираж по каталогу БНБ."
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Кремница",
+          "variety": "Крупный бусовый ободок аверса",
+          "fields": {
+            "title": "50 стотинки · 1916",
+            "mintage_note": "Тираж в каталоге БНБ не указан."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-30-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-30&desc=Bulgaria%20km30%2050%20Stotinki%20%281910%2C1912%2C1913%2C1916%29&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-30.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "1-lev",
+      "catalog_number": "KM# 28",
+      "fields": {
+        "title": "1 лев",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-1-lev-1910/?tid=31370",
+        "issue_range": "1910",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий",
+        "edge_inscription": "Боже пази България"
+      },
+      "issues": [
+        {
+          "year": 1910,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "1 лев · 1910",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1910,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 лев · 1910",
+            "mintage_unc": 3000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-28-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-28&desc=Bulgaria%20km28%201%20Lev%20%281910%29&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-28.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "1-lev",
+      "catalog_number": "KM# 31",
+      "fields": {
+        "title": "1 лев",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-1-lev-1912-1916/?tid=31371",
+        "issue_range": "1912–1916",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.3",
+        "edge": "С надписью",
+        "edge_inscription": "Боже пази България"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 лев · 1912",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Вена / Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 лев · 1913",
+            "mintage_unc": 3500000,
+            "mintage_note": "Общий тираж по БНБ. В uCoin указано 3 500 001."
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Вена / Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 лев · 1916",
+            "mintage_unc": 4568696,
+            "mintage_note": "Общий тираж двух дворов по каталогу БНБ."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-31-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-31&desc=Bulgaria%20km31%201%20Lev%20%281912%2C1913%2C1916%29&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-31.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "2-lev",
+      "catalog_number": "KM# 29",
+      "fields": {
+        "title": "2 лева",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-2-leva-1910/?tid=31374",
+        "issue_range": "1910",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "thickness_mm": "1.6",
+        "edge": "С надписью",
+        "edge_inscription": "Боже пази България"
+      },
+      "issues": [
+        {
+          "year": 1910,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "2 лева · 1910",
+            "mintage_unc": 400000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-29-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-29&desc=Bulgaria%20km29%202%20Leva%20%281910%29&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-29.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "2-lev",
+      "catalog_number": "KM# 32",
+      "fields": {
+        "title": "2 лева",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-2-leva-1912-1916/?tid=31375",
+        "issue_range": "1912–1916",
+        "category": "1",
+        "shape": "Круглая",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "thickness_mm": "1.95",
+        "edge": "С надписью",
+        "edge_inscription": "Боже пази България"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 лева · 1912",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "2 лева · 1913",
+            "mintage_unc": 500000
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Вена / Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 лева · 1916",
+            "mintage_unc": 2286008,
+            "mintage_note": "Общий тираж двух дворов по каталогу БНБ."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-32-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img7&image=29-32&desc=Bulgaria%20km32%202%20Leva%20%281912-1916%29&query=Bulgaria",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://worldcoingallery.com/countries/img7/29-32.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "20-lev",
+      "catalog_number": "KM# 33",
+      "fields": {
+        "title": "20 лева · Провозглашение независимости",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-20-leva-1912/?tid=31378",
+        "issue_range": "1912",
+        "category": "2",
+        "shape": "Круглая",
+        "metal": "Золото",
+        "composition": "Золото 900-й пробы",
+        "weight_g": "6.45",
+        "diameter_mm": "21",
+        "thickness_mm": "1",
+        "edge": "Гладкий",
+        "edge_inscription": "Боже пази България"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "20 лева · Провозглашение независимости · 1912",
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 лева · Провозглашение независимости · 1912",
+            "mintage_unc": 75000,
+            "mintage_proof": 2950
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-33-obverse-reverse.jpg",
+          "source": "https://www.cgb.fr/bulgarie-ferdinand-ier-20-leva-1912-vienne-ttb50-ngc,fwo_626252,a.html",
+          "credit": "CGB Numismatique",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://images3.cgb.fr/images/monde/fwo_626252.jpg"
+        }
+      }
+    },
+    {
+      "country": "bulgaria",
+      "period": "ucoin-230",
+      "currency": "first-bulgarian-lev",
+      "denomination": "100-lev",
+      "catalog_number": "KM# 34",
+      "fields": {
+        "title": "100 лева · Провозглашение независимости",
+        "source_url": "https://en.ucoin.net/coin/bulgaria-100-leva-1912/?tid=31379",
+        "issue_range": "1912",
+        "category": "2",
+        "shape": "Круглая",
+        "metal": "Золото",
+        "composition": "Золото 900-й пробы",
+        "weight_g": "32.26",
+        "diameter_mm": "35",
+        "thickness_mm": "2.3",
+        "edge": "Гладкий",
+        "edge_inscription": "Боже пази България"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "100 лева · Провозглашение независимости · 1912",
+            "mintage_unc": 5000,
+            "mintage_proof": 1000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-34-obverse.jpg",
+          "source": "https://www.images-apmex.com/images/products/1912-bulgaria-gold-100-leva-ferdinand-i-ms-60-ngc-pl_299661_obv.jpg?height=650&width=650",
+          "credit": "APMEX",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.images-apmex.com/images/products/1912-bulgaria-gold-100-leva-ferdinand-i-ms-60-ngc-pl_299661_obv.jpg?height=650&width=650"
+        },
+        "reverse": {
+          "path": "coins/bulgaria/ferdinand-i/km-34-reverse.jpg",
+          "source": "https://www.images-apmex.com/images/products/1912-bulgaria-gold-100-leva-ferdinand-i-ms-60-ngc-pl_299661_rev.jpg?height=650&width=650",
+          "credit": "APMEX",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://www.images-apmex.com/images/products/1912-bulgaria-gold-100-leva-ferdinand-i-ms-60-ngc-pl_299661_rev.jpg?height=650&width=650"
+        }
+      }
+    }
+  ]
+}
