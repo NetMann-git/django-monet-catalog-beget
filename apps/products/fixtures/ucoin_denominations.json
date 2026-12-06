@@ -1908,5 +1908,90 @@
         "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACEuroCoinsSeries/NC_2026_5_100EURO_BG"
       }
     ]
+  },
+  {
+    "country_slug": "bulgaria",
+    "period_slug": "ucoin-103",
+    "currency": {
+      "slug": "bulgarian-lev",
+      "name": "Болгарский лев"
+    },
+    "denominations": [
+      {
+        "slug": "1-stotinka",
+        "name": "1 стотинка",
+        "source": "https://en.ucoin.net/coin/bulgaria-1-stotinka-1999/?tid=13140"
+      },
+      {
+        "slug": "2-stotinka",
+        "name": "2 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-2-stotinki-1999/?tid=13143"
+      },
+      {
+        "slug": "5-stotinka",
+        "name": "5 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-5-stotinki-1999/?tid=13146"
+      },
+      {
+        "slug": "10-stotinka",
+        "name": "10 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-10-stotinki-1999-2002/?tid=13149"
+      },
+      {
+        "slug": "20-stotinka",
+        "name": "20 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-20-stotinki-1999-2002/?tid=13151"
+      },
+      {
+        "slug": "50-stotinka",
+        "name": "50 стотинки",
+        "source": "https://en.ucoin.net/coin/bulgaria-50-stotinki-1999-2002/?tid=13153"
+      },
+      {
+        "slug": "1-lev",
+        "name": "1 лев",
+        "source": "https://en.ucoin.net/coin/bulgaria-1-lev-2002/?tid=13155"
+      },
+      {
+        "slug": "2-lev",
+        "name": "2 лева",
+        "source": "https://en.ucoin.net/coin/bulgaria-2-leva-2015/?tid=52657"
+      },
+      {
+        "slug": "100-lev",
+        "name": "100 лева",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACCommemorativeEmissions/NC_1999_100BGL_120MS-EURO_BG"
+      },
+      {
+        "slug": "10-lev",
+        "name": "10 лева",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACCommemorativeEmissions/NC_1999_10BGL_120MS_BG"
+      },
+      {
+        "slug": "20-lev",
+        "name": "20 лева",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACCommemorativeEmissions/NC_1999_20BGN_BM_BG"
+      },
+      {
+        "slug": "5-lev",
+        "name": "5 лева",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACCommemorativeEmissions/NC_2002_5BGN_10_CH_BG"
+      },
+      {
+        "slug": "125-lev",
+        "name": "125 лева",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACCommemorativeEmissions/NC_2004125BGN_BG"
+      },
+      {
+        "slug": "1-95583-lev",
+        "name": "1,95583 лева",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACCommemorativeEmissions/NC_2005_02_1_95583_EU_BG"
+      },
+      {
+        "slug": "50-lev",
+        "name": "50 лева",
+        "source": "https://www.bnb.bg/NotesAndCoins/NACCommemorative/NACCommemorativeEmissions/NC_2024_3_50LV_BG"
+      }
+    ]
   }
 ]
