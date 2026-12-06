@@ -1608,5 +1608,60 @@
         "source": "https://en.numista.com/33118"
       }
     ]
+  },
+  {
+    "country_slug": "belgium",
+    "period_slug": "ucoin-49",
+    "currency": {
+      "slug": "belgian-franc",
+      "name": "Бельгийский франк"
+    },
+    "denominations": [
+      {
+        "slug": "50-centime",
+        "name": "50 сантимов",
+        "source": "https://en.ucoin.net/coin/belgium-50-centimes-1956-2001/?tid=5739"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://en.ucoin.net/coin/belgium-1-franc-1994-2001/?tid=28197"
+      },
+      {
+        "slug": "5-franc",
+        "name": "5 франков",
+        "source": "https://en.ucoin.net/coin/belgium-5-francs-1994-2001/?tid=28221"
+      },
+      {
+        "slug": "20-franc",
+        "name": "20 франков",
+        "source": "https://en.ucoin.net/coin/belgium-20-francs-1994-2001/?tid=28313"
+      },
+      {
+        "slug": "50-franc",
+        "name": "50 франков",
+        "source": "https://en.ucoin.net/coin/belgium-50-francs-1994-2001/?tid=28321"
+      },
+      {
+        "slug": "200-franc",
+        "name": "200 франков",
+        "source": "https://en.numista.com/24915"
+      },
+      {
+        "slug": "250-franc",
+        "name": "250 франков",
+        "source": "https://en.numista.com/7700"
+      },
+      {
+        "slug": "500-franc",
+        "name": "500 франков",
+        "source": "https://en.numista.com/14986"
+      },
+      {
+        "slug": "5000-franc",
+        "name": "5000 франков",
+        "source": "https://en.numista.com/26232"
+      }
+    ]
   }
 ]
