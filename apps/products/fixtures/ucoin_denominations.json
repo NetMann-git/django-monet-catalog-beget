@@ -2528,5 +2528,75 @@
         "source": "https://en.numista.com/142575"
       }
     ]
+  },
+  {
+    "country_slug": "vatican_city",
+    "period_slug": "ucoin-167",
+    "currency": {
+      "slug": "vatican-lira",
+      "name": "Ватиканская лира"
+    },
+    "denominations": [
+      {
+        "slug": "10-lire",
+        "name": "10 лир",
+        "source": "https://en.numista.com/3576"
+      },
+      {
+        "slug": "20-lire",
+        "name": "20 лир",
+        "source": "https://en.numista.com/11507"
+      },
+      {
+        "slug": "50-lire",
+        "name": "50 лир",
+        "source": "https://en.numista.com/11508"
+      },
+      {
+        "slug": "100-lire",
+        "name": "100 лир",
+        "source": "https://en.numista.com/11509"
+      },
+      {
+        "slug": "200-lire",
+        "name": "200 лир",
+        "source": "https://en.numista.com/11511"
+      },
+      {
+        "slug": "500-lire",
+        "name": "500 лир",
+        "source": "https://en.numista.com/11513"
+      },
+      {
+        "slug": "1000-lire",
+        "name": "1 000 лир",
+        "source": "https://en.numista.com/13008"
+      },
+      {
+        "slug": "2000-lire",
+        "name": "2 000 лир",
+        "source": "https://en.numista.com/77330"
+      },
+      {
+        "slug": "5000-lire",
+        "name": "5 000 лир",
+        "source": "https://en.numista.com/53190"
+      },
+      {
+        "slug": "10000-lire",
+        "name": "10 000 лир",
+        "source": "https://en.numista.com/52308"
+      },
+      {
+        "slug": "50000-lire",
+        "name": "50 000 лир",
+        "source": "https://en.numista.com/259214"
+      },
+      {
+        "slug": "100000-lire",
+        "name": "100 000 лир",
+        "source": "https://en.numista.com/160646"
+      }
+    ]
   }
 ]
