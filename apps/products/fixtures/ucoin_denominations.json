@@ -2438,5 +2438,95 @@
         "source": "https://en.numista.com/32796"
       }
     ]
+  },
+  {
+    "country_slug": "vatican_city",
+    "period_slug": "ucoin-326",
+    "currency": {
+      "slug": "euro",
+      "name": "Евро"
+    },
+    "denominations": [
+      {
+        "slug": "1-eurocent",
+        "name": "1 евроцент",
+        "source": "https://en.numista.com/212"
+      },
+      {
+        "slug": "2-eurocent",
+        "name": "2 евроцента",
+        "source": "https://en.numista.com/213"
+      },
+      {
+        "slug": "5-eurocent",
+        "name": "5 евроцентов",
+        "source": "https://en.numista.com/214"
+      },
+      {
+        "slug": "10-eurocent",
+        "name": "10 евроцентов",
+        "source": "https://en.numista.com/215"
+      },
+      {
+        "slug": "20-eurocent",
+        "name": "20 евроцентов",
+        "source": "https://en.numista.com/216"
+      },
+      {
+        "slug": "50-eurocent",
+        "name": "50 евроцентов",
+        "source": "https://en.numista.com/217"
+      },
+      {
+        "slug": "0-75-euro",
+        "name": "0,75 евро",
+        "source": "https://en.numista.com/577330"
+      },
+      {
+        "slug": "1-euro",
+        "name": "1 евро",
+        "source": "https://en.numista.com/218"
+      },
+      {
+        "slug": "2-euro",
+        "name": "2 евро",
+        "source": "https://en.numista.com/219"
+      },
+      {
+        "slug": "5-euro",
+        "name": "5 евро",
+        "source": "https://en.numista.com/42521"
+      },
+      {
+        "slug": "10-euro",
+        "name": "10 евро",
+        "source": "https://en.numista.com/42520"
+      },
+      {
+        "slug": "20-euro",
+        "name": "20 евро",
+        "source": "https://en.numista.com/122529"
+      },
+      {
+        "slug": "25-euro",
+        "name": "25 евро",
+        "source": "https://en.numista.com/298667"
+      },
+      {
+        "slug": "50-euro",
+        "name": "50 евро",
+        "source": "https://en.numista.com/122530"
+      },
+      {
+        "slug": "100-euro",
+        "name": "100 евро",
+        "source": "https://en.numista.com/142580"
+      },
+      {
+        "slug": "200-euro",
+        "name": "200 евро",
+        "source": "https://en.numista.com/142575"
+      }
+    ]
   }
 ]
