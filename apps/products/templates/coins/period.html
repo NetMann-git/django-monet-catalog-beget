@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=161">
 <link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}?v=160">
 <link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}?v=155">
-<link rel="stylesheet" href="{% static 'products/css/coin-period-page.css' %}?v=163">
+<link rel="stylesheet" href="{% static 'products/css/coin-period-page.css' %}?v=164">
 <script defer src="{% static 'products/js/catalog.js' %}?v=155"></script>
 <script defer src="{% static 'products/js/coin-layout.js' %}?v=155"></script>
 {% endblock %}
@@ -25,9 +25,18 @@
       <li><a href="{% url 'coin_directory' %}#country-{{ period.country.slug }}">{{ period.country.name }}</a></li>
     </ol>
   </nav>
-  <h1>{{ period.name }}</h1>
-  {% if period.catalog_years or euro_conversion or manat_conversion %}
-    <p>{% if period.catalog_years %}{{ period.catalog_years }}{% endif %}{% if euro_conversion or manat_conversion %}{% if period.catalog_years %} · {% endif %}{% if euro_conversion %}1 евро = 100 центов{% else %}1 манат = 100 гяпиков. С 1 января 2006 года 5 000 старых манатов (AZM) = 1 новый манат (AZN).{% endif %}{% endif %}</p>
+  <h1>
+    {% if country_flag %}
+      {% with asset="products/flags/"|add:country_flag|add:".png" %}
+        <img class="coin-period-page__flag" src="{% static asset %}" alt="">
+      {% endwith %}
+    {% endif %}
+    {{ period.country.name }} <span aria-hidden="true">›</span> {{ period.name }}{% if period.catalog_years %} <span aria-hidden="true">›</span> <span class="coin-period-page__date">{{ period.catalog_years }}</span>{% endif %}
+  </h1>
+  {% if euro_conversion %}
+    <p>1 евро = 100 центов</p>
+  {% elif manat_conversion %}
+    <p>1 манат = 100 гяпиков. С 1 января 2006 года 5 000 старых манатов (AZM) = 1 новый манат (AZN).</p>
   {% endif %}
 </div>
 

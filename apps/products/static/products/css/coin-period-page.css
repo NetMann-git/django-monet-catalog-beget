@@ -18,10 +18,20 @@
 }
 .coin-period-page__intro h1 {
   margin: .35em 0 .18em;
-  max-width: 90%;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   font: 700 var(--coin-heading-page)/1.08 Georgia, "Noto Serif", serif;
   letter-spacing: -.025em;
 }
+.coin-period-page__flag {
+  display: inline-block;
+  inline-size: 1.15em;
+  block-size: .77em;
+  margin-inline-end: .12em;
+  vertical-align: .04em;
+  object-fit: contain;
+}
+.coin-period-page__date { font-variant-numeric: tabular-nums; }
 .coin-period-page__intro p { margin: 0; max-width: 82%; font-size: clamp(.95rem, 1.45vw, 1.12rem); }
 .coin-period-page__columns { grid-template-columns: minmax(10.5rem, 20%) minmax(0, 1fr); gap: clamp(.85rem, 2.1vw, 1.6rem); }
 .coin-period-page__columns .coin-directory__filters summary { font-size: var(--coin-heading-panel); }

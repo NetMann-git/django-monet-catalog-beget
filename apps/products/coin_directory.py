@@ -301,6 +301,7 @@ def period_detail(request, country_slug, period_slug):
     )
     response = render(request, template, {
         "period": period,
+        "country_flag": COUNTRY_FLAGS.get(period.country.slug),
         "filters": catalog_filters({})[1] if template == "coins/period.html" else [],
         "currencies": currencies,
         "euro_conversion": any(currency.slug == "euro" for currency in currencies)
@@ -396,7 +397,15 @@ def catalog_filters(params):
         return value
 
     for name, label, field, title_field in COIN_FILTER_HIERARCHY:
-        options = coins.order_by(title_field, field).values_list(field, title_field).distinct()
+        if name == "period":
+            period_ids = coins.order_by().values(field).distinct()
+            periods = Period.objects.filter(pk__in=period_ids).only("name", "catalog_years")
+            options = (
+                (period.pk, f"{period.name} · {period.catalog_years}" if period.catalog_years else period.name)
+                for period in sorted(periods, key=period_order)
+            )
+        else:
+            options = coins.order_by(title_field, field).values_list(field, title_field).distinct()
         value = add_filter(name, label, options)
         if value is not None:
             coins = coins.filter(**{field: value})
