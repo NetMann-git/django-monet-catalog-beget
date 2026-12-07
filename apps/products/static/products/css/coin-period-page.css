@@ -67,7 +67,7 @@
 .coin-period-page .coin-period-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
-  gap: clamp(.7rem, 1.75vw, 1.35rem);
+  gap: clamp(.55rem, 1.15vw, .95rem);
 }
 .coin-period-page .coin-period-grid article {
   min-width: 0;
@@ -81,10 +81,10 @@
 .coin-period-page .coin-period-card__link:hover h2 { text-decoration: underline; }
 .coin-period-page .coin-period-card__photos {
   box-sizing: border-box;
-  aspect-ratio: 1.75;
+  height: clamp(6.25rem, 11vw, 9.5rem);
   align-items: center;
   gap: .22rem;
-  padding: .5rem;
+  padding: .42rem;
   margin: 0;
   border-radius: 0;
   background: radial-gradient(ellipse at 50% 24%, #80634d, #443023 95%);
@@ -99,12 +99,12 @@
 .coin-period-page .coin-period-card__photos img:only-child { width: 100%; }
 .coin-period-page .coin-period-card__link:focus-visible { outline-offset: -3px; }
 .coin-period-page .coin-period-grid h2 {
-  margin: .35rem .7rem 0;
-  font: 700 clamp(1.08rem, 2.15vw, 1.7rem)/1.12 Georgia, "Noto Serif", serif;
+  margin: .35rem .55rem 0;
+  font: 700 clamp(1rem, 1.4vw, 1.2rem)/1.18 Georgia, "Noto Serif", serif;
   overflow-wrap: anywhere;
 }
-.coin-period-page .coin-period-grid article > p { margin: .25rem .7rem 0; font-size: .88rem; }
-.coin-period-page .coin-period-card__credits { margin: .3rem .7rem 0; font-size: .68rem; }
+.coin-period-page .coin-period-grid article > p { margin: .2rem .55rem 0; font-size: .8rem; }
+.coin-period-page .coin-period-card__credits { margin: .25rem .55rem 0; font-size: .68rem; }
 .coin-period-page .coin-period-pages { justify-content: center; gap: .45rem; margin-top: 1.35rem; }
 .coin-period-page .coin-period-pages :is(a, span) {
   display: grid;
@@ -118,6 +118,12 @@
 .coin-period-page .coin-period-pages [aria-current] { background: var(--coin-accent); color: #fff; }
 .coin-period-page__currencies { margin-top: 1.5rem; }
 
+@media (min-width: 60rem) {
+  .coin-period-page .coin-period-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 75rem) {
+  .coin-period-page .coin-period-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 @media (max-width: 43rem) {
   .coin-period-page__columns { grid-template-columns: minmax(0, 1fr); }
   .coin-period-page .coin-tabs li { flex-basis: 7rem; }
