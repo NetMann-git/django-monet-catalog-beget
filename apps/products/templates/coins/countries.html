@@ -1,8 +1,8 @@
 {% load static %}
 <ul class="coin-country-list">
   {% for country in countries %}
-    <li class="coin-country-list__item" id="country-{{ country.slug }}"{% if forloop.counter > 5 and not country.directory_open %} data-directory-extra{% endif %}>
-      <details{% if country.directory_open %} open{% endif %}>
+    <li class="coin-country-list__item" id="country-{{ country.slug }}"{% if forloop.counter > 5 %} data-directory-extra{% endif %}>
+      <details>
         <summary class="coin-country-list__row">
           {% if country.flag_code %}
             {% with asset="products/flags/"|add:country.flag_code|add:".png" %}

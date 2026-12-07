@@ -109,12 +109,6 @@ def index(request):
         for row in coins.values(period_field).annotate(total=Count("pk")).order_by()
     }
     groups, unassigned = catalog_country_groups(period_counts=period_counts, filtered=filtered)
-    country = next(
-        (country for group in groups for country in group["countries"] if country.slug == "austria"),
-        None,
-    )
-    if country and not filtered:
-        country.directory_open = True
     return render(request, "coins/index.html", {
         "groups": groups,
         "unassigned": unassigned,
