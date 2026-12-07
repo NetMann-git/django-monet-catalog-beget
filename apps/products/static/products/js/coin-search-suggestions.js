@@ -4,23 +4,26 @@ if (coinCatalog) {
     let timer;
     let pending;
     let pendingFilters;
+    let activeArea;
 
     function clearSuggestions() {
         clearTimeout(timer);
         pending?.abort();
-        const panel = coinCatalog.querySelector('#coin-search-suggestions');
+        const panel = activeArea?.querySelector('.coin-search-suggestions');
+        activeArea = undefined;
         if (panel) {
             panel.hidden = true;
             panel.replaceChildren();
         }
     }
 
-    coinCatalog.addEventListener('input', ({target: input}) => {
-        if (input.id !== 'coin-global-query') return;
+    document.addEventListener('input', ({target: input, isComposing}) => {
+        if (!input.matches('[data-coin-query]') || isComposing) return;
         clearSuggestions();
         const query = input.value.trim();
         if (!query || (!/^\p{Nd}/u.test(query) && [...query].length < 2)) return;
 
+        activeArea = input.closest('.coin-search-form__input');
         timer = setTimeout(async () => {
             if (!input.isConnected || document.activeElement !== input) return;
             const form = input.form;
@@ -50,8 +53,8 @@ if (coinCatalog) {
         }, 200);
     });
 
-    coinCatalog.addEventListener('submit', event => {
-        if (event.target.matches('.coin-search-form')) clearSuggestions();
+    document.addEventListener('submit', event => {
+        if (event.target.matches('.coin-search-form, .coin-home__quick-search')) clearSuggestions();
     });
     coinCatalog.addEventListener('change', async ({target}) => {
         if (!target.matches('.coin-search-form__filters select')) return;
@@ -102,22 +105,21 @@ if (coinCatalog) {
             }
         }
     });
-    coinCatalog.addEventListener('focusout', event => {
-        const area = event.target.closest('.coin-search-form__input');
-        if (area && !area.contains(event.relatedTarget) && event.relatedTarget) clearSuggestions();
+    document.addEventListener('focusout', event => {
+        if (activeArea?.contains(event.target) && !activeArea.contains(event.relatedTarget)) clearSuggestions();
     });
     document.addEventListener('pointerdown', event => {
-        if (!event.target.closest('.coin-search-form__input')) clearSuggestions();
+        if (activeArea && !activeArea.contains(event.target)) clearSuggestions();
     });
-    coinCatalog.addEventListener('keydown', event => {
-        const area = event.target.closest('.coin-search-form__input');
-        if (!area) return;
+    document.addEventListener('keydown', event => {
+        const area = activeArea;
+        if (!area?.contains(event.target)) return;
         if (event.key === 'Escape') {
-            area.querySelector('input').focus();
+            area.querySelector('[data-coin-query]').focus();
             clearSuggestions();
         }
-        if (event.key === 'ArrowDown' && event.target.id === 'coin-global-query') {
-            const first = area.querySelector('#coin-search-suggestions:not([hidden]) a');
+        if (event.key === 'ArrowDown' && event.target.matches('[data-coin-query]')) {
+            const first = area.querySelector('.coin-search-suggestions:not([hidden]) a');
             if (first) {
                 event.preventDefault();
                 first.focus();

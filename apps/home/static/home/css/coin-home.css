@@ -26,6 +26,14 @@
 }
 
 .coin-home__header, .coin-home__footer { background: #efe0cb; }
+.coin-home__header { position: relative; z-index: 4; }
+.coin-home__quick-search .coin-search-suggestions {
+  background: var(--coin-surface);
+  box-shadow: 0 .4rem 1rem #29231d20;
+}
+@media (min-width: 641px) {
+  .coin-home__quick-search .coin-search-suggestions { min-width: min(22rem, 55vw); }
+}
 
 .coin-home__bar {
   display: flex;
@@ -273,18 +281,19 @@
 
 .coin-home__region {
   display: block;
-  width: 3.8rem;
-  height: 3.1rem;
-  background: #a5744b;
-  clip-path: circle(39% at 50% 50%);
+  width: 4.65rem;
+  height: 3.65rem;
+  background: var(--region-art, url("../images/continents/historical-countries.png")) center / contain no-repeat;
 }
 
-.coin-home__region--europe { clip-path: polygon(15% 65%, 28% 60%, 28% 51%, 42% 45%, 37% 33%, 50% 16%, 64% 6%, 74% 14%, 60% 32%, 64% 42%, 82% 32%, 94% 50%, 80% 66%, 66% 64%, 65% 82%, 57% 87%, 48% 71%, 39% 78%, 27% 89%, 16% 79%); }
-.coin-home__region--asia { clip-path: polygon(5% 38%, 21% 26%, 31% 29%, 43% 17%, 61% 16%, 71% 7%, 94% 19%, 98% 37%, 83% 44%, 74% 59%, 81% 75%, 68% 73%, 55% 60%, 49% 89%, 39% 67%, 26% 57%, 18% 68%, 9% 51%); }
-.coin-home__region--africa { clip-path: polygon(18% 17%, 45% 10%, 65% 18%, 72% 39%, 90% 44%, 70% 60%, 65% 79%, 53% 96%, 43% 84%, 35% 64%, 28% 54%, 11% 53%, 6% 34%); }
-.coin-home__region--america { clip-path: polygon(4% 18%, 25% 7%, 61% 8%, 68% 21%, 55% 37%, 43% 43%, 43% 54%, 64% 56%, 81% 67%, 68% 82%, 51% 99%, 46% 86%, 48% 71%, 38% 59%, 26% 50%, 19% 34%, 5% 31%); }
-.coin-home__region--oceania { clip-path: polygon(6% 49%, 26% 35%, 46% 23%, 62% 29%, 69% 13%, 77% 31%, 88% 55%, 80% 79%, 65% 82%, 47% 65%, 31% 70%, 12% 72%); }
-.coin-home__region--historical-countries { clip-path: polygon(49% 8%, 93% 30%, 93% 39%, 7% 39%, 7% 30%, 49% 8%, 14% 45%, 86% 45%, 86% 50%, 77% 50%, 77% 79%, 89% 79%, 95% 91%, 5% 91%, 11% 79%, 23% 79%, 23% 50%, 14% 50%, 14% 45%); }
+.coin-home__region--europe { --region-art: url("../images/continents/europe.png"); }
+.coin-home__region--asia { --region-art: url("../images/continents/asia.png"); }
+.coin-home__region--africa { --region-art: url("../images/continents/africa.png"); }
+.coin-home__region--america { --region-art: url("../images/continents/america.png"); }
+.coin-home__region--north-america { --region-art: url("../images/continents/north-america.png"); }
+.coin-home__region--south-america { --region-art: url("../images/continents/south-america.png"); }
+.coin-home__region--oceania { --region-art: url("../images/continents/oceania.png"); }
+.coin-home__region--antarctica { --region-art: url("../images/continents/antarctica.png"); }
 
 .coin-home__showcase { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
@@ -386,8 +395,6 @@
   .coin-home__showcase { grid-template-columns: minmax(0, 1fr); }
 }
 
-.coin-home__region--north-america { clip-path: polygon(3% 29%, 19% 23%, 28% 13%, 46% 13%, 55% 6%, 71% 21%, 82% 11%, 96% 18%, 83% 41%, 72% 45%, 66% 61%, 53% 58%, 49% 70%, 57% 92%, 45% 88%, 31% 68%, 24% 51%, 17% 47%, 7% 51%); }
-.coin-home__region--south-america { clip-path: polygon(28% 6%, 50% 11%, 67% 26%, 88% 36%, 77% 55%, 68% 63%, 56% 80%, 44% 97%, 35% 89%, 39% 66%, 29% 56%, 24% 43%, 11% 29%, 15% 13%); }
 
 .coin-home__account {
   display: inline-flex;

@@ -6,10 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Каталог монет мира · MOONeta.ru</title>
   <meta name="description" content="Каталог монет мира. Поиск по названию и каталожному номеру, страны, периоды, фотографии, характеристики и тиражи.">
-  <link rel="stylesheet" href="{% static 'products/css/coin-museum.css' %}?v=150">
+  <link rel="stylesheet" href="{% static 'products/css/coin-museum.css' %}?v=152">
   <link rel="stylesheet" href="{% static 'products/css/coin-search.css' %}?v=57">
-  <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=151">
-  <script defer src="{% static 'products/js/coin-search-suggestions.js' %}?v=63"></script>
+  <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=152">
+  <script defer src="{% static 'products/js/coin-search-suggestions.js' %}?v=152"></script>
 </head>
 <body class="coin-home">
   <header class="coin-home__header">
@@ -20,7 +20,12 @@
       <a class="coin-home__nav-link" href="{% url 'coin_directory' %}">Каталог монет <span aria-hidden="true">⌄</span></a>
       <form class="coin-home__quick-search" method="get" action="{% url 'coin_search' %}" role="search" aria-label="Быстрый поиск">
         <label class="coin-home__sr" for="coin-home-quick-query">Название или каталожный номер</label>
-        <input id="coin-home-quick-query" type="search" name="q" maxlength="100" placeholder="Название или каталожный номер" enterkeyhint="search">
+        <div class="coin-search-form__input">
+          <input id="coin-home-quick-query" type="search" name="q" data-coin-query maxlength="100"
+                 placeholder="Название или каталожный номер" autocomplete="off" enterkeyhint="search"
+                 aria-controls="coin-home-quick-suggestions">
+          <div id="coin-home-quick-suggestions" class="coin-search-suggestions" hidden></div>
+        </div>
         <button type="submit" class="coin-home__search-icon" aria-label="Найти"></button>
       </form>
       {% if user.is_authenticated %}
