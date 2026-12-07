@@ -2,7 +2,7 @@
   display: grid;
   gap: 1.25rem;
   padding: clamp(1rem, 3vw, 1.75rem);
-  border: 1px solid #dfe5df;
+  border: 1px solid var(--coin-border);
   border-radius: .75rem;
   background: #fff;
 }
@@ -27,7 +27,7 @@
   min-width: 0;
   min-height: 2.65rem;
   padding: .35rem .65rem;
-  border: 1px solid #9aafa3;
+  border: 1px solid var(--coin-border);
   border-radius: .375rem;
   background: #fff;
   color: inherit;
@@ -35,7 +35,7 @@
 }
 .coin-search-form select { width: 100%; }
 .coin-search-form button {
-  background: #245c48;
+  background: var(--coin-accent);
   color: #fff;
   cursor: pointer;
 }
@@ -43,7 +43,7 @@
 .coin-search-chips a {
   display: block;
   padding: .2rem .65rem;
-  border: 1px solid #afc5b7;
+  border: 1px solid var(--coin-border);
   border-radius: 1rem;
   background: #fff;
 }
@@ -57,13 +57,13 @@
   z-index: 3;
   max-height: min(24rem, 55vh);
   overflow-y: auto;
-  border: 1px solid #afc5b7;
+  border: 1px solid var(--coin-border);
   border-radius: .5rem;
   background: #fff;
-  box-shadow: 0 .4rem 1rem #23332d20;
+  box-shadow: 0 .4rem 1rem var(--coin-ink)20;
 }
 .coin-search-suggestions ul { margin: 0; padding: 0; list-style: none; }
-.coin-search-suggestions li + li { border-top: 1px solid #dfe5df; }
+.coin-search-suggestions li + li { border-top: 1px solid var(--coin-border); }
 .coin-search-suggestions a {
   display: flex;
   align-items: center;
@@ -72,7 +72,7 @@
   text-decoration: none;
 }
 .coin-search-suggestions a:hover,
-.coin-search-suggestions a:focus-visible { background: #eef4f0; }
+.coin-search-suggestions a:focus-visible { background: var(--coin-tint); }
 .coin-search-suggestions img { flex: 0 0 auto; object-fit: contain; }
 .coin-search-suggestions small { display: block; color: #435b50; }
 

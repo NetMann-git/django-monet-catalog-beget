@@ -1,0 +1,77 @@
+/* Shared palette for the public coin catalog. */
+:root {
+  --coin-paper: #f7f1e7;
+  --coin-surface: #fffdf8;
+  --coin-ink: #29231d;
+  --coin-accent: #75472f;
+  --coin-border: #ded0bf;
+  --coin-tint: #f2e7d8;
+  --coin-muted: #64564a;
+}
+body { margin: 0; background: var(--coin-paper); color: var(--coin-ink); font: 1rem/1.6 system-ui, sans-serif; }
+main { max-width: 70rem; margin: auto; padding: 2rem 1rem; }
+a { color: var(--coin-accent); text-underline-offset: .2em; }
+nav ul { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; list-style: none; }
+section { margin-block: 2rem; }
+.countries { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+article { padding: 1rem; background: var(--coin-surface); border: 1px solid var(--coin-border); border-radius: .5rem; }
+.coin-tabs ul { gap: .5rem; border-bottom: 1px solid var(--coin-border); }
+.coin-tabs a { display: block; padding: .5rem .75rem; border-bottom: .2rem solid transparent; }
+.coin-tabs [aria-current="page"] { font-weight: 700; border-color: var(--coin-accent); }
+.coin-tabs span { margin-inline-start: .25rem; }
+.coin-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block: 1rem; }
+.coin-filter select, .coin-filter button { font: inherit; }
+main > details { margin-top: 1rem; }
+article h2 { margin: 0; font-size: 1.15rem; }
+h3 { margin-top: 0; }
+article ul { padding-inline-start: 1.25rem; }
+
+main { max-width: 88rem; }
+h1 {
+  margin-block: .45em .2em;
+  font: 700 clamp(1.75rem, 3.2vw, 2.85rem)/1.15 Georgia, serif;
+  letter-spacing: -.025em;
+}
+:focus-visible { outline: 2px solid var(--coin-accent); outline-offset: 3px; }
+.coin-museum-header {
+  background: var(--coin-surface);
+  border-bottom: 1px solid var(--coin-border);
+}
+.coin-museum-header__inner {
+  max-width: 88rem;
+  margin-inline: auto;
+  padding: .8rem 1rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+}
+.coin-museum-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  color: var(--coin-ink);
+  text-decoration: none;
+  font: 700 1.6rem/1 Georgia, serif;
+}
+.coin-museum-brand__mark {
+  flex: none;
+  width: 2.15rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #7d5c43;
+  box-shadow: inset 0 0 0 2px #e1c4a0, inset -5px -2px 6px #714b34;
+  background:
+    radial-gradient(circle at 41% 36%, #a67c58 0 9%, transparent 12%),
+    radial-gradient(circle at 35% 64%, #a67c58 0 7%, transparent 10%),
+    radial-gradient(circle at 58% 57%, #b8916b 0 12%, transparent 15%),
+    linear-gradient(110deg, #f8e6c6 15%, #c09972 64%, #714b34 90%);
+}
+.coin-tabs [aria-current="page"] {
+  border-radius: .35rem .35rem 0 0;
+  background: var(--coin-accent);
+  color: #fff;
+  text-decoration: none;
+}
+.coin-tabs ul { row-gap: 0; }
+.coin-tabs span { white-space: nowrap; }

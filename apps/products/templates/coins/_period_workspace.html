@@ -42,14 +42,12 @@
   <button type="submit" class="catalog-sort-submit">Показать</button>
 </form>
 
-<div id="catalog-results" class="countries coin-period-grid" tabindex="-1">
-  {% for card in cards %}
-    {% with coin_type=card.coin %}
-      {% include "coins/_coin_card.html" %}
-    {% endwith %}
-  {% empty %}
+<div id="catalog-results" tabindex="-1">
+  {% if cards %}
+    {% include "coins/_coin_results.html" %}
+  {% else %}
     <p>{% if query or selected_year is not None %}С выбранными фильтрами ничего не найдено.{% elif selected_denomination %}В этой категории пока нет монет выбранного номинала.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
-  {% endfor %}
+  {% endif %}
 </div>
 
 {% if page.has_other_pages %}

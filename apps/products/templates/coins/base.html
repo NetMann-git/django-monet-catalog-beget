@@ -5,31 +5,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}Справочник монет{% endblock %} · mooneta.ru</title>
-  <style>
-    body { margin: 0; background: #f7f6f1; color: #23332d; font: 1rem/1.6 system-ui, sans-serif; }
-    main { max-width: 70rem; margin: auto; padding: 2rem 1rem; }
-    a { color: #245c48; text-underline-offset: .2em; }
-    nav ul { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; list-style: none; }
-    section { margin-block: 2rem; }
-    .countries { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
-    article { padding: 1rem; background: white; border: 1px solid #dfe5df; border-radius: .5rem; }
-    .coin-tabs ul { gap: .5rem; border-bottom: 1px solid #dfe5df; }
-    .coin-tabs a { display: block; padding: .5rem .75rem; border-bottom: .2rem solid transparent; }
-    .coin-tabs [aria-current="page"] { font-weight: 700; border-color: #245c48; }
-    .coin-tabs span { margin-inline-start: .25rem; }
-    .coin-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block: 1rem; }
-    .coin-filter select, .coin-filter button { font: inherit; }
-    main > details { margin-top: 1rem; }
-    article h2 { margin: 0; font-size: 1.15rem; }
-    h3 { margin-top: 0; }
-    article ul { padding-inline-start: 1.25rem; }
-  </style>
+  <link rel="stylesheet" href="{% static 'products/css/coin-museum.css' %}?v=150">
   <link rel="stylesheet" href="{% static 'products/css/coin-search.css' %}?v=57">
   <script defer src="{% static 'products/js/coin-search-suggestions.js' %}?v=63"></script>
   <link rel="stylesheet" href="{% static 'products/css/coin-sidebar.css' %}">
   {% block extra_head %}{% endblock %}
 </head>
 <body>
+  <header class="coin-museum-header">
+    <div class="coin-museum-header__inner">
+      <a class="coin-museum-brand" href="{% url 'coin_directory' %}">
+        <span class="coin-museum-brand__mark" aria-hidden="true"></span>
+        <span>MOONeta.ru</span>
+      </a>
+      <a href="{% url 'coin_directory' %}">Каталог монет</a>
+    </div>
+  </header>
   <main data-coin-catalog>
     {% block coin_search %}
       <form method="get" action="{% url 'coin_search' %}" class="coin-search-form coin-search-form--compact" role="search" aria-label="Поиск по каталогу монет">

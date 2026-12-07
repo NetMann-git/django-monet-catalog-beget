@@ -2,13 +2,15 @@
 {% load static %}
 {% block title %}Поиск монет{% endblock %}
 {% block extra_head %}
-<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}?v=62">
+<link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}?v=150">
 <script defer src="{% static 'products/js/catalog.js' %}?v=62"></script>
+<script defer src="{% static 'products/js/coin-layout.js' %}?v=150"></script>
 {% endblock %}
 {% block coin_search %}{% endblock %}
 {% block content %}
 <a href="{% url 'coin_directory' %}">Справочник монет</a>
 <h1>Поиск монет</h1>
+{% include "coins/_layout_switcher.html" %}
 <p id="catalog-request-status" role="status" aria-live="polite"></p>
 <div id="catalog-request-error" role="alert" hidden>Не удалось обновить список монет. <button id="catalog-retry" type="button">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
 <div id="catalog-workspace" data-catalog-period>

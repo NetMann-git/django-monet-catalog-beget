@@ -7,7 +7,7 @@
   padding: .65rem;
   margin-bottom: .75rem;
   border-radius: .5rem;
-  background: #f7f6f1;
+  background: var(--coin-paper);
 }
 .coin-period-card__photos img {
   min-width: 0;
@@ -18,7 +18,7 @@
 }
 .coin-period-card__credits {
   margin-bottom: 0;
-  color: #475b52;
+  color: var(--coin-muted);
   font-size: .75rem;
 }
 .coin-period-pages { align-items: center; }
@@ -60,7 +60,7 @@
   min-height: 2.65rem;
   max-width: 100%;
   padding: .35rem .65rem;
-  border: 1px solid #9aafa3;
+  border: 1px solid var(--coin-border);
   border-radius: .375rem;
   background: #fff;
   color: inherit;
@@ -73,3 +73,57 @@
   border: 0;
   background: transparent;
 }
+
+.coin-layout-switcher {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: .25rem;
+  margin-block: .75rem;
+}
+.coin-layout-switcher[hidden] { display: none; }
+.coin-layout-switcher button {
+  padding: .5rem .85rem;
+  border: 1px solid var(--coin-border);
+  border-radius: .35rem;
+  background: var(--coin-surface);
+  color: var(--coin-ink);
+  font: inherit;
+  cursor: pointer;
+}
+.coin-layout-switcher button[aria-pressed="true"] {
+  background: var(--coin-accent);
+  border-color: var(--coin-accent);
+  color: #fff;
+}
+.coin-results-table { display: none; }
+[data-coin-layout="table"] .coin-results-cards { display: none; }
+[data-coin-layout="table"] .coin-results-table {
+  display: block;
+  overflow-x: auto;
+  border: 1px solid #c9d4df;
+  border-radius: .45rem;
+}
+.coin-results-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  color: #202c3b;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+.coin-results-table :is(th, td) {
+  padding: .55rem .65rem;
+  border-bottom: 1px solid #e0e7ee;
+  text-align: start;
+}
+.coin-results-table th { background: #e8eef5; }
+.coin-results-table tbody tr:nth-child(even) { background: #f5f8fb; }
+.coin-results-table tbody tr:last-child td { border-bottom: 0; }
+.coin-results-table td:nth-child(4),
+.coin-results-table td:nth-child(n + 6) { white-space: nowrap; }
+.coin-results-table a { color: #224e79; }
+.coin-results-table__title { font-weight: 650; }
+.coin-results-table__photos { display: flex; gap: .25rem; }
+.coin-results-table__photos img { display: block; object-fit: contain; }
+.coin-results-table small { display: block; line-height: 1.35; }

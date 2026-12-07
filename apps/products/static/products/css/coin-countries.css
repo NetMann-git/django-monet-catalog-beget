@@ -2,7 +2,7 @@
 .coin-continent-nav a {
   display: inline-block;
   padding: .3rem .7rem;
-  border: 1px solid #dfe5df;
+  border: 1px solid var(--coin-border);
   border-radius: .4rem;
   background: #fff;
 }
@@ -16,7 +16,7 @@
 }
 .coin-country-list__item {
   background: #fff;
-  border: 1px solid #dfe5df;
+  border: 1px solid var(--coin-border);
   border-radius: .4rem;
 }
 .coin-country-list__row {

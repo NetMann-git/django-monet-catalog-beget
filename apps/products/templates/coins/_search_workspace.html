@@ -15,13 +15,11 @@
 
 <div id="catalog-results" tabindex="-1">
   <h2>Найдено типов монет: {{ page.paginator.count }}</h2>
-  <div class="countries coin-period-grid">
-    {% for card in cards %}
-      {% include "coins/_coin_card.html" with coin_type=card.coin %}
-    {% empty %}
-      <p>По выбранным условиям ничего не найдено.</p>
-    {% endfor %}
-  </div>
+  {% if cards %}
+    {% include "coins/_coin_results.html" %}
+  {% else %}
+    <p>По выбранным условиям ничего не найдено.</p>
+  {% endif %}
 </div>
 
 {% if page.has_other_pages %}
