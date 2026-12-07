@@ -244,3 +244,52 @@
   background: var(--coin-surface);
   font: inherit;
 }
+
+.coin-sidebar__current h2 {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  margin: 0 0 .45rem;
+  padding: .2rem .3rem .5rem;
+  border-bottom: 1px solid var(--coin-border);
+  overflow-wrap: anywhere;
+  font: 700 1.08rem/1.2 Georgia, "Noto Serif", serif;
+}
+.coin-sidebar__current img { flex: none; object-fit: contain; }
+.coin-sidebar__periods { display: grid; gap: .15rem; list-style: none; margin: 0; padding: 0; }
+.coin-sidebar__periods a {
+  display: block;
+  padding: .34rem .45rem;
+  border-inline-start: 2px solid transparent;
+  border-radius: .25rem;
+  overflow-wrap: anywhere;
+  color: var(--coin-ink);
+  text-decoration: none;
+  font-size: .86rem;
+  line-height: 1.28;
+}
+.coin-sidebar__periods a:hover { background: var(--coin-tint); }
+.coin-sidebar__periods a[aria-current="page"] {
+  border-inline-start-color: var(--coin-accent);
+  background: var(--coin-tint);
+  font-weight: 700;
+}
+.coin-sidebar__periods small { display: block; margin-top: .12rem; color: var(--coin-muted); font-weight: 400; }
+
+.coin-sidebar__picker { margin-top: .55rem; padding: .35rem; border: 1px solid var(--coin-border); border-radius: .4rem; }
+.coin-sidebar__country-search { margin: .2rem .25rem .4rem; }
+.coin-sidebar__country-search input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: .4rem .5rem;
+  border: 1px solid var(--coin-border);
+  border-radius: .35rem;
+  background: #fffaf3;
+  color: var(--coin-ink);
+  font: inherit;
+  font-size: .86rem;
+}
+.coin-sidebar__continent summary { font-size: .86rem; overflow-wrap: anywhere; }
+.coin-sidebar__no-countries { margin: .3rem; font-size: .84rem; }
+.coin-sidebar__directory-link { display: inline-block; margin: .55rem .3rem .15rem; font-size: .84rem; }

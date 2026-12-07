@@ -1,0 +1,11 @@
+<ul class="coin-sidebar__periods">
+  {% for period in country.catalog_periods %}
+    <li>
+      <a href="{% url 'coin_period' country.slug period.slug %}"{% if period.pk == current_period.pk %} aria-current="page"{% endif %}>
+        <span>{{ period.name }}</span>{% if period.catalog_years %}<small>{{ period.catalog_years }}</small>{% endif %}
+      </a>
+    </li>
+  {% empty %}
+    <li>Периодов пока нет.</li>
+  {% endfor %}
+</ul>

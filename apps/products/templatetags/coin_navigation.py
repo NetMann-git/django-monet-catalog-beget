@@ -15,10 +15,20 @@ def coin_catalog_navigation(context):
         groups = [*groups, {"continent": None, "countries": unassigned}]
 
     period = context.get("period")
-    if period:
-        continent_id = period.country.continent_id
-        groups = [
-            {**group, "expanded": getattr(group["continent"], "pk", None) == continent_id}
-            for group in groups
-        ]
-    return {"navigation_groups": groups, "current_period": period}
+    current_country = None
+    other_groups = []
+    for group in groups:
+        countries = []
+        for country in group["countries"]:
+            if period and country.pk == period.country_id:
+                current_country = country
+            else:
+                countries.append(country)
+        if countries:
+            other_groups.append({**group, "countries": countries})
+
+    return {
+        "navigation_groups": other_groups,
+        "current_country": current_country,
+        "current_period": period,
+    }

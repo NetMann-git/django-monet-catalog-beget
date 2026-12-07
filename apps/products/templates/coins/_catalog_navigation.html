@@ -1,23 +1,37 @@
-{% for group in navigation_groups %}
-  <details name="coin-sidebar-continent"{% if group.expanded %} open{% endif %}>
-    <summary>{{ group.continent.name|default:"Без континента" }}</summary>
-    {% for country in group.countries %}
-      <details class="coin-sidebar__country" name="coin-sidebar-country"{% if country.pk == current_period.country_id %} open{% endif %}>
-        <summary>{{ country.name }}</summary>
-        <ul>
-          {% for period in country.catalog_periods %}
-            <li>
-              <a href="{% url 'coin_period' country.slug period.slug %}"{% if period.pk == current_period.pk %} aria-current="true"{% endif %}>
-                {{ period.name }}{% if period.catalog_years %}<small>{{ period.catalog_years }}</small>{% endif %}
-              </a>
-            </li>
-          {% empty %}
-            <li>Периодов пока нет.</li>
-          {% endfor %}
-        </ul>
+{% load static %}
+{% if current_country %}
+  <div class="coin-sidebar__current">
+    <h2>
+      {% if current_country.flag_code %}
+        {% with asset="products/flags/"|add:current_country.flag_code|add:".png" %}
+          <img src="{% static asset %}" alt="" width="24" height="16">
+        {% endwith %}
+      {% endif %}
+      {{ current_country.name }}
+    </h2>
+    {% include "coins/_navigation_periods.html" with country=current_country %}
+  </div>
+{% endif %}
+
+{% if navigation_groups %}
+  <details class="coin-sidebar__picker" data-coin-country-picker>
+    <summary>Другая страна</summary>
+    <div class="coin-sidebar__country-search" data-coin-country-search hidden>
+      <label for="coin-sidebar-country-query" class="coin-home__sr">Найти страну</label>
+      <input id="coin-sidebar-country-query" type="search" placeholder="Найти страну" autocomplete="off">
+    </div>
+    {% for group in navigation_groups %}
+      <details class="coin-sidebar__continent" data-coin-continent>
+        <summary>{{ group.continent.name|default:"Без континента" }}</summary>
+        {% for country in group.countries %}
+          <details class="coin-sidebar__country" name="coin-sidebar-country" data-coin-country="{{ country.name }}">
+            <summary>{{ country.name }}</summary>
+            {% include "coins/_navigation_periods.html" %}
+          </details>
+        {% endfor %}
       </details>
     {% endfor %}
+    <p class="coin-sidebar__no-countries" data-coin-country-empty role="status" hidden>Страны не найдены.</p>
   </details>
-{% empty %}
-  <p>Стран пока нет.</p>
-{% endfor %}
+{% endif %}
+<a class="coin-sidebar__directory-link" href="{% url 'coin_directory' %}">Все страны <span aria-hidden="true">→</span></a>
