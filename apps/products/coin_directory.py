@@ -301,6 +301,7 @@ def period_detail(request, country_slug, period_slug):
     )
     response = render(request, template, {
         "period": period,
+        "filters": catalog_filters({})[1] if template == "coins/period.html" else [],
         "currencies": currencies,
         "euro_conversion": any(currency.slug == "euro" for currency in currencies)
         or (country_slug, period_slug) == ("austria", "ucoin-311"),

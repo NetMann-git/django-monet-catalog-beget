@@ -1,97 +1,89 @@
 {% load l10n %}
-<div class="coin-directory__columns coin-period-page__columns">
-  <aside class="coin-directory__sidebar" aria-label="Фильтры периода">
-    <form method="get" class="coin-directory__panel coin-directory__filters" id="coin-period-filter-form" data-catalog-sort-form data-catalog-manual-filter>
-      <input type="hidden" name="type" value="{{ active }}">
-      {% if query %}<input type="hidden" name="q" value="{{ query }}">{% endif %}
-      {% if denomination_options %}
-        <details open>
-          <summary>Номинал</summary>
-          <div class="coin-directory__options">
-            <label><input type="radio" name="denomination" value=""{% if not selected_denomination %} checked{% endif %}> Все номиналы</label>
-            {% for denomination in denomination_options %}
-              <label><input type="radio" name="denomination" value="{{ denomination.pk|unlocalize }}"{% if denomination == selected_denomination %} checked{% endif %}> <span>{{ denomination.name }}</span></label>
-            {% endfor %}
-          </div>
-        </details>
-      {% endif %}
-      {% if issue_years %}
-        <details open>
-          <summary>Год</summary>
-          <div class="coin-period-page__years">
-            <select name="year_from" aria-label="Год выпуска от">
-              <option value="">От</option>
-              {% for year in issue_years %}<option value="{{ year|unlocalize }}"{% if year == year_from %} selected{% endif %}>{{ year|unlocalize }}</option>{% endfor %}
-            </select>
-            <span aria-hidden="true">–</span>
-            <select name="year_to" aria-label="Год выпуска до">
-              <option value="">До</option>
-              {% for year in issue_years %}<option value="{{ year|unlocalize }}"{% if year == year_to %} selected{% endif %}>{{ year|unlocalize }}</option>{% endfor %}
-            </select>
-          </div>
-        </details>
-      {% endif %}
-      {% if metals %}
-        <details open>
-          <summary>Металл</summary>
-          <div class="coin-directory__options">
-            <label><input type="radio" name="metal" value=""{% if not selected_metal %} checked{% endif %}> Все металлы</label>
-            {% for metal in metals %}
-              <label><input type="radio" name="metal" value="{{ metal }}"{% if metal == selected_metal %} checked{% endif %}> <span>{{ metal }}</span></label>
-            {% endfor %}
-          </div>
-        </details>
-      {% endif %}
-      <button type="submit">Показать</button>
-      <a class="coin-directory__reset catalog-filter-reset" href="?type={{ active }}&amp;sort={{ sort }}">Сбросить фильтры</a>
-    </form>
-  </aside>
+<nav class="coin-tabs" data-catalog-replace-links aria-label="Категории чекана">
+  <ul>
+    {% for tab in tabs %}
+      <li><a href="?type={{ tab.code }}{% if tab_filters %}&amp;{{ tab_filters }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
+    {% endfor %}
+  </ul>
+</nav>
 
-  <div class="coin-catalog-content">
-    <nav class="coin-tabs" data-catalog-replace-links aria-label="Категории чекана">
-      <ul>
-        {% for tab in tabs %}
-          <li><a href="?type={{ tab.code }}{% if tab_filters %}&amp;{{ tab_filters }}{% endif %}"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.label }} <span>{{ tab.count }}</span></a></li>
-        {% endfor %}
-      </ul>
-    </nav>
-
-    <div class="coin-period-page__toolbar">
-      {% include "coins/_layout_switcher.html" %}
-      {% if query %}<a class="filter-chip" href="?{{ reset_search_filters }}">Сбросить поиск</a>{% endif %}
-      <div class="coin-period-sort">
-        <label for="coin-sort">Сортировка</label>
-        <select name="sort" id="coin-sort" form="coin-period-filter-form">
-          <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
-          <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
-          <option value="year-asc"{% if sort == "year-asc" %} selected{% endif %}>Год по возрастанию</option>
-          <option value="year-desc"{% if sort == "year-desc" %} selected{% endif %}>Год по убыванию</option>
-        </select>
-      </div>
-    </div>
-
-    <div id="catalog-results" tabindex="-1">
-      {% if cards %}
-        {% include "coins/_coin_results.html" with period_table=True %}
-      {% else %}
-        <p>{% if filtered %}С выбранными фильтрами ничего не найдено.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
-      {% endif %}
-    </div>
-
-    {% if page.has_other_pages %}
-      <nav aria-label="Страницы каталога" data-catalog-replace-links>
-        <ul class="coin-period-pages">
-          {% if page.has_previous %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.previous_page_number }}" aria-label="Назад">‹</a></li>{% endif %}
-          {% for number in page_numbers %}
-            <li>
-              {% if number == page.number %}<span aria-current="page">{{ number }}</span>
-              {% elif number == page.paginator.ELLIPSIS %}<span>{{ number }}</span>
-              {% else %}<a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ number|unlocalize }}">{{ number }}</a>{% endif %}
-            </li>
-          {% endfor %}
-          {% if page.has_next %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.next_page_number }}" aria-label="Вперёд">›</a></li>{% endif %}
-        </ul>
-      </nav>
+<form method="get" class="coin-period-page__local" id="coin-period-filter-form" data-catalog-sort-form aria-label="Фильтры данного периода">
+  <input type="hidden" name="type" value="{{ active }}">
+  {% if query %}<input type="hidden" name="q" value="{{ query }}">{% endif %}
+  {% if denomination_options %}
+    <label for="coin-period-denomination">Номинал</label>
+    <select name="denomination" id="coin-period-denomination">
+      <option value="">Все номиналы</option>
+      {% for denomination in denomination_options %}
+        <option value="{{ denomination.pk|unlocalize }}"{% if denomination == selected_denomination %} selected{% endif %}>{{ denomination.name }}</option>
+      {% endfor %}
+    </select>
+  {% endif %}
+  {% if issue_years %}
+    {% if year_from != year_to %}
+      <label for="coin-period-year-from">Год от</label>
+      <select name="year_from" id="coin-period-year-from">
+        <option value="">Любой</option>
+        {% for year in issue_years %}<option value="{{ year|unlocalize }}"{% if year == year_from %} selected{% endif %}>{{ year|unlocalize }}</option>{% endfor %}
+      </select>
+      <label for="coin-period-year-to">Год до</label>
+      <select name="year_to" id="coin-period-year-to">
+        <option value="">Любой</option>
+        {% for year in issue_years %}<option value="{{ year|unlocalize }}"{% if year == year_to %} selected{% endif %}>{{ year|unlocalize }}</option>{% endfor %}
+      </select>
+    {% else %}
+      <label for="coin-period-year">Год</label>
+      <select name="year" id="coin-period-year">
+        <option value="">Все годы</option>
+        {% for year in issue_years %}<option value="{{ year|unlocalize }}"{% if year == year_from %} selected{% endif %}>{{ year|unlocalize }}</option>{% endfor %}
+      </select>
     {% endif %}
+  {% endif %}
+  {% if metals %}
+    <label for="coin-period-metal">Металл</label>
+    <select name="metal" id="coin-period-metal">
+      <option value="">Все металлы</option>
+      {% for metal in metals %}<option value="{{ metal }}"{% if metal == selected_metal %} selected{% endif %}>{{ metal }}</option>{% endfor %}
+    </select>
+  {% endif %}
+  <button type="submit" class="catalog-sort-submit">Показать</button>
+  {% if filtered %}<a class="catalog-filter-reset" href="?type={{ active }}&amp;sort={{ sort }}">Сбросить</a>{% endif %}
+</form>
+
+<div class="coin-period-page__toolbar">
+  {% include "coins/_layout_switcher.html" %}
+  {% if query %}<a class="filter-chip" href="?{{ reset_search_filters }}">Сбросить поиск</a>{% endif %}
+  <div class="coin-period-sort">
+    <label for="coin-sort">Сортировка</label>
+    <select name="sort" id="coin-sort" form="coin-period-filter-form">
+      <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
+      <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
+      <option value="year-asc"{% if sort == "year-asc" %} selected{% endif %}>Год по возрастанию</option>
+      <option value="year-desc"{% if sort == "year-desc" %} selected{% endif %}>Год по убыванию</option>
+    </select>
   </div>
 </div>
+
+<div id="catalog-results" tabindex="-1">
+  {% if cards %}
+    {% include "coins/_coin_results.html" with period_table=True %}
+  {% else %}
+    <p>{% if filtered %}С выбранными фильтрами ничего не найдено.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
+  {% endif %}
+</div>
+
+{% if page.has_other_pages %}
+  <nav aria-label="Страницы каталога" data-catalog-replace-links>
+    <ul class="coin-period-pages">
+      {% if page.has_previous %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.previous_page_number }}" aria-label="Назад">‹</a></li>{% endif %}
+      {% for number in page_numbers %}
+        <li>
+          {% if number == page.number %}<span aria-current="page">{{ number }}</span>
+          {% elif number == page.paginator.ELLIPSIS %}<span>{{ number }}</span>
+          {% else %}<a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ number|unlocalize }}">{{ number }}</a>{% endif %}
+        </li>
+      {% endfor %}
+      {% if page.has_next %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.next_page_number }}" aria-label="Вперёд">›</a></li>{% endif %}
+    </ul>
+  </nav>
+{% endif %}

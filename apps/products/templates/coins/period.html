@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=161">
 <link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}?v=160">
 <link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}?v=155">
-<link rel="stylesheet" href="{% static 'products/css/coin-period-page.css' %}?v=160">
+<link rel="stylesheet" href="{% static 'products/css/coin-period-page.css' %}?v=163">
 <script defer src="{% static 'products/js/catalog.js' %}?v=155"></script>
 <script defer src="{% static 'products/js/coin-layout.js' %}?v=155"></script>
 {% endblock %}
@@ -33,8 +33,11 @@
 
 <p id="catalog-request-status" class="coin-home__sr" role="status" aria-live="polite"></p>
 <div id="catalog-request-error" role="alert" hidden>Не удалось обновить список монет. <button id="catalog-retry" type="button">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
-<div id="catalog-workspace" data-catalog-period>
-  {% include "coins/_period_workspace.html" %}
+<div class="coin-directory__columns coin-period-page__columns">
+  {% include "coins/_catalog_sidebar.html" with query_outside=True %}
+  <div id="catalog-workspace" class="coin-catalog-content" data-catalog-period>
+    {% include "coins/_period_workspace.html" %}
+  </div>
 </div>
 
 {% if currencies %}
