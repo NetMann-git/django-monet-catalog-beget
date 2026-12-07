@@ -21,11 +21,19 @@ def period_order(period):
     return (False, -start, -end, period.name.casefold(), period.pk)
 
 
+def catalog_period_counts(coins):
+    period_field = "denomination__currency_system__period_id"
+    return {
+        row[period_field]: row["total"]
+        for row in coins.values(period_field).annotate(total=Count("pk")).order_by()
+    }
+
+
 def catalog_country_groups(include_counts=False, period_counts=None, filtered=False):
     continents = list(Continent.objects.all())
     countries = Country.objects.prefetch_related("periods")
     if include_counts and period_counts is None:
-        countries = countries.annotate(coin_count=Count("periods__currency_systems__denominations__coin_types"))
+        period_counts = catalog_period_counts(CoinType.objects.all())
     grouped = {continent.pk: [] for continent in continents}
     unassigned = []
     for country in sorted(countries, key=lambda item: (
@@ -104,11 +112,7 @@ def directory_filters(params):
 
 def index(request):
     coins, filters, filtered = directory_filters(request.GET)
-    period_field = "denomination__currency_system__period_id"
-    period_counts = {
-        row[period_field]: row["total"]
-        for row in coins.values(period_field).annotate(total=Count("pk")).order_by()
-    }
+    period_counts = catalog_period_counts(coins)
     groups, unassigned = catalog_country_groups(period_counts=period_counts, filtered=filtered)
     return render(request, "coins/index.html", {
         "groups": groups,

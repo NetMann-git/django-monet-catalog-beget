@@ -1,0 +1,10 @@
+{% load static %}
+{% if country.flag_code %}
+  {% with asset="products/flags/"|add:country.flag_code|add:".png" %}
+    <img class="coin-sidebar__flag" src="{% static asset %}" alt="" width="20" height="14" loading="lazy">
+  {% endwith %}
+{% else %}
+  <span class="coin-sidebar__flag coin-sidebar__flag--missing" aria-hidden="true">⚑</span>
+{% endif %}
+<span>{{ country.name }}</span>
+<span class="coin-sidebar__count"><span class="coin-home__sr">Типов монет: </span>{{ country.coin_count }}</span>

@@ -1,13 +1,7 @@
-{% load static %}
 {% if current_country %}
   <div class="coin-sidebar__current">
-    <h2>
-      {% if current_country.flag_code %}
-        {% with asset="products/flags/"|add:current_country.flag_code|add:".png" %}
-          <img src="{% static asset %}" alt="" width="24" height="16">
-        {% endwith %}
-      {% endif %}
-      {{ current_country.name }}
+    <h2 class="coin-sidebar__country-line">
+      {% include "coins/_navigation_country_label.html" with country=current_country %}
     </h2>
     {% include "coins/_navigation_periods.html" with country=current_country %}
   </div>
@@ -25,7 +19,9 @@
         <summary>{{ group.continent.name|default:"Без континента" }}</summary>
         {% for country in group.countries %}
           <details class="coin-sidebar__country" name="coin-sidebar-country" data-coin-country="{{ country.name }}">
-            <summary>{{ country.name }}</summary>
+            <summary class="coin-sidebar__country-line">
+              {% include "coins/_navigation_country_label.html" %}
+            </summary>
             {% include "coins/_navigation_periods.html" %}
           </details>
         {% endfor %}

@@ -10,7 +10,7 @@ def coin_catalog_navigation(context):
     if "groups" in context:
         groups, unassigned = context["groups"], context["unassigned"]
     else:
-        groups, unassigned = catalog_country_groups()
+        groups, unassigned = catalog_country_groups(include_counts=True)
     if unassigned:
         groups = [*groups, {"continent": None, "countries": unassigned}]
 
