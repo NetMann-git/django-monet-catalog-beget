@@ -1,0 +1,107 @@
+.coin-search-page__intro {
+  margin-bottom: 0;
+  padding-bottom: .85rem;
+  border-bottom: 0;
+}
+.coin-search-page__query {
+  display: block;
+  padding: 0;
+  margin-bottom: 1.4rem;
+  border: 0;
+  background: transparent;
+}
+.coin-search-page__query .coin-search-form__query {
+  gap: .45rem .8rem;
+}
+.coin-search-page__query label {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.coin-search-page__query input {
+  min-height: 3.1rem;
+  padding: .5rem .85rem .5rem 2.8rem;
+  border: 1px solid var(--coin-accent);
+  border-radius: .55rem;
+  background: #fff9f0;
+}
+.coin-search-page__query .coin-search-form__input::before,
+.coin-search-page__query .coin-search-form__input::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  color: var(--coin-ink);
+}
+.coin-search-page__query .coin-search-form__input::before {
+  top: .91rem;
+  left: 1rem;
+  width: .87rem;
+  height: .87rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+}
+.coin-search-page__query .coin-search-form__input::after {
+  top: 1.77rem;
+  left: 1.87rem;
+  width: .47rem;
+  border-top: 2px solid currentColor;
+  transform: rotate(45deg);
+  transform-origin: left center;
+}
+.coin-search-page__query button {
+  min-width: clamp(5.1rem, 14vw, 9.5rem);
+  padding: .38rem .8rem;
+  border-radius: .55rem;
+  background: linear-gradient(145deg, #9b6244, #693921);
+  font: 700 clamp(1rem, 2vw, 1.3rem)/1.2 Georgia, "Noto Serif", serif;
+}
+.coin-search-page__query .coin-search-suggestions {
+  background: var(--coin-surface);
+  border-color: var(--coin-border);
+  box-shadow: 0 .45rem .95rem #291a112e;
+}
+.coin-search-page__query .coin-search-suggestions img {
+  width: 3.2rem;
+  height: 3.2rem;
+}
+.coin-search-page__filter { margin: .55rem 0 .2rem; }
+.coin-search-page__filter select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: .38rem;
+  background: var(--coin-surface);
+  border: 1px solid var(--coin-border);
+  border-radius: .35rem;
+  color: inherit;
+  font: inherit;
+  font-size: .88rem;
+}
+.coin-search-page__results-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .35rem .65rem;
+}
+.coin-search-page__results-heading h2 {
+  margin: 0;
+  font: 700 clamp(1.65rem, 3.6vw, 2.8rem)/1.13 Georgia, "Noto Serif", serif;
+}
+.coin-search-page__results-heading span { font-size: .9rem; }
+.coin-search-page .coin-search-chips ul { margin-block: .6rem; }
+.coin-search-page .coin-search-chips a {
+  border-radius: .35rem;
+  background: var(--coin-tint);
+  overflow-wrap: anywhere;
+}
+.coin-search-page .coin-period-page__toolbar {
+  border-top: 1px solid var(--coin-border);
+  padding-top: .75rem;
+}
+.coin-search-page [data-coin-layout] .coin-period-page__toolbar .coin-period-sort { margin-inline: 0 auto; }
+.coin-search-page .coin-period-card__photos { background: radial-gradient(ellipse at 50% 24%, #f5e8d5, #e6d3bc); }
+.coin-search-page .coin-period-card__photos img { filter: drop-shadow(0 .22rem .2rem #4d33265c); }
+.coin-search-page__measurements { color: var(--coin-muted); }

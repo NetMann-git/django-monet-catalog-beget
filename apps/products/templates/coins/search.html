@@ -1,17 +1,31 @@
 {% extends "coins/base.html" %}
 {% load static %}
 {% block title %}Поиск монет{% endblock %}
+{% block body_attributes %} class="coin-home coin-period-page coin-search-page"{% endblock %}
+{% block main_attributes %} class="coin-home__frame coin-directory__main"{% endblock %}
+{% block header %}{% include "home/_coin_header.html" with hide_header_search=True %}{% endblock %}
+{% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block extra_head %}
+<link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=153">
+<link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}?v=154">
 <link rel="stylesheet" href="{% static 'products/css/coin-period.css' %}?v=150">
+<link rel="stylesheet" href="{% static 'products/css/coin-period-page.css' %}?v=157">
+<link rel="stylesheet" href="{% static 'products/css/coin-search-page.css' %}?v=159">
 <script defer src="{% static 'products/js/catalog.js' %}?v=155"></script>
 <script defer src="{% static 'products/js/coin-layout.js' %}?v=155"></script>
 {% endblock %}
 {% block coin_search %}{% endblock %}
 {% block content %}
-<a href="{% url 'coin_directory' %}">Справочник монет</a>
-<h1>Поиск монет</h1>
-{% include "coins/_layout_switcher.html" %}
-<p id="catalog-request-status" role="status" aria-live="polite"></p>
+<header class="coin-period-page__intro coin-search-page__intro">
+  <nav class="coin-directory__crumbs" aria-label="Хлебные крошки">
+    <ol>
+      <li><a href="{% url 'home' %}">Главная</a></li>
+      <li aria-current="page">Поиск монет</li>
+    </ol>
+  </nav>
+  <h1>Поиск монет</h1>
+</header>
+<p id="catalog-request-status" class="coin-home__sr" role="status" aria-live="polite"></p>
 <div id="catalog-request-error" role="alert" hidden>Не удалось обновить список монет. <button id="catalog-retry" type="button">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
 <div id="catalog-workspace" data-catalog-period>
   {% include "coins/_search_workspace.html" %}

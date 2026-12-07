@@ -1,35 +1,75 @@
-<div class="coin-catalog-columns">
-  {% include "coins/_catalog_sidebar.html" with live=True query_outside=True %}
-  <div class="coin-catalog-content">
-    {% include "coins/_sort_search_toolbar.html" with live=True %}
-{% if chips %}
-  <nav aria-label="Применённые фильтры" class="coin-search-chips" data-catalog-replace-links>
-    <ul>
-      {% for chip in chips %}
-        <li><a href="?{{ chip.query }}" aria-label="Убрать фильтр {{ chip.title }}">{{ chip.title }} <span aria-hidden="true">×</span></a></li>
-      {% endfor %}
-      <li><a href="?{% if sort %}sort={{ sort }}{% endif %}">Сбросить всё</a></li>
-    </ul>
-  </nav>
-{% endif %}
-
-<div id="catalog-results" tabindex="-1">
-  <h2>Найдено типов монет: {{ page.paginator.count }}</h2>
-  {% if cards %}
-    {% include "coins/_coin_results.html" %}
-  {% else %}
-    <p>По выбранным условиям ничего не найдено.</p>
-  {% endif %}
+<div class="coin-search-form coin-search-page__query" role="search" aria-label="Поиск по каталогу монет">
+  {% include "coins/_search_query.html" with form_id="coin-period-global-search-form" placeholder="Название или каталожный номер" %}
 </div>
 
-{% if page.has_other_pages %}
-  <nav aria-label="Страницы каталога" data-catalog-replace-links>
-    <ul class="coin-period-pages">
-      {% if page.has_previous %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.previous_page_number }}">Назад</a></li>{% endif %}
-      <li>Страница {{ page.number }} из {{ page.paginator.num_pages }}</li>
-      {% if page.has_next %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.next_page_number }}">Вперёд</a></li>{% endif %}
-    </ul>
-  </nav>
-{% endif %}
+<div class="coin-directory__columns">
+  <aside class="coin-directory__sidebar" aria-label="Фильтры поиска">
+    <form method="get" action="{% url 'coin_search' %}" class="coin-directory__panel coin-directory__filters" id="coin-period-global-search-form" data-catalog-sort-form>
+      <h2>Фильтры</h2>
+      {% for filter in filters %}
+        <details open>
+          <summary>{{ filter.label }}</summary>
+          <div class="coin-search-page__filter">
+            <label class="coin-home__sr" for="coin-filter-{{ filter.name }}">{{ filter.label }}</label>
+            <select id="coin-filter-{{ filter.name }}" name="{{ filter.name }}">
+              <option value="">Любой вариант</option>
+              {% for value, label in filter.options %}
+                <option value="{{ value }}"{% if value == filter.selected %} selected{% endif %}>{{ label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </details>
+      {% endfor %}
+      <button type="submit" class="catalog-sort-submit">Применить фильтры</button>
+      {% if chips %}<a class="coin-directory__reset catalog-filter-reset" href="{% url 'coin_search' %}{% if sort %}?sort={{ sort }}{% endif %}">Сбросить фильтры</a>{% endif %}
+    </form>
+  </aside>
+
+  <div class="coin-catalog-content">
+    <div class="coin-search-page__results-heading">
+      <h2 id="coin-search-results">Результаты поиска</h2>
+      <span>Найдено типов монет: {{ page.paginator.count }}</span>
+    </div>
+    {% if chips %}
+      <nav aria-label="Применённые фильтры" class="coin-search-chips" data-catalog-replace-links>
+        <ul>
+          {% for chip in chips %}
+            <li><a href="?{{ chip.query }}" aria-label="Убрать фильтр {{ chip.title }}">{{ chip.title }} <span aria-hidden="true">×</span></a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+    {% endif %}
+
+    <div class="coin-period-page__toolbar">
+      <div class="coin-period-sort">
+        <label for="coin-sort">Сортировка</label>
+        <select name="sort" id="coin-sort" form="coin-period-global-search-form" data-catalog-sort-control>
+          <option value="">По стране и названию</option>
+          <option value="asc"{% if sort == "asc" %} selected{% endif %}>Номинал по возрастанию</option>
+          <option value="desc"{% if sort == "desc" %} selected{% endif %}>Номинал по убыванию</option>
+          <option value="year-asc"{% if sort == "year-asc" %} selected{% endif %}>Год по возрастанию</option>
+          <option value="year-desc"{% if sort == "year-desc" %} selected{% endif %}>Год по убыванию</option>
+        </select>
+      </div>
+      {% include "coins/_layout_switcher.html" %}
+    </div>
+
+    <div id="catalog-results" tabindex="-1" aria-labelledby="coin-search-results">
+      {% if cards %}
+        {% include "coins/_coin_results.html" with period_table=True search_cards=True %}
+      {% else %}
+        <p>По выбранным условиям ничего не найдено.</p>
+      {% endif %}
+    </div>
+
+    {% if page.has_other_pages %}
+      <nav aria-label="Страницы каталога" data-catalog-replace-links>
+        <ul class="coin-period-pages">
+          {% if page.has_previous %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.previous_page_number }}">Назад</a></li>{% endif %}
+          <li>Страница {{ page.number }} из {{ page.paginator.num_pages }}</li>
+          {% if page.has_next %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.next_page_number }}">Вперёд</a></li>{% endif %}
+        </ul>
+      </nav>
+    {% endif %}
   </div>
 </div>

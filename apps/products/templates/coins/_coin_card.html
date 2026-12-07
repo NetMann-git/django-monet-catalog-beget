@@ -11,6 +11,15 @@
         </a>
         {% if card.period %}<p><a href="{% url 'coin_period' card.period.country.slug card.period.slug %}">{{ card.period.country.name }} · {{ card.period.name }}</a>{% if coin_type.catalog_number %} · {{ coin_type.catalog_number }}{% endif %}</p>{% endif %}
         <p>{{ coin_type.denomination.name }}{% if coin_type.issue_range %} · {{ coin_type.issue_range }}{% endif %}{% if coin_type.metal %} · {{ coin_type.metal }}{% endif %}</p>
+        {% if search_cards %}
+          {% if coin_type.diameter_mm is not None or coin_type.weight_g is not None %}
+            <p class="coin-search-page__measurements">
+              {% if coin_type.diameter_mm is not None %}Ø {{ coin_type.diameter_mm|floatformat:"-3" }} мм{% endif %}
+              {% if coin_type.diameter_mm is not None and coin_type.weight_g is not None %} · {% endif %}
+              {% if coin_type.weight_g is not None %}{{ coin_type.weight_g|floatformat:"-4" }} г{% endif %}
+            </p>
+          {% endif %}
+        {% endif %}
         {% if card.photos %}
           <ul class="coin-period-card__credits">
             {% for photo in card.photos %}
