@@ -1,0 +1,11 @@
+{% if photo or description or legend or designer %}
+  <section class="coin-detail__side{% if photo %} coin-detail__side--illustrated{% endif %}" aria-label="{{ heading }}">
+    {% if photo %}<img src="{{ photo.url }}" alt="{{ heading }}" loading="lazy" decoding="async">{% endif %}
+    <div>
+      <h2>{{ heading }}</h2>
+      {% if description %}{{ description|linebreaks }}{% endif %}
+      {% if legend %}<p><strong>Надписи</strong><br>{{ legend|linebreaksbr }}</p>{% endif %}
+      {% if designer %}<p><strong>Автор</strong> · {{ designer }}</p>{% endif %}
+    </div>
+  </section>
+{% endif %}

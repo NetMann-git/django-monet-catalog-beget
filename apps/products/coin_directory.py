@@ -349,17 +349,24 @@ def period_detail(request, country_slug, period_slug):
 
 def type_detail(request, pk):
     coin_type = get_object_or_404(
-        CoinType.objects.select_related("denomination__currency_system__period__country"),
+        CoinType.objects.select_related("denomination__currency_system__period__country__continent"),
         pk=pk,
     )
     period = coin_type.denomination.currency_system.period
     issues = list(coin_type.issues.order_by(F("year").desc(nulls_last=True), "mint", "variety", "pk"))
+    photos = list(coin_photos(coin_type, period))
+    side_photos = {}
+    for photo in photos:
+        side_photos.setdefault(photo["side"], photo)
     return render(request, "coins/type.html", {
         "coin_type": coin_type,
-        "filters": catalog_filters({})[1],
         "period": period,
-        "photos": list(coin_photos(coin_type, period)),
+        "photos": photos,
+        "face_photos": [photo for photo in photos if photo["side"] != "edge"],
+        "edge_photos": [photo for photo in photos if photo["side"] == "edge"],
+        "side_photos": side_photos,
         "issues": issues,
+        "has_varieties": any(issue.variety for issue in issues),
         "has_legacy_mintage": any(issue.mintage is not None for issue in issues),
         "other_types": coin_type.denomination.coin_types.exclude(pk=coin_type.pk),
     })

@@ -1,0 +1,10 @@
+<figure class="coin-detail__photo coin-detail__photo--{{ photo.side }}">
+  <a href="{{ photo.url }}" data-gallery-photo>
+    <img src="{{ photo.url }}" alt="{{ photo.label }} монеты {{ coin_type.title }}{% if photo.note %} · {{ photo.note }}{% endif %}">
+  </a>
+  <figcaption>
+    <strong>{{ photo.label }}</strong>
+    {% if photo.note %}<span>{{ photo.note }}</span>{% endif %}
+    {% if photo.credit %}<small><a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></small>{% endif %}
+  </figcaption>
+</figure>
