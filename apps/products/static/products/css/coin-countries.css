@@ -1,50 +1,215 @@
-.coin-continent-nav ul { gap: .5rem; }
-.coin-continent-nav a {
-  display: inline-block;
-  padding: .3rem .7rem;
-  border: 1px solid var(--coin-border);
-  border-radius: .4rem;
-  background: #fff;
+.coin-directory {
+  --directory-surface: #f7ecdc;
+  --directory-line: #c9ab8e;
+  --directory-serif: Georgia, "Noto Serif", serif;
 }
-.coin-country-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
-  align-items: start;
-  gap: .45rem .8rem;
-  list-style: none;
+
+main.coin-directory__main { max-width: 90rem; padding-block: .9rem 2.5rem; }
+
+.coin-directory__crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .6rem;
+  margin: 0;
   padding: 0;
+  list-style: none;
+  font-size: .82rem;
 }
-.coin-country-list__item {
-  background: #fff;
-  border: 1px solid var(--coin-border);
+.coin-directory__crumbs li + li::before { content: "›"; margin-inline-end: .6rem; color: var(--coin-muted); }
+.coin-directory__crumbs a { color: inherit; text-decoration: none; }
+.coin-directory__crumbs a:hover { text-decoration: underline; }
+
+.coin-directory__main h1 {
+  margin: .2em 0 .65em;
+  font: 700 clamp(2.1rem, 4.65vw, 3.65rem)/1.08 var(--directory-serif);
+  letter-spacing: -.025em;
+}
+
+.coin-directory__columns {
+  display: grid;
+  grid-template-columns: minmax(12rem, 25.5%) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 2.2vw, 2rem);
+}
+.coin-directory__sidebar { display: grid; gap: 1.15rem; }
+.coin-directory__panel {
+  padding: .7rem;
+  background: #f5e8d7a6;
+  border: 1px solid var(--directory-line);
+  border-radius: .65rem;
+}
+
+.coin-directory__panel h2 {
+  margin: 0 0 .45rem;
+  padding: 0 .35rem .55rem;
+  border-bottom: 1px solid var(--directory-line);
+  font: 700 clamp(1.3rem, 2.55vw, 1.85rem)/1.15 var(--directory-serif);
+}
+.coin-continent-nav ul { display: grid; gap: 0; margin: 0; }
+.coin-continent-nav li + li { border-top: 1px solid #c9ab8e75; }
+.coin-continent-nav a {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 2rem;
+  padding: .46rem .4rem;
+  color: var(--coin-ink);
+  text-decoration: none;
   border-radius: .4rem;
 }
-.coin-country-list__row {
-  display: grid;
-  grid-template-columns: 1.65rem minmax(0, 1fr) auto .55rem;
+.coin-continent-nav a:hover { background: var(--coin-tint); }
+.coin-continent-nav a[aria-current] { background: #855034; color: #fffaf1; }
+.coin-continent-nav a::after { content: "›"; margin-inline-start: auto; }
+.coin-continent-nav .coin-home__region { width: 2.45rem; height: 1.75rem; flex: none; }
+.coin-continent-nav [aria-current] .coin-home__region { filter: brightness(0) invert(1); }
+
+.coin-directory__filters details { padding: .55rem .35rem; border-bottom: 1px solid var(--directory-line); }
+.coin-directory__filters summary {
+  display: flex;
   align-items: center;
-  gap: .55rem;
-  padding: .5rem .65rem;
+  justify-content: space-between;
   cursor: pointer;
+  font: 700 1.17rem/1.2 var(--directory-serif);
 }
-.coin-country-list__row::-webkit-details-marker { display: none; }
+.coin-directory summary::-webkit-details-marker { display: none; }
+.coin-directory__filters summary::after,
 .coin-country-list__row::after {
   content: "";
-  width: .32rem;
-  height: .32rem;
-  border: solid currentColor;
+  flex: none;
+  width: .44rem;
+  height: .44rem;
+  border: solid var(--coin-accent);
   border-width: 0 1px 1px 0;
   transform: rotate(45deg);
 }
-.coin-country-list details[open] .coin-country-list__row::after { transform: rotate(225deg); }
-.coin-country-list__row:hover { background: #edf4ee; }
+.coin-directory details[open] > summary::after { transform: rotate(225deg); }
+.coin-directory__options {
+  max-height: 12.5rem;
+  overflow: auto;
+  margin-top: .5rem;
+  scrollbar-color: var(--directory-line) transparent;
+}
+.coin-directory__options label {
+  display: flex;
+  align-items: start;
+  gap: .48rem;
+  padding: .2rem 0;
+  font-size: .91rem;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.coin-directory__options input { margin: .2rem 0 0; flex: none; accent-color: var(--coin-accent); }
+.coin-directory__options small { color: var(--coin-muted); }
+.coin-directory__filters button, .coin-directory__reset {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid var(--coin-accent);
+  border-radius: .35rem;
+  display: block;
+  padding: .46rem;
+  margin-top: .75rem;
+  text-align: center;
+  text-decoration: none;
+  font: inherit;
+}
+.coin-directory__filters button { background: #855034; color: #fffaf1; cursor: pointer; }
+.coin-directory__filters button:hover { background: #693e29; }
+.coin-directory__reset:hover { background: var(--coin-tint); }
+
+.coin-directory__group { margin: 0 0 1.65rem; }
+.coin-directory__group h2 {
+  margin: 0;
+  padding-bottom: .28rem;
+  border-bottom: 1px solid var(--directory-line);
+  font: 700 clamp(1.9rem, 3.8vw, 3rem)/1.12 var(--directory-serif);
+  letter-spacing: -.02em;
+}
+.coin-directory__group-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem .75rem;
+  margin-block: .5rem 1.15rem;
+  font-size: .9rem;
+}
+
+.coin-country-list { display: grid; gap: .35rem; list-style: none; padding: 0; margin: 0; }
+.coin-country-list__item {
+  overflow: hidden;
+  border: 1px solid var(--directory-line);
+  border-radius: .52rem;
+  background: var(--directory-surface);
+}
+.coin-country-list__row {
+  display: grid;
+  grid-template-columns: clamp(1.65rem, 4vw, 2.65rem) minmax(0, 1fr) auto .65rem;
+  gap: clamp(.45rem, 1.9vw, 1.35rem);
+  align-items: center;
+  padding: .42rem .9rem;
+  cursor: pointer;
+}
+.coin-country-list details[open] .coin-country-list__row { padding-block: .62rem; }
+.coin-country-list__row:hover { background: var(--coin-tint); }
+.coin-country-list__row strong {
+  font: 700 clamp(1.12rem, 2.45vw, 1.8rem)/1.14 var(--directory-serif);
+  overflow-wrap: anywhere;
+}
 .coin-country-list__flag {
   display: block;
-  width: 1.65rem;
-  height: 1.15rem;
-  object-fit: contain;
+  width: 100%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  border-radius: .23rem;
 }
-.coin-country-list__flag--unknown { color: #64736a; text-align: center; line-height: 1.15rem; }
-.coin-country-list__count { color: #496051; font-variant-numeric: tabular-nums; }
-.coin-country-list__periods { margin: 0; padding: 0 .65rem .65rem 2.45rem; }
-.coin-flag-source { font-size: .85rem; }
+.coin-country-list__flag--unknown { color: var(--coin-muted); text-align: center; }
+.coin-country-list__count { font-size: .87rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.coin-country-list__body { margin-inline: .9rem; padding: .55rem 0 .75rem; border-top: 1px solid var(--directory-line); }
+.coin-country-list__body h3 { margin: .15rem 0 .35rem; font: 700 1.34rem/1.15 var(--directory-serif); }
+.coin-country-list__exhibit { margin: 0 0 .55rem; }
+.coin-country-list__exhibit > a { display: flex; justify-content: center; gap: .4rem; }
+.coin-country-list__exhibit img {
+  min-width: 0;
+  width: min(45%, 15.75rem);
+  height: clamp(8rem, 24vw, 16rem);
+  object-fit: contain;
+  filter: drop-shadow(0 .35rem .35rem #50311f32);
+}
+.coin-country-list__exhibit figcaption { display: grid; justify-items: center; gap: .15rem; font-size: .68rem; }
+.coin-country-list__periods { padding: 0; margin: 0; list-style: none; }
+.coin-country-list__periods li { border-top: 1px solid var(--directory-line); }
+.coin-country-list__periods a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto .55rem;
+  align-items: center;
+  gap: .5rem;
+  padding: .42rem .25rem;
+  text-decoration: none;
+}
+.coin-country-list__periods a:hover { background: var(--coin-tint); }
+.coin-country-list__periods a::after { content: "›"; text-align: end; }
+.coin-country-list__periods a span:first-child { font-weight: 650; overflow-wrap: anywhere; }
+.coin-country-list__periods a span:last-child { color: var(--coin-ink); font-size: .82rem; white-space: nowrap; }
+.coin-country-list__periods a small { color: var(--coin-muted); font-weight: 400; }
+
+.coin-directory__more {
+  border: 0;
+  background: none;
+  color: var(--coin-accent);
+  font: inherit;
+  padding: .45rem .45rem 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.coin-directory__more::after { content: "⌄"; display: inline-block; margin-inline-start: .45rem; }
+.coin-flag-source { font-size: .78rem; }
+
+@media (max-width: 43rem) {
+  .coin-directory__columns { grid-template-columns: minmax(0, 1fr); }
+  .coin-continent-nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .12rem .45rem; }
+  .coin-continent-nav li + li { border-top: 0; }
+  .coin-directory__options { max-height: 8rem; }
+  .coin-country-list__row { padding-inline: .6rem; }
+  .coin-country-list__count { font-size: .75rem; }
+  .coin-country-list__body { margin-inline: .6rem; }
+}

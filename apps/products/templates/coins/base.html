@@ -11,7 +11,8 @@
   <link rel="stylesheet" href="{% static 'products/css/coin-sidebar.css' %}">
   {% block extra_head %}{% endblock %}
 </head>
-<body>
+<body{% block body_attributes %}{% endblock %}>
+  {% block header %}
   <header class="coin-museum-header">
     <div class="coin-museum-header__inner">
       <a class="coin-museum-brand" href="{% url 'coin_directory' %}">
@@ -21,7 +22,8 @@
       <a href="{% url 'coin_directory' %}">Каталог монет</a>
     </div>
   </header>
-  <main data-coin-catalog>
+  {% endblock %}
+  <main data-coin-catalog{% block main_attributes %}{% endblock %}>
     {% block coin_search %}
       <form method="get" action="{% url 'coin_search' %}" class="coin-search-form coin-search-form--compact" role="search" aria-label="Поиск по каталогу монет">
         {% include "coins/_search_query.html" with query="" %}
@@ -29,6 +31,7 @@
     {% endblock %}
     {% block content %}{% endblock %}
   </main>
+  {% block footer %}{% endblock %}
     <script src="{% static 'js/external-links.js' %}" defer></script>
 </body>
 </html>

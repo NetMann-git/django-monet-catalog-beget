@@ -3,7 +3,7 @@ from fractions import Fraction
 
 from django.core.paginator import Paginator
 from django.http import JsonResponse
-from django.db.models import Case, Count, F, IntegerField, Max, Min, When
+from django.db.models import Case, Count, F, IntegerField, Max, Min, Q, When
 from django.shortcuts import get_object_or_404, render
 from django.utils.cache import patch_vary_headers
 
@@ -20,10 +20,10 @@ def period_order(period):
     return (False, -start, -end, period.name.casefold(), period.pk)
 
 
-def catalog_country_groups(include_counts=False):
+def catalog_country_groups(include_counts=False, period_counts=None, filtered=False):
     continents = list(Continent.objects.all())
     countries = Country.objects.prefetch_related("periods")
-    if include_counts:
+    if include_counts and period_counts is None:
         countries = countries.annotate(coin_count=Count("periods__currency_systems__denominations__coin_types"))
     grouped = {continent.pk: [] for continent in continents}
     unassigned = []
@@ -31,6 +31,16 @@ def catalog_country_groups(include_counts=False):
         item.name.casefold().replace("ё", "е"), item.name.casefold(), item.pk,
     )):
         country.catalog_periods = sorted(country.periods.all(), key=period_order)
+        if period_counts is not None:
+            if filtered:
+                country.catalog_periods = [
+                    period for period in country.catalog_periods if period.pk in period_counts
+                ]
+                if not country.catalog_periods:
+                    continue
+            for period in country.catalog_periods:
+                period.coin_count = period_counts.get(period.pk, 0)
+            country.coin_count = sum(period.coin_count for period in country.catalog_periods)
         country.flag_code = COUNTRY_FLAGS.get(country.slug)
         grouped.get(country.continent_id, unassigned).append(country)
 
@@ -41,12 +51,84 @@ def catalog_country_groups(include_counts=False):
     return groups, unassigned
 
 
+DIRECTORY_ERAS = (
+    ("2000", "С 2000 года", Q(year__gte=2000)),
+    ("1950", "1950–1999", Q(year__range=(1950, 1999))),
+    ("1900", "1900–1949", Q(year__range=(1900, 1949))),
+    ("1800", "1800–1899", Q(year__range=(1800, 1899))),
+    ("earlier", "Ранее 1800 года", Q(year__lt=1800)),
+)
+
+
+def directory_filters(params):
+    coins = CoinType.objects.all()
+    filters = []
+
+    for key, label, field in (
+        ("denomination", "Номинал", "denomination__name"),
+        ("metal", "Металл", "metal"),
+    ):
+        requested = set(params.getlist(key))
+        options = coins.exclude(**{field: ""}).values(field).annotate(total=Count("pk")).order_by(field)
+        choices = [
+            {"value": option[field], "label": option[field], "count": option["total"],
+             "checked": option[field] in requested}
+            for option in options
+        ]
+        filters.append({"name": key, "label": label, "choices": choices})
+    requested_eras = set(params.getlist("era"))
+    era_choices = [
+        {"value": key, "label": label, "count": None, "checked": key in requested_eras}
+        for key, label, _ in DIRECTORY_ERAS
+    ]
+    filters.insert(0, {"name": "era", "label": "Период выпуска", "choices": era_choices})
+
+    active = False
+    for group, field in zip(filters[1:], ("denomination__name", "metal")):
+        selected = [choice["value"] for choice in group["choices"] if choice["checked"]]
+        if selected:
+            active = True
+            coins = coins.filter(**{field + "__in": selected})
+
+    era_conditions = Q()
+    for key, _, condition in DIRECTORY_ERAS:
+        if key in requested_eras:
+            era_conditions |= condition
+    if era_conditions:
+        active = True
+        issues = CoinIssue.objects.filter(era_conditions).order_by().values("coin_type_id")
+        coins = coins.filter(pk__in=issues)
+    return coins, filters, active
+
+
 def index(request):
-    groups, unassigned = catalog_country_groups(include_counts=True)
+    coins, filters, filtered = directory_filters(request.GET)
+    period_field = "denomination__currency_system__period_id"
+    period_counts = {
+        row[period_field]: row["total"]
+        for row in coins.values(period_field).annotate(total=Count("pk")).order_by()
+    }
+    groups, unassigned = catalog_country_groups(period_counts=period_counts, filtered=filtered)
+    country = next(
+        (country for group in groups for country in group["countries"] if country.slug == "austria"),
+        None,
+    )
+    if country and not filtered:
+        country.directory_open = True
+        showcase = coins.filter(
+            catalog_number="KM# 3089", denomination__currency_system__period__country=country,
+        ).select_related("denomination__currency_system__period").first()
+        if showcase:
+            country.directory_coin = showcase
+            country.directory_photos = [
+                photo for photo in coin_photos(showcase, showcase.denomination.currency_system.period)
+                if photo["side"] in {"obverse", "reverse", COMBINED_PHOTO_SIDE}
+            ][:2]
     return render(request, "coins/index.html", {
         "groups": groups,
         "unassigned": unassigned,
-        "filters": catalog_filters({})[1],
+        "filters": filters,
+        "filtered": filtered,
     })
 
 

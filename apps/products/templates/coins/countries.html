@@ -1,27 +1,50 @@
 {% load static %}
 <ul class="coin-country-list">
   {% for country in countries %}
-    <li class="coin-country-list__item" id="country-{{ country.slug }}">
-      <details>
+    <li class="coin-country-list__item" id="country-{{ country.slug }}"{% if forloop.counter > 5 and not country.directory_open %} data-directory-extra{% endif %}>
+      <details{% if country.directory_open %} open{% endif %}>
         <summary class="coin-country-list__row">
           {% if country.flag_code %}
             {% with asset="products/flags/"|add:country.flag_code|add:".png" %}
               <img class="coin-country-list__flag" src="{% static asset %}" alt="" loading="lazy" decoding="async">
             {% endwith %}
           {% else %}
-            <span class="coin-country-list__flag coin-country-list__flag--unknown" title="Флаг не добавлен" aria-hidden="true">⚑</span>
+            <span class="coin-country-list__flag coin-country-list__flag--unknown" aria-hidden="true">⚑</span>
           {% endif %}
-          <span>{{ country.name }}</span>
-          <span class="coin-country-list__count" aria-label="Типов монет: {{ country.coin_count }}">{{ country.coin_count }}</span>
+          <strong>{{ country.name }}</strong>
+          <span class="coin-country-list__count">Монет: {{ country.coin_count }}</span>
         </summary>
-        <ul class="coin-country-list__periods">
-          {% for period in country.catalog_periods %}
-            <li><a href="{% url 'coin_period' country.slug period.slug %}">{{ period.name }}</a>{% if period.catalog_years %} <span>({{ period.catalog_years }})</span>{% endif %}</li>
-          {% empty %}
-            <li>Периоды ещё не добавлены.</li>
-          {% endfor %}
-        </ul>
+        <div class="coin-country-list__body">
+          {% if country.directory_photos %}
+            <figure class="coin-country-list__exhibit">
+              <a href="{% url 'coin_type' country.directory_coin.pk %}" aria-label="{{ country.directory_coin.title }}">
+                {% for photo in country.directory_photos %}
+                  <img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy" decoding="async">
+                {% endfor %}
+              </a>
+              <figcaption>
+                {% for photo in country.directory_photos %}
+                  {% if photo.credit %}<span>{{ photo.label }} · <a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></span>{% endif %}
+                {% endfor %}
+              </figcaption>
+            </figure>
+          {% endif %}
+          <h3>Периоды выпуска</h3>
+          <ul class="coin-country-list__periods">
+            {% for period in country.catalog_periods %}
+              <li><a href="{% url 'coin_period' country.slug period.slug %}">
+                <span>{{ period.name }}{% if period.catalog_years %} <small>{{ period.catalog_years }}</small>{% endif %}</span>
+                <span>Монет: {{ period.coin_count }}</span>
+              </a></li>
+            {% empty %}
+              <li>Периоды ещё не добавлены.</li>
+            {% endfor %}
+          </ul>
+        </div>
       </details>
     </li>
   {% endfor %}
 </ul>
+{% if countries|length > 5 %}
+  <button type="button" class="coin-directory__more" data-directory-more hidden>Показать ещё страны</button>
+{% endif %}

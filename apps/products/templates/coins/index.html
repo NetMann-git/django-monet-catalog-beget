@@ -1,35 +1,82 @@
 {% extends "coins/base.html" %}
 {% load static %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}">{% endblock %}
+{% block title %}Страны и территории{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=153">
+<link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}?v=154">
+<script defer src="{% static 'products/js/coin-countries.js' %}?v=154"></script>
+{% endblock %}
+{% block body_attributes %} class="coin-home coin-directory"{% endblock %}
+{% block main_attributes %} class="coin-home__frame coin-directory__main"{% endblock %}
+{% block header %}{% include "home/_coin_header.html" with search_placeholder="Поиск монет" %}{% endblock %}
+{% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block coin_search %}{% endblock %}
 {% block content %}
-<div class="coin-catalog-columns">
-  {% include "coins/_catalog_sidebar.html" %}
-  <div class="coin-catalog-content">
-<h1>Справочник монет</h1>
-<p><a href="{% url 'coin_search' %}">Поиск монет и фильтры</a></p>
-<nav aria-label="Континенты" class="coin-continent-nav">
-  <ul>
-    {% for group in groups %}<li><a href="#continent-{{ group.continent.slug }}">{{ group.continent.name }}</a></li>{% endfor %}
-    {% if unassigned %}<li><a href="#unassigned">Без континента</a></li>{% endif %}
-  </ul>
+<nav class="coin-directory__crumbs" aria-label="Хлебные крошки">
+  <ol>
+    <li><a href="{% url 'home' %}">Главная</a></li>
+    <li><a href="{% url 'coin_directory' %}">Каталог монет</a></li>
+    <li aria-current="page">Страны и территории</li>
+  </ol>
 </nav>
-{% for group in groups %}
-  <section id="continent-{{ group.continent.slug }}">
-    <h2>{{ group.continent.name }}</h2>
-    {% include "coins/countries.html" with countries=group.countries only %}
-  </section>
-{% endfor %}
-{% if unassigned %}
-  <section id="unassigned">
-    <h2>Без континента</h2>
-    {% include "coins/countries.html" with countries=unassigned only %}
-  </section>
-{% endif %}
-{% if not groups and not unassigned %}
-  <p>Страны и территории ещё не добавлены.</p>
-{% endif %}
-<p class="coin-flag-source">Флаги стран — <a href="https://flagpedia.net/">Flagpedia</a> и <a href="https://commons.wikimedia.org/wiki/Category:Flags_by_former_country">Wikimedia Commons</a> и <a href="https://ru.ucoin.net/">uCoin</a></p>
+<h1>Страны и территории</h1>
+<div class="coin-directory__columns">
+  <aside class="coin-directory__sidebar" aria-label="Навигация и фильтры">
+    {% if groups or unassigned %}
+    <nav class="coin-continent-nav coin-directory__panel" aria-labelledby="coin-continent-heading">
+      <h2 id="coin-continent-heading">Континенты</h2>
+      <ul>
+        {% for group in groups %}
+          <li><a href="#continent-{{ group.continent.slug }}"{% if forloop.first %} aria-current="location"{% endif %}>
+            <span class="coin-home__region coin-home__region--{{ group.continent.slug }}" aria-hidden="true"></span>
+            <span>{{ group.continent.name }}</span>
+          </a></li>
+        {% endfor %}
+        {% if unassigned %}<li><a href="#unassigned"{% if not groups %} aria-current="location"{% endif %}><span>Без континента</span></a></li>{% endif %}
+      </ul>
+    </nav>
+    {% endif %}
+    <form class="coin-directory__panel coin-directory__filters" method="get" action="{% url 'coin_directory' %}" aria-labelledby="coin-filter-heading">
+      <h2 id="coin-filter-heading">Фильтры</h2>
+      {% for filter in filters %}
+        {% if filter.choices %}
+          <details open>
+            <summary>{{ filter.label }}</summary>
+            <div class="coin-directory__options">
+              {% for choice in filter.choices %}
+                <label><input type="checkbox" name="{{ filter.name }}" value="{{ choice.value }}"{% if choice.checked %} checked{% endif %}>
+                  <span>{{ choice.label }}{% if choice.count is not None %} <small>({{ choice.count }})</small>{% endif %}</span>
+                </label>
+              {% endfor %}
+            </div>
+          </details>
+        {% endif %}
+      {% endfor %}
+      <button type="submit">Применить фильтры</button>
+      <a class="coin-directory__reset" href="{% url 'coin_directory' %}">Сбросить фильтры</a>
+    </form>
+  </aside>
+  <div class="coin-directory__results">
+    {% for group in groups %}
+      <section id="continent-{{ group.continent.slug }}" class="coin-directory__group">
+        <h2>{{ group.continent.name }}</h2>
+        <div class="coin-directory__group-meta">
+          <span>Страны и территории в каталоге MOONeta.ru</span>
+          <span>Всего: {{ group.countries|length }}</span>
+        </div>
+        {% include "coins/countries.html" with countries=group.countries only %}
+      </section>
+    {% endfor %}
+    {% if unassigned %}
+      <section id="unassigned" class="coin-directory__group">
+        <h2>Без континента</h2>
+        {% include "coins/countries.html" with countries=unassigned only %}
+      </section>
+    {% endif %}
+    {% if not groups and not unassigned %}
+      <p>{% if filtered %}По выбранным фильтрам ничего не найдено.{% else %}Страны и территории ещё не добавлены.{% endif %}</p>
+    {% endif %}
+    <p class="coin-flag-source">Флаги стран — <a href="https://flagpedia.net/">Flagpedia</a>, <a href="https://commons.wikimedia.org/wiki/Category:Flags_by_former_country">Wikimedia Commons</a> и <a href="https://ru.ucoin.net/">uCoin</a></p>
   </div>
 </div>
 {% endblock %}

@@ -1,0 +1,23 @@
+  <header class="coin-home__header">
+    <div class="coin-home__bar coin-home__frame">
+      <a class="coin-museum-brand" href="{% url 'home' %}">
+        <span class="coin-museum-brand__mark" aria-hidden="true"></span>MOONeta.ru
+      </a>
+      <a class="coin-home__nav-link" href="{% url 'coin_directory' %}">Каталог монет <span aria-hidden="true">⌄</span></a>
+      <form class="coin-home__quick-search" method="get" action="{% url 'coin_search' %}" role="search" aria-label="Быстрый поиск">
+        <label class="coin-home__sr" for="coin-home-quick-query">Название или каталожный номер</label>
+        <div class="coin-search-form__input">
+          <input id="coin-home-quick-query" type="search" name="q" data-coin-query maxlength="100"
+                 placeholder="{{ search_placeholder|default:'Название или каталожный номер' }}" autocomplete="off" enterkeyhint="search"
+                 aria-controls="coin-home-quick-suggestions">
+          <div id="coin-home-quick-suggestions" class="coin-search-suggestions" hidden></div>
+        </div>
+        <button type="submit" class="coin-home__search-icon" aria-label="Найти"></button>
+      </form>
+      {% if user.is_authenticated %}
+        <a class="coin-home__account" href="{% url 'users:dashboard' %}">Кабинет</a>
+      {% else %}
+        <a class="coin-home__account" href="{% url 'users:login' %}">Войти</a>
+      {% endif %}
+    </div>
+  </header>
