@@ -8,7 +8,7 @@
   <meta name="description" content="Каталог монет мира. Поиск по названию и каталожному номеру, страны, периоды, фотографии, характеристики и тиражи.">
   <link rel="stylesheet" href="{% static 'products/css/coin-museum.css' %}?v=160">
   <link rel="stylesheet" href="{% static 'products/css/coin-search.css' %}?v=57">
-  <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=160">
+  <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=161">
   <script defer src="{% static 'products/js/coin-search-suggestions.js' %}?v=152"></script>
 </head>
 <body class="coin-home">
@@ -16,16 +16,18 @@
 
   <main class="coin-home__main" data-coin-catalog>
     <section class="coin-home__hero" aria-labelledby="coin-home-title">
-      <div class="coin-home__hero-art" aria-hidden="true"></div>
       <div class="coin-home__frame">
-        <div class="coin-home__intro">
-          <h1 id="coin-home-title">Каталог<br>монет мира</h1>
-          <p>Каталог монет разных стран и эпох: описания, характеристики, фотографии и тиражи.</p>
-          <form method="get" action="{% url 'coin_search' %}" class="coin-search-form coin-home__hero-search" role="search" aria-label="Поиск по каталогу монет">
-            {% include "coins/_search_query.html" with query="" hide_button=True placeholder="Название или каталожный номер" %}
-            <button type="submit" class="coin-home__search-icon" aria-label="Найти"></button>
-          </form>
-          <a class="coin-home__primary" href="{% url 'coin_directory' %}">Открыть каталог <span aria-hidden="true">→</span></a>
+        <div class="coin-home__hero-layout">
+          <div class="coin-home__intro">
+            <h1 id="coin-home-title">Каталог<br>монет мира</h1>
+            <p>Каталог монет разных стран и эпох: описания, характеристики, фотографии и тиражи.</p>
+            <form method="get" action="{% url 'coin_search' %}" class="coin-search-form coin-home__hero-search" role="search" aria-label="Поиск по каталогу монет">
+              {% include "coins/_search_query.html" with query="" hide_button=True placeholder="Название или каталожный номер" %}
+              <button type="submit" class="coin-home__search-icon" aria-label="Найти"></button>
+            </form>
+            <a class="coin-home__primary" href="{% url 'coin_directory' %}">Открыть каталог <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="coin-home__hero-art" aria-hidden="true"></div>
         </div>
       </div>
     </section>

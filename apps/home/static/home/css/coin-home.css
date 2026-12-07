@@ -127,30 +127,34 @@
 .coin-home__main { max-width: none; padding: 0; }
 
 .coin-home__hero {
-  isolation: isolate;
-  position: relative;
-  min-height: clamp(16rem, 28vw, 23rem);
   margin: 0;
-  display: grid;
-  align-items: center;
-  border-block-start: 1px solid var(--coin-border);
-  background: #f5e9d7;
+  padding-block: clamp(.85rem, 1.5vw, 1.3rem);
 }
 
-.coin-home__hero > .coin-home__frame { width: 100%; box-sizing: border-box; }
+.coin-home__hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .94fr);
+  align-items: stretch;
+  gap: clamp(.8rem, 2.4vw, 2.6rem);
+  border: 1px solid var(--coin-border);
+  border-radius: .9rem;
+  background: linear-gradient(115deg, #fcf3e5, #efddc4);
+}
 
 .coin-home__hero-art {
-  position: absolute;
-  z-index: -1;
-  inset: 0 0 0 45%;
+  align-self: stretch;
+  min-height: clamp(16rem, 25vw, 21rem);
+  border-radius: 0 .85rem .85rem 0;
   background:
-    linear-gradient(90deg, #f5e9d7 0%, #f5e9d7e8 8%, #f5e9d770 22%, transparent 39%),
-    url("../images/coin-home-hero.webp") right 52% / auto 115% no-repeat;
+    linear-gradient(90deg, #f1e2cd, #f1e2cd70 8%, transparent 25%),
+    url("../images/coin-home-hero.webp") 59% 49% / cover no-repeat,
+    #644832;
 }
 
 .coin-home__intro {
-  max-width: min(45%, 36rem);
-  padding: clamp(1.35rem, 3.4vw, 2.85rem) 0 clamp(1.35rem, 3.4vw, 2.85rem) clamp(0rem, 2vw, 2rem);
+  align-self: center;
+  min-width: 0;
+  padding: clamp(1.2rem, 2.55vw, 2.3rem) 0 clamp(1.2rem, 2.55vw, 2.3rem) clamp(1.05rem, 3.2vw, 3.5rem);
 }
 
 .coin-home__intro h1 {
@@ -372,25 +376,23 @@
 @media (max-width: 52rem) {
   .coin-home__showcase { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .coin-home__continents { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .coin-home__intro { max-width: 51%; }
 }
 
 @media (max-width: 40rem) {
   .coin-home__bar { flex-wrap: wrap; padding-block: .55rem; }
   .coin-home__quick-search { order: 1; flex-basis: 100%; max-width: none; }
   .coin-home__nav-link:first-of-type + .coin-home__nav-link { border: 0; padding: 0; }
-  .coin-home__hero { display: flex; flex-direction: column; min-height: 0; }
+  .coin-home__hero-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .coin-home__hero-art {
-    position: static;
-    order: 1;
-    width: 100%;
-    height: clamp(7rem, 30vw, 10.5rem);
+    min-height: 0;
+    height: clamp(7.5rem, 30vw, 11rem);
+    border-radius: 0 0 .85rem .85rem;
     background:
-      linear-gradient(180deg, #f5e9d7 0%, transparent 32%),
-      linear-gradient(90deg, #f5e9d7, transparent 22%, transparent 78%, #f5e9d7),
-      url("../images/coin-home-hero.webp") center 50% / auto 120% no-repeat;
+      linear-gradient(180deg, #f2e3cd, transparent 38%),
+      url("../images/coin-home-hero.webp") 61% 49% / cover no-repeat,
+      #644832;
   }
-  .coin-home__intro { max-width: none; padding: 1.3rem 0 .8rem; }
+  .coin-home__intro { padding: 1.1rem 1rem .85rem; }
   .coin-home__intro h1 { font-size: clamp(1.85rem, 6vw, 2.5rem); }
   .coin-home__intro p { margin-block: .9rem; }
   .coin-home__primary { margin-top: .75rem; }
