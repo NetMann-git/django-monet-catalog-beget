@@ -2658,5 +2658,55 @@
         "source": "https://en.ucoin.net/coin/vatican_city-1000-lire-1978/?tid=58630"
       }
     ]
+  },
+  {
+    "country_slug": "vatican_city",
+    "period_slug": "ucoin-423",
+    "currency": {
+      "slug": "vatican-lira",
+      "name": "Ватиканская лира"
+    },
+    "denominations": [
+      {
+        "slug": "1-lire",
+        "name": "1 лира",
+        "source": "https://en.numista.com/12351"
+      },
+      {
+        "slug": "2-lire",
+        "name": "2 лиры",
+        "source": "https://en.numista.com/12353"
+      },
+      {
+        "slug": "5-lire",
+        "name": "5 лир",
+        "source": "https://en.numista.com/12355"
+      },
+      {
+        "slug": "10-lire",
+        "name": "10 лир",
+        "source": "https://en.ucoin.net/coin/vatican_city-10-lire-1959-1962/?tid=53247"
+      },
+      {
+        "slug": "20-lire",
+        "name": "20 лир",
+        "source": "https://en.ucoin.net/coin/vatican_city-20-lire-1959-1962/?tid=53251"
+      },
+      {
+        "slug": "50-lire",
+        "name": "50 лир",
+        "source": "https://en.numista.com/10045"
+      },
+      {
+        "slug": "100-lire",
+        "name": "100 лир",
+        "source": "https://en.ucoin.net/coin/vatican_city-100-lire-1959-1962/?tid=53260"
+      },
+      {
+        "slug": "500-lire",
+        "name": "500 лир",
+        "source": "https://en.ucoin.net/coin/vatican_city-500-lire-1959-1962/?tid=53263"
+      }
+    ]
   }
 ]
