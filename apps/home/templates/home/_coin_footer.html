@@ -1,3 +1,4 @@
+{% load static %}
   <footer class="coin-home__footer">
     <div class="coin-home__frame">
       <div class="coin-home__bar">
@@ -18,3 +19,7 @@
       </div>
     </div>
   </footer>
+  <button type="button" class="coin-home__back-top" aria-label="Наверх" title="Наверх" hidden>
+    <span aria-hidden="true">↑</span>
+  </button>
+  <script defer src="{% static 'home/js/coin-page-scroll.js' %}?v=166"></script>

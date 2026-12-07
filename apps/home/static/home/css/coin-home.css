@@ -26,7 +26,28 @@
 }
 
 .coin-home__header, .coin-home__footer { background: #efe0cb; }
-.coin-home__header { position: relative; z-index: 4; }
+.coin-home__header { position: sticky; inset-block-start: 0; z-index: 4; }
+:root:has(.coin-home__header) { scroll-padding-block-start: var(--coin-header-offset, 6.5rem); }
+
+.coin-home__back-top {
+  position: fixed;
+  inset-inline-end: max(1rem, env(safe-area-inset-right));
+  inset-block-end: max(1rem, env(safe-area-inset-bottom));
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  border: 1px solid var(--coin-border);
+  border-radius: .6rem;
+  background: var(--coin-accent);
+  color: #fff8ec;
+  box-shadow: 0 .25rem .75rem #291a112e;
+  cursor: pointer;
+  font: 700 1.25rem/1 system-ui, sans-serif;
+}
+.coin-home__back-top:hover { background: #5e3826; }
+.coin-home__back-top[hidden] { display: none; }
 .coin-home__quick-search .coin-search-suggestions {
   background: var(--coin-surface);
   box-shadow: 0 .4rem 1rem #29231d20;
