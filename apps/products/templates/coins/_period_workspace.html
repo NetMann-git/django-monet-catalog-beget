@@ -72,7 +72,7 @@
 
     <div id="catalog-results" tabindex="-1">
       {% if cards %}
-        {% include "coins/_coin_results.html" %}
+        {% include "coins/_coin_results.html" with period_table=True %}
       {% else %}
         <p>{% if filtered %}С выбранными фильтрами ничего не найдено.{% else %}В этой категории пока нет карточек монет.{% endif %}</p>
       {% endif %}

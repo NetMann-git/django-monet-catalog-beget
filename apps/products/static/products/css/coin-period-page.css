@@ -132,3 +132,65 @@
   .coin-period-page .coin-period-grid { grid-template-columns: minmax(0, 1fr); }
 }
 .coin-period-page [data-coin-layout="table"] .coin-period-grid { display: none; }
+
+.coin-period-page [data-coin-layout="table"] .coin-period-page__toolbar .coin-period-sort {
+  order: -1;
+  margin-inline: 0 auto;
+}
+.coin-period-page [data-coin-layout="table"] .coin-results-table--museum {
+  border-color: #bda68f;
+  border-radius: .5rem;
+}
+.coin-results-table--museum table {
+  table-layout: fixed;
+  min-width: 35rem;
+  color: var(--coin-ink);
+  background: #f7ecdc;
+}
+.coin-results-table--museum th {
+  background: #c9cdd0;
+  color: #281e18;
+  font: 700 1rem/1.12 Georgia, "Noto Serif", serif;
+  text-align: center;
+}
+.coin-results-table--museum :is(th, td) {
+  padding: .42rem .5rem;
+  border-bottom-color: #d7c3ae;
+  overflow-wrap: anywhere;
+}
+.coin-results-table--museum :is(th, td) + :is(th, td) { border-inline-start: 1px solid #d7c3ae; }
+.coin-results-table--museum th:nth-child(1) { width: 23%; }
+.coin-results-table--museum th:nth-child(2) { width: 27%; }
+.coin-results-table--museum th:nth-child(3),
+.coin-results-table--museum th:nth-child(4) { width: 14%; }
+.coin-results-table--museum tbody tr:nth-child(even) { background: #f2e5d4; }
+.coin-results-table--museum tbody tr:hover { background: #efe0cc; }
+.coin-results-table--museum td:nth-child(4) { white-space: normal; }
+.coin-results-table--museum a { color: var(--coin-accent); }
+.coin-results-table--museum .coin-results-table__title {
+  color: var(--coin-ink);
+  font: 700 clamp(.96rem, 1.45vw, 1.15rem)/1.16 Georgia, "Noto Serif", serif;
+  text-decoration: none;
+}
+.coin-results-table--museum .coin-results-table__title:hover { text-decoration: underline; }
+.coin-results-table--museum small { color: var(--coin-muted); margin-top: .13rem; }
+.coin-results-table__credit { font-size: .64rem; }
+.coin-results-table__tray {
+  display: flex;
+  box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
+  gap: .22rem;
+  min-height: 3.5rem;
+  padding: .22rem;
+  border-radius: .42rem;
+  background: radial-gradient(ellipse at 50% 24%, #80634d, #443023 95%);
+}
+.coin-results-table__tray img {
+  display: block;
+  width: min(47%, 4rem);
+  height: clamp(2.6rem, 5vw, 3.8rem);
+  object-fit: contain;
+  filter: drop-shadow(0 .15rem .14rem #23160f90);
+}
+.coin-results-table__tray img:only-child { width: 100%; }

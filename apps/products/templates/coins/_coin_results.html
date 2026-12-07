@@ -4,7 +4,7 @@
   {% endfor %}
 </div>
 
-<div class="coin-results-table" role="region" aria-label="Таблица монет" tabindex="0">
+<div class="coin-results-table{% if period_table %} coin-results-table--museum{% endif %}" role="region" aria-label="Таблица монет" tabindex="0">
   <table>
     <thead>
       <tr>
@@ -13,8 +13,10 @@
         <th scope="col">Номинал</th>
         <th scope="col">Годы типа</th>
         <th scope="col">Металл</th>
-        <th scope="col">Диаметр, мм</th>
-        <th scope="col">Масса, г</th>
+        {% if not period_table %}
+          <th scope="col">Диаметр, мм</th>
+          <th scope="col">Масса, г</th>
+        {% endif %}
       </tr>
     </thead>
     <tbody>
@@ -23,6 +25,16 @@
           <tr>
             <td>
               {% if card.photos %}
+                {% if period_table %}
+                  <a class="coin-results-table__tray" href="{% url 'coin_type' coin.pk %}" aria-label="Фото монеты {{ coin.title }}">
+                    {% for photo in card.photos %}
+                      <img src="{{ photo.url }}" alt="{{ photo.label }}{% if photo.note %} · {{ photo.note }}{% endif %}" loading="lazy" decoding="async" width="64" height="64">
+                    {% endfor %}
+                  </a>
+                  {% for photo in card.photos %}
+                    {% if photo.credit %}<small class="coin-results-table__credit"><a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></small>{% endif %}
+                  {% endfor %}
+                {% else %}
                 <div class="coin-results-table__photos">
                   {% for photo in card.photos %}
                     <div>
@@ -33,18 +45,25 @@
                     </div>
                   {% endfor %}
                 </div>
+                {% endif %}
               {% else %}—{% endif %}
             </td>
             <td>
               <a class="coin-results-table__title" href="{% url 'coin_type' coin.pk %}">{{ coin.title }}</a>
               {% if coin.catalog_number %}<small>{{ coin.catalog_number }}</small>{% endif %}
+              {% if period_table %}
+                {% if coin.diameter_mm is not None %}<small>Диаметр {{ coin.diameter_mm|floatformat:"-3" }} мм</small>{% endif %}
+                {% if coin.weight_g is not None %}<small>Масса {{ coin.weight_g|floatformat:"-4" }} г</small>{% endif %}
+              {% endif %}
               {% if card.period %}<small><a href="{% url 'coin_period' card.period.country.slug card.period.slug %}">{{ card.period.country.name }} · {{ card.period.name }}</a></small>{% endif %}
             </td>
             <td>{{ coin.denomination.name }}</td>
             <td>{{ coin.issue_range|default:"—" }}</td>
             <td>{{ coin.metal|default:"—" }}</td>
-            <td>{{ coin.diameter_mm|default_if_none:"—" }}</td>
-            <td>{{ coin.weight_g|default_if_none:"—" }}</td>
+            {% if not period_table %}
+              <td>{{ coin.diameter_mm|default_if_none:"—" }}</td>
+              <td>{{ coin.weight_g|default_if_none:"—" }}</td>
+            {% endif %}
           </tr>
         {% endwith %}
       {% endfor %}
