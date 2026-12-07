@@ -92,6 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const nextSearchField = fragment.content.querySelector('[data-period-global-search]');
                 if (searchField && nextSearchField) nextSearchField.replaceWith(searchField);
                 workspace.replaceChildren(fragment.content);
+                workspace.dispatchEvent(new Event("catalog:updated", {bubbles: true}));
                 appliedURL = new URL(url);
                 if (historyMode === 'push' && location.href !== url.href) history.pushState(null, '', url);
                 initialize();
@@ -133,7 +134,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     workspace.addEventListener('change', event => {
         // Brand's own change handler has already cleared an incompatible model.
-        const autoSubmit = '[data-catalog-sort-form] select, ' +
+        const autoSubmit = '[data-catalog-sort-form]:not([data-catalog-manual-filter]) select, ' +
             'select[form="coin-period-filter-form"], select[data-catalog-sort-control], ' +
             '#catalog-filter-form select[name="brand"], ' +
             '#catalog-filter-form select[name="model"], ' +

@@ -4,11 +4,10 @@
     if (!switcher) return;
 
     const storageKey = 'mooneta.catalog-view';
-    const buttons = switcher.querySelectorAll('button[data-coin-view]');
 
     function showView(view) {
         catalog.dataset.coinLayout = view;
-        for (const button of buttons) {
+        for (const button of catalog.querySelectorAll(".coin-layout-switcher button[data-coin-view]")) {
             button.setAttribute('aria-pressed', String(button.dataset.coinView === view));
         }
     }
@@ -21,16 +20,20 @@
     }
     showView(initialView);
     switcher.hidden = false;
+    catalog.addEventListener('catalog:updated', () => {
+        showView(catalog.dataset.coinLayout);
+        catalog.querySelector('.coin-layout-switcher').hidden = false;
+    });
 
-    for (const button of buttons) {
-        button.addEventListener('click', () => {
-            const view = button.dataset.coinView;
-            showView(view);
-            try {
-                localStorage.setItem(storageKey, view);
-            } catch {
-                // Keep the selected layout for the current page.
-            }
-        });
-    }
+    catalog.addEventListener('click', event => {
+        const button = event.target.closest('.coin-layout-switcher button[data-coin-view]');
+        if (!button) return;
+        const view = button.dataset.coinView;
+        showView(view);
+        try {
+            localStorage.setItem(storageKey, view);
+        } catch {
+            // Keep the selected layout for the current page.
+        }
+    });
 })();

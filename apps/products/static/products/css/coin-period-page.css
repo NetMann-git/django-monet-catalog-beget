@@ -1,0 +1,128 @@
+.coin-period-page__intro {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: .3rem 0 1.15rem;
+  margin-bottom: 1.3rem;
+  border-bottom: 1px solid var(--coin-border);
+}
+.coin-period-page__intro::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: min(22%, 18rem);
+  opacity: .48;
+  background: url("../images/mooneta-mark.webp") right -1.5rem top .4rem / 103% auto no-repeat;
+  mask-image: linear-gradient(162deg, #000 14%, transparent 92%);
+}
+.coin-period-page__intro h1 {
+  margin: .35em 0 .18em;
+  max-width: 90%;
+  font: 700 clamp(2.05rem, 5vw, 3.8rem)/1.08 Georgia, "Noto Serif", serif;
+  letter-spacing: -.025em;
+}
+.coin-period-page__intro p { margin: 0; max-width: 82%; font-size: clamp(1rem, 2vw, 1.3rem); }
+.coin-period-page__columns { grid-template-columns: minmax(10.5rem, 20%) minmax(0, 1fr); gap: clamp(.85rem, 2.1vw, 1.6rem); }
+.coin-period-page__columns .coin-directory__filters summary { font-size: clamp(1.05rem, 2vw, 1.5rem); }
+.coin-period-page__years { display: flex; align-items: center; gap: .28rem; margin-top: .55rem; }
+.coin-period-page__years select, .coin-period-page .coin-period-sort select {
+  max-width: 100%;
+  min-width: 0;
+  padding: .36rem;
+  background: var(--coin-surface);
+  color: inherit;
+  border: 1px solid var(--coin-border);
+  border-radius: .4rem;
+  font: inherit;
+  font-size: .88rem;
+}
+
+.coin-period-page .coin-tabs ul { display: flex; gap: .25rem; margin: 0; padding: 0; border: 0; }
+.coin-period-page .coin-tabs li { flex: 1 1 8rem; }
+.coin-period-page .coin-tabs a {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: center;
+  align-items: center;
+  gap: .3rem;
+  min-height: 2.9rem;
+  box-sizing: border-box;
+  padding: .35rem;
+  border: 1px solid var(--coin-border);
+  border-radius: .45rem;
+  text-align: center;
+  text-decoration: none;
+  font: 700 clamp(.87rem, 1.55vw, 1.15rem)/1.15 Georgia, "Noto Serif", serif;
+}
+.coin-period-page .coin-tabs a:not([aria-current]):hover { background: var(--coin-tint); }
+.coin-period-page .coin-tabs a[aria-current] { background: linear-gradient(145deg, #9b6244, #693921); color: #fffaf0; }
+.coin-period-page .coin-tabs a span { font: 400 .72em/1 system-ui, sans-serif; }
+
+.coin-period-page__toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin: .85rem 0 1.05rem; }
+.coin-period-page__toolbar .coin-layout-switcher { margin: 0; }
+.coin-period-page__toolbar .coin-layout-switcher button { font-size: .86rem; padding: .36rem .62rem; }
+.coin-period-page__toolbar .coin-period-sort { flex: 0 1 auto; margin-inline-start: auto; order: 0; font-size: .9rem; }
+
+.coin-period-page .coin-period-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(.7rem, 1.75vw, 1.35rem);
+}
+.coin-period-page .coin-period-grid article {
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 0 .52rem;
+  border: 1px solid var(--coin-border);
+  border-radius: .68rem;
+  background: #f7ecdc;
+}
+.coin-period-page .coin-period-card__link { color: var(--coin-ink); text-decoration: none; }
+.coin-period-page .coin-period-card__link:hover h2 { text-decoration: underline; }
+.coin-period-page .coin-period-card__photos {
+  box-sizing: border-box;
+  aspect-ratio: 1.75;
+  align-items: center;
+  gap: .22rem;
+  padding: .5rem;
+  margin: 0;
+  border-radius: 0;
+  background: radial-gradient(ellipse at 50% 24%, #80634d, #443023 95%);
+}
+.coin-period-page .coin-period-card__photos img {
+  width: min(48%, 100%);
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 0;
+  filter: drop-shadow(0 .32rem .26rem #23160fab);
+}
+.coin-period-page .coin-period-card__photos img:only-child { width: 100%; }
+.coin-period-page .coin-period-card__link:focus-visible { outline-offset: -3px; }
+.coin-period-page .coin-period-grid h2 {
+  margin: .35rem .7rem 0;
+  font: 700 clamp(1.08rem, 2.15vw, 1.7rem)/1.12 Georgia, "Noto Serif", serif;
+  overflow-wrap: anywhere;
+}
+.coin-period-page .coin-period-grid article > p { margin: .25rem .7rem 0; font-size: .88rem; }
+.coin-period-page .coin-period-card__credits { margin: .3rem .7rem 0; font-size: .68rem; }
+.coin-period-page .coin-period-pages { justify-content: center; gap: .45rem; margin-top: 1.35rem; }
+.coin-period-page .coin-period-pages :is(a, span) {
+  display: grid;
+  place-items: center;
+  min-width: 2.3rem;
+  min-height: 2.3rem;
+  border: 1px solid var(--coin-border);
+  border-radius: .4rem;
+  text-decoration: none;
+}
+.coin-period-page .coin-period-pages [aria-current] { background: var(--coin-accent); color: #fff; }
+.coin-period-page__currencies { margin-top: 1.5rem; }
+
+@media (max-width: 43rem) {
+  .coin-period-page__columns { grid-template-columns: minmax(0, 1fr); }
+  .coin-period-page .coin-tabs li { flex-basis: 7rem; }
+}
+@media (max-width: 27rem) {
+  .coin-period-page .coin-period-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.coin-period-page [data-coin-layout="table"] .coin-period-grid { display: none; }

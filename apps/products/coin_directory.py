@@ -214,10 +214,25 @@ def period_detail(request, country_slug, period_slug):
     issue_years = list(period_issues.order_by("-year").values_list("year", flat=True).distinct())
     year_options = {str(year): year for year in issue_years}
     year = year_options.get(request.GET.get("year", ""))
-    if year is not None:
-        coin_types = coin_types.filter(
-            pk__in=period_issues.filter(year=year).order_by().values("coin_type_id"),
-        )
+    year_from = year_options.get(request.GET.get("year_from", "")) if year is None else year
+    year_to = year_options.get(request.GET.get("year_to", "")) if year is None else year
+    if year_from is not None and year_to is not None:
+        year_from, year_to = sorted((year_from, year_to))
+    if year_from is not None or year_to is not None:
+        issues = period_issues
+        if year_from is not None:
+            issues = issues.filter(year__gte=year_from)
+        if year_to is not None:
+            issues = issues.filter(year__lte=year_to)
+        coin_types = coin_types.filter(pk__in=issues.order_by().values("coin_type_id"))
+
+    metals = list(CoinType.objects.filter(denomination__currency_system__period=period)
+                  .exclude(metal="").order_by("metal").values_list("metal", flat=True).distinct())
+    metal = request.GET.get("metal", "")
+    if metal in metals:
+        coin_types = coin_types.filter(metal=metal)
+    else:
+        metal = ""
 
     query = request.GET.get("q", "").strip()[:100]
     if query:
@@ -237,7 +252,7 @@ def period_detail(request, country_slug, period_slug):
         categories.append(("uncategorized", "Без категории"))
 
     active = request.GET.get("type")
-    has_search_filters = bool(query) or year is not None
+    has_search_filters = bool(query) or year_from is not None or year_to is not None or bool(metal)
     if has_search_filters:
         categories.insert(0, ("all", "Все категории"))
     if active not in dict(categories):
@@ -269,15 +284,25 @@ def period_detail(request, country_slug, period_slug):
         )
         visible_types = visible_types.order_by(rank, "title", "pk")
 
-    page = Paginator(visible_types, 48).get_page(
+    page = Paginator(visible_types, 6).get_page(
         request.GET.get("page")
     )
     cards = []
     for coin in page:
         photos = [photo for photo in coin_photos(coin, period) if photo["side"] != "edge"]
-        cards.append({"coin": coin, "photos": photos})
+        faces = {}
+        for photo in photos:
+            faces.setdefault(photo["side"], photo)
+        cover = [faces[side] for side in ("obverse", "reverse") if side in faces]
+        if len(cover) < 2 and COMBINED_PHOTO_SIDE in faces:
+            cover = [faces[COMBINED_PHOTO_SIDE]]
+        cards.append({"coin": coin, "photos": cover})
     page_filters = request.GET.copy()
     page_filters.pop("page", None)
+    tab_filters = page_filters.copy()
+    tab_filters.pop("type", None)
+    reset_search_filters = page_filters.copy()
+    reset_search_filters.pop("q", None)
 
     template = (
         "coins/_period_workspace.html" if request.headers.get("X-Catalog-Mode") == "replace"
@@ -285,7 +310,6 @@ def period_detail(request, country_slug, period_slug):
     )
     response = render(request, template, {
         "period": period,
-        "filters": catalog_filters({})[1] if template == "coins/period.html" else [],
         "currencies": currencies,
         "euro_conversion": any(currency.slug == "euro" for currency in currencies)
         or (country_slug, period_slug) == ("austria", "ucoin-311"),
@@ -302,13 +326,21 @@ def period_detail(request, country_slug, period_slug):
         "active": active,
         "query": query,
         "issue_years": issue_years,
-        "selected_year": year,
+        "year_from": year_from,
+        "year_to": year_to,
+        "metals": metals,
+        "selected_metal": metal,
+        "filtered": has_search_filters or denomination_id in denominations_by_id,
         "sort": sort,
         "denomination_options": denomination_options,
         "selected_denomination": denominations_by_id.get(denomination_id),
         "cards": cards,
         "page": page,
         "page_filters": page_filters.urlencode(),
+        "tab_filters": tab_filters.urlencode(),
+        "reset_search_filters": reset_search_filters.urlencode(),
+        "page_numbers": page.paginator.get_elided_page_range(page.number, on_each_side=1, on_ends=1),
+
     })
 
     patch_vary_headers(response, ("X-Catalog-Mode",))
