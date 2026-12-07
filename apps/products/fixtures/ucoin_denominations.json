@@ -2888,5 +2888,100 @@
         "source": "https://en.ucoin.net/coin/united_kingdom-5-pounds-2022/?tid=140097"
       }
     ]
+  },
+  {
+    "country_slug": "united_kingdom",
+    "period_slug": "ucoin-8",
+    "currency": {
+      "slug": "pound-sterling",
+      "name": "Фунт стерлингов"
+    },
+    "denominations": [
+      {
+        "slug": "half-pence",
+        "name": "½ пенни",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-2-penny-1982-1984/?tid=1440"
+      },
+      {
+        "slug": "half-sovereigns",
+        "name": "½ соверена",
+        "source": "https://worldcoingallery.com/countries/GreatBrit.php"
+      },
+      {
+        "slug": "1-pence",
+        "name": "1 пенни",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-penny-1982-1984/?tid=1439"
+      },
+      {
+        "slug": "2-pence",
+        "name": "2 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-2-pence-1982-1984/?tid=1441"
+      },
+      {
+        "slug": "3-pence",
+        "name": "3 пенсов",
+        "source": "https://en.numista.com/13351"
+      },
+      {
+        "slug": "4-pence",
+        "name": "4 пенсов",
+        "source": "https://en.numista.com/13350"
+      },
+      {
+        "slug": "5-pence",
+        "name": "5 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-5-pence-1982-1984/?tid=1442"
+      },
+      {
+        "slug": "10-pence",
+        "name": "10 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-10-pence-1982-1984/?tid=1443"
+      },
+      {
+        "slug": "20-pence",
+        "name": "20 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-20-pence-1982-1984/?tid=1444"
+      },
+      {
+        "slug": "50-pence",
+        "name": "50 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-50-pence-1982-1984/?tid=1445"
+      },
+      {
+        "slug": "1-pounds",
+        "name": "1 фунт",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-pound-1983/?tid=1466"
+      },
+      {
+        "slug": "2-pounds",
+        "name": "2 фунта",
+        "source": "https://en.ucoin.net/coin/united_kingdom-2-pounds-1997/?tid=1613"
+      },
+      {
+        "slug": "5-pounds",
+        "name": "5 фунтов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-5-pounds-1990/?tid=1622"
+      },
+      {
+        "slug": "10-pounds",
+        "name": "10 фунтов",
+        "source": "https://en.numista.com/14362"
+      },
+      {
+        "slug": "25-pounds",
+        "name": "25 фунтов",
+        "source": "https://en.numista.com/97388"
+      },
+      {
+        "slug": "50-pounds",
+        "name": "50 фунтов",
+        "source": "https://en.numista.com/97386"
+      },
+      {
+        "slug": "100-pounds",
+        "name": "100 фунтов",
+        "source": "https://en.numista.com/85536"
+      }
+    ]
   }
 ]
