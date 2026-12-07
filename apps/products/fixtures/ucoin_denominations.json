@@ -2833,5 +2833,60 @@
         "source": "https://en.ucoin.net/coin/vatican_city-100-lire-1929-1935/?tid=52777"
       }
     ]
+  },
+  {
+    "country_slug": "united_kingdom",
+    "period_slug": "ucoin-2130",
+    "currency": {
+      "slug": "pound-sterling",
+      "name": "Фунт стерлингов"
+    },
+    "denominations": [
+      {
+        "slug": "1-pence",
+        "name": "1 пенни",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-penny-2023-2026/?tid=158458"
+      },
+      {
+        "slug": "2-pence",
+        "name": "2 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-2-pence-2023-2026/?tid=158459"
+      },
+      {
+        "slug": "5-pence",
+        "name": "5 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-5-pence-2023-2026/?tid=158460"
+      },
+      {
+        "slug": "10-pence",
+        "name": "10 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-10-pence-2023-2026/?tid=158461"
+      },
+      {
+        "slug": "20-pence",
+        "name": "20 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-20-pence-2023-2026/?tid=158462"
+      },
+      {
+        "slug": "50-pence",
+        "name": "50 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-50-pence-2023-2026/?tid=158463"
+      },
+      {
+        "slug": "1-pounds",
+        "name": "1 фунт",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-pound-2023-2026/?tid=158464"
+      },
+      {
+        "slug": "2-pounds",
+        "name": "2 фунта",
+        "source": "https://en.ucoin.net/coin/united_kingdom-2-pounds-2023-2026/?tid=158465"
+      },
+      {
+        "slug": "5-pounds",
+        "name": "5 фунтов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-5-pounds-2022/?tid=140097"
+      }
+    ]
   }
 ]
