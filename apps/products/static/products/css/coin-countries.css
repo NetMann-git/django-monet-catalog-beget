@@ -205,3 +205,14 @@ main.coin-directory__main { max-width: 90rem; padding-block: .9rem 2.5rem; }
   .coin-country-list__count { font-size: .75rem; }
   .coin-country-list__body { margin-inline: .6rem; }
 }
+
+@media (min-width: 44rem) {
+  .coin-directory__columns > :is(.coin-directory__sidebar, .coin-sidebar) {
+    position: sticky;
+    inset-block-start: var(--coin-header-offset, 6.5rem);
+    max-height: calc(100dvh - var(--coin-header-offset, 6.5rem) - .75rem);
+    overflow: auto;
+  }
+  .coin-directory__columns > .coin-sidebar .coin-sidebar__navigation { max-height: none; }
+}
+.coin-period-pages [data-coin-next] { padding-inline: .75rem; }

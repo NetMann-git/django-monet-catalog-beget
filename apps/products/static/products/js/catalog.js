@@ -22,10 +22,20 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (mobileLayout.addEventListener) mobileLayout.addEventListener('change', updatePanel);
 
+    function observeCoinPagination() {
+        const next = workspace.querySelector('[data-coin-next]');
+        if (!next || !('IntersectionObserver' in window)) return;
+        observer = new IntersectionObserver(entries => {
+            if (entries.some(entry => entry.isIntersecting)) request(new URL(next.href), true);
+        }, {rootMargin: '150px'});
+        observer.observe(next);
+    }
+
     function initialize() {
         if (isCoinPeriod) {
             const submit = workspace.querySelector('.catalog-sort-submit');
             if (submit) submit.hidden = true;
+            observeCoinPagination();
             return;
         }
         updatePanel();
@@ -65,17 +75,38 @@ document.addEventListener('DOMContentLoaded', () => {
         loading = true;
         error.hidden = true;
         workspace.setAttribute('aria-busy', 'true');
-        status.textContent = append ? 'Загружаем ещё автомобили…' : (isCoinPeriod ? 'Обновляем список монет…' : 'Обновляем подборку…');
+        status.textContent = isCoinPeriod
+            ? (append ? 'Загружаем ещё монеты…' : 'Обновляем список монет…')
+            : (append ? 'Загружаем ещё автомобили…' : 'Обновляем подборку…');
         const intent = {url: url.href, append, historyMode};
         try {
             const response = await fetch(url, {
                 signal: controller.signal,
-                headers: append ? {'X-Requested-With': 'XMLHttpRequest'} : {'X-Catalog-Mode': 'replace'},
+                headers: append && !isCoinPeriod ? {'X-Requested-With': 'XMLHttpRequest'} : {'X-Catalog-Mode': 'replace'},
             });
             if (!response.ok) throw new Error('HTTP ' + response.status);
-            const data = append ? await response.json() : await response.text();
+            const data = append && !isCoinPeriod ? await response.json() : await response.text();
             if (ownRevision !== revision) return;
-            if (append) {
+            if (append && isCoinPeriod) {
+                const fragment = document.createElement('template');
+                fragment.innerHTML = data;
+                const current = workspace.querySelector('#catalog-results');
+                const incoming = fragment.content.querySelector('#catalog-results');
+                const pagination = workspace.querySelector('[data-coin-pagination]');
+                const nextPagination = fragment.content.querySelector('[data-coin-pagination]');
+                const selectors = ['.coin-results-cards', '.coin-results-table tbody'];
+                const lists = selectors.map(selector => [current?.querySelector(selector), incoming?.querySelector(selector)]);
+                if (!pagination || lists.some(([target, source]) => !target || !source?.children.length)) {
+                    throw new Error('Invalid coin page');
+                }
+                const hadFocus = pagination.contains(document.activeElement);
+                for (const [target, source] of lists) target.append(...source.children);
+                if (nextPagination) pagination.replaceWith(nextPagination);
+                else pagination.remove();
+                if (hadFocus) (workspace.querySelector('[data-coin-next]') || current).focus({preventScroll: true});
+                observeCoinPagination();
+                status.textContent = 'Монеты загружены.';
+            } else if (append) {
                 if (typeof data.html !== 'string' || typeof data.has_next !== 'boolean') throw new Error('Invalid response');
                 const container = workspace.querySelector('#catalog-products-container');
                 container.querySelector('.dress-grid').insertAdjacentHTML('beforeend', data.html);
@@ -146,7 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const link = event.target.closest('.filter-chip, .catalog-filter-reset, .clear-filters, .pagination a, [data-catalog-replace-links] a');
         if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
         event.preventDefault();
-        request(new URL(link.href));
+        request(new URL(link.href), link.hasAttribute('data-coin-next'));
     });
     document.getElementById('catalog-retry').addEventListener('click', () => {
         if (retry) request(new URL(retry.url), retry.append, retry.historyMode);

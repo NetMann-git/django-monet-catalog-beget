@@ -73,7 +73,7 @@
 </div>
 
 {% if page.has_other_pages %}
-  <nav aria-label="Страницы каталога" data-catalog-replace-links>
+  <nav aria-label="Страницы каталога" data-catalog-replace-links data-coin-pagination>
     <ul class="coin-period-pages">
       {% if page.has_previous %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.previous_page_number }}" aria-label="Назад">‹</a></li>{% endif %}
       {% for number in page_numbers %}
@@ -83,7 +83,7 @@
           {% else %}<a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ number|unlocalize }}">{{ number }}</a>{% endif %}
         </li>
       {% endfor %}
-      {% if page.has_next %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.next_page_number }}" aria-label="Вперёд">›</a></li>{% endif %}
+      {% if page.has_next %}<li><a href="?{% if page_filters %}{{ page_filters }}&amp;{% endif %}page={{ page.next_page_number }}" data-coin-next>Показать ещё</a></li>{% endif %}
     </ul>
   </nav>
 {% endif %}
