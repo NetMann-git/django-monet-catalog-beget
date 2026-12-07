@@ -1,0 +1,2479 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "5-centesimi",
+      "catalog_number": "KM# 22",
+      "fields": {
+        "title": "5 чентезимо · 1939–1941",
+        "source_url": "https://en.numista.com/12053",
+        "category": "1",
+        "issue_range": "1939–1941",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "weight_g": "3",
+        "diameter_mm": "19.5",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 чентезимо · 1939–1941 · 1941",
+            "mintage_unc": 5000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 чентезимо · 1939–1941 · 1940",
+            "mintage_unc": 62000
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 чентезимо · 1939–1941 · 1939",
+            "mintage_unc": 62000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "5-centesimi",
+      "catalog_number": "KM# 31",
+      "fields": {
+        "title": "5 чентезимо · 1942–1946",
+        "source_url": "https://en.numista.com/118405",
+        "category": "1",
+        "issue_range": "1942–1946",
+        "metal": "Латунь",
+        "composition": "Латунь",
+        "shape": "Круглая",
+        "weight_g": "2.95",
+        "diameter_mm": "19.5",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 чентезимо · 1942–1946 · 1946",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 чентезимо · 1942–1946 · 1945",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 чентезимо · 1942–1946 · 1944",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 чентезимо · 1942–1946 · 1943",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 чентезимо · 1942–1946 · 1942",
+            "mintage_unc": 5000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "10-centesimi",
+      "catalog_number": "KM# 23",
+      "fields": {
+        "title": "10 чентезимо · 1939–1941",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-10-centesimi-1939-1941/?tid=53109",
+        "category": "1",
+        "issue_range": "1939–1941",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "weight_g": "4.9",
+        "diameter_mm": "22.5",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 чентезимо · 1939–1941 · 1941",
+            "mintage_unc": 7500,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 чентезимо · 1939–1941 · 1940",
+            "mintage_unc": 81000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 чентезимо · 1939–1941 · 1939",
+            "mintage_unc": 81000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "10-centesimi",
+      "catalog_number": "KM# 32",
+      "fields": {
+        "title": "10 чентезимо · 1942–1946",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-10-centesimi-1942-1946/?tid=53125",
+        "category": "1",
+        "issue_range": "1942–1946",
+        "metal": "Латунь",
+        "composition": "Латунь",
+        "shape": "Круглая",
+        "weight_g": "4.9",
+        "diameter_mm": "22.5",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 чентезимо · 1942–1946 · 1946",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 чентезимо · 1942–1946 · 1945",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 чентезимо · 1942–1946 · 1944",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 чентезимо · 1942–1946 · 1943",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 чентезимо · 1942–1946 · 1942",
+            "mintage_unc": 7500,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "20-centesimi",
+      "catalog_number": "KM# 24",
+      "fields": {
+        "title": "20 чентезимо · 1939",
+        "source_url": "https://en.numista.com/33063",
+        "category": "1",
+        "issue_range": "1939",
+        "metal": "Никель",
+        "composition": "Никель",
+        "shape": "Круглая",
+        "weight_g": "4",
+        "diameter_mm": "21.5"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 чентезимо · 1939 · 1939",
+            "mintage_unc": 64000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "20-centesimi",
+      "catalog_number": "KM# 24a",
+      "fields": {
+        "title": "20 чентезимо · 1940–1941",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-20-centesimi-1940-1941/?tid=53131",
+        "category": "1",
+        "issue_range": "1940–1941",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "3.9",
+        "diameter_mm": "21.7",
+        "thickness_mm": "1.74",
+        "edge": "Рифлёный"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 чентезимо · 1940–1941 · 1941",
+            "mintage_unc": 125000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 чентезимо · 1940–1941 · 1940",
+            "mintage_unc": 64000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "20-centesimi",
+      "catalog_number": "KM# 33",
+      "fields": {
+        "title": "20 чентезимо · 1942–1946",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-20-centesimi-1942-1946/?tid=53133",
+        "category": "1",
+        "issue_range": "1942–1946",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "4.1",
+        "diameter_mm": "21.7",
+        "edge": "Рифлёный"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 чентезимо · 1942–1946 · 1946",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 чентезимо · 1942–1946 · 1945",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 чентезимо · 1942–1946 · 1944",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 чентезимо · 1942–1946 · 1943",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 чентезимо · 1942–1946 · 1942",
+            "mintage_unc": 125000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "50-centesimi",
+      "catalog_number": "KM# 25",
+      "fields": {
+        "title": "50 чентезимо · 1939",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-50-centesimi-1939/?tid=53138",
+        "category": "1",
+        "issue_range": "1939",
+        "metal": "Никель",
+        "composition": "Никель",
+        "shape": "Круглая",
+        "weight_g": "6",
+        "diameter_mm": "24"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-25-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img33&image=97215&desc=Vatican%20km25%2050%20Centesimi%20%281939%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img33/97215.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 чентезимо · 1939 · 1939",
+            "mintage_unc": 52000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "50-centesimi",
+      "catalog_number": "KM# 25a",
+      "fields": {
+        "title": "50 чентезимо · 1940–1941",
+        "source_url": "https://en.numista.com/12061",
+        "category": "1",
+        "issue_range": "1940–1941",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "6",
+        "diameter_mm": "24.3",
+        "thickness_mm": "2",
+        "edge": "Рифлёный"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 чентезимо · 1940–1941 · 1941",
+            "mintage_unc": 180000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 чентезимо · 1940–1941 · 1940",
+            "mintage_unc": 52000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "50-centesimi",
+      "catalog_number": "KM# 34",
+      "fields": {
+        "title": "50 чентезимо · 1942–1946",
+        "source_url": "https://en.numista.com/11587",
+        "category": "1",
+        "issue_range": "1942–1946",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "edge": "Рифлёный"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-34-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img11&image=188-34&desc=Vatican%20km34%2050%20Centesimi%20%281942-1946%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img11/188-34.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 чентезимо · 1942–1946 · 1946",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 чентезимо · 1942–1946 · 1945",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 чентезимо · 1942–1946 · 1944",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 чентезимо · 1942–1946 · 1943",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 чентезимо · 1942–1946 · 1942",
+            "mintage_unc": 180000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "1-lire",
+      "catalog_number": "KM# 26",
+      "fields": {
+        "title": "1 лира · 1939",
+        "source_url": "https://en.numista.com/3627",
+        "category": "1",
+        "issue_range": "1939",
+        "metal": "Никель",
+        "composition": "Никель",
+        "shape": "Круглая",
+        "weight_g": "8",
+        "diameter_mm": "26.5"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-26-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=nmc4&image=188-26&desc=Vatican%20km26%201%20Lira%20%281939%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/nmc4/188-26.jpg",
+          "credit": "Chris Rich",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1939 · 1939",
+            "mintage_unc": 70000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "1-lire",
+      "catalog_number": "KM# 26a",
+      "fields": {
+        "title": "1 лира · 1940–1941",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-1-lira-1940-1941/?tid=53147",
+        "category": "1",
+        "issue_range": "1940–1941",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "7.86",
+        "diameter_mm": "26.65",
+        "thickness_mm": "1.99",
+        "edge": "Рифлёный"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-26a-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img29&image=70524&desc=Vatican%20km26a%201%20Lira%20%281939-41%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img29/70524.jpg",
+          "credit": "Jeff S.",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1940–1941 · 1941",
+            "mintage_unc": 284000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1940–1941 · 1940",
+            "mintage_unc": 70000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "1-lire",
+      "catalog_number": "KM# 35",
+      "fields": {
+        "title": "1 лира · 1942–1946",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-1-lira-1942-1946/?tid=53149",
+        "category": "1",
+        "issue_range": "1942–1946",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "8",
+        "diameter_mm": "26.7",
+        "thickness_mm": "2",
+        "edge": "Рифлёный"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-35-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img15&image=188-35&desc=Vatican%20km35%201%20Lira%20%281942-46%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img15/188-35.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1942–1946 · 1946",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1942–1946 · 1945",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1942–1946 · 1944",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1942–1946 · 1943",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1942–1946 · 1942",
+            "mintage_unc": 284000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "1-lire",
+      "catalog_number": "KM# 40",
+      "fields": {
+        "title": "1 лира · 1947–1949",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-1-lira-1947-1949/?tid=53154",
+        "category": "1",
+        "issue_range": "1947–1949",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "1.25",
+        "diameter_mm": "21.5",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1947–1949 · 1949",
+            "mintage_unc": 10000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1947–1949 · 1948",
+            "mintage_unc": 10000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1947–1949 · 1947",
+            "mintage_unc": 120000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "1-lire",
+      "catalog_number": "KM# 44",
+      "fields": {
+        "title": "1 лира · 1950",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-1-lira-1950/?tid=53157",
+        "category": "1",
+        "issue_range": "1950",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "1.25",
+        "diameter_mm": "21.5",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1950 · 1950",
+            "mintage_unc": 50000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "1-lire",
+      "catalog_number": "KM# 49",
+      "fields": {
+        "title": "1 лира · 1951–1958",
+        "source_url": "https://en.numista.com/1278",
+        "category": "1",
+        "issue_range": "1951–1958",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "0.62",
+        "diameter_mm": "17",
+        "thickness_mm": "1.35",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1951–1958 · 1958",
+            "mintage_unc": 30000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1951–1958 · 1957",
+            "mintage_unc": 30000
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1951–1958 · 1956",
+            "mintage_unc": 10000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1951–1958 · 1955",
+            "mintage_unc": 10000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1951–1958 · 1953",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1951–1958 · 1952",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1951–1958 · 1951",
+            "mintage_unc": 400000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "2-lire",
+      "catalog_number": "KM# 27",
+      "fields": {
+        "title": "2 лиры · 1939",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-2-lire-1939/?tid=53165",
+        "category": "1",
+        "issue_range": "1939",
+        "metal": "Никель",
+        "composition": "Никель",
+        "shape": "Круглая",
+        "weight_g": "10.2",
+        "diameter_mm": "29"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-27-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img28&image=I0145&desc=Vatican%20km27%202%20Lire%20%281939%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img28/I0145.jpg",
+          "credit": "Jeff S.",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1939 · 1939",
+            "mintage_unc": 40000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "2-lire",
+      "catalog_number": "KM# 27a",
+      "fields": {
+        "title": "2 лиры · 1940–1941",
+        "source_url": "https://en.numista.com/17405",
+        "category": "1",
+        "issue_range": "1940–1941",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "10.2",
+        "diameter_mm": "29",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-27a-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img15&image=188-27a&desc=Vatican%20km27a%202%20Lire%20%281939-41%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img15/188-27a.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1940–1941 · 1941",
+            "mintage_unc": 270000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1940–1941 · 1940",
+            "mintage_unc": 40000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "2-lire",
+      "catalog_number": "KM# 36",
+      "fields": {
+        "title": "2 лиры · 1942–1946",
+        "source_url": "https://en.numista.com/14913",
+        "category": "1",
+        "issue_range": "1942–1946",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "9.9",
+        "diameter_mm": "29",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-36-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img15&image=188-36&desc=Vatican%20km36%202%20Lire%20%281942-46%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img15/188-36.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1942–1946 · 1946",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1942–1946 · 1945",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1942–1946 · 1944",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1942–1946 · 1943",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1942–1946 · 1942",
+            "mintage_unc": 270000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "2-lire",
+      "catalog_number": "KM# 41",
+      "fields": {
+        "title": "2 лиры · 1947–1949",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-2-lire-1947-1949/?tid=53173",
+        "category": "1",
+        "issue_range": "1947–1949",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "1.75",
+        "diameter_mm": "24",
+        "edge": "Гладкий"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-41-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img33&image=97226&desc=Vatican%20km41%202%20Lire%20%281947-49%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img33/97226.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1947–1949 · 1949",
+            "mintage_unc": 10000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1947–1949 · 1948",
+            "mintage_unc": 110000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1947–1949 · 1947",
+            "mintage_unc": 65000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "2-lire",
+      "catalog_number": "KM# 45",
+      "fields": {
+        "title": "2 лиры · 1950",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-2-lire-1950/?tid=53176",
+        "category": "1",
+        "issue_range": "1950",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "1.75",
+        "diameter_mm": "24",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1950 · 1950",
+            "mintage_unc": 50000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "2-lire",
+      "catalog_number": "KM# 50",
+      "fields": {
+        "title": "2 лиры · 1951–1958",
+        "source_url": "https://en.numista.com/9198",
+        "category": "1",
+        "issue_range": "1951–1958",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "0.8",
+        "diameter_mm": "18",
+        "thickness_mm": "1.54",
+        "edge": "Рифлёный"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1951–1958 · 1958",
+            "mintage_unc": 30000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1951–1958 · 1957",
+            "mintage_unc": 30000
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1951–1958 · 1956",
+            "mintage_unc": 20000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1951–1958 · 1955",
+            "mintage_unc": 20000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1951–1958 · 1953",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1951–1958 · 1952",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 лиры · 1951–1958 · 1951",
+            "mintage_unc": 400000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "5-lire",
+      "catalog_number": "KM# 28",
+      "fields": {
+        "title": "5 лир · 1939–1941",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-5-lire-1939-1941/?tid=53185",
+        "category": "1",
+        "issue_range": "1939–1941",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "shape": "Круглая",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.5",
+        "edge": "С надписью"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1939–1941 · 1941",
+            "mintage_unc": 4000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1939–1941 · 1940",
+            "mintage_unc": 100000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1939–1941 · 1939",
+            "mintage_unc": 100000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "5-lire",
+      "catalog_number": "KM# 37",
+      "fields": {
+        "title": "5 лир · 1942–1946",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-5-lire-1942-1946/?tid=53188",
+        "category": "1",
+        "issue_range": "1942–1946",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "shape": "Круглая",
+        "weight_g": "5",
+        "diameter_mm": "23"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1942–1946 · 1946",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1942–1946 · 1945",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1942–1946 · 1944",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1942–1946 · 1943",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1942–1946 · 1942",
+            "mintage_unc": 4000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "5-lire",
+      "catalog_number": "KM# 42",
+      "fields": {
+        "title": "5 лир · 1947–1949",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-5-lire-1947-1949/?tid=53193",
+        "category": "1",
+        "issue_range": "1947–1949",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "2.5",
+        "diameter_mm": "26.8",
+        "thickness_mm": "2.05",
+        "edge": "Рифлёный"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-42-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img31&image=90845&desc=Vatican%20km42%205%20Lire%20%281947-49%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img31/90845.jpg",
+          "credit": "Jeff S.",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1947–1949 · 1949",
+            "mintage_unc": 74000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1947–1949 · 1948",
+            "mintage_unc": 74000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1947–1949 · 1947",
+            "mintage_unc": 50000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "5-lire",
+      "catalog_number": "KM# 46",
+      "fields": {
+        "title": "5 лир · 1950",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-5-lire-1950/?tid=53196",
+        "category": "1",
+        "issue_range": "1950",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "2.5",
+        "diameter_mm": "26.5",
+        "edge": "Рифлёный"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1950 · 1950",
+            "mintage_unc": 50000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "5-lire",
+      "catalog_number": "KM# 51",
+      "fields": {
+        "title": "5 лир · 1951–1958",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-5-lire-1951-1958/?tid=53197",
+        "category": "1",
+        "issue_range": "1951–1958",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "1",
+        "diameter_mm": "20.33",
+        "thickness_mm": "1.6",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1951–1958 · 1958",
+            "mintage_unc": 30000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1951–1958 · 1957",
+            "mintage_unc": 30000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1951–1958 · 1956",
+            "mintage_unc": 30000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж: 30 000 экз. (качество не указано)."
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1951–1958 · 1955",
+            "mintage_unc": 30000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1951–1958 · 1953",
+            "mintage_unc": 1500000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1951–1958 · 1952",
+            "mintage_unc": 1500000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · 1951–1958 · 1951",
+            "mintage_unc": 1500000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "10-lire",
+      "catalog_number": "KM# 29",
+      "fields": {
+        "title": "10 лир · 1939–1941",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-10-lire-1939-1941/?tid=53204",
+        "category": "1",
+        "issue_range": "1939–1941",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "shape": "Круглая",
+        "weight_g": "10",
+        "diameter_mm": "27"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-29-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img38&image=120146&desc=Vatican%20km29%2010%20Lire%20%281939-41%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img38/120146.jpg",
+          "credit": "Jeff",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1939–1941 · 1941",
+            "mintage_unc": 4000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1939–1941 · 1940",
+            "mintage_unc": 10000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1939–1941 · 1939",
+            "mintage_unc": 10000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "10-lire",
+      "catalog_number": "KM# 38",
+      "fields": {
+        "title": "10 лир · 1942–1946",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-10-lire-1942-1946/?tid=53207",
+        "category": "1",
+        "issue_range": "1942–1946",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "shape": "Круглая",
+        "weight_g": "10",
+        "diameter_mm": "27"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1942–1946 · 1946",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1942–1946 · 1945",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1942–1946 · 1944",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1942–1946 · 1943",
+            "mintage_unc": 1000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1942–1946 · 1942",
+            "mintage_unc": 4000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "10-lire",
+      "catalog_number": "KM# 43",
+      "fields": {
+        "title": "10 лир · 1947–1949",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-10-lire-1947-1949/?tid=53212",
+        "category": "1",
+        "issue_range": "1947–1949",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "3",
+        "diameter_mm": "29"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-43-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img29&image=71107&desc=Vatican%20km43%2010%20Lire%20%281947-49%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img29/71107.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1947–1949 · 1949",
+            "mintage_unc": 60000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1947–1949 · 1948",
+            "mintage_unc": 60000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1947–1949 · 1947",
+            "mintage_unc": 50000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "10-lire",
+      "catalog_number": "KM# 47",
+      "fields": {
+        "title": "10 лир · 1950",
+        "source_url": "https://en.numista.com/12093",
+        "category": "1",
+        "issue_range": "1950",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "3",
+        "diameter_mm": "29"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1950 · 1950",
+            "mintage_unc": 10000,
+            "mintage_note": "Тираж: 50 000 экз. (в наборах)."
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "10-lire",
+      "catalog_number": "KM# 52",
+      "fields": {
+        "title": "10 лир · 1951–1958",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-10-lire-1951-1958/?tid=53216",
+        "category": "1",
+        "issue_range": "1951–1958",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "shape": "Круглая",
+        "weight_g": "1.6",
+        "diameter_mm": "23.33",
+        "thickness_mm": "1.8",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1951–1958 · 1958",
+            "mintage_unc": 36000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1951–1958 · 1957",
+            "mintage_unc": 36000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1951–1958 · 1956",
+            "mintage_unc": 80000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1951–1958 · 1955",
+            "mintage_unc": 80000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1951–1958 · 1953",
+            "mintage_unc": 1130000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1951–1958 · 1952",
+            "mintage_unc": 1130000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · 1951–1958 · 1951",
+            "mintage_unc": 1130000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "20-lire",
+      "catalog_number": "KM# A52",
+      "fields": {
+        "title": "20 лир · 1957–1958",
+        "source_url": "https://en.numista.com/33337",
+        "category": "1",
+        "issue_range": "1957–1958",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "weight_g": "3.6",
+        "diameter_mm": "21.25",
+        "edge": "Рифлёный"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 лир · 1957–1958 · 1958",
+            "mintage_unc": 60000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "20 лир · 1957–1958 · 1957",
+            "mintage_unc": 20000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "50-lire",
+      "catalog_number": "KM# 54",
+      "fields": {
+        "title": "50 лир · 1955–1958",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-50-lire-1955-1958/?tid=53225",
+        "category": "1",
+        "issue_range": "1955–1958",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "6.2",
+        "diameter_mm": "24.8",
+        "thickness_mm": "2.05",
+        "edge": "Рифлёный"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-54-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img34&image=101298&desc=Vatican%20km54.1%2050%20Lire%20%281951-58%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img34/101298.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 лир · 1955–1958 · 1958",
+            "mintage_unc": 60000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 лир · 1955–1958 · 1957",
+            "mintage_unc": 180000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 лир · 1955–1958 · 1956",
+            "mintage_unc": 180000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "50 лир · 1955–1958 · 1955",
+            "mintage_unc": 180000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "100-lire",
+      "catalog_number": "KM# 30",
+      "fields": {
+        "title": "100 лир · Золотой выпуск",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-100-lire-1939-1941/?tid=125686",
+        "category": "1",
+        "issue_range": "1939–1941",
+        "metal": "Золото",
+        "composition": "Золото 900-й пробы",
+        "shape": "Круглая",
+        "weight_g": "5.19",
+        "diameter_mm": "20.5"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1941",
+            "mintage_unc": 2000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1940",
+            "mintage_unc": 2000
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1939",
+            "mintage_unc": 2700
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "100-lire",
+      "catalog_number": "KM# 39",
+      "fields": {
+        "title": "100 лир · Золотой выпуск",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-100-lire-1942-1949/?tid=75739",
+        "category": "1",
+        "issue_range": "1942–1949",
+        "metal": "Золото",
+        "composition": "Золото 900-й пробы",
+        "shape": "Круглая",
+        "weight_g": "5.19",
+        "diameter_mm": "20.5"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1949",
+            "mintage_unc": 1000,
+            "mintage_bu": 1000
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1948",
+            "mintage_unc": 5000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1947",
+            "mintage_unc": 1000,
+            "mintage_bu": 1000
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1946",
+            "mintage_unc": 1000,
+            "mintage_bu": 1000
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1945",
+            "mintage_unc": 1000,
+            "mintage_bu": 1000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1944",
+            "mintage_unc": 1000,
+            "mintage_bu": 1000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1943",
+            "mintage_unc": 1000,
+            "mintage_bu": 1000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1942",
+            "mintage_unc": 2000,
+            "mintage_bu": 2000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "100-lire",
+      "catalog_number": "KM# 48",
+      "fields": {
+        "title": "100 лир · Золотой выпуск",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-100-lire-1950/?tid=75740",
+        "category": "1",
+        "issue_range": "1950",
+        "metal": "Золото",
+        "composition": "Золото 900-й пробы",
+        "shape": "Круглая",
+        "weight_g": "5.19",
+        "diameter_mm": "20.9",
+        "edge": "Рифлёный"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1950",
+            "mintage_unc": 14000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "100-lire",
+      "catalog_number": "KM# 53",
+      "fields": {
+        "title": "100 лир · Золотой выпуск",
+        "source_url": "https://en.numista.com/94997",
+        "category": "1",
+        "issue_range": "1951–1956",
+        "metal": "Золото",
+        "composition": "Золото 900-й пробы",
+        "shape": "Круглая",
+        "weight_g": "5.19",
+        "diameter_mm": "20.5"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1956,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1956",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1955",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1954",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1953",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1952",
+            "mintage_unc": 1000
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1951",
+            "mintage_unc": 1000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "100-lire",
+      "catalog_number": "KM# 55",
+      "fields": {
+        "title": "100 лир · 1955–1958",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-100-lire-1955-1958/?tid=53229",
+        "category": "1",
+        "issue_range": "1955–1958",
+        "metal": "Нержавеющая сталь",
+        "composition": "Нержавеющая сталь",
+        "shape": "Круглая",
+        "weight_g": "8",
+        "diameter_mm": "27.75",
+        "thickness_mm": "2.0",
+        "edge": "Рифлёный"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-55-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img6&image=188-55&desc=Vatican%20km55%20100%20Lire%20%281951-58%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/img6/188-55.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · 1955–1958 · 1958",
+            "mintage_unc": 852000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · 1955–1958 · 1957",
+            "mintage_unc": 900000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · 1955–1958 · 1956",
+            "mintage_unc": 1400000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · 1955–1958 · 1955",
+            "mintage_unc": 1300000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "100-lire",
+      "catalog_number": "KM# A53",
+      "fields": {
+        "title": "100 лир · Золотой выпуск",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-100-lire-1957-1958/?tid=75742",
+        "category": "1",
+        "issue_range": "1957–1958",
+        "metal": "Золото",
+        "composition": "Золото 900-й пробы",
+        "shape": "Круглая",
+        "weight_g": "5.19",
+        "diameter_mm": "20.5",
+        "edge": "Рифлёный"
+      },
+      "photos": {
+        "obverse": {
+          "path": "coins/vatican_city/pius-xii/km-a53-obverse.jpg",
+          "credit": "NGC",
+          "source": "https://www.ngccoin.com/price-guide/world/vatican-city-100-lire-km-a53-1957xix-1958xx-cuid-53535-duid-145679",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://s3.amazonaws.com/ngccoin-production/world-coin-price-guide/1600722-4379999-049f.jpg"
+        },
+        "reverse": {
+          "path": "coins/vatican_city/pius-xii/km-a53-reverse.jpg",
+          "credit": "NGC",
+          "source": "https://www.ngccoin.com/price-guide/world/vatican-city-100-lire-km-a53-1957xix-1958xx-cuid-53535-duid-145679",
+          "terms": "Оригинал в источнике",
+          "terms_url": "https://s3.amazonaws.com/ngccoin-production/world-coin-price-guide/1600722-4379999-049rb.jpg"
+        }
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1958",
+            "mintage_unc": 3000,
+            "mintage_bu": 3000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "100 лир · Золотой выпуск · 1957",
+            "mintage_unc": 2000,
+            "mintage_bu": 2000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "500-lire",
+      "catalog_number": "KM# 56",
+      "fields": {
+        "title": "500 лир · 1958",
+        "source_url": "https://en.ucoin.net/coin/vatican_city-500-lire-1958/?tid=61033",
+        "category": "1",
+        "issue_range": "1958",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "shape": "Круглая",
+        "weight_g": "11",
+        "diameter_mm": "29.3"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "500 лир · 1958 · 1958",
+            "mintage_unc": 20000
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "5-lire",
+      "catalog_number": "KM# 20",
+      "fields": {
+        "title": "5 лир · Вакантный престол",
+        "source_url": "https://en.numista.com/24975",
+        "category": "2",
+        "issue_range": "1939",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "shape": "Круглая",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "edge": "Гладкий"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-20-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display.php?image=nmc2/188-20&desc=Vatican%20km20%205%20Lire%20%281939%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/nmc2/188-20.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "5 лир · Вакантный престол · 1939",
+            "mintage_note": "Тираж: 40 000 экз. (качество не указано)."
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "10-lire",
+      "catalog_number": "KM# 21",
+      "fields": {
+        "title": "10 лир · Вакантный престол",
+        "source_url": "https://en.numista.com/24976",
+        "category": "2",
+        "issue_range": "1939",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "shape": "Круглая",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "edge": "Гладкий"
+      },
+      "photos": {},
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "10 лир · Вакантный престол · 1939",
+            "mintage_note": "Тираж: 30 000 экз. (качество не указано)."
+          }
+        }
+      ]
+    },
+    {
+      "country": "vatican_city",
+      "period": "ucoin-424",
+      "currency": "vatican-lira",
+      "denomination": "500-lire",
+      "catalog_number": "KM# 57",
+      "fields": {
+        "title": "500 лир · Вакантный престол",
+        "source_url": "https://en.numista.com/12216",
+        "category": "2",
+        "issue_range": "1958",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "shape": "Круглая",
+        "weight_g": "11",
+        "diameter_mm": "29.3",
+        "thickness_mm": "2.3"
+      },
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/vatican_city/pius-xii/km-57-obverse-reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display.php?image=nmc10/z440&desc=Vatican%20km57%20500%20Lire%20%281958%29&query=Vatican",
+          "terms_url": "https://worldcoingallery.com/countries/nmc10/z440.jpg",
+          "credit": "Zdravko Bosnjak",
+          "terms": "Оригинал в источнике"
+        }
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Рим",
+          "variety": "",
+          "fields": {
+            "title": "500 лир · Вакантный престол · 1958",
+            "mintage_note": "Тираж: 100 000 экз. (качество не указано)."
+          }
+        }
+      ]
+    }
+  ]
+}
