@@ -1,4 +1,5 @@
 import re
+from collections import Counter
 from fractions import Fraction
 
 from django.core.paginator import Paginator
@@ -319,7 +320,10 @@ def period_detail(request, country_slug, period_slug):
         "selected_metal": metal,
         "filtered": has_search_filters or denomination_id in denominations_by_id,
         "sort": sort,
-        "denomination_options": denomination_options,
+        "denomination_options": contextual_filter_options([
+            (item.pk, item.name, currency.name)
+            for currency in currencies for item in currency.denominations.all()
+        ]),
         "selected_denomination": denominations_by_id.get(denomination_id),
         "cards": cards,
         "page": page,
@@ -370,6 +374,20 @@ COIN_FILTER_HIERARCHY = (
 )
 
 
+
+def contextual_filter_options(rows):
+    counts = Counter(title for _, title, *_ in rows)
+    options = [
+        (value, " · ".join((title, *filter(None, context))) if counts[title] > 1 else title)
+        for value, title, *context in rows
+    ]
+    label_counts = Counter(title for _, title in options)
+    return [
+        (value, f"{title} (№ {value})" if label_counts[title] > 1 else title)
+        for value, title in options
+    ]
+
+
 def catalog_filters(params):
     coins = CoinType.objects.all()
     filters = []
@@ -398,6 +416,19 @@ def catalog_filters(params):
                 (period.pk, f"{period.name} · {period.catalog_years}" if period.catalog_years else period.name)
                 for period in sorted(periods, key=period_order)
             )
+        elif name in {"currency", "denomination"}:
+            period_path = "denomination__currency_system__period"
+            context_fields = [
+                period_path + "__country__name",
+                period_path + "__name",
+                period_path + "__catalog_years",
+            ]
+            if name == "denomination":
+                context_fields.insert(0, "denomination__currency_system__name")
+            rows = list(coins.order_by(title_field, *context_fields, field).values_list(
+                field, title_field, *context_fields,
+            ).distinct())
+            options = contextual_filter_options(rows)
         else:
             options = coins.order_by(title_field, field).values_list(field, title_field).distinct()
         value = add_filter(name, label, options)

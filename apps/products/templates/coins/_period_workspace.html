@@ -14,8 +14,8 @@
     <label for="coin-period-denomination">Номинал</label>
     <select name="denomination" id="coin-period-denomination">
       <option value="">Все номиналы</option>
-      {% for denomination in denomination_options %}
-        <option value="{{ denomination.pk|unlocalize }}"{% if denomination == selected_denomination %} selected{% endif %}>{{ denomination.name }}</option>
+      {% for value, label in denomination_options %}
+        <option value="{{ value|unlocalize }}"{% if value == selected_denomination.pk %} selected{% endif %}>{{ label }}</option>
       {% endfor %}
     </select>
   {% endif %}
