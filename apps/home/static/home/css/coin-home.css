@@ -295,7 +295,11 @@
 .coin-home__region--oceania { --region-art: url("../images/continents/oceania.png"); }
 .coin-home__region--antarctica { --region-art: url("../images/continents/antarctica.png"); }
 
-.coin-home__showcase { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.coin-home__showcase { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+@media (min-width: 75rem) {
+  .coin-home__showcase { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
 
 .coin-home__card {
   display: flex;
@@ -311,8 +315,8 @@
 .coin-home__coin-image {
   display: grid;
   place-items: center;
-  aspect-ratio: 1.18;
-  padding: .65rem;
+  height: clamp(6.75rem, 11vw, 9.5rem);
+  padding: .45rem;
   box-sizing: border-box;
   background: radial-gradient(ellipse, #fff5e0, #e7d4b8);
   color: var(--coin-muted);
@@ -323,8 +327,7 @@
   display: block;
   width: 100%;
   height: 100%;
-  max-height: 24rem;
-  aspect-ratio: 1;
+  min-height: 0;
   object-fit: contain;
   filter: drop-shadow(0 .3rem .18rem #482d2330);
 }
@@ -333,39 +336,41 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  padding: .65rem .9rem .9rem;
+  padding: .5rem .55rem .65rem;
 }
 
 .coin-home__card h3 {
-  margin: 0 0 .45rem;
-  font: 700 clamp(1.1rem, 2.4vw, 1.9rem)/1.12 Georgia, "Noto Serif", serif;
+  margin: 0 0 .35rem;
+  font: 700 clamp(1rem, 1.3vw, 1.2rem)/1.18 Georgia, "Noto Serif", serif;
+  overflow-wrap: anywhere;
 }
 
 .coin-home__card h3 a, .coin-home__coin-origin { color: var(--coin-ink); text-decoration: none; }
 .coin-home__card h3 a:hover, .coin-home__coin-origin:hover { text-decoration: underline; }
-.coin-home__coin-origin { display: flex; align-items: center; gap: .45rem; font-size: .87em; }
+.coin-home__coin-origin { display: flex; align-items: center; gap: .3rem; font-size: .75rem; overflow-wrap: anywhere; }
 .coin-home__coin-origin img { flex: none; object-fit: contain; }
 
 .coin-home__card dl {
   display: grid;
-  grid-template-columns: minmax(5.1rem, .68fr) minmax(0, 1fr);
+  grid-template-columns: minmax(3.2rem, auto) minmax(0, 1fr);
   align-content: start;
-  gap: .25rem .4rem;
-  margin: .65rem 0;
-  padding-top: .65rem;
+  gap: .15rem .3rem;
+  margin: .45rem 0;
+  padding-top: .4rem;
   border-top: 1px solid var(--coin-border);
-  font-size: .86em;
+  font-size: .75rem;
 }
 
 .coin-home__card dd { margin: 0; overflow-wrap: anywhere; }
 .coin-home__credit { display: block; margin-bottom: .6rem; font-size: .7em; }
-.coin-home__more { align-self: center; margin-top: auto; padding: .35rem 1rem; min-width: 50%; }
+.coin-home__more { align-self: center; margin-top: auto; padding: .3rem .6rem; gap: .4rem; font-size: .8rem; }
 .coin-home__more:hover { background: var(--coin-tint); }
 
 .coin-home__footer { padding-block: .45rem 1rem; border-top: 1px solid var(--coin-border); }
 .coin-home__footer-note { display: flex; justify-content: space-between; gap: .35rem 1rem; flex-wrap: wrap; font-size: .84em; }
 
 @media (max-width: 52rem) {
+  .coin-home__showcase { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .coin-home__continents { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .coin-home__intro { max-width: 51%; }
 }
@@ -392,7 +397,7 @@
 }
 
 @media (max-width: 27rem) {
-  .coin-home__showcase { grid-template-columns: minmax(0, 1fr); }
+  .coin-home__card dl { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
 }
 
 

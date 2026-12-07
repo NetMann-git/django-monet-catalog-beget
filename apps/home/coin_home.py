@@ -23,17 +23,24 @@ def showcase_coins():
         (austrian_euros.filter(denomination__slug="5-eurocents").filter(photographed), "reverse"),
         (austrian_euros.filter(title__icontains="Моцарт").filter(photographed), "obverse"),
     )
-    chosen = set()
+    limit = 12
+    chosen = {}
 
     for matches, preferred_side in selections:
-        preferred = matches.exclude(pk__in=chosen).first()
-        coin = preferred or coins.filter(photographed).exclude(pk__in=chosen).first()
-        if coin is None:
-            coin = coins.exclude(pk__in=chosen).first()
-        if coin is None:
-            break
+        coin = matches.exclude(pk__in=chosen).first()
+        if coin is not None:
+            chosen[coin.pk] = (coin, preferred_side)
 
-        chosen.add(coin.pk)
+    photographed_coins = coins.filter(photographed).exclude(pk__in=chosen)
+    for coin in photographed_coins[:limit - len(chosen)]:
+        chosen[coin.pk] = (coin, "obverse")
+
+    if len(chosen) < limit:
+        remaining_coins = coins.exclude(pk__in=chosen)
+        for coin in remaining_coins[:limit - len(chosen)]:
+            chosen[coin.pk] = (coin, "obverse")
+
+    for coin, preferred_side in chosen.values():
         period = coin.denomination.currency_system.period
         photos = [
             photo for photo in coin_photos(coin, period)
