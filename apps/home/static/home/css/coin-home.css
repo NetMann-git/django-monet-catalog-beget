@@ -129,7 +129,7 @@
 .coin-home__hero {
   isolation: isolate;
   position: relative;
-  min-height: clamp(26rem, 46vw, 39rem);
+  min-height: clamp(16rem, 28vw, 23rem);
   margin: 0;
   display: grid;
   align-items: center;
@@ -142,28 +142,28 @@
 .coin-home__hero-art {
   position: absolute;
   z-index: -1;
-  inset: 0 0 0 34%;
+  inset: 0 0 0 45%;
   background:
     linear-gradient(90deg, #f5e9d7 0%, #f5e9d7e8 8%, #f5e9d770 22%, transparent 39%),
-    url("../images/coin-home-hero.webp") 64% 52% / cover no-repeat;
+    url("../images/coin-home-hero.webp") right 52% / auto 115% no-repeat;
 }
 
 .coin-home__intro {
   max-width: min(45%, 36rem);
-  padding: clamp(2.5rem, 6vw, 6rem) 0 clamp(2.5rem, 6vw, 6rem) clamp(0rem, 2vw, 2rem);
+  padding: clamp(1.35rem, 3.4vw, 2.85rem) 0 clamp(1.35rem, 3.4vw, 2.85rem) clamp(0rem, 2vw, 2rem);
 }
 
 .coin-home__intro h1 {
   margin: 0;
   color: #24150c;
-  font: 700 clamp(3rem, 6.85vw, 6.4rem)/.95 Georgia, "Noto Serif", serif;
-  letter-spacing: -.042em;
+  font: 700 clamp(2.1rem, 4vw, 3.15rem)/1.04 Georgia, "Noto Serif", serif;
+  letter-spacing: -.026em;
 }
 
 .coin-home__intro p {
-  margin: 1.3rem 0 1.55rem;
+  margin: .7rem 0 .85rem;
   max-width: 29rem;
-  font-size: clamp(1rem, 1.85vw, 1.38rem);
+  font-size: clamp(.95rem, 1.35vw, 1.1rem);
 }
 
 .coin-home .coin-home__hero-search {
@@ -201,14 +201,14 @@
 }
 
 .coin-home__primary {
-  width: min(100%, 19.5rem);
+  width: min(100%, 14.5rem);
   box-sizing: border-box;
-  margin-top: 1.2rem;
-  padding: .7rem;
+  margin-top: .75rem;
+  padding: .55rem .7rem;
   background: linear-gradient(140deg, #995634, #703a23);
   color: #fff8ec;
   font-weight: 700;
-  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-size: clamp(.95rem, 1.45vw, 1.06rem);
 }
 
 .coin-home__primary:hover { background: #65351f; }
@@ -228,12 +228,12 @@
   justify-content: space-between;
   flex-wrap: wrap;
   gap: .3rem 1rem;
-  margin-block: .9rem 1.15rem;
+  margin-block: .68rem .85rem;
 }
 
 .coin-home__section-heading h2 {
   margin: 0;
-  font: 700 clamp(1.85rem, 3.65vw, 3.15rem)/1.1 Georgia, "Noto Serif", serif;
+  font: 700 var(--coin-heading-section)/1.1 Georgia, "Noto Serif", serif;
   letter-spacing: -.025em;
 }
 
@@ -384,13 +384,14 @@
     position: static;
     order: 1;
     width: 100%;
-    aspect-ratio: 1.75;
+    height: clamp(7rem, 30vw, 10.5rem);
     background:
       linear-gradient(180deg, #f5e9d7 0%, transparent 32%),
-      url("../images/coin-home-hero.webp") 62% 53% / cover no-repeat;
+      linear-gradient(90deg, #f5e9d7, transparent 22%, transparent 78%, #f5e9d7),
+      url("../images/coin-home-hero.webp") center 50% / auto 120% no-repeat;
   }
-  .coin-home__intro { max-width: none; padding: 1.8rem 0 1rem; }
-  .coin-home__intro h1 { font-size: clamp(2.8rem, 11vw, 4.2rem); }
+  .coin-home__intro { max-width: none; padding: 1.3rem 0 .8rem; }
+  .coin-home__intro h1 { font-size: clamp(1.85rem, 6vw, 2.5rem); }
   .coin-home__intro p { margin-block: .9rem; }
   .coin-home__primary { margin-top: .75rem; }
   .coin-home__showcase { grid-template-columns: repeat(2, minmax(0, 1fr)); }

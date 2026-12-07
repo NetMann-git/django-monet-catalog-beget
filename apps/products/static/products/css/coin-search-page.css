@@ -55,7 +55,7 @@
   padding: .38rem .8rem;
   border-radius: .55rem;
   background: linear-gradient(145deg, #9b6244, #693921);
-  font: 700 clamp(1rem, 2vw, 1.3rem)/1.2 Georgia, "Noto Serif", serif;
+  font: 700 clamp(1rem, 1.4vw, 1.12rem)/1.2 Georgia, "Noto Serif", serif;
 }
 .coin-search-page__query .coin-search-suggestions {
   background: var(--coin-surface);
@@ -88,7 +88,7 @@
 }
 .coin-search-page__results-heading h2 {
   margin: 0;
-  font: 700 clamp(1.65rem, 3.6vw, 2.8rem)/1.13 Georgia, "Noto Serif", serif;
+  font: 700 var(--coin-heading-section)/1.13 Georgia, "Noto Serif", serif;
 }
 .coin-search-page__results-heading span { font-size: .9rem; }
 .coin-search-page .coin-search-chips ul { margin-block: .6rem; }

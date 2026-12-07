@@ -1,11 +1,11 @@
 .coin-detail { --detail-serif: Georgia, "Noto Serif", serif; }
 .coin-detail h1 {
   margin: .22em 0 .2em;
-  font: 700 clamp(2.15rem, 5.3vw, 4rem)/1.08 var(--detail-serif);
+  font: 700 var(--coin-heading-page)/1.08 var(--detail-serif);
   letter-spacing: -.025em;
   overflow-wrap: anywhere;
 }
-.coin-detail h2 { margin: 0 0 .65rem; font: 700 clamp(1.45rem, 3vw, 2.45rem)/1.14 var(--detail-serif); }
+.coin-detail h2 { margin: 0 0 .65rem; font: 700 var(--coin-heading-section)/1.14 var(--detail-serif); }
 .coin-detail__description p { margin: .35rem 0; }
 .coin-detail__meta { margin: .25rem 0 0; color: var(--coin-muted); font-size: .88rem; }
 .coin-detail__overview {
