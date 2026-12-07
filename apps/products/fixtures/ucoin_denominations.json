@@ -2778,5 +2778,60 @@
         "source": "https://en.ucoin.net/coin/vatican_city-500-lire-1958/?tid=61033"
       }
     ]
+  },
+  {
+    "country_slug": "vatican_city",
+    "period_slug": "ucoin-425",
+    "currency": {
+      "slug": "vatican-lira",
+      "name": "Ватиканская лира"
+    },
+    "denominations": [
+      {
+        "slug": "5-centesimi",
+        "name": "5 чентезимо",
+        "source": "https://en.ucoin.net/coin/vatican_city-5-centesimi-1929-1937/?tid=53016"
+      },
+      {
+        "slug": "10-centesimi",
+        "name": "10 чентезимо",
+        "source": "https://en.ucoin.net/coin/vatican_city-10-centesimi-1929-1937/?tid=53024"
+      },
+      {
+        "slug": "20-centesimi",
+        "name": "20 чентезимо",
+        "source": "https://en.ucoin.net/coin/vatican_city-20-centesimi-1929-1937/?tid=53032"
+      },
+      {
+        "slug": "50-centesimi",
+        "name": "50 чентезимо",
+        "source": "https://en.ucoin.net/coin/vatican_city-50-centesimi-1929-1937/?tid=53044"
+      },
+      {
+        "slug": "1-lire",
+        "name": "1 лира",
+        "source": "https://en.ucoin.net/coin/vatican_city-1-lira-1929-1937/?tid=52753"
+      },
+      {
+        "slug": "2-lire",
+        "name": "2 лиры",
+        "source": "https://en.ucoin.net/coin/vatican_city-2-lire-1929-1937/?tid=52761"
+      },
+      {
+        "slug": "5-lire",
+        "name": "5 лир",
+        "source": "https://en.ucoin.net/coin/vatican_city-5-lire-1929-1937/?tid=58362"
+      },
+      {
+        "slug": "10-lire",
+        "name": "10 лир",
+        "source": "https://en.ucoin.net/coin/vatican_city-10-lire-1929-1937/?tid=52769"
+      },
+      {
+        "slug": "100-lire",
+        "name": "100 лир",
+        "source": "https://en.ucoin.net/coin/vatican_city-100-lire-1929-1935/?tid=52777"
+      }
+    ]
   }
 ]
