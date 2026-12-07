@@ -15,20 +15,6 @@
           <span class="coin-country-list__count">Монет: {{ country.coin_count }}</span>
         </summary>
         <div class="coin-country-list__body">
-          {% if country.directory_photos %}
-            <figure class="coin-country-list__exhibit">
-              <a href="{% url 'coin_type' country.directory_coin.pk %}" aria-label="{{ country.directory_coin.title }}">
-                {% for photo in country.directory_photos %}
-                  <img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy" decoding="async">
-                {% endfor %}
-              </a>
-              <figcaption>
-                {% for photo in country.directory_photos %}
-                  {% if photo.credit %}<span>{{ photo.label }} · <a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></span>{% endif %}
-                {% endfor %}
-              </figcaption>
-            </figure>
-          {% endif %}
           <h3>Периоды выпуска</h3>
           <ul class="coin-country-list__periods">
             {% for period in country.catalog_periods %}

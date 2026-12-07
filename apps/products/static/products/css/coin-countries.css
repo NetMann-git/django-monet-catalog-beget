@@ -166,16 +166,6 @@ main.coin-directory__main { max-width: 90rem; padding-block: .9rem 2.5rem; }
 
 .coin-country-list__body { margin-inline: .9rem; padding: .55rem 0 .75rem; border-top: 1px solid var(--directory-line); }
 .coin-country-list__body h3 { margin: .15rem 0 .35rem; font: 700 1.34rem/1.15 var(--directory-serif); }
-.coin-country-list__exhibit { margin: 0 0 .55rem; }
-.coin-country-list__exhibit > a { display: flex; justify-content: center; gap: .4rem; }
-.coin-country-list__exhibit img {
-  min-width: 0;
-  width: min(45%, 15.75rem);
-  height: clamp(8rem, 24vw, 16rem);
-  object-fit: contain;
-  filter: drop-shadow(0 .35rem .35rem #50311f32);
-}
-.coin-country-list__exhibit figcaption { display: grid; justify-items: center; gap: .15rem; font-size: .68rem; }
 .coin-country-list__periods { padding: 0; margin: 0; list-style: none; }
 .coin-country-list__periods li { border-top: 1px solid var(--directory-line); }
 .coin-country-list__periods a {

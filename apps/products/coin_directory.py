@@ -115,15 +115,6 @@ def index(request):
     )
     if country and not filtered:
         country.directory_open = True
-        showcase = coins.filter(
-            catalog_number="KM# 3089", denomination__currency_system__period__country=country,
-        ).select_related("denomination__currency_system__period").first()
-        if showcase:
-            country.directory_coin = showcase
-            country.directory_photos = [
-                photo for photo in coin_photos(showcase, showcase.denomination.currency_system.period)
-                if photo["side"] in {"obverse", "reverse", COMBINED_PHOTO_SIDE}
-            ][:2]
     return render(request, "coins/index.html", {
         "groups": groups,
         "unassigned": unassigned,
