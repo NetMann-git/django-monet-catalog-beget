@@ -5,14 +5,14 @@ from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import include, path
 
-from apps.home.views import home
+from apps.home.coin_home import coin_home
 from apps.products import coin_directory
 from apps.home.legal_views import public_offer, privacy_policy, personal_data_consent
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('smart_selects/', include('smart_selects.urls')),  # ДОБАВИТЬ ЭТУ СТРОКУ
-    path('', home, name='home'),
+    path('', coin_home, name='home'),
     path('terms/', public_offer, name='public_offer'),
     path('privacy/', privacy_policy, name='privacy_policy'),
     path('consent/', personal_data_consent, name='personal_data_consent'),

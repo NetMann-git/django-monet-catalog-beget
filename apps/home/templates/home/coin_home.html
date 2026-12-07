@@ -1,0 +1,138 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог монет мира · MOONeta.ru</title>
+  <meta name="description" content="Каталог монет мира. Поиск по названию и каталожному номеру, страны, периоды, фотографии, характеристики и тиражи.">
+  <link rel="stylesheet" href="{% static 'products/css/coin-museum.css' %}?v=150">
+  <link rel="stylesheet" href="{% static 'products/css/coin-search.css' %}?v=57">
+  <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=151">
+  <script defer src="{% static 'products/js/coin-search-suggestions.js' %}?v=63"></script>
+</head>
+<body class="coin-home">
+  <header class="coin-home__header">
+    <div class="coin-home__bar coin-home__frame">
+      <a class="coin-museum-brand" href="{% url 'home' %}">
+        <span class="coin-museum-brand__mark" aria-hidden="true"></span>MOONeta.ru
+      </a>
+      <a class="coin-home__nav-link" href="{% url 'coin_directory' %}">Каталог монет <span aria-hidden="true">⌄</span></a>
+      <form class="coin-home__quick-search" method="get" action="{% url 'coin_search' %}" role="search" aria-label="Быстрый поиск">
+        <label class="coin-home__sr" for="coin-home-quick-query">Название или каталожный номер</label>
+        <input id="coin-home-quick-query" type="search" name="q" maxlength="100" placeholder="Название или каталожный номер" enterkeyhint="search">
+        <button type="submit" class="coin-home__search-icon" aria-label="Найти"></button>
+      </form>
+      {% if user.is_authenticated %}
+        <a class="coin-home__account" href="{% url 'users:dashboard' %}">Кабинет</a>
+      {% else %}
+        <a class="coin-home__account" href="{% url 'users:login' %}">Войти</a>
+      {% endif %}
+    </div>
+  </header>
+
+  <main class="coin-home__main" data-coin-catalog>
+    <section class="coin-home__hero" aria-labelledby="coin-home-title">
+      <div class="coin-home__hero-art" aria-hidden="true"></div>
+      <div class="coin-home__frame">
+        <div class="coin-home__intro">
+          <h1 id="coin-home-title">Каталог<br>монет мира</h1>
+          <p>Каталог монет разных стран и эпох: описания, характеристики, фотографии и тиражи.</p>
+          <form method="get" action="{% url 'coin_search' %}" class="coin-search-form coin-home__hero-search" role="search" aria-label="Поиск по каталогу монет">
+            {% include "coins/_search_query.html" with query="" hide_button=True placeholder="Название или каталожный номер" %}
+            <button type="submit" class="coin-home__search-icon" aria-label="Найти"></button>
+          </form>
+          <a class="coin-home__primary" href="{% url 'coin_directory' %}">Открыть каталог <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="coin-home__frame coin-home__collections">
+      <section class="coin-home__section" aria-labelledby="coin-home-continents">
+        <div class="coin-home__section-heading">
+          <h2 id="coin-home-continents">Континенты</h2>
+          <a href="{% url 'coin_directory' %}">Открыть весь каталог <span aria-hidden="true">→</span></a>
+        </div>
+        {% if continents %}
+          <ul class="coin-home__continents">
+            {% for group in continents %}
+              <li><a href="{% url 'coin_directory' %}#continent-{{ group.slug }}">
+                <span class="coin-home__region coin-home__region--{{ group.slug }}" aria-hidden="true"></span>
+                <strong>{{ group.name }}</strong>
+                <small>Типов монет: {{ group.coin_count }}</small>
+              </a></li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p>Страны и территории ещё не добавлены.</p>
+        {% endif %}
+      </section>
+
+      <section class="coin-home__section" aria-labelledby="coin-home-coins">
+        <div class="coin-home__section-heading">
+          <h2 id="coin-home-coins">Монеты каталога</h2>
+          <a href="{% url 'coin_search' %}">Все монеты <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="coin-home__showcase">
+          {% for card in cards %}
+            {% with coin=card.coin photo=card.photo %}
+              <article class="coin-home__card">
+                <a class="coin-home__coin-image" href="{% url 'coin_type' coin.pk %}" aria-label="{{ coin.title }}">
+                  {% if photo %}
+                    <img src="{{ photo.url }}" alt="{{ photo.label }}{% if photo.note %} · {{ photo.note }}{% endif %}" loading="lazy" decoding="async">
+                  {% else %}
+                    <span>Фото пока нет</span>
+                  {% endif %}
+                </a>
+                <div class="coin-home__card-content">
+                  <h3><a href="{% url 'coin_type' coin.pk %}">{{ coin.title }}</a></h3>
+                  <a class="coin-home__coin-origin" href="{% url 'coin_period' card.period.country.slug card.period.slug %}">
+                    {% if card.flag %}
+                      {% with flag_path="products/flags/"|add:card.flag|add:".png" %}
+                        <img src="{% static flag_path %}" width="24" height="16" alt="" loading="lazy">
+                      {% endwith %}
+                    {% endif %}
+                    {{ card.period.country.name }} — {{ card.period.name }}
+                  </a>
+                  <dl>
+                    <dt>Номинал</dt><dd>{{ coin.denomination.name }}</dd>
+                    <dt>Металл</dt><dd>{{ coin.metal|default:"—" }}</dd>
+                    <dt>Диаметр</dt><dd>{% if coin.diameter_mm is not None %}{{ coin.diameter_mm|floatformat:"-3" }} мм{% else %}—{% endif %}</dd>
+                    <dt>Масса</dt><dd>{% if coin.weight_g is not None %}{{ coin.weight_g|floatformat:"-4" }} г{% else %}—{% endif %}</dd>
+                    {% if coin.edge %}<dt>Гурт</dt><dd>{{ coin.edge }}</dd>{% endif %}
+                  </dl>
+                  {% if photo.credit %}<small class="coin-home__credit"><a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></small>{% endif %}
+                  <a class="coin-home__more" href="{% url 'coin_type' coin.pk %}">Подробнее <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            {% endwith %}
+          {% empty %}
+            <p>Монеты ещё не добавлены.</p>
+          {% endfor %}
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="coin-home__footer">
+    <div class="coin-home__frame">
+      <div class="coin-home__bar">
+        <a class="coin-museum-brand" href="{% url 'home' %}">
+          <span class="coin-museum-brand__mark" aria-hidden="true"></span>MOONeta.ru
+        </a>
+        <a class="coin-home__nav-link" href="{% url 'coin_directory' %}">Каталог монет <span aria-hidden="true">›</span></a>
+        <a class="coin-home__nav-link" href="{% url 'coin_search' %}">Поиск <span aria-hidden="true">›</span></a>
+        {% if user.is_authenticated %}
+          <a class="coin-home__account" href="{% url 'users:dashboard' %}">Кабинет</a>
+        {% else %}
+          <a class="coin-home__account" href="{% url 'users:login' %}">Войти</a>
+        {% endif %}
+      </div>
+      <div class="coin-home__footer-note">
+        <span>Каталог монет мира: страны, эпохи, описания и фотографии.</span>
+        <span>© MOONeta.ru</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
