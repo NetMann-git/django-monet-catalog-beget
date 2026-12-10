@@ -1,5 +1,6 @@
 import csv
 from io import BytesIO
+from urllib.parse import urlencode
 
 from django import forms
 from django.contrib.auth import get_user_model
@@ -32,7 +33,14 @@ STATUSES = [
 ]
 
 
+COLLECTION_QUERY_LENGTH = 100
+
+
 class CollectionScopeFilters(forms.Form):
+    q = forms.CharField(
+        label="Поиск по коллекции", required=False, max_length=COLLECTION_QUERY_LENGTH,
+        widget=forms.TextInput(attrs={"type": "search", "placeholder": "Название, номер, год или двор"}),
+    )
     country = forms.ChoiceField(label="Страна", required=False)
     period = forms.ChoiceField(label="Период", required=False)
     category = forms.ChoiceField(label="Вид чекана", required=False)
@@ -84,6 +92,39 @@ def filter_collection_scope(issues, filters):
         issues = issues.filter(coin_type__category="" if category == "uncategorized" else category)
 
     return issues, known_categories
+
+
+def collection_tab_query(params):
+    return urlencode({
+        name: params[name] for name in ("q", "country", "period", "category") if params.get(name)
+    })
+
+
+def search_collection_issues(issues, params):
+    query = params.get("q", "")[:COLLECTION_QUERY_LENGTH].strip()
+    if not query:
+        params.pop("q", None)
+        return issues
+    params["q"] = query
+    terms = query.casefold().replace("ё", "е").replace("#", " ").split()
+    if not terms:
+        return issues.none()
+
+    fields = issues.order_by().values_list(
+        "pk", "year", "title", "denomination", "coin_type__title", "coin_type__denomination__name",
+        "catalog_number", "coin_type__catalog_number", "mint", "variety",
+    )
+    matching = []
+    for pk, year, title, denomination, type_title, type_denomination, issue_number, type_number, mint, variety in fields.iterator():
+        texts = (title, denomination, type_title, type_denomination, issue_number, type_number, mint, variety)
+        searchable = " ".join(text for text in texts if text).casefold().replace("ё", "е").replace("#", " ")
+        compact_numbers = {
+            "".join(number.casefold().replace("#", "").split())
+            for number in (issue_number, type_number) if number
+        }
+        if all((year is not None and term == str(year)) or term in searchable or term in compact_numbers for term in terms):
+            matching.append(pk)
+    return issues.filter(pk__in=matching)
 
 
 class SpecimenForm(forms.ModelForm):
@@ -227,6 +268,7 @@ def index(request):
         CoinIssue.objects.filter(coin_type__isnull=False), filters,
     )
 
+    issues = search_collection_issues(issues, params)
     mode = filters.set_choices("mode", MODES if known_categories else MODES[:1], default="issues")
     issues = with_collection_status(issues, request.user).select_related(
         ISSUE_PERIOD + "__country",
@@ -243,7 +285,7 @@ def index(request):
         "wanted": lambda group: group["wanted"],
         "duplicates": lambda group: group["duplicates"],
     }
-    retained_status = params.get("status") if updated or params.get("keep_status") == "1" else None
+    retained_status = params.get("status") if updated or params.get("q") or params.get("keep_status") == "1" else None
     statuses = [
         (value, label) for value, label in STATUSES
         if value == retained_status or any(map(status_matches[value], groups))
@@ -256,7 +298,7 @@ def index(request):
     query.pop("page", None)
     template = "coins/_collection_checklist.html" if fragment else "coins/collection.html"
     response = render(request, template, {
-        "filters": filters, "page": page, "mode": mode, "query": query.urlencode(),
+        "filters": filters, "page": page, "mode": mode, "query": query.urlencode(), "tab_query": collection_tab_query(params),
         "total": len(groups),
         "owned": sum(group["owned_count"] > 0 for group in groups),
         "specimens": sum(group["owned_count"] for group in groups),
@@ -290,7 +332,9 @@ def wishes(request):
 
     filters = CollectionScopeFilters(params)
     issues, _ = filter_collection_scope(issues, filters)
-    issues = with_collection_status(issues, request.user).filter(wanted=True).select_related(
+    issues = issues.filter(Exists(CoinIssueWish.objects.filter(issue_id=OuterRef("pk"), owner=request.user)))
+    issues = search_collection_issues(issues, params)
+    issues = with_collection_status(issues, request.user).select_related(
         ISSUE_PERIOD + "__country",
     ).only(
         "year", "mint", "variety", "coin_type__title", ISSUE_PERIOD + "__name", ISSUE_PERIOD + "__slug",
@@ -303,6 +347,7 @@ def wishes(request):
     template = "coins/_collection_wishes.html" if fragment else "coins/collection_wishes.html"
     response = render(request, template, {
         "filters": filters, "page": page, "rows": rows, "query": params.urlencode(), "wishes_tab": True,
+        "tab_query": collection_tab_query(params),
     })
     if fragment:
         response.headers["X-Collection-Fragment"] = "1"
@@ -353,6 +398,9 @@ def inventory_selection(params, owner):
     filters = CollectionInventoryFilters(params)
     issues, _ = filter_collection_scope(CoinIssue.objects.all(), filters)
     owned = CoinSpecimen.objects.filter(owner=owner)
+    if params.get("q", "").strip():
+        issues = issues.filter(Exists(owned.filter(issue_id=OuterRef("pk"))))
+    issues = search_collection_issues(issues, params)
     specimens = owned.filter(issue_id__in=issues.order_by().values("pk"))
     if filters.is_valid() and filters.cleaned_data["duplicates"]:
         duplicate_issues = (
@@ -385,6 +433,7 @@ def inventory(request):
 
     return render(request, "coins/collection_inventory.html", {
         "filters": filters, "page": page, "query": params.urlencode(), "inventory_tab": True,
+        "tab_query": collection_tab_query(params),
     })
 
 

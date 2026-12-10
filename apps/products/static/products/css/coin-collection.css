@@ -247,3 +247,15 @@
     margin-inline-start: 0;
   }
 }
+
+.coin-collection__filters input[type="search"] {
+  width: 18rem;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: .5rem;
+  border: 1px solid var(--coin-border);
+  border-radius: .35rem;
+  background: var(--coin-surface);
+  color: var(--coin-ink);
+  font: inherit;
+}
