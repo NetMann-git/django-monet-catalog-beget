@@ -1,4 +1,5 @@
 import csv
+from calendar import monthrange
 from io import BytesIO
 from urllib.parse import urlencode
 from uuid import uuid4
@@ -10,6 +11,7 @@ from django.contrib.auth.decorators import login_required
 from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.models import Count, Exists, F, FilteredRelation, OuterRef, Q, Sum
+from django.db.models.functions import TruncMonth
 from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseNotFound, StreamingHttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -77,6 +79,7 @@ class CollectionPurchaseFilters(CollectionInventoryFilters):
     )
 
     currency = forms.ChoiceField(label="Валюта покупки", required=False)
+    undated = forms.BooleanField(label="Только без даты покупки", required=False)
 
     def clean(self):
         data = super().clean()
@@ -533,6 +536,8 @@ def inventory_selection(params, owner):
             specimens = specimens.filter(purchase_date__gte=start)
         if end := filters.cleaned_data["purchase_to"]:
             specimens = specimens.filter(purchase_date__lte=end)
+        if filters.cleaned_data["undated"]:
+            specimens = specimens.filter(purchase_date__isnull=True)
         if currency := filters.cleaned_data["currency"]:
             specimens = specimens.filter(
                 purchase_price__isnull=False,
@@ -542,6 +547,30 @@ def inventory_selection(params, owner):
     else:
         specimens = specimens.order_by("-pk")
     return filters, specimens
+
+
+def monthly_purchase_spending(specimens, params, filters):
+    rows = (
+        specimens.filter(purchase_date__isnull=False, purchase_price__isnull=False)
+        .exclude(purchase_currency="")
+        .annotate(month=TruncMonth("purchase_date"))
+        .values("month", "purchase_currency")
+        .annotate(amount=Sum("purchase_price"), count=Count("pk"))
+        .order_by("-month", "purchase_currency")
+    )
+    start = filters.cleaned_data.get("purchase_from")
+    end = filters.cleaned_data.get("purchase_to")
+    query = params.copy()
+    result = []
+    for row in rows:
+        month = row["month"]
+        month_end = month.replace(day=monthrange(month.year, month.month)[1])
+        query["purchase_from"] = max(month, start or month).isoformat()
+        query["purchase_to"] = min(month_end, end or month_end).isoformat()
+        query["currency"] = row["purchase_currency"]
+        row["query"] = query.urlencode()
+        result.append(row)
+    return result
 
 
 INVENTORY_PAGE_SIZE = 40
@@ -613,7 +642,7 @@ def inventory(request):
         return render(request, "coins/_collection_suggestions.html", {"rows": rows})
 
     mode_query = params.copy()
-    for field in ("view", "purchase_from", "purchase_to", "currency"):
+    for field in ("view", "purchase_from", "purchase_to", "currency", "undated"):
         mode_query.pop(field, None)
     all_currency_params = params.copy()
     all_currency_params.pop("currency", None)
@@ -638,6 +667,8 @@ def inventory(request):
             else:
                 unknown_currency_count = row["count"]
                 unknown_currency_query = drilldown.urlencode()
+    undated_query = params.copy()
+    undated_query["undated"] = "on"
     return render(request, "coins/collection_inventory.html", {
         "filters": filters, "page": page, "query": params.urlencode(), "inventory_tab": True,
         "tab_query": collection_tab_query(params), "purchases": purchases,
@@ -645,6 +676,9 @@ def inventory(request):
         "mode_query": mode_query.urlencode(), "unknown_currency_query": unknown_currency_query,
         "bulk_form": bulk_form, "bulk_error": bulk_error, "selected_ids": selected_ids,
         "all_currency_query": all_currency_params.urlencode(),
+        "monthly_spending": monthly_purchase_spending(specimens, params, filters) if purchases else [],
+        "undated_count": specimens.filter(purchase_date__isnull=True).count() if purchases else 0,
+        "undated_query": undated_query.urlencode(),
     }, status=422 if request.method == "POST" else 200)
 
 

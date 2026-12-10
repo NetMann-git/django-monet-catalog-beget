@@ -22,7 +22,7 @@
     {% for field in filters %}
       {% if field.name == "q" %}
         {% include "coins/_collection_query.html" %}
-      {% elif field.name == "duplicates" %}
+      {% elif field.name == "duplicates" or field.name == "undated" %}
         <label class="coin-collection__checkbox">{{ field }} {{ field.label }}</label>
       {% else %}
         <div>{{ field.label_tag }} {{ field }} {{ field.errors }}</div>
@@ -51,6 +51,31 @@
         <p><a href="?{{ unknown_currency_query }}">Записей с ценой без валюты: {{ unknown_currency_count }}</a>. Укажите валюту в карточке экземпляра, чтобы включить цену в итоги.</p>
       {% endif %}
     </section>
+    {% if monthly_spending %}
+      <details>
+        <summary>Расходы по месяцам</summary>
+        <div class="coin-detail__table" role="region" aria-label="Расходы по месяцам" tabindex="0">
+          <table>
+            <thead>
+              <tr><th scope="col">Месяц</th><th scope="col">Валюта</th><th scope="col">Сумма</th><th scope="col">Покупок</th></tr>
+            </thead>
+            <tbody>
+              {% for row in monthly_spending %}
+                <tr>
+                  <th scope="row">{{ row.month|date:"F Y" }}</th>
+                  <td>{{ row.purchase_currency }}</td>
+                  <td><a href="?{{ row.query }}">{{ row.amount|floatformat:"2g" }}</a></td>
+                  <td>{{ row.count }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </details>
+    {% endif %}
+    {% if undated_count %}
+      <p><a href="?{{ undated_query }}">Покупок без даты: {{ undated_count }}</a></p>
+    {% endif %}
   {% endif %}
   {% if page.object_list %}
     <div class="coin-collection__actions">
