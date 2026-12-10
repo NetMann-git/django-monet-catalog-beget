@@ -31,34 +31,17 @@ STATUSES = [
 
 
 class CollectionFilters(forms.Form):
-    country = forms.ModelChoiceField(label="Страна", queryset=Country.objects.none(), required=False,
-                                     to_field_name="slug", empty_label="Все страны")
-    period = forms.ModelChoiceField(label="Период", queryset=Period.objects.none(), required=False,
-                                    empty_label="Все периоды")
-    category = forms.ChoiceField(label="Вид чекана", choices=[("", "Все виды"), *CoinType.Category.choices,
-                                                             ("uncategorized", "Без категории")],
-                                 required=False)
-    mode = forms.ChoiceField(label="Учитывать", choices=MODES, required=False)
-    status = forms.ChoiceField(label="Статус", choices=[("", "Все статусы"), *STATUSES], required=False)
+    country = forms.ChoiceField(label="Страна", required=False)
+    period = forms.ChoiceField(label="Период", required=False)
+    category = forms.ChoiceField(label="Вид чекана", required=False)
+    mode = forms.ChoiceField(label="Учитывать", required=False)
+    status = forms.ChoiceField(label="Статус", required=False)
 
-    def __init__(self, data):
-        super().__init__(data)
-        self.fields["country"].queryset = Country.objects.filter(
-            periods__currency_systems__denominations__coin_types__issues__isnull=False,
-        ).distinct()
-        self.fields["period"].queryset = Period.objects.filter(
-            currency_systems__denominations__coin_types__issues__isnull=False,
-        ).select_related("country").distinct().order_by("country__name", "name", "pk")
-        self.fields["period"].label_from_instance = lambda period: " · ".join(
-            filter(None, (period.country.name, period.name, period.catalog_years)),
-        )
-
-    def clean(self):
-        data = super().clean()
-        country, period = data.get("country"), data.get("period")
-        if country and period and period.country_id != country.pk:
-            self.add_error("period", "Выберите период этой страны или «Все периоды».")
-        return data
+    def set_choices(self, name, choices, default=""):
+        self.fields[name].choices = choices
+        if self.data.get(name) not in {str(value) for value, _ in choices}:
+            self.data[name] = default
+        return self.data[name]
 
 
 class SpecimenForm(forms.ModelForm):
@@ -142,30 +125,46 @@ def collection_groups(issues, mode):
 @never_cache
 def index(request):
     params = request.GET.copy()
-    if not params.get("mode"):
-        params["mode"] = "issues"
     filters = CollectionFilters(params)
-    groups = []
-    mode = "issues"
-    status = ""
-    if filters.is_valid():
-        country, period = filters.cleaned_data["country"], filters.cleaned_data["period"]
-        category = filters.cleaned_data["category"]
-        mode, status = filters.cleaned_data["mode"], filters.cleaned_data["status"]
-        issues = CoinIssue.objects.filter(coin_type__isnull=False)
-        if country:
-            issues = issues.filter(**{ISSUE_PERIOD + "__country": country})
-        if period:
-            issues = issues.filter(**{ISSUE_PERIOD: period})
-        if category:
-            issues = issues.filter(coin_type__category="" if category == "uncategorized" else category)
-        issues = with_collection_status(issues, request.user).select_related(
-            ISSUE_PERIOD + "__country",
-        ).only(
-            "year", "mint", "variety", "coin_type__title", "coin_type__issue_range",
-            ISSUE_PERIOD + "__name", ISSUE_PERIOD + "__country__name",
-        ).order_by(F("year").desc(nulls_last=True), "coin_type__title", "mint", "variety", "pk")
-        groups = collection_groups(issues.iterator(), mode)
+    issues = CoinIssue.objects.filter(coin_type__isnull=False)
+
+    countries = Country.objects.filter(
+        periods__currency_systems__denominations__coin_types__issues__isnull=False,
+    ).distinct().values_list("slug", "name")
+    country = filters.set_choices("country", [("", "Все страны"), *countries])
+    if country:
+        issues = issues.filter(**{ISSUE_PERIOD + "__country__slug": country})
+
+    period_ids = issues.order_by().values(ISSUE_PERIOD)
+    periods = Period.objects.filter(pk__in=period_ids).select_related("country").order_by(
+        "country__name", "name", "pk",
+    )
+    period_choices = [
+        (str(period.pk), " · ".join(filter(None, (
+            "" if country else period.country.name, period.name, period.catalog_years,
+        ))))
+        for period in periods
+    ]
+    period = filters.set_choices("period", [("", "Все периоды"), *period_choices])
+    if period:
+        issues = issues.filter(**{ISSUE_PERIOD: period})
+
+    known_categories = set(issues.order_by().values_list("coin_type__category", flat=True).distinct())
+    categories = [(value, label) for value, label in CoinType.Category.choices if value in known_categories]
+    if "" in known_categories:
+        categories.append(("uncategorized", "Без категории"))
+    category = filters.set_choices("category", [("", "Все виды"), *categories])
+    if category:
+        issues = issues.filter(coin_type__category="" if category == "uncategorized" else category)
+
+    mode = filters.set_choices("mode", MODES if known_categories else MODES[:1], default="issues")
+    issues = with_collection_status(issues, request.user).select_related(
+        ISSUE_PERIOD + "__country",
+    ).only(
+        "year", "mint", "variety", "coin_type__title", "coin_type__issue_range",
+        ISSUE_PERIOD + "__name", ISSUE_PERIOD + "__country__name",
+    ).order_by(F("year").desc(nulls_last=True), "coin_type__title", "mint", "variety", "pk")
+    groups = collection_groups(issues.iterator(), mode)
 
     status_matches = {
         "owned": lambda group: group["owned_count"] > 0,
@@ -173,13 +172,16 @@ def index(request):
         "wanted": lambda group: group["wanted"],
         "duplicates": lambda group: group["duplicates"],
     }
+    statuses = [(value, label) for value, label in STATUSES if any(map(status_matches[value], groups))]
+    status = filters.set_choices("status", [("", "Все статусы"), *statuses])
     visible = list(filter(status_matches[status], groups)) if status else groups
     page = Paginator(visible, 40).get_page(request.GET.get("page"))
     for group in page:
         group["period"] = group["issue"].coin_type.denomination.currency_system.period
-    params.pop("page", None)
+    query = params.copy()
+    query.pop("page", None)
     return render(request, "coins/collection.html", {
-        "filters": filters, "page": page, "mode": mode, "query": params.urlencode(),
+        "filters": filters, "page": page, "mode": mode, "query": query.urlencode(),
         "total": len(groups),
         "owned": sum(group["owned_count"] > 0 for group in groups),
         "specimens": sum(group["owned_count"] for group in groups),

@@ -1,11 +1,15 @@
 {% extends "coins/collection_base.html" %}
-{% load l10n %}
+{% load l10n static %}
+{% block extra_head %}
+{{ block.super }}
+<script src="{% static 'products/js/coin-collection-filters.js' %}" defer></script>
+{% endblock %}
 {% block title %}Моя коллекция{% endblock %}
 {% block content %}
 <h1>Моя коллекция</h1>
 <section class="coin-detail__panel" aria-labelledby="checklist-title">
   <h2 id="checklist-title">Погодовка</h2>
-  <form method="get" class="coin-collection__filters">
+  <form method="get" class="coin-collection__filters" data-collection-filters>
     {% for field in filters %}
       <div>
         {{ field.label_tag }}
