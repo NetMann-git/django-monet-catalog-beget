@@ -44,6 +44,16 @@
                     <button class="coin-collection__button coin-collection__wish" type="submit" name="action" value="unwish">Снять отметку</button>
                     <a href="{% url 'coin_collection_issue' issue.pk %}">К выпуску</a>
                   </form>
+                  <details class="coin-collection__purchase"{% if row.purchase_form.errors %} open{% endif %}>
+                    <summary>Записать покупку</summary>
+                    <form method="post" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"
+                          class="coin-collection__form" data-collection-action>
+                      {% csrf_token %}
+                      <input type="hidden" name="issue" value="{{ issue.pk|unlocalize }}">
+                      {{ row.purchase_form.as_p }}
+                      <button class="coin-collection__button" type="submit" name="action" value="purchase">Сохранить покупку</button>
+                    </form>
+                  </details>
                 </td>
               </tr>
             {% endwith %}

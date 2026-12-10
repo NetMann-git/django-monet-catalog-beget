@@ -1,6 +1,7 @@
 import csv
 from io import BytesIO
 from urllib.parse import urlencode
+from uuid import uuid4
 
 from django import forms
 from django.contrib.auth import get_user_model
@@ -140,6 +141,38 @@ class SpecimenForm(forms.ModelForm):
         }
 
 
+class WishPurchaseForm(SpecimenForm):
+    purchase_token = forms.UUIDField(widget=forms.HiddenInput, initial=uuid4)
+    remove_wish = forms.BooleanField(required=False, label="Снять отметку «Хочу»")
+
+    class Meta(SpecimenForm.Meta):
+        fields = ("purchase_date", "purchase_price", "condition", "notes")
+
+
+@transaction.atomic
+def record_wish_purchase(form, issue, owner):
+    get_user_model().objects.select_for_update().get(pk=owner.pk)
+    data = form.cleaned_data
+    token = data["purchase_token"]
+    existing = CoinSpecimen.objects.filter(purchase_request_id=token).first()
+    if existing is not None:
+        return existing.owner_id == owner.pk and existing.issue_id == issue.pk
+
+    if not CoinIssueWish.objects.filter(issue=issue, owner=owner).exists():
+        return False
+
+    specimen, created = CoinSpecimen.objects.get_or_create(
+        purchase_request_id=token,
+        defaults={
+            "issue": issue, "owner": owner,
+            **{name: data[name] for name in WishPurchaseForm.Meta.fields},
+        },
+    )
+    if created and data["remove_wish"]:
+        CoinIssueWish.objects.filter(issue=issue, owner=owner).delete()
+    return specimen.owner_id == owner.pk and specimen.issue_id == issue.pk
+
+
 PHOTO_CONTENT_TYPES = {
     "JPEG": "image/jpeg",
     "PNG": "image/png",
@@ -210,6 +243,10 @@ def collection_groups(issues, mode):
 class CollectionAction(forms.Form):
     issue = forms.IntegerField(min_value=1, max_value=2**63 - 1)
     action = forms.ChoiceField(choices=[("add", "Добавить"), ("wish", "Хочу"), ("unwish", "Снять отметку")])
+
+
+class WishCollectionAction(CollectionAction):
+    action = forms.ChoiceField(choices=[("add", "Добавить"), ("unwish", "Снять отметку"), ("purchase", "Записать покупку")])
 
 
 def add_first_specimen(issue, owner):
@@ -338,18 +375,27 @@ def wishes(request):
         return HttpResponse()
     fragment = request.method == "POST" and request.headers.get("X-Collection-Fragment") == "1"
     issues = CoinIssue.objects.filter(coin_type__isnull=False)
+    invalid_purchase = None
     if request.method == "POST":
-        form = CollectionAction(request.POST)
-        if not form.is_valid() or form.cleaned_data["action"] not in {"add", "unwish"}:
+        form = WishCollectionAction(request.POST)
+        if not form.is_valid():
             return HttpResponseBadRequest()
         issue = get_object_or_404(issues, pk=form.cleaned_data["issue"])
-        if form.cleaned_data["action"] == "add":
+        action = form.cleaned_data["action"]
+        if action == "purchase":
+            purchase_form = WishPurchaseForm(request.POST, auto_id=f"purchase-{issue.pk}-%s")
+            if purchase_form.is_valid():
+                if not record_wish_purchase(purchase_form, issue, request.user):
+                    return HttpResponseNotFound()
+            else:
+                invalid_purchase = (issue.pk, purchase_form)
+        elif action == "add":
             if not CoinIssueWish.objects.filter(issue=issue, owner=request.user).exists():
                 return HttpResponseNotFound()
             add_first_specimen(issue, request.user)
         else:
             set_issue_wish(issue, request.user, wanted=False)
-        if not fragment:
+        if not fragment and not invalid_purchase:
             return redirect(reverse("coin_collection_wishes") + "?" + params.urlencode())
 
     filters = CollectionScopeFilters(params)
@@ -368,13 +414,19 @@ def wishes(request):
         return render(request, "coins/_collection_suggestions.html", {"rows": rows})
     page = Paginator(issues, 40).get_page(params.get("page"))
     rows = [{"issue": issue} for issue in page]
+    for row in rows:
+        issue_pk = row["issue"].pk
+        row["purchase_form"] = (
+            invalid_purchase[1] if invalid_purchase and invalid_purchase[0] == issue_pk
+            else WishPurchaseForm(auto_id=f"purchase-{issue_pk}-%s")
+        )
     attach_collection_covers(rows)
     params.pop("page", None)
     template = "coins/_collection_wishes.html" if fragment else "coins/collection_wishes.html"
     response = render(request, template, {
         "filters": filters, "page": page, "rows": rows, "query": params.urlencode(), "wishes_tab": True,
         "tab_query": collection_tab_query(params),
-    })
+    }, status=422 if invalid_purchase else 200)
     if fragment:
         response.headers["X-Collection-Fragment"] = "1"
     return response

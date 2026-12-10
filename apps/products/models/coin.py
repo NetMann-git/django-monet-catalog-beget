@@ -134,6 +134,7 @@ class CoinSpecimen(models.Model):
         verbose_name="Выпуск",
     )
     condition = models.CharField("Состояние", max_length=3, choices=Condition.choices, blank=True)
+    purchase_request_id = models.UUIDField(null=True, unique=True, editable=False)
     purchase_date = models.DateField("Дата покупки", null=True, blank=True)
     purchase_price = models.DecimalField(
         "Цена покупки", max_digits=14, decimal_places=2, null=True, blank=True,

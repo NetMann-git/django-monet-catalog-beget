@@ -7,6 +7,7 @@ document.addEventListener("change", (event) => {
 const collectionNotice = document.querySelector("[data-collection-notice]");
 const actionMessages = {
     add: "Экземпляр добавлен.",
+    purchase: "Покупка записана.",
     wish: "Отмечено «Хочу».",
     unwish: "Отметка «Хочу» снята.",
 };
@@ -36,7 +37,8 @@ document.addEventListener("submit", async (event) => {
             headers: {"X-Collection-Fragment": "1"},
             redirect: "error",
         });
-        if (!response.ok || response.headers.get("X-Collection-Fragment") !== "1") {
+        const invalid = response.status === 422;
+        if ((!response.ok && !invalid) || response.headers.get("X-Collection-Fragment") !== "1") {
             throw new Error("Unexpected collection response");
         }
 
@@ -53,11 +55,12 @@ document.addEventListener("submit", async (event) => {
         if (table) table.scrollLeft = tableScroll;
         if (returnFocus) {
             const row = document.getElementById(rowId);
-            const target = row?.querySelector("[aria-pressed]") ?? row?.querySelector("[data-collection-action] button") ?? updated.querySelector("select");
+            const target = row?.querySelector('[aria-invalid="true"], [aria-pressed]')
+                ?? row?.querySelector("[data-collection-action] button") ?? updated.querySelector("select");
             target?.focus({preventScroll: true});
         }
         window.scrollTo(window.scrollX, scroll);
-        collectionNotice.textContent = actionMessages[button.value];
+        collectionNotice.textContent = invalid ? "Проверьте поля покупки." : actionMessages[button.value];
     } catch {
         collectionNotice.textContent = "Не удалось обновить список. Повторите действие.";
     } finally {
