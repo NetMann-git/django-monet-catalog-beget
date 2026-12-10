@@ -1,7 +1,7 @@
 from decimal import Decimal
 
 from django.conf import settings
-from django.core.validators import MinValueValidator
+from django.core.validators import MinValueValidator, RegexValidator
 from django.db import models
 
 
@@ -139,6 +139,10 @@ class CoinSpecimen(models.Model):
     purchase_price = models.DecimalField(
         "Цена покупки", max_digits=14, decimal_places=2, null=True, blank=True,
         validators=[MinValueValidator(Decimal("0"))],
+    )
+    purchase_currency = models.CharField(
+        "Валюта покупки", max_length=3, blank=True,
+        validators=[RegexValidator(r"\A[A-Z]{3}\Z", "Укажите трёхбуквенный код валюты, например RUB или EUR.")],
     )
     estimated_value = models.DecimalField(
         "Оценочная стоимость", max_digits=14, decimal_places=2, null=True, blank=True,

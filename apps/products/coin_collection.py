@@ -8,7 +8,7 @@ from django.contrib.auth import get_user_model
 from django.contrib.auth.decorators import login_required
 from django.core.paginator import Paginator
 from django.db import transaction
-from django.db.models import Count, Exists, F, FilteredRelation, OuterRef, Q
+from django.db.models import Count, Exists, F, FilteredRelation, OuterRef, Q, Sum
 from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseNotFound, StreamingHttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -150,10 +150,14 @@ def search_collection_issues(issues, params):
 
 
 class SpecimenForm(forms.ModelForm):
+    def clean_purchase_currency(self):
+        return self.cleaned_data["purchase_currency"].upper()
+
     class Meta:
         model = CoinSpecimen
-        fields = ("condition", "finish", "purchase_date", "purchase_price", "source", "notes")
+        fields = ("condition", "finish", "purchase_date", "purchase_price", "purchase_currency", "source", "notes")
         widgets = {
+            "purchase_currency": forms.TextInput(attrs={"placeholder": "RUB, EUR, USD", "autocapitalize": "characters"}),
             "purchase_date": forms.DateInput(format="%Y-%m-%d", attrs={"type": "date"}),
             "notes": forms.Textarea(attrs={"rows": 4}),
         }
@@ -164,7 +168,7 @@ class WishPurchaseForm(SpecimenForm):
     remove_wish = forms.BooleanField(required=False, label="Снять отметку «Хочу»")
 
     class Meta(SpecimenForm.Meta):
-        fields = ("purchase_date", "purchase_price", "condition", "notes")
+        fields = ("purchase_date", "purchase_price", "purchase_currency", "condition", "notes")
 
 
 @transaction.atomic
@@ -555,9 +559,25 @@ def inventory(request):
     mode_query = params.copy()
     for field in ("view", "purchase_from", "purchase_to"):
         mode_query.pop(field, None)
+    purchases = params.get("view") == "purchases"
+    spending_by_currency = []
+    unknown_currency_count = 0
+    if purchases:
+        spending = (
+            specimens.filter(purchase_price__isnull=False)
+            .values("purchase_currency")
+            .annotate(amount=Sum("purchase_price"), count=Count("pk"))
+            .order_by("purchase_currency")
+        )
+        for row in spending:
+            if row["purchase_currency"]:
+                spending_by_currency.append(row)
+            else:
+                unknown_currency_count = row["count"]
     return render(request, "coins/collection_inventory.html", {
         "filters": filters, "page": page, "query": params.urlencode(), "inventory_tab": True,
-        "tab_query": collection_tab_query(params), "purchases": params.get("view") == "purchases",
+        "tab_query": collection_tab_query(params), "purchases": purchases,
+        "spending_by_currency": spending_by_currency, "unknown_currency_count": unknown_currency_count,
         "mode_query": mode_query.urlencode(),
     })
 
@@ -581,7 +601,7 @@ def inventory_csv_rows(specimens):
     yield writer.writerow([
         "ID экземпляра", "Монета", "Страна", "Период", "Вид чекана", "Каталожный номер",
         "Год", "Монетный двор", "Разновидность", "Сохранность", "Качество чеканки",
-        "Цена покупки", "Дата покупки", "Оценочная стоимость", "Источник", "Заметки",
+        "Цена покупки", "Валюта покупки", "Дата покупки", "Оценочная стоимость", "Источник", "Заметки",
     ])
     for specimen in specimens.iterator(chunk_size=500):
         issue = specimen.issue
@@ -594,7 +614,7 @@ def inventory_csv_rows(specimens):
             issue.year, issue.mint, issue.variety, specimen.get_condition_display(),
             specimen.get_finish_display(),
             format(specimen.purchase_price, ".2f").replace(".", ",") if specimen.purchase_price is not None else "",
-            specimen.purchase_date,
+            specimen.purchase_currency, specimen.purchase_date,
             format(specimen.estimated_value, ".2f").replace(".", ",") if specimen.estimated_value is not None else "",
             specimen.source, specimen.notes,
         )

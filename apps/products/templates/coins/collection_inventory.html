@@ -31,6 +31,23 @@
     <button class="coin-collection__button" type="submit">Показать</button>
     <a href="{{ inventory_url }}{% if purchases %}?view=purchases{% endif %}">Сбросить</a>
   </form>
+  {% if purchases and page.object_list %}
+    <section aria-labelledby="spending-title">
+      <h3 id="spending-title">Расходы по выбранным покупкам</h3>
+      {% if spending_by_currency %}
+        <ul>
+          {% for row in spending_by_currency %}
+            <li><strong>{{ row.amount|floatformat:"2g" }} {{ row.purchase_currency }}</strong> · Записей {{ row.count }}</li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        <p>В выборке нет покупок с указанными ценой и валютой.</p>
+      {% endif %}
+      {% if unknown_currency_count %}
+        <p>Записей с ценой без валюты: {{ unknown_currency_count }}. Укажите валюту в карточке экземпляра, чтобы включить цену в итоги.</p>
+      {% endif %}
+    </section>
+  {% endif %}
   {% if page.object_list %}
     <div class="coin-collection__actions">
       <span>Экземпляров в выборке: {{ page.paginator.count }}</span>
@@ -66,7 +83,7 @@
               <td>{{ specimen.issue.mint|default:"—" }}</td>
               <td>{{ specimen.get_condition_display|default:"—" }}</td>
               <td>{{ specimen.get_finish_display|default:"—" }}</td>
-              <td>{% if specimen.purchase_price is not None %}{{ specimen.purchase_price|floatformat:2 }}{% else %}—{% endif %}</td>
+              <td>{% if specimen.purchase_price is not None %}{{ specimen.purchase_price|floatformat:2 }}{% if specimen.purchase_currency %} {{ specimen.purchase_currency }}{% else %}<small> · Валюта не указана</small>{% endif %}{% else %}—{% endif %}</td>
               <td>{% if specimen.purchase_date %}<time datetime="{{ specimen.purchase_date|date:'Y-m-d' }}">{{ specimen.purchase_date|date:"d.m.Y" }}</time>{% else %}—{% endif %}</td>
             </tr>
           {% endfor %}
