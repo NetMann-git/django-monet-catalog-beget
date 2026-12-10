@@ -1,0 +1,60 @@
+{% load l10n %}
+<section data-collection-checklist class="coin-detail__panel" aria-labelledby="wishes-title">
+  <h2 id="wishes-title">Хочу купить</h2>
+  <form method="get" class="coin-collection__filters" data-collection-filters>
+    {% for field in filters %}
+      <div>{{ field.label_tag }} {{ field }}</div>
+    {% endfor %}
+    <button class="coin-collection__button" type="submit">Показать</button>
+    <a href="{% url 'coin_collection_wishes' %}">Сбросить</a>
+  </form>
+  {% if rows %}
+    <p>Выпусков в выборке: {{ page.paginator.count }}</p>
+    <div data-collection-table class="coin-detail__table" role="region" aria-label="Список желаемых выпусков" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Тип монеты</th><th scope="col">Страна и период</th><th scope="col">Год</th>
+            <th scope="col">Двор и разновидность</th><th scope="col">Моя коллекция</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in rows %}
+            {% with issue=row.issue period=row.period %}
+              <tr id="collection-issue-{{ issue.pk|unlocalize }}">
+                <th scope="row" class="coin-collection__type-cell">
+                  {% include "coins/_collection_type_link.html" with photos=row.photos %}
+                </th>
+                <td>{{ period.country.name }} · {{ period.name }}</td>
+                <td>{{ issue.year|default_if_none:"—"|unlocalize }}</td>
+                <td>{{ issue.mint|default:"—" }}{% if issue.variety %} · {{ issue.variety }}{% endif %}</td>
+                <td>
+                  {% if issue.owned_count %}Есть · {{ issue.owned_count }} экз.{% else %}Нет{% endif %}
+                  <form method="post" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"
+                        class="coin-collection__quick-actions" data-collection-action>
+                    {% csrf_token %}
+                    <input type="hidden" name="issue" value="{{ issue.pk|unlocalize }}">
+                    {% if not issue.owned_count %}
+                      <button class="coin-collection__button" type="submit" name="action" value="add">Добавить в коллекцию</button>
+                    {% endif %}
+                    <button class="coin-collection__button coin-collection__wish" type="submit" name="action" value="unwish">Снять отметку</button>
+                    <a href="{% url 'coin_collection_issue' issue.pk %}">К выпуску</a>
+                  </form>
+                </td>
+              </tr>
+            {% endwith %}
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% if page.has_other_pages %}
+      <nav class="coin-collection__actions" aria-label="Страницы желаемых выпусков">
+        {% if page.has_previous %}<a href="?{{ query }}&amp;page={{ page.previous_page_number|unlocalize }}">Назад</a>{% endif %}
+        <span>Страница {{ page.number }} из {{ page.paginator.num_pages }}</span>
+        {% if page.has_next %}<a href="?{{ query }}&amp;page={{ page.next_page_number|unlocalize }}">Далее</a>{% endif %}
+      </nav>
+    {% endif %}
+  {% else %}
+    <p>По выбранным фильтрам желаемых выпусков нет. Отметку «Хочу» можно поставить в <a href="{% url 'coin_collection' %}{% if query %}?{{ query }}{% endif %}">погодовке</a>.</p>
+  {% endif %}
+</section>

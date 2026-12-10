@@ -36,18 +36,7 @@
                 <tr{% if mode == "issues" %} id="collection-issue-{{ issue.pk|unlocalize }}"{% endif %}>
                   <td>{% if mode == "types" %}{{ issue.coin_type.issue_range|default:"—" }}{% else %}{{ issue.year|default_if_none:"—"|unlocalize }}{% endif %}</td>
                   <th scope="row" class="coin-collection__type-cell">
-                    <a class="coin-collection__type-link" href="{% url 'coin_type' issue.coin_type_id %}"
-                       target="_blank" rel="noopener">
-                      {% if group.photos %}
-                        <span class="coin-collection__faces" aria-hidden="true">
-                          {% for photo in group.photos %}
-                            <img src="{{ photo.url }}" alt="" loading="lazy" decoding="async"
-                                 class="coin-collection__face coin-collection__face--{{ photo.side }}">
-                          {% endfor %}
-                        </span>
-                      {% endif %}
-                      <span>{{ issue.coin_type.title }}<span class="coin-home__sr"> (в новой вкладке)</span></span>
-                    </a>
+                    {% include "coins/_collection_type_link.html" with photos=group.photos %}
                   </th>
                   <td>{{ period.country.name }} · {{ period.name }}</td>
                   {% if mode == "issues" %}

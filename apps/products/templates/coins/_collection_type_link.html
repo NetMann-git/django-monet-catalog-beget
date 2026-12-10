@@ -1,0 +1,12 @@
+<a class="coin-collection__type-link" href="{% url 'coin_type' issue.coin_type_id %}"
+   target="_blank" rel="noopener">
+  {% if photos %}
+    <span class="coin-collection__faces" aria-hidden="true">
+      {% for photo in photos %}
+        <img src="{{ photo.url }}" alt="" loading="lazy" decoding="async"
+             class="coin-collection__face coin-collection__face--{{ photo.side }}">
+      {% endfor %}
+    </span>
+  {% endif %}
+  <span>{{ issue.coin_type.title }}<span class="coin-home__sr"> (в новой вкладке)</span></span>
+</a>

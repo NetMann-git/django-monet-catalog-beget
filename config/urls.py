@@ -20,6 +20,7 @@ urlpatterns = [
     path('coins/search/', coin_directory.search, name='coin_search'),
     path('coins/type/<int:pk>/details/', coin_directory.type_detail, name='coin_type'),
     path('coins/collection/', coin_collection.index, name='coin_collection'),
+    path('coins/collection/wishes/', coin_collection.wishes, name='coin_collection_wishes'),
     path('coins/collection/summary/', coin_collection.summary, name='coin_collection_summary'),
     path('coins/collection/specimens/', coin_collection.inventory, name='coin_collection_inventory'),
     path('coins/collection/specimens/export.csv', coin_collection.inventory_export, name='coin_collection_inventory_export'),

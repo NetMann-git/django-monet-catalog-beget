@@ -53,13 +53,13 @@ document.addEventListener("submit", async (event) => {
         if (table) table.scrollLeft = tableScroll;
         if (returnFocus) {
             const row = document.getElementById(rowId);
-            const target = row?.querySelector("[aria-pressed]") ?? updated.querySelector("select");
+            const target = row?.querySelector("[aria-pressed]") ?? row?.querySelector("[data-collection-action] button") ?? updated.querySelector("select");
             target?.focus({preventScroll: true});
         }
         window.scrollTo(window.scrollX, scroll);
         collectionNotice.textContent = actionMessages[button.value];
     } catch {
-        collectionNotice.textContent = "Не удалось обновить погодовку. Повторите действие.";
+        collectionNotice.textContent = "Не удалось обновить список. Повторите действие.";
     } finally {
         checklist.removeAttribute("aria-busy");
         buttons.forEach(control => control.removeAttribute("aria-disabled"));

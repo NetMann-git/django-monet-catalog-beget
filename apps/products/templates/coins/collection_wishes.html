@@ -1,0 +1,13 @@
+{% extends "coins/collection_base.html" %}
+{% load static %}
+{% block extra_head %}
+{{ block.super }}
+<script src="{% static 'products/js/coin-collection-filters.js' %}?v=179" defer></script>
+{% endblock %}
+{% block title %}Хочу купить{% endblock %}
+{% block content %}
+<h1>Моя коллекция</h1>
+{% include "coins/_collection_tabs.html" %}
+<div class="coin-collection__notice" role="status" data-collection-notice></div>
+{% include "coins/_collection_wishes.html" %}
+{% endblock %}

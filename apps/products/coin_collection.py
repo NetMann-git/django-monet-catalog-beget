@@ -183,6 +183,24 @@ def set_issue_wish(issue, owner, wanted):
         CoinIssueWish.objects.filter(issue=issue, owner=owner).delete()
 
 
+def attach_collection_covers(rows):
+    page_types = CoinType.objects.filter(
+        pk__in={group["issue"].coin_type_id for group in rows},
+    ).select_related("denomination__currency_system").only(
+        "catalog_number", "catalog_photos", "obverse_image", "reverse_image", "edge_image",
+        "denomination__slug", "denomination__currency_system__slug",
+    ).in_bulk()
+    covers = {}
+    for group in rows:
+        issue = group["issue"]
+        period = issue.coin_type.denomination.currency_system.period
+        group["period"] = period
+        if issue.coin_type_id not in covers:
+            coin = page_types.get(issue.coin_type_id)
+            covers[issue.coin_type_id] = coin_face_cover(coin, period) if coin else []
+        group["photos"] = covers[issue.coin_type_id]
+
+
 @login_required(login_url="users:login")
 @require_http_methods(["GET", "HEAD", "POST"])
 @never_cache
@@ -233,21 +251,7 @@ def index(request):
     status = filters.set_choices("status", [("", "Все статусы"), *statuses])
     visible = list(filter(status_matches[status], groups)) if status else groups
     page = Paginator(visible, 40).get_page(request.GET.get("page"))
-    page_types = CoinType.objects.filter(
-        pk__in={group["issue"].coin_type_id for group in page},
-    ).select_related("denomination__currency_system").only(
-        "catalog_number", "catalog_photos", "obverse_image", "reverse_image", "edge_image",
-        "denomination__slug", "denomination__currency_system__slug",
-    ).in_bulk()
-    covers = {}
-    for group in page:
-        issue = group["issue"]
-        period = issue.coin_type.denomination.currency_system.period
-        group["period"] = period
-        if issue.coin_type_id not in covers:
-            coin = page_types.get(issue.coin_type_id)
-            covers[issue.coin_type_id] = coin_face_cover(coin, period) if coin else []
-        group["photos"] = covers[issue.coin_type_id]
+    attach_collection_covers(page)
     query = params.copy()
     query.pop("page", None)
     template = "coins/_collection_checklist.html" if fragment else "coins/collection.html"
@@ -261,6 +265,48 @@ def index(request):
         response.headers["X-Collection-Fragment"] = "1"
     return response
 
+
+
+@login_required(login_url="users:login")
+@require_http_methods(["GET", "HEAD", "POST"])
+@never_cache
+def wishes(request):
+    params = request.GET.copy()
+    fragment = request.method == "POST" and request.headers.get("X-Collection-Fragment") == "1"
+    issues = CoinIssue.objects.filter(coin_type__isnull=False)
+    if request.method == "POST":
+        form = CollectionAction(request.POST)
+        if not form.is_valid() or form.cleaned_data["action"] not in {"add", "unwish"}:
+            return HttpResponseBadRequest()
+        issue = get_object_or_404(issues, pk=form.cleaned_data["issue"])
+        if form.cleaned_data["action"] == "add":
+            if not CoinIssueWish.objects.filter(issue=issue, owner=request.user).exists():
+                return HttpResponseNotFound()
+            add_first_specimen(issue, request.user)
+        else:
+            set_issue_wish(issue, request.user, wanted=False)
+        if not fragment:
+            return redirect(reverse("coin_collection_wishes") + "?" + params.urlencode())
+
+    filters = CollectionScopeFilters(params)
+    issues, _ = filter_collection_scope(issues, filters)
+    issues = with_collection_status(issues, request.user).filter(wanted=True).select_related(
+        ISSUE_PERIOD + "__country",
+    ).only(
+        "year", "mint", "variety", "coin_type__title", ISSUE_PERIOD + "__name", ISSUE_PERIOD + "__slug",
+        ISSUE_PERIOD + "__country__name", ISSUE_PERIOD + "__country__slug",
+    ).order_by(F("year").desc(nulls_last=True), "coin_type__title", "mint", "variety", "pk")
+    page = Paginator(issues, 40).get_page(params.get("page"))
+    rows = [{"issue": issue} for issue in page]
+    attach_collection_covers(rows)
+    params.pop("page", None)
+    template = "coins/_collection_wishes.html" if fragment else "coins/collection_wishes.html"
+    response = render(request, template, {
+        "filters": filters, "page": page, "rows": rows, "query": params.urlencode(), "wishes_tab": True,
+    })
+    if fragment:
+        response.headers["X-Collection-Fragment"] = "1"
+    return response
 
 
 @login_required(login_url="users:login")
