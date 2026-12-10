@@ -213,3 +213,37 @@
 .coin-collection__type-link small {
   display: block;
 }
+
+.coin-collection__country-summary details {
+  padding: .65rem .8rem;
+  border-bottom: 1px solid var(--coin-border);
+}
+
+.coin-collection__country-summary summary span {
+  margin-inline-start: .4rem;
+}
+
+.coin-collection__country-summary summary progress,
+.coin-collection__period-summary progress {
+  display: block;
+  margin-top: .2rem;
+}
+
+.coin-detail__table .coin-collection__period-summary {
+  min-width: 0;
+}
+
+.coin-detail__table .coin-collection__period-summary tbody th {
+  white-space: normal;
+}
+
+.coin-collection__period-summary small {
+  display: block;
+}
+
+@media (max-width: 40rem) {
+  .coin-collection__country-summary summary span {
+    display: block;
+    margin-inline-start: 0;
+  }
+}

@@ -1,0 +1,56 @@
+{% extends "coins/collection_base.html" %}
+{% load l10n %}
+{% block title %}Сводка по коллекции{% endblock %}
+{% block content %}
+<h1>Моя коллекция</h1>
+{% include "coins/_collection_tabs.html" %}
+<section class="coin-detail__panel" aria-labelledby="summary-title">
+  <h2 id="summary-title">Сводка по коллекции</h2>
+  {% if countries %}
+    <p>Собрано <strong>{{ totals.owned }} из {{ totals.total }}</strong> выпусков · Экземпляров {{ totals.specimens }}</p>
+    <progress value="{{ totals.owned|unlocalize }}" max="{{ totals.total|unlocalize }}"
+              aria-label="Общий прогресс по выпускам"></progress>
+    <p>Выпуск считается собранным, если в коллекции есть хотя бы один его экземпляр. Всего учитываются все выпуски в погодовке.</p>
+    <div class="coin-collection__country-summary">
+      {% for country in countries %}
+        {% with country_param=country.slug|urlencode %}
+          <details>
+            <summary>
+              <strong>{{ country.name }}</strong>
+              <span>{{ country.owned }} из {{ country.total }} выпусков · {{ country.specimens }} экз.</span>
+              <progress value="{{ country.owned|unlocalize }}" max="{{ country.total|unlocalize }}"
+                        aria-label="Прогресс по стране {{ country.name }}"></progress>
+            </summary>
+            <p><a href="{% url 'coin_collection' %}?country={{ country_param }}&amp;mode=issues">Погодовка страны</a></p>
+            <div class="coin-detail__table" role="region" aria-label="Периоды страны {{ country.name }}" tabindex="0">
+              <table class="coin-collection__period-summary">
+                <thead>
+                  <tr><th scope="col">Период</th><th scope="col">Собрано выпусков</th><th scope="col">Экземпляры</th></tr>
+                </thead>
+                <tbody>
+                  {% for period in country.periods %}
+                    <tr>
+                      <th scope="row">
+                        <a href="{% url 'coin_collection' %}?country={{ country_param }}&amp;period={{ period.period_id|unlocalize }}&amp;mode=issues">{{ period.period_name }}</a>
+                        {% if period.period_years %}<small>{{ period.period_years }}</small>{% endif %}
+                      </th>
+                      <td>
+                        {{ period.owned }} из {{ period.total }}
+                        <progress value="{{ period.owned|unlocalize }}" max="{{ period.total|unlocalize }}"
+                                  aria-label="Прогресс по периоду {{ period.period_name }}"></progress>
+                      </td>
+                      <td>{{ period.specimens }}</td>
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </details>
+        {% endwith %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>В погодовке пока нет выпусков для подсчёта прогресса.</p>
+  {% endif %}
+</section>
+{% endblock %}

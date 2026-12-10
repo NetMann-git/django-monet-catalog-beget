@@ -6,7 +6,7 @@ from django.contrib.auth import get_user_model
 from django.contrib.auth.decorators import login_required
 from django.core.paginator import Paginator
 from django.db import transaction
-from django.db.models import Count, Exists, F, OuterRef, Q
+from django.db.models import Count, Exists, F, FilteredRelation, OuterRef, Q
 from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseNotFound, StreamingHttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -260,6 +260,47 @@ def index(request):
     if fragment:
         response.headers["X-Collection-Fragment"] = "1"
     return response
+
+
+
+@login_required(login_url="users:login")
+@require_safe
+@never_cache
+def summary(request):
+    periods = (
+        CoinIssue.objects.filter(coin_type__isnull=False)
+        .annotate(owner_specimens=FilteredRelation("specimens", condition=Q(specimens__owner=request.user)))
+        .values(
+            country_slug=F(ISSUE_PERIOD + "__country__slug"),
+            country_name=F(ISSUE_PERIOD + "__country__name"),
+            period_id=F(ISSUE_PERIOD),
+            period_name=F(ISSUE_PERIOD + "__name"),
+            period_years=F(ISSUE_PERIOD + "__catalog_years"),
+        )
+        .annotate(
+            total=Count("pk", distinct=True),
+            owned=Count("pk", distinct=True, filter=Q(owner_specimens__isnull=False)),
+            specimens=Count("owner_specimens"),
+        )
+        .order_by("country_name", "country_slug", "period_name", "period_id")
+    )
+
+    countries = {}
+    totals = {"total": 0, "owned": 0, "specimens": 0}
+    for period in periods.iterator():
+        country = countries.setdefault(period["country_slug"], {
+            "slug": period["country_slug"], "name": period["country_name"], "periods": [],
+            **dict.fromkeys(totals, 0),
+        })
+        country["periods"].append(period)
+        for key in totals:
+            country[key] += period[key]
+            totals[key] += period[key]
+
+    return render(request, "coins/collection_summary.html", {
+        "countries": sorted(countries.values(), key=lambda country: not country["owned"]),
+        "totals": totals, "summary_tab": True,
+    })
 
 
 def inventory_selection(params, owner):
