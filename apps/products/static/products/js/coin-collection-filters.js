@@ -1,5 +1,5 @@
 document.addEventListener("change", (event) => {
-    if (event.target instanceof HTMLSelectElement) {
+    if (event.target.matches('select, input[type="checkbox"]')) {
         event.target.closest("[data-collection-filters]")?.requestSubmit();
     }
 });

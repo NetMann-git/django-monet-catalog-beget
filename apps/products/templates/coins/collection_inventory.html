@@ -1,0 +1,74 @@
+{% extends "coins/collection_base.html" %}
+{% load l10n static %}
+{% block extra_head %}
+{{ block.super }}
+<script src="{% static 'products/js/coin-collection-filters.js' %}?v=176" defer></script>
+{% endblock %}
+{% block title %}Мои экземпляры{% endblock %}
+{% block content %}
+<h1>Моя коллекция</h1>
+{% include "coins/_collection_tabs.html" %}
+<section class="coin-detail__panel" aria-labelledby="inventory-title">
+  <h2 id="inventory-title">Мои экземпляры</h2>
+  <form method="get" class="coin-collection__filters" data-collection-filters>
+    {% for field in filters %}
+      {% if field.name == "duplicates" %}
+        <label class="coin-collection__checkbox">{{ field }} {{ field.label }}</label>
+      {% else %}
+        <div>{{ field.label_tag }} {{ field }} {{ field.errors }}</div>
+      {% endif %}
+    {% endfor %}
+    <button class="coin-collection__button" type="submit">Показать</button>
+    <a href="{% url 'coin_collection_inventory' %}">Сбросить</a>
+  </form>
+  {% if page.object_list %}
+    <p>Экземпляров в выборке: {{ page.paginator.count }}</p>
+    <div class="coin-detail__table" role="region" aria-label="Таблица экземпляров" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Экземпляр</th>
+            <th scope="col">Год</th>
+            <th scope="col">Монетный двор</th>
+            <th scope="col">Сохранность</th>
+            <th scope="col">Качество чеканки</th>
+            <th scope="col">Цена покупки</th>
+            <th scope="col">Дата покупки</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for specimen in page %}
+            <tr>
+              <th scope="row" class="coin-collection__type-cell">
+                <a class="coin-collection__type-link" href="{% url 'coin_collection_specimen' specimen.pk %}">
+                  {% if specimen.preview_side %}
+                    <img class="coin-collection__specimen-preview"
+                         src="{% url 'coin_collection_specimen_photo' specimen.pk specimen.preview_side %}"
+                         width="40" height="40" alt="" loading="lazy" decoding="async">
+                  {% endif %}
+                  <span>{{ specimen.issue.coin_type.title|default:specimen.issue.title }}<small>№{{ specimen.pk|unlocalize }}</small></span>
+                </a>
+              </th>
+              <td>{{ specimen.issue.year|default_if_none:"—"|unlocalize }}</td>
+              <td>{{ specimen.issue.mint|default:"—" }}</td>
+              <td>{{ specimen.get_condition_display|default:"—" }}</td>
+              <td>{{ specimen.get_finish_display|default:"—" }}</td>
+              <td>{% if specimen.purchase_price is not None %}{{ specimen.purchase_price|floatformat:2 }}{% else %}—{% endif %}</td>
+              <td>{% if specimen.purchase_date %}<time datetime="{{ specimen.purchase_date|date:'Y-m-d' }}">{{ specimen.purchase_date|date:"d.m.Y" }}</time>{% else %}—{% endif %}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% if page.has_other_pages %}
+      <nav class="coin-collection__actions" aria-label="Страницы экземпляров">
+        {% if page.has_previous %}<a href="?{{ query }}&amp;page={{ page.previous_page_number|unlocalize }}">Назад</a>{% endif %}
+        <span>Страница {{ page.number }} из {{ page.paginator.num_pages }}</span>
+        {% if page.has_next %}<a href="?{{ query }}&amp;page={{ page.next_page_number|unlocalize }}">Далее</a>{% endif %}
+      </nav>
+    {% endif %}
+  {% else %}
+    <p>По выбранным фильтрам экземпляров нет.</p>
+  {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,6 @@
+<nav class="coin-tabs coin-collection__tabs" aria-label="Разделы моей коллекции">
+  <ul>
+    <li><a href="{% url 'coin_collection' %}"{% if not inventory_tab %} aria-current="page"{% endif %}>Погодовка</a></li>
+    <li><a href="{% url 'coin_collection_inventory' %}"{% if inventory_tab %} aria-current="page"{% endif %}>Мои экземпляры</a></li>
+  </ul>
+</nav>

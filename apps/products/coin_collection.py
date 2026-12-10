@@ -31,18 +31,58 @@ STATUSES = [
 ]
 
 
-class CollectionFilters(forms.Form):
+class CollectionScopeFilters(forms.Form):
     country = forms.ChoiceField(label="Страна", required=False)
     period = forms.ChoiceField(label="Период", required=False)
     category = forms.ChoiceField(label="Вид чекана", required=False)
-    mode = forms.ChoiceField(label="Учитывать", required=False)
-    status = forms.ChoiceField(label="Статус", required=False)
 
     def set_choices(self, name, choices, default=""):
         self.fields[name].choices = choices
         if self.data.get(name) not in {str(value) for value, _ in choices}:
             self.data[name] = default
         return self.data[name]
+
+
+class CollectionFilters(CollectionScopeFilters):
+    mode = forms.ChoiceField(label="Учитывать", required=False)
+    status = forms.ChoiceField(label="Статус", required=False)
+
+
+class CollectionInventoryFilters(CollectionScopeFilters):
+    duplicates = forms.BooleanField(label="Только дубли", required=False)
+
+
+def filter_collection_scope(issues, filters):
+    countries = Country.objects.filter(
+        periods__currency_systems__denominations__coin_types__issues__isnull=False,
+    ).distinct().values_list("slug", "name")
+    country = filters.set_choices("country", [("", "Все страны"), *countries])
+    if country:
+        issues = issues.filter(**{ISSUE_PERIOD + "__country__slug": country})
+
+    period_ids = issues.order_by().values(ISSUE_PERIOD)
+    periods = Period.objects.filter(pk__in=period_ids).select_related("country").order_by(
+        "country__name", "name", "pk",
+    )
+    period_choices = [
+        (str(period.pk), " · ".join(filter(None, (
+            "" if country else period.country.name, period.name, period.catalog_years,
+        ))))
+        for period in periods
+    ]
+    period = filters.set_choices("period", [("", "Все периоды"), *period_choices])
+    if period:
+        issues = issues.filter(**{ISSUE_PERIOD: period})
+
+    known_categories = set(issues.order_by().values_list("coin_type__category", flat=True).distinct())
+    categories = [(value, label) for value, label in CoinType.Category.choices if value in known_categories]
+    if "" in known_categories:
+        categories.append(("uncategorized", "Без категории"))
+    category = filters.set_choices("category", [("", "Все виды"), *categories])
+    if category:
+        issues = issues.filter(coin_type__category="" if category == "uncategorized" else category)
+
+    return issues, known_categories
 
 
 class SpecimenForm(forms.ModelForm):
@@ -164,36 +204,9 @@ def index(request):
             return redirect(reverse("coin_collection") + "?" + params.urlencode())
 
     filters = CollectionFilters(params)
-    issues = CoinIssue.objects.filter(coin_type__isnull=False)
-
-    countries = Country.objects.filter(
-        periods__currency_systems__denominations__coin_types__issues__isnull=False,
-    ).distinct().values_list("slug", "name")
-    country = filters.set_choices("country", [("", "Все страны"), *countries])
-    if country:
-        issues = issues.filter(**{ISSUE_PERIOD + "__country__slug": country})
-
-    period_ids = issues.order_by().values(ISSUE_PERIOD)
-    periods = Period.objects.filter(pk__in=period_ids).select_related("country").order_by(
-        "country__name", "name", "pk",
+    issues, known_categories = filter_collection_scope(
+        CoinIssue.objects.filter(coin_type__isnull=False), filters,
     )
-    period_choices = [
-        (str(period.pk), " · ".join(filter(None, (
-            "" if country else period.country.name, period.name, period.catalog_years,
-        ))))
-        for period in periods
-    ]
-    period = filters.set_choices("period", [("", "Все периоды"), *period_choices])
-    if period:
-        issues = issues.filter(**{ISSUE_PERIOD: period})
-
-    known_categories = set(issues.order_by().values_list("coin_type__category", flat=True).distinct())
-    categories = [(value, label) for value, label in CoinType.Category.choices if value in known_categories]
-    if "" in known_categories:
-        categories.append(("uncategorized", "Без категории"))
-    category = filters.set_choices("category", [("", "Все виды"), *categories])
-    if category:
-        issues = issues.filter(coin_type__category="" if category == "uncategorized" else category)
 
     mode = filters.set_choices("mode", MODES if known_categories else MODES[:1], default="issues")
     issues = with_collection_status(issues, request.user).select_related(
@@ -249,6 +262,42 @@ def index(request):
 
 
 @login_required(login_url="users:login")
+@require_safe
+@never_cache
+def inventory(request):
+    params = request.GET.copy()
+    filters = CollectionInventoryFilters(params)
+    issues, _ = filter_collection_scope(CoinIssue.objects.all(), filters)
+    owned = CoinSpecimen.objects.filter(owner=request.user)
+    specimens = owned.filter(issue_id__in=issues.order_by().values("pk"))
+    if filters.is_valid() and filters.cleaned_data["duplicates"]:
+        duplicate_issues = (
+            owned.order_by().values("issue_id").annotate(total=Count("pk"))
+            .filter(total__gt=1).values("issue_id")
+        )
+        specimens = specimens.filter(issue_id__in=duplicate_issues)
+
+    page = Paginator(
+        specimens.select_related("issue__" + ISSUE_PERIOD + "__country").order_by("-pk"), 40,
+    ).get_page(params.get("page"))
+    params.pop("page", None)
+    photo_sides = {}
+    for specimen_id, side in CoinSpecimenPhoto.objects.filter(
+        specimen_id__in=[specimen.pk for specimen in page],
+    ).values_list("specimen_id", "side"):
+        photo_sides.setdefault(specimen_id, set()).add(side)
+    for specimen in page:
+        specimen.preview_side = next(
+            (side for side in CoinSpecimenPhoto.Side.values if side in photo_sides.get(specimen.pk, ())),
+            None,
+        )
+
+    return render(request, "coins/collection_inventory.html", {
+        "filters": filters, "page": page, "query": params.urlencode(), "inventory_tab": True,
+    })
+
+
+@login_required(login_url="users:login")
 @require_POST
 @never_cache
 def quick_add(request, pk):
@@ -299,15 +348,19 @@ def specimen_detail(request, pk):
     form = SpecimenForm(instance=specimen)
     photo_errors = {}
     if request.method == "POST":
+        return_url = (
+            reverse("coin_collection_issue", args=[specimen.issue_id])
+            if specimen.issue.coin_type_id else reverse("coin_collection_inventory")
+        )
         action = request.POST.get("action")
         if action == "remove":
             specimen.delete()
-            return redirect("coin_collection_issue", pk=specimen.issue_id)
+            return redirect(return_url)
         if action == "save":
             form = SpecimenForm(request.POST, instance=specimen)
             if form.is_valid():
                 form.save()
-                return redirect("coin_collection_issue", pk=specimen.issue_id)
+                return redirect(return_url)
         elif action in {"upload_photo", "remove_photo"}:
             side = request.POST.get("side")
             if side not in CoinSpecimenPhoto.Side.values:

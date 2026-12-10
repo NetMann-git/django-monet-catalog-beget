@@ -192,3 +192,24 @@
     --collection-face-size: 1.5rem;
   }
 }
+
+.coin-collection__tabs {
+  margin-bottom: 1rem;
+}
+
+.coin-collection__filters .coin-collection__checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  margin-bottom: .45rem;
+}
+
+.coin-collection__specimen-preview {
+  flex: none;
+  object-fit: contain;
+  border-radius: .25rem;
+}
+
+.coin-collection__type-link small {
+  display: block;
+}

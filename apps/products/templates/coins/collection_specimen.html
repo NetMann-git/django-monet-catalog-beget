@@ -9,7 +9,10 @@
 {% endblock %}
 {% block title %}Экземпляр в коллекции{% endblock %}
 {% block content %}
-<p><a href="{% url 'coin_collection_issue' specimen.issue_id %}">К моим экземплярам выпуска</a></p>
+<nav class="coin-collection__actions" aria-label="Возврат к коллекции">
+  <a href="{% url 'coin_collection_inventory' %}">Мои экземпляры</a>
+  {% if specimen.issue.coin_type_id %}<a href="{% url 'coin_collection_issue' specimen.issue_id %}">К экземплярам выпуска</a>{% endif %}
+</nav>
 <h1>Экземпляр №{{ specimen.pk|unlocalize }}</h1>
 <p>{{ specimen.issue.coin_type.title|default:specimen.issue.title }} · {{ specimen.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if specimen.issue.mint %} · {{ specimen.issue.mint }}{% endif %}{% if specimen.issue.variety %} · {{ specimen.issue.variety }}{% endif %}</p>
 <section class="coin-detail__panel">
