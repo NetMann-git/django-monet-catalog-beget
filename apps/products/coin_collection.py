@@ -65,6 +65,24 @@ class CollectionInventoryFilters(CollectionScopeFilters):
     duplicates = forms.BooleanField(label="Только дубли", required=False)
 
 
+class CollectionPurchaseFilters(CollectionInventoryFilters):
+    purchase_from = forms.DateField(
+        label="Куплено с", required=False,
+        widget=forms.DateInput(format="%Y-%m-%d", attrs={"type": "date"}),
+    )
+    purchase_to = forms.DateField(
+        label="Куплено по", required=False,
+        widget=forms.DateInput(format="%Y-%m-%d", attrs={"type": "date"}),
+    )
+
+    def clean(self):
+        data = super().clean()
+        start, end = data.get("purchase_from"), data.get("purchase_to")
+        if start and end and start > end:
+            self.add_error("purchase_to", "Укажите дату не раньше начала периода.")
+        return data
+
+
 def filter_collection_scope(issues, filters):
     countries = Country.objects.filter(
         periods__currency_systems__denominations__coin_types__issues__isnull=False,
@@ -473,21 +491,36 @@ def summary(request):
 
 
 def inventory_selection(params, owner):
-    filters = CollectionInventoryFilters(params)
+    purchases = params.get("view") == "purchases"
+    filters = CollectionPurchaseFilters(params) if purchases else CollectionInventoryFilters(params)
     issues, _ = filter_collection_scope(CoinIssue.objects.all(), filters)
     owned = CoinSpecimen.objects.filter(owner=owner)
     if params.get("q", "").strip():
         issues = issues.filter(Exists(owned.filter(issue_id=OuterRef("pk"))))
     issues = search_collection_issues(issues, params)
     specimens = owned.filter(issue_id__in=issues.order_by().values("pk"))
-    if filters.is_valid() and filters.cleaned_data["duplicates"]:
+    if not filters.is_valid():
+        return filters, specimens.none()
+    if filters.cleaned_data["duplicates"]:
         duplicate_issues = (
             owned.order_by().values("issue_id").annotate(total=Count("pk"))
             .filter(total__gt=1).values("issue_id")
         )
         specimens = specimens.filter(issue_id__in=duplicate_issues)
 
-    return filters, specimens.select_related("issue__" + ISSUE_PERIOD + "__country").order_by("-pk")
+    specimens = specimens.select_related("issue__" + ISSUE_PERIOD + "__country")
+    if purchases:
+        specimens = specimens.filter(
+            Q(purchase_request_id__isnull=False) | Q(purchase_date__isnull=False) | Q(purchase_price__isnull=False)
+        )
+        if start := filters.cleaned_data["purchase_from"]:
+            specimens = specimens.filter(purchase_date__gte=start)
+        if end := filters.cleaned_data["purchase_to"]:
+            specimens = specimens.filter(purchase_date__lte=end)
+        specimens = specimens.order_by(F("purchase_date").desc(nulls_last=True), "-pk")
+    else:
+        specimens = specimens.order_by("-pk")
+    return filters, specimens
 
 
 @login_required(login_url="users:login")
@@ -519,9 +552,13 @@ def inventory(request):
         ])
         return render(request, "coins/_collection_suggestions.html", {"rows": rows})
 
+    mode_query = params.copy()
+    for field in ("view", "purchase_from", "purchase_to"):
+        mode_query.pop(field, None)
     return render(request, "coins/collection_inventory.html", {
         "filters": filters, "page": page, "query": params.urlencode(), "inventory_tab": True,
-        "tab_query": collection_tab_query(params),
+        "tab_query": collection_tab_query(params), "purchases": params.get("view") == "purchases",
+        "mode_query": mode_query.urlencode(),
     })
 
 

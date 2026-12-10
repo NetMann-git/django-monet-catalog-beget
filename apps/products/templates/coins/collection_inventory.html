@@ -9,8 +9,16 @@
 <h1>Моя коллекция</h1>
 {% include "coins/_collection_tabs.html" %}
 <section class="coin-detail__panel" aria-labelledby="inventory-title">
-  <h2 id="inventory-title">Мои экземпляры</h2>
+  <h2 id="inventory-title">{% if purchases %}История покупок{% else %}Мои экземпляры{% endif %}</h2>
+  {% url 'coin_collection_inventory' as inventory_url %}
+  <nav class="coin-tabs" aria-label="Режим списка экземпляров">
+    <ul>
+      <li><a href="{{ inventory_url }}{% if mode_query %}?{{ mode_query }}{% endif %}"{% if not purchases %} aria-current="page"{% endif %}>Все экземпляры</a></li>
+      <li><a href="{{ inventory_url }}?view=purchases{% if mode_query %}&amp;{{ mode_query }}{% endif %}"{% if purchases %} aria-current="page"{% endif %}>История покупок</a></li>
+    </ul>
+  </nav>
   <form method="get" class="coin-collection__filters" data-collection-filters>
+    {% if purchases %}<input type="hidden" name="view" value="purchases">{% endif %}
     {% for field in filters %}
       {% if field.name == "q" %}
         {% include "coins/_collection_query.html" %}
@@ -21,7 +29,7 @@
       {% endif %}
     {% endfor %}
     <button class="coin-collection__button" type="submit">Показать</button>
-    <a href="{% url 'coin_collection_inventory' %}">Сбросить</a>
+    <a href="{{ inventory_url }}{% if purchases %}?view=purchases{% endif %}">Сбросить</a>
   </form>
   {% if page.object_list %}
     <div class="coin-collection__actions">
@@ -38,7 +46,7 @@
             <th scope="col">Сохранность</th>
             <th scope="col">Качество чеканки</th>
             <th scope="col">Цена покупки</th>
-            <th scope="col">Дата покупки</th>
+            <th scope="col"{% if purchases %} aria-sort="descending"{% endif %}>Дата покупки</th>
           </tr>
         </thead>
         <tbody>
@@ -73,7 +81,7 @@
       </nav>
     {% endif %}
   {% else %}
-    <p>По выбранным фильтрам экземпляров нет.</p>
+    <p>По выбранным фильтрам {% if purchases %}покупок{% else %}экземпляров{% endif %} нет.</p>
   {% endif %}
 </section>
 {% endblock %}
