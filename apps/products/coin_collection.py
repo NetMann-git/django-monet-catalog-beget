@@ -1,3 +1,4 @@
+import csv
 from io import BytesIO
 
 from django import forms
@@ -6,7 +7,7 @@ from django.contrib.auth.decorators import login_required
 from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.models import Count, Exists, F, OuterRef, Q
-from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseNotFound
+from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseNotFound, StreamingHttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.views.decorators.cache import never_cache
@@ -261,14 +262,10 @@ def index(request):
     return response
 
 
-@login_required(login_url="users:login")
-@require_safe
-@never_cache
-def inventory(request):
-    params = request.GET.copy()
+def inventory_selection(params, owner):
     filters = CollectionInventoryFilters(params)
     issues, _ = filter_collection_scope(CoinIssue.objects.all(), filters)
-    owned = CoinSpecimen.objects.filter(owner=request.user)
+    owned = CoinSpecimen.objects.filter(owner=owner)
     specimens = owned.filter(issue_id__in=issues.order_by().values("pk"))
     if filters.is_valid() and filters.cleaned_data["duplicates"]:
         duplicate_issues = (
@@ -277,9 +274,16 @@ def inventory(request):
         )
         specimens = specimens.filter(issue_id__in=duplicate_issues)
 
-    page = Paginator(
-        specimens.select_related("issue__" + ISSUE_PERIOD + "__country").order_by("-pk"), 40,
-    ).get_page(params.get("page"))
+    return filters, specimens.select_related("issue__" + ISSUE_PERIOD + "__country").order_by("-pk")
+
+
+@login_required(login_url="users:login")
+@require_safe
+@never_cache
+def inventory(request):
+    params = request.GET.copy()
+    filters, specimens = inventory_selection(params, request.user)
+    page = Paginator(specimens, 40).get_page(params.get("page"))
     params.pop("page", None)
     photo_sides = {}
     for specimen_id, side in CoinSpecimenPhoto.objects.filter(
@@ -295,6 +299,57 @@ def inventory(request):
     return render(request, "coins/collection_inventory.html", {
         "filters": filters, "page": page, "query": params.urlencode(), "inventory_tab": True,
     })
+
+
+class CsvBuffer:
+    def write(self, value):
+        return value
+
+
+def csv_cell(value):
+    if isinstance(value, str) and (
+        value.startswith(("\t", "\r", "\n")) or value.lstrip().startswith(("=", "+", "-", "@", "＝", "＋", "－", "＠"))
+    ):
+        return "'" + value
+    return value
+
+
+def inventory_csv_rows(specimens):
+    writer = csv.writer(CsvBuffer(), delimiter=";")
+    yield "\ufeff"
+    yield writer.writerow([
+        "ID экземпляра", "Монета", "Страна", "Период", "Вид чекана", "Каталожный номер",
+        "Год", "Монетный двор", "Разновидность", "Сохранность", "Качество чеканки",
+        "Цена покупки", "Дата покупки", "Оценочная стоимость", "Источник", "Заметки",
+    ])
+    for specimen in specimens.iterator(chunk_size=500):
+        issue = specimen.issue
+        coin = issue.coin_type
+        period = coin.denomination.currency_system.period if coin else None
+        values = (
+            specimen.pk, (coin.title if coin else issue.title),
+            (period.country.name if period else issue.issuer), (period.name if period else ""),
+            (coin.get_category_display() if coin else ""), issue.catalog_number or (coin.catalog_number if coin else ""),
+            issue.year, issue.mint, issue.variety, specimen.get_condition_display(),
+            specimen.get_finish_display(),
+            format(specimen.purchase_price, ".2f").replace(".", ",") if specimen.purchase_price is not None else "",
+            specimen.purchase_date,
+            format(specimen.estimated_value, ".2f").replace(".", ",") if specimen.estimated_value is not None else "",
+            specimen.source, specimen.notes,
+        )
+        yield writer.writerow(map(csv_cell, values))
+
+
+@login_required(login_url="users:login")
+@require_safe
+@never_cache
+def inventory_export(request):
+    _, specimens = inventory_selection(request.GET.copy(), request.user)
+    return StreamingHttpResponse(
+        inventory_csv_rows(specimens),
+        content_type="text/csv; charset=utf-8",
+        headers={"Content-Disposition": 'attachment; filename="mooneta-specimens.csv"'},
+    )
 
 
 @login_required(login_url="users:login")

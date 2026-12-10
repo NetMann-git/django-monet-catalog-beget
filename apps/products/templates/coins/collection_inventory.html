@@ -22,7 +22,10 @@
     <a href="{% url 'coin_collection_inventory' %}">Сбросить</a>
   </form>
   {% if page.object_list %}
-    <p>Экземпляров в выборке: {{ page.paginator.count }}</p>
+    <div class="coin-collection__actions">
+      <span>Экземпляров в выборке: {{ page.paginator.count }}</span>
+      <a href="{% url 'coin_collection_inventory_export' %}{% if query %}?{{ query }}{% endif %}">Скачать CSV</a>
+    </div>
     <div class="coin-detail__table" role="region" aria-label="Таблица экземпляров" tabindex="0">
       <table>
         <thead>
