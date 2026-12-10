@@ -37,14 +37,14 @@
       {% if spending_by_currency %}
         <ul>
           {% for row in spending_by_currency %}
-            <li><strong>{{ row.amount|floatformat:"2g" }} {{ row.purchase_currency }}</strong> · Записей {{ row.count }}</li>
+            <li><strong><a href="?{{ row.query }}">{{ row.amount|floatformat:"2g" }} {{ row.purchase_currency }}</a></strong> · Записей {{ row.count }}</li>
           {% endfor %}
         </ul>
       {% else %}
         <p>В выборке нет покупок с указанными ценой и валютой.</p>
       {% endif %}
       {% if unknown_currency_count %}
-        <p>Записей с ценой без валюты: {{ unknown_currency_count }}. Укажите валюту в карточке экземпляра, чтобы включить цену в итоги.</p>
+        <p><a href="?{{ unknown_currency_query }}">Записей с ценой без валюты: {{ unknown_currency_count }}</a>. Укажите валюту в карточке экземпляра, чтобы включить цену в итоги.</p>
       {% endif %}
     </section>
   {% endif %}

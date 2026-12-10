@@ -75,6 +75,8 @@ class CollectionPurchaseFilters(CollectionInventoryFilters):
         widget=forms.DateInput(format="%Y-%m-%d", attrs={"type": "date"}),
     )
 
+    currency = forms.ChoiceField(label="Валюта покупки", required=False)
+
     def clean(self):
         data = super().clean()
         start, end = data.get("purchase_from"), data.get("purchase_to")
@@ -503,6 +505,15 @@ def inventory_selection(params, owner):
         issues = issues.filter(Exists(owned.filter(issue_id=OuterRef("pk"))))
     issues = search_collection_issues(issues, params)
     specimens = owned.filter(issue_id__in=issues.order_by().values("pk"))
+    if purchases:
+        currencies = owned.filter(purchase_price__isnull=False).exclude(purchase_currency="").order_by(
+            "purchase_currency",
+        ).values_list("purchase_currency", flat=True).distinct()
+        filters.fields["currency"].choices = [
+            ("", "Все валюты"),
+            *((code, code) for code in currencies),
+            ("unknown", "Цена есть, валюта не указана"),
+        ]
     if not filters.is_valid():
         return filters, specimens.none()
     if filters.cleaned_data["duplicates"]:
@@ -521,6 +532,11 @@ def inventory_selection(params, owner):
             specimens = specimens.filter(purchase_date__gte=start)
         if end := filters.cleaned_data["purchase_to"]:
             specimens = specimens.filter(purchase_date__lte=end)
+        if currency := filters.cleaned_data["currency"]:
+            specimens = specimens.filter(
+                purchase_price__isnull=False,
+                purchase_currency="" if currency == "unknown" else currency,
+            )
         specimens = specimens.order_by(F("purchase_date").desc(nulls_last=True), "-pk")
     else:
         specimens = specimens.order_by("-pk")
@@ -557,11 +573,12 @@ def inventory(request):
         return render(request, "coins/_collection_suggestions.html", {"rows": rows})
 
     mode_query = params.copy()
-    for field in ("view", "purchase_from", "purchase_to"):
+    for field in ("view", "purchase_from", "purchase_to", "currency"):
         mode_query.pop(field, None)
     purchases = params.get("view") == "purchases"
     spending_by_currency = []
     unknown_currency_count = 0
+    unknown_currency_query = ""
     if purchases:
         spending = (
             specimens.filter(purchase_price__isnull=False)
@@ -569,16 +586,21 @@ def inventory(request):
             .annotate(amount=Sum("purchase_price"), count=Count("pk"))
             .order_by("purchase_currency")
         )
+        drilldown = params.copy()
         for row in spending:
-            if row["purchase_currency"]:
+            code = row["purchase_currency"]
+            drilldown["currency"] = code or "unknown"
+            if code:
+                row["query"] = drilldown.urlencode()
                 spending_by_currency.append(row)
             else:
                 unknown_currency_count = row["count"]
+                unknown_currency_query = drilldown.urlencode()
     return render(request, "coins/collection_inventory.html", {
         "filters": filters, "page": page, "query": params.urlencode(), "inventory_tab": True,
         "tab_query": collection_tab_query(params), "purchases": purchases,
         "spending_by_currency": spending_by_currency, "unknown_currency_count": unknown_currency_count,
-        "mode_query": mode_query.urlencode(),
+        "mode_query": mode_query.urlencode(), "unknown_currency_query": unknown_currency_query,
     })
 
 
