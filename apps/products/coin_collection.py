@@ -13,6 +13,7 @@ from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_http_methods, require_POST, require_safe
 from PIL import Image
 
+from .coin_photos import coin_face_cover
 from .models import CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenPhoto, CoinType, Country, Period
 
 
@@ -199,7 +200,8 @@ def index(request):
         ISSUE_PERIOD + "__country",
     ).only(
         "year", "mint", "variety", "coin_type__title", "coin_type__issue_range",
-        ISSUE_PERIOD + "__name", ISSUE_PERIOD + "__country__name",
+        ISSUE_PERIOD + "__name", ISSUE_PERIOD + "__slug",
+        ISSUE_PERIOD + "__country__name", ISSUE_PERIOD + "__country__slug",
     ).order_by(F("year").desc(nulls_last=True), "coin_type__title", "mint", "variety", "pk")
     groups = collection_groups(issues.iterator(), mode)
 
@@ -217,8 +219,21 @@ def index(request):
     status = filters.set_choices("status", [("", "Все статусы"), *statuses])
     visible = list(filter(status_matches[status], groups)) if status else groups
     page = Paginator(visible, 40).get_page(request.GET.get("page"))
+    page_types = CoinType.objects.filter(
+        pk__in={group["issue"].coin_type_id for group in page},
+    ).select_related("denomination__currency_system").only(
+        "catalog_number", "catalog_photos", "obverse_image", "reverse_image", "edge_image",
+        "denomination__slug", "denomination__currency_system__slug",
+    ).in_bulk()
+    covers = {}
     for group in page:
-        group["period"] = group["issue"].coin_type.denomination.currency_system.period
+        issue = group["issue"]
+        period = issue.coin_type.denomination.currency_system.period
+        group["period"] = period
+        if issue.coin_type_id not in covers:
+            coin = page_types.get(issue.coin_type_id)
+            covers[issue.coin_type_id] = coin_face_cover(coin, period) if coin else []
+        group["photos"] = covers[issue.coin_type_id]
     query = params.copy()
     query.pop("page", None)
     template = "coins/_collection_checklist.html" if fragment else "coins/collection.html"

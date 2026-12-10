@@ -157,3 +157,38 @@
   opacity: .65;
   cursor: wait;
 }
+
+.coin-detail__table tbody .coin-collection__type-cell {
+  white-space: normal;
+}
+
+.coin-collection__type-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+}
+
+.coin-collection__faces {
+  display: inline-flex;
+  flex: none;
+  gap: .18rem;
+  --collection-face-size: 2rem;
+}
+
+.coin-collection__face {
+  display: block;
+  width: var(--collection-face-size);
+  height: var(--collection-face-size);
+  object-fit: contain;
+  border-radius: .2rem;
+}
+
+.coin-collection__face--obverse_reverse {
+  width: calc(2 * var(--collection-face-size));
+}
+
+@media (max-width: 40rem) {
+  .coin-collection__faces {
+    --collection-face-size: 1.5rem;
+  }
+}

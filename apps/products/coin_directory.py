@@ -10,7 +10,7 @@ from django.utils.cache import patch_cache_control, patch_vary_headers
 
 from .coin_collection import with_collection_status
 from .coin_flags import COUNTRY_FLAGS
-from .coin_photos import COMBINED_PHOTO_SIDE, coin_photos
+from .coin_photos import COMBINED_PHOTO_SIDE, coin_face_cover, coin_photos
 from .models import CoinIssue, CoinType, Continent, Country, Period
 
 
@@ -278,16 +278,7 @@ def period_detail(request, country_slug, period_slug):
     page = Paginator(visible_types, 6).get_page(
         request.GET.get("page")
     )
-    cards = []
-    for coin in page:
-        photos = [photo for photo in coin_photos(coin, period) if photo["side"] != "edge"]
-        faces = {}
-        for photo in photos:
-            faces.setdefault(photo["side"], photo)
-        cover = [faces[side] for side in ("obverse", "reverse") if side in faces]
-        if len(cover) < 2 and COMBINED_PHOTO_SIDE in faces:
-            cover = [faces[COMBINED_PHOTO_SIDE]]
-        cards.append({"coin": coin, "photos": cover})
+    cards = [{"coin": coin, "photos": coin_face_cover(coin, period)} for coin in page]
     page_filters = request.GET.copy()
     page_filters.pop("page", None)
     tab_filters = page_filters.copy()

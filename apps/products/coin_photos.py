@@ -72,3 +72,13 @@ def coin_photos(coin_type, period):
         if photo := coin_type.catalog_photos.get(key):
             yield {**photo, "side": key.removesuffix("_alternate"), "label": label,
                    "url": default_storage.url(media_photo_path(photo["path"]))}
+
+
+def coin_face_cover(coin_type, period):
+    faces = {}
+    for photo in coin_photos(coin_type, period):
+        faces.setdefault(photo["side"], photo)
+    cover = [faces[side] for side in ("obverse", "reverse") if side in faces]
+    if len(cover) < 2 and COMBINED_PHOTO_SIDE in faces:
+        return [faces[COMBINED_PHOTO_SIDE]]
+    return cover
