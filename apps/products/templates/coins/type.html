@@ -8,6 +8,7 @@
 {% block extra_head %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}?v=160">
+<link rel="stylesheet" href="{% static 'products/css/coin-collection.css' %}">
 {% if photos %}
 <link rel="stylesheet" href="{% static 'products/css/product/_gallery.css' %}">
 <script src="{% static 'products/js/product_gallery.js' %}" defer></script>
@@ -82,11 +83,12 @@
               <th scope="col">BU</th>
               <th scope="col">Proof</th>
               {% if has_legacy_mintage %}<th scope="col">Тираж без разбивки</th>{% endif %}
+              <th scope="col">Моя коллекция</th>
             </tr>
           </thead>
           <tbody>
             {% for issue in issues %}
-              <tr>
+              <tr id="issue-{{ issue.pk|unlocalize }}">
                 <th scope="row">{{ issue.year|default_if_none:"—"|unlocalize }}</th>
                 <td>{{ issue.mint|default:"—" }}</td>
                 {% if has_varieties %}<td>{{ issue.variety|default:"—" }}</td>{% endif %}
@@ -94,6 +96,21 @@
                 <td>{% if issue.mintage_bu is not None %}{{ issue.mintage_bu|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_bu_unknown %}+{% else %}—{% endif %}</td>
                 <td>{% if issue.mintage_proof is not None %}{{ issue.mintage_proof|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_proof_unknown %}+{% else %}—{% endif %}</td>
                 {% if has_legacy_mintage %}<td>{{ issue.mintage|default_if_none:"—" }}</td>{% endif %}
+                <td>
+                  {% if user.is_authenticated %}
+                    {% if issue.owned_count %}
+                      <a href="{% url 'coin_collection_issue' issue.pk %}">Есть · {{ issue.owned_count }} экз.</a>
+                    {% else %}
+                      <form method="post" action="{% url 'coin_collection_add' issue.pk %}">
+                        {% csrf_token %}
+                        <button class="coin-collection__button" type="submit">Добавить</button>
+                      </form>
+                      <a href="{% url 'coin_collection_issue' issue.pk %}">{% if issue.wanted %}Хочу ✓{% else %}К выпуску{% endif %}</a>
+                    {% endif %}
+                  {% else %}
+                    <a href="{% url 'users:login' %}?next={{ request.path|urlencode }}%23issue-{{ issue.pk|unlocalize }}">Войти</a>
+                  {% endif %}
+                </td>
               </tr>
             {% endfor %}
           </tbody>

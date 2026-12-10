@@ -1,0 +1,13 @@
+{% extends "coins/base.html" %}
+{% load static %}
+{% block body_attributes %} class="coin-home coin-detail-page"{% endblock %}
+{% block main_attributes %} class="coin-home__frame coin-directory__main coin-collection"{% endblock %}
+{% block header %}{% include "home/_coin_header.html" %}{% endblock %}
+{% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
+{% block coin_search %}{% endblock %}
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
+<link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}?v=160">
+<link rel="stylesheet" href="{% static 'products/css/coin-detail.css' %}?v=160">
+<link rel="stylesheet" href="{% static 'products/css/coin-collection.css' %}">
+{% endblock %}

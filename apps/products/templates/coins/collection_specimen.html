@@ -1,0 +1,22 @@
+{% extends "coins/collection_base.html" %}
+{% load l10n %}
+{% block title %}Экземпляр в коллекции{% endblock %}
+{% block content %}
+<p><a href="{% url 'coin_collection_issue' specimen.issue_id %}">К моим экземплярам выпуска</a></p>
+<h1>Экземпляр №{{ specimen.pk|unlocalize }}</h1>
+<p>{{ specimen.issue.coin_type.title|default:specimen.issue.title }} · {{ specimen.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if specimen.issue.mint %} · {{ specimen.issue.mint }}{% endif %}{% if specimen.issue.variety %} · {{ specimen.issue.variety }}{% endif %}</p>
+<section class="coin-detail__panel">
+  <form method="post" class="coin-collection__form">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="coin-collection__button" type="submit" name="action" value="save">Сохранить</button>
+  </form>
+  <details class="coin-collection__remove">
+    <summary>Удалить экземпляр</summary>
+    <form method="post">
+      {% csrf_token %}
+      <button class="coin-collection__button" type="submit" name="action" value="remove">Подтвердить удаление</button>
+    </form>
+  </details>
+</section>
+{% endblock %}

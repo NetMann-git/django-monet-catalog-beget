@@ -1,5 +1,6 @@
 from decimal import Decimal
 
+from django.conf import settings
 from django.core.validators import MinValueValidator
 from django.db import models
 
@@ -118,6 +119,16 @@ class CoinSpecimen(models.Model):
         G = "G", "G"
         PR = "PR", "PR"
 
+    class Finish(models.TextChoices):
+        UNC = "UNC", "UNC"
+        BU = "BU", "BU"
+        PROOF = "PROOF", "Proof"
+
+    owner = models.ForeignKey(
+        settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="coin_specimens",
+        verbose_name="Владелец", null=True, blank=True,
+    )
+    finish = models.CharField("Качество чеканки", max_length=5, choices=Finish.choices, blank=True)
     issue = models.ForeignKey(
         CoinIssue, on_delete=models.PROTECT, related_name="specimens",
         verbose_name="Выпуск",
@@ -144,3 +155,13 @@ class CoinSpecimen(models.Model):
 
     def __str__(self):
         return f"{self.issue} · №{self.pk}" if self.pk else str(self.issue)
+
+
+class CoinIssueWish(models.Model):
+    owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    issue = models.ForeignKey(CoinIssue, on_delete=models.CASCADE, related_name="collection_wishes")
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["owner", "issue"], name="coin_issue_wish_owner_issue"),
+        ]

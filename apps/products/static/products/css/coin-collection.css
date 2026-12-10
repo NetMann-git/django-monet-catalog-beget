@@ -1,0 +1,72 @@
+.coin-collection {
+  padding-block: 1.5rem 3rem;
+}
+
+.coin-collection__filters,
+.coin-collection__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .75rem 1rem;
+}
+
+.coin-collection__filters > div {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.coin-collection__filters label,
+.coin-collection__form label {
+  display: block;
+  margin-bottom: .25rem;
+  font-weight: 650;
+}
+
+.coin-collection select,
+.coin-collection__form input,
+.coin-collection__form textarea {
+  max-width: 100%;
+  padding: .5rem;
+  border: 1px solid #aaaea6;
+  border-radius: .35rem;
+  background: #fff;
+  color: #23332d;
+  font: inherit;
+}
+
+.coin-collection__button {
+  padding: .4rem .7rem;
+  border: 1px solid #375346;
+  border-radius: .35rem;
+  background: #375346;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.coin-collection__button:hover {
+  background: #253d32;
+}
+
+.coin-collection progress {
+  width: min(100%, 22rem);
+  accent-color: #375346;
+}
+
+.coin-collection__actions,
+.coin-collection__remove,
+.coin-collection__remove form {
+  margin-top: .75rem;
+}
+
+.coin-collection summary {
+  cursor: pointer;
+}
+
+.coin-detail__table tr[id^="issue-"] {
+  scroll-margin-top: 9rem;
+}
+
+.coin-detail__table tr[id^="issue-"]:target {
+  background: #edf4ed;
+}

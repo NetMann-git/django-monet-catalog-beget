@@ -6,7 +6,7 @@ from django.contrib import admin
 from django.urls import include, path
 
 from apps.home.coin_home import coin_home
-from apps.products import coin_directory
+from apps.products import coin_collection, coin_directory
 from apps.home.legal_views import public_offer, privacy_policy, personal_data_consent
 
 urlpatterns = [
@@ -19,6 +19,10 @@ urlpatterns = [
     path('coins/', coin_directory.index, name='coin_directory'),
     path('coins/search/', coin_directory.search, name='coin_search'),
     path('coins/type/<int:pk>/details/', coin_directory.type_detail, name='coin_type'),
+    path('coins/collection/', coin_collection.index, name='coin_collection'),
+    path('coins/collection/issue/<int:pk>/', coin_collection.issue_detail, name='coin_collection_issue'),
+    path('coins/collection/issue/<int:pk>/add/', coin_collection.quick_add, name='coin_collection_add'),
+    path('coins/collection/specimen/<int:pk>/', coin_collection.specimen_detail, name='coin_collection_specimen'),
     path('coins/<slug:country_slug>/<slug:period_slug>/', coin_directory.period_detail, name='coin_period'),
     path('catalog/', include('apps.products.urls')),
     path('wishlist/', include('apps.wishlist.urls')),

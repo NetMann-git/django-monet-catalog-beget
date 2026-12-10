@@ -13,6 +13,7 @@
 <div class="container">
     <h1>Личный кабинет</h1>
     <p>Добро пожаловать, <strong>{{ user.username }}</strong>!</p>
+    <p><a href="{% url 'coin_collection' %}">Моя коллекция монет</a></p>
 
     <!-- Если пользователь продавец, показываем ссылку -->
     {% if user.profile.role in 'consultant,manager,admin' %}

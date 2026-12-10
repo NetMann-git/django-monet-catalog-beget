@@ -1,0 +1,40 @@
+{% extends "coins/collection_base.html" %}
+{% load l10n %}
+{% block title %}Выпуск в коллекции{% endblock %}
+{% block content %}
+<p><a href="{% url 'coin_collection' %}?country={{ period.country.slug|urlencode }}&amp;period={{ period.pk|unlocalize }}">К погодовке периода</a></p>
+<h1>{{ issue.coin_type.title }}</h1>
+<p>{{ issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if issue.mint %} · {{ issue.mint }}{% endif %}{% if issue.variety %} · {{ issue.variety }}{% endif %}</p>
+<p><a href="{% url 'coin_type' issue.coin_type_id %}#issue-{{ issue.pk|unlocalize }}">Выпуск в каталоге</a></p>
+
+<section class="coin-detail__panel">
+  <h2>Мои экземпляры</h2>
+  <form method="post">
+    {% csrf_token %}
+    {% if wanted %}
+      <button class="coin-collection__button" type="submit" name="action" value="unwish">Снять отметку «Хочу»</button>
+    {% else %}
+      <button class="coin-collection__button" type="submit" name="action" value="wish">Отметить «Хочу»</button>
+    {% endif %}
+  </form>
+  <ul>
+    {% for specimen in specimens %}
+      <li>
+        <a href="{% url 'coin_collection_specimen' specimen.pk %}">Экземпляр №{{ specimen.pk|unlocalize }}</a>
+        {% if specimen.condition %} · {{ specimen.get_condition_display }}{% endif %}
+        {% if specimen.finish %} · {{ specimen.get_finish_display }}{% endif %}
+      </li>
+    {% empty %}
+      <li>Экземпляров пока нет.</li>
+    {% endfor %}
+  </ul>
+</section>
+<section class="coin-detail__panel">
+  <h2>Добавить экземпляр</h2>
+  <form method="post" class="coin-collection__form">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="coin-collection__button" type="submit" name="action" value="add">Добавить экземпляр</button>
+  </form>
+</section>
+{% endblock %}

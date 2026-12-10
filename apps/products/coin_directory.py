@@ -6,8 +6,9 @@ from django.core.paginator import Paginator
 from django.http import JsonResponse
 from django.db.models import Case, Count, F, IntegerField, Max, Min, Q, When
 from django.shortcuts import get_object_or_404, render
-from django.utils.cache import patch_vary_headers
+from django.utils.cache import patch_cache_control, patch_vary_headers
 
+from .coin_collection import with_collection_status
 from .coin_flags import COUNTRY_FLAGS
 from .coin_photos import COMBINED_PHOTO_SIDE, coin_photos
 from .models import CoinIssue, CoinType, Continent, Country, Period
@@ -348,12 +349,15 @@ def type_detail(request, pk):
         pk=pk,
     )
     period = coin_type.denomination.currency_system.period
-    issues = list(coin_type.issues.order_by(F("year").desc(nulls_last=True), "mint", "variety", "pk"))
+    issue_queryset = coin_type.issues.order_by(F("year").desc(nulls_last=True), "mint", "variety", "pk")
+    if request.user.is_authenticated:
+        issue_queryset = with_collection_status(issue_queryset, request.user)
+    issues = list(issue_queryset)
     photos = list(coin_photos(coin_type, period))
     side_photos = {}
     for photo in photos:
         side_photos.setdefault(photo["side"], photo)
-    return render(request, "coins/type.html", {
+    response = render(request, "coins/type.html", {
         "coin_type": coin_type,
         "period": period,
         "photos": photos,
@@ -365,6 +369,9 @@ def type_detail(request, pk):
         "has_legacy_mintage": any(issue.mintage is not None for issue in issues),
         "other_types": coin_type.denomination.coin_types.exclude(pk=coin_type.pk),
     })
+
+    patch_cache_control(response, private=True, no_store=True)
+    return response
 
 
 COIN_FILTER_HIERARCHY = (
