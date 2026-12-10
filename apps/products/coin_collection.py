@@ -121,10 +121,47 @@ def collection_groups(issues, mode):
     return list(groups.values())
 
 
+class CollectionAction(forms.Form):
+    issue = forms.IntegerField(min_value=1, max_value=2**63 - 1)
+    action = forms.ChoiceField(choices=[("add", "Добавить"), ("wish", "Хочу"), ("unwish", "Снять отметку")])
+
+
+def add_first_specimen(issue, owner):
+    # Serialize first additions for this account, including repeated submissions.
+    with transaction.atomic():
+        get_user_model().objects.select_for_update().get(pk=owner.pk)
+        if not CoinSpecimen.objects.filter(issue=issue, owner=owner).exists():
+            CoinSpecimen.objects.create(issue=issue, owner=owner)
+
+
+def set_issue_wish(issue, owner, wanted):
+    if wanted:
+        CoinIssueWish.objects.get_or_create(issue=issue, owner=owner)
+    else:
+        CoinIssueWish.objects.filter(issue=issue, owner=owner).delete()
+
+
 @login_required(login_url="users:login")
+@require_http_methods(["GET", "HEAD", "POST"])
 @never_cache
 def index(request):
     params = request.GET.copy()
+    updated = request.method == "POST"
+    fragment = updated and request.headers.get("X-Collection-Fragment") == "1"
+    if updated:
+        action_form = CollectionAction(request.POST)
+        if not action_form.is_valid():
+            return HttpResponseBadRequest()
+        issue = get_object_or_404(CoinIssue, pk=action_form.cleaned_data["issue"], coin_type__isnull=False)
+        action = action_form.cleaned_data["action"]
+        if action == "add":
+            add_first_specimen(issue, request.user)
+        else:
+            set_issue_wish(issue, request.user, wanted=action == "wish")
+        if not fragment:
+            params["keep_status"] = "1"
+            return redirect(reverse("coin_collection") + "?" + params.urlencode())
+
     filters = CollectionFilters(params)
     issues = CoinIssue.objects.filter(coin_type__isnull=False)
 
@@ -172,7 +209,11 @@ def index(request):
         "wanted": lambda group: group["wanted"],
         "duplicates": lambda group: group["duplicates"],
     }
-    statuses = [(value, label) for value, label in STATUSES if any(map(status_matches[value], groups))]
+    retained_status = params.get("status") if updated or params.get("keep_status") == "1" else None
+    statuses = [
+        (value, label) for value, label in STATUSES
+        if value == retained_status or any(map(status_matches[value], groups))
+    ]
     status = filters.set_choices("status", [("", "Все статусы"), *statuses])
     visible = list(filter(status_matches[status], groups)) if status else groups
     page = Paginator(visible, 40).get_page(request.GET.get("page"))
@@ -180,12 +221,16 @@ def index(request):
         group["period"] = group["issue"].coin_type.denomination.currency_system.period
     query = params.copy()
     query.pop("page", None)
-    return render(request, "coins/collection.html", {
+    template = "coins/_collection_checklist.html" if fragment else "coins/collection.html"
+    response = render(request, template, {
         "filters": filters, "page": page, "mode": mode, "query": query.urlencode(),
         "total": len(groups),
         "owned": sum(group["owned_count"] > 0 for group in groups),
         "specimens": sum(group["owned_count"] for group in groups),
     })
+    if fragment:
+        response.headers["X-Collection-Fragment"] = "1"
+    return response
 
 
 @login_required(login_url="users:login")
@@ -193,11 +238,7 @@ def index(request):
 @never_cache
 def quick_add(request, pk):
     issue = get_object_or_404(CoinIssue, pk=pk, coin_type__isnull=False)
-    # Serialize first additions for this account, including repeated submissions.
-    with transaction.atomic():
-        get_user_model().objects.select_for_update().get(pk=request.user.pk)
-        if not CoinSpecimen.objects.filter(issue=issue, owner=request.user).exists():
-            CoinSpecimen.objects.create(issue=issue, owner=request.user)
+    add_first_specimen(issue, request.user)
     return redirect(reverse("coin_type", args=[issue.coin_type_id]) + f"#issue-{issue.pk}")
 
 
@@ -214,10 +255,8 @@ def issue_detail(request, pk):
     form = SpecimenForm()
     if request.method == "POST":
         action = request.POST.get("action")
-        if action == "wish":
-            CoinIssueWish.objects.get_or_create(issue=issue, owner=request.user)
-        elif action == "unwish":
-            wishes.delete()
+        if action in {"wish", "unwish"}:
+            set_issue_wish(issue, request.user, wanted=action == "wish")
         elif action == "add":
             form = SpecimenForm(request.POST)
             if form.is_valid():

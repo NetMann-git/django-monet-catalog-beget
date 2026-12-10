@@ -1,91 +1,12 @@
 {% extends "coins/collection_base.html" %}
-{% load l10n static %}
+{% load static %}
 {% block extra_head %}
 {{ block.super }}
-<script src="{% static 'products/js/coin-collection-filters.js' %}" defer></script>
+<script src="{% static 'products/js/coin-collection-filters.js' %}?v=174" defer></script>
 {% endblock %}
 {% block title %}Моя коллекция{% endblock %}
 {% block content %}
 <h1>Моя коллекция</h1>
-<section class="coin-detail__panel" aria-labelledby="checklist-title">
-  <h2 id="checklist-title">Погодовка</h2>
-  <form method="get" class="coin-collection__filters" data-collection-filters>
-    {% for field in filters %}
-      <div>
-        {{ field.label_tag }}
-        {{ field }}
-        {{ field.errors }}
-      </div>
-    {% endfor %}
-    <button class="coin-collection__button" type="submit">Показать</button>
-    <a href="{% url 'coin_collection' %}">Сбросить</a>
-  </form>
-  {% if not filters.errors %}
-    <p><strong>Собрано {{ owned }} из {{ total }}</strong> · Экземпляров {{ specimens }}</p>
-    {% if total %}
-      <progress value="{{ owned|unlocalize }}" max="{{ total|unlocalize }}" aria-label="Собрано позиций"></progress>
-    {% endif %}
-    <p>Прогресс рассчитан по выпускам, внесённым в каталог, в пределах выбранных страны, периода и вида чекана.</p>
-    {% if page.object_list %}
-      <div class="coin-detail__table" tabindex="0" role="region" aria-label="Погодовка коллекции">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Год</th>
-              <th scope="col">Тип монеты</th>
-              <th scope="col">Страна и период</th>
-              {% if mode == "issues" %}<th scope="col">Двор и разновидность</th>{% endif %}
-              <th scope="col">Моя коллекция</th>
-            </tr>
-          </thead>
-          <tbody>
-            {% for group in page %}
-              {% with issue=group.issue period=group.period %}
-                <tr>
-                  <td>{% if mode == "types" %}{{ issue.coin_type.issue_range|default:"—" }}{% else %}{{ issue.year|default_if_none:"—"|unlocalize }}{% endif %}</td>
-                  <th scope="row"><a href="{% url 'coin_type' issue.coin_type_id %}#issues">{{ issue.coin_type.title }}</a></th>
-                  <td>{{ period.country.name }} · {{ period.name }}</td>
-                  {% if mode == "issues" %}
-                    <td>{{ issue.mint|default:"—" }}{% if issue.variety %} · {{ issue.variety }}{% endif %}</td>
-                  {% endif %}
-                  <td>
-                    {% if group.owned_count %}Есть · {{ group.owned_count }} экз.{% else %}Нет{% endif %}
-                    {% if group.wanted %} · Хочу{% endif %}
-                    {% if group.duplicates %} · Дубли{% endif %}
-                    {% if mode == "issues" %}
-                      <div><a href="{% url 'coin_collection_issue' issue.pk %}">К выпуску</a></div>
-                    {% else %}
-                      <details>
-                        <summary>Выпуски ({{ group.issues|length }})</summary>
-                        <ul>
-                          {% for release in group.issues %}
-                            <li>
-                              <a href="{% url 'coin_collection_issue' release.pk %}">
-                                {{ release.year|default_if_none:"Год неизвестен"|unlocalize }}{% if release.mint %} · {{ release.mint }}{% endif %}{% if release.variety %} · {{ release.variety }}{% endif %}
-                              </a>
-                              {% if release.owned_count %} · {{ release.owned_count }} экз.{% endif %}{% if release.wanted %} · Хочу{% endif %}
-                            </li>
-                          {% endfor %}
-                        </ul>
-                      </details>
-                    {% endif %}
-                  </td>
-                </tr>
-              {% endwith %}
-            {% endfor %}
-          </tbody>
-        </table>
-      </div>
-      {% if page.has_other_pages %}
-        <nav class="coin-collection__actions" aria-label="Страницы погодовки">
-          {% if page.has_previous %}<a href="?{{ query }}&amp;page={{ page.previous_page_number|unlocalize }}">Назад</a>{% endif %}
-          <span>Страница {{ page.number }} из {{ page.paginator.num_pages }}</span>
-          {% if page.has_next %}<a href="?{{ query }}&amp;page={{ page.next_page_number|unlocalize }}">Далее</a>{% endif %}
-        </nav>
-      {% endif %}
-    {% else %}
-      <p>По выбранным фильтрам позиций нет.</p>
-    {% endif %}
-  {% endif %}
-</section>
+<div class="coin-collection__notice" role="status" data-collection-notice></div>
+{% include "coins/_collection_checklist.html" %}
 {% endblock %}

@@ -120,3 +120,40 @@
   height: 11rem;
   object-fit: contain;
 }
+
+.coin-collection__notice {
+  position: fixed;
+  inset-inline-start: 1rem;
+  bottom: 1rem;
+  z-index: 20;
+  max-width: calc(100% - 5rem);
+}
+
+.coin-collection__notice:not(:empty) {
+  padding: .6rem .85rem;
+  border-radius: .35rem;
+  background: #375346;
+  color: #fff;
+}
+
+.coin-collection__quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .55rem;
+  margin-top: .35rem;
+}
+
+.coin-collection__wish[aria-pressed="false"] {
+  background: transparent;
+  color: #375346;
+}
+
+.coin-collection__wish[aria-pressed="false"]:hover {
+  background: #e8eee8;
+}
+
+.coin-collection__quick-actions [aria-disabled="true"] {
+  opacity: .65;
+  cursor: wait;
+}
