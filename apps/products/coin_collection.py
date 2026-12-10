@@ -1,4 +1,5 @@
 import csv
+import re
 from calendar import monthrange
 from io import BytesIO
 from urllib.parse import urlencode
@@ -167,6 +168,11 @@ class SpecimenForm(forms.ModelForm):
             "purchase_date": forms.DateInput(format="%Y-%m-%d", attrs={"type": "date"}),
             "notes": forms.Textarea(attrs={"rows": 4}),
         }
+
+
+class PurchaseEditForm(SpecimenForm):
+    class Meta(SpecimenForm.Meta):
+        fields = ("purchase_date", "purchase_price", "purchase_currency")
 
 
 class WishPurchaseForm(SpecimenForm):
@@ -513,9 +519,13 @@ def inventory_selection(params, owner):
         currencies = owned.filter(purchase_price__isnull=False).exclude(purchase_currency="").order_by(
             "purchase_currency",
         ).values_list("purchase_currency", flat=True).distinct()
+        codes = set(currencies)
+        selected_currency = params.get("currency", "")
+        if re.fullmatch(r"[A-Z]{3}", selected_currency):
+            codes.add(selected_currency)
         filters.fields["currency"].choices = [
             ("", "Все валюты"),
-            *((code, code) for code in currencies),
+            *((code, code) for code in sorted(codes)),
             ("unknown", "Цена есть, валюта не указана"),
         ]
     if not filters.is_valid():
@@ -597,7 +607,27 @@ def inventory(request):
     bulk_form = BulkPurchaseCurrencyForm() if bulk_enabled else None
     selected_ids = set()
     bulk_error = ""
-    if request.method == "POST":
+    edit_form = None
+    editing_id = None
+    purchases = params.get("view") == "purchases"
+    if request.method == "POST" and request.POST.get("action") == "edit_purchase":
+        if not purchases or suggest or not filters.is_valid():
+            return HttpResponseBadRequest()
+        try:
+            editing_id = forms.IntegerField(min_value=1, max_value=2**63 - 1).clean(request.POST.get("purchase_id"))
+        except forms.ValidationError:
+            return HttpResponseBadRequest()
+        specimen = get_object_or_404(specimens, pk=editing_id)
+        edit_form = PurchaseEditForm(request.POST, instance=specimen, auto_id=f"purchase-{editing_id}-%s")
+        if edit_form.is_valid():
+            changed_fields = [
+                field for field in edit_form.fields if edit_form.cleaned_data[field] != edit_form.initial[field]
+            ]
+            if changed_fields:
+                specimen.save(update_fields=[*changed_fields, "updated_at"])
+            messages.success(request, "Данные покупки сохранены.")
+            return redirect(reverse("coin_collection_inventory") + "?" + params.urlencode())
+    elif request.method == "POST":
         if not bulk_enabled or not filters.is_valid():
             return HttpResponseBadRequest()
         bulk_form = BulkPurchaseCurrencyForm(request.POST)
@@ -634,6 +664,11 @@ def inventory(request):
             None,
         )
 
+        if purchases and not suggest:
+            specimen.purchase_edit_form = edit_form if specimen.pk == editing_id else PurchaseEditForm(
+                instance=specimen, auto_id=f"purchase-{specimen.pk}-%s",
+            )
+
     if suggest:
         rows = [{"issue": specimen.issue, "specimen": specimen} for specimen in page]
         attach_collection_covers([
@@ -646,7 +681,6 @@ def inventory(request):
         mode_query.pop(field, None)
     all_currency_params = params.copy()
     all_currency_params.pop("currency", None)
-    purchases = params.get("view") == "purchases"
     spending_by_currency = []
     unknown_currency_count = 0
     unknown_currency_query = ""

@@ -259,3 +259,23 @@
   color: var(--coin-ink);
   font: inherit;
 }
+
+.coin-collection__purchase-edit summary {
+  cursor: pointer;
+}
+
+.coin-collection__purchase-edit form {
+  display: grid;
+  gap: .45rem;
+  margin-block-start: .45rem;
+  min-inline-size: 10rem;
+}
+
+.coin-collection__purchase-edit label {
+  display: block;
+}
+
+.coin-collection__purchase-edit input:not([type="hidden"]) {
+  box-sizing: border-box;
+  width: 100%;
+}
