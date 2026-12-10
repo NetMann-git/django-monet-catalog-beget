@@ -23,6 +23,7 @@ urlpatterns = [
     path('coins/collection/issue/<int:pk>/', coin_collection.issue_detail, name='coin_collection_issue'),
     path('coins/collection/issue/<int:pk>/add/', coin_collection.quick_add, name='coin_collection_add'),
     path('coins/collection/specimen/<int:pk>/', coin_collection.specimen_detail, name='coin_collection_specimen'),
+    path('coins/collection/specimen/<int:pk>/photo/<slug:side>/', coin_collection.specimen_photo, name='coin_collection_specimen_photo'),
     path('coins/<slug:country_slug>/<slug:period_slug>/', coin_directory.period_detail, name='coin_period'),
     path('catalog/', include('apps.products.urls')),
     path('wishlist/', include('apps.wishlist.urls')),

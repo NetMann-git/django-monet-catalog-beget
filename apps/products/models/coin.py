@@ -165,3 +165,20 @@ class CoinIssueWish(models.Model):
         constraints = [
             models.UniqueConstraint(fields=["owner", "issue"], name="coin_issue_wish_owner_issue"),
         ]
+
+
+class CoinSpecimenPhoto(models.Model):
+    class Side(models.TextChoices):
+        OBVERSE = "obverse", "Аверс"
+        REVERSE = "reverse", "Реверс"
+        EDGE = "edge", "Гурт"
+
+    specimen = models.ForeignKey(CoinSpecimen, on_delete=models.CASCADE, related_name="photos")
+    side = models.CharField(max_length=7, choices=Side.choices)
+    content_type = models.CharField(max_length=16)
+    image = models.BinaryField()
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["specimen", "side"], name="coin_specimen_photo_unique_side"),
+        ]

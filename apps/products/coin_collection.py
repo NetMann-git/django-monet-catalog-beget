@@ -1,16 +1,19 @@
+from io import BytesIO
+
 from django import forms
 from django.contrib.auth import get_user_model
 from django.contrib.auth.decorators import login_required
 from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.models import Count, Exists, F, OuterRef, Q
-from django.http import HttpResponseBadRequest
+from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseNotFound
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.views.decorators.cache import never_cache
-from django.views.decorators.http import require_http_methods, require_POST
+from django.views.decorators.http import require_http_methods, require_POST, require_safe
+from PIL import Image
 
-from .models import CoinIssue, CoinIssueWish, CoinSpecimen, CoinType, Country, Period
+from .models import CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenPhoto, CoinType, Country, Period
 
 
 ISSUE_PERIOD = "coin_type__denomination__currency_system__period"
@@ -66,6 +69,47 @@ class SpecimenForm(forms.ModelForm):
             "purchase_date": forms.DateInput(format="%Y-%m-%d", attrs={"type": "date"}),
             "notes": forms.Textarea(attrs={"rows": 4}),
         }
+
+
+PHOTO_CONTENT_TYPES = {
+    "JPEG": "image/jpeg",
+    "PNG": "image/png",
+    "WEBP": "image/webp",
+}
+MAX_PHOTO_BYTES = 8 * 1024 * 1024
+MAX_PHOTO_PIXELS = 25_000_000
+
+
+class SpecimenPhotoForm(forms.Form):
+    photo = forms.FileField(
+        label="Фотография",
+        widget=forms.ClearableFileInput(attrs={"accept": "image/jpeg,image/png,image/webp"}),
+    )
+
+    def clean_photo(self):
+        upload = self.cleaned_data["photo"]
+        if upload.size > MAX_PHOTO_BYTES:
+            raise forms.ValidationError("Размер файла должен быть не больше 8 МБ.")
+
+        data = upload.read(MAX_PHOTO_BYTES + 1)
+        if len(data) > MAX_PHOTO_BYTES:
+            raise forms.ValidationError("Размер файла должен быть не больше 8 МБ.")
+
+        try:
+            with Image.open(BytesIO(data), formats=list(PHOTO_CONTENT_TYPES)) as image:
+                if image.width * image.height > MAX_PHOTO_PIXELS:
+                    raise forms.ValidationError("Разрешение должно быть не больше 25 мегапикселей.")
+                if getattr(image, "is_animated", False):
+                    raise forms.ValidationError("Выберите фотографию без анимации.")
+                content_type = PHOTO_CONTENT_TYPES[image.format]
+                image.verify()
+            with Image.open(BytesIO(data), formats=list(PHOTO_CONTENT_TYPES)) as image:
+                image.load()
+        except Image.DecompressionBombError as error:
+            raise forms.ValidationError("Разрешение должно быть не больше 25 мегапикселей.") from error
+        except (OSError, EOFError, SyntaxError, ValueError) as error:
+            raise forms.ValidationError("Загрузите исправную фотографию JPEG, PNG или WebP.") from error
+        return data, content_type
 
 
 def with_collection_status(issues, owner):
@@ -197,15 +241,59 @@ def specimen_detail(request, pk):
         CoinSpecimen.objects.select_related("issue__coin_type"), pk=pk, owner=request.user,
     )
     form = SpecimenForm(instance=specimen)
+    photo_errors = {}
     if request.method == "POST":
         action = request.POST.get("action")
         if action == "remove":
             specimen.delete()
             return redirect("coin_collection_issue", pk=specimen.issue_id)
-        if action != "save":
+        if action == "save":
+            form = SpecimenForm(request.POST, instance=specimen)
+            if form.is_valid():
+                form.save()
+                return redirect("coin_collection_issue", pk=specimen.issue_id)
+        elif action in {"upload_photo", "remove_photo"}:
+            side = request.POST.get("side")
+            if side not in CoinSpecimenPhoto.Side.values:
+                return HttpResponseBadRequest()
+            if action == "remove_photo":
+                specimen.photos.filter(side=side).delete()
+                return redirect(reverse("coin_collection_specimen", args=[pk]) + "#photos")
+
+            photo_form = SpecimenPhotoForm(request.POST, request.FILES)
+            if photo_form.is_valid():
+                image, content_type = photo_form.cleaned_data["photo"]
+                with transaction.atomic():
+                    locked = get_object_or_404(
+                        CoinSpecimen.objects.select_for_update(), pk=pk, owner=request.user,
+                    )
+                    locked.photos.update_or_create(
+                        side=side, defaults={"image": image, "content_type": content_type},
+                    )
+                return redirect(reverse("coin_collection_specimen", args=[pk]) + "#photos")
+            photo_errors[side] = photo_form.errors["photo"]
+        else:
             return HttpResponseBadRequest()
-        form = SpecimenForm(request.POST, instance=specimen)
-        if form.is_valid():
-            form.save()
-            return redirect("coin_collection_issue", pk=specimen.issue_id)
-    return render(request, "coins/collection_specimen.html", {"specimen": specimen, "form": form})
+
+    present = set(specimen.photos.values_list("side", flat=True))
+    return render(request, "coins/collection_specimen.html", {
+        "specimen": specimen,
+        "form": form,
+        "photo_count": len(present),
+        "photo_slots": [
+            {"side": side, "label": label, "present": side in present, "errors": photo_errors.get(side)}
+            for side, label in CoinSpecimenPhoto.Side.choices
+        ],
+    })
+
+
+@never_cache
+@require_safe
+def specimen_photo(request, pk, side):
+    if not request.user.is_authenticated:
+        return HttpResponseNotFound()
+    photo = get_object_or_404(CoinSpecimenPhoto, specimen_id=pk, specimen__owner=request.user, side=side)
+    response = HttpResponse(bytes(photo.image), content_type=photo.content_type)
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["Cross-Origin-Resource-Policy"] = "same-origin"
+    return response

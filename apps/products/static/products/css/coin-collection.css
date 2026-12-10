@@ -70,3 +70,53 @@
 .coin-detail__table tr[id^="issue-"]:target {
   background: #edf4ed;
 }
+
+.coin-collection #photos {
+  scroll-margin-top: 9rem;
+}
+
+.coin-collection__photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.coin-collection__photo-slot {
+  padding: .8rem;
+  border: 1px solid #d5dad4;
+  border-radius: .5rem;
+}
+
+.coin-collection__photo-slot h3 {
+  margin: 0 0 .65rem;
+}
+
+.coin-collection__photo-slot form {
+  display: grid;
+  justify-items: start;
+  gap: .45rem;
+}
+
+.coin-collection__photo-slot form + form {
+  margin-top: .5rem;
+}
+
+.coin-collection__photo-slot input[type="file"] {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.coin-collection__photo-preview {
+  display: block;
+  margin-bottom: .75rem;
+  background: #f0f3ef;
+  border-radius: .35rem;
+}
+
+.coin-collection__photo-preview img {
+  display: block;
+  width: 100%;
+  height: 11rem;
+  object-fit: contain;
+}

@@ -1,5 +1,12 @@
 {% extends "coins/collection_base.html" %}
-{% load l10n %}
+{% load l10n static %}
+{% block extra_head %}
+{{ block.super }}
+{% if photo_count %}
+  <link rel="stylesheet" href="{% static 'products/css/product/_gallery.css' %}">
+  <script src="{% static 'products/js/product_gallery.js' %}" defer></script>
+{% endif %}
+{% endblock %}
 {% block title %}Экземпляр в коллекции{% endblock %}
 {% block content %}
 <p><a href="{% url 'coin_collection_issue' specimen.issue_id %}">К моим экземплярам выпуска</a></p>
@@ -19,4 +26,51 @@
     </form>
   </details>
 </section>
+<section id="photos" class="coin-detail__panel" aria-labelledby="specimen-photos-title">
+  <h2 id="specimen-photos-title">Фотографии экземпляра</h2>
+  <p>JPEG, PNG или WebP. До 8 МБ и 25 мегапикселей на снимок.</p>
+  <div class="coin-collection__photos">
+    {% for slot in photo_slots %}
+      <div class="coin-collection__photo-slot">
+        <h3>{{ slot.label }}</h3>
+        {% if slot.present %}
+          {% url 'coin_collection_specimen_photo' specimen.pk slot.side as photo_url %}
+          <a class="coin-collection__photo-preview" href="{{ photo_url }}" data-gallery-photo>
+            <img src="{{ photo_url }}" alt="{{ slot.label }} экземпляра №{{ specimen.pk|unlocalize }}">
+          </a>
+        {% endif %}
+        <form method="post" action="#photos" enctype="multipart/form-data">
+          {% csrf_token %}
+          <input type="hidden" name="side" value="{{ slot.side }}">
+          <label for="photo-{{ slot.side }}">{% if slot.present %}Выбрать новое фото{% else %}Выбрать фото{% endif %}</label>
+          <input id="photo-{{ slot.side }}" type="file" name="photo" accept="image/jpeg,image/png,image/webp" required
+                 {% if slot.errors %}aria-invalid="true" aria-describedby="photo-errors-{{ slot.side }}"{% endif %}>
+          {% if slot.errors %}<div id="photo-errors-{{ slot.side }}">{{ slot.errors }}</div>{% endif %}
+          <button class="coin-collection__button" type="submit" name="action" value="upload_photo">{% if slot.present %}Заменить{% else %}Загрузить{% endif %}</button>
+        </form>
+        {% if slot.present %}
+          <form method="post">
+            {% csrf_token %}
+            <input type="hidden" name="side" value="{{ slot.side }}">
+            <button type="submit" name="action" value="remove_photo">Удалить фото</button>
+          </form>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+{% if photo_count %}
+  <dialog id="lightbox" class="lightbox coin-lightbox" aria-label="Фотографии экземпляра">
+    <button class="lightbox-close" type="button" aria-label="Закрыть" autofocus>×</button>
+    <div class="lightbox-top">
+      {% if photo_count > 1 %}<button class="lightbox-prev" type="button" aria-label="Предыдущее фото">‹</button>{% endif %}
+      <div class="lightbox-counter" aria-live="polite">
+        Фото <span id="lightbox-current">1</span> из <span id="lightbox-total">{{ photo_count }}</span>
+      </div>
+      {% if photo_count > 1 %}<button class="lightbox-next" type="button" aria-label="Следующее фото">›</button>{% endif %}
+    </div>
+    <img id="lightbox-image" class="lightbox-image" alt="">
+    <div id="lightbox-thumbs" class="lightbox-thumbs"></div>
+  </dialog>
+{% endif %}
 {% endblock %}
