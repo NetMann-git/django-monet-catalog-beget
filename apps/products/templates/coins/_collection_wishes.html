@@ -3,7 +3,11 @@
   <h2 id="wishes-title">Хочу купить</h2>
   <form method="get" class="coin-collection__filters" data-collection-filters>
     {% for field in filters %}
-      <div>{{ field.label_tag }} {{ field }}</div>
+      {% if field.name == "q" %}
+        {% include "coins/_collection_query.html" %}
+      {% else %}
+        <div>{{ field.label_tag }} {{ field }}</div>
+      {% endif %}
     {% endfor %}
     <button class="coin-collection__button" type="submit">Показать</button>
     <a href="{% url 'coin_collection_wishes' %}">Сбросить</a>

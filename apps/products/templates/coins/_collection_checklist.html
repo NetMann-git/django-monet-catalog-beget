@@ -3,11 +3,15 @@
   <h2 id="checklist-title">Погодовка</h2>
   <form method="get" class="coin-collection__filters" data-collection-filters>
     {% for field in filters %}
-      <div>
-        {{ field.label_tag }}
-        {{ field }}
-        {{ field.errors }}
-      </div>
+      {% if field.name == "q" %}
+        {% include "coins/_collection_query.html" %}
+      {% else %}
+        <div>
+          {{ field.label_tag }}
+          {{ field }}
+          {{ field.errors }}
+        </div>
+      {% endif %}
     {% endfor %}
     <button class="coin-collection__button" type="submit">Показать</button>
     <a href="{% url 'coin_collection' %}">Сбросить</a>

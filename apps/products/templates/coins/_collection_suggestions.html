@@ -1,0 +1,29 @@
+{% load l10n %}
+{% if rows %}
+<ul>
+  {% for row in rows %}
+    {% with issue=row.issue specimen=row.specimen %}
+      <li>
+        {% if specimen %}
+          <a href="{% url 'coin_collection_specimen' specimen.pk %}">
+        {% else %}
+          <a href="{% url 'coin_collection_issue' issue.pk %}">
+        {% endif %}
+          {% if specimen.preview_side %}
+            <img src="{% url 'coin_collection_specimen_photo' specimen.pk specimen.preview_side %}" alt="" width="44" height="44">
+          {% elif row.photos %}
+            <img src="{{ row.photos.0.url }}" alt="" width="44" height="44">
+          {% endif %}
+          <span>
+            <strong>{{ issue.coin_type.title|default:issue.title }}</strong>
+            <small>
+              {% if specimen %}№{{ specimen.pk|unlocalize }} · {% endif %}{{ issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if issue.mint %} · {{ issue.mint }}{% endif %}{% if issue.variety %} · {{ issue.variety }}{% endif %}
+              {% if issue.catalog_number %} · {{ issue.catalog_number }}{% elif issue.coin_type.catalog_number %} · {{ issue.coin_type.catalog_number }}{% endif %}
+            </small>
+          </span>
+        </a>
+      </li>
+    {% endwith %}
+  {% endfor %}
+</ul>
+{% endif %}

@@ -54,7 +54,7 @@ if (coinCatalog) {
     });
 
     document.addEventListener('submit', event => {
-        if (event.target.matches('.coin-search-form, .coin-home__quick-search')) clearSuggestions();
+        if (event.target.matches('.coin-search-form, .coin-home__quick-search, [data-collection-filters]')) clearSuggestions();
     });
     coinCatalog.addEventListener('change', async ({target}) => {
         if (!target.matches('.coin-search-form__filters select')) return;

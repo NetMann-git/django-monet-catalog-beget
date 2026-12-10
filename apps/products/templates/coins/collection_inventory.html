@@ -12,7 +12,9 @@
   <h2 id="inventory-title">Мои экземпляры</h2>
   <form method="get" class="coin-collection__filters" data-collection-filters>
     {% for field in filters %}
-      {% if field.name == "duplicates" %}
+      {% if field.name == "q" %}
+        {% include "coins/_collection_query.html" %}
+      {% elif field.name == "duplicates" %}
         <label class="coin-collection__checkbox">{{ field }} {{ field.label }}</label>
       {% else %}
         <div>{{ field.label_tag }} {{ field }} {{ field.errors }}</div>

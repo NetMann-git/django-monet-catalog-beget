@@ -39,7 +39,10 @@ COLLECTION_QUERY_LENGTH = 100
 class CollectionScopeFilters(forms.Form):
     q = forms.CharField(
         label="Поиск по коллекции", required=False, max_length=COLLECTION_QUERY_LENGTH,
-        widget=forms.TextInput(attrs={"type": "search", "placeholder": "Название, номер, год или двор"}),
+        widget=forms.TextInput(attrs={
+            "type": "search", "placeholder": "Название, номер, год или двор", "autocomplete": "off",
+            "data-coin-query": True, "aria-controls": "collection-search-suggestions",
+        }),
     )
     country = forms.ChoiceField(label="Страна", required=False)
     period = forms.ChoiceField(label="Период", required=False)
@@ -224,6 +227,15 @@ def set_issue_wish(issue, owner, wanted):
         CoinIssueWish.objects.filter(issue=issue, owner=owner).delete()
 
 
+def collection_suggestions_requested(request):
+    return request.method == "GET" and request.headers.get("X-Catalog-Mode") == "suggest"
+
+
+def collection_suggestions_ready(params):
+    query = params.get("q", "").strip()
+    return bool(query) and (query[0].isdecimal() or len(query) >= 2)
+
+
 def attach_collection_covers(rows):
     page_types = CoinType.objects.filter(
         pk__in={group["issue"].coin_type_id for group in rows},
@@ -247,6 +259,9 @@ def attach_collection_covers(rows):
 @never_cache
 def index(request):
     params = request.GET.copy()
+    suggest = collection_suggestions_requested(request)
+    if suggest and not collection_suggestions_ready(params):
+        return HttpResponse()
     updated = request.method == "POST"
     fragment = updated and request.headers.get("X-Collection-Fragment") == "1"
     if updated:
@@ -273,7 +288,7 @@ def index(request):
     issues = with_collection_status(issues, request.user).select_related(
         ISSUE_PERIOD + "__country",
     ).only(
-        "year", "mint", "variety", "coin_type__title", "coin_type__issue_range",
+        "year", "mint", "variety", "catalog_number", "coin_type__title", "coin_type__catalog_number", "coin_type__issue_range",
         ISSUE_PERIOD + "__name", ISSUE_PERIOD + "__slug",
         ISSUE_PERIOD + "__country__name", ISSUE_PERIOD + "__country__slug",
     ).order_by(F("year").desc(nulls_last=True), "coin_type__title", "mint", "variety", "pk")
@@ -292,6 +307,10 @@ def index(request):
     ]
     status = filters.set_choices("status", [("", "Все статусы"), *statuses])
     visible = list(filter(status_matches[status], groups)) if status else groups
+    if suggest:
+        rows = visible[:8]
+        attach_collection_covers(rows)
+        return render(request, "coins/_collection_suggestions.html", {"rows": rows})
     page = Paginator(visible, 40).get_page(request.GET.get("page"))
     attach_collection_covers(page)
     query = params.copy()
@@ -314,6 +333,9 @@ def index(request):
 @never_cache
 def wishes(request):
     params = request.GET.copy()
+    suggest = collection_suggestions_requested(request)
+    if suggest and not collection_suggestions_ready(params):
+        return HttpResponse()
     fragment = request.method == "POST" and request.headers.get("X-Collection-Fragment") == "1"
     issues = CoinIssue.objects.filter(coin_type__isnull=False)
     if request.method == "POST":
@@ -337,9 +359,13 @@ def wishes(request):
     issues = with_collection_status(issues, request.user).select_related(
         ISSUE_PERIOD + "__country",
     ).only(
-        "year", "mint", "variety", "coin_type__title", ISSUE_PERIOD + "__name", ISSUE_PERIOD + "__slug",
+        "year", "mint", "variety", "catalog_number", "coin_type__title", "coin_type__catalog_number", ISSUE_PERIOD + "__name", ISSUE_PERIOD + "__slug",
         ISSUE_PERIOD + "__country__name", ISSUE_PERIOD + "__country__slug",
     ).order_by(F("year").desc(nulls_last=True), "coin_type__title", "mint", "variety", "pk")
+    if suggest:
+        rows = [{"issue": issue} for issue in issues[:8]]
+        attach_collection_covers(rows)
+        return render(request, "coins/_collection_suggestions.html", {"rows": rows})
     page = Paginator(issues, 40).get_page(params.get("page"))
     rows = [{"issue": issue} for issue in page]
     attach_collection_covers(rows)
@@ -417,8 +443,11 @@ def inventory_selection(params, owner):
 @never_cache
 def inventory(request):
     params = request.GET.copy()
+    suggest = collection_suggestions_requested(request)
+    if suggest and not collection_suggestions_ready(params):
+        return HttpResponse()
     filters, specimens = inventory_selection(params, request.user)
-    page = Paginator(specimens, 40).get_page(params.get("page"))
+    page = list(specimens[:8]) if suggest else Paginator(specimens, 40).get_page(params.get("page"))
     params.pop("page", None)
     photo_sides = {}
     for specimen_id, side in CoinSpecimenPhoto.objects.filter(
@@ -430,6 +459,13 @@ def inventory(request):
             (side for side in CoinSpecimenPhoto.Side.values if side in photo_sides.get(specimen.pk, ())),
             None,
         )
+
+    if suggest:
+        rows = [{"issue": specimen.issue, "specimen": specimen} for specimen in page]
+        attach_collection_covers([
+            row for row in rows if row["issue"].coin_type_id and not row["specimen"].preview_side
+        ])
+        return render(request, "coins/_collection_suggestions.html", {"rows": rows})
 
     return render(request, "coins/collection_inventory.html", {
         "filters": filters, "page": page, "query": params.urlencode(), "inventory_tab": True,
