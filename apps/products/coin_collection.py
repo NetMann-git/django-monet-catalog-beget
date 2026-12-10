@@ -4,6 +4,7 @@ from urllib.parse import urlencode
 from uuid import uuid4
 
 from django import forms
+from django.contrib import messages
 from django.contrib.auth import get_user_model
 from django.contrib.auth.decorators import login_required
 from django.core.paginator import Paginator
@@ -543,8 +544,19 @@ def inventory_selection(params, owner):
     return filters, specimens
 
 
+INVENTORY_PAGE_SIZE = 40
+
+
+class BulkPurchaseCurrencyForm(forms.Form):
+    purchase_currency = forms.RegexField(
+        label="Код валюты", regex=r"\A[A-Za-z]{3}\Z", max_length=3, strip=True,
+        widget=forms.TextInput(attrs={"placeholder": "RUB, EUR, USD", "autocapitalize": "characters"}),
+        error_messages={"invalid": "Введите трёхбуквенный код валюты, например RUB или EUR."},
+    )
+
+
 @login_required(login_url="users:login")
-@require_safe
+@require_http_methods(["GET", "HEAD", "POST"])
 @never_cache
 def inventory(request):
     params = request.GET.copy()
@@ -552,7 +564,35 @@ def inventory(request):
     if suggest and not collection_suggestions_ready(params):
         return HttpResponse()
     filters, specimens = inventory_selection(params, request.user)
-    page = list(specimens[:8]) if suggest else Paginator(specimens, 40).get_page(params.get("page"))
+    bulk_enabled = params.get("view") == "purchases" and params.get("currency") == "unknown"
+    bulk_form = BulkPurchaseCurrencyForm() if bulk_enabled else None
+    selected_ids = set()
+    bulk_error = ""
+    if request.method == "POST":
+        if not bulk_enabled or not filters.is_valid():
+            return HttpResponseBadRequest()
+        bulk_form = BulkPurchaseCurrencyForm(request.POST)
+        submitted = request.POST.getlist("specimen")
+        id_field = forms.IntegerField(min_value=1, max_value=2**63 - 1)
+        if not submitted or len(submitted) > INVENTORY_PAGE_SIZE:
+            bulk_error = "Отметьте записи на текущей странице."
+        else:
+            try:
+                selected_ids = {id_field.clean(value) for value in submitted}
+            except forms.ValidationError:
+                bulk_error = "Проверьте выбранные записи."
+        if bulk_form.is_valid() and not bulk_error:
+            eligible_ids = list(specimens.filter(pk__in=selected_ids).values_list("pk", flat=True))
+            updated = CoinSpecimen.objects.filter(
+                owner=request.user, pk__in=eligible_ids, purchase_price__isnull=False, purchase_currency="",
+            ).update(purchase_currency=bulk_form.cleaned_data["purchase_currency"].upper())
+            if updated:
+                messages.success(request, f"Валюта указана. Обновлено записей: {updated}.")
+            else:
+                messages.info(request, "Записи уже обновлены или не входят в текущую выборку.")
+            return redirect(reverse("coin_collection_inventory") + "?" + params.urlencode())
+
+    page = list(specimens[:8]) if suggest else Paginator(specimens, INVENTORY_PAGE_SIZE).get_page(params.get("page"))
     params.pop("page", None)
     photo_sides = {}
     for specimen_id, side in CoinSpecimenPhoto.objects.filter(
@@ -575,6 +615,8 @@ def inventory(request):
     mode_query = params.copy()
     for field in ("view", "purchase_from", "purchase_to", "currency"):
         mode_query.pop(field, None)
+    all_currency_params = params.copy()
+    all_currency_params.pop("currency", None)
     purchases = params.get("view") == "purchases"
     spending_by_currency = []
     unknown_currency_count = 0
@@ -601,7 +643,9 @@ def inventory(request):
         "tab_query": collection_tab_query(params), "purchases": purchases,
         "spending_by_currency": spending_by_currency, "unknown_currency_count": unknown_currency_count,
         "mode_query": mode_query.urlencode(), "unknown_currency_query": unknown_currency_query,
-    })
+        "bulk_form": bulk_form, "bulk_error": bulk_error, "selected_ids": selected_ids,
+        "all_currency_query": all_currency_params.urlencode(),
+    }, status=422 if request.method == "POST" else 200)
 
 
 class CsvBuffer:

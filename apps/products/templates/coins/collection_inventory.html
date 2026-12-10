@@ -31,6 +31,10 @@
     <button class="coin-collection__button" type="submit">Показать</button>
     <a href="{{ inventory_url }}{% if purchases %}?view=purchases{% endif %}">Сбросить</a>
   </form>
+  {% if bulk_form %}
+    {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
+    <p><a href="?{{ all_currency_query }}">Все валюты и итоги расходов</a></p>
+  {% endif %}
   {% if purchases and page.object_list %}
     <section aria-labelledby="spending-title">
       <h3 id="spending-title">Расходы по выбранным покупкам</h3>
@@ -53,10 +57,21 @@
       <span>Экземпляров в выборке: {{ page.paginator.count }}</span>
       <a href="{% url 'coin_collection_inventory_export' %}{% if query %}?{{ query }}{% endif %}">Скачать CSV</a>
     </div>
+    {% if bulk_form %}
+      <form method="post" id="bulk-purchase-currency" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"
+            class="coin-collection__filters">
+        {% csrf_token %}
+        <div>{{ bulk_form.purchase_currency.label_tag }} {{ bulk_form.purchase_currency }} {{ bulk_form.purchase_currency.errors }}</div>
+        <button class="coin-collection__button" type="submit">Указать валюту</button>
+      </form>
+      <p>Отметьте покупки в одной валюте на этой странице.</p>
+      {% if bulk_error %}<p role="alert">{{ bulk_error }}</p>{% endif %}
+    {% endif %}
     <div class="coin-detail__table" role="region" aria-label="Таблица экземпляров" tabindex="0">
       <table>
         <thead>
           <tr>
+            {% if bulk_form %}<th scope="col">Выбрать</th>{% endif %}
             <th scope="col">Экземпляр</th>
             <th scope="col">Год</th>
             <th scope="col">Монетный двор</th>
@@ -69,6 +84,11 @@
         <tbody>
           {% for specimen in page %}
             <tr>
+              {% if bulk_form %}
+                <td><input type="checkbox" name="specimen" value="{{ specimen.pk|unlocalize }}"
+                           form="bulk-purchase-currency" aria-label="Выбрать экземпляр №{{ specimen.pk|unlocalize }}"
+                           {% if specimen.pk in selected_ids %}checked{% endif %}></td>
+              {% endif %}
               <th scope="row" class="coin-collection__type-cell">
                 <a class="coin-collection__type-link" href="{% url 'coin_collection_specimen' specimen.pk %}">
                   {% if specimen.preview_side %}
