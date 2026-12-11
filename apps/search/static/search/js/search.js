@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
     input.addEventListener('input', () => {
         close();
         const query = input.value.trim();
-        if (query.length < 3) return;
+        if (!query || (query.length < 2 && !/^\p{Nd}/u.test(query))) return;
         const url = new URL(form.dataset.suggestUrl, location.origin);
         url.searchParams.set('q', query);
         timer = setTimeout(() => request(url, data => show(data.results || [], 'Ничего не найдено')), 250);

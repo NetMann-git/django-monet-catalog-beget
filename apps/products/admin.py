@@ -1,6 +1,7 @@
 from .models import VehicleImportSource
 from .models import EquipmentGroup, EquipmentOption
-from .car_model_forms import CarModelForm, ProductModelForm
+from .car_model_forms import CarModelForm
+from .forms import ProductForm
 from .models import CarModel
 # apps/products/admin.py
 
@@ -101,7 +102,7 @@ class CategoryAdmin(admin.ModelAdmin):
 
 @admin.register(Product)
 class ProductAdmin(admin.ModelAdmin):
-    form = ProductModelForm
+    form = ProductForm
     save_on_top = True
 
     def save_related(self, request, form, formsets, change):
@@ -125,7 +126,6 @@ class ProductAdmin(admin.ModelAdmin):
 
     list_filter = (
         "category",
-        "brand",
         "availability_status",
         "is_featured",
         "is_active",
@@ -141,7 +141,6 @@ class ProductAdmin(admin.ModelAdmin):
     view_on_site = False
 
     fieldsets = (
-        ('Комплектация', {'fields': ('equipment',)}),
         (
             "Основное",
             {
@@ -151,8 +150,6 @@ class ProductAdmin(admin.ModelAdmin):
                     "regenerate_slug",
                     "article",
                     "category",
-                    "brand",
-                    "car_model",
                     "image",
                 )
             },

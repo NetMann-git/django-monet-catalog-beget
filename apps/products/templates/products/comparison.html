@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="{% static 'products/css/comparison-page.css' %}">
 {% endblock %}
 
-{% block title %}Сравнение автомобилей{% endblock %}
+{% block title %}Сравнение монет{% endblock %}
 
 {% block content %}
 <div class="container wishlist-page comparison-page">
@@ -25,32 +25,32 @@
         <span>/</span>
         <a href="/catalog/">Каталог</a>
         <span>/</span>
-        <span>Сравнение автомобилей</span>
+        <span>Сравнение монет</span>
     </nav>
 
     <header class="wishlist-page__header">
         <div>
             <p class="wishlist-page__eyebrow">Выбирайте по важным деталям</p>
-            <h1>Сравнение автомобилей <span class="wishlist-page__count" data-comparison-count>{{ products|length }}</span></h1>
-            <p class="wishlist-page__intro">Сопоставьте цены и характеристики. Откройте карточку автомобиля, чтобы узнать подробности.</p>
+            <h1>Сравнение монет <span class="wishlist-page__count" data-comparison-count>{{ products|length }}</span></h1>
+            <p class="wishlist-page__intro">Сопоставьте цены и характеристики. Откройте карточку монеты, чтобы узнать подробности.</p>
         </div>
         <a class="wishlist-page__catalog" href="{% url 'catalog:catalog' %}">Продолжить выбор →</a>
     </header>
     <div class="wishlist-page__empty" id="empty-message" {% if products %}style="display:none;"{% endif %}>
         <div class="wishlist-page__empty-icon" aria-hidden="true">⇄</div>
-        <h2>Какие автомобили сравним?</h2>
-        <p>Нажмите «Сравнить» на карточках интересующих автомобилей — здесь появится таблица их характеристик.</p>
+        <h2>Какие монеты сравним?</h2>
+        <p>Нажмите «Сравнить» на карточках интересующих монет — здесь появится таблица их характеристик.</p>
         <a class="wishlist-page__catalog wishlist-page__catalog--primary" href="{% url 'catalog:catalog' %}">Перейти в каталог</a>
     </div>
 
     <!-- Таблица сравнения -->
     <div id="comparison-table-wrapper" {% if not products %}style="display:none;"{% endif %}>
         <p class="comparison-page__hint" id="comparison-scroll-hint">Если таблица не помещается на экране, прокрутите её по горизонтали →</p>
-        <div class="comparison-page__scroll" role="region" aria-label="Таблица сравнения автомобилей" aria-describedby="comparison-scroll-hint" tabindex="0">
+        <div class="comparison-page__scroll" role="region" aria-label="Таблица сравнения монет" aria-describedby="comparison-scroll-hint" tabindex="0">
         <table class="comparison-table" id="comparison-table">
             <thead>
                 <tr>
-                    <th scope="col">Автомобиль</th>
+                    <th scope="col">Монета</th>
                     {% for product in products %}
                         <th scope="col" data-product-id="{{ product.id }}">
                             <a class="comparison-page__car" href="{{ product.get_absolute_url }}">

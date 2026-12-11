@@ -23,8 +23,8 @@
     <header class="wishlist-page__header">
         <div>
             <p class="wishlist-page__eyebrow">Ваш выбор</p>
-            <h1>Избранные автомобили <span class="wishlist-page__count" data-wishlist-count>{{ products|length }}</span></h1>
-            <p class="wishlist-page__intro">Сохраняйте интересные варианты, сравнивайте и выбирайте автомобиль для себя.</p>
+            <h1>Избранные монеты <span class="wishlist-page__count" data-wishlist-count>{{ products|length }}</span></h1>
+            <p class="wishlist-page__intro">Сохраняйте интересные варианты, сравнивайте и выбирайте монеты для коллекции.</p>
         </div>
         <a class="wishlist-page__catalog" href="{% url 'catalog:catalog' %}">Продолжить выбор →</a>
     </header>
@@ -46,7 +46,7 @@
 
         {% if is_guest %}
             <p class="wishlist-note">
-                Вы сохраняете автомобили как гость. Список связан с текущей сессией браузера.
+                Вы сохраняете монеты как гость. Список связан с текущей сессией браузера.
                 <a href="{% url 'users:login' %}?next={{ request.path }}">Войдите</a> или зарегистрируйтесь, для работы с избранным в личном кабинете.
             </p>
         {% endif %}
@@ -55,8 +55,8 @@
     <!-- Сообщение, если избранное пусто -->
     <div class="wishlist-page__empty" id="empty-wishlist" {% if products %}style="display:none;"{% endif %}>
         <div class="wishlist-page__empty-icon" aria-hidden="true">♡</div>
-        <h2>Здесь будут ваши избранные автомобили</h2>
-        <p>Нажмите «В избранное» на понравившейся карточке — автомобиль появится в этом списке.</p>
+        <h2>Здесь будут ваши избранные монеты</h2>
+        <p>Нажмите «В избранное» на понравившейся карточке — монета появится в этом списке.</p>
         <a href="{% url 'catalog:catalog' %}" class="wishlist-page__catalog wishlist-page__catalog--primary">Перейти в каталог</a>
     </div>
 

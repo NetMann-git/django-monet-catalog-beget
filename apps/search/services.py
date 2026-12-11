@@ -1,10 +1,10 @@
 # apps/search/services.py
 
 from django.core.cache import cache
-from django.db.models import Q
 from easy_thumbnails.files import get_thumbnailer
-from apps.products.filters import filter_car_search
+from apps.products.filters import filter_shop_search
 from apps.products.models import Product, Category, Badge, ProductAttribute
+from apps.products.shop_attributes import COIN_SHOP_ATTRIBUTES
 from .models import SearchQuery
 
 
@@ -37,17 +37,11 @@ class SearchService:
         if not query:
             return []
         
-        q = Q()
-        q |= Q(title__icontains=query)
-        q |= Q(article__icontains=query)
-        q |= Q(short_description__icontains=query)
-        q |= Q(description__icontains=query)
-        
-        return Product.objects.filter(q, is_active=True)
+        return filter_shop_search(Product.objects.filter(is_active=True), query)
 
     @staticmethod
     def suggest(query, request=None):
-        cache_key = f"search_suggest_car_{query.casefold()}"
+        cache_key = f"search_suggest_coin_shop_{query.casefold()}"
         results = cache.get(cache_key)
         if results is not None:
             return results
@@ -55,11 +49,11 @@ class SearchService:
         # Нормализуем запрос (регистронезависимое сравнение)
         q = query.casefold()
 
-        # 1. Автомобили по тем же полям, что и на странице каталога.
+        # 1. Монеты по тем же полям, что и на странице каталога.
         products = Product.objects.filter(is_active=True)
         matched_products = (
-            filter_car_search(products, query)
-            .select_related('category', 'brand')
+            filter_shop_search(products, query)
+            .select_related('category')
             .prefetch_related('badges', 'gallery')[:SearchService.LIMIT]
         )
 
@@ -75,7 +69,6 @@ class SearchService:
                 'image': SearchService._thumbnail_url(product),
                 'badges': [{'title': b.title, 'slug': b.slug} for b in product.badges.all()],
                 'category': product.category.title if product.category else None,
-                'brand': product.brand.name if product.brand else None,
             })
 
         # 2. Категории – фильтрация в Python
@@ -105,7 +98,10 @@ class SearchService:
         ]
 
         # 4. Характеристики – фильтрация в Python
-        attrs = ProductAttribute.objects.select_related('product', 'attribute_type', 'attribute_value').all()
+        attrs = ProductAttribute.objects.filter(
+            product__is_active=True, attribute_type__slug__in=COIN_SHOP_ATTRIBUTES,
+            attribute_value__isnull=False,
+        ).select_related('product', 'attribute_type', 'attribute_value').all()
         matched_attrs = []
         for attr in attrs:
             product = attr.product

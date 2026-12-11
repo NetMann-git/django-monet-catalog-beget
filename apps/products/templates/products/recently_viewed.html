@@ -26,7 +26,7 @@
         <div>
             <p class="wishlist-page__eyebrow">Недавно просмотренные</p>
             <h1>История просмотров <span class="wishlist-page__count" data-recently-viewed-count>{{ products|length }}</span></h1>
-            <p class="wishlist-page__intro">Вернитесь к автомобилям, которые вас заинтересовали. Сохраните понравившиеся варианты в избранное, чтобы не потерять их.</p>
+            <p class="wishlist-page__intro">Вернитесь к монетам, которые вас заинтересовали. Сохраните понравившиеся варианты в избранное, чтобы не потерять их.</p>
         </div>
         <a class="wishlist-page__catalog" href="{% url 'catalog:catalog' %}">Продолжить выбор →</a>
     </header>
@@ -51,8 +51,8 @@
         <!-- Блок с сообщением о пустой истории -->
         <div class="wishlist-page__empty" id="empty-history-message" {% if products %}style="display:none;"{% endif %}>
             <div class="wishlist-page__empty-icon" aria-hidden="true">↶</div>
-            <h2>Здесь появятся просмотренные автомобили</h2>
-            <p>Откройте карточку автомобиля в каталоге — мы добавим его в историю, чтобы вы могли быстро вернуться к нему.</p>
+            <h2>Здесь появятся просмотренные монеты</h2>
+            <p>Откройте карточку монеты в каталоге — мы добавим её в историю, чтобы вы могли быстро вернуться к ней.</p>
             <a href="{% url 'catalog:catalog' %}" class="wishlist-page__catalog wishlist-page__catalog--primary">Перейти в каталог</a>
         </div>
     </div>

@@ -4,9 +4,7 @@ from django.utils.safestring import mark_safe
 from .models import Product, ProductGalleryImage, Badge, Brand
 from .manager_slugs import AutoSlugMixin
 from .car_model_forms import ProductModelForm
-from .equipment_forms import CompactEquipmentCheckboxes, CompactEquipmentChoiceField
-from .models import EquipmentOption
-from django.db.models import F
+
 
 
 class ImagePreviewWidget(forms.ClearableFileInput):
@@ -30,12 +28,8 @@ class ImagePreviewWidget(forms.ClearableFileInput):
 class ProductForm(AutoSlugMixin, ProductModelForm):
     """Форма для создания и редактирования товара."""
     
-    equipment = CompactEquipmentChoiceField(
-        queryset=EquipmentOption.objects.none(), required=False,
-        widget=CompactEquipmentCheckboxes(attrs={'form': 'product-form'}),
-        label='Комплектация',
-        help_text='Отметьте известные опции. Без отметки — наличие не указано.',
-    )
+    equipment = None
+    car_model = None
 
     slug_source = "title"
     slug = forms.SlugField(
@@ -54,15 +48,15 @@ class ProductForm(AutoSlugMixin, ProductModelForm):
     class Meta:
         model = Product
         fields = [
-            'title', 'slug', 'category', 'brand', 'car_model', 'price', 'currency',
+            'title', 'slug', 'category', 'price', 'currency',
             'short_description', 'description', 'is_active', 'is_featured',
-            'availability_status', 'article', 'product_type', 'meta_title', 'meta_description',
-            'badges', 'equipment'
+            'availability_status', 'article', 'meta_title', 'meta_description',
+            'badges'
         ]
         widgets = {
             'title': forms.TextInput(attrs={
                 'class': 'form-control', 
-                'placeholder': 'Название товара',
+                'placeholder': 'Название монеты',
                 'id': 'id_title',
                 'data-slug-source': 'true'
             }),
@@ -73,7 +67,6 @@ class ProductForm(AutoSlugMixin, ProductModelForm):
                 'data-slug-target': 'true'
             }),
             'category': forms.Select(attrs={'class': 'form-control'}),
-            'brand': forms.Select(attrs={'class': 'form-control'}),
             'price': forms.NumberInput(attrs={'class': 'form-control', 'step': '0.01'}),
             'currency': forms.Select(attrs={'class': 'form-control'}),
             'short_description': forms.Textarea(attrs={'class': 'form-control', 'rows': 3}),
@@ -82,7 +75,6 @@ class ProductForm(AutoSlugMixin, ProductModelForm):
             'is_featured': forms.CheckboxInput(attrs={'class': 'form-check-input'}),
             'availability_status': forms.Select(attrs={'class': 'form-control'}),
             'article': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'Артикул'}),
-            'product_type': forms.Select(attrs={'class': 'form-control'}),
             'meta_title': forms.TextInput(attrs={'class': 'form-control', 'placeholder': 'SEO заголовок'}),
             'meta_description': forms.Textarea(attrs={'class': 'form-control', 'rows': 2}),
         }
@@ -92,37 +84,11 @@ class ProductForm(AutoSlugMixin, ProductModelForm):
         if self.instance and self.instance.pk:
             self.fields['badges'].initial = self.instance.badges.all()
             self.fields['slug'].required = False
-        self.fields['equipment'].queryset = self.fields['equipment'].queryset.order_by(
-            F('encar_standard_code').asc(nulls_last=True), 'name', 'pk',
-        )
         self.fields['slug'].widget.attrs['class'] = 'form-control'
-        if self.instance.pk:
-            listing_ids = list(self.instance.import_sources.filter(
-                source='encar',
-            ).values_list('listing_id', flat=True))
-            if len(listing_ids) == 1:
-                self.fields['article'].disabled = True
-                self.initial['article'] = listing_ids[0]
-                self.fields['article'].help_text = (
-                    'Артикул совпадает с ID исходного объявления Encar. '
-                    'Внутренний ID автомобиля хранится отдельно.'
-                )
-    
-    def clean_slug(self) -> str:
-        """Defer URL approval to the shared product form."""
-        return self.instance.slug if self.instance.pk else ''
 
-    def clean_article(self):
-        """Keep the linked listing ID without silently taking another article."""
-        article = self.cleaned_data.get('article', '')
-        if self.fields['article'].disabled and self.instance.article != article and Product.objects.filter(
-            article=article,
-        ).exclude(pk=self.instance.pk).exists():
-            raise forms.ValidationError(
-                'ID Encar уже используется как артикул другой карточки. '
-                'Сначала устраните конфликт.'
-            )
-        return article
+    class Media:
+        extend = False
+        js = ('products/js/manager_slug.js',)
 
     def save(self, commit=True):
         product = super().save(commit=False)

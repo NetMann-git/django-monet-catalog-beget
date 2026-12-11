@@ -28,7 +28,7 @@
 .car-detail .car-detail__back { padding: 8px; color: #59677a; text-align: center; font-size: 13px; text-decoration: none; }
 .car-detail .car-detail__back:hover { color: #202b3b; text-decoration: underline; }
 .car-detail .main-image-wrapper { overflow: hidden; border-radius: 16px; background: #f1f3f6; }
-.car-detail .main-image { aspect-ratio: 4 / 3; object-fit: cover; max-height: none; border-radius: 16px; }
+.car-detail .main-image { aspect-ratio: 4 / 3; object-fit: contain; max-height: none; border-radius: 16px; }
 .car-detail .gallery-counter { font-size: 12px; color: #647184; margin-top: 12px; }
 .car-detail .dress-image-placeholder { display: grid; place-items: center; min-height: 260px; color: #657184; }
 .car-detail__information { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; margin-top: 32px; align-items: start; }

@@ -24,7 +24,7 @@ def suggest(request):
     Возвращает JSON со списком товаров, категорий, бейджей.
     """
     query = request.GET.get('q', '').strip()[:255]
-    if len(query) < 3:
+    if not query or (len(query) < 2 and not query[0].isdecimal()):
         return JsonResponse({'results': []}, status=200)
 
     # Вызываем сервис

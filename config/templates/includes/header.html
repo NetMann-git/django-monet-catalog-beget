@@ -5,8 +5,8 @@
         <a href="{% url 'home' %}" class="nav-link" aria-label="MOONeta.ru — главная"><strong>MOONeta.ru</strong></a>
 
         <nav class="main-nav" aria-label="Основная навигация">
-            <a href="{% url 'home' %}" class="nav-link">Главная</a>
-            <a href="{% url 'catalog:catalog' %}" class="nav-link{% if request.resolver_match.namespace == 'catalog' %} is-active{% endif %}">Каталог</a>
+            <a href="{% url 'coin_directory' %}" class="nav-link">Справочник монет</a>
+            <a href="{% url 'catalog:catalog' %}" class="nav-link{% if request.resolver_match.namespace == 'catalog' %} is-active{% endif %}">Магазин монет</a>
             <a href="{% url 'catalog:comparison' %}" class="nav-link">Сравнение <span class="badge-count" id="comparison-count">{{ comparison_ids|length }}</span></a>
             <a href="{% url 'wishlist:list' %}" class="nav-link">Избранное <span class="badge-count" id="wishlist-count">{{ wishlist_count }}</span></a>
             <a href="{% url 'catalog:recently_viewed' %}" class="nav-link">История <span class="badge-count" id="recently-viewed-count">{{ recently_viewed_ids|length }}</span></a>
@@ -23,7 +23,7 @@
 
         <div class="header-actions">
             <form id="search-container" class="header-search" role="search" method="get" action="{% url 'catalog:catalog' %}" data-suggest-url="{% url 'search:suggest' %}" data-popular-url="{% url 'search:popular' %}">
-                <input type="search" name="q" id="search-input" placeholder="Поиск по каталогу..." autocomplete="off" maxlength="255" aria-label="Поиск товаров" aria-controls="search-results">
+                <input type="search" name="q" id="search-input" placeholder="Поиск монет в магазине" autocomplete="off" maxlength="255" aria-label="Поиск монет в магазине" aria-controls="search-results">
                 <div id="search-results" class="search-results" aria-live="polite"></div>
             </form>
 
@@ -34,8 +34,8 @@
     </div>
 
     <nav class="mobile-nav" aria-label="Мобильная навигация" data-mobile-nav>
-        <a href="{% url 'home' %}" class="nav-link">Главная</a>
-        <a href="{% url 'catalog:catalog' %}" class="nav-link">Каталог</a>
+        <a href="{% url 'coin_directory' %}" class="nav-link">Справочник монет</a>
+        <a href="{% url 'catalog:catalog' %}" class="nav-link">Магазин монет</a>
         <a href="{% url 'catalog:comparison' %}" class="nav-link">Сравнение <span class="badge-count" data-comparison-count>{{ comparison_ids|length }}</span></a>
         <a href="{% url 'wishlist:list' %}" class="nav-link">Избранное <span class="badge-count" data-wishlist-count>{{ wishlist_count }}</span></a>
         <a href="{% url 'catalog:recently_viewed' %}" class="nav-link">История <span class="badge-count" data-recently-viewed-count>{{ recently_viewed_ids|length }}</span></a>

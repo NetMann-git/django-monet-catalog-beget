@@ -22,6 +22,8 @@ class CatalogQuerySet:
         return queryset.select_related("category").prefetch_related(
             "badges",
             "gallery",
+            "attributes__attribute_type",
+            "attributes__attribute_value",
         )
 
     @staticmethod

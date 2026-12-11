@@ -1,10 +1,10 @@
 {% extends "base.html" %}
-{% block title %}Поиск товаров{% endblock %}
+{% block title %}Поиск монет в магазине{% endblock %}
 {% block content %}
 <div class="container">
-    <h1>Поиск товаров</h1>
+    <h1>Поиск монет в магазине</h1>
     <form action="{% url 'search:search' %}" method="get" role="search">
-        <label for="product-search-query">Название или артикул</label>
+        <label for="product-search-query">Название, год или артикул</label>
         <input id="product-search-query" type="search" name="query" value="{{ search_query|default_if_none:'' }}" maxlength="255">
         <button type="submit">Найти</button>
     </form>
@@ -23,7 +23,7 @@
             {% endif %}
         </nav>
     {% elif search_query %}
-        <p>Товары не найдены.</p>
+        <p>Монеты не найдены.</p>
     {% endif %}
 </div>
 {% endblock %}

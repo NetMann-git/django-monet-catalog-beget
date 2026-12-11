@@ -3,7 +3,6 @@
 Контекст-билдеры для страниц товаров и каталога.
 """
 
-from apps.products.querysets import CatalogQuerySet
 from apps.products.filters import CatalogFilter
 from apps.products.pagination import CatalogPaginator
 
@@ -13,62 +12,16 @@ from apps.products.repository import CatalogRepository
 class CatalogContextBuilder:
     @staticmethod
     def build(request):
-        # 1. Базовый запрос
-        products = CatalogRepository.catalog()
+        from apps.products.models import Category
 
-        # 2. Фильтры
+        base_products = CatalogRepository.catalog()
         filters = CatalogFilter(request.GET)
-        products = filters.apply(products)
-
-        # 3. Пагинация
-        pagination = CatalogPaginator(products, request)
-
-        # 4. Сборка контекста
-        context = CatalogRepository.filters()
-        context.update(filters.context())
-        context.update(pagination.context())
-
-        # Списки ограничены значениями опубликованных автомобилей.
-        from apps.products.models import AttributeValue, ProductAttribute, CarModel
-        from apps.products.filters import FUEL_SLUGS, parse_number
-
-        active_attributes = ProductAttribute.objects.filter(
-            product__is_active=True,
-        )
-        years = AttributeValue.objects.filter(
-            product_attributes__in=active_attributes.filter(
-                attribute_type__slug="year",
-            ),
-        ).values_list("value", flat=True).distinct()
-        context["catalog_years"] = sorted(
-            {int(number) for value in years
-             if (number := parse_number(value)) is not None
-             and number == int(number)},
-            reverse=True,
-        )
-        context["fuel_values"] = AttributeValue.objects.filter(
-            product_attributes__in=active_attributes.filter(
-                attribute_type__slug__in=FUEL_SLUGS,
-            ),
-        ).distinct().order_by("value")
-
-        context["catalog_models"] = CarModel.objects.select_related("brand").all()
-        context["active_filter_count"] = sum(bool(value) for value in (
-            filters.brand, filters.model, filters.year, filters.query, filters.fuel_type,
-            filters.price_min or filters.price_max, filters.mileage_min or filters.mileage_max,
-            filters.engine_volume_min or filters.engine_volume_max,
-            filters.power_min or filters.power_max,
-        ))
-        context["advanced_filters_open"] = any((
-            filters.fuel_type, filters.engine_volume_min,
-            filters.engine_volume_max, filters.power_min, filters.power_max,
-        ))
-        context["preserved_filters"] = [
-            (key, request.GET[key]) for key in (
-                "category", "availability", "transmission", "drive", "condition",
-                "year_min", "year_max",
-            ) if request.GET.get(key)
-        ]
+        products = filters.apply(base_products)
+        categories = Category.objects.filter(
+            pk__in=base_products.order_by().values("category_id"),
+        ).order_by("title")
+        context = filters.context(base_products, categories)
+        context.update(CatalogPaginator(products, request).context())
 
         # 5. Избранное (wishlist)
         if request.user.is_authenticated:

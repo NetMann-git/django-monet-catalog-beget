@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}Типы характеристик автомобилей{% endblock %}
+{% block title %}Типы характеристик монет{% endblock %}
 {% block extra_css %}
 <link rel="stylesheet" href="{% static 'products/css/manage.css' %}">
 {% endblock %}
@@ -13,13 +13,13 @@
         <a href="{% url 'catalog:attribute_type_create' %}" class="btn-primary">+ Добавить тип</a>
     </div>
     <p><a href="{% url 'users:manager_dashboard' %}">← Вернуться в панель менеджера</a></p>
-    <p>Здесь можно управлять типами и их значениями для карточек автомобилей.</p>
+    <p>Здесь можно управлять типами и их значениями для карточек монет.</p>
     {% if types %}
     <table class="product-table">
         <thead>
             <tr>
                 <th>Название</th><th>Код (slug)</th><th>Тип данных</th>
-                <th>Значений</th><th>Автомобилей</th><th>Действия</th>
+                <th>Значений</th><th>Монет</th><th>Действия</th>
             </tr>
         </thead>
         <tbody>

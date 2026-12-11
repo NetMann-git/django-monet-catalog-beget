@@ -7,18 +7,18 @@
     <link rel="stylesheet" type="text/css" href="{% static 'products/css/manage.css' %}">
 {% endblock %}
 
-{% block title %}Управление товарами{% endblock %}
+{% block title %}Монеты в продаже{% endblock %}
 
 {% block content %}
 <div class="manage-container">
     <a href="{% url 'users:manager_dashboard' %}" class="manage-back-link">← Вернуться в панель менеджера</a>
     <div class="manage-header">
-        <h1>📦 Управление товарами</h1>
-        <a href="{% url 'catalog:product_create' %}" class="btn-primary">+ Добавить товар</a>
+        <h1>📦 Монеты в продаже</h1>
+        <a href="{% url 'catalog:product_create' %}" class="btn-primary">+ Добавить монету</a>
     </div>
     
     <div class="manage-header">
-        <span>Всего: {{ total }} товаров</span>
+        <span>Всего монет: {{ total }}</span>
         <form method="get" class="search-form">
             <input type="text" name="search" placeholder="Поиск по названию, артикулу..." value="{{ search }}">
             <button type="submit" class="btn-primary">Найти</button>
@@ -88,7 +88,7 @@
         </div>
     {% else %}
         <div class="empty-message">
-            <p>Товаров не найдено.</p>
+            <p>Монеты не найдены.</p>
         </div>
     {% endif %}
 </div>

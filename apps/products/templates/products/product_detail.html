@@ -1,12 +1,11 @@
 <!-- apps/products/templates/products/product_detail.html -->
 {% extends "base.html" %}
 {% load price_format l10n %}
-{% load equipment_tags %}
 {% load static %}
 {% load thumbnail %}
+{% block title %}{{ product.title }} · Магазин монет{% endblock %}
 
 {% block extra_css %}
-<link rel="stylesheet" href="{% static 'products/css/equipment.css' %}">
 <link rel="stylesheet" href="{% static 'products/css/availability.css' %}">
 <link rel="stylesheet" href="{% static 'products/css/product/product.css' %}">
 <link rel="stylesheet" href="{% static 'products/css/catalog/catalog.css' %}">
@@ -22,7 +21,7 @@
     <nav class="breadcrumbs">
         <a href="/">Главная</a>
         <span>/</span>
-        <a href="/catalog/">Каталог</a>
+        <a href="{% url 'catalog:catalog' %}">Магазин монет</a>
         <span>/</span>
         <span>{{ product.title }}</span>
     </nav>
@@ -33,33 +32,34 @@
         <!-- =======================================
             ГАЛЕРЕЯ ФОТО (горизонтальная)
         ======================================= -->
+        {% with first_photo=gallery_images.0 %}
         <div class="dress-photo">
             <div class="gallery-wrapper">
                 {% if gallery_images %}
                     <div class="gallery-thumbs-vertical">
                         {% if product.image %}
-                            <img src="{% thumbnail product.image 100x75 crop %}"
-                                 data-full="{% thumbnail product.image 800x600 crop %}"
+                            <img src="{% thumbnail product.image 100x75 %}"
+                                 data-full="{% thumbnail product.image 800x600 %}"
                                  class="gallery-thumb-vertical active"
                                  alt="{{ product.title }}">
                         {% endif %}
                         {% for photo in gallery_images %}
-                            <img src="{% thumbnail photo.image 100x75 crop %}"
-                                 data-full="{% thumbnail photo.image 800x600 crop %}"
-                                 class="gallery-thumb-vertical"
+                            <img src="{% thumbnail photo.image 100x75 %}"
+                                 data-full="{% thumbnail photo.image 800x600 %}"
+                                 class="gallery-thumb-vertical{% if forloop.first and not product.image %} active{% endif %}"
                                  alt="{{ photo.alt|default:product.title }}">
                         {% endfor %}
                     </div>
                 {% endif %}
 
                 <div class="main-image-wrapper">
-                    {% if product.image %}
+                    {% if product.image or first_photo %}
                         <img id="main-image"
-                             src="{% thumbnail product.image 800x600 crop %}"
-                             alt="{{ product.title }}"
+                             src="{% thumbnail product.image|default:first_photo.image 800x600 %}"
+                             alt="{{ first_photo.alt|default:product.title }}"
                              class="main-image"
                              style="cursor:pointer;">
-                        {% if gallery_images %}
+                        {% if gallery_images.1 or product.image and gallery_images %}
                             <button class="image-arrow prev-image" id="prev-image-btn">‹</button>
                             <button class="image-arrow next-image" id="next-image-btn">›</button>
                         {% endif %}
@@ -72,22 +72,18 @@
             {% if gallery_images %}
             <div class="gallery-counter">
                 Фото <span id="current-photo">1</span> из <span id="total-photos">
-                    {% with total=gallery_images.count|add:1 %}
-                        {{ total }}
-                    {% endwith %}
+                    {% if product.image %}{{ gallery_images.count|add:1 }}{% else %}{{ gallery_images.count }}{% endif %}
                 </span>
             </div>
             {% endif %}
         </div>
 
+        {% endwith %}
+
         <!-- Информация о товаре -->
         <div class="dress-info">
 
             <h1>{{ product.title }}</h1>
-
-            {% if product.brand %}
-                <div class="product-brand">Марка: <a href="{{ product.brand.get_absolute_url }}">{{ product.brand.name }}</a></div>
-            {% endif %}
 
             {% if product.badges.all %}
             <div class="product-badges">
@@ -116,7 +112,7 @@
 
             <div class="price-block">
                 <span class="price-label">Цена</span>
-                <div class="price">{{ product.price|price_format }} ₽</div>
+                <div class="price">{{ product.price|price_format }} {% if product.currency == "RUB" %}₽{% else %}{{ product.currency }}{% endif %}</div>
             </div>
 
             <div class="product-availability">
@@ -137,7 +133,7 @@
                 ТАБЛИЦА ХАРАКТЕРИСТИК
             ======================================= -->
             <div class="dress-specs">
-                <h2>Общие данные</h2>
+                <h2>Характеристики монеты</h2>
                 <div class="car-detail__spec-grid">
 
                 {% if product.article %}
@@ -158,8 +154,6 @@
                 </div>
             </div>
 
-            <!-- Комплектация -->
-            {% vehicle_equipment product %}
 
             {% if product.description %}
             <section class="description-block">
@@ -193,7 +187,7 @@
     {% endif %}
 
     <!-- =======================================
-        ПОХОЖИЕ АВТОМОБИЛИ
+        Похожие монеты
     ======================================= -->
     {% if similar_products %}
     <section class="similar_products">

@@ -482,7 +482,7 @@ def product_create(request):
 
     context = {
         'form': form,
-        'title': 'Создание товара',
+        'title': 'Добавить монету в магазин',
     }
     return render(request, 'products/product_form.html', context)
 
@@ -509,7 +509,7 @@ def product_edit(request, product_id):
     context = {
         'form': form,
         'product': product,
-        'title': 'Редактирование товара',
+        'title': 'Редактировать монету в магазине',
     }
     return render(request, 'products/product_form.html', context)
 

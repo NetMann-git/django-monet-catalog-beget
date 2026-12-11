@@ -103,6 +103,12 @@ class ProductAttributeForm(forms.ModelForm):
                     number < 0 or number != number.to_integral_value()
                 ):
                     raise forms.ValidationError('Пробег должен быть целым числом от 0.')
+                if kind.slug == 'coin_year' and (
+                    number != number.to_integral_value() or number == 0 or abs(number) > 9999
+                ):
+                    raise forms.ValidationError(
+                        'Введите целый год. Для года до н. э. поставьте минус.',
+                    )
                 cleaned['free_value'] = format(number.normalize(), 'f')
             except forms.ValidationError as error:
                 self.add_error('free_value', error)

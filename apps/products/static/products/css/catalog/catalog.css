@@ -15,3 +15,7 @@
 @import url('_comparison.css');
 @import url('_responsive.css');
 @import url('_catalog-car-card.css');
+
+.product-card .card-image img {
+    object-fit: contain;
+}

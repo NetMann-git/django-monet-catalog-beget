@@ -14,10 +14,9 @@
     <h1>{{ title }}</h1>
     {% if product %}<p><a href="#product-gallery">Добавить фотографии ↓</a></p>{% endif %}
     
-    <p><a href="{% url 'catalog:car_model_list' %}" target="_blank" rel="noopener">Справочник моделей автомобилей ↗</a></p>
     <!-- Кнопка Сохранить вверху -->
     <div style="margin-bottom: 20px;">
-        <button type="submit" form="product-form" class="btn-save">💾 Сохранить товар</button>
+        <button type="submit" form="product-form" class="btn-save">💾 Сохранить монету</button>
         <a href="{% url 'catalog:product_list_manage' %}" class="btn-cancel">Отмена</a>
     </div>
     
@@ -25,7 +24,6 @@
         {% csrf_token %}
         
         {% for field in form %}
-            {% if field.name != 'equipment' %}
             <div class="form-group">
                 <label for="{{ field.id_for_label }}">{{ field.label }}</label>
                 
@@ -43,7 +41,6 @@
                 {% endif %}
                 {{ field.errors }}
             </div>
-            {% endif %}
         {% endfor %}
     </form>
     
@@ -52,7 +49,7 @@
     <!-- ========== ХАРАКТЕРИСТИКИ ========== -->
     {% if product %}
         <div style="margin: 20px 0; padding: 15px; background: #f0f8ff; border-radius: 8px; border: 1px solid #cce5ff;">
-            <h3>🏷️ Характеристики товара</h3>
+            <h3>🏷️ Характеристики монеты</h3>
             
             <div style="margin: 10px 0;">
                 <a href="{% url 'catalog:product_attributes' product.id %}" class="btn-save" style="padding: 8px 20px; font-size: 14px; text-decoration: none; display: inline-block;">
@@ -85,16 +82,9 @@
         </div>
     {% endif %}
 
-    <section class="car-equipment-compact" aria-labelledby="manager-equipment-title">
-        <h3 id="manager-equipment-title">Комплектация</h3>
-        <p class="car-equipment-compact__hint">{{ form.equipment.help_text }}</p>
-        {{ form.equipment.errors }}
-        {{ form.equipment }}
-    </section>
-
     <!-- Кнопка Сохранить внизу -->
     <div style="margin-top: 20px; display: flex; gap: 15px;">
-        <button type="submit" form="product-form" class="btn-save">💾 Сохранить товар</button>
+        <button type="submit" form="product-form" class="btn-save">💾 Сохранить монету</button>
         <a href="{% url 'catalog:product_list_manage' %}" class="btn-cancel">Отмена</a>
     </div>
 </div>

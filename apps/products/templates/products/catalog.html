@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% load static %}
+{% block title %}Магазин монет · MOONeta.ru{% endblock %}
 {% block extra_css %}
 {{ block.super }}
 <link rel="stylesheet" href="{% static 'products/css/catalog/catalog.css' %}">
@@ -9,11 +10,11 @@
 {% endblock %}
 {% block content %}
 <div class="container catalog-compact catalog-sidebar-layout">
-<nav class="breadcrumbs"><a href="/">Главная</a> <span>/</span> <span>Каталог</span></nav>
-<h1>{% if page.title %}{{ page.title }}{% else %}Каталог товаров{% endif %}</h1>
-<p>{% if page.intro %}{{ page.intro }}{% else %}Поиск по товарам, ценам и характеристикам{% endif %}</p>
+<nav class="breadcrumbs"><a href="/">Главная</a> <span>/</span> <span>Магазин монет</span></nav>
+<h1>{% if page.title %}{{ page.title }}{% else %}Магазин монет{% endif %}</h1>
+{% if page.intro %}<p>{{ page.intro }}</p>{% endif %}
 <p id="catalog-request-status" role="status" aria-live="polite"></p>
-<div id="catalog-request-error" role="alert" hidden>Не удалось загрузить товары. <button type="button" id="catalog-retry">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
+<div id="catalog-request-error" role="alert" hidden>Не удалось загрузить монеты. <button type="button" id="catalog-retry">Повторить</button> <a id="catalog-fallback" href="?">Открыть страницу</a></div>
 <div id="catalog-workspace">{% include 'products/_catalog_workspace.html' %}</div>
 </div>
 {% endblock %}

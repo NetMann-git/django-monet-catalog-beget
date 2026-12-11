@@ -16,6 +16,7 @@
         <button type="submit" class="coin-home__search-icon" aria-label="Найти"></button>
       </form>
       {% endif %}
+      <a class="coin-home__nav-link" href="{% url 'catalog:catalog' %}">Магазин</a>
       {% if user.is_authenticated %}
         <a class="coin-home__nav-link" href="{% url 'coin_collection' %}">Моя коллекция</a>
         <a class="coin-home__account" href="{% url 'users:dashboard' %}">Кабинет</a>

@@ -39,21 +39,6 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
         updatePanel();
-        const form = workspace.querySelector('#catalog-filter-form');
-        const brand = form.elements.brand;
-        const model = form.elements.model;
-        const options = Array.from(model.options, option => option.cloneNode(true));
-        function updateModel() {
-            const selected = model.value;
-            model.replaceChildren(...options.filter(option =>
-                !option.value || option.dataset.brand === brand.value
-            ).map(option => option.cloneNode(true)));
-            model.value = Array.from(model.options).some(option => option.value === selected) ? selected : '';
-            model.disabled = !brand.value;
-            model.options[0].textContent = brand.value ? 'Все модели' : 'Сначала выберите марку';
-        }
-        brand.addEventListener('change', updateModel);
-        updateModel();
         workspace.querySelectorAll('.pagination, .catalog-sort-submit').forEach(node => { node.hidden = true; });
         const container = workspace.querySelector('#catalog-products-container');
         const more = workspace.querySelector('#load-more-btn');
@@ -77,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
         workspace.setAttribute('aria-busy', 'true');
         status.textContent = isCoinPeriod
             ? (append ? 'Загружаем ещё монеты…' : 'Обновляем список монет…')
-            : (append ? 'Загружаем ещё автомобили…' : 'Обновляем подборку…');
+            : (append ? 'Загружаем ещё монеты…' : 'Обновляем подборку…');
         const intent = {url: url.href, append, historyMode};
         try {
             const response = await fetch(url, {
@@ -113,7 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 container.dataset.hasNext = String(data.has_next);
                 container.dataset.nextPage = data.next_page || '';
                 workspace.querySelector('#load-more-btn').style.display = data.has_next ? 'block' : 'none';
-                status.textContent = 'Автомобили загружены.';
+                status.textContent = 'Монеты загружены.';
                 if (data.has_next && observer) observer.observe(workspace.querySelector('#catalog-load-sentinel'));
             } else {
                 const fragment = document.createElement('template');
@@ -164,12 +149,9 @@ document.addEventListener('DOMContentLoaded', () => {
         request(url);
     });
     workspace.addEventListener('change', event => {
-        // Brand's own change handler has already cleared an incompatible model.
         const autoSubmit = '[data-catalog-sort-form]:not([data-catalog-manual-filter]) select, ' +
             'select[form="coin-period-filter-form"], select[data-catalog-sort-control], ' +
-            '#catalog-filter-form select[name="brand"], ' +
-            '#catalog-filter-form select[name="model"], ' +
-            '#catalog-filter-form select[name="year"]';
+            '#catalog-filter-form select';
         if (event.target.matches(autoSubmit)) event.target.form.requestSubmit();
     });
     workspace.addEventListener('click', event => {

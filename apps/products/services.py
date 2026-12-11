@@ -10,10 +10,6 @@ from .repository import CatalogRepository
 from .session_service import SessionService
 from apps.products.models import Product
 
-from .constants import (
-    ATTRIBUTE_COLLECTION,
-    ATTRIBUTE_SILHOUETTE,
-)
 
 class ProductService:
 
@@ -83,53 +79,22 @@ class ProductService:
             queryset = CatalogRepository.related(product)
             similar = []
 
-            # Получаем коллекцию и силуэт через ProductAttribute
-            
-            collection_value = ProductService._get_attribute_value(
-                product,
-                ATTRIBUTE_COLLECTION,
-            )
-            
-            silhouette_value = ProductService._get_attribute_value(
-                product,
-                ATTRIBUTE_SILHOUETTE,
-            )
-
-            # 1. Та же коллекция + тот же силуэт
-            if collection_value and silhouette_value:
-                similar = list(
-                    queryset.filter(
-                        attributes__attribute_type__slug=ATTRIBUTE_COLLECTION,
-                        attributes__attribute_value__value=collection_value,
-                    ).filter(
-                        attributes__attribute_type__slug=ATTRIBUTE_SILHOUETTE,
-                        attributes__attribute_value__value=silhouette_value,
-                    ).distinct()[:limit]
-                )
-
-            # 2. Та же коллекция
-            if len(similar) < limit and collection_value:
+            for slug in ("coin_denomination", "coin_country"):
+                value = ProductService._get_attribute_value(product, slug)
+                if value and len(similar) < limit:
+                    ProductService._extend_similar(
+                        similar,
+                        queryset.filter(
+                            attributes__attribute_type__slug=slug,
+                            attributes__attribute_value__value=value,
+                        ),
+                        limit,
+                    )
+            if product.category_id and len(similar) < limit:
                 ProductService._extend_similar(
-                    similar,
-                    queryset.filter(
-                        attributes__attribute_type__slug=ATTRIBUTE_COLLECTION,
-                        attributes__attribute_value__value=collection_value,
-                    ),
-                    limit,
+                    similar, queryset.filter(category_id=product.category_id), limit,
                 )
 
-            # 3. Тот же силуэт
-            if len(similar) < limit and silhouette_value:
-                ProductService._extend_similar(
-                    similar,
-                    queryset.filter(
-                        attributes__attribute_type__slug=ATTRIBUTE_SILHOUETTE,
-                        attributes__attribute_value__value=silhouette_value,
-                    ),
-                    limit,
-                )
-
-            # 4. Любые товары (запасной вариант)
             if len(similar) < limit:
                 ProductService._extend_similar(
                     similar,

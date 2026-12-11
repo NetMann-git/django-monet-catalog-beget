@@ -3,7 +3,7 @@
 
         <main class="catalog-content" id="catalog-results" tabindex="-1">
 
-            <h2 class="catalog-section-title">Товары</h2>
+            <h2 class="catalog-section-title">Монеты в продаже</h2>
 
             <!-- Панель инструментов: количество, очистка, сортировка -->
             <div class="catalog-toolbar">
@@ -11,10 +11,10 @@
                 <div class="catalog-toolbar-left">
 
                     <p class="catalog-count">
-                        Найдено товаров: {{ page_obj.paginator.count }}
+                        Найдено монет: {{ page_obj.paginator.count }}
                     </p>
 
-                    {% if search_query or selected_brand or selected_model or selected_year or selected_fuel_type or selected_price_min or selected_price_max or selected_mileage_min or selected_mileage_max or selected_engine_volume_min or selected_engine_volume_max or selected_power_min or selected_power_max %}
+                    {% if active_filter_count %}
                         <a href="?" class="clear-filters">✕ Очистить все</a>
                     {% endif %}
 
@@ -24,22 +24,11 @@
                 <form method="get" data-catalog-sort-form>
 
                     <!-- Сохранить выбранные условия при смене сортировки. -->
-                    {% if selected_model %}<input type="hidden" name="model" value="{{ selected_model }}">{% endif %}
-                    {% for key, value in preserved_filters %}<input type="hidden" name="{{ key }}" value="{{ value }}">{% endfor %}
-                    {% if selected_brand %}<input type="hidden" name="brand" value="{{ selected_brand }}">{% endif %}
-                    {% if selected_year %}<input type="hidden" name="year" value="{{ selected_year }}">{% endif %}
-                    {% if selected_fuel_type %}<input type="hidden" name="fuel_type" value="{{ selected_fuel_type }}">{% endif %}
-                    {% if selected_price_min %}<input type="hidden" name="price_min" value="{{ selected_price_min }}">{% endif %}
-                    {% if selected_price_max %}<input type="hidden" name="price_max" value="{{ selected_price_max }}">{% endif %}
-                    {% if selected_mileage_min %}<input type="hidden" name="mileage_min" value="{{ selected_mileage_min }}">{% endif %}
-                    {% if selected_mileage_max %}<input type="hidden" name="mileage_max" value="{{ selected_mileage_max }}">{% endif %}
-                    {% if selected_engine_volume_min %}<input type="hidden" name="engine_volume_min" value="{{ selected_engine_volume_min }}">{% endif %}
-                    {% if selected_engine_volume_max %}<input type="hidden" name="engine_volume_max" value="{{ selected_engine_volume_max }}">{% endif %}
-                    {% if selected_power_min %}<input type="hidden" name="power_min" value="{{ selected_power_min }}">{% endif %}
-                    {% if selected_power_max %}<input type="hidden" name="power_max" value="{{ selected_power_max }}">{% endif %}
-                    {% if search_query %}<input type="hidden" name="q" value="{{ search_query }}">{% endif %}
+                    {% for key, value in active_shop_parameters %}
+                        <input type="hidden" name="{{ key }}" value="{{ value }}">
+                    {% endfor %}
 
-                    <select name="sort" aria-label="Сортировка товаров">
+                    <select name="sort" aria-label="Сортировка монет">
                         <option value="">По умолчанию</option>
                         <option value="price_asc" {% if selected_sort == "price_asc" %}selected{% endif %}>Цена ↑</option>
                         <option value="price_desc" {% if selected_sort == "price_desc" %}selected{% endif %}>Цена ↓</option>
@@ -56,14 +45,11 @@
             <!-- Отдельные условия можно снять без сброса остальных. -->
             <div class="active-filters">
                 {% if search_query %}<a class="filter-chip" href="{% catalog_without 'q' %}">Поиск: {{ search_query }} ✕</a>{% endif %}
-                {% if selected_brand %}<a class="filter-chip" href="{% catalog_without 'brand' 'model' %}">Марка: {{ selected_brand_name|default:selected_brand }} ✕</a>{% endif %}
-                {% if selected_model %}<a class="filter-chip" href="{% catalog_without 'model' %}">Модель: {{ selected_model_name|default:selected_model }} ✕</a>{% endif %}
-                {% if selected_year %}<a class="filter-chip" href="{% catalog_without 'year' %}">Год: {{ selected_year }} ✕</a>{% endif %}
+                {% for control in shop_controls %}
+                    {% if control.value %}<a class="filter-chip" href="{% catalog_without control.key %}">{{ control.label }}: {{ control.display }} ✕</a>{% endif %}
+                {% endfor %}
+                {% if selected_badge %}<a class="filter-chip" href="{% catalog_without 'badge' %}">Метка ✕</a>{% endif %}
                 {% if selected_price_min or selected_price_max %}<a class="filter-chip" href="{% catalog_without 'price_min' 'price_max' %}">Цена: {{ selected_price_min|default:'0'|price_format }}–{{ selected_price_max|default:'∞'|price_format }} ₽ ✕</a>{% endif %}
-                {% if selected_mileage_min or selected_mileage_max %}<a class="filter-chip" href="{% catalog_without 'mileage_min' 'mileage_max' %}">Пробег: {{ selected_mileage_min|default:'0' }}–{{ selected_mileage_max|default:'∞' }} км ✕</a>{% endif %}
-                {% if selected_engine_volume_min or selected_engine_volume_max %}<a class="filter-chip" href="{% catalog_without 'engine_volume_min' 'engine_volume_max' %}">Объём: {{ selected_engine_volume_min|default:'0' }}–{{ selected_engine_volume_max|default:'∞' }} л ✕</a>{% endif %}
-                {% if selected_power_min or selected_power_max %}<a class="filter-chip" href="{% catalog_without 'power_min' 'power_max' %}">Мощность: {{ selected_power_min|default:'0' }}–{{ selected_power_max|default:'∞' }} л.с. ✕</a>{% endif %}
-                {% if selected_fuel_type %}<a class="filter-chip" href="{% catalog_without 'fuel_type' %}">Топливо: {{ selected_fuel_name|default:selected_fuel_type }} ✕</a>{% endif %}
             </div>
 
             <!-- Карточки товаров -->

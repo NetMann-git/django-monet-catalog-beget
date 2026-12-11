@@ -21,7 +21,7 @@ AVAILABILITY_OUT_OF_STOCK = "out_of_stock"
 AVAILABILITY_CHOICES = [
     (AVAILABILITY_IN_STOCK, "В наличии"),
     (AVAILABILITY_UNDER_ORDER, "Под заказ"),
-    (AVAILABILITY_LAST_SIZE, "Последний размер"),
+    (AVAILABILITY_LAST_SIZE, "Последний экземпляр"),
     (AVAILABILITY_OUT_OF_STOCK, "Нет в наличии"),
 ]
 

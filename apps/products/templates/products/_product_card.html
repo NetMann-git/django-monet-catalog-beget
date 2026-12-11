@@ -11,8 +11,9 @@
     <a href="{{ product.get_absolute_url }}" class="card-image-link"
        aria-label="Подробнее о {{ product.title }}">
         <div class="card-image">
-            {% if product.image %}
-                <img src="{% thumbnail product.image 400x300 crop %}"
+            {% with cover=product.gallery.all.0.image %}
+            {% if product.image or cover %}
+                <img src="{% thumbnail product.image|default:cover 400x300 %}"
                     alt="{{ product.title }}"
                     itemprop="image"
                     loading="lazy"
@@ -22,6 +23,7 @@
                     <span>Нет фото</span>
                 </div>
             {% endif %}
+            {% endwith %}
 
             <span class="card-image-btn btn btn-primary">Подробнее</span>
 
@@ -45,15 +47,9 @@
 
         <div class="card-specs">
             {% for attr in product.attributes.all %}
-                {% if attr.attribute_type.slug == 'year' %}
-                    <span class="spec">{{ attr.attribute_value.value }} г.</span>
-                {% elif attr.attribute_type.slug == 'mileage' %}
-                    <span class="spec">{{ attr.attribute_value.value }} км</span>
-                {% elif attr.attribute_type.slug == 'transmission' %}
+                {% if attr.attribute_type.slug == 'coin_year' %}
                     <span class="spec">{{ attr.attribute_value.value }}</span>
-                {% elif attr.attribute_type.slug == 'drive' %}
-                    <span class="spec">{{ attr.attribute_value.value }}</span>
-                {% elif attr.attribute_type.slug == 'condition' %}
+                {% elif attr.attribute_type.slug == 'coin_country' or attr.attribute_type.slug == 'coin_denomination' or attr.attribute_type.slug == 'coin_grade' %}
                     <span class="spec">{{ attr.attribute_value.value }}</span>
                 {% endif %}
             {% endfor %}
@@ -61,9 +57,9 @@
 
         <div class="card-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
             <span class="current-price" itemprop="price" content="{{ product.price|unlocalize }}">
-                {{ product.price|price_format }} ₽
+                {{ product.price|price_format }} {% if product.currency == "RUB" %}₽{% else %}{{ product.currency }}{% endif %}
             </span>
-            <meta itemprop="priceCurrency" content="RUB">
+            <meta itemprop="priceCurrency" content="{{ product.currency }}">
         </div>
 
         <div class="card-availability">
