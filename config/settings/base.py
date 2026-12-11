@@ -97,11 +97,6 @@ TEMPLATES = [
                 "django.template.context_processors.request",
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
-                "apps.wishlist.context_processors.wishlist_count",
-                "apps.products.context_processors.comparison_ids",
-                "apps.products.context_processors.recently_viewed_ids",
-                'config.context_processors.theme_context',
-                'apps.recommendations.context_processors.promoted_products',
 
             ],
         },
@@ -281,12 +276,12 @@ LOGGING = {
 # -----------------------------------------------------------------------------
 
 LOGIN_REDIRECT_URL = '/account/dashboard/'
-LOGIN_URL = '/accounts/login/'
+LOGIN_URL = 'users:login'
 LOGOUT_REDIRECT_URL = '/'
 
 # -----------------------------------------------------------------------------
 # Тема оформления сайта
-# Значения: 'default', 'wedding', 'auto', 'construction' и др.
+# Тема для оставшихся служебных шаблонов.
 # -----------------------------------------------------------------------------
 
 CURRENT_THEME = 'auto'

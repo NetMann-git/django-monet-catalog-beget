@@ -4,18 +4,17 @@ from django.conf import settings
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import include, path
+from django.views.generic import RedirectView
 
 from apps.home.coin_home import coin_home
 from apps.products import coin_collection, coin_directory
-from apps.home.legal_views import public_offer, privacy_policy, personal_data_consent
+from .coin_admin import remove_legacy_admin_sections
+
+remove_legacy_admin_sections()
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('smart_selects/', include('smart_selects.urls')),  # ДОБАВИТЬ ЭТУ СТРОКУ
     path('', coin_home, name='home'),
-    path('terms/', public_offer, name='public_offer'),
-    path('privacy/', privacy_policy, name='privacy_policy'),
-    path('consent/', personal_data_consent, name='personal_data_consent'),
     path('coins/', coin_directory.index, name='coin_directory'),
     path('coins/search/', coin_directory.search, name='coin_search'),
     path('coins/type/<int:pk>/details/', coin_directory.type_detail, name='coin_type'),
@@ -29,16 +28,10 @@ urlpatterns = [
     path('coins/collection/specimen/<int:pk>/', coin_collection.specimen_detail, name='coin_collection_specimen'),
     path('coins/collection/specimen/<int:pk>/photo/<slug:side>/', coin_collection.specimen_photo, name='coin_collection_specimen_photo'),
     path('coins/<slug:country_slug>/<slug:period_slug>/', coin_directory.period_detail, name='coin_period'),
-    path('catalog/', include('apps.products.urls')),
-    path('wishlist/', include('apps.wishlist.urls')),
-    path('reviews/', include('apps.reviews.urls')),
-    path('appointments/', include('apps.appointments.urls')),
-    path('size-helper/', include('apps.size_helper.urls')),
+    path('catalog/', RedirectView.as_view(pattern_name='coin_directory')),
+    path('search/', RedirectView.as_view(pattern_name='coin_search', query_string=True)),
+    path('wishlist/', RedirectView.as_view(pattern_name='coin_collection_wishes')),
     path('account/', include('apps.users.urls')),
-    path('account/content/', include('apps.home.urls')),
-    path('search/', include('apps.search.urls')),
-    path('recommendations/', include('apps.recommendations.urls', namespace='recommendations')),
-    path('calculator/', include('apps.calculator.urls')),
 ]
 
 if settings.DEBUG:

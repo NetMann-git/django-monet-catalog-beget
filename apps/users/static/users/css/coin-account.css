@@ -1,0 +1,12 @@
+.coin-home .auth-container {
+    box-sizing: border-box;
+    background: var(--coin-surface);
+    border: 1px solid var(--coin-border);
+    color: var(--coin-ink);
+}
+.coin-home .auth-container :is(h1, h2) { color: var(--coin-ink); }
+.coin-home .auth-container a { color: var(--coin-accent); }
+.coin-home .auth-container .btn-primary { background: var(--coin-accent); color: #fffaf1; }
+.coin-home .auth-container .btn-primary:hover { background: #593927; }
+.coin-account__links { padding-inline-start: 1.15rem; margin-block: 1.2rem; }
+.coin-account__links li + li { margin-top: .45rem; }

@@ -41,20 +41,7 @@ urlpatterns = [
          ),
          name='password_reset_complete'),
     
-    # Продавец
-    path('manager/', views.manager_dashboard, name='manager_dashboard'),
-    path('consultant/', views.consultant_dashboard, name='consultant_dashboard'),
-    path('consultant/calendar/', views.consultant_calendar, name='consultant_calendar'),
-    path('appointment/<int:appointment_id>/update-status/', 
-         views.appointment_update_status, 
-         name='appointment_update_status'),
-    
     path('profile/edit/', views.profile_edit, name='profile_edit'),
-    path('appointments/', views.appointments_history, name='appointments'),
-    path('favorites/', views.favorites_list, name='favorites'),
-    path('reviews/', views.reviews_list, name='reviews'),
-    path('consultant/create-appointment/', views.consultant_create_appointment, name='consultant_create_appointment'),
-
 ]
 
 

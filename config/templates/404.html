@@ -1,11 +1,7 @@
-{% extends "base.html" %}
-
-{% block title %}Page not found{% endblock %}
-
-{% block body_class %}template-404{% endblock %}
-
+{% extends "coins/base.html" %}
+{% block title %}Страница не найдена{% endblock %}
+{% block coin_search %}{% endblock %}
 {% block content %}
-<h1>Page not found</h1>
-
-<h2>Sorry, this page could not be found.</h2>
+<h1>Страница не найдена</h1>
+<p><a href="{% url 'coin_directory' %}">Открыть каталог монет</a></p>
 {% endblock %}

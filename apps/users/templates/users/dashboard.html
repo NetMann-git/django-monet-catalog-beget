@@ -1,92 +1,19 @@
-<!-- apps/users/templates/users/dashboard.html -->
-{% extends "base.html" %}
-{% load static %}
-
-{% block extra_css %}
-    <link rel="stylesheet" type="text/css" href="{% static 'users/css/auth.css' %}">
-    <link rel="stylesheet" type="text/css" href="{% static 'users/css/consultant.css' %}">
-{% endblock %}
-
+{% extends "users/coin_account_base.html" %}
 {% block title %}Личный кабинет{% endblock %}
-
 {% block content %}
-<div class="container">
+<div class="auth-container coin-account">
     <h1>Личный кабинет</h1>
-    <p>Добро пожаловать, <strong>{{ user.username }}</strong>!</p>
-    <p><a href="{% url 'coin_collection' %}">Моя коллекция монет</a></p>
-
-    <!-- Если пользователь продавец, показываем ссылку -->
-    {% if user.profile.role in 'consultant,manager,admin' %}
-        <div style="margin: 20px 0; padding: 15px; background: #f8f9fa; border-radius: 8px;">
-            <a href="{% url 'users:consultant_dashboard' %}" style="color: #c0392b; font-weight: bold; font-size: 18px;">
-                🛍️ Панель продавца
-            </a>
-        </div>
-    {% endif %}
-
-    <!-- Если пользователь менеджер или админ, показываем ссылку на панель менеджера -->
-    {% if user.profile.role in 'manager,admin' %}
-        <div style="margin: 20px 0; padding: 15px; background: #e8eaf6; border-radius: 8px; border-left: 4px solid #3f51b5;">
-            <a href="{% url 'users:manager_dashboard' %}" 
-               style="color: #3f51b5; font-weight: bold; font-size: 18px; text-decoration: none;">
-                📊 Панель менеджера
-            </a>
-            <span style="color: #666; margin-left: 15px; font-size: 14px;">
-                (расширенная статистика)
-            </span>
-        </div>
-    {% endif %}
-
-    <!-- Управление секцией «Наши клиенты» для менеджера, администратора и superuser -->
-    {% if user.is_superuser or user.profile.role == 'manager' or user.profile.role == 'admin' %}
-        <div style="margin: 20px 0; padding: 15px; background: #eef7ee; border-radius: 8px; border-left: 4px solid #2e7d32;">
-            <a href="{% url 'home:client_list_manage' %}"
-               style="color: #2e7d32; font-weight: bold; font-size: 18px; text-decoration: none;">
-                👥 Наши клиенты
-            </a>
-            <span style="color: #666; margin-left: 15px; font-size: 14px;">
-                (создание, редактирование и публикация карточек)
-            </span>
-        </div>
-    {% endif %}
-
-    <!-- Управление секцией «Наша команда» для менеджера, администратора и superuser -->
-    {% if user.is_superuser or user.profile.role == 'manager' or user.profile.role == 'admin' %}
-        <div style="margin: 20px 0; padding: 15px; background: #f7f2e7; border-radius: 8px; border-left: 4px solid #9b762d;">
-            <a href="{% url 'home:team_list_manage' %}" style="color: #79591f; font-weight: bold; font-size: 18px; text-decoration: none;">👤 Наша команда</a>
-            <span style="color: #666; margin-left: 15px; font-size: 14px;">(сотрудники, порядок и публикация)</span>
-        </div>
-    {% endif %}
-
-    <!-- Контактные данные главной страницы -->
-    {% if user.is_superuser or user.profile.role == 'manager' or user.profile.role == 'admin' %}
-        <div style="margin: 20px 0; padding: 15px; background: #eef3f8; border-radius: 8px; border-left: 4px solid #315f8c;">
-            <a href="{% url 'home:contacts_manage' %}" style="color: #315f8c; font-weight: bold; font-size: 18px; text-decoration: none;">☎ Контакты</a>
-            <span style="color: #666; margin-left: 15px; font-size: 14px;">(телефоны, адрес, карта и соцсети)</span>
-        </div>
-    {% endif %}
-
-    <div class="dashboard-stats">
-        <div class="stat-card">
-            <span class="stat-number">{{ appointments_count }}</span>
-            <span class="stat-label">Записей на примерку</span>
-            <a href="{% url 'users:appointments' %}">Посмотреть →</a>
-        </div>
-        <div class="stat-card">
-            <span class="stat-number">{{ favorites_count }}</span>
-            <span class="stat-label">Избранных товаров</span>
-            <a href="{% url 'users:favorites' %}">Посмотреть →</a>
-        </div>
-        <div class="stat-card">
-            <span class="stat-number">{{ reviews_count }}</span>
-            <span class="stat-label">Отзывов</span>
-            <a href="{% url 'users:reviews' %}">Посмотреть →</a>
-        </div>
-    </div>
-
-    <div class="dashboard-menu">
-        <a href="{% url 'users:profile_edit' %}" class="btn">Редактировать профиль</a>
-        <a href="{% url 'catalog:catalog' %}" class="btn-outline">В каталог</a>
-    </div>
+    {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
+    <p>Вы вошли как <strong>{{ user.get_full_name|default:user.username }}</strong>.</p>
+    <ul class="coin-account__links">
+        <li><a href="{% url 'coin_collection' %}">Моя коллекция монет</a></li>
+        <li><a href="{% url 'coin_collection_wishes' %}">Список желаний</a></li>
+        <li><a href="{% url 'users:profile_edit' %}">Редактировать профиль</a></li>
+        {% if user.is_staff %}<li><a href="{% url 'admin:index' %}">Администрирование</a></li>{% endif %}
+    </ul>
+    <form method="post" action="{% url 'users:logout' %}">
+        {% csrf_token %}
+        <button type="submit" class="btn-primary">Выйти</button>
+    </form>
 </div>
 {% endblock %}
