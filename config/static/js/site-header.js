@@ -6,6 +6,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const nav = document.getElementById(toggle.getAttribute('aria-controls'));
     if (!nav) return;
 
+    const updateHeight = () => {
+        document.documentElement.style.setProperty('--shop-header-height', `${header.offsetHeight}px`);
+    };
+    updateHeight();
+    if ('ResizeObserver' in window) {
+        new ResizeObserver(updateHeight).observe(header);
+    }
+
     const mobile = window.matchMedia('(max-width: 48rem)');
     function setMenu(open) {
         header.classList.toggle('mobile-open', open);

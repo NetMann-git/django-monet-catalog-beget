@@ -1,17 +1,17 @@
 <details class="catalog-compact__panel" id="catalog-filter-panel" open>
-    <summary>Фильтры{% if active_filter_count %} · {{ active_filter_count }}{% endif %}</summary>
+    <summary>Фильтры{% if active_filter_count %} <span class="catalog-compact__count" aria-label="Активных условий: {{ active_filter_count }}">{{ active_filter_count }}</span>{% endif %}</summary>
     <form method="get" class="catalog-compact__form" id="catalog-filter-form">
         <input type="hidden" name="sort" value="{{ selected_sort }}">
         {% if selected_badge %}<input type="hidden" name="badge" value="{{ selected_badge }}">{% endif %}
         <div class="catalog-compact__primary">
-            <div>
+            <div class="catalog-compact__query">
                 <label for="catalog-query">Поиск монет</label>
                 <input type="search" name="q" id="catalog-query" value="{{ search_query }}" placeholder="Название, год или артикул" maxlength="255">
             </div>
             {% for control in shop_controls %}
                 <div>
                     <label for="catalog-{{ control.key }}">{{ control.label }}</label>
-                    <select id="catalog-{{ control.key }}" name="{{ control.key }}">
+                    <select id="catalog-{{ control.key }}" name="{{ control.key }}"{% if control.value %} data-filter-active{% endif %}>
                         <option value="">Все варианты</option>
                         {% for value, label in control.options %}
                             <option value="{{ value }}" {% if value == control.value %}selected{% endif %}>{{ label }}</option>
