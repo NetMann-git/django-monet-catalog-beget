@@ -33,7 +33,7 @@
 <section class="coin-detail__panel" aria-labelledby="specimen-sale-title">
   <h2 id="specimen-sale-title">Продажа</h2>
   {% if shop_listing %}
-    <p>{% if shop_listing.is_active %}В продаже{% else %}Черновик{% endif %}</p>
+    <p>{{ shop_listing.shop_status_label }}</p>
     <div class="coin-collection__actions">
       <a href="{% url 'catalog:product_edit' shop_listing.pk %}">Редактировать предложение</a>
       {% if shop_listing.is_active %}<a href="{{ shop_listing.get_absolute_url }}">Открыть в магазине</a>{% endif %}

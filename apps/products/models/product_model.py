@@ -11,6 +11,9 @@ from apps.products.constants import (
     CURRENCY_CHOICES,
     AVAILABILITY_CHOICES,
     AVAILABILITY_IN_STOCK,
+    AVAILABILITY_RESERVED,
+    AVAILABILITY_SOLD,
+    SHOP_CONTACT_STATUSES,
 )
 
 from easy_thumbnails.fields import ThumbnailerImageField
@@ -171,6 +174,20 @@ class Product(models.Model):
 
     def get_absolute_url(self):
         return reverse("catalog:product_detail", kwargs={"slug": self.slug})
+
+    @property
+    def accepts_shop_inquiries(self):
+        return self.is_active and self.availability_status in SHOP_CONTACT_STATUSES
+
+    @property
+    def shop_status_label(self):
+        if not self.is_active:
+            return "Черновик"
+        if self.availability_status in (AVAILABILITY_RESERVED, AVAILABILITY_SOLD):
+            return self.get_availability_status_display()
+        if self.accepts_shop_inquiries:
+            return "В продаже"
+        return self.get_availability_status_display()
 
     @property
     def seo_title(self):

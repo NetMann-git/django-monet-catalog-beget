@@ -1,6 +1,6 @@
 # apps/products/urls.py
 from django.urls import path
-from . import views, gallery_management
+from . import views, gallery_management, shop_contact
 from .encar_import.views import import_encar
 from .encar_import.package_views import package_thumbnail
 from . import category_management
@@ -25,6 +25,9 @@ urlpatterns = [
     
     # Управление товарами (менеджер) - ДОБАВИТЬ ЭТОТ БЛОК
     path("manage/", views.product_list_manage, name="product_list_manage"),
+    path("manage/inquiries/", shop_contact.inquiries, name="shop_inquiries"),
+    path("manage/inquiries/<int:pk>/status/", shop_contact.update_inquiry, name="shop_inquiry_status"),
+    path("contact/<slug:slug>/", shop_contact.contact, name="shop_contact"),
     path("manage/attribute-types/", attribute_management.attribute_type_list_manage,
          name="attribute_type_list_manage"),
     path("manage/attribute-types/create/", attribute_management.attribute_type_create,

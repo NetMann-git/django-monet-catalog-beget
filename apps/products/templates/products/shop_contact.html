@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Связаться по монете · {{ product.title }}{% endblock %}
+{% block content %}
+<div class="container">
+    <p><a href="{{ product.get_absolute_url }}">← К карточке монеты</a></p>
+    <h1>Связаться по монете</h1>
+    <p>{{ product.title }}</p>
+    {% if sent %}
+        <p role="status">Обращение принято. Менеджер сможет связаться с вами по указанному телефону.</p>
+    {% elif form %}
+        <p>Менеджер магазина увидит ваш номер телефона и сообщение.</p>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit" class="btn btn-primary">Отправить обращение</button>
+        </form>
+    {% else %}
+        <p>Монета сейчас недоступна для обращения. {{ product.get_availability_status_display }}.</p>
+    {% endif %}
+</div>
+{% endblock %}

@@ -32,3 +32,12 @@
 .availability-out_of_stock {
     background: #f44336;  /* красный */
 }
+.availability-reserved {
+    background: #f3e5b7;
+    color: #543c12;
+}
+
+.availability-sold {
+    background: #e6e3df;
+    color: #4a423b;
+}

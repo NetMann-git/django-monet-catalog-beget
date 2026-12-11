@@ -70,7 +70,7 @@
             {% elif product.availability_status == 'out_of_stock' %}
                 <span class="availability-badge out-of-stock">❌ Нет в наличии</span>
             {% else %}
-                <span class="availability-badge">{{ product.get_availability_status_display }}</span>
+                <span class="availability-status availability-{{ product.availability_status }}">{{ product.get_availability_status_display }}</span>
             {% endif %}
         </div>
 

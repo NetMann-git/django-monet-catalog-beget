@@ -12,6 +12,7 @@
 {% block content %}
 <div class="manage-container">
     <a href="{% url 'users:manager_dashboard' %}" class="manage-back-link">← Вернуться в панель менеджера</a>
+    <p><a href="{% url 'catalog:shop_inquiries' %}">Обращения по монетам</a></p>
     <div class="manage-header">
         <h1>📦 Монеты в продаже</h1>
         <a href="{% url 'catalog:product_create' %}" class="btn-primary">+ Добавить монету</a>
@@ -58,7 +59,7 @@
                     <td>{{ product.category.title|default:"—" }}</td>
                     <td>
                         <span class="status-badge status-{% if product.is_active %}active{% else %}inactive{% endif %}">
-                            {% if product.is_active %}Активен{% else %}Неактивен{% endif %}
+                            {% if product.is_active %}{{ product.get_availability_status_display }}{% else %}Черновик{% endif %}
                         </span>
                     </td>
                     <td>

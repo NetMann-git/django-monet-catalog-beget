@@ -1,0 +1,83 @@
+"""Public coin inquiries and the shop's manager inbox."""
+
+from django import forms
+from django.core.paginator import Paginator
+from django.http import HttpResponseBadRequest
+from django.shortcuts import get_object_or_404, redirect, render
+from django.views.decorators.cache import never_cache
+from django.views.decorators.http import require_http_methods, require_POST, require_safe
+
+from apps.appointments.forms import CallbackRequestForm
+from apps.appointments.lead_guard import LeadRateLimited, save_lead
+from apps.appointments.models import CallbackRequest
+from apps.users.constants import ROLE_ADMIN, ROLE_MANAGER
+from apps.users.decorators import role_required
+
+from .models import Product
+
+
+SHOP_SOURCE = "coin_shop"
+
+
+class CoinInquiryForm(CallbackRequestForm):
+    name = forms.CharField(max_length=100, label="Ваше имя")
+    comment = forms.CharField(
+        required=False, max_length=2000, label="Сообщение",
+        widget=forms.Textarea(attrs={"rows": 4}),
+    )
+
+    class Meta(CallbackRequestForm.Meta):
+        fields = ("name", "phone", "comment")
+
+
+@never_cache
+@require_http_methods(["GET", "POST"])
+def contact(request, slug):
+    product = get_object_or_404(Product, slug=slug, is_active=True)
+    context = {"product": product}
+    if not product.accepts_shop_inquiries:
+        return render(request, "products/shop_contact.html", context, status=409)
+
+    if request.method == "GET" and request.session.pop("coin_inquiry_product_id", None) == product.pk:
+        context["sent"] = True
+        return render(request, "products/shop_contact.html", context)
+
+    form = CoinInquiryForm(request.POST if request.method == "POST" else None)
+    context["form"] = form
+    if request.method == "POST" and form.is_valid():
+        inquiry = form.save(commit=False)
+        inquiry.product = product
+        inquiry.source = SHOP_SOURCE
+        try:
+            save_lead(request, inquiry)
+        except LeadRateLimited as error:
+            form.add_error(None, str(error))
+            response = render(request, "products/shop_contact.html", context, status=429)
+            response["Retry-After"] = str(error.retry_after)
+            return response
+        request.session["coin_inquiry_product_id"] = product.pk
+        return redirect("catalog:shop_contact", slug=product.slug)
+    return render(request, "products/shop_contact.html", context)
+
+
+@role_required(ROLE_MANAGER, ROLE_ADMIN)
+@never_cache
+@require_safe
+def inquiries(request):
+    queryset = CallbackRequest.objects.filter(source=SHOP_SOURCE).select_related("product")
+    page = Paginator(queryset.order_by("-created_at", "-pk"), 25).get_page(request.GET.get("page"))
+    return render(request, "products/shop_inquiries.html", {
+        "page_obj": page, "statuses": CallbackRequest.STATUS_CHOICES,
+    })
+
+
+@role_required(ROLE_MANAGER, ROLE_ADMIN)
+@require_POST
+def update_inquiry(request, pk):
+    inquiry = get_object_or_404(CallbackRequest, pk=pk, source=SHOP_SOURCE)
+    status = request.POST.get("status")
+    if status not in dict(CallbackRequest.STATUS_CHOICES):
+        return HttpResponseBadRequest()
+    inquiry.status = status
+    inquiry.save(update_fields=["status", "updated_at"])
+    return redirect("catalog:shop_inquiries")

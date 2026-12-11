@@ -122,6 +122,9 @@
             </div>
 
             <div class="dress-actions">
+                {% if product.accepts_shop_inquiries %}
+                    <a href="{% url 'catalog:shop_contact' product.slug %}" class="btn btn-primary">Связаться по монете</a>
+                {% endif %}
                 <a href="{% url 'catalog:catalog' %}" class="car-detail__back">← Вернуться в каталог</a>
             </div>
 
