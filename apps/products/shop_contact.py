@@ -5,6 +5,7 @@ from django.core.paginator import Paginator
 from django.http import HttpResponseBadRequest
 from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.cache import never_cache
+from django.views.decorators.vary import vary_on_headers
 from django.views.decorators.http import require_http_methods, require_POST, require_safe
 
 from apps.appointments.forms import CallbackRequestForm
@@ -31,16 +32,19 @@ class CoinInquiryForm(CallbackRequestForm):
 
 
 @never_cache
+@vary_on_headers("X-Shop-Contact")
 @require_http_methods(["GET", "POST"])
 def contact(request, slug):
     product = get_object_or_404(Product, slug=slug, is_active=True)
+    is_dialog = request.headers.get("X-Shop-Contact") == "dialog"
+    template = "products/_shop_contact_body.html" if is_dialog else "products/shop_contact.html"
     context = {"product": product}
     if not product.accepts_shop_inquiries:
-        return render(request, "products/shop_contact.html", context, status=409)
+        return render(request, template, context, status=409)
 
     if request.method == "GET" and request.session.pop("coin_inquiry_product_id", None) == product.pk:
         context["sent"] = True
-        return render(request, "products/shop_contact.html", context)
+        return render(request, template, context)
 
     form = CoinInquiryForm(request.POST if request.method == "POST" else None)
     context["form"] = form
@@ -52,12 +56,15 @@ def contact(request, slug):
             save_lead(request, inquiry)
         except LeadRateLimited as error:
             form.add_error(None, str(error))
-            response = render(request, "products/shop_contact.html", context, status=429)
+            response = render(request, template, context, status=429)
             response["Retry-After"] = str(error.retry_after)
             return response
+        if is_dialog:
+            return render(request, template, {"product": product, "sent": True})
         request.session["coin_inquiry_product_id"] = product.pk
         return redirect("catalog:shop_contact", slug=product.slug)
-    return render(request, "products/shop_contact.html", context)
+    status = 400 if is_dialog and form.is_bound else 200
+    return render(request, template, context, status=status)
 
 
 @role_required(ROLE_MANAGER, ROLE_ADMIN)

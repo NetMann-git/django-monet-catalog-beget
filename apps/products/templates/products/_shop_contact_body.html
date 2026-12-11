@@ -1,0 +1,12 @@
+{% if sent %}
+    <p role="status">Обращение принято. Менеджер сможет связаться с вами по указанному телефону.</p>
+{% elif form %}
+    <p>Менеджер магазина увидит ваш номер телефона и сообщение.</p>
+    <form method="post" action="{% url 'catalog:shop_contact' product.slug %}" data-shop-contact-form>
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Отправить обращение</button>
+    </form>
+{% else %}
+    <p>Монета сейчас недоступна для обращения. {{ product.get_availability_status_display }}.</p>
+{% endif %}

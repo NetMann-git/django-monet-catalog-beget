@@ -1,0 +1,50 @@
+.shop-contact {
+    box-sizing: border-box;
+    width: min(32rem, calc(100% - 1.5rem));
+    max-height: calc(100% - 1.5rem);
+    padding: clamp(1.15rem, 5vw, 2rem);
+    border: 1px solid #d6bd9c;
+    border-radius: 1rem;
+    color: #34251b;
+    background: #fffaf2;
+    box-shadow: 0 1rem 4rem #20150e55;
+}
+
+.shop-contact::backdrop {
+    background: #21150eb3;
+}
+
+.shop-contact h2 { margin: 0 2.5rem .75rem 0; font-size: 1.5rem; }
+.shop-contact__coin { padding: .65rem .85rem; border-radius: .5rem; background: #f2e7d6; }
+.shop-contact__close {
+    position: absolute;
+    top: .7rem;
+    right: .7rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 0;
+    border-radius: 50%;
+    background: #f2e7d6;
+    color: inherit;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.shop-contact form p { margin: .85rem 0; }
+.shop-contact label { display: block; margin-bottom: .3rem; font-weight: 600; }
+.shop-contact input:not([type="hidden"]), .shop-contact textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: .65rem .75rem;
+    border: 1px solid #af9376;
+    border-radius: .5rem;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+}
+
+.shop-contact textarea { resize: vertical; }
+.shop-contact [aria-invalid="true"] { border-color: #9c2920; }
+.shop-contact .errorlist, .shop-contact [role="alert"] { color: #9c2920; }
+.shop-contact :focus-visible { outline: 2px solid #81552e; outline-offset: 2px; }
+.shop-contact button:disabled { opacity: .65; cursor: wait; }

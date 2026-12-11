@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="{% static 'products/css/catalog/catalog.css' %}">
 <link rel="stylesheet" href="{% static 'reviews/css/reviews.css' %}">
 <link rel="stylesheet" href="{% static 'products/css/product/car-detail.css' %}">
+{% if shop_contact_form %}<link rel="stylesheet" href="{% static 'products/css/product/shop-contact.css' %}">{% endif %}
 {% endblock extra_css %}
 
 {% block content %}
@@ -123,7 +124,7 @@
 
             <div class="dress-actions">
                 {% if product.accepts_shop_inquiries %}
-                    <a href="{% url 'catalog:shop_contact' product.slug %}" class="btn btn-primary">Связаться по монете</a>
+                    <a href="{% url 'catalog:shop_contact' product.slug %}" class="btn btn-primary" data-shop-contact-open>Связаться по монете</a>
                 {% endif %}
                 <a href="{% url 'catalog:catalog' %}" class="car-detail__back">← Вернуться в каталог</a>
             </div>
@@ -310,5 +311,18 @@
 <script src="{% static 'products/js/review_lightbox.js' %}"></script>
 <script src="{% static 'reviews/js/review_vote.js' %}"></script>
 <script src="{% static 'reviews/js/review_filters.js' %}"></script>
+
+{% if shop_contact_form %}
+<dialog class="shop-contact" id="shop-contact-dialog" aria-labelledby="shop-contact-title">
+    <button class="shop-contact__close" type="button" aria-label="Закрыть" data-shop-contact-close>×</button>
+    <h2 id="shop-contact-title">Связаться по монете</h2>
+    <p class="shop-contact__coin">{{ product.title }}</p>
+    <div data-shop-contact-body>
+        {% include "products/_shop_contact_body.html" with form=shop_contact_form %}
+    </div>
+    <p data-shop-contact-error role="alert" hidden></p>
+</dialog>
+<script src="{% static 'products/js/shop-contact.js' %}" defer></script>
+{% endif %}
 
 {% endblock %}

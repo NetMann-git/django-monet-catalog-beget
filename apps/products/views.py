@@ -144,6 +144,10 @@ def recently_viewed_list(request):
 def product_detail(request, slug):
     product = get_object_or_404(Product, slug=slug, is_active=True)
     context = {"product": product, "page": product}
+    if product.accepts_shop_inquiries:
+        from .shop_contact import CoinInquiryForm
+
+        context["shop_contact_form"] = CoinInquiryForm()
     context["car_order_success"] = (
         request.session.pop('car_order_success_product_id', None) == product.pk
     )
