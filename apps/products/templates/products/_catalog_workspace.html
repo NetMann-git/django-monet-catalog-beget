@@ -3,7 +3,7 @@
 
         <main class="catalog-content" id="catalog-results" tabindex="-1">
 
-            <h2 class="catalog-section-title">Автомобили</h2>
+            <h2 class="catalog-section-title">Товары</h2>
 
             <!-- Панель инструментов: количество, очистка, сортировка -->
             <div class="catalog-toolbar">
@@ -11,7 +11,7 @@
                 <div class="catalog-toolbar-left">
 
                     <p class="catalog-count">
-                        Найдено автомобилей: {{ page_obj.paginator.count }}
+                        Найдено товаров: {{ page_obj.paginator.count }}
                     </p>
 
                     {% if search_query or selected_brand or selected_model or selected_year or selected_fuel_type or selected_price_min or selected_price_max or selected_mileage_min or selected_mileage_max or selected_engine_volume_min or selected_engine_volume_max or selected_power_min or selected_power_max %}
@@ -39,7 +39,7 @@
                     {% if selected_power_max %}<input type="hidden" name="power_max" value="{{ selected_power_max }}">{% endif %}
                     {% if search_query %}<input type="hidden" name="q" value="{{ search_query }}">{% endif %}
 
-                    <select name="sort" aria-label="Сортировка автомобилей">
+                    <select name="sort" aria-label="Сортировка товаров">
                         <option value="">По умолчанию</option>
                         <option value="price_asc" {% if selected_sort == "price_asc" %}selected{% endif %}>Цена ↑</option>
                         <option value="price_desc" {% if selected_sort == "price_desc" %}selected{% endif %}>Цена ↓</option>

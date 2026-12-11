@@ -11,7 +11,6 @@
 <link rel="stylesheet" href="{% static 'products/css/product/product.css' %}">
 <link rel="stylesheet" href="{% static 'products/css/catalog/catalog.css' %}">
 <link rel="stylesheet" href="{% static 'reviews/css/reviews.css' %}">
-<link rel="stylesheet" href="{% static 'appointments/css/car_inquiry.css' %}?v=82-68">
 <link rel="stylesheet" href="{% static 'products/css/product/car-detail.css' %}">
 {% endblock extra_css %}
 
@@ -126,15 +125,9 @@
                 </span>
             </div>
 
-            <!-- Заявки по выбранному автомобилю. -->
             <div class="dress-actions">
-                <a href="{% url 'appointments:car_inquiry' product.id %}" class="btn car-inquiry__trigger" id="open-car-inquiry-modal">
-                    Узнать стоимость под ключ
-                </a>
-                <a href="{% url 'appointments:car_inquiry' product.id %}?type=order" class="btn btn-outline car-inquiry__trigger">Заказать это авто</a>
-                <a href="/catalog/" class="car-detail__back">← Вернуться в каталог</a>
+                <a href="{% url 'catalog:catalog' %}" class="car-detail__back">← Вернуться в каталог</a>
             </div>
-
 
         </div>
     </div>
@@ -170,7 +163,7 @@
 
             {% if product.description %}
             <section class="description-block">
-                <h2>Об автомобиле</h2>
+                <h2>Описание</h2>
                 <div class="description">{{ product.description|linebreaks }}</div>
             </section>
             {% endif %}
@@ -204,7 +197,7 @@
     ======================================= -->
     {% if similar_products %}
     <section class="similar_products">
-        <h2 class="similar-title">Похожие автомобили</h2>
+        <h2 class="similar-title">Похожие товары</h2>
         <div class="products-grid">
             {% for similar in similar_products %}
                 {% include "products/_product_card.html" with product=similar %}
@@ -315,26 +308,10 @@
     <div id="review-lightbox-thumbs" class="lightbox-thumbs"></div>
 </div>
 
-<div id="car-inquiry-modal" class="car-inquiry__modal" role="dialog"
-     aria-modal="true" aria-labelledby="car-inquiry-title"{% if not car_order_success %} hidden{% endif %}>
-    <div class="car-inquiry__dialog">
-        <button type="button" class="car-inquiry__close" aria-label="Закрыть форму">×</button>
-        <div id="car-inquiry-content" aria-live="polite">
-            {% if car_order_success %}
-                <h2 id="car-inquiry-title">Спасибо!</h2>
-                <p>Заявка получена. Менеджер свяжется с вами.</p>
-                <a href="{{ product.get_absolute_url }}">Вернуться к автомобилю</a>
-            {% endif %}
-        </div>
-    </div>
-</div>
-
 <!-- Подключаем скрипты галереи и лайтбоксов -->
 <script src="{% static 'products/js/product_gallery.js' %}"></script>
 <script src="{% static 'products/js/review_lightbox.js' %}"></script>
 <script src="{% static 'reviews/js/review_vote.js' %}"></script>
 <script src="{% static 'reviews/js/review_filters.js' %}"></script>
-<script src="{% static 'appointments/js/modal_window.js' %}"></script>
-<script src="{% static 'appointments/js/car_inquiry.js' %}?v=82-68"></script>
 
 {% endblock %}

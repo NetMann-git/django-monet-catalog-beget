@@ -41,6 +41,7 @@ urlpatterns = [
          ),
          name='password_reset_complete'),
     
+    path('manager/', views.manager_dashboard, name='manager_dashboard'),
     path('profile/edit/', views.profile_edit, name='profile_edit'),
 ]
 

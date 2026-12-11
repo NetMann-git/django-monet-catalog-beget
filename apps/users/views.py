@@ -3,6 +3,8 @@ from django.contrib.auth import login
 from django.contrib.auth.decorators import login_required
 from django.shortcuts import redirect, render
 
+from .constants import ROLE_ADMIN, ROLE_MANAGER
+from .decorators import role_required
 from .forms import UserRegistrationForm
 from .models import Profile
 
@@ -52,3 +54,8 @@ def profile_edit(request):
         'user': user,
         'profile': profile
     })
+
+
+@role_required(ROLE_MANAGER, ROLE_ADMIN)
+def manager_dashboard(request):
+    return render(request, 'users/shop_management.html')

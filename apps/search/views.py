@@ -40,7 +40,7 @@ def search(request):
     """
     Страница результатов поиска по товарам (без Wagtail).
     """
-    search_query = request.GET.get("query", None)
+    search_query = request.GET.get("query", request.GET.get("q", "")).strip()[:255]
     page = request.GET.get("page", 1)
 
     # Поиск по товарам

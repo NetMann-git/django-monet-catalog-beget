@@ -4,7 +4,6 @@ from django.conf import settings
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import include, path
-from django.views.generic import RedirectView
 
 from apps.home.coin_home import coin_home
 from apps.products import coin_collection, coin_directory
@@ -28,9 +27,12 @@ urlpatterns = [
     path('coins/collection/specimen/<int:pk>/', coin_collection.specimen_detail, name='coin_collection_specimen'),
     path('coins/collection/specimen/<int:pk>/photo/<slug:side>/', coin_collection.specimen_photo, name='coin_collection_specimen_photo'),
     path('coins/<slug:country_slug>/<slug:period_slug>/', coin_directory.period_detail, name='coin_period'),
-    path('catalog/', RedirectView.as_view(pattern_name='coin_directory')),
-    path('search/', RedirectView.as_view(pattern_name='coin_search', query_string=True)),
-    path('wishlist/', RedirectView.as_view(pattern_name='coin_collection_wishes')),
+    path('smart_selects/', include('smart_selects.urls')),
+    path('catalog/', include('apps.products.urls')),
+    path('search/', include('apps.search.urls')),
+    path('wishlist/', include('apps.wishlist.urls')),
+    path('reviews/', include('apps.reviews.urls')),
+    path('recommendations/', include('apps.recommendations.urls')),
     path('account/', include('apps.users.urls')),
 ]
 

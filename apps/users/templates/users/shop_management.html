@@ -1,0 +1,15 @@
+{% extends "users/coin_account_base.html" %}
+{% block title %}Управление товарами{% endblock %}
+{% block content %}
+<div class="auth-container coin-account">
+    <h1>Управление товарами</h1>
+    <ul class="coin-account__links">
+        <li><a href="{% url 'catalog:product_list_manage' %}">Товары</a></li>
+        <li><a href="{% url 'catalog:category_list_manage' %}">Категории</a></li>
+        <li><a href="{% url 'catalog:brand_list_manage' %}">Марки</a></li>
+        <li><a href="{% url 'catalog:attribute_type_list_manage' %}">Характеристики</a></li>
+        <li><a href="{% url 'catalog:catalog' %}">Открыть товарный каталог</a></li>
+    </ul>
+    <a href="{% url 'users:dashboard' %}">Вернуться в личный кабинет</a>
+</div>
+{% endblock %}

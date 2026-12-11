@@ -1,40 +1,29 @@
-<!-- apps\search\templates\search\search.html -->
-
 {% extends "base.html" %}
-{% load static wagtailcore_tags %}
-
-{% block body_class %}template-searchresults{% endblock %}
-
-{% block title %}Search{% endblock %}
-
+{% block title %}Поиск товаров{% endblock %}
 {% block content %}
-<h1>Search</h1>
-
-<form action="{% url 'search' %}" method="get">
-    <input type="text" name="query"{% if search_query %} value="{{ search_query }}"{% endif %}>
-    <input type="submit" value="Search" class="button">
-</form>
-
-{% if search_results %}
-<ul>
-    {% for result in search_results %}
-    <li>
-        <h4><a href="{% pageurl result %}">{{ result }}</a></h4>
-        {% if result.search_description %}
-        {{ result.search_description }}
-        {% endif %}
-    </li>
-    {% endfor %}
-</ul>
-
-{% if search_results.has_previous %}
-<a href="{% url 'search' %}?query={{ search_query|urlencode }}&amp;page={{ search_results.previous_page_number }}">Previous</a>
-{% endif %}
-
-{% if search_results.has_next %}
-<a href="{% url 'search' %}?query={{ search_query|urlencode }}&amp;page={{ search_results.next_page_number }}">Next</a>
-{% endif %}
-{% elif search_query %}
-No results found
-{% endif %}
+<div class="container">
+    <h1>Поиск товаров</h1>
+    <form action="{% url 'search:search' %}" method="get" role="search">
+        <label for="product-search-query">Название или артикул</label>
+        <input id="product-search-query" type="search" name="query" value="{{ search_query|default_if_none:'' }}" maxlength="255">
+        <button type="submit">Найти</button>
+    </form>
+    {% if search_results %}
+        <ul>
+            {% for result in search_results %}
+                <li><a href="{{ result.get_absolute_url }}">{{ result.title }}</a></li>
+            {% endfor %}
+        </ul>
+        <nav aria-label="Страницы результатов поиска">
+            {% if search_results.has_previous %}
+                <a href="?query={{ search_query|urlencode }}&amp;page={{ search_results.previous_page_number }}">Назад</a>
+            {% endif %}
+            {% if search_results.has_next %}
+                <a href="?query={{ search_query|urlencode }}&amp;page={{ search_results.next_page_number }}">Далее</a>
+            {% endif %}
+        </nav>
+    {% elif search_query %}
+        <p>Товары не найдены.</p>
+    {% endif %}
+</div>
 {% endblock %}

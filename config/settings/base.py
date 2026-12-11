@@ -97,6 +97,10 @@ TEMPLATES = [
                 "django.template.context_processors.request",
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
+                "apps.wishlist.context_processors.wishlist_count",
+                "apps.products.context_processors.comparison_ids",
+                "apps.products.context_processors.recently_viewed_ids",
+                "apps.recommendations.context_processors.promoted_products",
 
             ],
         },

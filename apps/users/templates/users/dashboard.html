@@ -9,6 +9,9 @@
         <li><a href="{% url 'coin_collection' %}">Моя коллекция монет</a></li>
         <li><a href="{% url 'coin_collection_wishes' %}">Список желаний</a></li>
         <li><a href="{% url 'users:profile_edit' %}">Редактировать профиль</a></li>
+        {% if user.is_superuser or user.profile.role == 'manager' or user.profile.role == 'admin' %}
+            <li><a href="{% url 'users:manager_dashboard' %}">Управление товарами</a></li>
+        {% endif %}
         {% if user.is_staff %}<li><a href="{% url 'admin:index' %}">Администрирование</a></li>{% endif %}
     </ul>
     <form method="post" action="{% url 'users:logout' %}">
