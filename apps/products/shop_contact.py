@@ -1,9 +1,11 @@
 """Public coin inquiries and the shop's manager inbox."""
 
 from django import forms
+from django.contrib import messages
 from django.core.paginator import Paginator
 from django.http import HttpResponseBadRequest
 from django.shortcuts import get_object_or_404, redirect, render
+from django.urls import reverse
 from django.views.decorators.cache import never_cache
 from django.views.decorators.vary import vary_on_headers
 from django.views.decorators.http import require_http_methods, require_POST, require_safe
@@ -15,6 +17,7 @@ from apps.users.constants import ROLE_ADMIN, ROLE_MANAGER
 from apps.users.decorators import role_required
 
 from .models import Product
+from .shop_sale import ACTIONS, apply_sale_action, sale_actions
 
 
 SHOP_SOURCE = "coin_shop"
@@ -71,8 +74,12 @@ def contact(request, slug):
 @never_cache
 @require_safe
 def inquiries(request):
-    queryset = CallbackRequest.objects.filter(source=SHOP_SOURCE).select_related("product")
+    queryset = CallbackRequest.objects.filter(source=SHOP_SOURCE).select_related(
+        "product", "product__shop_buyer_inquiry",
+    )
     page = Paginator(queryset.order_by("-created_at", "-pk"), 25).get_page(request.GET.get("page"))
+    for inquiry in page:
+        inquiry.sale_buttons = [(action, ACTIONS[action]) for action in sale_actions(inquiry)]
     return render(request, "products/shop_inquiries.html", {
         "page_obj": page, "statuses": CallbackRequest.STATUS_CHOICES,
     })
@@ -88,3 +95,24 @@ def update_inquiry(request, pk):
     inquiry.status = status
     inquiry.save(update_fields=["status", "updated_at"])
     return redirect("catalog:shop_inquiries")
+
+
+@role_required(ROLE_MANAGER, ROLE_ADMIN)
+@require_POST
+def update_sale(request, pk):
+    action = request.POST.get("action")
+    if action not in ACTIONS:
+        return HttpResponseBadRequest()
+    inquiry = get_object_or_404(
+        CallbackRequest.objects.select_related("product"), pk=pk, source=SHOP_SOURCE,
+    )
+    if apply_sale_action(inquiry, action):
+        messages.success(request, "Статус монеты обновлён.")
+    else:
+        messages.error(request, "Это действие сейчас недоступно. Проверьте статус монеты и обращения.")
+
+    url = reverse("catalog:shop_inquiries")
+    page = request.POST.get("page", "")
+    if page.isascii() and page.isdecimal() and len(page) <= 9:
+        url += f"?page={page}"
+    return redirect(f"{url}#inquiry-{pk}")

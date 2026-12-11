@@ -104,6 +104,26 @@ class Product(models.Model):
         verbose_name='Наличие',
     )
 
+    shop_buyer_inquiry = models.ForeignKey(
+        "appointments.CallbackRequest", on_delete=models.SET_NULL,
+        null=True, blank=True, editable=False, related_name="+",
+    )
+    shop_reserved_from = models.CharField(max_length=20, blank=True, editable=False)
+
+    def save(self, *args, **kwargs):
+        update_fields = kwargs.get("update_fields")
+        if update_fields is None or "availability_status" in update_fields:
+            cleared = set()
+            if self.availability_status not in (AVAILABILITY_RESERVED, AVAILABILITY_SOLD):
+                self.shop_buyer_inquiry_id = None
+                cleared.add("shop_buyer_inquiry")
+            if self.availability_status != AVAILABILITY_RESERVED:
+                self.shop_reserved_from = ""
+                cleared.add("shop_reserved_from")
+            if update_fields is not None:
+                kwargs["update_fields"] = set(update_fields) | cleared
+        return super().save(*args, **kwargs)
+
     short_description = models.TextField(
         blank=True,
         verbose_name="Краткое описание"

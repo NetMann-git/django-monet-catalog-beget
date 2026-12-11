@@ -4,11 +4,30 @@
 <div class="auth-container coin-account">
     <p><a href="{% url 'users:manager_dashboard' %}">← Управление магазином</a></p>
     <h1>Обращения по монетам</h1>
+    {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
     {% for inquiry in page_obj %}
-        <article>
+        <article id="inquiry-{{ inquiry.pk }}">
             <h2>{% if inquiry.product %}<a href="{% url 'catalog:product_edit' inquiry.product_id %}">{{ inquiry.product.title }}</a>{% else %}Карточка монеты удалена{% endif %}</h2>
             <p><time datetime="{{ inquiry.created_at|date:'c' }}">{{ inquiry.created_at|date:'d.m.Y H:i' }}</time> · {{ inquiry.name }} · <a href="tel:{{ inquiry.phone }}">{{ inquiry.phone }}</a></p>
             {% if inquiry.comment %}{{ inquiry.comment|linebreaks }}{% endif %}
+            {% if inquiry.product %}
+                <p>Статус монеты: <strong>{{ inquiry.product.shop_status_label }}</strong>
+                    {% if inquiry.product.shop_buyer_inquiry_id == inquiry.pk %}
+                        · По этому обращению
+                    {% elif inquiry.product.shop_buyer_inquiry %}
+                        · Обращение №{{ inquiry.product.shop_buyer_inquiry_id }} ({{ inquiry.product.shop_buyer_inquiry.name }})
+                    {% endif %}
+                </p>
+                {% if inquiry.sale_buttons %}
+                    <form method="post" action="{% url 'catalog:shop_inquiry_sale' inquiry.pk %}">
+                        {% csrf_token %}
+                        <input type="hidden" name="page" value="{{ page_obj.number }}">
+                        {% for action, label in inquiry.sale_buttons %}
+                            <button type="submit" name="action" value="{{ action }}">{{ label }}</button>
+                        {% endfor %}
+                    </form>
+                {% endif %}
+            {% endif %}
             <form method="post" action="{% url 'catalog:shop_inquiry_status' inquiry.pk %}">
                 {% csrf_token %}
                 <label for="status-{{ inquiry.pk }}">Статус обращения</label>
