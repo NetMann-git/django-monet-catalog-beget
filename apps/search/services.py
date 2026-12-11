@@ -1,6 +1,10 @@
 # apps/search/services.py
 
+from hashlib import sha256
+
 from django.core.cache import cache
+from easy_thumbnails.engine import NoSourceGenerator
+from easy_thumbnails.exceptions import EasyThumbnailsError, InvalidImageFormatError
 from easy_thumbnails.files import get_thumbnailer
 from apps.products.filters import filter_shop_search
 from apps.products.models import Product, Category, Badge, ProductAttribute
@@ -14,19 +18,25 @@ class SearchService:
     @staticmethod
     def _thumbnail_url(product):
         """Use the cover, then the first available gallery photo."""
-        candidates = [product.image]
-        if not product.image or not product.image.storage.exists(product.image.name):
-            candidates = [photo.image for photo in product.gallery.all()]
+        candidates = [product.image, *(photo.image for photo in product.gallery.all())]
         for photo in candidates:
-            if not photo or not photo.storage.exists(photo.name):
+            if not photo:
                 continue
             try:
-                return get_thumbnailer(photo).get_thumbnail({
-                    'size': (144, 108),
-                    'crop': True,
-                }).url
-            except (OSError, ValueError):
+                if not photo.storage.exists(photo.name):
+                    continue
+                try:
+                    thumbnail = get_thumbnailer(photo).get_thumbnail({'size': (144, 108)})
+                    if thumbnail.storage.exists(thumbnail.name):
+                        return thumbnail.url
+                except (InvalidImageFormatError, NoSourceGenerator):
+                    # A broken cover must not hide search results or usable gallery photos.
+                    continue
+                except (EasyThumbnailsError, OSError, ValueError):
+                    pass
                 return photo.url
+            except (OSError, ValueError):
+                continue
         return None
 
     @staticmethod
@@ -41,7 +51,8 @@ class SearchService:
 
     @staticmethod
     def suggest(query, request=None):
-        cache_key = f"search_suggest_coin_shop_{query.casefold()}"
+        query_hash = sha256(query.casefold().encode()).hexdigest()
+        cache_key = f"search_suggest_coin_shop_v199_{query_hash}"
         results = cache.get(cache_key)
         if results is not None:
             return results
@@ -101,7 +112,7 @@ class SearchService:
         attrs = ProductAttribute.objects.filter(
             product__is_active=True, attribute_type__slug__in=COIN_SHOP_ATTRIBUTES,
             attribute_value__isnull=False,
-        ).select_related('product', 'attribute_type', 'attribute_value').all()
+        ).select_related('product', 'attribute_type', 'attribute_value').prefetch_related('product__gallery')
         matched_attrs = []
         for attr in attrs:
             product = attr.product
@@ -130,7 +141,8 @@ class SearchService:
         results = product_results + category_results + badge_results + attribute_results
         results = results[:10]
 
-        cache.set(cache_key, results, 300)
+        if results:
+            cache.set(cache_key, results, 30)
 
         # Сохраняем историю
         if request:

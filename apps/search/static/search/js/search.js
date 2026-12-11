@@ -68,24 +68,30 @@ document.addEventListener('DOMContentLoaded', () => {
         pending = current;
         try {
             const response = await fetch(url, {signal: current.signal});
-            if (!response.ok) return;
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
             const data = await response.json();
             if (pending === current && !current.signal.aborted) render(data);
         } catch (error) {
-            if (error.name !== 'AbortError') console.error('Ошибка поиска по каталогу:', error);
+            if (pending === current && !current.signal.aborted) {
+                show([], 'Подсказки временно недоступны. Нажмите Enter для поиска.');
+            }
         }
     }
 
-    input.addEventListener('input', () => {
+    function suggest() {
         close();
         const query = input.value.trim();
         if (!query || (query.length < 2 && !/^\p{Nd}/u.test(query))) return;
         const url = new URL(form.dataset.suggestUrl, location.origin);
         url.searchParams.set('q', query);
         timer = setTimeout(() => request(url, data => show(data.results || [], 'Ничего не найдено')), 250);
-    });
+    }
+    input.addEventListener('input', suggest);
     input.addEventListener('focus', () => {
-        if (input.value.trim()) return;
+        if (input.value.trim()) {
+            if (!results.childElementCount) suggest();
+            return;
+        }
         close();
         request(form.dataset.popularUrl, data => show((data.popular || []).map(title => {
             const url = new URL(form.action);

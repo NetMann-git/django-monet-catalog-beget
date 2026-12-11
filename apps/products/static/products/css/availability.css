@@ -32,9 +32,10 @@
 .availability-out_of_stock {
     background: #f44336;  /* красный */
 }
-.availability-reserved {
-    background: #f3e5b7;
-    color: #543c12;
+.availability-status.availability-reserved {
+    background: #714017;
+    color: #fff;
+    font-weight: 700;
 }
 
 .availability-sold {
