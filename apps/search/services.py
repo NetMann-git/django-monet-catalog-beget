@@ -52,7 +52,7 @@ class SearchService:
     @staticmethod
     def suggest(query, request=None):
         query_hash = sha256(query.casefold().encode()).hexdigest()
-        cache_key = f"search_suggest_coin_shop_v199_{query_hash}"
+        cache_key = f"search_suggest_coin_shop_v200_{query_hash}"
         results = cache.get(cache_key)
         if results is not None:
             return results
@@ -114,13 +114,15 @@ class SearchService:
             attribute_value__isnull=False,
         ).select_related('product', 'attribute_type', 'attribute_value').prefetch_related('product__gallery')
         matched_attrs = []
+        seen_products = {result["id"] for result in product_results}
         for attr in attrs:
             product = attr.product
-            if not product or not product.is_active:
+            if attr.product_id in seen_products:
                 continue
             if (q in (attr.attribute_type.name or "").casefold() or
                 q in (attr.attribute_value.value or "").casefold()):
                 matched_attrs.append(attr)
+                seen_products.add(attr.product_id)
             if len(matched_attrs) >= 5:
                 break
 
@@ -129,6 +131,7 @@ class SearchService:
             product = attr.product
             attribute_results.append({
                 'type': 'attribute',
+                'id': product.pk,
                 'title': f"{attr.attribute_type.name}: {attr.attribute_value.value}",
                 'product_title': product.title,
                 'url': product.get_absolute_url(),
