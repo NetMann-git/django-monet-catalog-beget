@@ -1,52 +1,38 @@
-<!-- config/templates/includes/header.html -->
 {% load static %}
-<header class="site-header" data-site-header>
-    <div class="header-inner">
-        <a href="{% url 'home' %}" class="nav-link" aria-label="MOONeta.ru — главная"><strong>MOONeta.ru</strong></a>
+<header class="site-header shop-header" data-site-header>
+    <div class="shop-header__inner">
+        <a href="{% url 'home' %}" class="shop-header__brand" aria-label="MOONeta.ru — главная">
+            <img src="{% static 'products/images/mooneta-mark.webp' %}" width="40" height="40" alt="">
+            <span>MOONeta.ru</span>
+        </a>
 
-        <nav class="main-nav" aria-label="Основная навигация">
+        <button type="button" class="shop-header__toggle" aria-expanded="false" aria-controls="shop-navigation" data-mobile-menu-toggle>Меню</button>
+
+        <form id="search-container" class="header-search shop-header__search" role="search" method="get" action="{% url 'catalog:catalog' %}" data-suggest-url="{% url 'search:suggest' %}" data-popular-url="{% url 'search:popular' %}">
+            <input type="search" name="q" id="search-input" placeholder="Поиск монет в магазине" autocomplete="off" maxlength="255" aria-label="Поиск монет в магазине" aria-controls="search-results"{% if request.resolver_match.view_name == 'catalog:catalog' %} value="{{ search_query|default:'' }}"{% endif %}>
+            <button type="submit" class="shop-header__submit" aria-label="Найти монеты">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>
+            </button>
+            <div id="search-results" class="search-results" aria-live="polite"></div>
+        </form>
+
+        {% with current=request.resolver_match.view_name %}
+        <nav class="shop-header__nav" id="shop-navigation" aria-label="Навигация магазина">
             <a href="{% url 'coin_directory' %}" class="nav-link">Справочник монет</a>
-            <a href="{% url 'catalog:catalog' %}" class="nav-link{% if request.resolver_match.namespace == 'catalog' %} is-active{% endif %}">Магазин монет</a>
-            <a href="{% url 'catalog:comparison' %}" class="nav-link">Сравнение <span class="badge-count" id="comparison-count">{{ comparison_ids|length }}</span></a>
-            <a href="{% url 'wishlist:list' %}" class="nav-link">Избранное <span class="badge-count" id="wishlist-count">{{ wishlist_count }}</span></a>
-            <a href="{% url 'catalog:recently_viewed' %}" class="nav-link">История <span class="badge-count" id="recently-viewed-count">{{ recently_viewed_ids|length }}</span></a>
+            <a href="{% url 'catalog:catalog' %}" class="nav-link"{% if current == 'catalog:catalog' %} aria-current="page"{% elif current == 'catalog:product_detail' or current == 'catalog:shop_contact' or current == 'search:search' %} aria-current="location"{% endif %}>Магазин монет</a>
+            <a href="{% url 'catalog:comparison' %}" class="nav-link"{% if current == 'catalog:comparison' %} aria-current="page"{% endif %}>Сравнение <span class="badge-count" id="comparison-count">{{ comparison_ids|length }}</span></a>
+            <a href="{% url 'wishlist:list' %}" class="nav-link"{% if current == 'wishlist:list' %} aria-current="page"{% endif %}>Избранное <span class="badge-count" id="wishlist-count">{{ wishlist_count|default_if_none:"0" }}</span></a>
+            <a href="{% url 'catalog:recently_viewed' %}" class="nav-link"{% if current == 'catalog:recently_viewed' %} aria-current="page"{% endif %}>История <span class="badge-count" id="recently-viewed-count">{{ recently_viewed_ids|length }}</span></a>
             {% if user.is_authenticated %}
-            <a href="{% url 'users:dashboard' %}" class="nav-link">Личный кабинет</a>
-            <form action="{% url 'users:logout' %}" method="post" class="header-logout-form">
-                {% csrf_token %}
-                <button type="submit" class="nav-link">Выйти</button>
-            </form>
+                <a href="{% url 'users:dashboard' %}" class="nav-link"{% if current == 'users:dashboard' %} aria-current="page"{% endif %}>Личный кабинет</a>
+                <form action="{% url 'users:logout' %}" method="post" class="shop-header__logout">
+                    {% csrf_token %}
+                    <button type="submit" class="nav-link">Выйти</button>
+                </form>
             {% else %}
-            <a href="{% url 'users:login' %}" class="nav-link">Войти</a>
+                <a href="{% url 'users:login' %}" class="nav-link"{% if current == 'users:login' %} aria-current="page"{% endif %}>Войти</a>
             {% endif %}
         </nav>
-
-        <div class="header-actions">
-            <form id="search-container" class="header-search" role="search" method="get" action="{% url 'catalog:catalog' %}" data-suggest-url="{% url 'search:suggest' %}" data-popular-url="{% url 'search:popular' %}">
-                <input type="search" name="q" id="search-input" placeholder="Поиск монет в магазине" autocomplete="off" maxlength="255" aria-label="Поиск монет в магазине" aria-controls="search-results">
-                <div id="search-results" class="search-results" aria-live="polite"></div>
-            </form>
-
-            <button type="button" class="mobile-menu-toggle" aria-label="Открыть меню" aria-expanded="false" data-mobile-menu-toggle>
-                <span></span>
-            </button>
-        </div>
+        {% endwith %}
     </div>
-
-    <nav class="mobile-nav" aria-label="Мобильная навигация" data-mobile-nav>
-        <a href="{% url 'coin_directory' %}" class="nav-link">Справочник монет</a>
-        <a href="{% url 'catalog:catalog' %}" class="nav-link">Магазин монет</a>
-        <a href="{% url 'catalog:comparison' %}" class="nav-link">Сравнение <span class="badge-count" data-comparison-count>{{ comparison_ids|length }}</span></a>
-        <a href="{% url 'wishlist:list' %}" class="nav-link">Избранное <span class="badge-count" data-wishlist-count>{{ wishlist_count }}</span></a>
-        <a href="{% url 'catalog:recently_viewed' %}" class="nav-link">История <span class="badge-count" data-recently-viewed-count>{{ recently_viewed_ids|length }}</span></a>
-        {% if user.is_authenticated %}
-        <a href="{% url 'users:dashboard' %}" class="nav-link">Личный кабинет</a>
-        <form action="{% url 'users:logout' %}" method="post" class="header-logout-form">
-            {% csrf_token %}
-            <button type="submit" class="nav-link">Выйти</button>
-        </form>
-        {% else %}
-        <a href="{% url 'users:login' %}" class="nav-link">Войти</a>
-        {% endif %}
-    </nav>
 </header>

@@ -43,7 +43,7 @@
         <link rel="stylesheet" href="{% static 'css/config.css' %}">
         <link rel="stylesheet" href="{% static 'search/css/search.css' %}?v=52">
         <link rel="stylesheet" href="{% static 'css/modal.css' %}">
-        <link rel="stylesheet" href="{% static 'css/header.css' %}?v=53">
+        <link rel="stylesheet" href="{% static 'css/header.css' %}?v=195">
     {% endblock %}
     <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
     {% block extra_css %}{% endblock %}
@@ -98,15 +98,16 @@
 
     {% block global_js %}
         <script src="{% static 'js/config.js' %}"></script>
-        <script src="{% static 'js/site-header.js' %}"></script>
+        <script src="{% static 'js/site-header.js' %}?v=195"></script>
     {% endblock %}
+
+        <script src="{% static 'search/js/search.js' %}?v=52"></script>
 
     {% block extra_js %}
         <script src="{% static 'products/js/utils.js' %}"></script>
         <script src="{% static 'products/js/wishlist.js' %}"></script>
         <script src="{% static 'products/js/comparison.js' %}"></script>
         <script src="{% static 'products/js/recently_viewed.js' %}"></script>
-        <script src="{% static 'search/js/search.js' %}?v=52"></script>
     {% endblock %}
     <script src="{% static 'js/site-tooltips.js' %}?v=82-72" defer></script>
     <script src="{% static 'js/external-links.js' %}" defer></script>

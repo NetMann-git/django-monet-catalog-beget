@@ -1,23 +1,25 @@
-(function () {
-    'use strict';
+document.addEventListener('DOMContentLoaded', () => {
+    const header = document.querySelector('[data-site-header]');
+    const toggle = header?.querySelector('[data-mobile-menu-toggle]');
+    if (!toggle) return;
 
-    document.addEventListener('DOMContentLoaded', function () {
-        const header = document.querySelector('[data-site-header]');
-        const toggle = document.querySelector('[data-mobile-menu-toggle]');
-        if (!header || !toggle) return;
+    const nav = document.getElementById(toggle.getAttribute('aria-controls'));
+    if (!nav) return;
 
-        toggle.addEventListener('click', function () {
-            const open = header.classList.toggle('mobile-open');
-            toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-            toggle.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
-        });
+    const mobile = window.matchMedia('(max-width: 48rem)');
+    function setMenu(open) {
+        header.classList.toggle('mobile-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+    }
 
-        header.querySelectorAll('.mobile-nav a').forEach(function (link) {
-            link.addEventListener('click', function () {
-                header.classList.remove('mobile-open');
-                toggle.setAttribute('aria-expanded', 'false');
-                toggle.setAttribute('aria-label', 'Открыть меню');
-            });
-        });
+    header.classList.add('menu-enhanced');
+    toggle.addEventListener('click', () => setMenu(!header.classList.contains('mobile-open')));
+    mobile.addEventListener('change', () => setMenu(false));
+    header.addEventListener('keydown', event => {
+        if (event.key !== 'Escape' || event.defaultPrevented || !mobile.matches ||
+            !header.classList.contains('mobile-open') || !nav.contains(event.target) && event.target !== toggle) return;
+        event.preventDefault();
+        setMenu(false);
+        toggle.focus();
     });
-}());
+});
