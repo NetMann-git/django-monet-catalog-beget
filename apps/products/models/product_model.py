@@ -20,6 +20,12 @@ class Product(models.Model):
     Обычная Django-модель товара (без Wagtail).
     """
 
+    source_specimen = models.OneToOneField(
+        "CoinSpecimen", on_delete=models.SET_NULL, null=True, blank=True,
+        related_name="shop_listing", editable=False,
+        verbose_name="Экземпляр из коллекции",
+    )
+
     # Основная информация
     title = models.CharField(max_length=255, verbose_name="Название")
     equipment = models.ManyToManyField(
@@ -123,6 +129,8 @@ class Product(models.Model):
     def clean(self) -> None:
         """Reject a model selected from a different brand."""
         super().clean()
+        if self.source_specimen_id and self.is_active and (self.price is None or self.price <= 0):
+            raise ValidationError({"price": "Укажите цену продажи больше нуля перед публикацией."})
         if self.car_model_id and self.car_model.brand_id != self.brand_id:
             raise ValidationError({
                 'car_model': 'Модель должна принадлежать выбранной марке.',

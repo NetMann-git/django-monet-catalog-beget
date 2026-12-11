@@ -12,6 +12,10 @@
 {% block content %}
 <div class="form-container">
     <h1>{{ title }}</h1>
+    {% if product.source_specimen_id and product.source_specimen.owner_id == request.user.id %}
+        <p><a href="{% url 'coin_collection_specimen' product.source_specimen_id %}">← К экземпляру в коллекции</a></p>
+        {% if not product.is_active %}<p>Черновик. Укажите цену продажи и отметьте «Опубликовать в магазине», когда предложение будет готово.</p>{% endif %}
+    {% endif %}
     {% if product %}<p><a href="#product-gallery">Добавить фотографии ↓</a></p>{% endif %}
     
     <!-- Кнопка Сохранить вверху -->

@@ -13,7 +13,7 @@ from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.models import Count, Exists, F, FilteredRelation, OuterRef, Q, Sum
 from django.db.models.functions import TruncMonth
-from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseNotFound, StreamingHttpResponse
+from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseForbidden, HttpResponseNotFound, StreamingHttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.views.decorators.cache import never_cache
@@ -22,6 +22,8 @@ from PIL import Image
 
 from .coin_photos import coin_face_cover
 from .models import CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenPhoto, CoinType, Country, Period
+
+from .specimen_listing import can_list_specimen, create_specimen_listing
 
 
 ISSUE_PERIOD = "coin_type__denomination__currency_system__period"
@@ -815,6 +817,7 @@ def specimen_detail(request, pk):
     specimen = get_object_or_404(
         CoinSpecimen.objects.select_related("issue__coin_type"), pk=pk, owner=request.user,
     )
+    can_sell = can_list_specimen(request.user)
     form = SpecimenForm(instance=specimen)
     photo_errors = {}
     if request.method == "POST":
@@ -823,6 +826,13 @@ def specimen_detail(request, pk):
             if specimen.issue.coin_type_id else reverse("coin_collection_inventory")
         )
         action = request.POST.get("action")
+        if action == "create_listing":
+            if not can_sell:
+                return HttpResponseForbidden()
+            created_listing, created = create_specimen_listing(request.user, pk)
+            if created:
+                messages.success(request, "Черновик создан. Укажите цену продажи перед публикацией.")
+            return redirect("catalog:product_edit", product_id=created_listing.pk)
         if action == "remove":
             specimen.delete()
             return redirect(return_url)
@@ -857,6 +867,8 @@ def specimen_detail(request, pk):
     present = set(specimen.photos.values_list("side", flat=True))
     return render(request, "coins/collection_specimen.html", {
         "specimen": specimen,
+        "can_sell": can_sell,
+        "shop_listing": getattr(specimen, "shop_listing", None) if can_sell else None,
         "form": form,
         "photo_count": len(present),
         "photo_slots": [

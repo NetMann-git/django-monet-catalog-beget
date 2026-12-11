@@ -29,6 +29,24 @@
     </form>
   </details>
 </section>
+{% if can_sell %}
+<section class="coin-detail__panel" aria-labelledby="specimen-sale-title">
+  <h2 id="specimen-sale-title">Продажа</h2>
+  {% if shop_listing %}
+    <p>{% if shop_listing.is_active %}В продаже{% else %}Черновик{% endif %}</p>
+    <div class="coin-collection__actions">
+      <a href="{% url 'catalog:product_edit' shop_listing.pk %}">Редактировать предложение</a>
+      {% if shop_listing.is_active %}<a href="{{ shop_listing.get_absolute_url }}">Открыть в магазине</a>{% endif %}
+    </div>
+  {% else %}
+    <p>В черновик попадут характеристики и копии фотографий экземпляра. Проверьте снимки перед публикацией.</p>
+    <form method="post">
+      {% csrf_token %}
+      <button class="coin-collection__button" type="submit" name="action" value="create_listing">Выставить на продажу</button>
+    </form>
+  {% endif %}
+</section>
+{% endif %}
 <section id="photos" class="coin-detail__panel" aria-labelledby="specimen-photos-title">
   <h2 id="specimen-photos-title">Фотографии экземпляра</h2>
   <p>JPEG, PNG или WebP. До 8 МБ и 25 мегапикселей на снимок.</p>

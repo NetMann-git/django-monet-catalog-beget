@@ -85,6 +85,8 @@ class ProductForm(AutoSlugMixin, ProductModelForm):
             self.fields['badges'].initial = self.instance.badges.all()
             self.fields['slug'].required = False
         self.fields['slug'].widget.attrs['class'] = 'form-control'
+        if self.instance.source_specimen_id and 'is_active' in self.fields:
+            self.fields['is_active'].label = 'Опубликовать в магазине'
 
     class Media:
         extend = False
