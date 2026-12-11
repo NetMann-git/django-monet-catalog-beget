@@ -1,5 +1,5 @@
 /* Scoped product page presentation. Existing interaction hooks are retained. */
-.car-detail { max-width: 1280px; margin: 0 auto; padding: 28px 24px 56px; color: #202b3b; }
+.car-detail { padding-block: 28px 56px; color: #202b3b; }
 .car-detail *, .car-detail *::before, .car-detail *::after { box-sizing: border-box; }
 .car-detail > .breadcrumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; line-height: 1.6; margin-bottom: 24px; }
 .car-detail > .breadcrumbs span { margin: 0; }
@@ -45,7 +45,7 @@
 .car-detail .similar-title, .car-detail > .reviews-section > h2, .car-detail .recently-viewed-header h2 { font-size: 24px; letter-spacing: -.4px; }
 .car-detail a:focus-visible, .car-detail button:focus-visible { outline: 3px solid #467db4; outline-offset: 3px; }
 @media (max-width: 960px) { .car-detail > .dress-detail { grid-template-columns: minmax(0, 1fr); } .car-detail__information { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 600px) { .car-detail { padding: 18px 16px 36px; } .car-detail .dress-info { padding: 20px; border-radius: 16px; } .car-detail__information .dress-specs, .car-detail__information .description-block { padding: 20px; } .car-detail__information { margin-top: 24px; gap: 16px; } .car-detail .recently-viewed-header .btn-clear-history { position: static; transform: none; } .car-detail .recently-viewed-header { gap: 12px; } }
+@media (max-width: 600px) { .car-detail { padding-block: 18px 36px; } .car-detail .dress-info { padding: 20px; border-radius: 16px; } .car-detail__information .dress-specs, .car-detail__information .description-block { padding: 20px; } .car-detail__information { margin-top: 24px; gap: 16px; } .car-detail .recently-viewed-header .btn-clear-history { position: static; transform: none; } .car-detail .recently-viewed-header { gap: 12px; } }
 @media (prefers-reduced-motion: reduce) { .car-detail .dress-actions a { transition: none; } }
 
 /* Full-width information sections; two compact columns of general data. */

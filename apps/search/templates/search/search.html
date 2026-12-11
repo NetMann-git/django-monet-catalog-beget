@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}Поиск монет в магазине{% endblock %}
 {% block content %}
-<div class="container">
+<div class="coin-home__frame">
     <h1>Поиск монет в магазине</h1>
     <form action="{% url 'search:search' %}" method="get" role="search">
         <label for="product-search-query">Название, год или артикул</label>

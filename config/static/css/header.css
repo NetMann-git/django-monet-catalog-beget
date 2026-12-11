@@ -9,15 +9,12 @@
 }
 
 .shop-header__inner {
-    box-sizing: border-box;
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
     grid-template-areas: "brand search" "nav nav";
     align-items: center;
     gap: .55rem 1rem;
-    max-width: 90rem;
-    margin-inline: auto;
-    padding: .55rem clamp(.8rem, 2.45vw, 2.25rem);
+    padding-block: .55rem;
 }
 
 .shop-header__brand {

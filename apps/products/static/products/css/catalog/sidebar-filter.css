@@ -1,9 +1,5 @@
-.container.catalog-sidebar-layout {
-    box-sizing: border-box;
-    width: 100%;
-    max-width: 90rem;
-    margin-inline: auto;
-    padding: 1rem clamp(.8rem, 2.45vw, 2.25rem);
+.catalog-sidebar-layout {
+    padding-block: 1rem;
 }
 
 .catalog-sidebar-layout #catalog-workspace {
