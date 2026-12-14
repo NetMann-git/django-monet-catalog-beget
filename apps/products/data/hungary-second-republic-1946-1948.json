@@ -1,0 +1,622 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "2-filler",
+      "catalog_number": "KM# 529",
+      "fields": {
+        "title": "2 филлера · Герб и колос · 1946–1947",
+        "source_url": "https://en.ucoin.net/coin/hungary-2-filler-1946-1947/?tid=2809",
+        "category": "1",
+        "issue_range": "1946–1947",
+        "metal": "Латунь",
+        "weight_g": "3",
+        "diameter_mm": "17"
+      },
+      "issues": [
+        {
+          "year": 1947,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "2 филлера · Герб и колос · 1947",
+            "mintage_unc": 23865000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "2 филлера · Герб и колос · 1946",
+            "mintage_unc": 13665000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/hungary/second-republic/km-529-obverse.jpg",
+          "source": "https://www.hobbyofkings.com/products/hungary-2-filler-coin-lajos-kossuth-km529-1946-1947",
+          "credit": "Hobby of Kings",
+          "terms_url": "https://www.hobbyofkings.com/cdn/shop/files/Hungary-2-Filler-Coin-Lajos-Kossuth-KM529-1946-1947-4_1024x.jpg",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/hungary/second-republic/km-529-reverse.jpg",
+          "source": "https://www.hobbyofkings.com/products/hungary-2-filler-coin-lajos-kossuth-km529-1946-1947",
+          "credit": "Hobby of Kings",
+          "terms_url": "https://www.hobbyofkings.com/cdn/shop/files/Hungary-2-Filler-Coin-Lajos-Kossuth-KM529-1946-1947-3_1024x.jpg",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "5-filler",
+      "catalog_number": "KM# 535",
+      "fields": {
+        "title": "5 филлеров · Девушка в национальном головном уборе · 1948–1951",
+        "source_url": "https://en.ucoin.net/coin/hungary-5-filler-1948-1951/?tid=2842",
+        "category": "1",
+        "issue_range": "1948–1951",
+        "metal": "Алюминий",
+        "weight_g": "0.6",
+        "diameter_mm": "17"
+      },
+      "issues": [
+        {
+          "year": 1951,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "5 филлеров · Девушка в национальном головном уборе · 1951",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "5 филлеров · Девушка в национальном головном уборе · 1948",
+            "mintage_unc": 24000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/hungary/second-republic/km-535-obverse_reverse.jpg",
+          "source": "https://en.numista.com/4908",
+          "credit": "Numista",
+          "terms_url": "https://en.numista.com/catalogue/examples/pictures/67a90e2c6a547.jpg",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "10-filler",
+      "catalog_number": "KM# 530",
+      "fields": {
+        "title": "10 филлеров · Голубь с оливковой ветвью · 1946–1950",
+        "source_url": "https://en.ucoin.net/coin/hungary-10-filler-1946-1950/?tid=2875",
+        "category": "1",
+        "issue_range": "1946–1950",
+        "metal": "Алюминиевая бронза",
+        "weight_g": "3",
+        "diameter_mm": "19.1"
+      },
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "10 филлеров · Голубь с оливковой ветвью · 1950",
+            "mintage_unc": 8000000
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "10 филлеров · Голубь с оливковой ветвью · 1948",
+            "mintage_unc": 4885000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "10 филлеров · Голубь с оливковой ветвью · 1947",
+            "mintage_unc": 29580000
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "10 филлеров · Голубь с оливковой ветвью · 1946",
+            "mintage_unc": 23565000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/hungary/second-republic/km-530-obverse.jpg",
+          "source": "https://fr.numista.com/8674",
+          "credit": "Numista",
+          "terms_url": "https://en.numista.com/catalogue/photos/hongrie/6a57e58e314780.59781562-original.jpg",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/hungary/second-republic/km-530-reverse.jpg",
+          "source": "https://en.numista.com/8674",
+          "credit": "Numista",
+          "terms_url": "https://en.numista.com/catalogue/photos/hongrie/6a57e58f9af179.40384780-original.jpg",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "10-filler",
+      "catalog_number": "KM# 530a",
+      "fields": {
+        "title": "10 филлеров · Голубь с оливковой ветвью · алюминий · 1950",
+        "source_url": "https://en.numista.com/35742",
+        "category": "1",
+        "issue_range": "1950",
+        "metal": "Алюминий",
+        "weight_g": "0.85",
+        "diameter_mm": "19.2"
+      },
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "10 филлеров · Голубь с оливковой ветвью · алюминий · 1950",
+            "mintage_unc": 830000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/hungary/second-republic/km-530a-obverse.jpg",
+          "source": "https://en.numista.com/35742",
+          "credit": "Numista",
+          "terms_url": "https://en.numista.com/catalogue/photos/hongrie/6a57e59cde8a60.73461310-original.jpg",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/hungary/second-republic/km-530a-reverse.jpg",
+          "source": "https://www.ebay.com/itm/405459295588",
+          "credit": "eBay, фото продавца",
+          "terms_url": "https://i.ebayimg.com/images/g/Q1gAAOSwarVnexc2/s-l400.jpg",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "20-filler",
+      "catalog_number": "KM# 531",
+      "fields": {
+        "title": "20 филлеров · Три колоса · 1946–1950",
+        "source_url": "https://en.ucoin.net/coin/hungary-20-filler-1946-1950/?tid=2916",
+        "category": "1",
+        "issue_range": "1946–1950",
+        "metal": "Алюминиевая бронза",
+        "weight_g": "4",
+        "diameter_mm": "21"
+      },
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "20 филлеров · Три колоса · 1950",
+            "mintage_unc": 6000000
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "20 филлеров · Три колоса · 1948",
+            "mintage_unc": 5180000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "20 филлеров · Три колоса · 1947",
+            "mintage_unc": 18260000
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "20 филлеров · Три колоса · 1946",
+            "mintage_unc": 16560000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/hungary/second-republic/km-531-obverse.jpg",
+          "source": "https://www.hobbyofkings.com/ja-jp/products/hungary-20-filler-coin-km531-1946-1950",
+          "credit": "Hobby of Kings",
+          "terms_url": "https://www.hobbyofkings.com/cdn/shop/files/Hungary-20-Filler-Coin-KM531-1946-1950-2.jpg?v=1739489665&width=1024",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/hungary/second-republic/km-531-reverse.jpg",
+          "source": "https://www.hobbyofkings.com/ja-jp/products/hungary-20-filler-coin-km531-1946-1950",
+          "credit": "Hobby of Kings",
+          "terms_url": "https://www.hobbyofkings.com/cdn/shop/files/Hungary-20-Filler-Coin-KM531-1946-1950.jpg?v=1739489661",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "50-filler",
+      "catalog_number": "KM# 536",
+      "fields": {
+        "title": "50 филлеров · Кузнец · 1948",
+        "source_url": "https://en.ucoin.net/coin/hungary-50-filler-1948/?tid=2954",
+        "category": "1",
+        "issue_range": "1948",
+        "metal": "Алюминий",
+        "weight_g": "1.4",
+        "diameter_mm": "22"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "50 филлеров · Кузнец · 1948",
+            "mintage_unc": 15000000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/hungary/second-republic/km-536-obverse.jpg",
+          "source": "https://www.hobbyofkings.com/en-sg/products/hungary-50-filler-coin-blacksmith-anvil-km536-1948?srsltid=AfmBOor9Q6GygUbKFcxOJ0r7cAAWun0MKA8TbAiKfte8lSR9JdyaX6er",
+          "credit": "Hobby of Kings",
+          "terms_url": "https://www.hobbyofkings.com/cdn/shop/files/Hungary-50-Filler-Coin-Blacksmith-Anvil-KM536-1948-5_1024x.jpg?v=1739479211",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/hungary/second-republic/km-536-reverse.jpg",
+          "source": "https://www.ebay.com/itm/145228490700",
+          "credit": "eBay, фото продавца",
+          "terms_url": "https://i.ebayimg.com/images/g/VEMAAOSwIoBkz0CK/s-l1200.jpg",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "1-forint",
+      "catalog_number": "KM# 532",
+      "fields": {
+        "title": "1 форинт · Герб Венгрии · 1946–1949",
+        "source_url": "https://en.ucoin.net/coin/hungary-1-forint-1946-1949/?tid=2806",
+        "category": "1",
+        "issue_range": "1946–1949",
+        "metal": "Алюминий",
+        "weight_g": "1.5",
+        "diameter_mm": "23.7"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "1 форинт · Герб Венгрии · 1949",
+            "mintage_unc": 17000000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "1 форинт · Герб Венгрии · 1947",
+            "mintage_unc": 2600000
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "1 форинт · Герб Венгрии · 1946",
+            "mintage_unc": 38900000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/hungary/second-republic/km-532-obverse.jpg",
+          "source": "https://www.hobbyofkings.eu/es/products/hungary-1-forint-coin-km532-1946-1949",
+          "credit": "Hobby of Kings",
+          "terms_url": "https://www.hobbyofkings.eu/cdn/shop/files/Hungary-1-Forint-Coin-KM532-1946-1949-2_1024x.jpg?v=1739464073",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/hungary/second-republic/km-532-reverse.jpg",
+          "source": "https://www.hobbyofkings.com/en-sa/products/hungary-1-forint-coin-km532-1946-1949",
+          "credit": "Hobby of Kings",
+          "terms_url": "https://www.hobbyofkings.com/cdn/shop/files/Hungary-1-Forint-Coin-KM532-1946-1949-3_1024x.jpg?v=1739464076",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "2-forint",
+      "catalog_number": "KM# 533",
+      "fields": {
+        "title": "2 форинта · Герб Венгрии · 1946–1947",
+        "source_url": "https://en.ucoin.net/coin/hungary-2-forint-1946-1947/?tid=2993",
+        "category": "1",
+        "issue_range": "1946–1947",
+        "metal": "Алюминий",
+        "weight_g": "2.8",
+        "diameter_mm": "28"
+      },
+      "issues": [
+        {
+          "year": 1947,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "2 форинта · Герб Венгрии · 1947",
+            "mintage_unc": 3500000
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "2 форинта · Герб Венгрии · 1946",
+            "mintage_unc": 10000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/hungary/second-republic/km-533-obverse_reverse.jpg",
+          "source": "https://monetarium.hu/kezdolap/2888-2-forint-1947-bp.html",
+          "credit": "Monetárium",
+          "terms_url": "https://monetarium.hu/3938-large_default/2-forint-1947-bp.jpg",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "5-forint",
+      "catalog_number": "KM# 534",
+      "fields": {
+        "title": "5 форинтов · Лайош Кошут · 1946",
+        "source_url": "https://en.ucoin.net/coin/hungary-5-forint-1946/?tid=3027",
+        "category": "1",
+        "issue_range": "1946",
+        "metal": "Серебро",
+        "composition": "Серебро 835-й пробы",
+        "weight_g": "20",
+        "diameter_mm": "32"
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "5 форинтов · Лайош Кошут · 1946",
+            "mintage_bu": 39802
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Будапешт",
+          "variety": "Новодел ARTEX с датой 1946",
+          "fields": {
+            "title": "5 форинтов · Лайош Кошут · новодел ARTEX с датой 1946",
+            "mintage_proof": 100,
+            "mintage_note": "Новодел по Numista. 1946 — дата на монете."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/hungary/second-republic/km-534-obverse_reverse.jpg",
+          "source": "https://en.numista.com/12869",
+          "credit": "Numista",
+          "terms_url": "https://en.numista.com/sales_archive/pictures/667fc7e082c79.jpg",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "5-forint",
+      "catalog_number": "KM# 534a",
+      "fields": {
+        "title": "5 форинтов · Лайош Кошут · 1947",
+        "source_url": "https://en.ucoin.net/coin/hungary-5-forint-1947/?tid=3028",
+        "category": "1",
+        "issue_range": "1947",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "12",
+        "diameter_mm": "32"
+      },
+      "issues": [
+        {
+          "year": 1947,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "5 форинтов · Лайош Кошут · 1947",
+            "mintage_unc": 10004252,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/hungary/second-republic/km-534a-obverse_reverse.jpg",
+          "source": "https://katzauction.com/lot/952255",
+          "credit": "Katz Auction",
+          "terms_url": "https://katzauction.b-cdn.net/imgs/162/164p_katz77.jpg",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "5-forint",
+      "catalog_number": "KM# 537",
+      "fields": {
+        "title": "5 форинтов · Шандор Петёфи · 100 лет революции 1848 года · 1948",
+        "source_url": "https://en.ucoin.net/coin/hungary-5-forint-1948/?tid=3029",
+        "category": "2",
+        "issue_range": "1948",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "12",
+        "diameter_mm": "32"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "5 форинтов · Шандор Петёфи · 100 лет революции 1848 года · 1948",
+            "mintage_unc": 100000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/hungary/second-republic/km-537-obverse.jpg",
+          "source": "https://cdncoin.com/en-us/products/1948-hungary-silver-5-forint-1948-20250721",
+          "credit": "Canadian Coin & Currency",
+          "terms_url": "https://cdncoin.com/cdn/shop/files/NUM00007938_a.jpg?v=1754485291&width=1200",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/hungary/second-republic/km-537-reverse.jpg",
+          "source": "https://cdncoin.com/en-us/products/1948-hungary-silver-5-forint-1948-20250721",
+          "credit": "Canadian Coin & Currency",
+          "terms_url": "https://cdncoin.com/cdn/shop/files/NUM00007938_b.jpg?v=1754485291&width=1200",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "10-forint",
+      "catalog_number": "KM# 538",
+      "fields": {
+        "title": "10 форинтов · Иштван Сеченьи · 100 лет революции 1848 года · 1948",
+        "source_url": "https://en.ucoin.net/coin/hungary-10-forint-1948/?tid=3051",
+        "category": "2",
+        "issue_range": "1948",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "20",
+        "diameter_mm": "36"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "10 форинтов · Иштван Сеченьи · 100 лет революции 1848 года · 1948",
+            "mintage_unc": 100000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/hungary/second-republic/km-538-obverse.jpg",
+          "source": "https://cdncoin.com/products/1948-hungary-silver-10-forint-1948-20250721",
+          "credit": "Canadian Coin & Currency",
+          "terms_url": "https://cdncoin.com/cdn/shop/files/NUM00007937_a.jpg?v=1754485232",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/hungary/second-republic/km-538-reverse.jpg",
+          "source": "https://cdncoin.com/en-us/products/1948-hungary-silver-10-forint-1948-20250721",
+          "credit": "Canadian Coin & Currency",
+          "terms_url": "https://cdncoin.com/cdn/shop/files/NUM00007937_b.jpg?v=1754485232&width=1200",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "hungary",
+      "period": "ucoin-21",
+      "currency": "forint",
+      "denomination": "20-forint",
+      "catalog_number": "KM# 539",
+      "fields": {
+        "title": "20 форинтов · Михай Танчич · 100 лет революции 1848 года · 1948",
+        "source_url": "https://en.ucoin.net/coin/hungary-20-forint-1948/?tid=3052",
+        "category": "2",
+        "issue_range": "1948",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "28",
+        "diameter_mm": "40"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "Будапешт",
+          "fields": {
+            "title": "20 форинтов · Михай Танчич · 100 лет революции 1848 года · 1948",
+            "mintage_unc": 50000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/hungary/second-republic/km-539-obverse_reverse.jpg",
+          "source": "https://katzauction.com/lot/600899",
+          "credit": "Katz Auction",
+          "terms_url": "https://katzauction.b-cdn.net/imgs/126/126p_msi88.jpg?ver=942829",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    }
+  ]
+}

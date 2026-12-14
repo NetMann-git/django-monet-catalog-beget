@@ -3688,5 +3688,65 @@
         "source": "https://numizmarket.hu/en/catalog/details/45/1818"
       }
     ]
+  },
+  {
+    "country_slug": "hungary",
+    "period_slug": "ucoin-21",
+    "currency": {
+      "slug": "forint",
+      "name": "Форинт"
+    },
+    "denominations": [
+      {
+        "slug": "2-filler",
+        "name": "2 филлера",
+        "source": "https://en.ucoin.net/coin/hungary-2-filler-1946-1947/?tid=2809"
+      },
+      {
+        "slug": "5-filler",
+        "name": "5 филлеров",
+        "source": "https://en.ucoin.net/coin/hungary-5-filler-1948-1951/?tid=2842"
+      },
+      {
+        "slug": "10-filler",
+        "name": "10 филлеров",
+        "source": "https://en.ucoin.net/coin/hungary-10-filler-1946-1950/?tid=2875"
+      },
+      {
+        "slug": "20-filler",
+        "name": "20 филлеров",
+        "source": "https://en.ucoin.net/coin/hungary-20-filler-1946-1950/?tid=2916"
+      },
+      {
+        "slug": "50-filler",
+        "name": "50 филлеров",
+        "source": "https://en.ucoin.net/coin/hungary-50-filler-1948/?tid=2954"
+      },
+      {
+        "slug": "1-forint",
+        "name": "1 форинт",
+        "source": "https://en.ucoin.net/coin/hungary-1-forint-1946-1949/?tid=2806"
+      },
+      {
+        "slug": "2-forint",
+        "name": "2 форинта",
+        "source": "https://en.ucoin.net/coin/hungary-2-forint-1946-1947/?tid=2993"
+      },
+      {
+        "slug": "5-forint",
+        "name": "5 форинтов",
+        "source": "https://en.ucoin.net/coin/hungary-5-forint-1946/?tid=3027"
+      },
+      {
+        "slug": "10-forint",
+        "name": "10 форинтов",
+        "source": "https://en.ucoin.net/coin/hungary-10-forint-1948/?tid=3051"
+      },
+      {
+        "slug": "20-forint",
+        "name": "20 форинтов",
+        "source": "https://en.ucoin.net/coin/hungary-20-forint-1948/?tid=3052"
+      }
+    ]
   }
 ]
