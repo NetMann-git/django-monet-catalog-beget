@@ -2983,5 +2983,85 @@
         "source": "https://en.numista.com/85536"
       }
     ]
+  },
+  {
+    "country_slug": "united_kingdom",
+    "period_slug": "ucoin-11",
+    "currency": {
+      "slug": "pound-sterling",
+      "name": "Фунт стерлингов"
+    },
+    "denominations": [
+      {
+        "slug": "half-pence",
+        "name": "½ пенни",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-2-new-penny-1971-1981/?tid=1808"
+      },
+      {
+        "slug": "1-pence",
+        "name": "1 пенни",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-new-penny-1971-1981/?tid=1797"
+      },
+      {
+        "slug": "2-pence",
+        "name": "2 пенса",
+        "source": "https://en.ucoin.net/coin/united_kingdom-2-new-pence-1971-1981/?tid=1819"
+      },
+      {
+        "slug": "5-pence",
+        "name": "5 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-5-new-pence-1968-1981/?tid=1830"
+      },
+      {
+        "slug": "10-pence",
+        "name": "10 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-10-new-pence-1968-1981/?tid=1844"
+      },
+      {
+        "slug": "50-pence",
+        "name": "50 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-50-new-pence-1969-1981/?tid=1858"
+      },
+      {
+        "slug": "25-pence",
+        "name": "25 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-25-pence-1972/?tid=1911"
+      },
+      {
+        "slug": "3-pence",
+        "name": "3 пенса",
+        "source": "https://en.numista.com/13351"
+      },
+      {
+        "slug": "4-pence",
+        "name": "4 пенса",
+        "source": "https://en.numista.com/13350"
+      },
+      {
+        "slug": "1-sovereign",
+        "name": "1 соверен",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-sovereign-1957-1968/?tid=68855"
+      }
+    ]
+  },
+  {
+    "country_slug": "united_kingdom",
+    "period_slug": "ucoin-11",
+    "currency": {
+      "slug": "pre-decimal-pound-sterling",
+      "name": "Фунт стерлингов (додесятичный)"
+    },
+    "denominations": [
+      {
+        "slug": "1-penny",
+        "name": "1 пенни",
+        "source": "https://en.numista.com/83051"
+      },
+      {
+        "slug": "2-pence",
+        "name": "2 пенса",
+        "source": "https://en.numista.com/83054"
+      }
+    ]
   }
 ]
