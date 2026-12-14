@@ -3218,5 +3218,110 @@
         "source": "https://en.numista.com/13349"
       }
     ]
+  },
+  {
+    "country_slug": "united_kingdom",
+    "period_slug": "ucoin-77",
+    "currency": {
+      "slug": "pre-decimal-pound-sterling",
+      "name": "Фунт стерлингов (додесятичный)"
+    },
+    "denominations": [
+      {
+        "slug": "third-farthing",
+        "name": "⅓ фартинга",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-3-farthing-1913/?tid=10933"
+      },
+      {
+        "slug": "1-farthing",
+        "name": "1 фартинг",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-farthing-1911-1925/?tid=10934"
+      },
+      {
+        "slug": "half-penny",
+        "name": "½ пенни",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-2-penny-1911-1925/?tid=10960"
+      },
+      {
+        "slug": "1-penny",
+        "name": "1 пенни",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-penny-1911-1926/?tid=11019"
+      },
+      {
+        "slug": "3-pence",
+        "name": "3 пенса",
+        "source": "https://en.ucoin.net/coin/united_kingdom-3-pence-1911-1919/?tid=11041"
+      },
+      {
+        "slug": "6-pence",
+        "name": "6 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-6-pence-1911-1920/?tid=11063"
+      },
+      {
+        "slug": "1-shilling",
+        "name": "1 шиллинг",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1911-1919/?tid=11089"
+      },
+      {
+        "slug": "2-shillings",
+        "name": "2 шиллинга (флорин)",
+        "source": "https://en.ucoin.net/coin/united_kingdom-2-shillings-1911-1919/?tid=11115"
+      },
+      {
+        "slug": "half-crown",
+        "name": "½ кроны",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-2-crown-1911-1919/?tid=11140"
+      },
+      {
+        "slug": "1-crown",
+        "name": "1 крона (5 шиллингов)",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-crown-1927-1936/?tid=11166"
+      },
+      {
+        "slug": "half-sovereign",
+        "name": "½ соверена",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-2-pound-1911-1915/?tid=11216"
+      },
+      {
+        "slug": "1-sovereign",
+        "name": "1 соверен",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-pound-1911-1927/?tid=11286"
+      },
+      {
+        "slug": "2-pence",
+        "name": "2 пенса",
+        "source": "https://en.numista.com/23741"
+      },
+      {
+        "slug": "4-pence",
+        "name": "4 пенса",
+        "source": "https://en.numista.com/23742"
+      },
+      {
+        "slug": "2-pounds",
+        "name": "2 фунта",
+        "source": "https://en.numista.com/13257"
+      },
+      {
+        "slug": "5-pounds",
+        "name": "5 фунтов",
+        "source": "https://en.numista.com/13256"
+      }
+    ]
+  },
+  {
+    "country_slug": "united_kingdom",
+    "period_slug": "ucoin-77",
+    "currency": {
+      "slug": "british-trade-dollar",
+      "name": "Британский торговый доллар"
+    },
+    "denominations": [
+      {
+        "slug": "1-dollar",
+        "name": "1 доллар",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-dollar-1895-1935/?tid=72513"
+      }
+    ]
   }
 ]

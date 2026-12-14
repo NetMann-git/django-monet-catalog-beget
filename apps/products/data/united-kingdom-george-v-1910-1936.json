@@ -1,0 +1,4387 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "third-farthing",
+      "catalog_number": "KM# 823",
+      "fields": {
+        "title": "⅓ фартинга · Корона и номинал",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-3-farthing-1913/?tid=10933",
+        "category": "1",
+        "issue_range": "1913",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "0.95",
+        "diameter_mm": "15",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "⅓ фартинга · Корона и номинал · 1913",
+            "mintage_unc": 288000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-823-obverse_reverse.jpg",
+          "source": "https://www.cgb.fr/royaume-uni-1-3-farthing-georges-v-1913-sup%2Cfwo_185784%2Ca.html",
+          "terms_url": "https://images3.cgb.fr/images/monde/fwo_185784.jpg",
+          "credit": "CGB",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-farthing",
+      "catalog_number": "KM# 808",
+      "fields": {
+        "title": "1 фартинг · Британия · 1911–1925",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-farthing-1911-1925/?tid=10934",
+        "category": "1",
+        "issue_range": "1911–1925",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2.8",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1925",
+            "mintage_unc": 12634697
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1924",
+            "mintage_unc": 8733414
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1923",
+            "mintage_unc": 8034457
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1922",
+            "mintage_unc": 9956983
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1921",
+            "mintage_unc": 9469097
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1920",
+            "mintage_unc": 11480536
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1919",
+            "mintage_unc": 15089425
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1918",
+            "mintage_unc": 19362818
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1917",
+            "mintage_unc": 21434844
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1916",
+            "mintage_unc": 10993325
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1915",
+            "mintage_unc": 7129254
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1914",
+            "mintage_unc": 6127988
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1913",
+            "mintage_unc": 4184320
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1912",
+            "mintage_unc": 7679760
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1911–1925 · 1911",
+            "mintage_unc": 5196800
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-808-obverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-bronze-farthing-george-v-km-808-1-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/farthing-george-v-1918-uk-o-34748.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-808-reverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-bronze-farthing-george-v-km-808-1-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/farthing-george-v-1918-uk-r-34748.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-farthing",
+      "catalog_number": "KM# 825",
+      "fields": {
+        "title": "1 фартинг · Британия · 1926–1936",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-farthing-1926-1936/?tid=10949",
+        "category": "1",
+        "issue_range": "1926–1936",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2.8",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1936",
+            "mintage_unc": 9734400
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1935",
+            "mintage_unc": 2227200
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1934",
+            "mintage_unc": 3052800
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1933",
+            "mintage_unc": 4560000
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1932",
+            "mintage_unc": 9292800
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1931",
+            "mintage_unc": 6595200
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1930",
+            "mintage_unc": 4195200
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1929",
+            "mintage_unc": 8419200
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1928",
+            "mintage_unc": 11625600
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1927",
+            "mintage_unc": 7868355
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Британия · 1926–1936 · 1926",
+            "mintage_unc": 9792397
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-825-obverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-bronze-farthing-george-v-km-825-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/farthing-george-v-1935-uk-o-35427.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-825-reverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-bronze-farthing-george-v-km-825-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/farthing-george-v-1935-uk-r-35427.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-penny",
+      "catalog_number": "KM# 809",
+      "fields": {
+        "title": "½ пенни · Британия · 1911–1925",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-penny-1911-1925/?tid=10960",
+        "category": "1",
+        "issue_range": "1911–1925",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "5.7",
+        "diameter_mm": "25.5",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1925",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Общий тираж с KM# 824 — 12 216 100. Разбивка по типам не установлена (Numista)."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1924",
+            "mintage_unc": 13971038
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1923",
+            "mintage_unc": 12266282
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1922",
+            "mintage_unc": 10734964
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1921",
+            "mintage_unc": 28027293
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1920",
+            "mintage_unc": 35146793
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1919",
+            "mintage_unc": 28104001
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1918",
+            "mintage_unc": 22321072
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1917",
+            "mintage_unc": 38245436
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1916",
+            "mintage_unc": 39386143
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1915",
+            "mintage_unc": 21563040
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1914",
+            "mintage_unc": 20289111
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1913",
+            "mintage_unc": 17476480
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1912",
+            "mintage_unc": 21185920
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1911–1925 · 1911",
+            "mintage_unc": 12570880
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-809-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img9&image=76-809&desc=Great%20Britain%20km809%201/2%20Penny%20(1911-1925)&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img9/76-809.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-penny",
+      "catalog_number": "KM# 824",
+      "fields": {
+        "title": "½ пенни · Британия · 1925–1927",
+        "source_url": "https://en.numista.com/7173",
+        "category": "1",
+        "issue_range": "1925–1927",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "5.7",
+        "diameter_mm": "25.5",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1925–1927 · 1927",
+            "mintage_unc": 15589600,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1925–1927 · 1926",
+            "mintage_unc": 6712300,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1925–1927 · 1925",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Общий тираж с KM# 809 — 12 216 100. Разбивка по типам не установлена (Numista)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-824-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/11123-12-penny-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum11123-gran-bretana-12-penny-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-penny",
+      "catalog_number": "KM# 837",
+      "fields": {
+        "title": "½ пенни · Британия · 1928–1936",
+        "source_url": "https://en.numista.com/4004",
+        "category": "1",
+        "issue_range": "1928–1936",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "5.7",
+        "diameter_mm": "25.5",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1928–1936 · 1936",
+            "mintage_unc": 23008800,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1928–1936 · 1935",
+            "mintage_unc": 12180000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1928–1936 · 1934",
+            "mintage_unc": 7704000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1928–1936 · 1933",
+            "mintage_unc": 10560000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1928–1936 · 1932",
+            "mintage_unc": 14448000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1928–1936 · 1931",
+            "mintage_unc": 16137600,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1928–1936 · 1930",
+            "mintage_unc": 12532800,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1928–1936 · 1929",
+            "mintage_unc": 25680000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Британия · 1928–1936 · 1928",
+            "mintage_unc": 20935200,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-837-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/8084-12-penny-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum8084-gran-bretana-12-penny-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 810",
+      "fields": {
+        "title": "1 пенни · Британия · 1911–1926",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-penny-1911-1926/?tid=11019",
+        "category": "1",
+        "issue_range": "1911–1926",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "9.45",
+        "diameter_mm": "30.8",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1926",
+            "mintage_unc": 4498519
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1922",
+            "mintage_unc": 16346711
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1921",
+            "mintage_unc": 129717693
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1920",
+            "mintage_unc": 124693485
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Kings Norton, Бирмингем",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1919 · KN",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Heaton, Бирмингем",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1919 · H",
+            "mintage_unc": 5209600
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1919",
+            "mintage_unc": 113761090
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Kings Norton, Бирмингем",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1918 · KN",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Heaton, Бирмингем",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1918 · H",
+            "mintage_unc": 3660800
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1918",
+            "mintage_unc": 84227372
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1917",
+            "mintage_unc": 107905436
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1916",
+            "mintage_unc": 86411165
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1915",
+            "mintage_unc": 47310807
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1914",
+            "mintage_unc": 50820997
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1913",
+            "mintage_unc": 65497872
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Heaton, Бирмингем",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1912 · H",
+            "mintage_unc": 16800000
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1912",
+            "mintage_unc": 48306048
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1911–1926 · 1911",
+            "mintage_unc": 23079168
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-810-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/6491-1-penny-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum6491-gran-bretana-1-penny-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 826",
+      "fields": {
+        "title": "1 пенни · Британия",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-penny-1927/?tid=11032",
+        "category": "1",
+        "issue_range": "1927",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "9.45",
+        "diameter_mm": "30.8",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1927",
+            "mintage_unc": 60989561
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-826-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/8083-1-penny-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum8083-gran-bretana-1-penny-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 838",
+      "fields": {
+        "title": "1 пенни · Британия · 1928–1936",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-penny-1928-1936/?tid=11033",
+        "category": "1",
+        "issue_range": "1928–1936",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "9.45",
+        "diameter_mm": "30.8",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1928–1936 · 1936",
+            "mintage_unc": 154296000
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1928–1936 · 1935",
+            "mintage_unc": 56070000
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1928–1936 · 1934",
+            "mintage_unc": 13965600
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1928–1936 · 1933",
+            "mintage_bu": 7
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1928–1936 · 1932",
+            "mintage_unc": 8277600
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1928–1936 · 1931",
+            "mintage_unc": 19843200
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1928–1936 · 1930",
+            "mintage_unc": 29097600
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1928–1936 · 1929",
+            "mintage_unc": 49132800
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1928–1936 · 1928",
+            "mintage_unc": 50178000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-838-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/6362-1-penny-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum6362-gran-bretana-1-penny-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "3-pence",
+      "catalog_number": "KM# 813",
+      "fields": {
+        "title": "3 пенса · Коронованный номинал · 1911–1919",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-3-pence-1911-1919/?tid=11041",
+        "category": "1",
+        "issue_range": "1911–1919",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "1.41",
+        "diameter_mm": "16",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1911–1919 · 1919",
+            "mintage_unc": 16845687,
+            "mintage_proof": 1258
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1911–1919 · 1918",
+            "mintage_unc": 20630909,
+            "mintage_proof": 1375
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1911–1919 · 1917",
+            "mintage_unc": 21662490,
+            "mintage_proof": 1237
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1911–1919 · 1916",
+            "mintage_unc": 18555201,
+            "mintage_proof": 1128
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1911–1919 · 1915",
+            "mintage_unc": 5450617,
+            "mintage_proof": 1293
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1911–1919 · 1914",
+            "mintage_unc": 6733584,
+            "mintage_proof": 982
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1911–1919 · 1913",
+            "mintage_unc": 7143242,
+            "mintage_proof": 1228
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1911–1919 · 1912",
+            "mintage_unc": 8932825,
+            "mintage_proof": 1246
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1911–1919 · 1911",
+            "mintage_unc": 5841084,
+            "mintage_proof": 7991
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-813-obverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-silver-3-pence-george-v-2nd-issue-km-813-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/3-pence-george-v-2nd-issue-1914-prooflike-uk-o-34956.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-813-reverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-silver-3-pence-george-v-2nd-issue-km-813-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/3-pence-george-v-2nd-issue-1914-prooflike-uk-r-34956.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "3-pence",
+      "catalog_number": "KM# 813a",
+      "fields": {
+        "title": "3 пенса · Коронованный номинал · 1920–1927",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-3-pence-1920-1927/?tid=11050",
+        "category": "1",
+        "issue_range": "1920–1927",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "1.41",
+        "diameter_mm": "16",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1920–1927 · 1927",
+            "mintage_proof": 1690
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1920–1927 · 1926",
+            "mintage_unc": 4107910,
+            "mintage_proof": 1504
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1920–1927 · 1925",
+            "mintage_unc": 3731859,
+            "mintage_proof": 1438
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1920–1927 · 1924",
+            "mintage_proof": 1515
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1920–1927 · 1923",
+            "mintage_proof": 1430
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1920–1927 · 1922",
+            "mintage_unc": 7979998,
+            "mintage_proof": 1373
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1920–1927 · 1921",
+            "mintage_unc": 8749301,
+            "mintage_proof": 1386
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · 1920–1927 · 1920",
+            "mintage_unc": 16703597
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-813a-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/15044-3-pence-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum15044-reino-unido-3-pence-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "3-pence",
+      "catalog_number": "KM# 831",
+      "fields": {
+        "title": "3 пенса · Дубовые ветви · 1927–1936",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-3-pence-1927-1936/?tid=11055",
+        "category": "1",
+        "issue_range": "1927–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "1.41",
+        "diameter_mm": "16.25",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Дубовые ветви · 1927–1936 · 1936",
+            "mintage_unc": 3238670
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Дубовые ветви · 1927–1936 · 1935",
+            "mintage_unc": 7027654
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Дубовые ветви · 1927–1936 · 1934",
+            "mintage_unc": 7405954
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Дубовые ветви · 1927–1936 · 1933",
+            "mintage_unc": 5578541
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Дубовые ветви · 1927–1936 · 1932",
+            "mintage_unc": 5887325
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Дубовые ветви · 1927–1936 · 1931",
+            "mintage_unc": 6251936
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Дубовые ветви · 1927–1936 · 1930",
+            "mintage_unc": 1319412
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Дубовые ветви · 1927–1936 · 1928",
+            "mintage_unc": 1302106
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Дубовые ветви · 1927–1936 · 1927",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-831-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/6346-3-pence-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum6346-gran-bretana-3-pence-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "6-pence",
+      "catalog_number": "KM# 815",
+      "fields": {
+        "title": "6 пенсов · Коронованный номинал · 1911–1920",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-6-pence-1911-1920/?tid=11063",
+        "category": "1",
+        "issue_range": "1911–1920",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "2.83",
+        "diameter_mm": "19",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1920",
+            "mintage_unc": 14136287
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1919",
+            "mintage_unc": 13375447
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1918",
+            "mintage_unc": 27558743
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1917",
+            "mintage_unc": 7725475
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1916",
+            "mintage_unc": 22207178
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1915",
+            "mintage_unc": 15694597
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1914",
+            "mintage_unc": 22714602
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1913",
+            "mintage_unc": 7499833
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1912",
+            "mintage_unc": 10984129
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1911–1920 · 1911",
+            "mintage_unc": 9155310,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-815-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/12398-6-pence-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum12398-837170-reino-unido-6-pence-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "6-pence",
+      "catalog_number": "KM# 815a",
+      "fields": {
+        "title": "6 пенсов · Коронованный номинал · 1921–1926",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-6-pence-1921-1926/?tid=11073",
+        "category": "1",
+        "issue_range": "1921–1926",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "2.83",
+        "diameter_mm": "19",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1921–1926 · 1926",
+            "mintage_unc": 21809621
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1921–1926 · 1925",
+            "mintage_unc": 12720558
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1921–1926 · 1924",
+            "mintage_unc": 17444218
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1921–1926 · 1923",
+            "mintage_unc": 6382793
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1921–1926 · 1922",
+            "mintage_unc": 16878890
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коронованный номинал · 1921–1926 · 1921",
+            "mintage_unc": 30339741
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-815a-obverse.jpg",
+          "source": "https://www.numiscorner.com/products/918968-coin-great-britain-george-v-6-pence-1925-vf-20-25-silver-km-815a-1",
+          "terms_url": "https://www.numiscorner.com/cdn/shop/files/918968A.jpg",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-815a-reverse.jpg",
+          "source": "https://www.numiscorner.com/products/918968-coin-great-britain-george-v-6-pence-1925-vf-20-25-silver-km-815a-1",
+          "terms_url": "https://www.numiscorner.com/cdn/shop/files/918968R_400x400@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "6-pence",
+      "catalog_number": "KM# 828",
+      "fields": {
+        "title": "6 пенсов · Лев на короне",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-6-pence-1927/?tid=11079",
+        "category": "1",
+        "issue_range": "1927",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "2.83",
+        "diameter_mm": "19",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Лев на короне · 1927",
+            "mintage_unc": 8939873
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-828-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/8082-6-pence-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum8082-958581-reino-unido-6-pence-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "6-pence",
+      "catalog_number": "KM# 832",
+      "fields": {
+        "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-6-pence-1927-1936/?tid=11080",
+        "category": "1",
+        "issue_range": "1927–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "2.83",
+        "diameter_mm": "19.3",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1936",
+            "mintage_unc": 24380171,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1935",
+            "mintage_unc": 13995621,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1934",
+            "mintage_unc": 9304009,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1933",
+            "mintage_unc": 22185083,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1932",
+            "mintage_unc": 9406117,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1931",
+            "mintage_unc": 16873268,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1930",
+            "mintage_unc": 16990289,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1929",
+            "mintage_unc": 28319326,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1928",
+            "mintage_unc": 23123384,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Дубовые ветви и жёлуди · 1927–1936 · 1927",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-832-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/8085-6-pence-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum8085-gran-bretana-6-pence-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 816",
+      "fields": {
+        "title": "1 шиллинг · Лев на короне · 1911–1919",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1911-1919/?tid=11089",
+        "category": "1",
+        "issue_range": "1911–1919",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "5.655",
+        "diameter_mm": "23.59",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1911–1919 · 1919",
+            "mintage_unc": 10823824
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1911–1919 · 1918",
+            "mintage_unc": 34915934
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1911–1919 · 1917",
+            "mintage_unc": 22202608
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1911–1919 · 1916",
+            "mintage_unc": 35862015
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1911–1919 · 1915",
+            "mintage_unc": 39279024
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1911–1919 · 1914",
+            "mintage_unc": 23415843
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1911–1919 · 1913",
+            "mintage_unc": 9011509
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1911–1919 · 1912",
+            "mintage_unc": 15594009
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1911–1919 · 1911",
+            "mintage_unc": 20065901,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-816-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img22&image=44372&desc=Great%20Britain%20km816%201%20Shilling%20(1911-1919)&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img22/44372.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 816a",
+      "fields": {
+        "title": "1 шиллинг · Лев на короне · 1920–1926",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1920-1926/?tid=11098",
+        "category": "1",
+        "issue_range": "1920–1926",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "5.655",
+        "diameter_mm": "23.59",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1920–1926 · 1926",
+            "mintage_unc": 22516453
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1920–1926 · 1925",
+            "mintage_unc": 5418764
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1920–1926 · 1924",
+            "mintage_unc": 9250095
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1920–1926 · 1923",
+            "mintage_unc": 14575243
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1920–1926 · 1922",
+            "mintage_unc": 27215738
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1920–1926 · 1921",
+            "mintage_unc": 22648763
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1920–1926 · 1920",
+            "mintage_unc": 22825142
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-816a-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/8552-1-shilling-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum8552-819265-reino-unido-1-shilling-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 829",
+      "fields": {
+        "title": "1 шиллинг · Лев на короне",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1927/?tid=11105",
+        "category": "1",
+        "issue_range": "1927",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "5.655",
+        "diameter_mm": "23.59",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927",
+            "mintage_unc": 9262344
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-829-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/16206-1-shilling-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum16206-reino-unido-1-shilling-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 833",
+      "fields": {
+        "title": "1 шиллинг · Лев на короне · 1927–1936",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1927-1936/?tid=11106",
+        "category": "1",
+        "issue_range": "1927–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "5.655",
+        "diameter_mm": "23.59",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1936",
+            "mintage_unc": 11910613
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1935",
+            "mintage_unc": 9183462
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1934",
+            "mintage_unc": 6138463
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1933",
+            "mintage_unc": 11511624
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1932",
+            "mintage_unc": 12168101
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1931",
+            "mintage_unc": 6993926
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1930",
+            "mintage_unc": 3137092
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1929",
+            "mintage_unc": 19343006
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1928",
+            "mintage_unc": 18136778
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Лев на короне · 1927–1936 · 1927",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-833-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/8086-1-shilling-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum8086-436818-reino-unido-1-shilling-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-shillings",
+      "catalog_number": "KM# 817",
+      "fields": {
+        "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-2-shillings-1911-1919/?tid=11115",
+        "category": "1",
+        "issue_range": "1911–1919",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "11.3",
+        "diameter_mm": "28.5",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919 · 1919",
+            "mintage_unc": 9469292
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919 · 1918",
+            "mintage_unc": 29211792
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919 · 1917",
+            "mintage_unc": 11181617
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919 · 1916",
+            "mintage_unc": 21064337
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919 · 1915",
+            "mintage_unc": 12367939
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919 · 1914",
+            "mintage_unc": 21252701
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919 · 1913",
+            "mintage_unc": 4545278
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919 · 1912",
+            "mintage_unc": 8571731
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1911–1919 · 1911",
+            "mintage_unc": 5951284,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-817-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img18&image=19388&desc=Great%20Britain%20km817%201%20Florin%20(1911-1919)&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img18/19388.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-shillings",
+      "catalog_number": "KM# 817a",
+      "fields": {
+        "title": "2 шиллинга (флорин) · Гербовые щиты · 1920–1926",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-2-shillings-1920-1926/?tid=11124",
+        "category": "1",
+        "issue_range": "1920–1926",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "11.3",
+        "diameter_mm": "28.5",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1920–1926 · 1926",
+            "mintage_unc": 5125410
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1920–1926 · 1925",
+            "mintage_unc": 1404136
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1920–1926 · 1924",
+            "mintage_unc": 4582372
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1920–1926 · 1923",
+            "mintage_unc": 21546533
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1920–1926 · 1922",
+            "mintage_unc": 23861044
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1920–1926 · 1921",
+            "mintage_unc": 34863895
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Гербовые щиты · 1920–1926 · 1920",
+            "mintage_unc": 15387833
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-817a-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/8087-1-florin-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum8087-381989-reino-unido-1-florin-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-shillings",
+      "catalog_number": "KM# 834",
+      "fields": {
+        "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-2-shillings-1927-1936/?tid=11132",
+        "category": "1",
+        "issue_range": "1927–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "11.3",
+        "diameter_mm": "28.5",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936 · 1936",
+            "mintage_unc": 9897448,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936 · 1935",
+            "mintage_unc": 7540546,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936 · 1933",
+            "mintage_unc": 8685303,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936 · 1932",
+            "mintage_unc": 717041,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936 · 1931",
+            "mintage_unc": 6556331,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936 · 1930",
+            "mintage_unc": 5753568,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936 · 1929",
+            "mintage_unc": 16397279,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936 · 1928",
+            "mintage_unc": 11087186,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Корона и цветочные эмблемы · 1927–1936 · 1927",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-834-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/12406-1-florin-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum12406-gran-bretana-1-florin-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-crown",
+      "catalog_number": "KM# 818",
+      "fields": {
+        "title": "½ кроны · Герб · 1911–1919",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-crown-1911-1919/?tid=11140",
+        "category": "1",
+        "issue_range": "1911–1919",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "14.14",
+        "diameter_mm": "32.3",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1911–1919 · 1919",
+            "mintage_unc": 10266737
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1911–1919 · 1918",
+            "mintage_unc": 29079592
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1911–1919 · 1917",
+            "mintage_unc": 11172052
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1911–1919 · 1916",
+            "mintage_unc": 29530020
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1911–1919 · 1915",
+            "mintage_unc": 32433066
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1911–1919 · 1914",
+            "mintage_unc": 18333003
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1911–1919 · 1913",
+            "mintage_unc": 4090169
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1911–1919 · 1912",
+            "mintage_unc": 4700789
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1911–1919 · 1911",
+            "mintage_unc": 2914573,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-818-obverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-silver-half-crown-george-v-km-818-1-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/half-crown-george-v-1911-uk-o-35422.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-818-reverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-silver-half-crown-george-v-km-818-1-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/half-crown-george-v-1911-uk-r-35422.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-crown",
+      "catalog_number": "KM# 818a",
+      "fields": {
+        "title": "½ кроны · Герб · 1920–1926",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-crown-1920-1926/?tid=11149",
+        "category": "1",
+        "issue_range": "1920–1926",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "14.14",
+        "diameter_mm": "32.3",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1920–1926 · 1926",
+            "mintage_unc": 4473516
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1920–1926 · 1925",
+            "mintage_unc": 1413461
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1920–1926 · 1924",
+            "mintage_unc": 5866294
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1920–1926 · 1923",
+            "mintage_unc": 26308526
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1920–1926 · 1922",
+            "mintage_unc": 16396724
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1920–1926 · 1921",
+            "mintage_unc": 23677889
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1920–1926 · 1920",
+            "mintage_unc": 17982077
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-818a-obverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-silver-half-crown-george-v-km-818-1a-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/half-crown-george-v-1920-uk-o-35425.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-818a-reverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-silver-half-crown-george-v-km-818-1a-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/half-crown-george-v-1920-uk-r-35425.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-crown",
+      "catalog_number": "KM# 830",
+      "fields": {
+        "title": "½ кроны · Герб",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-crown-1927/?tid=11156",
+        "category": "1",
+        "issue_range": "1927",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "14.14",
+        "diameter_mm": "32.3",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927",
+            "mintage_unc": 6852872
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-830-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/16209-12-crown-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum16209-248419-reino-unido-12-crown-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-crown",
+      "catalog_number": "KM# 835",
+      "fields": {
+        "title": "½ кроны · Герб · 1927–1936",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-crown-1927-1936/?tid=11157",
+        "category": "1",
+        "issue_range": "1927–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "14.14",
+        "diameter_mm": "32.3",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1936",
+            "mintage_unc": 7039423,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1935",
+            "mintage_unc": 7022216,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1934",
+            "mintage_unc": 2422399,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1933",
+            "mintage_unc": 10311494,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1932",
+            "mintage_unc": 4793643,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1931",
+            "mintage_unc": 11264468,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1930",
+            "mintage_unc": 809051,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1929",
+            "mintage_unc": 17632636,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1928",
+            "mintage_unc": 18762727,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Герб · 1927–1936 · 1927",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-835-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/8088-12-crown-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum8088-28130-reino-unido-12-crown-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-crown",
+      "catalog_number": "KM# 836",
+      "fields": {
+        "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-crown-1927-1936/?tid=11166",
+        "category": "1",
+        "issue_range": "1927–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "28.3",
+        "diameter_mm": "39",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936 · 1936",
+            "mintage_bu": 2473,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936 · 1934",
+            "mintage_bu": 932,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936 · 1933",
+            "mintage_bu": 7132,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936 · 1932",
+            "mintage_bu": 2395,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936 · 1931",
+            "mintage_bu": 4056,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936 · 1930",
+            "mintage_bu": 4847,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936 · 1929",
+            "mintage_bu": 4994,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936 · 1928",
+            "mintage_bu": 9034,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Герб в венке · 1927–1936 · 1927",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-836-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display.php?image=nmc1/76-836&desc=Great%20Britain%20km836%201%20Crown%20(1927-1936)&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/nmc1/76-836.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-sovereign",
+      "catalog_number": "KM# 819",
+      "fields": {
+        "title": "½ соверена · Святой Георгий и дракон · 1911–1915",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-pound-1911-1915/?tid=11216",
+        "category": "1",
+        "issue_range": "1911–1915",
+        "metal": "Золото",
+        "composition": "Золото 917-й пробы",
+        "weight_g": "4",
+        "diameter_mm": "19",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ соверена · Святой Георгий и дракон · 1911–1915 · 1915",
+            "mintage_unc": 2042747
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ соверена · Святой Георгий и дракон · 1911–1915 · 1914",
+            "mintage_unc": 7251124
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ соверена · Святой Георгий и дракон · 1911–1915 · 1913",
+            "mintage_unc": 6094290
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ соверена · Святой Георгий и дракон · 1911–1915 · 1912",
+            "mintage_unc": 6224316
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ соверена · Святой Георгий и дракон · 1911–1915 · 1911",
+            "mintage_unc": 6104106,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-819-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/17785-12-sovereign-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum17785-267342-reino-unido-12-sovereign-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-sovereign",
+      "catalog_number": "KM# 820",
+      "fields": {
+        "title": "1 соверен · Святой Георгий и дракон · 1911–1927",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-pound-1911-1927/?tid=11286",
+        "category": "1",
+        "issue_range": "1911–1927",
+        "metal": "Золото",
+        "composition": "Золото 917-й пробы",
+        "weight_g": "8",
+        "diameter_mm": "22",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1927",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1925",
+            "mintage_unc": 4406431
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1919",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1917",
+            "mintage_unc": 1014714
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1916",
+            "mintage_unc": 1554120
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1915",
+            "mintage_unc": 20295280
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1914",
+            "mintage_unc": 11501117
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1913",
+            "mintage_unc": 24539672
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1912",
+            "mintage_unc": 30317921
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1911–1927 · 1911",
+            "mintage_unc": 30044105,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-820-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/16663-1-sovereign-george-v",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum16663-558058-reino-unido-1-sovereign-george-v.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-crown",
+      "catalog_number": "KM# 842",
+      "fields": {
+        "title": "1 крона (5 шиллингов) · Серебряный юбилей Георга V",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-crown-1935/?tid=11175",
+        "category": "2",
+        "issue_range": "1935",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Серебряный юбилей Георга V · 1935",
+            "mintage_unc": 714769,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-842-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img25&image=53509&desc=Great%20Britain%20km842%201%20Crown%20(1935)&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img25/53509.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-crown",
+      "catalog_number": "KM# 842a",
+      "fields": {
+        "title": "1 крона (5 шиллингов) · Серебряный юбилей Георга V",
+        "source_url": "https://en.ucoin.net/catalog/?country=united_kingdom&period=77&type=2",
+        "category": "2",
+        "issue_range": "1935",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Серебряный юбилей Георга V · 1935",
+            "mintage_proof": 2500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-842a-obverse_reverse.jpg",
+          "source": "https://www.mortonandeden.com/wp-content/uploads/2019/01/WEB-119.pdf#page=52",
+          "terms_url": "https://www.mortonandeden.com/wp-content/uploads/2019/01/WEB-119.pdf#page=52",
+          "credit": "Morton & Eden, lot 268",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 811",
+      "fields": {
+        "title": "1 пенни · Maundy",
+        "source_url": "https://en.numista.com/12797",
+        "category": "3",
+        "issue_range": "1911–1920",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "0.47",
+        "diameter_mm": "11",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1920",
+            "mintage": 1715,
+            "mintage_note": "Prooflike — 1 715 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1919",
+            "mintage": 1699,
+            "mintage_note": "Prooflike — 1 699 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1918",
+            "mintage": 1911,
+            "mintage_note": "Prooflike — 1 911 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1917",
+            "mintage": 1820,
+            "mintage_note": "Prooflike — 1 820 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1916",
+            "mintage": 1647,
+            "mintage_note": "Prooflike — 1 647 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1915",
+            "mintage": 2072,
+            "mintage_note": "Prooflike — 2 072 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1914",
+            "mintage": 1818,
+            "mintage_note": "Prooflike — 1 818 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1913",
+            "mintage": 1590,
+            "mintage_note": "Prooflike — 1 590 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1912",
+            "mintage": 1616,
+            "mintage_note": "Prooflike — 1 616 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1911",
+            "mintage_proof": 6007,
+            "mintage": 1768,
+            "mintage_note": "Prooflike — 1 768 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-811-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1920/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1920-1920-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-811-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1920/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1920-1920-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 811a",
+      "fields": {
+        "title": "1 пенни · Maundy",
+        "source_url": "https://en.numista.com/24806",
+        "category": "3",
+        "issue_range": "1921–1927",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "0.47",
+        "diameter_mm": "11",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1927",
+            "mintage": 1647,
+            "mintage_note": "Prooflike — 1 647 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1926",
+            "mintage": 2180,
+            "mintage_note": "Prooflike — 2 180 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1925",
+            "mintage": 1890,
+            "mintage_note": "Prooflike — 1 890 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1924",
+            "mintage": 1619,
+            "mintage_note": "Prooflike — 1 619 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1923",
+            "mintage": 1840,
+            "mintage_note": "Prooflike — 1 840 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1922",
+            "mintage": 1758,
+            "mintage_note": "Prooflike — 1 758 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1921",
+            "mintage": 1847,
+            "mintage_note": "Prooflike — 1 847 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-811a-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1921/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1921-1921-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-811a-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1921/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1921-1921-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 839",
+      "fields": {
+        "title": "1 пенни · Maundy",
+        "source_url": "https://en.numista.com/24810",
+        "category": "3",
+        "issue_range": "1928–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "0.47",
+        "diameter_mm": "11",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1936",
+            "mintage": 1329,
+            "mintage_note": "Prooflike — 1 329 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1935",
+            "mintage": 1975,
+            "mintage_note": "Prooflike — 1 975 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1934",
+            "mintage": 1919,
+            "mintage_note": "Prooflike — 1 919 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1933",
+            "mintage": 1872,
+            "mintage_note": "Prooflike — 1 872 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1932",
+            "mintage": 1835,
+            "mintage_note": "Prooflike — 1 835 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1931",
+            "mintage": 1759,
+            "mintage_note": "Prooflike — 1 759 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1930",
+            "mintage": 1724,
+            "mintage_note": "Prooflike — 1 724 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1929",
+            "mintage": 1837,
+            "mintage_note": "Prooflike — 1 837 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · 1928",
+            "mintage": 1846,
+            "mintage_note": "Prooflike — 1 846 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-839-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1928-George-V-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hisg528ms-1928-george-v-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-839-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1928-George-V-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hisg528ms-1928-george-v-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-pence",
+      "catalog_number": "KM# 812",
+      "fields": {
+        "title": "2 пенса · Maundy",
+        "source_url": "https://en.numista.com/23741",
+        "category": "3",
+        "issue_range": "1911–1920",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "0.94",
+        "diameter_mm": "13",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1920",
+            "mintage": 1630,
+            "mintage_note": "Prooflike — 1 630 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1919",
+            "mintage": 1567,
+            "mintage_note": "Prooflike — 1 567 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1918",
+            "mintage": 1547,
+            "mintage_note": "Prooflike — 1 547 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1917",
+            "mintage": 1506,
+            "mintage_note": "Prooflike — 1 506 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1916",
+            "mintage": 1509,
+            "mintage_note": "Prooflike — 1 509 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1915",
+            "mintage": 1465,
+            "mintage_note": "Prooflike — 1 465 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1914",
+            "mintage": 1659,
+            "mintage_note": "Prooflike — 1 659 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1913",
+            "mintage": 1880,
+            "mintage_note": "Prooflike — 1 880 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1912",
+            "mintage": 1678,
+            "mintage_note": "Prooflike — 1 678 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1911",
+            "mintage_proof": 6007,
+            "mintage": 1635,
+            "mintage_note": "Prooflike — 1 635 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-812-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1920/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1920-1920-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-812-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1920/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1920-1920-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-pence",
+      "catalog_number": "KM# 812a",
+      "fields": {
+        "title": "2 пенса · Maundy",
+        "source_url": "https://en.numista.com/24852",
+        "category": "3",
+        "issue_range": "1921–1927",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "0.94",
+        "diameter_mm": "13",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1927",
+            "mintage": 1766,
+            "mintage_note": "Prooflike — 1 766 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1926",
+            "mintage": 1902,
+            "mintage_note": "Prooflike — 1 902 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1925",
+            "mintage": 1670,
+            "mintage_note": "Prooflike — 1 670 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1924",
+            "mintage": 1602,
+            "mintage_note": "Prooflike — 1 602 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1923",
+            "mintage": 1527,
+            "mintage_note": "Prooflike — 1 527 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1922",
+            "mintage": 3074,
+            "mintage_note": "Prooflike — 3 074 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1921",
+            "mintage": 1794,
+            "mintage_note": "Prooflike — 1 794 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-812a-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1921/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1921-1921-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-812a-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1921/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1921-1921-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-pence",
+      "catalog_number": "KM# 840",
+      "fields": {
+        "title": "2 пенса · Maundy",
+        "source_url": "https://en.numista.com/65600",
+        "category": "3",
+        "issue_range": "1928–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "0.94",
+        "diameter_mm": "13",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1936",
+            "mintage": 1365,
+            "mintage_note": "Prooflike — 1 365 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1935",
+            "mintage": 1928,
+            "mintage_note": "Prooflike — 1 928 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1934",
+            "mintage": 1927,
+            "mintage_note": "Prooflike — 1 927 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1933",
+            "mintage": 2066,
+            "mintage_note": "Prooflike — 2 066 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1932",
+            "mintage": 1960,
+            "mintage_note": "Prooflike — 1 960 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1931",
+            "mintage": 1897,
+            "mintage_note": "Prooflike — 1 897 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1930",
+            "mintage": 1901,
+            "mintage_note": "Prooflike — 1 901 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1929",
+            "mintage": 1862,
+            "mintage_note": "Prooflike — 1 862 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · 1928",
+            "mintage": 1706,
+            "mintage_note": "Prooflike — 1 706 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-840-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1928-George-V-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hisg528ms-1928-george-v-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-840-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1928-George-V-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hisg528ms-1928-george-v-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "4-pence",
+      "catalog_number": "KM# 814",
+      "fields": {
+        "title": "4 пенса · Maundy",
+        "source_url": "https://en.numista.com/23742",
+        "category": "3",
+        "issue_range": "1911–1920",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "1.89",
+        "diameter_mm": "18",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1920",
+            "mintage": 1460,
+            "mintage_note": "Prooflike — 1 460 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1919",
+            "mintage": 1524,
+            "mintage_note": "Prooflike — 1 524 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1918",
+            "mintage": 1479,
+            "mintage_note": "Prooflike — 1 479 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1917",
+            "mintage": 1478,
+            "mintage_note": "Prooflike — 1 478 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1916",
+            "mintage": 1499,
+            "mintage_note": "Prooflike — 1 499 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1915",
+            "mintage": 1441,
+            "mintage_note": "Prooflike — 1 441 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1914",
+            "mintage": 1651,
+            "mintage_note": "Prooflike — 1 651 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1913",
+            "mintage": 1798,
+            "mintage_note": "Prooflike — 1 798 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1912",
+            "mintage": 1700,
+            "mintage_note": "Prooflike — 1 700 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1911",
+            "mintage_proof": 6007,
+            "mintage": 1768,
+            "mintage_note": "Prooflike — 1 768 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-814-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1920/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1920-1920-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-814-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1920/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1920-1920-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "4-pence",
+      "catalog_number": "KM# 814a",
+      "fields": {
+        "title": "4 пенса · Maundy",
+        "source_url": "https://en.numista.com/83677",
+        "category": "3",
+        "issue_range": "1921–1927",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "1.89",
+        "diameter_mm": "18",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1927",
+            "mintage": 1681,
+            "mintage_note": "Prooflike — 1 681 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1926",
+            "mintage": 1762,
+            "mintage_note": "Prooflike — 1 762 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1925",
+            "mintage": 1786,
+            "mintage_note": "Prooflike — 1 786 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1924",
+            "mintage": 1665,
+            "mintage_note": "Prooflike — 1 665 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1923",
+            "mintage": 1635,
+            "mintage_note": "Prooflike — 1 635 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1922",
+            "mintage": 1609,
+            "mintage_note": "Prooflike — 1 609 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1921",
+            "mintage": 1542,
+            "mintage_note": "Prooflike — 1 542 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-814a-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1921/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1921-1921-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-814a-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/George-V-Silver-Maundy-Set-1921/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hism1921-1921-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "4-pence",
+      "catalog_number": "KM# 841",
+      "fields": {
+        "title": "4 пенса · Maundy",
+        "source_url": "https://en.numista.com/65597",
+        "category": "3",
+        "issue_range": "1928–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "1.89",
+        "diameter_mm": "18",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1936",
+            "mintage": 1323,
+            "mintage_note": "Prooflike — 1 323 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1935",
+            "mintage": 1995,
+            "mintage_note": "Prooflike — 1 995 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1934",
+            "mintage": 1893,
+            "mintage_note": "Prooflike — 1 893 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1933",
+            "mintage": 1931,
+            "mintage_note": "Prooflike — 1 931 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1932",
+            "mintage": 1937,
+            "mintage_note": "Prooflike — 1 937 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1931",
+            "mintage": 1915,
+            "mintage_note": "Prooflike — 1 915 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1930",
+            "mintage": 1744,
+            "mintage_note": "Prooflike — 1 744 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1929",
+            "mintage": 1969,
+            "mintage_note": "Prooflike — 1 969 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · 1928",
+            "mintage": 1642,
+            "mintage_note": "Prooflike — 1 642 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-841-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1928-George-V-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hisg528ms-1928-george-v-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-841-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1928-George-V-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hisg528ms-1928-george-v-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "3-pence",
+      "catalog_number": "KM# 827",
+      "fields": {
+        "title": "3 пенса · Коронованный номинал · включая Maundy",
+        "source_url": "https://en.numista.com/24854",
+        "category": "3",
+        "issue_range": "1926–1936",
+        "metal": "Серебро",
+        "composition": "Серебро 500-й пробы",
+        "weight_g": "1.41",
+        "diameter_mm": "16",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1936",
+            "mintage": 1307,
+            "mintage_note": "Prooflike — 1 307 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1935",
+            "mintage": 2007,
+            "mintage_note": "Prooflike — 2 007 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1934",
+            "mintage": 1887,
+            "mintage_note": "Prooflike — 1 887 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1933",
+            "mintage": 1920,
+            "mintage_note": "Prooflike — 1 920 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1932",
+            "mintage": 2042,
+            "mintage_note": "Prooflike — 2 042 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1931",
+            "mintage": 1818,
+            "mintage_note": "Prooflike — 1 818 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1930",
+            "mintage": 1948,
+            "mintage_note": "Prooflike — 1 948 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1929",
+            "mintage": 1761,
+            "mintage_note": "Prooflike — 1 761 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1928",
+            "mintage": 1835,
+            "mintage_note": "Prooflike — 1 835 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коронованный номинал · включая Maundy · 1926",
+            "mintage_note": "Общий тираж с KM# 813a. Разбивка по типам не установлена (Numista)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-827-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1928-George-V-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hisg528ms-1928-george-v-maundy-set-obverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-827-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1928-George-V-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/maundy-money/hisg528ms-1928-george-v-maundy-set-reverses.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "british-trade-dollar",
+      "denomination": "1-dollar",
+      "catalog_number": "KM# T5",
+      "fields": {
+        "title": "1 доллар · Британский торговый доллар",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-dollar-1895-1935/?tid=72513",
+        "category": "3",
+        "issue_range": "1910–1935",
+        "metal": "Серебро",
+        "composition": "Серебро 900-й пробы",
+        "weight_g": "26.96",
+        "diameter_mm": "39",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1935,
+          "mint": "Бомбей",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1935 · B",
+            "mintage_unc": 6811900,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Большую часть тиража переплавили. Numista указывает 25 известных экземпляров."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Бомбей",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1934 · B",
+            "mintage_unc": 17335200,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Бомбей",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1930 · B",
+            "mintage_unc": 10400000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1930",
+            "mintage_unc": 6660000
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Бомбей",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1929 · B",
+            "mintage_unc": 5100000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1925",
+            "mintage_unc": 6869800
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Бомбей",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1921 · B",
+            "mintage_unc": 50211,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Бомбей",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1913 · B",
+            "mintage_unc": 1566600,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Бомбей",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1912 · B",
+            "mintage_unc": 5672000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1911,
+          "mint": "Бомбей",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1911 · B",
+            "mintage_unc": 37471000
+          }
+        },
+        {
+          "year": 1910,
+          "mint": "Бомбей",
+          "fields": {
+            "title": "1 доллар · Британский торговый доллар · 1910 · B",
+            "mintage_unc": 5552900
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-T5-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img12&image=76-T5&desc=Great%20Britain%20kmT5%201%20Dollar%20(1895-1935)%20Trade%20Dollar&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img12/76-T5.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-crown",
+      "catalog_number": "KM# 842b",
+      "fields": {
+        "title": "1 крона (5 шиллингов) · Серебряный юбилей Георга V · золото",
+        "source_url": "https://www.numisbids.com/sale/9730/lot/306",
+        "category": "3",
+        "issue_range": "1935",
+        "metal": "Золото",
+        "composition": "Золото 917-й пробы",
+        "weight_g": "47.93",
+        "diameter_mm": "38.61",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Серебряный юбилей Георга V · золото · 1935",
+            "mintage_proof_unknown": true,
+            "mintage_note": "25 экземпляров поступили в продажу. По оценке Sovereign Rarities, всего могло быть отчеканено до 28."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-842b-obverse_reverse.jpg",
+          "source": "https://www.sovr.co.uk/products/george-v-1935-jubilee-crown-in-gold-pf63-cameo-with-original-royal-mint-letters-cm06292",
+          "terms_url": "https://www.sovr.co.uk/cdn/shop/products/CM06292_0.jpg",
+          "credit": "Sovereign Rarities",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-pounds",
+      "catalog_number": "KM# 821",
+      "fields": {
+        "title": "2 фунта · Святой Георгий и дракон",
+        "source_url": "https://en.numista.com/13257",
+        "category": "3",
+        "issue_range": "1911",
+        "metal": "Золото",
+        "composition": "Золото 917-й пробы",
+        "weight_g": "15.98",
+        "diameter_mm": "28.4",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 фунта · Святой Георгий и дракон · 1911",
+            "mintage_proof": 2812
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-821-obverse_reverse.jpg",
+          "source": "https://www.rct.uk/collection/443592/george-v-proof-two-pounds",
+          "terms_url": "https://rct-public.ciim.k-int.com/media/rs/461/970/xlarge_443592__1_.jpg",
+          "credit": "Royal Collection Trust",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-77",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "5-pounds",
+      "catalog_number": "KM# 822",
+      "fields": {
+        "title": "5 фунтов · Святой Георгий и дракон",
+        "source_url": "https://en.numista.com/13256",
+        "category": "3",
+        "issue_range": "1911",
+        "metal": "Золото",
+        "composition": "Золото 917-й пробы",
+        "weight_g": "39.94",
+        "diameter_mm": "36.02",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1911,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "5 фунтов · Святой Георгий и дракон · 1911",
+            "mintage_proof": 2812
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-822-obverse.jpg",
+          "source": "https://www.royalmint.com/sovereign/all/1911-George-V-Gold-Proof-Five-Pound-Sovereign/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hisgv115s-george-v-gold-proof-five-pounds-1911-pf61-obverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/george-v-1910-1936/km-822-reverse.jpg",
+          "source": "https://www.royalmint.com/sovereign/all/1911-George-V-Gold-Proof-Five-Pound-Sovereign/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hisgv115s-george-v-gold-proof-five-pounds-1911-pf61-reverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    }
+  ]
+}
