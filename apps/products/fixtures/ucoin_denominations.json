@@ -3598,5 +3598,95 @@
         "source": "https://www.mnb.hu/letoltes/mnb-honlaphir-melleklet-ii-rakoczi.pdf"
       }
     ]
+  },
+  {
+    "country_slug": "hungary",
+    "period_slug": "ucoin-20",
+    "currency": {
+      "slug": "forint",
+      "name": "Форинт"
+    },
+    "denominations": [
+      {
+        "slug": "2-filler",
+        "name": "2 филлера",
+        "source": "https://en.ucoin.net/coin/hungary-2-filler-1950-1989/?tid=2811"
+      },
+      {
+        "slug": "5-filler",
+        "name": "5 филлеров",
+        "source": "https://en.ucoin.net/coin/hungary-5-filler-1953-1989/?tid=2844"
+      },
+      {
+        "slug": "10-filler",
+        "name": "10 филлеров",
+        "source": "https://en.ucoin.net/coin/hungary-10-filler-1950-1966/?tid=2880"
+      },
+      {
+        "slug": "20-filler",
+        "name": "20 филлеров",
+        "source": "https://en.ucoin.net/coin/hungary-20-filler-1953-1966/?tid=2920"
+      },
+      {
+        "slug": "50-filler",
+        "name": "50 филлеров",
+        "source": "https://en.ucoin.net/coin/hungary-50-filler-1953-1966/?tid=2955"
+      },
+      {
+        "slug": "1-forint",
+        "name": "1 форинт",
+        "source": "https://en.ucoin.net/coin/hungary-1-forint-1949-1952/?tid=2772"
+      },
+      {
+        "slug": "2-forint",
+        "name": "2 форинта",
+        "source": "https://en.ucoin.net/coin/hungary-2-forint-1950-1952/?tid=2995"
+      },
+      {
+        "slug": "5-forint",
+        "name": "5 форинтов",
+        "source": "https://en.ucoin.net/coin/hungary-5-forint-1967-1968/?tid=3030"
+      },
+      {
+        "slug": "10-forint",
+        "name": "10 форинтов",
+        "source": "https://en.ucoin.net/coin/hungary-10-forint-1971-1982/?tid=3054"
+      },
+      {
+        "slug": "20-forint",
+        "name": "20 форинтов",
+        "source": "https://en.ucoin.net/coin/hungary-20-forint-1982-1989/?tid=3076"
+      },
+      {
+        "slug": "50-forint",
+        "name": "50 форинтов",
+        "source": "https://en.ucoin.net/coin/hungary-50-forint-1988/?tid=29389"
+      },
+      {
+        "slug": "100-forint",
+        "name": "100 форинтов",
+        "source": "https://en.ucoin.net/coin/hungary-100-forint-1979-1980/?tid=21648"
+      },
+      {
+        "slug": "25-forint",
+        "name": "25 форинтов",
+        "source": "https://numizmarket.hu/en/catalog/details/45/178"
+      },
+      {
+        "slug": "200-forint",
+        "name": "200 форинтов",
+        "source": "https://numizmarket.hu/en/catalog/details/45/1825"
+      },
+      {
+        "slug": "500-forint",
+        "name": "500 форинтов",
+        "source": "https://numizmarket.hu/en/catalog/details/45/1813"
+      },
+      {
+        "slug": "1000-forint",
+        "name": "1000 форинтов",
+        "source": "https://numizmarket.hu/en/catalog/details/45/1818"
+      }
+    ]
   }
 ]
