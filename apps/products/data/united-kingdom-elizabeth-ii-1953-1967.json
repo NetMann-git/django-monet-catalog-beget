@@ -1,0 +1,2718 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-farthing",
+      "catalog_number": "KM# 881",
+      "fields": {
+        "title": "1 фартинг · Крапивник",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-farthing-1953/?tid=3789",
+        "category": "1",
+        "issue_range": "1953",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2.83",
+        "diameter_mm": "20.2",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Крапивник · 1953",
+            "mintage_unc": 6131000,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-881-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/10196-1-farthing-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum10196-168278-reino-unido-1-farthing-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-farthing",
+      "catalog_number": "KM# 895",
+      "fields": {
+        "title": "1 фартинг · Крапивник",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-farthing-1954-1956/?tid=3790",
+        "category": "1",
+        "issue_range": "1954–1956",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "2.83",
+        "diameter_mm": "20.2",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Крапивник · 1956",
+            "mintage_unc": 1997000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Крапивник · 1955",
+            "mintage_unc": 5779200
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 фартинг · Крапивник · 1954",
+            "mintage_unc": 6566400
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-895-obverse.jpg",
+          "source": "https://www.coinsbook.net/coins/bronze-coin-1-farthing-elizabeth-ii-1st-portrait-without-brittomn-unitedkingdom-km-895",
+          "terms_url": "https://www.coinsbook.net/images/coins/3863/6702.jpg",
+          "credit": "CoinsBook",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-895-reverse.jpg",
+          "source": "https://www.coinsbook.net/coins/bronze-coin-1-farthing-elizabeth-ii-1st-portrait-without-brittomn-unitedkingdom-km-895",
+          "terms_url": "https://www.coinsbook.net/images/coins/3863/6703.jpg",
+          "credit": "CoinsBook",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-penny",
+      "catalog_number": "KM# 882",
+      "fields": {
+        "title": "½ пенни · Золотая лань",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-penny-1953/?tid=3793",
+        "category": "1",
+        "issue_range": "1953",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "5.66",
+        "diameter_mm": "25.4",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1953",
+            "mintage_unc": 8926000,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-882-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/6902-12-penny-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum6902-gran-bretana-12-penny-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-penny",
+      "catalog_number": "KM# 896",
+      "fields": {
+        "title": "½ пенни · Золотая лань",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-penny-1954-1970/?tid=3794",
+        "category": "1",
+        "issue_range": "1954–1967",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "5.66",
+        "diameter_mm": "25.4",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1967",
+            "mintage_unc": 146490400
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1966",
+            "mintage_unc": 95289600
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1965",
+            "mintage_unc": 98083200
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1964",
+            "mintage_unc": 78583200
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1963",
+            "mintage_unc": 42720000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1962",
+            "mintage_unc": 41779200
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1960",
+            "mintage_unc": 41340000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1959",
+            "mintage_unc": 79224000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1958",
+            "mintage_unc": 66283200
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1957",
+            "mintage_unc": 39672000
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1956",
+            "mintage_unc": 21799200
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1955",
+            "mintage_unc": 18465600
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ пенни · Золотая лань · 1954",
+            "mintage_unc": 17375200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-896-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/5351-12-penny-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum5351-658322-reino-unido-12-penny-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 883",
+      "fields": {
+        "title": "1 пенни · Британия",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-penny-1953/?tid=3808",
+        "category": "1",
+        "issue_range": "1953",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "9.45",
+        "diameter_mm": "30.8",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1953",
+            "mintage_unc": 1308400,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-883-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img15&image=76-883&desc=Great%20Britain%20km883%201%20Penny%20(1953)&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img15/76-883.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 897",
+      "fields": {
+        "title": "1 пенни · Британия",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-penny-1961-1970/?tid=3809",
+        "category": "1",
+        "issue_range": "1961–1967",
+        "metal": "Бронза",
+        "composition": "Бронза",
+        "weight_g": "9.45",
+        "diameter_mm": "30.8",
+        "shape": "Круглая",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1967",
+            "mintage_unc": 654564000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1966",
+            "mintage_unc": 165739200
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1965",
+            "mintage_unc": 121310400
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1964",
+            "mintage_unc": 153294000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1963",
+            "mintage_unc": 119733600
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1962",
+            "mintage_unc": 157588600
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Британия · 1961",
+            "mintage_unc": 48313400
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-897-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/1810-1-penny-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum1810-845508-reino-unido-1-penny-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "3-pence",
+      "catalog_number": "KM# 886",
+      "fields": {
+        "title": "3 пенса · Решётка с короной",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-3-pence-1953/?tid=3817",
+        "category": "1",
+        "issue_range": "1953",
+        "metal": "Никелевая латунь",
+        "composition": "Никелевая латунь",
+        "weight_g": "6.86",
+        "diameter_mm": "21.6",
+        "shape": "Двенадцатиугольная",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1953",
+            "mintage_unc": 30618000,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-886-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/9200-3-pence-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum9200-924200-reino-unido-3-pence-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "3-pence",
+      "catalog_number": "KM# 900",
+      "fields": {
+        "title": "3 пенса · Решётка с короной",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-3-pence-1954-1970/?tid=3818",
+        "category": "1",
+        "issue_range": "1954–1967",
+        "metal": "Никелевая латунь",
+        "composition": "Никелевая латунь",
+        "weight_g": "6.86",
+        "diameter_mm": "21.6",
+        "shape": "Двенадцатиугольная",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1967",
+            "mintage_unc": 49000000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1966",
+            "mintage_unc": 55320000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1965",
+            "mintage_unc": 23907000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1964",
+            "mintage_unc": 47440000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1963",
+            "mintage_unc": 35280000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1962",
+            "mintage_unc": 47242000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1961",
+            "mintage_unc": 41102000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1960",
+            "mintage_unc": 83078000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1959",
+            "mintage_unc": 28499000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1958",
+            "mintage_unc": 20504000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1957",
+            "mintage_unc": 24294400,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1956",
+            "mintage_unc": 36902000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1955",
+            "mintage_unc": 41075000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Решётка с короной · 1954",
+            "mintage_unc": 41720000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-900-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/5352-3-pence-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum5352-294413-reino-unido-3-pence-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "6-pence",
+      "catalog_number": "KM# 889",
+      "fields": {
+        "title": "6 пенсов · Цветочные эмблемы",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-6-pence-1953/?tid=3833",
+        "category": "1",
+        "issue_range": "1953",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "2.83",
+        "diameter_mm": "19.3",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1953",
+            "mintage_unc": 70324000,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-889-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/7699-6-pence-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum7699-356616-reino-unido-6-pence-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "6-pence",
+      "catalog_number": "KM# 903",
+      "fields": {
+        "title": "6 пенсов · Цветочные эмблемы",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-6-pence-1954-1970/?tid=3834",
+        "category": "1",
+        "issue_range": "1954–1967",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "2.83",
+        "diameter_mm": "19.3",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1967",
+            "mintage_unc": 240788000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1966",
+            "mintage_unc": 175676000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1965",
+            "mintage_unc": 129644000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1964",
+            "mintage_unc": 152336000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1963",
+            "mintage_unc": 112964000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1962",
+            "mintage_unc": 178359600
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1961",
+            "mintage_unc": 115052000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1960",
+            "mintage_unc": 103283300
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1959",
+            "mintage_unc": 93089400
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1958",
+            "mintage_unc": 123518500
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1957",
+            "mintage_unc": 105654200
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1956",
+            "mintage_unc": 109841500
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1955",
+            "mintage_unc": 109929500
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Цветочные эмблемы · 1954",
+            "mintage_unc": 105241100
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-903-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/437-6-pence-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum437-753717-reino-unido-6-pence-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 890",
+      "fields": {
+        "title": "1 шиллинг · Английский щит",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1953/?tid=3849",
+        "category": "1",
+        "issue_range": "1953",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "5.66",
+        "diameter_mm": "23.59",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1953",
+            "mintage_unc": 41943000,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-890-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/10244-1-shilling-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum10244-77231-reino-unido-1-shilling-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 891",
+      "fields": {
+        "title": "1 шиллинг · Шотландский щит",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1953/?tid=25432",
+        "category": "1",
+        "issue_range": "1953",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "5.66",
+        "diameter_mm": "23.59",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1953",
+            "mintage_unc": 20664000,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-891-obverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-copper-nickel-one-shilling-elizabeth-ii-km-891-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/one-shilling-elizabeth-ii-1953-uk-o-49841.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-891-reverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-copper-nickel-one-shilling-elizabeth-ii-km-891-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/15/one-shilling-elizabeth-ii-1953-uk-r-49841.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 904",
+      "fields": {
+        "title": "1 шиллинг · Английский щит",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1954-1970/?tid=3850",
+        "category": "1",
+        "issue_range": "1954–1967",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "5.66",
+        "diameter_mm": "23.59",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1966",
+            "mintage_unc": 15002000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1965",
+            "mintage_unc": 9216000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1964",
+            "mintage_unc": 8590900
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1963",
+            "mintage_unc": 39693760
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1962",
+            "mintage_unc": 36404379
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1961",
+            "mintage_unc": 39816907
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1960",
+            "mintage_unc": 27027914
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1959",
+            "mintage_unc": 19442778
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1958",
+            "mintage_unc": 14392305
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1957",
+            "mintage_unc": 42774217
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1956",
+            "mintage_unc": 44970008
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1955",
+            "mintage_unc": 45259908
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Английский щит · 1954",
+            "mintage_unc": 30262032
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-904-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/5368-1-shilling-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum5368-522157-reino-unido-1-shilling-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 905",
+      "fields": {
+        "title": "1 шиллинг · Шотландский щит",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1954-1970/?tid=25433",
+        "category": "1",
+        "issue_range": "1954–1967",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "5.66",
+        "diameter_mm": "23.59",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1966",
+            "mintage_unc": 15604000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1965",
+            "mintage_unc": 2774000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1964",
+            "mintage_unc": 5239100
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1963",
+            "mintage_unc": 32308560
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1962",
+            "mintage_unc": 18967310
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1961",
+            "mintage_unc": 2762558
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1960",
+            "mintage_unc": 14376932
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1959",
+            "mintage_unc": 1012988
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1958",
+            "mintage_unc": 40822557
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1957",
+            "mintage_unc": 17959988
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1956",
+            "mintage_unc": 42853639
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1955",
+            "mintage_unc": 27950906
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Шотландский щит · 1954",
+            "mintage_unc": 26771735
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-905-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/3450-1-shilling-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum3450-990491-reino-unido-1-shilling-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-shillings",
+      "catalog_number": "KM# 892",
+      "fields": {
+        "title": "2 шиллинга (флорин) · Цветочные эмблемы",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-2-shillings-1953/?tid=3864",
+        "category": "1",
+        "issue_range": "1953",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "11.31",
+        "diameter_mm": "28.4",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1953",
+            "mintage_unc": 11959000,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-892-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/10393-2-shillings-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum10393-122011-reino-unido-2-shillings-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-shillings",
+      "catalog_number": "KM# 906",
+      "fields": {
+        "title": "2 шиллинга (флорин) · Цветочные эмблемы",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-2-shillings-1954-1970/?tid=3865",
+        "category": "1",
+        "issue_range": "1954–1967",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "11.31",
+        "diameter_mm": "28.4",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1967",
+            "mintage_unc": 39718000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1966",
+            "mintage_unc": 83999000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1965",
+            "mintage_unc": 48163000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1964",
+            "mintage_unc": 16539000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1963",
+            "mintage_unc": 26471000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1962",
+            "mintage_unc": 35147903
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1961",
+            "mintage_unc": 37735000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1960",
+            "mintage_unc": 13832000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1959",
+            "mintage_unc": 14080000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1958",
+            "mintage_unc": 9565000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1957",
+            "mintage_unc": 33071000
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1956",
+            "mintage_unc": 47824282
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1955",
+            "mintage_unc": 25887253
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 шиллинга (флорин) · Цветочные эмблемы · 1954",
+            "mintage_unc": 13085422
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-906-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img9&image=76-906&desc=Great%20Britain%20km906%202%20Shillings%20(1954-1970)&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img9/76-906.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-crown",
+      "catalog_number": "KM# 893",
+      "fields": {
+        "title": "½ кроны · Королевский герб",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-crown-1953/?tid=3880",
+        "category": "1",
+        "issue_range": "1953",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "14.14",
+        "diameter_mm": "32.3",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1953",
+            "mintage_unc": 4333000,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-893-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/11860-12-crown-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum11860-804198-reino-unido-12-crown-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "half-crown",
+      "catalog_number": "KM# 907",
+      "fields": {
+        "title": "½ кроны · Королевский герб",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-2-crown-1954-1970/?tid=3881",
+        "category": "1",
+        "issue_range": "1954–1967",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "14.14",
+        "diameter_mm": "32.3",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1967",
+            "mintage_unc": 33058400
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1966",
+            "mintage_unc": 11583200
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1965",
+            "mintage_unc": 9878400
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1964",
+            "mintage_unc": 5973600
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1963",
+            "mintage_unc": 17635200
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1962",
+            "mintage_unc": 24013312
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1961",
+            "mintage_unc": 25887897
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1960",
+            "mintage_unc": 19929191
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1959",
+            "mintage_unc": 9028844
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1958",
+            "mintage_unc": 15745668
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1957",
+            "mintage_unc": 34200563
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1956",
+            "mintage_unc": 33934909
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1955",
+            "mintage_unc": 23628726
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "½ кроны · Королевский герб · 1954",
+            "mintage_unc": 11614953
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-907-obverse_reverse.webp",
+          "source": "https://www.ukcoincatalog.com/8089-12-crown-elizabeth-ii",
+          "terms_url": "https://www.foronum.com/img/monedas/reino-unido/foronum8089-810088-reino-unido-12-crown-elizabeth-ii.jpg",
+          "credit": "Foronum / UK Coin Catalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-crown",
+      "catalog_number": "KM# 894",
+      "fields": {
+        "title": "1 крона (5 шиллингов) · Коронация Елизаветы II",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-5-shillings-1953/?tid=3896",
+        "category": "2",
+        "issue_range": "1953",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "28.28",
+        "diameter_mm": "38.7",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Коронация Елизаветы II · 1953",
+            "mintage_unc": 5962621,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-894-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img34&image=102570&desc=Great%20Britain%20km894%201%20Crown%20(1953)%20Coronation%20of%20Elizabeth%20II&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img34/102570.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-crown",
+      "catalog_number": "KM# 909",
+      "fields": {
+        "title": "1 крона (5 шиллингов) · Британская выставка в Нью-Йорке",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-5-shillings-1960/?tid=3897",
+        "category": "2",
+        "issue_range": "1960",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "28.28",
+        "diameter_mm": "38.7",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Британская выставка в Нью-Йорке · 1960",
+            "mintage_unc": 1024038,
+            "mintage_proof": 70000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-909-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img15&image=76-909&desc=Great%20Britain%20km909%201%20Crown%20(1960)%20British%20Exhibition&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img15/76-909.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-crown",
+      "catalog_number": "KM# 910",
+      "fields": {
+        "title": "1 крона (5 шиллингов) · Памяти Уинстона Черчилля",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-5-shillings-1965/?tid=3898",
+        "category": "2",
+        "issue_range": "1965",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "28.28",
+        "diameter_mm": "38.7",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 крона (5 шиллингов) · Памяти Уинстона Черчилля · 1965",
+            "mintage_unc": 9640000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-910-obverse_reverse.jpg",
+          "source": "https://worldcoingallery.com/countries/display_wd.php?dir=img9&image=76-910&desc=Great%20Britain%20km910%201%20Crown%20(1965)%20Winston%20Churchill&query=Great%20Britain",
+          "terms_url": "https://worldcoingallery.com/countries/img9/76-910.jpg",
+          "credit": "World Coin Gallery",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 884",
+      "fields": {
+        "title": "1 пенни · Maundy · с BRITT:OMN",
+        "source_url": "https://en.numista.com/165115",
+        "category": "3",
+        "issue_range": "1953",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "0.47",
+        "diameter_mm": "11",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · с BRITT:OMN · 1953",
+            "mintage": 1050,
+            "mintage_note": "Prooflike — 1 050 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-884-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1953-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/_ecommerce/collect/launches/2026/maundy-money/hisms953---obv.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-884-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1953-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/_ecommerce/collect/launches/2026/maundy-money/hisms953---rev.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 898",
+      "fields": {
+        "title": "1 пенни · Maundy · без BRITT:OMN",
+        "source_url": "https://en.numista.com/83051",
+        "category": "3",
+        "issue_range": "1954–1967",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "0.47",
+        "diameter_mm": "11",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1967",
+            "mintage": 986,
+            "mintage_note": "Prooflike — 986 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1966",
+            "mintage": 1206,
+            "mintage_note": "Prooflike — 1 206 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1965",
+            "mintage": 1143,
+            "mintage_note": "Prooflike — 1 143 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1964",
+            "mintage": 1215,
+            "mintage_note": "Prooflike — 1 215 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1963",
+            "mintage": 1133,
+            "mintage_note": "Prooflike — 1 133 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1962",
+            "mintage": 1127,
+            "mintage_note": "Prooflike — 1 127 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1961",
+            "mintage": 1200,
+            "mintage_note": "Prooflike — 1 200 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1960",
+            "mintage": 1124,
+            "mintage_note": "Prooflike — 1 124 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1959",
+            "mintage": 1118,
+            "mintage_note": "Prooflike — 1 118 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1958",
+            "mintage": 1112,
+            "mintage_note": "Prooflike — 1 112 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1957",
+            "mintage": 1168,
+            "mintage_note": "Prooflike — 1 168 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1956",
+            "mintage": 1100,
+            "mintage_note": "Prooflike — 1 100 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1955",
+            "mintage": 1036,
+            "mintage_note": "Prooflike — 1 036 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Maundy · без BRITT:OMN · 1954",
+            "mintage": 1088,
+            "mintage_note": "Prooflike — 1 088 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-898-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1954-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hise254ms-1954-maundy-set-obverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-898-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1954-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hise254ms-1954-maundy-set-reverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-pence",
+      "catalog_number": "KM# 885",
+      "fields": {
+        "title": "2 пенса · Maundy · с BRITT:OMN",
+        "source_url": "https://en.numista.com/165117",
+        "category": "3",
+        "issue_range": "1953",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "0.94",
+        "diameter_mm": "13",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · с BRITT:OMN · 1953",
+            "mintage": 1025,
+            "mintage_note": "Prooflike — 1 025 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-885-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1953-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/_ecommerce/collect/launches/2026/maundy-money/hisms953---obv.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-885-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1953-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/_ecommerce/collect/launches/2026/maundy-money/hisms953---rev.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "2-pence",
+      "catalog_number": "KM# 899",
+      "fields": {
+        "title": "2 пенса · Maundy · без BRITT:OMN",
+        "source_url": "https://en.numista.com/83054",
+        "category": "3",
+        "issue_range": "1954–1967",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "0.94",
+        "diameter_mm": "13",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1967",
+            "mintage": 986,
+            "mintage_note": "Prooflike — 986 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1966",
+            "mintage": 1206,
+            "mintage_note": "Prooflike — 1 206 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1965",
+            "mintage": 1221,
+            "mintage_note": "Prooflike — 1 221 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1964",
+            "mintage": 1137,
+            "mintage_note": "Prooflike — 1 137 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1963",
+            "mintage": 1131,
+            "mintage_note": "Prooflike — 1 131 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1962",
+            "mintage": 1197,
+            "mintage_note": "Prooflike — 1 197 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1961",
+            "mintage": 1118,
+            "mintage_note": "Prooflike — 1 118 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1960",
+            "mintage": 1112,
+            "mintage_note": "Prooflike — 1 112 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1959",
+            "mintage": 1106,
+            "mintage_note": "Prooflike — 1 106 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1958",
+            "mintage": 1164,
+            "mintage_note": "Prooflike — 1 164 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1957",
+            "mintage": 1094,
+            "mintage_note": "Prooflike — 1 094 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1956",
+            "mintage": 1088,
+            "mintage_note": "Prooflike — 1 088 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1955",
+            "mintage": 1082,
+            "mintage_note": "Prooflike — 1 082 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "2 пенса · Maundy · без BRITT:OMN · 1954",
+            "mintage": 1020,
+            "mintage_note": "Prooflike — 1 020 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-899-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1954-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hise254ms-1954-maundy-set-obverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-899-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1954-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hise254ms-1954-maundy-set-reverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "3-pence",
+      "catalog_number": "KM# 887",
+      "fields": {
+        "title": "3 пенса · Maundy · с BRITT:OMN",
+        "source_url": "https://en.numista.com/165113",
+        "category": "3",
+        "issue_range": "1953",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "1.41",
+        "diameter_mm": "16",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · с BRITT:OMN · 1953",
+            "mintage": 1078,
+            "mintage_note": "Prooflike — 1 078 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-887-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1953-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/_ecommerce/collect/launches/2026/maundy-money/hisms953---obv.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-887-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1953-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/_ecommerce/collect/launches/2026/maundy-money/hisms953---rev.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "3-pence",
+      "catalog_number": "KM# 901",
+      "fields": {
+        "title": "3 пенса · Maundy · без BRITT:OMN",
+        "source_url": "https://en.numista.com/83059",
+        "category": "3",
+        "issue_range": "1954–1967",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "1.41",
+        "diameter_mm": "16",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1967",
+            "mintage": 986,
+            "mintage_note": "Prooflike — 986 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1966",
+            "mintage": 1206,
+            "mintage_note": "Prooflike — 1 206 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1965",
+            "mintage": 1221,
+            "mintage_note": "Prooflike — 1 221 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1964",
+            "mintage": 1213,
+            "mintage_note": "Prooflike — 1 213 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1963",
+            "mintage": 1205,
+            "mintage_note": "Prooflike — 1 205 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1962",
+            "mintage": 1125,
+            "mintage_note": "Prooflike — 1 125 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1961",
+            "mintage": 1118,
+            "mintage_note": "Prooflike — 1 118 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1960",
+            "mintage": 1112,
+            "mintage_note": "Prooflike — 1 112 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1959",
+            "mintage": 1172,
+            "mintage_note": "Prooflike — 1 172 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1958",
+            "mintage": 1100,
+            "mintage_note": "Prooflike — 1 100 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1957",
+            "mintage": 1094,
+            "mintage_note": "Prooflike — 1 094 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1956",
+            "mintage": 1088,
+            "mintage_note": "Prooflike — 1 088 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1955",
+            "mintage": 1082,
+            "mintage_note": "Prooflike — 1 082 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Maundy · без BRITT:OMN · 1954",
+            "mintage": 1076,
+            "mintage_note": "Prooflike — 1 076 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-901-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1954-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hise254ms-1954-maundy-set-obverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-901-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1954-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hise254ms-1954-maundy-set-reverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "4-pence",
+      "catalog_number": "KM# 888",
+      "fields": {
+        "title": "4 пенса · Maundy · с BRITT:OMN",
+        "source_url": "https://en.numista.com/165122",
+        "category": "3",
+        "issue_range": "1953",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "1.88",
+        "diameter_mm": "17.6",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · с BRITT:OMN · 1953",
+            "mintage": 1078,
+            "mintage_note": "Prooflike — 1 078 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-888-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1953-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/_ecommerce/collect/launches/2026/maundy-money/hisms953---obv.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-888-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1953-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/_ecommerce/collect/launches/2026/maundy-money/hisms953---rev.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "4-pence",
+      "catalog_number": "KM# 902",
+      "fields": {
+        "title": "4 пенса · Maundy · без BRITT:OMN",
+        "source_url": "https://en.numista.com/83060",
+        "category": "3",
+        "issue_range": "1954–1967",
+        "metal": "Серебро",
+        "composition": "Серебро 925-й пробы",
+        "weight_g": "1.88",
+        "diameter_mm": "17.6",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1967",
+            "mintage": 1068,
+            "mintage_note": "Prooflike — 1 068 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1966",
+            "mintage": 1206,
+            "mintage_note": "Prooflike — 1 206 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1965",
+            "mintage": 1221,
+            "mintage_note": "Prooflike — 1 221 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1964",
+            "mintage": 1213,
+            "mintage_note": "Prooflike — 1 213 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1963",
+            "mintage": 1205,
+            "mintage_note": "Prooflike — 1 205 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1962",
+            "mintage": 1197,
+            "mintage_note": "Prooflike — 1 197 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1961",
+            "mintage": 1188,
+            "mintage_note": "Prooflike — 1 188 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1960",
+            "mintage": 1180,
+            "mintage_note": "Prooflike — 1 180 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1959",
+            "mintage": 1106,
+            "mintage_note": "Prooflike — 1 106 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1958",
+            "mintage": 1100,
+            "mintage_note": "Prooflike — 1 100 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1957",
+            "mintage": 1094,
+            "mintage_note": "Prooflike — 1 094 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1956",
+            "mintage": 1088,
+            "mintage_note": "Prooflike — 1 088 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1955",
+            "mintage": 1082,
+            "mintage_note": "Prooflike — 1 082 экз. (Numista)"
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "4 пенса · Maundy · без BRITT:OMN · 1954",
+            "mintage": 1050,
+            "mintage_note": "Prooflike — 1 050 экз. (Numista)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-902-obverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1954-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hise254ms-1954-maundy-set-obverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-902-reverse.jpg",
+          "source": "https://www.royalmint.com/shop/ancient-historic/maundy-money/1954-Elizabeth-II-Maundy-Set/",
+          "terms_url": "https://www.royalmint.com/globalassets/__rebrand/_structure/shop/editions/_historic-coins/_product-image/hise254ms-1954-maundy-set-reverse.jpg",
+          "credit": "The Royal Mint",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-penny",
+      "catalog_number": "UC# 2348",
+      "fields": {
+        "title": "1 пенни · Коллекционная разновидность с покрытием",
+        "source_url": "https://en.ucoin.net/catalog/?country=united_kingdom&period=30&value=1-penny",
+        "category": "3",
+        "issue_range": "1967",
+        "metal": "Никелевая латунь",
+        "composition": "Никелевая латунь с покрытием из золота и родиево-платинового сплава (uCoin)",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 пенни · Коллекционная разновидность с покрытием · 1967",
+            "mintage_note": "Тираж не указан. Покрытие описано по карточке uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-UC2348-obverse.jpg",
+          "source": "https://crawleycoins.co.uk/product/1967-uk-penny-coloured-rhodium-platinum-accented-gold-plated-in-capsule/",
+          "terms_url": "https://crawleycoins.co.uk/wp-content/uploads/2025/06/20250613_121120-15879302462258060680.jpg",
+          "credit": "CrawleyCoins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-UC2348-reverse.jpg",
+          "source": "https://crawleycoins.co.uk/product/1967-uk-penny-coloured-rhodium-platinum-accented-gold-plated-in-capsule/",
+          "terms_url": "https://crawleycoins.co.uk/wp-content/uploads/2025/06/20250613_121145-16575795843946893518.jpg",
+          "credit": "CrawleyCoins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "3-pence",
+      "catalog_number": "UC# 201",
+      "fields": {
+        "title": "3 пенса · Коллекционная разновидность с покрытием",
+        "source_url": "https://en.ucoin.net/catalog/?country=united_kingdom&period=30&value=3-pence",
+        "category": "3",
+        "issue_range": "1967",
+        "metal": "Никелевая латунь",
+        "composition": "Никелевая латунь с покрытием из золота и родиево-платинового сплава (uCoin)",
+        "shape": "Двенадцатиугольная"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "3 пенса · Коллекционная разновидность с покрытием · 1967",
+            "mintage_note": "Тираж не указан. Покрытие описано по карточке uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-UC201-obverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-gold-plated-copper-nickel-three-pence-elizabeth-ii-the-royal-mint",
+          "terms_url": "https://coinscatalog.net/images/big-2x/45/three-pence-elizabeth-ii-uk-o-67362.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-UC201-reverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-gold-plated-copper-nickel-three-pence-elizabeth-ii-the-royal-mint",
+          "terms_url": "https://coinscatalog.net/images/big-2x/45/three-pence-elizabeth-ii-uk-r-67362.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "6-pence",
+      "catalog_number": "UC# 200",
+      "fields": {
+        "title": "6 пенсов · Коллекционная разновидность с покрытием",
+        "source_url": "https://en.ucoin.net/catalog/?country=united_kingdom&period=30&value=6-pence",
+        "category": "3",
+        "issue_range": "1960",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав с покрытием из золота и родиево-платинового сплава (uCoin)",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1960,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "6 пенсов · Коллекционная разновидность с покрытием · 1960",
+            "mintage_note": "Тираж не указан. Покрытие описано по карточке uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-UC200-obverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-gold-plated-copper-nickel-6-pence-elizabeth-ii-1st-portrait-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/79/6-pence-elizabeth-ii-1st-portrait-uk-o-106222.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-UC200-reverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-gold-plated-copper-nickel-6-pence-elizabeth-ii-1st-portrait-pre-decimal-coinage",
+          "terms_url": "https://coinscatalog.net/images/big-2x/79/6-pence-elizabeth-ii-1st-portrait-uk-r-106222.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-shilling",
+      "catalog_number": "UC# 202",
+      "fields": {
+        "title": "1 шиллинг · Коллекционная разновидность с покрытием",
+        "source_url": "https://en.ucoin.net/catalog/?country=united_kingdom&period=30&value=1-shilling",
+        "category": "3",
+        "issue_range": "1958",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав с покрытием из золота и родиево-платинового сплава (uCoin)",
+        "shape": "Круглая"
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 шиллинг · Коллекционная разновидность с покрытием · 1958",
+            "mintage_note": "Тираж не указан. Покрытие описано по карточке uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-UC202-obverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-gold-plated-copper-nickel-one-shilling-elizabeth-ii-the-royal-mint",
+          "terms_url": "https://coinscatalog.net/images/big-2x/45/one-shilling-elizabeth-ii-uk-o-67361.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-UC202-reverse.jpg",
+          "source": "https://coinscatalog.net/great-britain/coin-gold-plated-copper-nickel-one-shilling-elizabeth-ii-the-royal-mint",
+          "terms_url": "https://coinscatalog.net/images/big-2x/45/one-shilling-elizabeth-ii-uk-r-67361.jpg",
+          "credit": "CoinsCatalog",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "united_kingdom",
+      "period": "ucoin-30",
+      "currency": "pre-decimal-pound-sterling",
+      "denomination": "1-sovereign",
+      "catalog_number": "KM# 908",
+      "fields": {
+        "title": "1 соверен · Святой Георгий и дракон",
+        "source_url": "https://en.ucoin.net/coin/united_kingdom-1-sovereign-1957-1968/?tid=68855",
+        "category": "3",
+        "issue_range": "1957–1967",
+        "metal": "Золото",
+        "composition": "Золото 917-й пробы",
+        "weight_g": "7.99",
+        "diameter_mm": "22.05",
+        "shape": "Круглая",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1967",
+            "mintage_bu": 5000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1966",
+            "mintage_bu": 7050000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1965",
+            "mintage_bu": 3800000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1964",
+            "mintage_bu": 3000000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1963",
+            "mintage_bu": 7400000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1962",
+            "mintage_bu": 3000000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1959",
+            "mintage_bu": 1358000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1958",
+            "mintage_bu": 8700000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Королевский монетный двор",
+          "fields": {
+            "title": "1 соверен · Святой Георгий и дракон · 1957",
+            "mintage_bu": 2072000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-908-obverse.jpg",
+          "source": "https://goldsovereigns.co.uk/1957sovereign.php",
+          "terms_url": "https://goldsovereigns.co.uk/images/1957sovereign2obv400.jpg",
+          "credit": "Chard",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/united_kingdom/elizabeth-ii-1953-1967/km-908-reverse.jpg",
+          "source": "https://goldsovereigns.co.uk/1957sovereign.php",
+          "terms_url": "https://goldsovereigns.co.uk/images/1957sovereign2rev400.jpg",
+          "credit": "Chard",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    }
+  ]
+}

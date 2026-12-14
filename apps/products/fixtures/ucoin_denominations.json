@@ -3063,5 +3063,75 @@
         "source": "https://en.numista.com/83054"
       }
     ]
+  },
+  {
+    "country_slug": "united_kingdom",
+    "period_slug": "ucoin-30",
+    "currency": {
+      "slug": "pre-decimal-pound-sterling",
+      "name": "Фунт стерлингов (додесятичный)"
+    },
+    "denominations": [
+      {
+        "slug": "1-farthing",
+        "name": "1 фартинг",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-farthing-1953/?tid=3789"
+      },
+      {
+        "slug": "half-penny",
+        "name": "½ пенни",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-2-penny-1953/?tid=3793"
+      },
+      {
+        "slug": "1-penny",
+        "name": "1 пенни",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-penny-1953/?tid=3808"
+      },
+      {
+        "slug": "3-pence",
+        "name": "3 пенса",
+        "source": "https://en.ucoin.net/coin/united_kingdom-3-pence-1953/?tid=3817"
+      },
+      {
+        "slug": "6-pence",
+        "name": "6 пенсов",
+        "source": "https://en.ucoin.net/coin/united_kingdom-6-pence-1953/?tid=3833"
+      },
+      {
+        "slug": "1-shilling",
+        "name": "1 шиллинг",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-shilling-1953/?tid=3849"
+      },
+      {
+        "slug": "2-shillings",
+        "name": "2 шиллинга (флорин)",
+        "source": "https://en.ucoin.net/coin/united_kingdom-2-shillings-1953/?tid=3864"
+      },
+      {
+        "slug": "half-crown",
+        "name": "½ кроны",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-2-crown-1953/?tid=3880"
+      },
+      {
+        "slug": "1-crown",
+        "name": "1 крона (5 шиллингов)",
+        "source": "https://en.ucoin.net/coin/united_kingdom-5-shillings-1953/?tid=3896"
+      },
+      {
+        "slug": "2-pence",
+        "name": "2 пенса",
+        "source": "https://en.numista.com/165117"
+      },
+      {
+        "slug": "4-pence",
+        "name": "4 пенса",
+        "source": "https://en.numista.com/165122"
+      },
+      {
+        "slug": "1-sovereign",
+        "name": "1 соверен",
+        "source": "https://en.ucoin.net/coin/united_kingdom-1-sovereign-1957-1968/?tid=68855"
+      }
+    ]
   }
 ]
