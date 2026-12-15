@@ -3898,5 +3898,55 @@
         "source": "https://en.ucoin.net/catalog/?country=germany&period=1"
       }
     ]
+  },
+  {
+    "country_slug": "germany",
+    "period_slug": "ucoin-42",
+    "currency": {
+      "slug": "german-mark",
+      "name": "Немецкая марка"
+    },
+    "denominations": [
+      {
+        "slug": "1-pfennig",
+        "name": "1 пфенниг",
+        "source": "https://en.ucoin.net/catalog/?country=germany&period=42"
+      },
+      {
+        "slug": "2-pfennig",
+        "name": "2 пфеннига",
+        "source": "https://en.ucoin.net/catalog/?country=germany&period=42"
+      },
+      {
+        "slug": "5-pfennig",
+        "name": "5 пфеннигов",
+        "source": "https://en.ucoin.net/catalog/?country=germany&period=42"
+      },
+      {
+        "slug": "10-pfennig",
+        "name": "10 пфеннигов",
+        "source": "https://en.ucoin.net/catalog/?country=germany&period=42"
+      },
+      {
+        "slug": "50-pfennig",
+        "name": "50 пфеннигов",
+        "source": "https://en.ucoin.net/catalog/?country=germany&period=42"
+      },
+      {
+        "slug": "1-mark",
+        "name": "1 марка",
+        "source": "https://en.ucoin.net/catalog/?country=germany&period=42"
+      },
+      {
+        "slug": "5-mark",
+        "name": "5 марок",
+        "source": "https://en.ucoin.net/catalog/?country=germany&period=42"
+      },
+      {
+        "slug": "2-mark",
+        "name": "2 марки",
+        "source": "https://en.ucoin.net/catalog/?country=germany&period=42"
+      }
+    ]
   }
 ]

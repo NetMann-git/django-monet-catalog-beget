@@ -1,0 +1,6091 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "1-pfennig",
+      "catalog_number": "KM# 105",
+      "fields": {
+        "title": "1 пфенниг · Дубовая ветвь · 1990–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-1-pfennig-1950-2001/?tid=5230",
+        "category": "1",
+        "issue_range": "1950–2001",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2",
+        "diameter_mm": "16.5",
+        "thickness_mm": "1.38",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "obverse_description": "Сторона с номиналом.",
+        "reverse_description": "Дубовая ветвь.",
+        "obverse_designer": "Adolf Jäger",
+        "reverse_designer": "Adolf Jäger"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2001",
+            "mintage_bu": 153018,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1996",
+            "mintage_unc": 80000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1996",
+            "mintage_unc": 84000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1996",
+            "mintage_unc": 96000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1996",
+            "mintage_unc": 56000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1996",
+            "mintage_unc": 84000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1995",
+            "mintage_unc": 100000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1995",
+            "mintage_unc": 105000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1995",
+            "mintage_unc": 120000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1995",
+            "mintage_unc": 70000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1995",
+            "mintage_unc": 105000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1994",
+            "mintage_unc": 100000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1994",
+            "mintage_unc": 105000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1994",
+            "mintage_unc": 120000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1994",
+            "mintage_unc": 70000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1994",
+            "mintage_unc": 105000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1993",
+            "mintage_unc": 40000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1993",
+            "mintage_unc": 42000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1993",
+            "mintage_unc": 48000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1993",
+            "mintage_unc": 28000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1993",
+            "mintage_unc": 42000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1992",
+            "mintage_unc": 40000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1992",
+            "mintage_unc": 42000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1992",
+            "mintage_unc": 48000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1992",
+            "mintage_unc": 28000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1992",
+            "mintage_unc": 42000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1991",
+            "mintage_unc": 260000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1991",
+            "mintage_unc": 273000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1991",
+            "mintage_unc": 312000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1991",
+            "mintage_unc": 182000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1991",
+            "mintage_unc": 273000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1990",
+            "mintage_unc": 169000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1990",
+            "mintage_unc": 195000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1990",
+            "mintage_unc": 112450000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 пфенниг · Дубовая ветвь · 1990",
+            "mintage_unc": 173550000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-105-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-105-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "2-pfennig",
+      "catalog_number": "KM# 106a",
+      "fields": {
+        "title": "2 пфеннига · Дубовая ветвь · 1990–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-2-pfennig-1968-2001/?tid=5249",
+        "category": "1",
+        "issue_range": "1968–2001",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.9",
+        "diameter_mm": "19.25",
+        "thickness_mm": "1.52",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "obverse_description": "Сторона с номиналом.",
+        "reverse_description": "Дубовая ветвь.",
+        "obverse_designer": "Adolf Jäger",
+        "reverse_designer": "Adolf Jäger"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2001",
+            "mintage_bu": 153018,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1996",
+            "mintage_unc": 40000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1996",
+            "mintage_unc": 42000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1996",
+            "mintage_unc": 48000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1996",
+            "mintage_unc": 28000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1996",
+            "mintage_unc": 42000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1995",
+            "mintage_unc": 100000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1995",
+            "mintage_unc": 105000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1995",
+            "mintage_unc": 120000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1995",
+            "mintage_unc": 70000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1995",
+            "mintage_unc": 105000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1994",
+            "mintage_unc": 55000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1994",
+            "mintage_unc": 57750000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1994",
+            "mintage_unc": 66000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1994",
+            "mintage_unc": 38500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1994",
+            "mintage_unc": 57750000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1993",
+            "mintage_unc": 10000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1993",
+            "mintage_unc": 10500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1993",
+            "mintage_unc": 12000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1993",
+            "mintage_unc": 7000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1993",
+            "mintage_unc": 10500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1992",
+            "mintage_unc": 60000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1992",
+            "mintage_unc": 63000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1992",
+            "mintage_unc": 72000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1992",
+            "mintage_unc": 42000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1992",
+            "mintage_unc": 63000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1991",
+            "mintage_unc": 115000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1991",
+            "mintage_unc": 120750000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1991",
+            "mintage_unc": 138000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1991",
+            "mintage_unc": 80500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1991",
+            "mintage_unc": 120750000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1990",
+            "mintage_unc": 71500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1990",
+            "mintage_unc": 82500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1990",
+            "mintage_unc": 47575000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 пфеннига · Дубовая ветвь · 1990",
+            "mintage_unc": 73425000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-106a-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-106a-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "5-pfennig",
+      "catalog_number": "KM# 107",
+      "fields": {
+        "title": "5 пфеннигов · Дубовая ветвь · 1990–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-5-pfennig-1950-2001/?tid=5260",
+        "category": "1",
+        "issue_range": "1950–2001",
+        "metal": "Сталь с латунным покрытием",
+        "weight_g": "3",
+        "diameter_mm": "18.5",
+        "thickness_mm": "1.70",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "obverse_description": "Сторона с номиналом.",
+        "reverse_description": "Дубовая ветвь.",
+        "obverse_designer": "Adolf Jäger",
+        "reverse_designer": "Adolf Jäger"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 153018,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 36000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 37800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 43200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 25200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 37800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 48000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 50400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 57600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 33600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 50400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 38000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 39900000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 45600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 26600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 39900000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 36000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 37800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 43200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 25200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 37800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 28000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 29400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 33600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 19600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 29400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 128000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 134400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 153600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 89600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 134400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 70000000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 93600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 108000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 62280000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 96120000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-107-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-107-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "10-pfennig",
+      "catalog_number": "KM# 108",
+      "fields": {
+        "title": "10 пфеннигов · Дубовая ветвь · 1990–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-10-pfennig-1950-2001/?tid=5274",
+        "category": "1",
+        "issue_range": "1950–2001",
+        "metal": "Сталь с латунным покрытием",
+        "weight_g": "4",
+        "diameter_mm": "21.5",
+        "thickness_mm": "1.70",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "obverse_description": "Сторона с номиналом.",
+        "reverse_description": "Дубовая ветвь.",
+        "obverse_designer": "Adolf Jäger",
+        "reverse_designer": "Adolf Jäger"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 153018,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 80000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 84000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 96000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 56000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1996",
+            "mintage_unc": 84000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 110000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 115500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 132000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 77000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1995",
+            "mintage_unc": 115500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 100000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 105000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 120000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 70000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1994",
+            "mintage_unc": 105000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 80000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 84000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 96000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 56000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1993",
+            "mintage_unc": 84000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 80000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 84000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 96000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 56000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1992",
+            "mintage_unc": 84000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 170000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 178500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 204000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 119000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1991",
+            "mintage_unc": 178500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 100000000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 156000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 180000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 103800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "10 пфеннигов · Дубовая ветвь · 1990",
+            "mintage_unc": 160200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-108-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-108-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "50-pfennig",
+      "catalog_number": "KM# 109",
+      "fields": {
+        "title": "50 пфеннигов · Посадка дуба · 1990–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-50-pfennig-1950-2001/?tid=5286",
+        "category": "1",
+        "issue_range": "1950–2001",
+        "metal": "Медно-никелевый сплав (Cu 75%, Ni 25%)",
+        "weight_g": "3.5",
+        "diameter_mm": "20",
+        "thickness_mm": "1.58",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "obverse_description": "Сторона с номиналом.",
+        "reverse_description": "Посадка дуба.",
+        "obverse_designer": "Richard M. Werner",
+        "reverse_designer": "Richard M. Werner"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2001",
+            "mintage_bu": 153018,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1996",
+            "mintage_bu": 150000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1996",
+            "mintage_bu": 180000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1996",
+            "mintage_bu": 105000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1995",
+            "mintage_unc": 1300000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1995",
+            "mintage_unc": 1365000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1995",
+            "mintage_bu": 150000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1994",
+            "mintage_unc": 7500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1994",
+            "mintage_unc": 7875000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1994",
+            "mintage_unc": 9000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1994",
+            "mintage_unc": 5250000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1994",
+            "mintage_unc": 7875000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1993",
+            "mintage_unc": 16000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1993",
+            "mintage_unc": 16800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1993",
+            "mintage_unc": 19200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1993",
+            "mintage_unc": 11200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1993",
+            "mintage_unc": 16800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1992",
+            "mintage_unc": 18000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1992",
+            "mintage_unc": 18900000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1992",
+            "mintage_unc": 21600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1992",
+            "mintage_unc": 12600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1992",
+            "mintage_unc": 18900000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1991",
+            "mintage_unc": 22000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1991",
+            "mintage_unc": 23100000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1991",
+            "mintage_unc": 26400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1991",
+            "mintage_unc": 15400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1991",
+            "mintage_unc": 23100000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1990",
+            "mintage_unc": 150000000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1990",
+            "mintage_unc": 58500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1990",
+            "mintage_unc": 67500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1990",
+            "mintage_unc": 38925000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "50 пфеннигов · Посадка дуба · 1990",
+            "mintage_unc": 60075000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-109-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-109-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "1-mark",
+      "catalog_number": "KM# 110",
+      "fields": {
+        "title": "1 марка · Федеральный орёл · 1990–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-1-mark-1950-2001/?tid=5298",
+        "category": "1",
+        "issue_range": "1950–2001",
+        "metal": "Медно-никелевый сплав (Cu 75%, Ni 25%)",
+        "weight_g": "5.5",
+        "diameter_mm": "23.5",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "edge": "Орнамент из арабесок",
+        "obverse_description": "Сторона с номиналом.",
+        "reverse_description": "Федеральный орёл.",
+        "obverse_designer": "Josef Bernhart",
+        "reverse_designer": "Josef Bernhart"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2001",
+            "mintage_bu": 153018,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1996",
+            "mintage_bu": 150000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1996",
+            "mintage_bu": 180000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1996",
+            "mintage_bu": 105000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1995",
+            "mintage_bu": 100000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1994",
+            "mintage_unc": 18000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1994",
+            "mintage_unc": 18900000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1994",
+            "mintage_unc": 21600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1994",
+            "mintage_unc": 12600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1994",
+            "mintage_unc": 18900000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1993",
+            "mintage_unc": 8000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1993",
+            "mintage_unc": 8400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1993",
+            "mintage_unc": 9600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1993",
+            "mintage_unc": 5600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1993",
+            "mintage_unc": 8400000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1992",
+            "mintage_unc": 30000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1992",
+            "mintage_unc": 31500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1992",
+            "mintage_unc": 36000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1992",
+            "mintage_unc": 21000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1992",
+            "mintage_unc": 31500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1991",
+            "mintage_unc": 30000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1991",
+            "mintage_unc": 31500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1991",
+            "mintage_unc": 36000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1991",
+            "mintage_unc": 21000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1991",
+            "mintage_unc": 31500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1990",
+            "mintage_unc": 55000000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1990",
+            "mintage_unc": 77740000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1990",
+            "mintage_unc": 89700000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1990",
+            "mintage_unc": 51727000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "1 марка · Федеральный орёл · 1990",
+            "mintage_unc": 79833000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-110-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-110-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 140.1",
+      "fields": {
+        "title": "5 марок · Федеральный орёл · 1990–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-5-mark-1975-2001/?tid=5310",
+        "category": "1",
+        "issue_range": "1975–2001",
+        "metal": "Magnimat (никелевая сердцевина и медно-никелевые наружные слои)",
+        "weight_g": "10",
+        "diameter_mm": "29",
+        "thickness_mm": "2.07",
+        "shape": "Круглая",
+        "edge": "Гладкий с надписью",
+        "edge_inscription": "EINIGKEIT UND RECHT UND FREIHEIT",
+        "obverse_description": "Сторона с номиналом.",
+        "reverse_description": "Федеральный орёл.",
+        "obverse_designer": "Wolfgang Doehm",
+        "reverse_designer": "Wolfgang Doehm"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2001",
+            "mintage_bu": 153018,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2000",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2000",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2000",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2000",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 2000",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1996",
+            "mintage_bu": 150000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1996",
+            "mintage_bu": 180000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1996",
+            "mintage_bu": 105000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1994",
+            "mintage_unc": 4000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1994",
+            "mintage_unc": 4200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1994",
+            "mintage_unc": 4800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1994",
+            "mintage_unc": 2800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1994",
+            "mintage_unc": 4200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1993",
+            "mintage_unc": 3200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1993",
+            "mintage_unc": 3360000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1993",
+            "mintage_unc": 3840000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1993",
+            "mintage_unc": 2240000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1993",
+            "mintage_unc": 3360000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1992",
+            "mintage_unc": 16000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1992",
+            "mintage_unc": 16800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1992",
+            "mintage_unc": 19200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1992",
+            "mintage_unc": 11200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1992",
+            "mintage_unc": 16800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1991",
+            "mintage_unc": 18000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1991",
+            "mintage_unc": 18900000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1991",
+            "mintage_unc": 21600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1991",
+            "mintage_unc": 12600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1991",
+            "mintage_unc": 18900000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1990",
+            "mintage_unc": 20904000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1990",
+            "mintage_unc": 24120000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1990",
+            "mintage_unc": 13909000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "5 марок · Федеральный орёл · 1990",
+            "mintage_unc": 21467000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-140.1-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-140.1-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "2-mark",
+      "catalog_number": "KM# 149",
+      "fields": {
+        "title": "2 марки · Курт Шумахер · 1990–1993",
+        "source_url": "https://en.ucoin.net/coin/germany-2-mark-1979-1993/?tid=5322",
+        "category": "2",
+        "issue_range": "1979–1993",
+        "metal": "Magnimat (никелевая сердцевина и медно-никелевые наружные слои)",
+        "weight_g": "7",
+        "diameter_mm": "26.75",
+        "thickness_mm": "1.79",
+        "shape": "Круглая",
+        "edge": "Гладкий с надписью",
+        "edge_inscription": "EINIGKEIT UND RECHT UND FREIHEIT",
+        "obverse_description": "Портрет. Курт Шумахер.",
+        "reverse_description": "Федеральный орёл, номинал, год и знак монетного двора.",
+        "obverse_designer": "Hans-Joachim Dobler",
+        "reverse_designer": "Reinhart Heinsdorff"
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1993",
+            "mintage_unc": 600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1993",
+            "mintage_unc": 630000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1993",
+            "mintage_unc": 720000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1993",
+            "mintage_unc": 420000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1993",
+            "mintage_unc": 630000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1992",
+            "mintage_unc": 7333000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1992",
+            "mintage_unc": 7700000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1992",
+            "mintage_unc": 8800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1992",
+            "mintage_unc": 5133000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1992",
+            "mintage_unc": 7700000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1991",
+            "mintage_unc": 4000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1991",
+            "mintage_unc": 4200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1991",
+            "mintage_unc": 4800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1991",
+            "mintage_unc": 2800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1991",
+            "mintage_unc": 4200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1990",
+            "mintage_unc": 18373000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1990",
+            "mintage_unc": 21200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1990",
+            "mintage_unc": 12225000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Курт Шумахер · 1990",
+            "mintage_unc": 18868000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-149-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-149-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "2-mark",
+      "catalog_number": "KM# 170",
+      "fields": {
+        "title": "2 марки · Людвиг Эрхард · 1990–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-2-mark-1988-2001/?tid=5329",
+        "category": "2",
+        "issue_range": "1988–2001",
+        "metal": "Magnimat (никелевая сердцевина и медно-никелевые наружные слои)",
+        "weight_g": "7",
+        "diameter_mm": "26.75",
+        "thickness_mm": "1.79",
+        "shape": "Круглая",
+        "edge": "Гладкий с надписью",
+        "edge_inscription": "EINIGKEIT UND RECHT UND FREIHEIT",
+        "obverse_description": "Портрет. Людвиг Эрхард.",
+        "reverse_description": "Федеральный орёл, номинал, год и знак монетного двора.",
+        "obverse_designer": "Franz Müller",
+        "reverse_designer": "Reinhart Heinsdorff"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2001",
+            "mintage_bu": 153018,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1996",
+            "mintage_bu": 150000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1996",
+            "mintage_bu": 180000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1996",
+            "mintage_bu": 105000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1995",
+            "mintage_unc": 1595000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1995",
+            "mintage_unc": 920000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1994",
+            "mintage_unc": 5000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1994",
+            "mintage_unc": 5250000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1994",
+            "mintage_unc": 6000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1994",
+            "mintage_unc": 3500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1994",
+            "mintage_unc": 5250000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1993",
+            "mintage_unc": 600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1993",
+            "mintage_unc": 630000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1993",
+            "mintage_unc": 720000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1993",
+            "mintage_unc": 420000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1993",
+            "mintage_unc": 630000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1992",
+            "mintage_unc": 7333000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1992",
+            "mintage_unc": 7700000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1992",
+            "mintage_unc": 8800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1992",
+            "mintage_unc": 5133000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1992",
+            "mintage_unc": 7700000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1991",
+            "mintage_unc": 4000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1991",
+            "mintage_unc": 4200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1991",
+            "mintage_unc": 4800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1991",
+            "mintage_unc": 2800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1991",
+            "mintage_unc": 4200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1990",
+            "mintage_unc": 18373000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1990",
+            "mintage_unc": 21200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1990",
+            "mintage_unc": 12225000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Людвиг Эрхард · 1990",
+            "mintage_unc": 18868000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-170-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-170-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "2-mark",
+      "catalog_number": "KM# 175",
+      "fields": {
+        "title": "2 марки · Франц Йозеф Штраус · 1990–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-2-mark-1990-2001/?tid=5341",
+        "category": "2",
+        "issue_range": "1990–2001",
+        "metal": "Magnimat (никелевая сердцевина и медно-никелевые наружные слои)",
+        "weight_g": "7",
+        "diameter_mm": "26.75",
+        "thickness_mm": "1.79",
+        "shape": "Круглая",
+        "edge": "Гладкий с надписью",
+        "edge_inscription": "EINIGKEIT UND RECHT UND FREIHEIT",
+        "obverse_description": "Портрет. Франц Йозеф Штраус.",
+        "reverse_description": "Федеральный орёл, номинал, год и знак монетного двора.",
+        "obverse_designer": "Erich Ott",
+        "reverse_designer": "Reinhart Heinsdorff"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 65000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 62000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1996",
+            "mintage_bu": 150000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1996",
+            "mintage_bu": 180000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1996",
+            "mintage_bu": 105000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1995",
+            "mintage_unc": 1595000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1995",
+            "mintage_unc": 620000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1994",
+            "mintage_unc": 5000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1994",
+            "mintage_unc": 5250000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1994",
+            "mintage_unc": 6000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1994",
+            "mintage_unc": 3500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1994",
+            "mintage_unc": 5250000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1993",
+            "mintage_unc": 600000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1993",
+            "mintage_unc": 630000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1993",
+            "mintage_unc": 720000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1993",
+            "mintage_unc": 420000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1993",
+            "mintage_unc": 630000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1992",
+            "mintage_unc": 7333000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1992",
+            "mintage_unc": 7700000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1992",
+            "mintage_unc": 8800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1992",
+            "mintage_unc": 5133000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1992",
+            "mintage_unc": 7700000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1991",
+            "mintage_unc": 4000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1991",
+            "mintage_unc": 4200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1991",
+            "mintage_unc": 4800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1991",
+            "mintage_unc": 2800000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1991",
+            "mintage_unc": 4200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1990",
+            "mintage_unc": 18373000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1990",
+            "mintage_unc": 21200000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1990",
+            "mintage_unc": 12225000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Франц Йозеф Штраус · 1990",
+            "mintage_unc": 18868000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-175-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-175-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-42",
+      "currency": "german-mark",
+      "denomination": "2-mark",
+      "catalog_number": "KM# 183",
+      "fields": {
+        "title": "2 марки · Вилли Брандт · 1994–2001",
+        "source_url": "https://en.ucoin.net/coin/germany-2-mark-1994-2001/?tid=5353",
+        "category": "2",
+        "issue_range": "1994–2001",
+        "metal": "Magnimat (никелевая сердцевина и медно-никелевые наружные слои)",
+        "weight_g": "7",
+        "diameter_mm": "26.75",
+        "thickness_mm": "1.79",
+        "shape": "Круглая",
+        "edge": "Гладкий с надписью",
+        "edge_inscription": "EINIGKEIT UND RECHT UND FREIHEIT",
+        "obverse_description": "Портрет. Вилли Брандт.",
+        "reverse_description": "Федеральный орёл, номинал, год и знак монетного двора.",
+        "obverse_designer": "Hubert Klinkel",
+        "reverse_designer": "Reinhart Heinsdorff"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2001",
+            "mintage_bu": 135808,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2001",
+            "mintage_bu": 130000,
+            "mintage_proof": 83000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 2000",
+            "mintage_bu": 77000,
+            "mintage_proof": 78000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1999",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1998",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1997",
+            "mintage_bu": 70000,
+            "mintage_proof": 45000
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1996",
+            "mintage_bu": 150000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1996",
+            "mintage_bu": 180000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1996",
+            "mintage_bu": 105000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1996",
+            "mintage_bu": 158000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1995",
+            "mintage_unc": 1595000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1995",
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1995",
+            "mintage_unc": 1220000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1995",
+            "mintage_bu": 75000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1994",
+            "mintage_unc": 5000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "D — Мюнхен",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1994",
+            "mintage_unc": 5250000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "F — Штутгарт",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1994",
+            "mintage_unc": 6000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "G — Карлсруэ",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1994",
+            "mintage_unc": 3500000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "J — Гамбург",
+          "fields": {
+            "title": "2 марки · Вилли Брандт · 1994",
+            "mintage_unc": 5250000,
+            "mintage_bu": 20000,
+            "mintage_proof": 45120
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-183-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        },
+        "reverse": {
+          "path": "coins/germany/federal-republic-1990-2001/km-183-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/aufgaben/bargeld/dm-banknoten-und-muenzen/dm-umlaufmuenzen-599664",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Бундесбанк разрешает бесплатное использование изображений своего каталога и фотоархива."
+        }
+      }
+    }
+  ]
+}
