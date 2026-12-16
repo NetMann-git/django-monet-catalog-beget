@@ -1,0 +1,4125 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 181",
+      "fields": {
+        "title": "1 евроцент · Афинская триера · 2002–2026",
+        "source_url": "https://en.ucoin.net/coin/greece-1-euro-cent-2002-2026/?tid=243",
+        "category": "1",
+        "issue_range": "2002–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "shape": "Круглая",
+        "obverse_description": "Афинская триера.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2026",
+            "mintage_unc": 47000000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным uCoin. Для набора BU программа Минфина Греции указывает предел 5 000 экземпляров."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2025",
+            "mintage_unc": 45000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2024",
+            "mintage_unc": 19000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2023",
+            "mintage_unc": 22000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2022",
+            "mintage_unc": 6000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2021",
+            "mintage_unc": 22000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2020",
+            "mintage_unc": 50000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2019",
+            "mintage_unc": 41000000,
+            "mintage_bu": 10000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2018",
+            "mintage_unc": 39000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2017",
+            "mintage_unc": 30000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2016",
+            "mintage_unc": 49000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2015",
+            "mintage_unc": 25000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2014",
+            "mintage_unc": 45000000,
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2013",
+            "mintage_unc": 44000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2012",
+            "mintage_unc": 48000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2011",
+            "mintage_unc": 35005000,
+            "mintage_bu": 32500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2010",
+            "mintage_unc": 27000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2009",
+            "mintage_unc": 50000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2008",
+            "mintage_unc": 24000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2007",
+            "mintage_unc": 60000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2006",
+            "mintage_unc": 45000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2005",
+            "mintage_unc": 15000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2004",
+            "mintage_unc": 45475000,
+            "mintage_bu": 55000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2003",
+            "mintage_unc": 35160000,
+            "mintage_bu": 99300
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2002",
+            "mintage_unc": 101995000,
+            "mintage_bu": 59945
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "F — Франция",
+          "fields": {
+            "title": "1 евроцент · Афинская триера · 2002",
+            "mintage_unc": 15000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-181-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-181-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 182",
+      "fields": {
+        "title": "2 евроцента · Корвет Греческой войны за независимость · 2002–2026",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-cent-2002-2026/?tid=244",
+        "category": "1",
+        "issue_range": "2002–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "shape": "Круглая",
+        "obverse_description": "Корвет Греческой войны за независимость.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий с желобком"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2026",
+            "mintage_unc": 26000000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным uCoin. Для набора BU программа Минфина Греции указывает предел 5 000 экземпляров."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2025",
+            "mintage_unc": 61000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2024",
+            "mintage_unc": 20000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2023",
+            "mintage_unc": 17000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2022",
+            "mintage_unc": 23000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2021",
+            "mintage_unc": 25000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2020",
+            "mintage_unc": 43000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2019",
+            "mintage_unc": 35000000,
+            "mintage_bu": 10000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2018",
+            "mintage_unc": 14000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2017",
+            "mintage_unc": 34000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2016",
+            "mintage_unc": 52000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2015",
+            "mintage_unc": 32000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2014",
+            "mintage_unc": 25000000,
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2013",
+            "mintage_unc": 41000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2012",
+            "mintage_unc": 34000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2011",
+            "mintage_unc": 47005000,
+            "mintage_bu": 32500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2010",
+            "mintage_unc": 31000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2009",
+            "mintage_unc": 16000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2008",
+            "mintage_unc": 68000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2007",
+            "mintage_unc": 25000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2006",
+            "mintage_unc": 45000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2005",
+            "mintage_unc": 15000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2004",
+            "mintage_unc": 25475000,
+            "mintage_bu": 55000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2003",
+            "mintage_unc": 10160000,
+            "mintage_bu": 99300
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2002",
+            "mintage_unc": 166995000,
+            "mintage_bu": 59945
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "F — Франция",
+          "fields": {
+            "title": "2 евроцента · Корвет Греческой войны за независимость · 2002",
+            "mintage_unc": 18000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-182-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-182-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 183",
+      "fields": {
+        "title": "5 евроцентов · Современный танкер · 2002–2026",
+        "source_url": "https://en.ucoin.net/coin/greece-5-euro-cent-2002-2026/?tid=245",
+        "category": "1",
+        "issue_range": "2002–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "shape": "Круглая",
+        "obverse_description": "Современный танкер.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2026",
+            "mintage_unc": 28000000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным uCoin. Для набора BU программа Минфина Греции указывает предел 5 000 экземпляров."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2025",
+            "mintage_unc": 55000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2024",
+            "mintage_unc": 7000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2023",
+            "mintage_unc": 13000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2022",
+            "mintage_unc": 24000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2021",
+            "mintage_unc": 16000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2020",
+            "mintage_unc": 13000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2019",
+            "mintage_unc": 36000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2018",
+            "mintage_unc": 15000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2017",
+            "mintage_unc": 8000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2016",
+            "mintage_unc": 27000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2015",
+            "mintage_unc": 10000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2014",
+            "mintage_unc": 18000000,
+            "mintage_bu": 13000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2012",
+            "mintage_unc": 5000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2011",
+            "mintage_unc": 34005000,
+            "mintage_bu": 32500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2010",
+            "mintage_unc": 5000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2009",
+            "mintage_unc": 38000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2008",
+            "mintage_unc": 50000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2007",
+            "mintage_unc": 55000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2006",
+            "mintage_unc": 50000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2005",
+            "mintage_unc": 1000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2004",
+            "mintage_unc": 225000,
+            "mintage_bu": 55000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2003",
+            "mintage_unc": 410000,
+            "mintage_bu": 99300
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Афины",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2002",
+            "mintage_unc": 211000000,
+            "mintage_bu": 59945
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "F — Франция",
+          "fields": {
+            "title": "5 евроцентов · Современный танкер · 2002",
+            "mintage_unc": 90000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-183-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-183-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 184",
+      "fields": {
+        "title": "10 евроцентов · Ригас Фереос · старая карта Европы · 2002–2006",
+        "source_url": "https://en.ucoin.net/coin/greece-10-euro-cent-2002-2006/?tid=98",
+        "category": "1",
+        "issue_range": "2002–2006",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "shape": "Круглая",
+        "obverse_description": "Ригас Фереос.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.93",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · старая карта Европы · 2006",
+            "mintage_unc": 45000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · старая карта Европы · 2005",
+            "mintage_unc": 25000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · старая карта Европы · 2004",
+            "mintage_unc": 9970000,
+            "mintage_bu": 55000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · старая карта Европы · 2003",
+            "mintage_unc": 500000,
+            "mintage_bu": 99300
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · старая карта Европы · 2002",
+            "mintage_unc": 138950000,
+            "mintage_bu": 59945
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "F — Франция",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · старая карта Европы · 2002",
+            "mintage_unc": 100000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-184-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-184-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 211",
+      "fields": {
+        "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/greece-10-euro-cent-2007-2026/?tid=269",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "shape": "Круглая",
+        "obverse_description": "Ригас Фереос.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.93",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2026",
+            "mintage_unc": 45000000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным uCoin. Для набора BU программа Минфина Греции указывает предел 5 000 экземпляров."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2025",
+            "mintage_unc": 38000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2024",
+            "mintage_unc": 22000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2023",
+            "mintage_unc": 28000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2022",
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2021",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2020",
+            "mintage_unc": 40000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2019",
+            "mintage_unc": 24000000,
+            "mintage_bu": 11500,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2018",
+            "mintage_unc": 14000000,
+            "mintage_bu": 17000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2017",
+            "mintage_unc": 15000000,
+            "mintage_bu": 16200,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2016",
+            "mintage_unc": 17000000,
+            "mintage_bu": 17000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2015",
+            "mintage_bu": 17000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2014",
+            "mintage_bu": 15500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2013",
+            "mintage_unc": 19000000,
+            "mintage_bu": 24000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2012",
+            "mintage_bu": 32500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2011",
+            "mintage_unc": 36005000,
+            "mintage_bu": 35000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2010",
+            "mintage_unc": 5000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2009",
+            "mintage_unc": 46000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2008",
+            "mintage_unc": 40000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Афины",
+          "fields": {
+            "title": "10 евроцентов · Ригас Фереос · новая карта Европы · 2007",
+            "mintage_unc": 63000000,
+            "mintage_bu": 25000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-211-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-211-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 185",
+      "fields": {
+        "title": "20 евроцентов · Иоаннис Каподистрия · старая карта Европы · 2002–2006",
+        "source_url": "https://en.ucoin.net/coin/greece-20-euro-cent-2002-2006/?tid=247",
+        "category": "1",
+        "issue_range": "2002–2006",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "shape": "Круглая",
+        "obverse_description": "Иоаннис Каподистрия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.14",
+        "edge": "Гладкий с выемками"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · старая карта Европы · 2006",
+            "mintage_unc": 1000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · старая карта Европы · 2005",
+            "mintage_unc": 1000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · старая карта Европы · 2004",
+            "mintage_unc": 475000,
+            "mintage_bu": 55000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · старая карта Европы · 2003",
+            "mintage_unc": 160000,
+            "mintage_bu": 99300
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · старая карта Европы · 2002",
+            "mintage_unc": 267995000,
+            "mintage_bu": 59945
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "E — Испания",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · старая карта Европы · 2002",
+            "mintage_unc": 120000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-185-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-185-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 212",
+      "fields": {
+        "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/greece-20-euro-cent-2007-2026/?tid=274",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "shape": "Круглая",
+        "obverse_description": "Иоаннис Каподистрия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.14",
+        "edge": "Гладкий с выемками"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2026",
+            "mintage_unc": 13000000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным uCoin. Для набора BU программа Минфина Греции указывает предел 5 000 экземпляров."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2025",
+            "mintage_unc": 45000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2024",
+            "mintage_unc": 13000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2023",
+            "mintage_unc": 39000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2022",
+            "mintage_unc": 6000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2021",
+            "mintage_unc": 8000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2020",
+            "mintage_unc": 32000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2019",
+            "mintage_unc": 12000000,
+            "mintage_bu": 11500,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2018",
+            "mintage_bu": 17000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2017",
+            "mintage_bu": 16200,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2016",
+            "mintage_bu": 17000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2015",
+            "mintage_bu": 17000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2014",
+            "mintage_bu": 15500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2013",
+            "mintage_bu": 24000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2012",
+            "mintage_bu": 32500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2011",
+            "mintage_unc": 1005000,
+            "mintage_bu": 35000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2010",
+            "mintage_unc": 12000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2009",
+            "mintage_unc": 24000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2008",
+            "mintage_unc": 20000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Афины",
+          "fields": {
+            "title": "20 евроцентов · Иоаннис Каподистрия · новая карта Европы · 2007",
+            "mintage_unc": 1000000,
+            "mintage_bu": 25000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-212-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-212-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 186",
+      "fields": {
+        "title": "50 евроцентов · Элефтериос Венизелос · старая карта Европы · 2002–2006",
+        "source_url": "https://en.ucoin.net/coin/greece-50-euro-cent-2002-2006/?tid=241",
+        "category": "1",
+        "issue_range": "2002–2006",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "shape": "Круглая",
+        "obverse_description": "Элефтериос Венизелос.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.38",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · старая карта Европы · 2006",
+            "mintage_unc": 1000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · старая карта Европы · 2005",
+            "mintage_unc": 1000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · старая карта Европы · 2004",
+            "mintage_unc": 475000,
+            "mintage_bu": 55000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · старая карта Европы · 2003",
+            "mintage_unc": 160000,
+            "mintage_bu": 99300
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · старая карта Европы · 2002",
+            "mintage_unc": 97995000,
+            "mintage_bu": 59945
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "F — Франция",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · старая карта Европы · 2002",
+            "mintage_unc": 70000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-186-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-186-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 213",
+      "fields": {
+        "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/greece-50-euro-cent-2007-2026/?tid=278",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "shape": "Круглая",
+        "obverse_description": "Элефтериос Венизелос.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.38",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2026",
+            "mintage_unc": 13000000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным uCoin. Для набора BU программа Минфина Греции указывает предел 5 000 экземпляров."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2025",
+            "mintage_unc": 17000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2024",
+            "mintage_unc": 7000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2023",
+            "mintage_unc": 19000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2022",
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2021",
+            "mintage_unc": 5000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2020",
+            "mintage_unc": 7000000,
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2019",
+            "mintage_unc": 3000000,
+            "mintage_bu": 11500,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2018",
+            "mintage_bu": 17000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2017",
+            "mintage_bu": 16200,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2016",
+            "mintage_bu": 17000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2015",
+            "mintage_bu": 17000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2014",
+            "mintage_bu": 15500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2013",
+            "mintage_bu": 24000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2012",
+            "mintage_bu": 32500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2011",
+            "mintage_unc": 7005000,
+            "mintage_bu": 35000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2010",
+            "mintage_unc": 6000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2009",
+            "mintage_unc": 7000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2008",
+            "mintage_unc": 10000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Афины",
+          "fields": {
+            "title": "50 евроцентов · Элефтериос Венизелос · новая карта Европы · 2007",
+            "mintage_unc": 1000000,
+            "mintage_bu": 25000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-213-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-213-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 187",
+      "fields": {
+        "title": "1 евро · Афинская сова · старая карта Европы · 2002–2006",
+        "source_url": "https://en.ucoin.net/coin/greece-1-euro-2002-2006/?tid=248",
+        "category": "1",
+        "issue_range": "2002–2006",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Афинская сова.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.33",
+        "edge": "Чередующиеся гладкие и рифлёные участки"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · старая карта Европы · 2006",
+            "mintage_unc": 10000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · старая карта Европы · 2005",
+            "mintage_unc": 10000000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · старая карта Европы · 2004",
+            "mintage_unc": 10475000,
+            "mintage_bu": 55000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · старая карта Европы · 2003",
+            "mintage_unc": 11000000,
+            "mintage_bu": 99300
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · старая карта Европы · 2002",
+            "mintage_unc": 74495000,
+            "mintage_bu": 59945
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "S — Финляндия",
+          "fields": {
+            "title": "1 евро · Афинская сова · старая карта Европы · 2002",
+            "mintage_unc": 50000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-187-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-187-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 214",
+      "fields": {
+        "title": "1 евро · Афинская сова · новая карта Европы · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/greece-1-euro-2007-2026/?tid=283",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Афинская сова.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.33",
+        "edge": "Чередующиеся гладкие и рифлёные участки"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2026",
+            "mintage_unc": 12000000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным uCoin. Для набора BU программа Минфина Греции указывает предел 5 000 экземпляров."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2025",
+            "mintage_unc": 9000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2024",
+            "mintage_unc": 17000000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2023",
+            "mintage_unc": 10000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2022",
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2021",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2020",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2019",
+            "mintage_bu": 10000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2018",
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2017",
+            "mintage_bu": 15000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2016",
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2015",
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2014",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2012",
+            "mintage_bu": 30000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2011",
+            "mintage_unc": 1005000,
+            "mintage_bu": 32500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2010",
+            "mintage_unc": 11000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2009",
+            "mintage_unc": 18000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2008",
+            "mintage_unc": 4000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Афины",
+          "fields": {
+            "title": "1 евро · Афинская сова · новая карта Европы · 2007",
+            "mintage_unc": 24000000,
+            "mintage_bu": 25000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-214-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-214-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 188",
+      "fields": {
+        "title": "2 евро · Похищение Европы Зевсом · старая карта Европы · 2002–2006",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2002-2006/?tid=249",
+        "category": "1",
+        "issue_range": "2002–2006",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Похищение Европы Зевсом.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · старая карта Европы · 2006",
+            "mintage_unc": 950000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · старая карта Европы · 2005",
+            "mintage_unc": 950000,
+            "mintage_bu": 50000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · старая карта Европы · 2004",
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · старая карта Европы · 2003",
+            "mintage_unc": 450700,
+            "mintage_bu": 99300
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · старая карта Европы · 2002",
+            "mintage_unc": 75340055,
+            "mintage_bu": 59945
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "S — Финляндия",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · старая карта Европы · 2002",
+            "mintage_unc": 70000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-188-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-188-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 215",
+      "fields": {
+        "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2007-2026/?tid=378",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Похищение Европы Зевсом.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2026",
+            "mintage_unc": 17500000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным uCoin. Для набора BU программа Минфина Греции указывает предел 5 000 экземпляров."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2025",
+            "mintage_unc": 12500000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2024",
+            "mintage_unc": 14500000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2023",
+            "mintage_unc": 5000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2022",
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2021",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2020",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2019",
+            "mintage_bu": 10000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2018",
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2017",
+            "mintage_bu": 15000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2016",
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2015",
+            "mintage_bu": 15000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2014",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2012",
+            "mintage_bu": 30000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2011",
+            "mintage_bu": 32500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2010",
+            "mintage_unc": 992500,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2009",
+            "mintage_unc": 992500,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2008",
+            "mintage_unc": 1000000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Похищение Европы Зевсом · новая карта Европы · 2007",
+            "mintage_bu": 25000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-215-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/gr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-215-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 209",
+      "fields": {
+        "title": "2 евро · Летние Олимпийские игры в Афинах · 2004",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2004/?tid=1052",
+        "category": "2",
+        "issue_range": "2004",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Летние Олимпийские игры в Афинах.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Летние Олимпийские игры в Афинах · 2004",
+            "mintage_unc": 34500000,
+            "mintage_bu": 500000,
+            "mintage_note": "Разбивка Euro-Coins.Info. В UNC входят 5 000 монет в нумизматико-филателистическом наборе. Общий тираж 35 000 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-209-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-letnie-olimpiyskie-igryi-2004.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-letnie-olimpiyskie-igryi-2004.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-209-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 216",
+      "fields": {
+        "title": "2 евро · 50-летие Римского договора · 2007",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2007/?tid=1053",
+        "category": "2",
+        "issue_range": "2007",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "50-летие Римского договора.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 50-летие Римского договора · 2007",
+            "mintage_unc": 3978549,
+            "mintage_note": "Опубликованный итог Euro-Coins.Info — 3 978 549, включая 5 000 монет в нумизматико-филателистических наборах. Банк Греции указывает предел 4 000 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-216-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-rimskiy-dogovor.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-rimskiy-dogovor.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-216-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 227",
+      "fields": {
+        "title": "2 евро · 10-летие Экономического и валютного союза · 2009",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2009/?tid=4351",
+        "category": "2",
+        "issue_range": "2009",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "10-летие Экономического и валютного союза.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2009,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 10-летие Экономического и валютного союза · 2009",
+            "mintage_unc": 3992500,
+            "mintage_bu": 7500,
+            "mintage_note": "Разбивка Euro-Coins.Info. Общий тираж 4 000 000, включая наборы BU."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-227-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-10-let-ekonomicheskomu-i-valyutnomu-soyuzu.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-10-let-ekonomicheskomu-i-valyutnomu-soyuzu.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-227-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 236",
+      "fields": {
+        "title": "2 евро · 2500-летие Марафонской битвы · 2010",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2010/?tid=9237",
+        "category": "2",
+        "issue_range": "2010",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "2500-летие Марафонской битвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2010,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 2500-летие Марафонской битвы · 2010",
+            "mintage_unc": 2492500,
+            "mintage_bu": 7500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-236-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-2500-let-marafonskoy-bitve.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-2500-let-marafonskoy-bitve.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-236-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 239",
+      "fields": {
+        "title": "2 евро · XIII Всемирные летние Специальные Олимпийские игры · 2011",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2011/?tid=12555",
+        "category": "2",
+        "issue_range": "2011",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "XIII Всемирные летние Специальные Олимпийские игры.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2011,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · XIII Всемирные летние Специальные Олимпийские игры · 2011",
+            "mintage_unc": 995000,
+            "mintage_bu": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-239-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-vsemirnyie-spetsialnyie-olimpiyskie-igryi.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-vsemirnyie-spetsialnyie-olimpiyskie-igryi.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-239-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 245",
+      "fields": {
+        "title": "2 евро · 10-летие наличного обращения евро · 2012",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2012/?tid=14472",
+        "category": "2",
+        "issue_range": "2012",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "10-летие наличного обращения евро.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2012,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 10-летие наличного обращения евро · 2012",
+            "mintage_unc": 992500,
+            "mintage_bu": 5000,
+            "mintage_proof": 2500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-245-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-10-let-nalichnomu-obrascheniyu-evro.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-10-let-nalichnomu-obrascheniyu-evro.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-245-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 252",
+      "fields": {
+        "title": "2 евро · 2400-летие основания Платоновской академии · 2013",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2013/?tid=27894",
+        "category": "2",
+        "issue_range": "2013",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "2400-летие основания Платоновской академии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 2400-летие основания Платоновской академии · 2013",
+            "mintage_unc": 742500,
+            "mintage_bu": 7500,
+            "mintage_proof": 4000,
+            "mintage_note": "Разбивка Euro-Coins.Info с отдельным учётом Proof."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-252-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-2400-let-s-osnovaniya-platonovskoy-akademii.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-2400-let-s-osnovaniya-platonovskoy-akademii.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-252-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 253",
+      "fields": {
+        "title": "2 евро · 100-летие воссоединения Крита с Грецией · 2013",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2013/?tid=27893",
+        "category": "2",
+        "issue_range": "2013",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100-летие воссоединения Крита с Грецией.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 100-летие воссоединения Крита с Грецией · 2013",
+            "mintage_unc": 742500,
+            "mintage_bu": 7500,
+            "mintage_proof": 4000,
+            "mintage_note": "Разбивка Euro-Coins.Info с отдельным учётом Proof."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-253-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-100-letie-vossoedineniya-s-kritom.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-100-letie-vossoedineniya-s-kritom.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-253-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 259",
+      "fields": {
+        "title": "2 евро · 400-летие со дня смерти Эль Греко · 2014",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2014/?tid=38329",
+        "category": "2",
+        "issue_range": "2014",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "400-летие со дня смерти Эль Греко.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 400-летие со дня смерти Эль Греко · 2014",
+            "mintage_unc": 740000,
+            "mintage_bu": 7500,
+            "mintage_proof": 2500,
+            "mintage_note": "Разбивка Euro-Coins.Info. Общий тираж 750 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-259-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-400-let-so-dnya-smerti-domenikosa-teotokopulosa-el-greko.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-400-let-so-dnya-smerti-domenikosa-teotokopulosa-el-greko.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-259-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 260",
+      "fields": {
+        "title": "2 евро · 150-летие присоединения Ионических островов · 2014",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2014/?tid=38328",
+        "category": "2",
+        "issue_range": "2014",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150-летие присоединения Ионических островов.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2014,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 150-летие присоединения Ионических островов · 2014",
+            "mintage_unc": 740000,
+            "mintage_bu": 7500,
+            "mintage_proof": 2500,
+            "mintage_note": "Тираж по данным Euro-Coins.Info."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-260-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-150-letie-soyuza-ionicheskih-ostrovov-s-gretsiey.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-150-letie-soyuza-ionicheskih-ostrovov-s-gretsiey.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-260-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 271",
+      "fields": {
+        "title": "2 евро · 75-летие со дня смерти Спиридона Луиса · 2015",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2015/?tid=52678",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "75-летие со дня смерти Спиридона Луиса.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 75-летие со дня смерти Спиридона Луиса · 2015",
+            "mintage_unc": 741000,
+            "mintage_bu": 7500,
+            "mintage_proof": 1500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-271-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-75-let-so-dnya-smerti-spiridona-luisa.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-75-let-so-dnya-smerti-spiridona-luisa.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-271-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 272",
+      "fields": {
+        "title": "2 евро · 30-летие флага Европейского союза · 2015",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2015/?tid=52677",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "30-летие флага Европейского союза.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 30-летие флага Европейского союза · 2015",
+            "mintage_unc": 741000,
+            "mintage_bu": 7500,
+            "mintage_proof": 1500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-272-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-30-let-flagu-evropyi.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-30-let-flagu-evropyi.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-272-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 280",
+      "fields": {
+        "title": "2 евро · 120-летие со дня рождения Димитриса Митропулоса · 2016",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2016/?tid=66361",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "120-летие со дня рождения Димитриса Митропулоса.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 120-летие со дня рождения Димитриса Митропулоса · 2016",
+            "mintage_unc": 742000,
+            "mintage_bu": 6500,
+            "mintage_proof": 1500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-280-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-mitropoulos.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-mitropoulos.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-280-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 281",
+      "fields": {
+        "title": "2 евро · 150-летие событий в монастыре Аркади · 2016",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2016/?tid=66370",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150-летие событий в монастыре Аркади.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 150-летие событий в монастыре Аркади · 2016",
+            "mintage_unc": 742000,
+            "mintage_bu": 6500,
+            "mintage_proof": 1500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/km-281-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-arkadi.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-arkadi.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/km-281-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "2 евро · 60-летие со дня смерти Никоса Казандзакиса · 2017",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2017/?tid=72125",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "60-летие со дня смерти Никоса Казандзакиса.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 60-летие со дня смерти Никоса Казандзакиса · 2017",
+            "mintage_unc": 744000,
+            "mintage_bu": 4500,
+            "mintage_proof": 1500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-100-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-nikos-kazantzakis.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-nikos-kazantzakis.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-100-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 101",
+      "fields": {
+        "title": "2 евро · Археологический комплекс Филиппы · 2017",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2017/?tid=73565",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Археологический комплекс Филиппы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · Археологический комплекс Филиппы · 2017",
+            "mintage_unc": 744000,
+            "mintage_bu": 4500,
+            "mintage_proof": 1500,
+            "mintage_note": "Разбивка Euro-Coins.Info. Тираж в роллах и Proof сверен с Банком Греции."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-101-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-philippes.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/2-evro-gretsiya-philippes.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-101-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 102",
+      "fields": {
+        "title": "2 евро · 75-летие со дня смерти Костиса Паламаса · 2018",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2018/?tid=80681",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "75-летие со дня смерти Костиса Паламаса.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 75-летие со дня смерти Костиса Паламаса · 2018",
+            "mintage_unc": 748000,
+            "mintage_proof": 2000,
+            "mintage_note": "Тираж по данным Euro-Coins.Info."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-102-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/palamas.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/palamas.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-102-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 103",
+      "fields": {
+        "title": "2 евро · 70-летие присоединения Додеканеса · 2018",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2018/?tid=80682",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "70-летие присоединения Додеканеса.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 70-летие присоединения Додеканеса · 2018",
+            "mintage_unc": 748000,
+            "mintage_proof": 2000,
+            "mintage_note": "Банк Греции указывает 748 000 в роллах. По Euro-Coins.Info ещё 2 000 — Proof."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-103-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/dodecanese.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/dodecanese.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-103-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 104",
+      "fields": {
+        "title": "2 евро · 100-летие со дня рождения Манолиса Андроникоса · 2019",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2019/?tid=86066",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100-летие со дня рождения Манолиса Андроникоса.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 100-летие со дня рождения Манолиса Андроникоса · 2019",
+            "mintage_unc": 748500,
+            "mintage_proof": 1500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-104-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/andronikos.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/andronikos.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-104-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 105",
+      "fields": {
+        "title": "2 евро · 150-летие со дня смерти Андреаса Калвоса · 2019",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2019/?tid=86067",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150-летие со дня смерти Андреаса Калвоса.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 150-летие со дня смерти Андреаса Калвоса · 2019",
+            "mintage_unc": 748500,
+            "mintage_proof": 1500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-105-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/kalvos.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/kalvos.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-105-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 106",
+      "fields": {
+        "title": "2 евро · 2500-летие Фермопильского сражения · 2020",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2020/?tid=93734",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "2500-летие Фермопильского сражения.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 2500-летие Фермопильского сражения · 2020",
+            "mintage_unc": 735000,
+            "mintage_bu": 10000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-106-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/thermopylae.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/thermopylae.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-106-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 107",
+      "fields": {
+        "title": "2 евро · 100-летие присоединения Западной Фракии · 2020",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2020/?tid=94534",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100-летие присоединения Западной Фракии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 100-летие присоединения Западной Фракии · 2020",
+            "mintage_unc": 743000,
+            "mintage_bu": 5000,
+            "mintage_proof": 2000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-107-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/thrace.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/thrace.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-107-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 108",
+      "fields": {
+        "title": "2 евро · 200-летие Греческой революции · 2021",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2021/?tid=108512",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200-летие Греческой революции.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 200-летие Греческой революции · 2021",
+            "mintage_unc": 1470000,
+            "mintage_bu": 20000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-108-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/revolution1821.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/revolution1821.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-108-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 109",
+      "fields": {
+        "title": "2 евро · 35-летие программы Erasmus · 2022",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2022/?tid=128470",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "35-летие программы Erasmus.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 35-летие программы Erasmus · 2022",
+            "mintage_unc": 745500,
+            "mintage_bu": 3000,
+            "mintage_proof": 1500,
+            "mintage_note": "Тираж по данным Euro-Coins.Info."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-109-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/erasmus.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/erasmus.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-109-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 110",
+      "fields": {
+        "title": "2 евро · 200-летие первой греческой Конституции · 2022",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2022/?tid=130615",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200-летие первой греческой Конституции.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 200-летие первой греческой Конституции · 2022",
+            "mintage_unc": 745500,
+            "mintage_bu": 3000,
+            "mintage_proof": 1500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-110-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/constitution.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/constitution.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-110-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 111",
+      "fields": {
+        "title": "2 евро · 150-летие со дня рождения Константина Каратеодори · 2023",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2023/?tid=146041",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150-летие со дня рождения Константина Каратеодори.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 150-летие со дня рождения Константина Каратеодори · 2023",
+            "mintage_unc": 745500,
+            "mintage_bu": 3000,
+            "mintage_proof": 1500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-111-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/constantin-caratheodory.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/constantin-caratheodory.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-111-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 112",
+      "fields": {
+        "title": "2 евро · 100-летие со дня рождения Марии Каллас · 2023",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2023/?tid=146042",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100-летие со дня рождения Марии Каллас.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 100-летие со дня рождения Марии Каллас · 2023",
+            "mintage_unc": 741000,
+            "mintage_bu": 6000,
+            "mintage_proof": 3000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-112-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/maria-callas.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/maria-callas.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-112-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 113",
+      "fields": {
+        "title": "2 евро · 150-летие со дня рождения Пенелопы Дельты · 2024",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2024/?tid=164260",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150-летие со дня рождения Пенелопы Дельты.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 150-летие со дня рождения Пенелопы Дельты · 2024",
+            "mintage_unc": 740500,
+            "mintage_bu": 6000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-113-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/penelope-delta.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/penelope-delta.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-113-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 114",
+      "fields": {
+        "title": "2 евро · 50-летие восстановления демократии в Греции · 2024",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2024/?tid=164261",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "50-летие восстановления демократии в Греции.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 50-летие восстановления демократии в Греции · 2024",
+            "mintage_unc": 740500,
+            "mintage_bu": 6000,
+            "mintage_proof": 3500,
+            "mintage_note": "На монете нет отдельного года чеканки. Выпущена в 2024 году."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-114-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/metapolitefsi.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/metapolitefsi.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-114-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 115",
+      "fields": {
+        "title": "2 евро · 100-летие со дня рождения Микиса Теодоракиса · 2025",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2025/?tid=179416",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100-летие со дня рождения Микиса Теодоракиса.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 100-летие со дня рождения Микиса Теодоракиса · 2025",
+            "mintage_unc": 741500,
+            "mintage_bu": 5000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-115-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/mikis-theodorakis.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/mikis-theodorakis.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-115-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 116",
+      "fields": {
+        "title": "2 евро · 200-летие со дня смерти Ласкарины Бубулины · 2025",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2025/?tid=179421",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200-летие со дня смерти Ласкарины Бубулины.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 200-летие со дня смерти Ласкарины Бубулины · 2025",
+            "mintage_unc": 741500,
+            "mintage_bu": 5000,
+            "mintage_proof": 3500,
+            "mintage_note": "Разбивка BU и Proof сверена с программой Минфина Греции."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-116-obverse.jpg",
+          "source": "https://www.euro-coins.info/2euro/greece/laskarina-bouboulina.html",
+          "credit": "Euro-Coins.Info",
+          "terms_url": "https://www.euro-coins.info/2euro/greece/laskarina-bouboulina.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-116-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 117",
+      "fields": {
+        "title": "2 евро · 100-летие Афинской академии · 2026",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2026/?tid=190903",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100-летие Афинской академии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 100-летие Афинской академии · 2026",
+            "mintage_unc": 740500,
+            "mintage_bu": 6000,
+            "mintage_proof": 3500,
+            "mintage_note": "В правительственном вестнике указан общий объём 750 000. Программа Минфина указывает пределы BU 6 000 и Proof 3 500. Разбивка UNC приведена по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-117-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/greece-2-euro-2026-100-years-from-the-foundation-of-the-academy-of-athens/cgre33",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/greece-2-euro-2026-100-years-from-the-foundation-of-the-academy-of-athens/cgre33",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-117-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-312",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 118",
+      "fields": {
+        "title": "2 евро · 200-летие исхода из Месолонги · 2026",
+        "source_url": "https://en.ucoin.net/coin/greece-2-euro-2026/?tid=190904",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200-летие исхода из Месолонги.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ ★"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Афины",
+          "fields": {
+            "title": "2 евро · 200-летие исхода из Месолонги · 2026",
+            "mintage_unc": 740500,
+            "mintage_bu": 6000,
+            "mintage_proof": 3500,
+            "mintage_note": "В правительственном вестнике указан общий объём 750 000. Программа Минфина указывает пределы BU 6 000 и Proof 3 500. Разбивка UNC приведена по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/greece/euro-2002-2026/uc-118-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/greece-2-euro-2026-200-years-from-the-exodus-of-messolonghi/cgre32",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/greece-2-euro-2026-200-years-from-the-exodus-of-messolonghi/cgre32",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/greece/euro-2002-2026/uc-118-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    }
+  ]
+}
