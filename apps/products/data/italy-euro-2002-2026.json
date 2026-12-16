@@ -1,0 +1,4580 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 210",
+      "fields": {
+        "title": "1 евроцент · Кастель-дель-Монте · 2002–2026",
+        "source_url": "https://en.ucoin.net/coin/italy-1-euro-cent-2002-2026/?tid=467",
+        "category": "1",
+        "issue_range": "2002–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "shape": "Круглая",
+        "obverse_description": "Кастель-дель-Монте.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2026",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500,
+            "mintage_note": "Квоты по декрету: 6 000 наборов из 8 монет, 7 000 наборов из 9 монет и 2 500 наборов Proof."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2025",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2024",
+            "mintage_bu": 15000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2023",
+            "mintage_bu": 19000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2022",
+            "mintage_bu": 18000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2021",
+            "mintage_bu": 16000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2020",
+            "mintage_bu": 22000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2019",
+            "mintage_bu": 40000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2018",
+            "mintage_bu": 20000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2017",
+            "mintage_unc": 259976000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2016",
+            "mintage_unc": 159978560,
+            "mintage_bu": 19400,
+            "mintage_proof": 2040
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2015",
+            "mintage_unc": 219974660,
+            "mintage_bu": 23000,
+            "mintage_proof": 2340
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2014",
+            "mintage_unc": 149975310,
+            "mintage_bu": 21600,
+            "mintage_proof": 3090
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2013",
+            "mintage_unc": 249975180,
+            "mintage_bu": 22000,
+            "mintage_proof": 2820
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2012",
+            "mintage_unc": 217971010,
+            "mintage_bu": 25000,
+            "mintage_proof": 3990
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2011",
+            "mintage_unc": 133958000,
+            "mintage_bu": 36500,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2010",
+            "mintage_unc": 125448100,
+            "mintage_bu": 38000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2009",
+            "mintage_unc": 174953900,
+            "mintage_bu": 40600,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2008",
+            "mintage_unc": 179956400,
+            "mintage_bu": 38600,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2007",
+            "mintage_unc": 214955490,
+            "mintage_bu": 39000,
+            "mintage_proof": 5510
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2006",
+            "mintage_unc": 158951700,
+            "mintage_bu": 42500,
+            "mintage_proof": 5800
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2005",
+            "mintage_unc": 179943900,
+            "mintage_bu": 49500,
+            "mintage_proof": 6600
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2004",
+            "mintage_unc": 99925000,
+            "mintage_bu": 65000,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2003",
+            "mintage_unc": 9367000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евроцент · Кастель-дель-Монте · 2002",
+            "mintage_unc": 1348599500,
+            "mintage_bu": 150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-210-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-210-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 211",
+      "fields": {
+        "title": "2 евроцента · Моле-Антонеллиана · 2002–2026",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-cent-2002-2026/?tid=474",
+        "category": "1",
+        "issue_range": "2002–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "shape": "Круглая",
+        "obverse_description": "Моле-Антонеллиана.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий с желобком"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2026",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500,
+            "mintage_note": "Квоты по декрету: 6 000 наборов из 8 монет, 7 000 наборов из 9 монет и 2 500 наборов Proof."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2025",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2024",
+            "mintage_bu": 15000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2023",
+            "mintage_bu": 19000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2022",
+            "mintage_bu": 18000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2021",
+            "mintage_bu": 16000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2020",
+            "mintage_bu": 22000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2019",
+            "mintage_bu": 40000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2018",
+            "mintage_bu": 20000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2017",
+            "mintage_unc": 149976000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2016",
+            "mintage_unc": 139978560,
+            "mintage_bu": 19400,
+            "mintage_proof": 2040
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2015",
+            "mintage_unc": 119974660,
+            "mintage_bu": 23000,
+            "mintage_proof": 2340
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2014",
+            "mintage_unc": 114975310,
+            "mintage_bu": 21600,
+            "mintage_proof": 3090
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2013",
+            "mintage_unc": 149975180,
+            "mintage_bu": 22000,
+            "mintage_proof": 2820
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2012",
+            "mintage_unc": 79971010,
+            "mintage_bu": 25000,
+            "mintage_proof": 3990
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2011",
+            "mintage_unc": 108958000,
+            "mintage_bu": 36500,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2010",
+            "mintage_unc": 120243400,
+            "mintage_bu": 38000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2009",
+            "mintage_unc": 184953900,
+            "mintage_bu": 40600,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2008",
+            "mintage_unc": 134956400,
+            "mintage_bu": 38600,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2007",
+            "mintage_unc": 139955490,
+            "mintage_bu": 39000,
+            "mintage_proof": 5510
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2006",
+            "mintage_unc": 195951700,
+            "mintage_bu": 42500,
+            "mintage_proof": 5800
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2005",
+            "mintage_unc": 119943900,
+            "mintage_bu": 49500,
+            "mintage_proof": 6600
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2004",
+            "mintage_unc": 119925000,
+            "mintage_bu": 65000,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2003",
+            "mintage_unc": 21555000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евроцента · Моле-Антонеллиана · 2002",
+            "mintage_unc": 1098866250,
+            "mintage_bu": 150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-211-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-211-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 212",
+      "fields": {
+        "title": "5 евроцентов · Колизей · 2002–2026",
+        "source_url": "https://en.ucoin.net/coin/italy-5-euro-cent-2002-2026/?tid=481",
+        "category": "1",
+        "issue_range": "2002–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "shape": "Круглая",
+        "obverse_description": "Колизей.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2026",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500,
+            "mintage_note": "Квоты по декрету: 6 000 наборов из 8 монет, 7 000 наборов из 9 монет и 2 500 наборов Proof."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2025",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2024",
+            "mintage_unc": 199981000,
+            "mintage_bu": 15000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2023",
+            "mintage_unc": 69977000,
+            "mintage_bu": 19000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2022",
+            "mintage_unc": 49979500,
+            "mintage_bu": 18000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2021",
+            "mintage_unc": 59982500,
+            "mintage_bu": 16000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2020",
+            "mintage_unc": 49976000,
+            "mintage_bu": 22000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2019",
+            "mintage_unc": 89958000,
+            "mintage_bu": 40000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2018",
+            "mintage_unc": 169977000,
+            "mintage_bu": 10000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2017",
+            "mintage_unc": 79976000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2016",
+            "mintage_unc": 69978560,
+            "mintage_bu": 19400,
+            "mintage_proof": 2040
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2015",
+            "mintage_unc": 29974660,
+            "mintage_bu": 23000,
+            "mintage_proof": 2340
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2014",
+            "mintage_unc": 39975310,
+            "mintage_bu": 21600,
+            "mintage_proof": 3090
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2013",
+            "mintage_unc": 79975180,
+            "mintage_bu": 22000,
+            "mintage_proof": 2820
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2012",
+            "mintage_unc": 75971010,
+            "mintage_bu": 25000,
+            "mintage_proof": 3990
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2011",
+            "mintage_unc": 36958000,
+            "mintage_bu": 36500,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2010",
+            "mintage_unc": 67618100,
+            "mintage_bu": 38000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2009",
+            "mintage_unc": 84953900,
+            "mintage_bu": 40600,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2008",
+            "mintage_unc": 89956400,
+            "mintage_bu": 38600,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2007",
+            "mintage_unc": 84955490,
+            "mintage_bu": 39000,
+            "mintage_proof": 5510
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2006",
+            "mintage_unc": 118951700,
+            "mintage_bu": 42500,
+            "mintage_proof": 5800
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2005",
+            "mintage_unc": 69943900,
+            "mintage_bu": 49500,
+            "mintage_proof": 6600
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2004",
+            "mintage_unc": 9925000,
+            "mintage_bu": 65000,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2003",
+            "mintage_unc": 1844000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "5 евроцентов · Колизей · 2002",
+            "mintage_unc": 1341442204,
+            "mintage_bu": 150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-212-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-212-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 213",
+      "fields": {
+        "title": "10 евроцентов · Рождение Венеры · старая карта Европы · 2002–2007",
+        "source_url": "https://en.ucoin.net/coin/italy-10-euro-cent-2002-2007/?tid=488",
+        "category": "1",
+        "issue_range": "2002–2007",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "shape": "Круглая",
+        "obverse_description": "Рождение Венеры.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.93",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · старая карта Европы · 2007",
+            "mintage_unc": 104955490,
+            "mintage_bu": 39000,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · старая карта Европы · 2006",
+            "mintage_unc": 179951700,
+            "mintage_bu": 42500,
+            "mintage_proof": 5800
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · старая карта Европы · 2005",
+            "mintage_unc": 99943900,
+            "mintage_bu": 49500,
+            "mintage_proof": 6600
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · старая карта Европы · 2004",
+            "mintage_unc": 4925000,
+            "mintage_bu": 65000,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · старая карта Европы · 2003",
+            "mintage_unc": 29714000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · старая карта Европы · 2002",
+            "mintage_unc": 1142083000,
+            "mintage_bu": 150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-213-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-213-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 247",
+      "fields": {
+        "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2008–2026",
+        "source_url": "https://en.ucoin.net/coin/italy-10-euro-cent-2008-2026/?tid=495",
+        "category": "1",
+        "issue_range": "2008–2026",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "shape": "Круглая",
+        "obverse_description": "Рождение Венеры.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.93",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2026",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500,
+            "mintage_note": "Квоты по декрету: 6 000 наборов из 8 монет, 7 000 наборов из 9 монет и 2 500 наборов Proof."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2025",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2024",
+            "mintage_unc": 149981000,
+            "mintage_bu": 15000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2023",
+            "mintage_unc": 49977000,
+            "mintage_bu": 19000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2022",
+            "mintage_unc": 36979500,
+            "mintage_bu": 18000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2021",
+            "mintage_unc": 49982500,
+            "mintage_bu": 16000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2020",
+            "mintage_unc": 44976000,
+            "mintage_bu": 22000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2019",
+            "mintage_unc": 109958000,
+            "mintage_bu": 40000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2018",
+            "mintage_unc": 99977000,
+            "mintage_bu": 20000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2017",
+            "mintage_unc": 39976000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2016",
+            "mintage_unc": 13978560,
+            "mintage_bu": 19400,
+            "mintage_proof": 2040
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2015",
+            "mintage_unc": 9974660,
+            "mintage_bu": 23000,
+            "mintage_proof": 2340
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2014",
+            "mintage_unc": 9975310,
+            "mintage_bu": 21600,
+            "mintage_proof": 3090
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2013",
+            "mintage_unc": 14975180,
+            "mintage_bu": 22000,
+            "mintage_proof": 2820
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2012",
+            "mintage_unc": 99971010,
+            "mintage_bu": 25000,
+            "mintage_proof": 3990
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2011",
+            "mintage_unc": 75958000,
+            "mintage_bu": 36500,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2010",
+            "mintage_unc": 91328400,
+            "mintage_bu": 38000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2009",
+            "mintage_unc": 105953900,
+            "mintage_bu": 40600,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "10 евроцентов · Рождение Венеры · новая карта Европы · 2008",
+            "mintage_unc": 104956400,
+            "mintage_bu": 38600,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-247-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-247-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 214",
+      "fields": {
+        "title": "20 евроцентов · Скульптура Умберто Боччони · старая карта Европы · 2002–2007",
+        "source_url": "https://en.ucoin.net/coin/italy-20-euro-cent-2002-2007/?tid=496",
+        "category": "1",
+        "issue_range": "2002–2007",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "shape": "Круглая",
+        "obverse_description": "Скульптура Умберто Боччони.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.14",
+        "edge": "Гладкий с выемками"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · старая карта Европы · 2007",
+            "mintage_unc": 4955490,
+            "mintage_bu": 39000,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · старая карта Европы · 2006",
+            "mintage_unc": 4951700,
+            "mintage_bu": 42500,
+            "mintage_proof": 5800
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · старая карта Европы · 2005",
+            "mintage_unc": 4943900,
+            "mintage_bu": 49500,
+            "mintage_proof": 6600
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · старая карта Европы · 2004",
+            "mintage_unc": 4925000,
+            "mintage_bu": 65000,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · старая карта Европы · 2003",
+            "mintage_unc": 25893000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · старая карта Европы · 2002",
+            "mintage_unc": 1411536000,
+            "mintage_bu": 150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-214-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-214-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 248",
+      "fields": {
+        "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2008–2026",
+        "source_url": "https://en.ucoin.net/coin/italy-20-euro-cent-2008-2026/?tid=502",
+        "category": "1",
+        "issue_range": "2008–2026",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "shape": "Круглая",
+        "obverse_description": "Скульптура Умберто Боччони.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.14",
+        "edge": "Гладкий с выемками"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2026",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500,
+            "mintage_note": "Квоты по декрету: 6 000 наборов из 8 монет, 7 000 наборов из 9 монет и 2 500 наборов Proof."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2025",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2024",
+            "mintage_unc": 149981000,
+            "mintage_bu": 15000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2023",
+            "mintage_unc": 36977000,
+            "mintage_bu": 19000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2022",
+            "mintage_unc": 29979500,
+            "mintage_bu": 18000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2021",
+            "mintage_unc": 34982500,
+            "mintage_bu": 16000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2020",
+            "mintage_unc": 19976000,
+            "mintage_bu": 22000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2019",
+            "mintage_unc": 84958000,
+            "mintage_bu": 40000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2018",
+            "mintage_unc": 50977000,
+            "mintage_bu": 20000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2017",
+            "mintage_unc": 4976000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2016",
+            "mintage_unc": 4978560,
+            "mintage_bu": 19400,
+            "mintage_proof": 2040
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2015",
+            "mintage_unc": 4974660,
+            "mintage_bu": 23000,
+            "mintage_proof": 2340
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2014",
+            "mintage_unc": 9975310,
+            "mintage_bu": 21600,
+            "mintage_proof": 3090
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2013",
+            "mintage_unc": 14975180,
+            "mintage_bu": 22000,
+            "mintage_proof": 2820
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2012",
+            "mintage_unc": 4971010,
+            "mintage_bu": 25000,
+            "mintage_proof": 3990
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2011",
+            "mintage_unc": 66958000,
+            "mintage_bu": 36500,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2010",
+            "mintage_unc": 57787000,
+            "mintage_bu": 38000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2009",
+            "mintage_unc": 59953900,
+            "mintage_bu": 40600,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "20 евроцентов · Скульптура Умберто Боччони · новая карта Европы · 2008",
+            "mintage_unc": 4956400,
+            "mintage_bu": 38600,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-248-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-248-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 215",
+      "fields": {
+        "title": "50 евроцентов · Конная статуя Марка Аврелия · старая карта Европы · 2002–2007",
+        "source_url": "https://en.ucoin.net/coin/italy-50-euro-cent-2002-2007/?tid=503",
+        "category": "1",
+        "issue_range": "2002–2007",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "shape": "Круглая",
+        "obverse_description": "Конная статуя Марка Аврелия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.38",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · старая карта Европы · 2007",
+            "mintage_unc": 4955490,
+            "mintage_bu": 39000,
+            "mintage_proof": 5510
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · старая карта Европы · 2006",
+            "mintage_unc": 4951700,
+            "mintage_bu": 42500,
+            "mintage_proof": 5800
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · старая карта Европы · 2005",
+            "mintage_unc": 4943900,
+            "mintage_bu": 49500,
+            "mintage_proof": 6600
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · старая карта Европы · 2004",
+            "mintage_unc": 4925000,
+            "mintage_bu": 65000,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · старая карта Европы · 2003",
+            "mintage_unc": 44563000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · старая карта Европы · 2002",
+            "mintage_unc": 1136418000,
+            "mintage_bu": 150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-215-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-215-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 249",
+      "fields": {
+        "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2008–2026",
+        "source_url": "https://en.ucoin.net/coin/italy-50-euro-cent-2008-2026/?tid=509",
+        "category": "1",
+        "issue_range": "2008–2026",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "shape": "Круглая",
+        "obverse_description": "Конная статуя Марка Аврелия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.38",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2026",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500,
+            "mintage_note": "Квоты по декрету: 6 000 наборов из 8 монет, 7 000 наборов из 9 монет и 2 500 наборов Proof."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2025",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2024",
+            "mintage_unc": 159981000,
+            "mintage_bu": 15000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2023",
+            "mintage_unc": 19977000,
+            "mintage_bu": 19000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2022",
+            "mintage_unc": 19979500,
+            "mintage_bu": 18000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2021",
+            "mintage_unc": 19982500,
+            "mintage_bu": 16000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2020",
+            "mintage_unc": 19976000,
+            "mintage_bu": 22000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2019",
+            "mintage_unc": 19958000,
+            "mintage_bu": 40000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2018",
+            "mintage_unc": 1977000,
+            "mintage_bu": 20000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2017",
+            "mintage_unc": 2976000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2016",
+            "mintage_unc": 4978560,
+            "mintage_bu": 19400,
+            "mintage_proof": 2040
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2015",
+            "mintage_unc": 4974660,
+            "mintage_bu": 23000,
+            "mintage_proof": 2340
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2014",
+            "mintage_unc": 4975310,
+            "mintage_bu": 21600,
+            "mintage_proof": 3090
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2013",
+            "mintage_unc": 4975180,
+            "mintage_bu": 22000,
+            "mintage_proof": 2820
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2012",
+            "mintage_unc": 4971010,
+            "mintage_bu": 25000,
+            "mintage_proof": 3990
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2011",
+            "mintage_unc": 4958000,
+            "mintage_bu": 36500,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2010",
+            "mintage_unc": 9209800,
+            "mintage_bu": 38000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2009",
+            "mintage_unc": 2453900,
+            "mintage_bu": 40600,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "50 евроцентов · Конная статуя Марка Аврелия · новая карта Европы · 2008",
+            "mintage_unc": 4956400,
+            "mintage_bu": 38600,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-249-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-249-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 216",
+      "fields": {
+        "title": "1 евро · Витрувианский человек · старая карта Европы · 2002–2007",
+        "source_url": "https://en.ucoin.net/coin/italy-1-euro-2002-2007/?tid=510",
+        "category": "1",
+        "issue_range": "2002–2007",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Витрувианский человек.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.33",
+        "edge": "Чередующиеся гладкие и рифлёные участки"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · старая карта Европы · 2007",
+            "mintage_unc": 134955490,
+            "mintage_bu": 39000,
+            "mintage_proof": 5510
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · старая карта Европы · 2006",
+            "mintage_unc": 107951700,
+            "mintage_bu": 42500,
+            "mintage_proof": 5800
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · старая карта Европы · 2005",
+            "mintage_unc": 4943900,
+            "mintage_bu": 49500,
+            "mintage_proof": 6600
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · старая карта Европы · 2004",
+            "mintage_unc": 4925000,
+            "mintage_bu": 65000,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · старая карта Европы · 2003",
+            "mintage_unc": 66230000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · старая карта Европы · 2002",
+            "mintage_unc": 965725300,
+            "mintage_bu": 150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-216-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-216-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 250",
+      "fields": {
+        "title": "1 евро · Витрувианский человек · новая карта Европы · 2008–2026",
+        "source_url": "https://en.ucoin.net/coin/italy-1-euro-2008-2026/?tid=516",
+        "category": "1",
+        "issue_range": "2008–2026",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Витрувианский человек.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.33",
+        "edge": "Чередующиеся гладкие и рифлёные участки"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2026",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500,
+            "mintage_note": "Квоты по декрету: 6 000 наборов из 8 монет, 7 000 наборов из 9 монет и 2 500 наборов Proof."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2025",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2024",
+            "mintage_unc": 39981000,
+            "mintage_bu": 15000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2023",
+            "mintage_unc": 977000,
+            "mintage_bu": 19000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2022",
+            "mintage_unc": 979500,
+            "mintage_bu": 18000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2021",
+            "mintage_unc": 982500,
+            "mintage_bu": 16000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2020",
+            "mintage_unc": 976000,
+            "mintage_bu": 22000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2019",
+            "mintage_unc": 938000,
+            "mintage_bu": 40000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2018",
+            "mintage_unc": 977000,
+            "mintage_bu": 20000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2017",
+            "mintage_unc": 2976000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2016",
+            "mintage_unc": 2978560,
+            "mintage_bu": 19400,
+            "mintage_proof": 2040
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2015",
+            "mintage_unc": 4974660,
+            "mintage_bu": 23000,
+            "mintage_proof": 2340
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2014",
+            "mintage_unc": 4975310,
+            "mintage_bu": 21600,
+            "mintage_proof": 3090
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2013",
+            "mintage_unc": 4975180,
+            "mintage_bu": 22000,
+            "mintage_proof": 2820
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2012",
+            "mintage_unc": 4971010,
+            "mintage_bu": 25000,
+            "mintage_proof": 3990
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2011",
+            "mintage_unc": 87958000,
+            "mintage_bu": 36500,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2010",
+            "mintage_unc": 96533100,
+            "mintage_bu": 38000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2009",
+            "mintage_unc": 144953900,
+            "mintage_bu": 40600,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "1 евро · Витрувианский человек · новая карта Европы · 2008",
+            "mintage_unc": 134956400,
+            "mintage_bu": 38600,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-250-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-250-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 217",
+      "fields": {
+        "title": "2 евро · Данте Алигьери · старая карта Европы · 2002–2007",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2002-2007/?tid=517",
+        "category": "1",
+        "issue_range": "2002–2007",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Данте Алигьери.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · старая карта Европы · 2007",
+            "mintage_unc": 4955490,
+            "mintage_bu": 39000,
+            "mintage_proof": 5510
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · старая карта Европы · 2006",
+            "mintage_unc": 9951700,
+            "mintage_bu": 42500,
+            "mintage_proof": 5800
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · старая карта Европы · 2005",
+            "mintage_unc": 61943900,
+            "mintage_bu": 49500,
+            "mintage_proof": 6600
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · старая карта Европы · 2004",
+            "mintage_unc": 6925000,
+            "mintage_bu": 65000,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · старая карта Европы · 2003",
+            "mintage_unc": 36098000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · старая карта Европы · 2002",
+            "mintage_unc": 463402200,
+            "mintage_bu": 150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-217-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-217-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 251",
+      "fields": {
+        "title": "2 евро · Данте Алигьери · новая карта Европы · 2008–2026",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2008-2026/?tid=523",
+        "category": "1",
+        "issue_range": "2008–2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Данте Алигьери.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2026",
+            "mintage_bu": 13000,
+            "mintage_proof": 2500,
+            "mintage_note": "Квоты по декрету: 6 000 наборов из 8 монет, 7 000 наборов из 9 монет и 2 500 наборов Proof."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 13000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2024",
+            "mintage_unc": 59981000,
+            "mintage_bu": 15000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2023",
+            "mintage_unc": 21977000,
+            "mintage_bu": 19000,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2022",
+            "mintage_unc": 24979500,
+            "mintage_bu": 18000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2021",
+            "mintage_unc": 24982500,
+            "mintage_bu": 16000,
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2020",
+            "mintage_unc": 13976000,
+            "mintage_bu": 22000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2019",
+            "mintage_unc": 11958000,
+            "mintage_bu": 40000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2018",
+            "mintage_unc": 23977000,
+            "mintage_bu": 20000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2017",
+            "mintage_unc": 1976000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2016",
+            "mintage_unc": 1978560,
+            "mintage_bu": 19400,
+            "mintage_proof": 2040
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2015",
+            "mintage_unc": 1959660,
+            "mintage_bu": 23000,
+            "mintage_proof": 2340
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2014",
+            "mintage_unc": 2975310,
+            "mintage_bu": 21600,
+            "mintage_proof": 3090
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2013",
+            "mintage_unc": 9975180,
+            "mintage_bu": 22000,
+            "mintage_proof": 2820
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2012",
+            "mintage_unc": 26971010,
+            "mintage_bu": 25000,
+            "mintage_proof": 3990
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2011",
+            "mintage_unc": 13958000,
+            "mintage_bu": 36500,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2010",
+            "mintage_unc": 5788100,
+            "mintage_bu": 38000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2009",
+            "mintage_unc": 1953900,
+            "mintage_bu": 40600,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Данте Алигьери · новая карта Европы · 2008",
+            "mintage_unc": 2456400,
+            "mintage_bu": 38600,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-251-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/it.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-251-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 237",
+      "fields": {
+        "title": "2 евро · 50-летие Всемирной продовольственной программы · 2004",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2004/?tid=1056",
+        "category": "2",
+        "issue_range": "2004",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "50-летие Всемирной продовольственной программы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 50-летие Всемирной продовольственной программы · 2004",
+            "mintage_unc": 16000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-237-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/italy-2-euro-2004-50th-anniversary-of-the-world-food-program/cita1",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/italy-2-euro-2004-50th-anniversary-of-the-world-food-program/cita1",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-237-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 245",
+      "fields": {
+        "title": "2 евро · Подписание Европейской конституции · 2005",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2005/?tid=1065",
+        "category": "2",
+        "issue_range": "2005",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Подписание Европейской конституции.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2005,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Подписание Европейской конституции · 2005",
+            "mintage_unc": 18000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-245-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/italy-2-euro-2005-1st-anniversary-of-the-signing-of-the-european-constitution/cita2",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/italy-2-euro-2005-1st-anniversary-of-the-signing-of-the-european-constitution/cita2",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-245-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 246",
+      "fields": {
+        "title": "2 евро · Зимние Олимпийские игры в Турине · 2006",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2006/?tid=1067",
+        "category": "2",
+        "issue_range": "2006",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Зимние Олимпийские игры в Турине.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Зимние Олимпийские игры в Турине · 2006",
+            "mintage_unc": 40000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-246-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/italy-2-euro-2006-xx-olympic-winter-games-turin-2006/cita3",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/italy-2-euro-2006-xx-olympic-winter-games-turin-2006/cita3",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-246-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 311",
+      "fields": {
+        "title": "2 евро · 50-летие Римского договора · 2007",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2007/?tid=1085",
+        "category": "2",
+        "issue_range": "2007",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "50-летие Римского договора.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 50-летие Римского договора · 2007",
+            "mintage_unc": 5000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-311-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/italy-2-euro-2007-50th-anniversary-of-the-treaty-of-rome/cita4",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/italy-2-euro-2007-50th-anniversary-of-the-treaty-of-rome/cita4",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-311-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 301",
+      "fields": {
+        "title": "2 евро · 60-летие Всеобщей декларации прав человека · 2008",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2008/?tid=1093",
+        "category": "2",
+        "issue_range": "2008",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "60-летие Всеобщей декларации прав человека.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2008,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 60-летие Всеобщей декларации прав человека · 2008",
+            "mintage_unc": 2500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-301-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/51-italy-2008-60th-anniversary-of-human-rights?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/51-italy-2008-60th-anniversary-of-human-rights?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-301-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/51-italy-2008-60th-anniversary-of-human-rights?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/51-italy-2008-60th-anniversary-of-human-rights?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 310",
+      "fields": {
+        "title": "2 евро · 200-летие со дня рождения Луи Брайля · 2009",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2009/?tid=4353",
+        "category": "2",
+        "issue_range": "2009",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200-летие со дня рождения Луи Брайля.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 200-летие со дня рождения Луи Брайля · 2009",
+            "mintage_unc": 1953900,
+            "mintage_bu": 40600,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-310-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/73-italy-2009-200th-birthday-of-louis-braille?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/73-italy-2009-200th-birthday-of-louis-braille?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-310-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/73-italy-2009-200th-birthday-of-louis-braille?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/73-italy-2009-200th-birthday-of-louis-braille?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 312",
+      "fields": {
+        "title": "2 евро · 10-летие Экономического и валютного союза · 2009",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2009/?tid=4354",
+        "category": "2",
+        "issue_range": "2009",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "10-летие Экономического и валютного союза.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2009,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 10-летие Экономического и валютного союза · 2009",
+            "mintage_unc": 2500000,
+            "mintage_bu": 22000,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-312-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/58-italy-2009-10-years-of-the-emu?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/58-italy-2009-10-years-of-the-emu?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-312-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/58-italy-2009-10-years-of-the-emu?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/58-italy-2009-10-years-of-the-emu?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 328",
+      "fields": {
+        "title": "2 евро · 200-летие со дня рождения Камилло Бенсо ди Кавура · 2010",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2010/?tid=9255",
+        "category": "2",
+        "issue_range": "2010",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200-летие со дня рождения Камилло Бенсо ди Кавура.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2010,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 200-летие со дня рождения Камилло Бенсо ди Кавура · 2010",
+            "mintage_unc": 3942000,
+            "mintage_bu": 53000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-328-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/88-italy-2010-200th-birthday-of-camillo-benso-di-cavour?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/88-italy-2010-200th-birthday-of-camillo-benso-di-cavour?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-328-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/88-italy-2010-200th-birthday-of-camillo-benso-di-cavour?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/88-italy-2010-200th-birthday-of-camillo-benso-di-cavour?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 338",
+      "fields": {
+        "title": "2 евро · 150-летие объединения Италии · 2011",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2011/?tid=11754",
+        "category": "2",
+        "issue_range": "2011",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150-летие объединения Италии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2011,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 150-летие объединения Италии · 2011",
+            "mintage_unc": 9944650,
+            "mintage_bu": 49850,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-338-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/95-italy-2011-150-years-of-the-unification-of-italy?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/95-italy-2011-150-years-of-the-unification-of-italy?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-338-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/95-italy-2011-150-years-of-the-unification-of-italy?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/95-italy-2011-150-years-of-the-unification-of-italy?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 350",
+      "fields": {
+        "title": "2 евро · 10-летие наличного обращения евро · 2012",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2012/?tid=15560",
+        "category": "2",
+        "issue_range": "2012",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "10-летие наличного обращения евро.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 10-летие наличного обращения евро · 2012",
+            "mintage_unc": 14971010,
+            "mintage_bu": 25000,
+            "mintage_proof": 3990
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-350-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/italy-2-euro-2012-10-years-of-euro-cash/cita11",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/italy-2-euro-2012-10-years-of-euro-cash/cita11",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-350-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 355",
+      "fields": {
+        "title": "2 евро · 100-летие со дня смерти Джованни Пасколи · 2012",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2012/?tid=15561",
+        "category": "2",
+        "issue_range": "2012",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100-летие со дня смерти Джованни Пасколи.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2012,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 100-летие со дня смерти Джованни Пасколи · 2012",
+            "mintage_unc": 14988000,
+            "mintage_bu": 12000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-355-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/italy-2-euro-2012-100th-anniversary-of-death-of-giovanni-pascoli/cita10",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/italy-2-euro-2012-100th-anniversary-of-death-of-giovanni-pascoli/cita10",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-355-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 357",
+      "fields": {
+        "title": "2 евро · 200-летие со дня рождения Джузеппе Верди · 2013",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2013/?tid=23805",
+        "category": "2",
+        "issue_range": "2013",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200-летие со дня рождения Джузеппе Верди.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 200-летие со дня рождения Джузеппе Верди · 2013",
+            "mintage_unc": 9975180,
+            "mintage_bu": 22000,
+            "mintage_proof": 2820
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-357-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/141-italy-2013-200th-anniversary-of-the-birth-of-giuseppe-verdi?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/141-italy-2013-200th-anniversary-of-the-birth-of-giuseppe-verdi?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-357-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/141-italy-2013-200th-anniversary-of-the-birth-of-giuseppe-verdi?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/141-italy-2013-200th-anniversary-of-the-birth-of-giuseppe-verdi?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 358",
+      "fields": {
+        "title": "2 евро · 700-летие со дня рождения Джованни Боккаччо · 2013",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2013/?tid=29174",
+        "category": "2",
+        "issue_range": "2013",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "700-летие со дня рождения Джованни Боккаччо.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 700-летие со дня рождения Джованни Боккаччо · 2013",
+            "mintage_unc": 9988000,
+            "mintage_bu": 12000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-358-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/148-italy-2013-700th-birthday-of-giovanni-boccaccio?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/148-italy-2013-700th-birthday-of-giovanni-boccaccio?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-358-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/148-italy-2013-700th-birthday-of-giovanni-boccaccio?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/148-italy-2013-700th-birthday-of-giovanni-boccaccio?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 367",
+      "fields": {
+        "title": "2 евро · 200-летие корпуса карабинеров · 2014",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2014/?tid=35070",
+        "category": "2",
+        "issue_range": "2014",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200-летие корпуса карабинеров.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 200-летие корпуса карабинеров · 2014",
+            "mintage_unc": 6475000,
+            "mintage_bu": 20000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-367-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/161-italy-2014-200-years-of-the-carabinieri",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/161-italy-2014-200-years-of-the-carabinieri",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-367-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/161-italy-2014-200-years-of-the-carabinieri",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/161-italy-2014-200-years-of-the-carabinieri",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 377",
+      "fields": {
+        "title": "2 евро · 450-летие со дня рождения Галилео Галилея · 2014",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2014/?tid=40567",
+        "category": "2",
+        "issue_range": "2014",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "450-летие со дня рождения Галилео Галилея.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2014,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 450-летие со дня рождения Галилео Галилея · 2014",
+            "mintage_unc": 6475310,
+            "mintage_bu": 21600,
+            "mintage_proof": 3090
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-377-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/169-italy-2014-450th-birthday-of-galileo-galilei?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/169-italy-2014-450th-birthday-of-galileo-galilei?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-377-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/169-italy-2014-450th-birthday-of-galileo-galilei?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/169-italy-2014-450th-birthday-of-galileo-galilei?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 380",
+      "fields": {
+        "title": "2 евро · Всемирная выставка «Экспо-2015» в Милане · 2015",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2015/?tid=48596",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Всемирная выставка «Экспо-2015» в Милане.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Всемирная выставка «Экспо-2015» в Милане · 2015",
+            "mintage_unc": 3449660,
+            "mintage_bu": 43000,
+            "mintage_proof": 7340
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-380-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/193-italy-2015-world-expo-milan-2015?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/193-italy-2015-world-expo-milan-2015?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-380-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/193-italy-2015-world-expo-milan-2015?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/193-italy-2015-world-expo-milan-2015?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 381",
+      "fields": {
+        "title": "2 евро · 750-летие со дня рождения Данте Алигьери · 2015",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2015/?tid=48597",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "750-летие со дня рождения Данте Алигьери.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 750-летие со дня рождения Данте Алигьери · 2015",
+            "mintage_unc": 3485000,
+            "mintage_bu": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-381-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/197-italy-2015-750th-birthday-of-dante-alighieri?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/197-italy-2015-750th-birthday-of-dante-alighieri?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-381-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/197-italy-2015-750th-birthday-of-dante-alighieri?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/197-italy-2015-750th-birthday-of-dante-alighieri?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 382",
+      "fields": {
+        "title": "2 евро · 30-летие флага Европейского союза · 2015",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2015/?tid=52736",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "30-летие флага Европейского союза.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 30-летие флага Европейского союза · 2015",
+            "mintage_unc": 995000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-382-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/218-italy-2015-30-years-of-the-eu-flag",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/218-italy-2015-30-years-of-the-eu-flag",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-382-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/218-italy-2015-30-years-of-the-eu-flag",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/218-italy-2015-30-years-of-the-eu-flag",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 392",
+      "fields": {
+        "title": "2 евро · 2200-летие со дня смерти Плавта · 2016",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2016/?tid=60999",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "2200-летие со дня смерти Плавта.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 2200-летие со дня смерти Плавта · 2016",
+            "mintage_unc": 1471560,
+            "mintage_bu": 19400,
+            "mintage_proof": 9040
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-392-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/246-italy-2016-2200th-anniversary-of-the-death-of-tito-maccio?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/246-italy-2016-2200th-anniversary-of-the-death-of-tito-maccio?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-392-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/246-italy-2016-2200th-anniversary-of-the-death-of-tito-maccio?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/246-italy-2016-2200th-anniversary-of-the-death-of-tito-maccio?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 393",
+      "fields": {
+        "title": "2 евро · 550-летие со дня смерти Донателло · 2016",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2016/?tid=60998",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "550-летие со дня смерти Донателло.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 550-летие со дня смерти Донателло · 2016",
+            "mintage_unc": 1479000,
+            "mintage_bu": 15000,
+            "mintage_proof": 6000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-393-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/242-italy-2016-550th-anniversary-of-the-death-of-donatello",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/242-italy-2016-550th-anniversary-of-the-death-of-donatello",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-393-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/242-italy-2016-550th-anniversary-of-the-death-of-donatello",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/242-italy-2016-550th-anniversary-of-the-death-of-donatello",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 411",
+      "fields": {
+        "title": "2 евро · 400-летие завершения строительства базилики Святого Марка · 2017",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2017/?tid=71708",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "400-летие завершения строительства базилики Святого Марка.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 400-летие завершения строительства базилики Святого Марка · 2017",
+            "mintage_unc": 1468000,
+            "mintage_bu": 21000,
+            "mintage_proof": 11000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/km-411-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/270-italy-2017-400-years-of-basilica-di-san-marco-in-venice?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/270-italy-2017-400-years-of-basilica-di-san-marco-in-venice?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/km-411-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/270-italy-2017-400-years-of-basilica-di-san-marco-in-venice?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/270-italy-2017-400-years-of-basilica-di-san-marco-in-venice?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "2 евро · 2000-летие со дня смерти Тита Ливия · 2017",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2017/?tid=71709",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "2000-летие со дня смерти Тита Ливия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 2000-летие со дня смерти Тита Ливия · 2017",
+            "mintage_unc": 1485000,
+            "mintage_bu": 10000,
+            "mintage_proof": 7900
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-100-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/276-italy-2017-2000th-anniversary-of-the-death-of-titus-livius",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/276-italy-2017-2000th-anniversary-of-the-death-of-titus-livius",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-100-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/276-italy-2017-2000th-anniversary-of-the-death-of-titus-livius",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/276-italy-2017-2000th-anniversary-of-the-death-of-titus-livius",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 101",
+      "fields": {
+        "title": "2 евро · 60-летие Министерства здравоохранения Италии · 2018",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2018/?tid=80927",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "60-летие Министерства здравоохранения Италии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 60-летие Министерства здравоохранения Италии · 2018",
+            "mintage_unc": 2985000,
+            "mintage_bu": 10000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-101-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/309-italy-2018-60th-anniversary-of-the-founding-of-the-ministry",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/309-italy-2018-60th-anniversary-of-the-founding-of-the-ministry",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-101-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/309-italy-2018-60th-anniversary-of-the-founding-of-the-ministry",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/309-italy-2018-60th-anniversary-of-the-founding-of-the-ministry",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 102",
+      "fields": {
+        "title": "2 евро · 70-летие Конституции Итальянской Республики · 2018",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2018/?tid=79324",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "70-летие Конституции Итальянской Республики.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 70-летие Конституции Итальянской Республики · 2018",
+            "mintage_unc": 3966000,
+            "mintage_bu": 25000,
+            "mintage_proof": 9000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-102-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/298-italy-2018-70th-anniversary-of-the-creation-of-the-italian",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/298-italy-2018-70th-anniversary-of-the-creation-of-the-italian",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-102-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/298-italy-2018-70th-anniversary-of-the-creation-of-the-italian",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/298-italy-2018-70th-anniversary-of-the-creation-of-the-italian",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 103",
+      "fields": {
+        "title": "2 евро · 500-летие со дня смерти Леонардо да Винчи · 2019",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2019/?tid=82723",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "500-летие со дня смерти Леонардо да Винчи.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 500-летие со дня смерти Леонардо да Винчи · 2019",
+            "mintage_unc": 2973000,
+            "mintage_bu": 20000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-103-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/335-italy-2019-500th-anniversary-of-the-death-of-leonardo-da",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/335-italy-2019-500th-anniversary-of-the-death-of-leonardo-da",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-103-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/335-italy-2019-500th-anniversary-of-the-death-of-leonardo-da",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/335-italy-2019-500th-anniversary-of-the-death-of-leonardo-da",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 104",
+      "fields": {
+        "title": "2 евро · 80-летие Национального корпуса пожарных · 2020",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2020/?tid=91228",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "80-летие Национального корпуса пожарных.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 80-летие Национального корпуса пожарных · 2020",
+            "mintage_unc": 2974000,
+            "mintage_bu": 20000,
+            "mintage_proof": 6000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-104-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/364-italy-2020-80th-anniversary-of-the-founding-of-the-national?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/364-italy-2020-80th-anniversary-of-the-founding-of-the-national?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-104-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/364-italy-2020-80th-anniversary-of-the-founding-of-the-national?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/364-italy-2020-80th-anniversary-of-the-founding-of-the-national?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 105",
+      "fields": {
+        "title": "2 евро · 150-летие со дня рождения Марии Монтессори · 2020",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2020/?tid=95903",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150-летие со дня рождения Марии Монтессори.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 150-летие со дня рождения Марии Монтессори · 2020",
+            "mintage_unc": 2993000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-105-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/374-italy-2020-150th-anniversary-of-the-birth-of-maria?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/374-italy-2020-150th-anniversary-of-the-birth-of-maria?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-105-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/374-italy-2020-150th-anniversary-of-the-birth-of-maria?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/374-italy-2020-150th-anniversary-of-the-birth-of-maria?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 106",
+      "fields": {
+        "title": "2 евро · 150-летие провозглашения Рима столицей Италии · 2021",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2021/?tid=106152",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150-летие провозглашения Рима столицей Италии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 150-летие провозглашения Рима столицей Италии · 2021",
+            "mintage_unc": 3000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-106-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/401-italy-2021-150th-anniversary-of-the-declaration-of-rome-as?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/401-italy-2021-150th-anniversary-of-the-declaration-of-rome-as?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-106-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/401-italy-2021-150th-anniversary-of-the-declaration-of-rome-as?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/401-italy-2021-150th-anniversary-of-the-declaration-of-rome-as?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 107",
+      "fields": {
+        "title": "2 евро · Благодарность медицинским работникам · 2021",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2021/?tid=107424",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Благодарность медицинским работникам.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Благодарность медицинским работникам · 2021",
+            "mintage_unc": 3000000,
+            "mintage_bu": 262000,
+            "mintage_proof": 8500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-107-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/412-italy-2021-grazie-health-professions?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/412-italy-2021-grazie-health-professions?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-107-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/412-italy-2021-grazie-health-professions?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/412-italy-2021-grazie-health-professions?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 108",
+      "fields": {
+        "title": "2 евро · 30-летие со дня гибели Джованни Фальконе и Паоло Борселлино · 2022",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2022/?tid=126993",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "30-летие со дня гибели Джованни Фальконе и Паоло Борселлино.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 30-летие со дня гибели Джованни Фальконе и Паоло Борселлино · 2022",
+            "mintage_unc": 3000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-108-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/442-italy-2022-30th-anniversary-of-the-deaths-of-judges?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/442-italy-2022-30th-anniversary-of-the-deaths-of-judges?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-108-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/442-italy-2022-30th-anniversary-of-the-deaths-of-judges?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/442-italy-2022-30th-anniversary-of-the-deaths-of-judges?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 109",
+      "fields": {
+        "title": "2 евро · 170-летие Государственной полиции Италии · 2022",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2022/?tid=126994",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "170-летие Государственной полиции Италии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 170-летие Государственной полиции Италии · 2022",
+            "mintage_unc": 3000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-109-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/437-italy-2022-170th-anniversary-of-the-founding-of-the-italian?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/437-italy-2022-170th-anniversary-of-the-founding-of-the-italian?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-109-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/437-italy-2022-170th-anniversary-of-the-founding-of-the-italian?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/437-italy-2022-170th-anniversary-of-the-founding-of-the-italian?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 110",
+      "fields": {
+        "title": "2 евро · 35-летие программы Erasmus · 2022",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2022/?tid=128474",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "35-летие программы Erasmus.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 35-летие программы Erasmus · 2022",
+            "mintage_unc": 2975500,
+            "mintage_bu": 12000,
+            "mintage_proof": 12500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-110-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/453-italy-2022-35-years-of-the-erasmus-programme?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/453-italy-2022-35-years-of-the-erasmus-programme?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-110-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/453-italy-2022-35-years-of-the-erasmus-programme?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/453-italy-2022-35-years-of-the-erasmus-programme?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 111",
+      "fields": {
+        "title": "2 евро · 100-летие Военно-воздушных сил Италии · 2023",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2023/?tid=145285",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100-летие Военно-воздушных сил Италии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 100-летие Военно-воздушных сил Италии · 2023",
+            "mintage_unc": 3000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 17000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-111-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/483-italy-2023-100-years-of-military-aviation?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/483-italy-2023-100-years-of-military-aviation?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-111-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/483-italy-2023-100-years-of-military-aviation?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/483-italy-2023-100-years-of-military-aviation?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 112",
+      "fields": {
+        "title": "2 евро · 150-летие со дня смерти Алессандро Мандзони · 2023",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2023/?tid=145286",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150-летие со дня смерти Алессандро Мандзони.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 150-летие со дня смерти Алессандро Мандзони · 2023",
+            "mintage_unc": 3000000,
+            "mintage_bu": 10000,
+            "mintage_proof": 17000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-112-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/490-italy-2023-150th-anniversary-of-the-death-of-alessandro?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/490-italy-2023-150th-anniversary-of-the-death-of-alessandro?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-112-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/490-italy-2023-150th-anniversary-of-the-death-of-alessandro?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/490-italy-2023-150th-anniversary-of-the-death-of-alessandro?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 113",
+      "fields": {
+        "title": "2 евро · Рита Леви-Монтальчини · 2024",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2024/?tid=162542",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Рита Леви-Монтальчини.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Рита Леви-Монтальчини · 2024",
+            "mintage_unc": 2976556,
+            "mintage_bu": 9722,
+            "mintage_proof": 13722
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-113-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/524-italy-2024-nobel-prize-laureate-rita-levi-montalcini?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/524-italy-2024-nobel-prize-laureate-rita-levi-montalcini?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-113-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/524-italy-2024-nobel-prize-laureate-rita-levi-montalcini?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/524-italy-2024-nobel-prize-laureate-rita-levi-montalcini?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 114",
+      "fields": {
+        "title": "2 евро · 250-летие Финансовой гвардии Италии · 2024",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2024/?tid=162543",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "250-летие Финансовой гвардии Италии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · 250-летие Финансовой гвардии Италии · 2024",
+            "mintage_unc": 2969000,
+            "mintage_bu": 12000,
+            "mintage_proof": 19000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-114-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/521-italy-2024-250th-anniversary-of-the-founding-of-the-corps?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/521-italy-2024-250th-anniversary-of-the-founding-of-the-corps?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-114-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/521-italy-2024-250th-anniversary-of-the-founding-of-the-corps?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/521-italy-2024-250th-anniversary-of-the-founding-of-the-corps?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 115",
+      "fields": {
+        "title": "2 евро · Кругосветное плавание учебного судна «Америго Веспуччи» · 2025",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2025/?tid=178228",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Кругосветное плавание учебного судна «Америго Веспуччи».",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Кругосветное плавание учебного судна «Америго Веспуччи» · 2025",
+            "mintage_unc": 2977500,
+            "mintage_bu": 10000,
+            "mintage_proof": 12500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-115-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/560-italy-2025-world-tour-of-the-training-ship-amerigo-vespucci?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/560-italy-2025-world-tour-of-the-training-ship-amerigo-vespucci?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-115-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/560-italy-2025-world-tour-of-the-training-ship-amerigo-vespucci?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/560-italy-2025-world-tour-of-the-training-ship-amerigo-vespucci?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 116",
+      "fields": {
+        "title": "2 евро · Юбилейный год 2025 · 2025",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2025/?tid=178229",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Юбилейный год 2025.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "R — Рим",
+          "fields": {
+            "title": "2 евро · Юбилейный год 2025 · 2025",
+            "mintage_unc": 2973500,
+            "mintage_bu": 12000,
+            "mintage_proof": 14500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-116-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/555-italy-2025-anniversary-2025?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/555-italy-2025-anniversary-2025?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-116-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/555-italy-2025-anniversary-2025?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/555-italy-2025-anniversary-2025?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 117",
+      "fields": {
+        "title": "2 евро · 200-летие со дня рождения Карло Коллоди · 2026",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2026/?tid=189945",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200-летие со дня рождения Карло Коллоди.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 200-летие со дня рождения Карло Коллоди · 2026",
+            "mintage_note": "Квота по декрету Gazzetta Ufficiale. Общий объём по декрету — 3 275 000.",
+            "mintage_unc": 3000000,
+            "mintage_bu": 10000,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "variety": "Роллы BU",
+          "fields": {
+            "title": "2 евро · 200-летие со дня рождения Карло Коллоди · 2026",
+            "mintage_note": "Квота по декрету Gazzetta Ufficiale. Общий объём по декрету — 3 275 000.",
+            "mintage_bu": 250000
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "variety": "Reverse Proof",
+          "fields": {
+            "title": "2 евро · 200-летие со дня рождения Карло Коллоди · 2026",
+            "mintage_note": "Квота по декрету Gazzetta Ufficiale. Общий объём по декрету — 3 275 000.",
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-117-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/589-italy-2026-200th-birthday-of-carlo-collodi-pinocchio",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/589-italy-2026-200th-birthday-of-carlo-collodi-pinocchio",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-117-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/589-italy-2026-200th-birthday-of-carlo-collodi-pinocchio",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/589-italy-2026-200th-birthday-of-carlo-collodi-pinocchio",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "italy",
+      "period": "ucoin-314",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 118",
+      "fields": {
+        "title": "2 евро · 800-летие со дня смерти Франциска Ассизского · 2026",
+        "source_url": "https://en.ucoin.net/coin/italy-2-euro-2026/?tid=189946",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "800-летие со дня смерти Франциска Ассизского.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ (шесть повторов с чередованием направления)"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 800-летие со дня смерти Франциска Ассизского · 2026",
+            "mintage_note": "Квота по декрету Gazzetta Ufficiale. Общий объём по декрету — 3 279 000.",
+            "mintage_unc": 3000000,
+            "mintage_bu": 12000,
+            "mintage_proof": 12000
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "variety": "Роллы BU",
+          "fields": {
+            "title": "2 евро · 800-летие со дня смерти Франциска Ассизского · 2026",
+            "mintage_note": "Квота по декрету Gazzetta Ufficiale. Общий объём по декрету — 3 279 000.",
+            "mintage_bu": 250000
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "R — Рим",
+          "variety": "Reverse Proof",
+          "fields": {
+            "title": "2 евро · 800-летие со дня смерти Франциска Ассизского · 2026",
+            "mintage_note": "Квота по декрету Gazzetta Ufficiale. Общий объём по декрету — 3 279 000.",
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/italy/euro-2002-2026/uc-118-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/594-italy-2026-800th-anniversary-of-the-death-of-saint-francis?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/594-italy-2026-800th-anniversary-of-the-death-of-saint-francis?country=IT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/italy/euro-2002-2026/uc-118-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/594-italy-2026-800th-anniversary-of-the-death-of-saint-francis?country=IT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/594-italy-2026-800th-anniversary-of-the-death-of-saint-francis?country=IT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    }
+  ]
+}
