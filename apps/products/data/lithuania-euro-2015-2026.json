@@ -1,0 +1,2135 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 205",
+      "fields": {
+        "title": "1 евроцент · Витис — герб Литвы · 2015–2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-1-euro-cent-2015-2026/?tid=40558",
+        "category": "1",
+        "issue_range": "2015–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "shape": "Круглая",
+        "obverse_description": "Витис — герб Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2026",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж набора BU — 6 000 по данным Банка Литвы."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2024",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2023",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2022",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2021",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2020",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2019",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2018",
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2017",
+            "mintage_unc": 22000000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2016",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евроцент · Витис — герб Литвы · 2015",
+            "mintage_unc": 70000000,
+            "mintage_bu": 35000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-205-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-205-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 206",
+      "fields": {
+        "title": "2 евроцента · Витис — герб Литвы · 2015–2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-cent-2015-2026/?tid=40559",
+        "category": "1",
+        "issue_range": "2015–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "shape": "Круглая",
+        "obverse_description": "Витис — герб Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий с желобком"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2026",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж набора BU — 6 000 по данным Банка Литвы."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2024",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2023",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2022",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2021",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2020",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2019",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2018",
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2017",
+            "mintage_unc": 23000000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евроцента · Витис — герб Литвы · 2015",
+            "mintage_unc": 70000000,
+            "mintage_bu": 35000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-206-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-206-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 207",
+      "fields": {
+        "title": "5 евроцентов · Витис — герб Литвы · 2015–2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-5-euro-cent-2015-2026/?tid=40560",
+        "category": "1",
+        "issue_range": "2015–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "shape": "Круглая",
+        "obverse_description": "Витис — герб Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2026",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж набора BU — 6 000 по данным Банка Литвы."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2024",
+            "mintage_unc": 9000000,
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2023",
+            "mintage_unc": 8000000,
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2022",
+            "mintage_unc": 2000000,
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2021",
+            "mintage_unc": 3000000,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2020",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2019",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2018",
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "5 евроцентов · Витис — герб Литвы · 2015",
+            "mintage_unc": 60000000,
+            "mintage_bu": 35000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-207-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-207-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 208",
+      "fields": {
+        "title": "10 евроцентов · Витис — герб Литвы · 2015–2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-10-euro-cent-2015-2026/?tid=40561",
+        "category": "1",
+        "issue_range": "2015–2026",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "shape": "Круглая",
+        "obverse_description": "Витис — герб Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.93",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2026",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж набора BU — 6 000 по данным Банка Литвы."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2024",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2023",
+            "mintage_unc": 5000000,
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2022",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2021",
+            "mintage_unc": 3000000,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2020",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2019",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2018",
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2017",
+            "mintage_unc": 14000000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "10 евроцентов · Витис — герб Литвы · 2015",
+            "mintage_unc": 35000000,
+            "mintage_bu": 35000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-208-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-208-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 209",
+      "fields": {
+        "title": "20 евроцентов · Витис — герб Литвы · 2015–2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-20-euro-cent-2015-2026/?tid=40562",
+        "category": "1",
+        "issue_range": "2015–2026",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "shape": "Круглая",
+        "obverse_description": "Витис — герб Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.14",
+        "edge": "Гладкий с выемками"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2026",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж набора BU — 6 000 по данным Банка Литвы."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2024",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2023",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2022",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2021",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2020",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2019",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2018",
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2017",
+            "mintage_unc": 6000000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "20 евроцентов · Витис — герб Литвы · 2015",
+            "mintage_unc": 35000000,
+            "mintage_bu": 35000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-209-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-209-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 210",
+      "fields": {
+        "title": "50 евроцентов · Витис — герб Литвы · 2015–2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-50-euro-cent-2015-2026/?tid=40563",
+        "category": "1",
+        "issue_range": "2015–2026",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "shape": "Круглая",
+        "obverse_description": "Витис — герб Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.38",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2026",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж набора BU — 6 000 по данным Банка Литвы."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2024",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2023",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2022",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2021",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2020",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2019",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2018",
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "50 евроцентов · Витис — герб Литвы · 2015",
+            "mintage_unc": 40000000,
+            "mintage_bu": 35000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-210-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_Lituanienne_50_centimes_Vytis_2015.png",
+          "credit": "Adam gtrd",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "terms": "CC0 1.0"
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-210-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 211",
+      "fields": {
+        "title": "1 евро · Витис — герб Литвы · 2015–2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-1-euro-2015-2026/?tid=40564",
+        "category": "1",
+        "issue_range": "2015–2026",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Витис — герб Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.33",
+        "edge": "Чередующиеся гладкие и рифлёные участки"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2026",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж набора BU — 6 000 по данным Банка Литвы."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2024",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2023",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2022",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2021",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2020",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2019",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2018",
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "1 евро · Витис — герб Литвы · 2015",
+            "mintage_unc": 35000000,
+            "mintage_bu": 35000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-211-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-211-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 212",
+      "fields": {
+        "title": "2 евро · Витис — герб Литвы · 2015–2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2015-2026/?tid=40565",
+        "category": "1",
+        "issue_range": "2015–2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Витис — герб Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2026",
+            "mintage_unc": 6000000,
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж набора BU — 6 000 по данным Банка Литвы. В таблице заказов Банка Литвы для обращения указано 6 000 000."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2024",
+            "mintage_unc": 3000000,
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2023",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2022",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2021",
+            "mintage_unc": 5000000,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2020",
+            "mintage_unc": 5000000,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2019",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2018",
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2017",
+            "mintage_unc": 12000000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Витис — герб Литвы · 2015",
+            "mintage_unc": 25000000,
+            "mintage_bu": 35000,
+            "mintage_proof": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-212-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lt.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-212-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 213",
+      "fields": {
+        "title": "2 евро · Литовский язык · 2015",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2015/?tid=52153",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Литовский язык.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Литовский язык · 2015",
+            "mintage_unc": 990000,
+            "mintage_bu": 10000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-213-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/209-lithuania-2015-the-lithuanian-language?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/209-lithuania-2015-the-lithuanian-language?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-213-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/209-lithuania-2015-the-lithuanian-language?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/209-lithuania-2015-the-lithuanian-language?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "2 евро · 30-летие флага Европейского союза · 2015",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2015/?tid=51805",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "30-летие флага Европейского союза.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · 30-летие флага Европейского союза · 2015",
+            "mintage_unc": 745000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-100-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/220-lithuania-2015-30-years-of-the-eu-flag",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/220-lithuania-2015-30-years-of-the-eu-flag",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-100-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/220-lithuania-2015-30-years-of-the-eu-flag",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/220-lithuania-2015-30-years-of-the-eu-flag",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 221",
+      "fields": {
+        "title": "2 евро · Балтийская культура · 2016",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2016/?tid=57396",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Балтийская культура.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Балтийская культура · 2016",
+            "mintage_unc": 990000,
+            "mintage_bu": 10000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-221-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/243-lithuania-2016-baltic-culture?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/243-lithuania-2016-baltic-culture?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-221-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/243-lithuania-2016-baltic-culture?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/243-lithuania-2016-baltic-culture?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 228",
+      "fields": {
+        "title": "2 евро · Вильнюс · 2017",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2017/?tid=72983",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Вильнюс.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Вильнюс · 2017",
+            "mintage_unc": 990000,
+            "mintage_bu": 10000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-228-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/280-lithuania-2017-vilnius-capital-of-culture-and-arts?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/280-lithuania-2017-vilnius-capital-of-culture-and-arts?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-228-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/280-lithuania-2017-vilnius-capital-of-culture-and-arts?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/280-lithuania-2017-vilnius-capital-of-culture-and-arts?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 235",
+      "fields": {
+        "title": "2 евро · Столетие восстановления независимости стран Балтии · 2018",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2018/?tid=75404",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Столетие восстановления независимости стран Балтии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Столетие восстановления независимости стран Балтии · 2018",
+            "mintage_unc": 990000,
+            "mintage_bu": 10000,
+            "mintage_note": "Из 10 000 BU — 5 000 в упаковках и 5 000 в наборах."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-235-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/304-lithuania-2018-baltic-states-joint-issue-100-years-of",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/304-lithuania-2018-baltic-states-joint-issue-100-years-of",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/km-235-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/304-lithuania-2018-baltic-states-joint-issue-100-years-of",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/304-lithuania-2018-baltic-states-joint-issue-100-years-of",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 104",
+      "fields": {
+        "title": "2 евро · Праздник литовской песни и танца · 2018",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2018/?tid=78333",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Праздник литовской песни и танца.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Праздник литовской песни и танца · 2018",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-104-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/320-lithuania-2018-song-and-dance-festival-2018",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/320-lithuania-2018-song-and-dance-festival-2018",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-104-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/320-lithuania-2018-song-and-dance-festival-2018",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/320-lithuania-2018-song-and-dance-festival-2018",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 106",
+      "fields": {
+        "title": "2 евро · Сутартинес — литовские многоголосные песни · 2019",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2019/?tid=86065",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Сутартинес — литовские многоголосные песни.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Сутартинес — литовские многоголосные песни · 2019",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-106-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/348-lithuania-2019-sutartines-lithuanian-folk-songs?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/348-lithuania-2019-sutartines-lithuanian-folk-songs?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-106-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/348-lithuania-2019-sutartines-lithuanian-folk-songs?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/348-lithuania-2019-sutartines-lithuanian-folk-songs?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 107",
+      "fields": {
+        "title": "2 евро · Жемайтия · 2019",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2019/?tid=87527",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Жемайтия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Жемайтия · 2019",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-107-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/352-lithuania-2019-samogitia-series-lithuanian-ethnographic",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/352-lithuania-2019-samogitia-series-lithuanian-ethnographic",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-107-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/352-lithuania-2019-samogitia-series-lithuanian-ethnographic",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/352-lithuania-2019-samogitia-series-lithuanian-ethnographic",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 108",
+      "fields": {
+        "title": "2 евро · Аукштайтия · 2020",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2020/?tid=99386",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Аукштайтия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Аукштайтия · 2020",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-108-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/382-lithuania-2020-aukschtaitien-series-lithuanian-ethnographic?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/382-lithuania-2020-aukschtaitien-series-lithuanian-ethnographic?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-108-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/382-lithuania-2020-aukschtaitien-series-lithuanian-ethnographic?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/382-lithuania-2020-aukschtaitien-series-lithuanian-ethnographic?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 109",
+      "fields": {
+        "title": "2 евро · Гора Крестов · 2020",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2020/?tid=102878",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Гора Крестов.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Гора Крестов · 2020",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-109-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/389-lithuania-2020-hill-of-crosses?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/389-lithuania-2020-hill-of-crosses?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-109-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/389-lithuania-2020-hill-of-crosses?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/389-lithuania-2020-hill-of-crosses?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 110",
+      "fields": {
+        "title": "2 евро · Дзукия · 2021",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2021/?tid=107425",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Дзукия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Дзукия · 2021",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-110-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/418-lithuania-2021-dzukija-series-lithuanian-ethnographic?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/418-lithuania-2021-dzukija-series-lithuanian-ethnographic?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-110-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/418-lithuania-2021-dzukija-series-lithuanian-ethnographic?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/418-lithuania-2021-dzukija-series-lithuanian-ethnographic?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 111",
+      "fields": {
+        "title": "2 евро · Биосферный заповедник Жувинтас · 2021",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2021/?tid=108635",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Биосферный заповедник Жувинтас.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Биосферный заповедник Жувинтас · 2021",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Общий тираж BU — 5 000, включая разновидность с ошибкой на гурте."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "LMK — Вильнюс",
+          "variety": "Латышская надпись на гурте",
+          "fields": {
+            "title": "2 евро · Биосферный заповедник Жувинтас · гурт DIEVS SVĒTĪ LATVIJU · 2021",
+            "mintage_bu_unknown": true,
+            "mintage_note": "Предварительная оценка Банка Литвы — до 500. Эти монеты входят в общий тираж 5 000 BU."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-111-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/410-lithuania-2021-zuvintas-biosphere-reserve?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/410-lithuania-2021-zuvintas-biosphere-reserve?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-111-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/410-lithuania-2021-zuvintas-biosphere-reserve?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/410-lithuania-2021-zuvintas-biosphere-reserve?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 112",
+      "fields": {
+        "title": "2 евро · Сувалкия · 2022",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2022/?tid=120806",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Сувалкия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Сувалкия · 2022",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-112-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/475-lithuania-2022-suvalkija-series-lithuanian-ethnographic?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/475-lithuania-2022-suvalkija-series-lithuanian-ethnographic?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-112-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/475-lithuania-2022-suvalkija-series-lithuanian-ethnographic?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/475-lithuania-2022-suvalkija-series-lithuanian-ethnographic?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 113",
+      "fields": {
+        "title": "2 евро · 100-летие литовского баскетбола · 2022",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2022/?tid=126969",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100-летие литовского баскетбола.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · 100-летие литовского баскетбола · 2022",
+            "mintage_unc": 742500,
+            "mintage_bu": 7500,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-113-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/439-lithuania-2022-100-years-of-basketball-in-lithuania?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/439-lithuania-2022-100-years-of-basketball-in-lithuania?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-113-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/439-lithuania-2022-100-years-of-basketball-in-lithuania?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/439-lithuania-2022-100-years-of-basketball-in-lithuania?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 114",
+      "fields": {
+        "title": "2 евро · 35-летие программы Erasmus · 2022",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2022/?tid=128477",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "35-летие программы Erasmus.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · 35-летие программы Erasmus · 2022",
+            "mintage_unc": 300000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-114-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/455-lithuania-2022-35-years-of-the-erasmus-programme",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/455-lithuania-2022-35-years-of-the-erasmus-programme",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-114-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/455-lithuania-2022-35-years-of-the-erasmus-programme",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/455-lithuania-2022-35-years-of-the-erasmus-programme",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 115",
+      "fields": {
+        "title": "2 евро · Вместе с Украиной · 2023",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2023/?tid=145289",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Вместе с Украиной.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Вместе с Украиной · 2023",
+            "mintage_unc": 450000,
+            "mintage_bu": 50000,
+            "mintage_note": "50 000 BU — предельный тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-115-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/481-lithuania-2023-together-with-ukraine",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/481-lithuania-2023-together-with-ukraine",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-115-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/481-lithuania-2023-together-with-ukraine",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/481-lithuania-2023-together-with-ukraine",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 116",
+      "fields": {
+        "title": "2 евро · Традиция соломенных садов · 2024",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2024/?tid=168121",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Традиция соломенных садов.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Традиция соломенных садов · 2024",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-116-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/541-lithuania-2024-straw-gardens-in-lithuania?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/541-lithuania-2024-straw-gardens-in-lithuania?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-116-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/541-lithuania-2024-straw-gardens-in-lithuania?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/541-lithuania-2024-straw-gardens-in-lithuania?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 117",
+      "fields": {
+        "title": "2 евро · Оборона Литвы · 2025",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2025/?tid=178527",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Оборона Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Оборона Литвы · 2025",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-117-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/556-lithuania-2025-for-defence",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/556-lithuania-2025-for-defence",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-117-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/556-lithuania-2025-for-defence",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/556-lithuania-2025-for-defence",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 118",
+      "fields": {
+        "title": "2 евро · Малая Литва · 2025",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2025/?tid=184455",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Малая Литва.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Малая Литва · 2025",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-118-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/581-lithuania-2025-mazoji-lietuva-series-lithuanian?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/581-lithuania-2025-mazoji-lietuva-series-lithuanian?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-118-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/581-lithuania-2025-mazoji-lietuva-series-lithuanian?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/581-lithuania-2025-mazoji-lietuva-series-lithuanian?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 119",
+      "fields": {
+        "title": "2 евро · Энергетическая независимость Литвы · 2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2026/?tid=188901",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Энергетическая независимость Литвы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Энергетическая независимость Литвы · 2026",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы. Дата выпуска — 18 марта 2026 года."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-119-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/592-lithuania-2026-lithuania-s-energy-independence",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/592-lithuania-2026-lithuania-s-energy-independence",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-119-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/592-lithuania-2026-lithuania-s-energy-independence",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/592-lithuania-2026-lithuania-s-energy-independence",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "lithuania",
+      "period": "ucoin-316",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 120",
+      "fields": {
+        "title": "2 евро · Каунас · 2026",
+        "source_url": "https://en.ucoin.net/coin/lithuania-2-euro-2026/?tid=193529",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Каунас.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "LAISVĖ ★ VIENYBĖ ★ GEROVĖ ★"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "LMK — Вильнюс",
+          "fields": {
+            "title": "2 евро · Каунас · 2026",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Литвы. Дата выпуска — 1 октября 2026 года."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-120-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/616-lithuania-2026-the-city-of-kaunas?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/616-lithuania-2026-the-city-of-kaunas?country=LT",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/lithuania/euro-2015-2026/uc-120-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/616-lithuania-2026-the-city-of-kaunas?country=LT",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/616-lithuania-2026-the-city-of-kaunas?country=LT",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    }
+  ]
+}
