@@ -1,0 +1,2151 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 150",
+      "fields": {
+        "title": "1 евроцент · Малый герб Латвии · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/latvia-1-euro-cent-2014-2025/?tid=29733",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "shape": "Круглая",
+        "obverse_description": "Малый герб Латвии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2026",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2025",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2024",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2022",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2021",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2020",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2019",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2018",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2016",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2015",
+            "mintage_bu": 25000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "",
+          "fields": {
+            "title": "1 евроцент · Малый герб Латвии · 2014",
+            "mintage_unc": 120000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-150-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-150-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 151",
+      "fields": {
+        "title": "2 евроцента · Малый герб Латвии · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-cent-2014-2025/?tid=29734",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "shape": "Круглая",
+        "obverse_description": "Малый герб Латвии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий с желобком"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2026",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2025",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2024",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2022",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2021",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2020",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2019",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2018",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2016",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2015",
+            "mintage_bu": 25000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Малый герб Латвии · 2014",
+            "mintage_unc": 80000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-151-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-151-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 152",
+      "fields": {
+        "title": "5 евроцентов · Малый герб Латвии · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/latvia-5-euro-cent-2014-2025/?tid=29735",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "shape": "Круглая",
+        "obverse_description": "Малый герб Латвии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.67",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2026",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2025",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2024",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2023",
+            "mintage_unc": 15000000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2022",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2021",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2020",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2019",
+            "mintage_unc": 15000000,
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2018",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2016",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2015",
+            "mintage_bu": 25000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Малый герб Латвии · 2014",
+            "mintage_unc": 50000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-152-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-152-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 153",
+      "fields": {
+        "title": "10 евроцентов · Большой герб Латвии · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/latvia-10-euro-cent-2014-2025/?tid=29736",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "shape": "Круглая",
+        "obverse_description": "Большой герб Латвии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "1.93",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2026",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2025",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2024",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2022",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2021",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2020",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2019",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2018",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2016",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2015",
+            "mintage_bu": 25000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Большой герб Латвии · 2014",
+            "mintage_unc": 40000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-153-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-153-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 154",
+      "fields": {
+        "title": "20 евроцентов · Большой герб Латвии · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/latvia-20-euro-cent-2014-2025/?tid=29737",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "shape": "Круглая",
+        "obverse_description": "Большой герб Латвии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.14",
+        "edge": "Гладкий с выемками"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2026",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2025",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2024",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2022",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2021",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2020",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2019",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2018",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2016",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2015",
+            "mintage_bu": 25000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Большой герб Латвии · 2014",
+            "mintage_unc": 35000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-154-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-154-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 155",
+      "fields": {
+        "title": "50 евроцентов · Большой герб Латвии · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/latvia-50-euro-cent-2014-2025/?tid=29738",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "shape": "Круглая",
+        "obverse_description": "Большой герб Латвии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.38",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2026",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2025",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2024",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2022",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2021",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2020",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2019",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2018",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2016",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2015",
+            "mintage_bu": 25000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "",
+          "fields": {
+            "title": "50 евроцентов · Большой герб Латвии · 2014",
+            "mintage_unc": 25000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-155-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-155-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 156",
+      "fields": {
+        "title": "1 евро · Латышская девушка в национальном костюме · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/latvia-1-euro-2014-2025/?tid=29739",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Латышская девушка в национальном костюме.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.33",
+        "edge": "Чередующиеся гладкие и рифлёные участки"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2026",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2025",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2024",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2022",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2021",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2020",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2019",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2018",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2016",
+            "mintage_unc": 10000000,
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2015",
+            "mintage_bu": 25000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "",
+          "fields": {
+            "title": "1 евро · Латышская девушка в национальном костюме · 2014",
+            "mintage_unc": 30000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-156-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-156-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 157",
+      "fields": {
+        "title": "2 евро · Латышская девушка в национальном костюме · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2014-2025/?tid=29740",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Латышская девушка в национальном костюме.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2026",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2025",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2024",
+            "mintage_bu": 6000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2022",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2021",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2020",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2019",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2018",
+            "mintage_bu": 7000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2016",
+            "mintage_bu": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2015",
+            "mintage_bu": 25000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Латышская девушка в национальном костюме · 2014",
+            "mintage_unc": 20000000,
+            "mintage_bu": 30000,
+            "mintage_proof": 5000,
+            "mintage_note": "Тираж по данным Банка Латвии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-157-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/lv.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны из архива ЕЦБ."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-157-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 158",
+      "fields": {
+        "title": "2 евро · Рига — культурная столица Европы · 2014",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2014/?tid=36918",
+        "category": "2",
+        "issue_range": "2014",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Рига — культурная столица Европы.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2014,
+          "mint": "Штутгарт, Германия",
+          "fields": {
+            "title": "2 евро · Рига — культурная столица Европы · 2014",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 1000000,
+            "mintage_bu": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-158-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/172-latvia-2014-european-capital-of-culture-riga-2014",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/172-latvia-2014-european-capital-of-culture-riga-2014",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-158-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/172-latvia-2014-european-capital-of-culture-riga-2014",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/172-latvia-2014-european-capital-of-culture-riga-2014",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 171",
+      "fields": {
+        "title": "2 евро · Чёрный аист · 2015",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2015/?tid=51976",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Чёрный аист.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Вильнюс, Литва",
+          "fields": {
+            "title": "2 евро · Чёрный аист · 2015",
+            "mintage_note": "Источник тиража — Банк Латвии. BU: 10 000 в сувенирной упаковке и 10 000 в наборах.",
+            "mintage_unc": 1000000,
+            "mintage_bu": 20000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-171-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/208-latvia-2015-stork?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/208-latvia-2015-stork?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-171-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/208-latvia-2015-stork?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/208-latvia-2015-stork?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 172",
+      "fields": {
+        "title": "2 евро · 30-летие флага Европейского союза · 2015",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2015/?tid=51356",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "30-летие флага Европейского союза.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Штутгарт, Германия",
+          "fields": {
+            "title": "2 евро · 30-летие флага Европейского союза · 2015",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 1000000,
+            "mintage_bu": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-172-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/219-latvia-2015-30-years-of-the-eu-flag?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/219-latvia-2015-30-years-of-the-eu-flag?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-172-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/219-latvia-2015-30-years-of-the-eu-flag?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/219-latvia-2015-30-years-of-the-eu-flag?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 173",
+      "fields": {
+        "title": "2 евро · Председательство Латвии в Совете Европейского союза · 2015",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2015/?tid=42081",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Председательство Латвии в Совете Европейского союза.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Штутгарт, Германия",
+          "fields": {
+            "title": "2 евро · Председательство Латвии в Совете Европейского союза · 2015",
+            "mintage_note": "Источник тиража — Банк Латвии. BU: 5 000 в сувенирной упаковке и 15 000 в наборах.",
+            "mintage_unc": 1000000,
+            "mintage_bu": 20000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-173-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/189-latvia-2015-presidency-of-the-council-of-the-european-union",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/189-latvia-2015-presidency-of-the-council-of-the-european-union",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-173-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/189-latvia-2015-presidency-of-the-council-of-the-european-union",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/189-latvia-2015-presidency-of-the-council-of-the-european-union",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 175",
+      "fields": {
+        "title": "2 евро · Латвийская бурая корова · 2016",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2016/?tid=60705",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Латвийская бурая корова.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Вильнюс, Литва",
+          "fields": {
+            "title": "2 евро · Латвийская бурая корова · 2016",
+            "mintage_note": "Источник тиража — Банк Латвии. BU: 10 000 в сувенирной упаковке и 5 000 в наборах.",
+            "mintage_unc": 1000000,
+            "mintage_bu": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-175-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/251-latvia-2016-latvian-dairy-farming?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/251-latvia-2016-latvian-dairy-farming?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-175-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/251-latvia-2016-latvian-dairy-farming?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/251-latvia-2016-latvian-dairy-farming?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 176",
+      "fields": {
+        "title": "2 евро · Видземе · 2016",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2016/?tid=64859",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Видземе.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Вильнюс, Литва",
+          "fields": {
+            "title": "2 евро · Видземе · 2016",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 1000000,
+            "mintage_bu": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-176-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/258-latvia-2016-regions-series-vidzeme-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/258-latvia-2016-regions-series-vidzeme-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-176-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/258-latvia-2016-regions-series-vidzeme-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/258-latvia-2016-regions-series-vidzeme-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 190",
+      "fields": {
+        "title": "2 евро · Курземе · 2017",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2017/?tid=74136",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Курземе.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Штутгарт, Германия",
+          "fields": {
+            "title": "2 евро · Курземе · 2017",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 505000,
+            "mintage_bu": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-190-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/291-latvia-2017-regions-series-kurzeme-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/291-latvia-2017-regions-series-kurzeme-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-190-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/291-latvia-2017-regions-series-kurzeme-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/291-latvia-2017-regions-series-kurzeme-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 191",
+      "fields": {
+        "title": "2 евро · Латгалия · 2017",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2017/?tid=74135",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Латгалия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Штутгарт, Германия",
+          "fields": {
+            "title": "2 евро · Латгалия · 2017",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 505000,
+            "mintage_bu": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-191-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/292-latvia-2017-regions-series-latgale-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/292-latvia-2017-regions-series-latgale-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-191-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/292-latvia-2017-regions-series-latgale-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/292-latvia-2017-regions-series-latgale-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 195",
+      "fields": {
+        "title": "2 евро · Столетие независимости стран Балтии · 2018",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2018/?tid=75402",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Столетие независимости стран Балтии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Вильнюс, Литва",
+          "fields": {
+            "title": "2 евро · Столетие независимости стран Балтии · 2018",
+            "mintage_note": "Источник тиража — Банк Латвии. BU: 5 000 в сувенирной упаковке и 7 000 в наборах.",
+            "mintage_unc": 500000,
+            "mintage_bu": 12000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/km-195-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/303-latvia-2018-baltic-states-joint-issue-100-years-of",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/303-latvia-2018-baltic-states-joint-issue-100-years-of",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/km-195-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/303-latvia-2018-baltic-states-joint-issue-100-years-of",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/303-latvia-2018-baltic-states-joint-issue-100-years-of",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 105",
+      "fields": {
+        "title": "2 евро · Земгале · 2018",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2018/?tid=80084",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Земгале.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Штутгарт, Германия",
+          "fields": {
+            "title": "2 евро · Земгале · 2018",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 505000,
+            "mintage_bu": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-105-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/325-latvia-2018-regions-series-zemgale-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/325-latvia-2018-regions-series-zemgale-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-105-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/325-latvia-2018-regions-series-zemgale-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/325-latvia-2018-regions-series-zemgale-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 106",
+      "fields": {
+        "title": "2 евро · Восходящее солнце на гербе Латвии · 2019",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2019/?tid=87535",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Восходящее солнце на гербе Латвии.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Восходящее солнце на гербе Латвии · 2019",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 300000,
+            "mintage_bu": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-106-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/354-latvia-2019-rising-sun-the-coat-of-arms-of-latvia",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/354-latvia-2019-rising-sun-the-coat-of-arms-of-latvia",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-106-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/354-latvia-2019-rising-sun-the-coat-of-arms-of-latvia",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/354-latvia-2019-rising-sun-the-coat-of-arms-of-latvia",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 107",
+      "fields": {
+        "title": "2 евро · Латгальская керамика · 2020",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2020/?tid=94537",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Латгальская керамика.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "Вильнюс, Литва",
+          "fields": {
+            "title": "2 евро · Латгальская керамика · 2020",
+            "mintage_note": "Источник тиража — Банк Латвии. BU: 5 000 в сувенирной упаковке и 7 000 в наборах.",
+            "mintage_unc": 400000,
+            "mintage_bu": 12000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-107-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/373-latvia-2020-ceramics-of-latgale",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/373-latvia-2020-ceramics-of-latgale",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-107-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/373-latvia-2020-ceramics-of-latgale",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/373-latvia-2020-ceramics-of-latgale",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 108",
+      "fields": {
+        "title": "2 евро · Столетие признания Латвии де-юре · 2021",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2021/?tid=107203",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Столетие признания Латвии де-юре.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "Штутгарт, Германия",
+          "fields": {
+            "title": "2 евро · Столетие признания Латвии де-юре · 2021",
+            "mintage_note": "Источник тиража — Банк Латвии. BU: 5 000 в сувенирной упаковке и 7 000 в наборах.",
+            "mintage_unc": 400000,
+            "mintage_bu": 12000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-108-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/399-latvia-2021-100th-anniversary-of-the-recognition-of-the?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/399-latvia-2021-100th-anniversary-of-the-recognition-of-the?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-108-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/399-latvia-2021-100th-anniversary-of-the-recognition-of-the?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/399-latvia-2021-100th-anniversary-of-the-recognition-of-the?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 109",
+      "fields": {
+        "title": "2 евро · Финансовая грамотность · 2022",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2022/?tid=126995",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Финансовая грамотность.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Вильнюс, Литва",
+          "fields": {
+            "title": "2 евро · Финансовая грамотность · 2022",
+            "mintage_note": "Источник тиража — Банк Латвии. BU: 8 000 в сувенирной упаковке и 7 000 в наборах.",
+            "mintage_unc": 400000,
+            "mintage_bu": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-109-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/438-latvia-2022-100-years-of-the-bank-of-latvia?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/438-latvia-2022-100-years-of-the-bank-of-latvia?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-109-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/438-latvia-2022-100-years-of-the-bank-of-latvia?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/438-latvia-2022-100-years-of-the-bank-of-latvia?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 110",
+      "fields": {
+        "title": "2 евро · 35-летие программы Erasmus · 2022",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2022/?tid=128476",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "35-летие программы Erasmus.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Вильнюс, Литва",
+          "fields": {
+            "title": "2 евро · 35-летие программы Erasmus · 2022",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 300000,
+            "mintage_bu": 8000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-110-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/454-latvia-2022-35-years-of-the-erasmus-programme",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/454-latvia-2022-35-years-of-the-erasmus-programme",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-110-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/454-latvia-2022-35-years-of-the-erasmus-programme",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/454-latvia-2022-35-years-of-the-erasmus-programme",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 111",
+      "fields": {
+        "title": "2 евро · Подсолнух для Украины · 2023",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2023/?tid=145288",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Подсолнух для Украины.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "Вильнюс, Литва",
+          "fields": {
+            "title": "2 евро · Подсолнух для Украины · 2023",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 400000,
+            "mintage_bu": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-111-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/491-latvia-2023-sunflower-for-ukraine?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/491-latvia-2023-sunflower-for-ukraine?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-111-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/491-latvia-2023-sunflower-for-ukraine?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/491-latvia-2023-sunflower-for-ukraine?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 112",
+      "fields": {
+        "title": "2 евро · Пузурис — соломенное украшение · 2024",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2024/?tid=168029",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Пузурис — соломенное украшение.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Пузурис — соломенное украшение · 2024",
+            "mintage_note": "Источник тиража — Банк Латвии. BU: 7 000 в сувенирной упаковке и 6 000 в наборах.",
+            "mintage_unc": 400000,
+            "mintage_bu": 13000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-112-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/544-latvia-2024-puzuris-straw-decoration?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/544-latvia-2024-puzuris-straw-decoration?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-112-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/544-latvia-2024-puzuris-straw-decoration?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/544-latvia-2024-puzuris-straw-decoration?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 113",
+      "fields": {
+        "title": "2 евро · Селия · 2025",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2025/?tid=180598",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Селия.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Вильнюс, Литва",
+          "fields": {
+            "title": "2 евро · Селия · 2025",
+            "mintage_note": "Источник тиража — Банк Латвии. BU: 7 000 в сувенирной упаковке и 6 000 в наборах.",
+            "mintage_unc": 400000,
+            "mintage_bu": 13000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-113-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/574-latvia-2025-regions-series-s-lija-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/574-latvia-2025-regions-series-s-lija-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-113-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/574-latvia-2025-regions-series-s-lija-region?country=LV",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/574-latvia-2025-regions-series-s-lija-region?country=LV",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-315",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 114",
+      "fields": {
+        "title": "2 евро · Рождественская ярмарка · 2026",
+        "source_url": "https://en.ucoin.net/coin/latvia-2-euro-2026/?tid=191544",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Рождественская ярмарка.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "thickness_mm": "2.2",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "DIEVS ★ SVĒTĪ ★ LATVIJU ★"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Роллы",
+          "fields": {
+            "title": "2 евро · Рождественская ярмарка · 2026",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Карточки BU",
+          "fields": {
+            "title": "2 евро · Рождественская ярмарка · 2026",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Наборы BU",
+          "fields": {
+            "title": "2 евро · Рождественская ярмарка · 2026",
+            "mintage_note": "Источник тиража — Банк Латвии.",
+            "mintage_bu": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-114-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/623-latvia-2026-christmas-market",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/623-latvia-2026-christmas-market",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/latvia/euro-2014-2026/uc-114-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/623-latvia-2026-christmas-market",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/623-latvia-2026-christmas-market",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    }
+  ]
+}
