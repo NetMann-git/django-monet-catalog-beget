@@ -1,0 +1,4980 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "1-pfennig",
+      "catalog_number": "KM# 1",
+      "fields": {
+        "title": "1 пфенниг · Колос · 1948–1950",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-1-pfennig-1948-1950/?tid=5385",
+        "category": "1",
+        "issue_range": "1948–1950",
+        "metal": "Алюминий",
+        "weight_g": "0.75",
+        "diameter_mm": "17",
+        "shape": "Круглая",
+        "reverse_description": "Колос.",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Колос · 1950",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "E — Мульденхюттен",
+          "fields": {
+            "title": "1 пфенниг · Колос · 1950",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Колос · 1949",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "E — Мульденхюттен",
+          "fields": {
+            "title": "1 пфенниг · Колос · 1949",
+            "mintage_unc": 55200000
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Колос · 1948",
+            "mintage_unc": 243000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-1-obverse_reverse.jpg",
+          "source": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "credit": "SeBa Berlin",
+          "terms_url": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "1-pfennig",
+      "catalog_number": "KM# 5",
+      "fields": {
+        "title": "1 пфенниг · Колос · надпись «DEUTSCHLAND» · 1952–1953",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-1-pfennig-1952-1953/?tid=5383",
+        "category": "1",
+        "issue_range": "1952–1953",
+        "metal": "Алюминий",
+        "weight_g": "0.75",
+        "diameter_mm": "17",
+        "shape": "Круглая",
+        "reverse_description": "Колос · надпись «DEUTSCHLAND».",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Колос · надпись «DEUTSCHLAND» · 1953",
+            "mintage_unc": 114000000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "E — Мульденхюттен",
+          "fields": {
+            "title": "1 пфенниг · Колос · надпись «DEUTSCHLAND» · 1953",
+            "mintage_unc": 50880000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Колос · надпись «DEUTSCHLAND» · 1952",
+            "mintage_unc": 287210000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "E — Мульденхюттен",
+          "fields": {
+            "title": "1 пфенниг · Колос · надпись «DEUTSCHLAND» · 1952",
+            "mintage_unc": 49300000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-5-obverse_reverse.jpg",
+          "source": "https://www.muenzkatalog-online.de/katalog/muenzdetails/muenzdetail_5771.html",
+          "credit": "Münzkatalog-Online",
+          "terms_url": "https://www.muenzkatalog-online.de/katalog/muenzdetails/muenzdetail_5771.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "1-pfennig",
+      "catalog_number": "KM# 8.1",
+      "fields": {
+        "title": "1 пфенниг · Герб ГДР · первый вариант · 1960–1975",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-1-pfennig-1960-1975/?tid=5373",
+        "category": "1",
+        "issue_range": "1960–1975",
+        "metal": "Алюминий",
+        "weight_g": "0.75",
+        "diameter_mm": "17",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР · первый вариант.",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1975",
+            "mintage_unc": 202175000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1973",
+            "mintage_unc": 5520000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1972",
+            "mintage_unc": 4800000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1968",
+            "mintage_unc": 813680000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1965",
+            "mintage_unc": 38580000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1964",
+            "mintage_unc": 98970000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1963",
+            "mintage_unc": 101400000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1962",
+            "mintage_unc": 81460000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1961",
+            "mintage_unc": 101780000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · первый вариант · 1960",
+            "mintage_unc": 101810000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-8.1-obverse_reverse.jpg",
+          "source": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "credit": "SeBa Berlin",
+          "terms_url": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "1-pfennig",
+      "catalog_number": "KM# 8.2",
+      "fields": {
+        "title": "1 пфенниг · Герб ГДР · второй вариант · 1977–1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-1-pfennig-1977-1990/?tid=5359",
+        "category": "1",
+        "issue_range": "1977–1990",
+        "metal": "Алюминий",
+        "weight_g": "0.75",
+        "diameter_mm": "17",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР · второй вариант.",
+        "thickness_mm": "1.5",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1990",
+            "mintage_unc": 15670000,
+            "mintage_bu": 15500
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1989",
+            "mintage_unc": 84410000,
+            "mintage_bu": 15500,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1988",
+            "mintage_unc": 75450000,
+            "mintage_bu": 15500,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1987",
+            "mintage_unc": 50015000,
+            "mintage_bu": 12500,
+            "mintage_proof": 2345
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1986",
+            "mintage_unc": 73900000,
+            "mintage_bu": 11500,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1985",
+            "mintage_unc": 125060000,
+            "mintage_bu": 10500,
+            "mintage_proof": 2816
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1984",
+            "mintage_unc": 137600000,
+            "mintage_bu": 23500,
+            "mintage_proof": 3015
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1983",
+            "mintage_unc": 150000000,
+            "mintage_bu": 23500,
+            "mintage_proof": 2550
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1982",
+            "mintage_unc": 99200000,
+            "mintage_bu": 25500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1981",
+            "mintage_unc": 200436000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1980",
+            "mintage_unc": 153000000,
+            "mintage_bu": 25000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1979",
+            "mintage_unc": 100640000,
+            "mintage_bu": 26000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1978",
+            "mintage_unc": 200050000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 пфенниг · Герб ГДР · второй вариант · 1977",
+            "mintage_unc": 61560000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-8.2-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-8.2-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-pfennig",
+      "catalog_number": "KM# 2",
+      "fields": {
+        "title": "5 пфеннигов · Колос · 1948–1950",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-pfennig-1948-1950/?tid=5407",
+        "category": "1",
+        "issue_range": "1948–1950",
+        "metal": "Алюминий",
+        "weight_g": "1.1",
+        "diameter_mm": "19",
+        "shape": "Круглая",
+        "reverse_description": "Колос.",
+        "thickness_mm": "1.9",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Колос · 1950",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Колос · 1949",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Колос · 1948",
+            "mintage_unc": 205072000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-2-obverse_reverse.jpg",
+          "source": "https://www.beutler-muenzen.de/rubrik40.htm",
+          "credit": "Beutler Münzen",
+          "terms_url": "https://www.beutler-muenzen.de/rubrik40.htm",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-pfennig",
+      "catalog_number": "KM# 6",
+      "fields": {
+        "title": "5 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1952–1953",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-pfennig-1952-1953/?tid=5405",
+        "category": "1",
+        "issue_range": "1952–1953",
+        "metal": "Алюминий",
+        "weight_g": "1.1",
+        "diameter_mm": "19",
+        "shape": "Круглая",
+        "reverse_description": "Колос · надпись «DEUTSCHLAND».",
+        "thickness_mm": "1.9",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1953",
+            "mintage_unc": 40994000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "E — Мульденхюттен",
+          "fields": {
+            "title": "5 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1953",
+            "mintage_unc": 28665000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1952",
+            "mintage_unc": 113397000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "E — Мульденхюттен",
+          "fields": {
+            "title": "5 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1952",
+            "mintage_unc": 24024000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-6-obverse_reverse.jpg",
+          "source": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "credit": "SeBa Berlin",
+          "terms_url": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-pfennig",
+      "catalog_number": "KM# 9.1",
+      "fields": {
+        "title": "5 пфеннигов · Герб ГДР · первый вариант · 1968–1975",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-pfennig-1968-1975/?tid=5402",
+        "category": "1",
+        "issue_range": "1968–1975",
+        "metal": "Алюминий",
+        "weight_g": "1.1",
+        "diameter_mm": "19",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР · первый вариант.",
+        "thickness_mm": "1.9",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · первый вариант · 1975",
+            "mintage_unc": 84710000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · первый вариант · 1972",
+            "mintage_unc": 51460000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · первый вариант · 1968",
+            "mintage_unc": 282300000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-9.1-obverse_reverse.jpg",
+          "source": "https://www.muenzkatalog-online.de/katalog/muenzen/muenze_189.html",
+          "credit": "Münzkatalog-Online",
+          "terms_url": "https://www.muenzkatalog-online.de/katalog/muenzen/muenze_189.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-pfennig",
+      "catalog_number": "KM# 9.2",
+      "fields": {
+        "title": "5 пфеннигов · Герб ГДР · второй вариант · 1976–1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-pfennig-1976-1990/?tid=5388",
+        "category": "1",
+        "issue_range": "1976–1990",
+        "metal": "Алюминий",
+        "weight_g": "1.1",
+        "diameter_mm": "19",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР · второй вариант.",
+        "thickness_mm": "1.9",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1990",
+            "mintage_unc": 50640000,
+            "mintage_bu": 15500
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1989",
+            "mintage_unc": 21560000,
+            "mintage_bu": 15500,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1988",
+            "mintage_unc": 35930000,
+            "mintage_bu": 15500,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1987",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 12500,
+            "mintage_proof": 2345
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1986",
+            "mintage_unc": 1010000,
+            "mintage_bu": 11500,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1985",
+            "mintage_unc": 1010000,
+            "mintage_bu": 10500,
+            "mintage_proof": 2816
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1984",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 23500,
+            "mintage_proof": 3015
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1983",
+            "mintage_unc": 100895000,
+            "mintage_bu": 23500,
+            "mintage_proof": 2550
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1982",
+            "mintage_unc": 920000,
+            "mintage_bu": 25500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1981",
+            "mintage_unc": 33100000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1980",
+            "mintage_unc": 31980000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1979",
+            "mintage_unc": 46190000,
+            "mintage_bu": 26000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1978",
+            "mintage_unc": 43260000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 пфеннигов · Герб ГДР · второй вариант · 1976",
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-9.2-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-9.2-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-pfennig",
+      "catalog_number": "KM# 3",
+      "fields": {
+        "title": "10 пфеннигов · Колос · 1948–1950",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-pfennig-1948-1950/?tid=5433",
+        "category": "1",
+        "issue_range": "1948–1950",
+        "metal": "Алюминий",
+        "weight_g": "1.5",
+        "diameter_mm": "21",
+        "shape": "Круглая",
+        "reverse_description": "Колос.",
+        "thickness_mm": "2.1",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Колос · 1950",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "E — Мульденхюттен",
+          "fields": {
+            "title": "10 пфеннигов · Колос · 1950",
+            "mintage_unc": 16000000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Колос · 1949",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Колос · 1948",
+            "mintage_unc": 216537000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-3-obverse_reverse.jpg",
+          "source": "https://www.muenzkatalog-online.de/katalog/muenzen/muenze_182.html",
+          "credit": "Münzkatalog-Online",
+          "terms_url": "https://www.muenzkatalog-online.de/katalog/muenzen/muenze_182.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-pfennig",
+      "catalog_number": "KM# 7",
+      "fields": {
+        "title": "10 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1952–1953",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-pfennig-1952-1953/?tid=5431",
+        "category": "1",
+        "issue_range": "1952–1953",
+        "metal": "Алюминий",
+        "weight_g": "1.5",
+        "diameter_mm": "21",
+        "shape": "Круглая",
+        "reverse_description": "Колос · надпись «DEUTSCHLAND».",
+        "thickness_mm": "2.1",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1953",
+            "mintage_unc": 18611000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "E — Мульденхюттен",
+          "fields": {
+            "title": "10 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1953",
+            "mintage_unc": 11500000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1952",
+            "mintage_unc": 70427000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "E — Мульденхюттен",
+          "fields": {
+            "title": "10 пфеннигов · Колос · надпись «DEUTSCHLAND» · 1952",
+            "mintage_unc": 21498000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-7-obverse_reverse.jpg",
+          "source": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "credit": "SeBa Berlin",
+          "terms_url": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-pfennig",
+      "catalog_number": "KM# 10",
+      "fields": {
+        "title": "10 пфеннигов · Герб ГДР · 1963–1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-pfennig-1963-1990/?tid=5410",
+        "category": "1",
+        "issue_range": "1963–1990",
+        "metal": "Алюминий",
+        "weight_g": "1.5",
+        "diameter_mm": "21",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР.",
+        "thickness_mm": "2.1",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1990",
+            "mintage_bu": 15500
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1989",
+            "mintage_unc": 37630000,
+            "mintage_bu": 15500,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1988",
+            "mintage_unc": 10710000,
+            "mintage_bu": 15500,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1987",
+            "mintage_bu": 12500,
+            "mintage_proof": 2345
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1986",
+            "mintage_unc": 1010000,
+            "mintage_bu": 11500,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1985",
+            "mintage_unc": 1020000,
+            "mintage_bu": 10500,
+            "mintage_proof": 2816
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1984",
+            "mintage_bu": 23500,
+            "mintage_proof": 3015
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1983",
+            "mintage_unc": 40700000,
+            "mintage_bu": 23500,
+            "mintage_proof": 2550
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1982",
+            "mintage_unc": 40210000,
+            "mintage_bu": 25500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1981",
+            "mintage_unc": 40700000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1980",
+            "mintage_unc": 20660000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1979",
+            "mintage_unc": 54660000,
+            "mintage_bu": 26000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1978",
+            "mintage_unc": 40000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1973",
+            "mintage_unc": 11260000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1972",
+            "mintage_unc": 5700000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1971",
+            "mintage_unc": 66620000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1970",
+            "mintage_unc": 13390000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1968",
+            "mintage_unc": 207460000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1967",
+            "mintage_unc": 96990000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1965",
+            "mintage_unc": 55310000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 пфеннигов · Герб ГДР · 1963",
+            "mintage_unc": 21060000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-10-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-10-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "20-pfennig",
+      "catalog_number": "KM# 11",
+      "fields": {
+        "title": "20 пфеннигов · Герб ГДР · 1969–1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-20-pfennig-1969-1990/?tid=5453",
+        "category": "1",
+        "issue_range": "1969–1990",
+        "metal": "Латунь",
+        "weight_g": "5.4",
+        "diameter_mm": "22.2",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР.",
+        "thickness_mm": "2",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1990",
+            "mintage_bu": 15500
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1989",
+            "mintage_unc": 14690000,
+            "mintage_bu": 15500,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1988",
+            "mintage_bu": 30000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1987",
+            "mintage_bu": 30000,
+            "mintage_proof": 2345
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1986",
+            "mintage_unc": 1150000,
+            "mintage_bu": 11500,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1985",
+            "mintage_unc": 1560000,
+            "mintage_bu": 10500,
+            "mintage_proof": 2816
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1984",
+            "mintage_unc": 25010000,
+            "mintage_bu": 23500,
+            "mintage_proof": 3015
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1983",
+            "mintage_unc": 25810000,
+            "mintage_bu": 23500,
+            "mintage_proof": 2550
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1982",
+            "mintage_unc": 10460000,
+            "mintage_bu": 25500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1981",
+            "mintage_unc": 980000,
+            "mintage_bu": 25000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1980",
+            "mintage_unc": 2210000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1979",
+            "mintage_unc": 290000,
+            "mintage_bu": 26000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1974",
+            "mintage_unc": 7460000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1973",
+            "mintage_unc": 2520000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 пфеннигов · Герб ГДР · 1972",
+            "mintage_unc": 5010000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-11-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-11-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "50-pfennig",
+      "catalog_number": "KM# 4",
+      "fields": {
+        "title": "50 пфеннигов · Завод и плуг · 1949–1950",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-50-pfennig-1949-1950/?tid=5487",
+        "category": "1",
+        "issue_range": "1949–1950",
+        "metal": "Алюминиевая бронза",
+        "weight_g": "3.3",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "reverse_description": "Завод и плуг.",
+        "thickness_mm": "1.6",
+        "edge": "Орнамент"
+      },
+      "issues": [
+        {
+          "year": 1950,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Завод и плуг · 1950",
+            "mintage_unc": 67703000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Завод и плуг · 1949",
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-4-obverse_reverse.jpg",
+          "source": "https://www.vcoins.com/en/stores/numiscorner/239/product/coin_germandemocratic_republic_50_pfennig_1950_berlin/1625056/Default.aspx",
+          "credit": "NumisCorner / VCoins",
+          "terms_url": "https://www.vcoins.com/en/stores/numiscorner/239/product/coin_germandemocratic_republic_50_pfennig_1950_berlin/1625056/Default.aspx",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "50-pfennig",
+      "catalog_number": "KM# 12.1",
+      "fields": {
+        "title": "50 пфеннигов · Герб ГДР · первый вариант · 1958",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-50-pfennig-1958/?tid=5486",
+        "category": "1",
+        "issue_range": "1958",
+        "metal": "Алюминий",
+        "weight_g": "2",
+        "diameter_mm": "23",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР · первый вариант.",
+        "thickness_mm": "2.1",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · первый вариант · 1958",
+            "mintage_unc": 101610000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-12.1-obverse_reverse.jpg",
+          "source": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "credit": "SeBa Berlin",
+          "terms_url": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "50-pfennig",
+      "catalog_number": "KM# 12.2",
+      "fields": {
+        "title": "50 пфеннигов · Герб ГДР · второй вариант · 1968–1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-50-pfennig-1968-1990/?tid=5470",
+        "category": "1",
+        "issue_range": "1968–1990",
+        "metal": "Алюминий",
+        "weight_g": "2",
+        "diameter_mm": "23",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР · второй вариант.",
+        "thickness_mm": "2.1",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1990",
+            "mintage_bu": 15500
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1989",
+            "mintage_unc": 28600,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1988",
+            "mintage_bu": 28750,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1987",
+            "mintage_bu": 32300,
+            "mintage_proof": 2345
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1986",
+            "mintage_unc": 780000,
+            "mintage_bu": 11500,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1985",
+            "mintage_unc": 1560000,
+            "mintage_bu": 10500,
+            "mintage_proof": 2816
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1984",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 23500,
+            "mintage_proof": 3015
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1983",
+            "mintage_unc": 1310000,
+            "mintage_bu": 23500,
+            "mintage_proof": 2550
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1982",
+            "mintage_unc": 79830000,
+            "mintage_bu": 25500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1981",
+            "mintage_unc": 10550000,
+            "mintage_bu": 25000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1980",
+            "mintage_unc": 1120000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1979",
+            "mintage_unc": 1030000,
+            "mintage_bu": 26000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1973",
+            "mintage_unc": 6530000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1972",
+            "mintage_unc": 8120000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1971",
+            "mintage_unc": 35830000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "50 пфеннигов · Герб ГДР · второй вариант · 1968",
+            "mintage_unc": 19860000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-12.2-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-12.2-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "1-mark",
+      "catalog_number": "KM# 13",
+      "fields": {
+        "title": "1 марка · Дубовые листья · 1956–1963",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-1-mark-1956-1963/?tid=5506",
+        "category": "1",
+        "issue_range": "1956–1963",
+        "metal": "Алюминий",
+        "weight_g": "2.5",
+        "diameter_mm": "25",
+        "shape": "Круглая",
+        "reverse_description": "Дубовые листья.",
+        "thickness_mm": "2.1",
+        "edge": "Орнамент"
+      },
+      "issues": [
+        {
+          "year": 1963,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Дубовые листья · 1963",
+            "mintage_unc": 31910000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Дубовые листья · 1962",
+            "mintage_unc": 45920000
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Дубовые листья · 1956",
+            "mintage_unc": 112108000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-13-obverse_reverse.jpg",
+          "source": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "credit": "SeBa Berlin",
+          "terms_url": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "1-mark",
+      "catalog_number": "KM# 35.1",
+      "fields": {
+        "title": "1 марка · Герб ГДР · первый вариант · 1972",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-1-mark-1972/?tid=5505",
+        "category": "1",
+        "issue_range": "1972",
+        "metal": "Алюминий",
+        "weight_g": "2.5",
+        "diameter_mm": "25",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР · первый вариант.",
+        "thickness_mm": "2.1",
+        "edge": "Орнамент"
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · первый вариант · 1972",
+            "mintage_unc": 30288000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-35.1-obverse_reverse.jpg",
+          "source": "https://www.muenzkatalog-online.de/katalog/muenzen/muenze_202.html",
+          "credit": "Münzkatalog-Online",
+          "terms_url": "https://www.muenzkatalog-online.de/katalog/muenzen/muenze_202.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "1-mark",
+      "catalog_number": "KM# 35.2",
+      "fields": {
+        "title": "1 марка · Герб ГДР · второй вариант · 1973–1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-1-mark-1973-1990/?tid=5489",
+        "category": "1",
+        "issue_range": "1973–1990",
+        "metal": "Алюминий",
+        "weight_g": "2.5",
+        "diameter_mm": "25",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР · второй вариант.",
+        "thickness_mm": "2.1",
+        "edge": "Орнамент"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1990",
+            "mintage_bu": 14000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1989",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 15500,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1988",
+            "mintage_bu": 15000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1987",
+            "mintage_bu": 21000,
+            "mintage_proof": 2345
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1986",
+            "mintage_unc": 1000000,
+            "mintage_bu": 11500,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1985",
+            "mintage_unc": 1128000,
+            "mintage_bu": 10500,
+            "mintage_proof": 2816
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1984",
+            "mintage_bu": 5000,
+            "mintage_proof": 3015
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1983",
+            "mintage_unc": 1065000,
+            "mintage_bu": 23500,
+            "mintage_proof": 2550
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1982",
+            "mintage_unc": 51619000,
+            "mintage_bu": 25500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1981",
+            "mintage_unc": 1006000,
+            "mintage_bu": 25000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1980",
+            "mintage_unc": 1069000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1979",
+            "mintage_unc": 1002999,
+            "mintage_bu": 26000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1978",
+            "mintage_unc": 18824000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1977",
+            "mintage_unc": 119813000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1975",
+            "mintage_unc": 30094000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "1 марка · Герб ГДР · второй вариант · 1973",
+            "mintage_unc": 6972000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-35.2-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-35.2-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "2-mark",
+      "catalog_number": "KM# 14",
+      "fields": {
+        "title": "2 марки · Дубовые листья · 1957",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-2-mark-1957/?tid=5526",
+        "category": "1",
+        "issue_range": "1957",
+        "metal": "Алюминий",
+        "weight_g": "3",
+        "diameter_mm": "27",
+        "shape": "Круглая",
+        "reverse_description": "Дубовые листья.",
+        "thickness_mm": "2.3",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1957,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Дубовые листья · 1957",
+            "mintage_unc": 77961000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-14-obverse_reverse.jpg",
+          "source": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "credit": "SeBa Berlin",
+          "terms_url": "https://www.muenzen12.de/deutschland/ddr-kurs.php",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "2-mark",
+      "catalog_number": "KM# 48",
+      "fields": {
+        "title": "2 марки · Герб ГДР · 1974–1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-2-mark-1974-1990/?tid=5509",
+        "category": "1",
+        "issue_range": "1974–1990",
+        "metal": "Алюминий",
+        "weight_g": "3",
+        "diameter_mm": "27",
+        "shape": "Круглая",
+        "reverse_description": "Герб ГДР.",
+        "thickness_mm": "2.3",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1990",
+            "mintage_bu": 13600
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1989",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 15500,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1988",
+            "mintage_bu": 28750,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1987",
+            "mintage_bu": 40900,
+            "mintage_proof": 2345
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1986",
+            "mintage_unc": 1010000,
+            "mintage_bu": 11500,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1985",
+            "mintage_unc": 1310000,
+            "mintage_bu": 10500,
+            "mintage_proof": 2816
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1984",
+            "mintage_bu": 6000,
+            "mintage_proof": 3015
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1983",
+            "mintage_unc": 1030000,
+            "mintage_bu": 23500,
+            "mintage_proof": 2550
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1982",
+            "mintage_unc": 60490000,
+            "mintage_bu": 25500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1981",
+            "mintage_unc": 940000,
+            "mintage_bu": 25000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1980",
+            "mintage_unc": 1020000,
+            "mintage_bu": 25000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1979",
+            "mintage_unc": 980000,
+            "mintage_bu": 26000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1978",
+            "mintage_unc": 23410000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1977",
+            "mintage_unc": 27860000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1975",
+            "mintage_unc": 32460000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "2 марки · Герб ГДР · 1974",
+            "mintage_unc": 5790000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-48-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-48-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 19",
+      "fields": {
+        "title": "5 марок · Роберт Кох · 1968",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1968/?tid=13159",
+        "category": "2",
+        "issue_range": "1968",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Роберт Кох.",
+        "thickness_mm": "2.2",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Роберт Кох · 1968",
+            "mintage_unc": 100224
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-19-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-koch-1968.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-koch-1968.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 22",
+      "fields": {
+        "title": "5 марок · 20 лет ГДР · жёлтый сплав · 1969",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1969/?tid=5527",
+        "category": "2",
+        "issue_range": "1969",
+        "metal": "Никелевая латунь",
+        "weight_g": "9.7",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "20 лет ГДР · жёлтый сплав.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · 20 лет ГДР · жёлтый сплав · 1969",
+            "mintage_unc": 10502990
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-22-obverse.jpg",
+          "source": "https://www.delgrey.de/5-mark-1969-20-jahre-ddr-gedenkmuenze-ddr.html",
+          "credit": "delgrey",
+          "terms_url": "https://www.delgrey.de/5-mark-1969-20-jahre-ddr-gedenkmuenze-ddr.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-22-reverse.jpg",
+          "source": "https://www.delgrey.de/5-mark-1969-20-jahre-ddr-gedenkmuenze-ddr.html",
+          "credit": "delgrey",
+          "terms_url": "https://www.delgrey.de/5-mark-1969-20-jahre-ddr-gedenkmuenze-ddr.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 22.1a",
+      "fields": {
+        "title": "5 марок · 20 лет ГДР · серый сплав · 1969",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1969/?tid=38878",
+        "category": "2",
+        "issue_range": "1969",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "9.7",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "20 лет ГДР · серый сплав.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · 20 лет ГДР · серый сплав · 1969",
+            "mintage_note": "Тираж не установлен. uCoin относит серый вариант к юбилейным монетам, Numista — к пробным."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-22.1a-obverse_reverse.jpg",
+          "source": "https://www.ma-shops.de/pollandt/item.php?id=62550",
+          "credit": "Pollandt / MA-Shops",
+          "terms_url": "https://www.ma-shops.de/pollandt/item.php?id=62550",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 23",
+      "fields": {
+        "title": "5 марок · Генрих Герц · 1969",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1969/?tid=13180",
+        "category": "2",
+        "issue_range": "1969",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Генрих Герц.",
+        "thickness_mm": "2.2",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Генрих Герц · 1969",
+            "mintage_unc": 100217
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-23-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-hertz-1969.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-hertz-1969.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 26",
+      "fields": {
+        "title": "5 марок · Вильгельм Конрад Рентген · 1970",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1970",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Вильгельм Конрад Рентген."
+      },
+      "issues": [
+        {
+          "year": 1970,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Вильгельм Конрад Рентген · 1970",
+            "mintage_unc": 100244
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-26-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-roentgen-1970.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-roentgen-1970.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 29",
+      "fields": {
+        "title": "5 марок · Бранденбургские ворота в Берлине · 1971–1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1971-1990/?tid=7787",
+        "category": "2",
+        "issue_range": "1971–1990",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Бранденбургские ворота в Берлине.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1990",
+            "mintage_unc": 50500
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1989",
+            "mintage_unc": 25500,
+            "mintage_proof": 2405
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1988",
+            "mintage_unc": 25650,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1987",
+            "mintage_unc": 311800,
+            "mintage_proof": 6424
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1986",
+            "mintage_unc": 15780,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1985",
+            "mintage_unc": 3000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1984",
+            "mintage_unc": 18500,
+            "mintage_proof": 3015
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1983",
+            "mintage_unc": 3000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1982",
+            "mintage_unc": 30000,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1981",
+            "mintage_unc": 30900,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1980",
+            "mintage_unc": 29800,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1979",
+            "mintage_unc": 32500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Бранденбургские ворота в Берлине · 1971",
+            "mintage_unc": 1700202
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-29-obverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-29-reverse.jpg",
+          "source": "https://www.bundesbank.de/de/bundesbank/numismatik/bildarchiv/muenzen-der-deutschen-demokratischen-republik-607332",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/de/aufgaben/bargeld/haeufig-gestellte-fragen-faq-/haeufig-gestellte-fragen-zu-dm-muenzen/wie-viele-dm-umlaufmuenzen-wurden-gepraegt--639650",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 30",
+      "fields": {
+        "title": "5 марок · Иоганн Кеплер · 1971",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1971/?tid=13182",
+        "category": "2",
+        "issue_range": "1971",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Иоганн Кеплер.",
+        "thickness_mm": "2.2",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Иоганн Кеплер · 1971",
+            "mintage_unc": 100239
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-30-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-kepler-1971.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-kepler-1971.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 36",
+      "fields": {
+        "title": "5 марок · Иоганнес Брамс · 1972",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1972",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Иоганнес Брамс."
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Иоганнес Брамс · 1972",
+            "mintage_unc": 100420
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-36-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-brahms-1972.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-brahms-1972.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 37",
+      "fields": {
+        "title": "5 марок · Город Мейсен · 1972–1983",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1972-1983/?tid=7916",
+        "category": "2",
+        "issue_range": "1972–1983",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Город Мейсен.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Город Мейсен · 1983",
+            "mintage_unc": 28000,
+            "mintage_proof": 2550
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Город Мейсен · 1981",
+            "mintage_unc": 40
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Город Мейсен · 1972",
+            "mintage_unc": 930094
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-37-obverse_reverse.jpg",
+          "source": "https://www.muenzenladen.de/shop/5-mark-meissen-ddr-1972/",
+          "credit": "Muenzenladen",
+          "terms_url": "https://www.muenzenladen.de/shop/5-mark-meissen-ddr-1972/",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 43",
+      "fields": {
+        "title": "5 марок · Отто Лилиенталь · 1973",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1973/?tid=13183",
+        "category": "2",
+        "issue_range": "1973",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Отто Лилиенталь.",
+        "thickness_mm": "2.2",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Отто Лилиенталь · 1973",
+            "mintage_unc": 100234,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-43-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-lilienthal-1973.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-lilienthal-1973.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 49",
+      "fields": {
+        "title": "5 марок · Иоганн Филипп Рейс · 1974",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1974",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Иоганн Филипп Рейс."
+      },
+      "issues": [
+        {
+          "year": 1974,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Иоганн Филипп Рейс · 1974",
+            "mintage_unc": 100200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-49-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-reis-1974.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-reis-1974.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 54",
+      "fields": {
+        "title": "5 марок · Томас Манн · 1975",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1975/?tid=13184",
+        "category": "2",
+        "issue_range": "1975",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Томас Манн.",
+        "thickness_mm": "2.2",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Томас Манн · 1975",
+            "mintage_unc": 102354
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-54-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-thomas-mann-1975.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-thomas-mann-1975.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 55",
+      "fields": {
+        "title": "5 марок · Международный год женщин · 1975",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1975/?tid=13162",
+        "category": "2",
+        "issue_range": "1975",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Международный год женщин.",
+        "thickness_mm": "2.2",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Международный год женщин · 1975",
+            "mintage_unc": 161047
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-55-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-jahr-der-frau-1975.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-jahr-der-frau-1975.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 60",
+      "fields": {
+        "title": "5 марок · Фердинанд фон Шилль · 1976",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1976",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Фердинанд фон Шилль."
+      },
+      "issues": [
+        {
+          "year": 1976,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Фердинанд фон Шилль · 1976",
+            "mintage_unc": 100216
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-60-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-schill-1976.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-schill-1976.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 64",
+      "fields": {
+        "title": "5 марок · Фридрих Людвиг Ян · 1977",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1977",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Фридрих Людвиг Ян."
+      },
+      "issues": [
+        {
+          "year": 1977,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Фридрих Людвиг Ян · 1977",
+            "mintage_unc": 90675,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-64-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-jahn-1977.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-jahn-1977.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 67",
+      "fields": {
+        "title": "5 марок · Фридрих Готлиб Клопшток · 1978",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1978/?tid=13187",
+        "category": "2",
+        "issue_range": "1978",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Фридрих Готлиб Клопшток.",
+        "thickness_mm": "2.2",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1978,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Фридрих Готлиб Клопшток · 1978",
+            "mintage_unc": 70500,
+            "mintage_proof": 4500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-67-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-klopstock-1978.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-klopstock-1978.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 68",
+      "fields": {
+        "title": "5 марок · Международный год борьбы с апартеидом · 1978",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1978/?tid=13163",
+        "category": "2",
+        "issue_range": "1978",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Международный год борьбы с апартеидом.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1978,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Международный год борьбы с апартеидом · 1978",
+            "mintage_unc": 257262,
+            "mintage_proof": 4000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-68-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-anti-apartheid-jahr-1978.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-anti-apartheid-jahr-1978.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 72",
+      "fields": {
+        "title": "5 марок · Альберт Эйнштейн · 1979",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1979",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Альберт Эйнштейн."
+      },
+      "issues": [
+        {
+          "year": 1979,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Альберт Эйнштейн · 1979",
+            "mintage_unc": 55500,
+            "mintage_proof": 4500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-72-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-einstein-1979.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-einstein-1979.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 76",
+      "fields": {
+        "title": "5 марок · Адольф фон Менцель · 1980",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1980",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Адольф фон Менцель."
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Адольф фон Менцель · 1980",
+            "mintage_unc": 54750,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-76-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-menzel-1980.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-menzel-1980.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 79",
+      "fields": {
+        "title": "5 марок · Тильман Рименшнайдер · 1981",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1981",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Тильман Рименшнайдер."
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Тильман Рименшнайдер · 1981",
+            "mintage_unc": 54500,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-79-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-riemenschneider-1981.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-riemenschneider-1981.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 84",
+      "fields": {
+        "title": "5 марок · Фридрих Вильгельм Август Фрёбель · 1982",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1982",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Фридрих Вильгельм Август Фрёбель."
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Фридрих Вильгельм Август Фрёбель · 1982",
+            "mintage_unc": 54500,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-84-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-froebel-1982.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-froebel-1982.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 85",
+      "fields": {
+        "title": "5 марок · Садовый дом Гёте в Веймаре · 1982",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1982/?tid=13200",
+        "category": "2",
+        "issue_range": "1982",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Садовый дом Гёте в Веймаре.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Садовый дом Гёте в Веймаре · 1982",
+            "mintage_unc": 220400,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-85-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-goethes-gartenhaus-1982.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-goethes-gartenhaus-1982.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 86",
+      "fields": {
+        "title": "5 марок · Замок Вартбург · 1982–1983",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1982-1983/?tid=13179",
+        "category": "2",
+        "issue_range": "1982–1983",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Замок Вартбург."
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Замок Вартбург · 1983",
+            "mintage_unc": 21000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Замок Вартбург · 1982",
+            "mintage_unc": 221283,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-86-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-wartburg-1982.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-wartburg-1982.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 89",
+      "fields": {
+        "title": "5 марок · Замковая церковь в Виттенберге · 1983",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1983",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Замковая церковь в Виттенберге."
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Замковая церковь в Виттенберге · 1983",
+            "mintage_unc": 196500,
+            "mintage_note": "Первоначальный тираж обычного чекана — 68 300 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-89-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-schlosskirche-wittenberg-1983.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-schlosskirche-wittenberg-1983.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 90",
+      "fields": {
+        "title": "5 марок · Дом, где родился Мартин Лютер · 1983",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1983/?tid=13188",
+        "category": "2",
+        "issue_range": "1983",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Дом, где родился Мартин Лютер.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Дом, где родился Мартин Лютер · 1983",
+            "mintage_unc": 238580,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-90-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-luthers-geburtshaus-1983.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-luthers-geburtshaus-1983.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 91",
+      "fields": {
+        "title": "5 марок · Макс Планк · 1983",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1983",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Макс Планк."
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Макс Планк · 1983",
+            "mintage_unc": 55800,
+            "mintage_proof": 4380
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-91-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-planck-1983.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-planck-1983.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 96",
+      "fields": {
+        "title": "5 марок · Старая ратуша Лейпцига · 1984",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1984",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Старая ратуша Лейпцига."
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Старая ратуша Лейпцига · 1984",
+            "mintage_unc": 204500,
+            "mintage_note": "Первоначальный тираж обычного чекана — 40 001 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-96-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-altes-rathaus-leipzig-1984.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-altes-rathaus-leipzig-1984.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 97",
+      "fields": {
+        "title": "5 марок · Церковь Святого Фомы в Лейпциге · 1984",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1984",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Церковь Святого Фомы в Лейпциге."
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Церковь Святого Фомы в Лейпциге · 1984",
+            "mintage_unc": 211540,
+            "mintage_note": "Первоначальный тираж обычного чекана — 40 001 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-97-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-thomaskirche-leipzig-1984.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-thomaskirche-leipzig-1984.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 98",
+      "fields": {
+        "title": "5 марок · Людвиг Адольф Вильгельм фон Лютцов · 1984",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1984/?tid=13204",
+        "category": "2",
+        "issue_range": "1984",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Людвиг Адольф Вильгельм фон Лютцов.",
+        "thickness_mm": "2.2",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Людвиг Адольф Вильгельм фон Лютцов · 1984",
+            "mintage_unc": 45000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-98-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-luetzow-1984.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-luetzow-1984.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 102",
+      "fields": {
+        "title": "5 марок · Фрауэнкирхе в Дрездене · 1985",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1985",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Фрауэнкирхе в Дрездене."
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Фрауэнкирхе в Дрездене · 1985",
+            "mintage_unc": 195000,
+            "mintage_note": "Первоначальный тираж обычного чекана — 56 000 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 8000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-102-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-frauenkirche-dresden-1985.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-frauenkirche-dresden-1985.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 103",
+      "fields": {
+        "title": "5 марок · Дрезденский Цвингер · 1985",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1985",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Дрезденский Цвингер."
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Дрезденский Цвингер · 1985",
+            "mintage_unc": 194520,
+            "mintage_note": "Первоначальный тираж обычного чекана — 50 000 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-103-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-dresdner-zwinger-1985.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-dresdner-zwinger-1985.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 104",
+      "fields": {
+        "title": "5 марок · Фридерика Каролина Нойбер · 1985",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1985",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Фридерика Каролина Нойбер."
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Фридерика Каролина Нойбер · 1985",
+            "mintage_unc": 51825,
+            "mintage_proof": 4000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-104-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-neuber-1985.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-neuber-1985.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 110",
+      "fields": {
+        "title": "5 марок · Дворец Сан-Суси · 1986",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1986",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Дворец Сан-Суси."
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Дворец Сан-Суси · 1986",
+            "mintage_unc": 270080,
+            "mintage_note": "Первоначальный тираж обычного чекана — 58 560 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 4200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-110-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-schloss-sanssouci-1986.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-schloss-sanssouci-1986.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 111",
+      "fields": {
+        "title": "5 марок · Новый дворец в Потсдаме · 1986",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1986/?tid=13193",
+        "category": "2",
+        "issue_range": "1986",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Новый дворец в Потсдаме.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Новый дворец в Потсдаме · 1986",
+            "mintage_unc": 294000,
+            "mintage_proof": 4200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-111-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-neues-palais-potsdam-1986.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-neues-palais-potsdam-1986.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 112",
+      "fields": {
+        "title": "5 марок · Генрих фон Клейст · 1986",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1986/?tid=13207",
+        "category": "2",
+        "issue_range": "1986",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Генрих фон Клейст.",
+        "thickness_mm": "2.2",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Генрих фон Клейст · 1986",
+            "mintage_unc": 46700,
+            "mintage_proof": 4000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-112-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-kleist-1986.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-kleist-1986.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 114",
+      "fields": {
+        "title": "5 марок · Николаифиртель в Берлине · 1987",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1987/?tid=13208",
+        "category": "2",
+        "issue_range": "1987",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Николаифиртель в Берлине.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Николаифиртель в Берлине · 1987",
+            "mintage_unc": 492606,
+            "mintage_proof": 4200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-114-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-nikolaiviertel-berlin-1987.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-nikolaiviertel-berlin-1987.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 115",
+      "fields": {
+        "title": "5 марок · Красная ратуша в Берлине · 1987",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1987",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Красная ратуша в Берлине."
+      },
+      "issues": [
+        {
+          "year": 1987,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Красная ратуша в Берлине · 1987",
+            "mintage_unc": 473810,
+            "mintage_note": "Первоначальный тираж обычного чекана — 136 800 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 4200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-115-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-rotes-rathaus-berlin-1987.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-rotes-rathaus-berlin-1987.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 116",
+      "fields": {
+        "title": "5 марок · Александерплац · 1987",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1987/?tid=13210",
+        "category": "2",
+        "issue_range": "1987",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Александерплац.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "5 MARK * 5 MARK * 5 MARK * 5 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1987,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Александерплац · 1987",
+            "mintage_unc": 496202,
+            "mintage_proof": 4200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-116-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-alexanderplatz-berlin-1987.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-alexanderplatz-berlin-1987.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 120",
+      "fields": {
+        "title": "5 марок · Первая немецкая дальняя железная дорога · «Саксония» · 1988",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1988/?tid=13211",
+        "category": "2",
+        "issue_range": "1988",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Первая немецкая дальняя железная дорога · «Саксония».",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "1839 LEIPZIG–DRESDEN"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Первая немецкая дальняя железная дорога · «Саксония» · 1988",
+            "mintage_unc": 401800,
+            "mintage_proof": 3200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-120-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-ferneisenbanhn-saxonia-1988.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-ferneisenbanhn-saxonia-1988.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 121",
+      "fields": {
+        "title": "5 марок · Морской порт Ростока · 1988",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1988",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Морской порт Ростока."
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Морской порт Ростока · 1988",
+            "mintage_unc": 366800,
+            "mintage_note": "Первоначальный тираж обычного чекана — 130 001 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 3200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-121-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-ueberseehafen-rostock-1988.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-ueberseehafen-rostock-1988.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 122",
+      "fields": {
+        "title": "5 марок · Эрнст Барлах · 1988",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1988",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Эрнст Барлах."
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Эрнст Барлах · 1988",
+            "mintage_unc": 51601,
+            "mintage_proof": 3000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-122-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-barlach-1988.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-barlach-1988.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 129",
+      "fields": {
+        "title": "5 марок · Церковь Святой Екатерины в Цвиккау · 1989",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1989",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Церковь Святой Екатерины в Цвиккау."
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Церковь Святой Екатерины в Цвиккау · 1989",
+            "mintage_unc": 362440,
+            "mintage_note": "Первоначальный тираж обычного чекана — 134 700 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 3200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-129-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-katharinenkirche-zwickau-1989.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-katharinenkirche-zwickau-1989.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 130",
+      "fields": {
+        "title": "5 марок · Церковь Святой Марии в Мюльхаузене · 1989",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-5-mark-1989/?tid=13215",
+        "category": "2",
+        "issue_range": "1989",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Церковь Святой Марии в Мюльхаузене.",
+        "thickness_mm": "1.8",
+        "edge": "С надписью",
+        "edge_inscription": "THOMAS MÜNTZER 1489–1525"
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "5 марок · Церковь Святой Марии в Мюльхаузене · 1989",
+            "mintage_unc": 401900,
+            "mintage_proof": 3200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-130-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-marienkirche-muehlhausen-1989.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-marienkirche-muehlhausen-1989.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 131",
+      "fields": {
+        "title": "5 марок · Карл фон Осецкий · 1989",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1989",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Карл фон Осецкий."
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Карл фон Осецкий · 1989",
+            "mintage_unc": 50400,
+            "mintage_proof": 3066
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-131-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-ossietzky-1989.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-ossietzky-1989.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 133",
+      "fields": {
+        "title": "5 марок · Курт Тухольский · 1990",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1990",
+        "metal": "Нейзильбер",
+        "weight_g": "12.2",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Курт Тухольский."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Курт Тухольский · 1990",
+            "mintage_unc": 50171,
+            "mintage_proof": 4000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-133-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-tucholsky-1990.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-tucholsky-1990.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 134",
+      "fields": {
+        "title": "5 марок · 500 лет почтовой службе · 1990",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1990",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "500 лет почтовой службе."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · 500 лет почтовой службе · 1990",
+            "mintage_unc": 366320,
+            "mintage_note": "Первоначальный тираж обычного чекана — 130 500 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 4200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-134-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-postwesen-1990.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-postwesen-1990.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "5-mark",
+      "catalog_number": "KM# 135",
+      "fields": {
+        "title": "5 марок · Берлинский Цейхгауз · 1990",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1990",
+        "metal": "Нейзильбер",
+        "weight_g": "9.6",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "reverse_description": "Берлинский Цейхгауз."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Берлин",
+          "fields": {
+            "title": "5 марок · Берлинский Цейхгауз · 1990",
+            "mintage_unc": 372920,
+            "mintage_note": "Первоначальный тираж обычного чекана — 130 500 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 4200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-135-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/5-mark-zeughaus-berlin-1990.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/5-mark-zeughaus-berlin-1990.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 38",
+      "fields": {
+        "title": "10 марок · Мемориал Бухенвальд · 1972",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1972/?tid=13248",
+        "category": "2",
+        "issue_range": "1972",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "Мемориал Бухенвальд.",
+        "thickness_mm": "2.15",
+        "edge": "С надписью",
+        "edge_inscription": "10 MARK * 10 MARK * 10 MARK * 10 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · Мемориал Бухенвальд · 1972",
+            "mintage_unc": 2500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-38-obverse_reverse.jpg",
+          "source": "https://www.muenzenladen.de/shop/10-mark-mahn-und-gedenkstaette-buchenwald-ddr-1972/",
+          "credit": "Muenzenladen",
+          "terms_url": "https://www.muenzenladen.de/shop/10-mark-mahn-und-gedenkstaette-buchenwald-ddr-1972/",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 44",
+      "fields": {
+        "title": "10 марок · Всемирный фестиваль молодёжи и студентов · 1973",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1973/?tid=7917",
+        "category": "2",
+        "issue_range": "1973",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "Всемирный фестиваль молодёжи и студентов.",
+        "thickness_mm": "2.15",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · Всемирный фестиваль молодёжи и студентов · 1973",
+            "mintage_unc": 2742342
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-44-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-weltfestspiele-1973.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-weltfestspiele-1973.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 50",
+      "fields": {
+        "title": "10 марок · 25 лет ГДР · 1974",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1974/?tid=13222",
+        "category": "2",
+        "issue_range": "1974",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "25 лет ГДР.",
+        "thickness_mm": "2.15",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1974,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · 25 лет ГДР · 1974",
+            "mintage_unc": 2285170,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-50-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-ddr-volk-1974.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-ddr-volk-1974.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 58",
+      "fields": {
+        "title": "10 марок · 20 лет Варшавскому договору · 1975",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1975/?tid=13223",
+        "category": "2",
+        "issue_range": "1975",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "20 лет Варшавскому договору.",
+        "thickness_mm": "2.15",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · 20 лет Варшавскому договору · 1975",
+            "mintage_unc": 1906746
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-58-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-warschauer-vertrag-1975.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-warschauer-vertrag-1975.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 61",
+      "fields": {
+        "title": "10 марок · 20 лет Национальной народной армии · 1976",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1976/?tid=13224",
+        "category": "2",
+        "issue_range": "1976",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "20 лет Национальной народной армии.",
+        "thickness_mm": "2.15",
+        "edge": "Рифлёный"
+      },
+      "issues": [
+        {
+          "year": 1976,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · 20 лет Национальной народной армии · 1976",
+            "mintage_unc": 593765,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-61-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-nva-1976.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-nva-1976.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 70",
+      "fields": {
+        "title": "10 марок · Совместный космический полёт СССР и ГДР · 1978",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1978/?tid=13225",
+        "category": "2",
+        "issue_range": "1978",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "Совместный космический полёт СССР и ГДР.",
+        "thickness_mm": "2.15",
+        "edge": "С надписью",
+        "edge_inscription": "10 MARK * 10 MARK * 10 MARK * 10 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1978,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · Совместный космический полёт СССР и ГДР · 1978",
+            "mintage_unc": 591565,
+            "mintage_proof": 2600
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-70-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-weltraumflug-1978.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-weltraumflug-1978.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 80",
+      "fields": {
+        "title": "10 марок · 25 лет Национальной народной армии · 1981",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1981/?tid=13226",
+        "category": "2",
+        "issue_range": "1981",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "25 лет Национальной народной армии.",
+        "thickness_mm": "2.15",
+        "edge": "С надписью",
+        "edge_inscription": "10 MARK * 10 MARK * 10 MARK * 10 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · 25 лет Национальной народной армии · 1981",
+            "mintage_unc": 626700,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-80-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-25-jahre-nva-1981.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-25-jahre-nva-1981.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 82",
+      "fields": {
+        "title": "10 марок · 700 лет чеканке монет в Берлине · 1981",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1981",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "700 лет чеканке монет в Берлине."
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Берлин",
+          "fields": {
+            "title": "10 марок · 700 лет чеканке монет в Берлине · 1981",
+            "mintage_unc": 54540,
+            "mintage_proof": 5500
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-82-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-muenzpraegung-1981.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-muenzpraegung-1981.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 93",
+      "fields": {
+        "title": "10 марок · 30 лет Боевым группам рабочего класса · 1983",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1983",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "30 лет Боевым группам рабочего класса."
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Берлин",
+          "fields": {
+            "title": "10 марок · 30 лет Боевым группам рабочего класса · 1983",
+            "mintage_unc": 460900,
+            "mintage_note": "Первоначальный тираж обычного чекана — 45 000 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-93-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-kampfgruppen-1983.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-kampfgruppen-1983.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 106",
+      "fields": {
+        "title": "10 марок · 40 лет освобождению от фашизма · 1985",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1985",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "40 лет освобождению от фашизма."
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Берлин",
+          "fields": {
+            "title": "10 марок · 40 лет освобождению от фашизма · 1985",
+            "mintage_unc": 750600,
+            "mintage_note": "Первоначальный тираж обычного чекана — 30 000 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-106-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-befreiung-faschismus-1985.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-befreiung-faschismus-1985.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 109",
+      "fields": {
+        "title": "10 марок · Эрнст Тельман · 1986",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1986/?tid=13229",
+        "category": "2",
+        "issue_range": "1986",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "Эрнст Тельман.",
+        "thickness_mm": "2.15",
+        "edge": "С надписью",
+        "edge_inscription": "10 MARK * 10 MARK * 10 MARK * 10 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · Эрнст Тельман · 1986",
+            "mintage_unc": 581642,
+            "mintage_proof": 4000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-109-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-thaelmann-1986.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-thaelmann-1986.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 125",
+      "fields": {
+        "title": "10 марок · 40 лет Немецкому спортивному комитету · 1988",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1988/?tid=13230",
+        "category": "2",
+        "issue_range": "1988",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "40 лет Немецкому спортивному комитету.",
+        "thickness_mm": "2.15",
+        "edge": "С надписью",
+        "edge_inscription": "10 MARK * 10 MARK * 10 MARK * 10 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · 40 лет Немецкому спортивному комитету · 1988",
+            "mintage_unc": 540120,
+            "mintage_proof": 3200
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-125-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-ddr-sportbund-1988.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-ddr-sportbund-1988.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 126",
+      "fields": {
+        "title": "10 марок · 40 лет Совету экономической взаимопомощи · 1989",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1989",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "40 лет Совету экономической взаимопомощи."
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "Берлин",
+          "fields": {
+            "title": "10 марок · 40 лет Совету экономической взаимопомощи · 1989",
+            "mintage_unc": 57000,
+            "mintage_note": "Первоначальный тираж обычного чекана — 40 000 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 3000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-126-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-rgw-1989.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-rgw-1989.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 132",
+      "fields": {
+        "title": "10 марок · 40 лет ГДР · 1989",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1989/?tid=13231",
+        "category": "2",
+        "issue_range": "1989",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "40 лет ГДР."
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "Берлин",
+          "fields": {
+            "title": "10 марок · 40 лет ГДР · 1989",
+            "mintage_unc": 694000,
+            "mintage_note": "Первоначальный тираж обычного чекана — 65 000 шт. В UNC указано число сохранившихся экземпляров по справочнику.",
+            "mintage_proof": 3080
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-132-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-40-jahre-ddr-1989.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-40-jahre-ddr-1989.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "10-mark",
+      "catalog_number": "KM# 136",
+      "fields": {
+        "title": "10 марок · 100 лет Международному дню трудящихся · 1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-10-mark-1990/?tid=13232",
+        "category": "2",
+        "issue_range": "1990",
+        "metal": "Нейзильбер",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "shape": "Круглая",
+        "reverse_description": "100 лет Международному дню трудящихся.",
+        "thickness_mm": "2.15",
+        "edge": "С надписью",
+        "edge_inscription": "* 10 MARK * 10 MARK * 10 MARK * 10 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "10 марок · 100 лет Международному дню трудящихся · 1990",
+            "mintage_unc": 589457,
+            "mintage_proof": 4367
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-136-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/10-mark-1-mai-1990.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/10-mark-1-mai-1990.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "20-mark",
+      "catalog_number": "KM# 33",
+      "fields": {
+        "title": "20 марок · Генрих Манн · 1971",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-20-mark-1971/?tid=13234",
+        "category": "2",
+        "issue_range": "1971",
+        "metal": "Нейзильбер",
+        "weight_g": "16.5",
+        "diameter_mm": "33",
+        "shape": "Круглая",
+        "reverse_description": "Генрих Манн.",
+        "thickness_mm": "2.6",
+        "edge": "С надписью",
+        "edge_inscription": "20 MARK * 20 MARK * 20 MARK * 20 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 марок · Генрих Манн · 1971",
+            "mintage_unc": 1248867
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-33-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/20-mark-mann-1971.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/20-mark-mann-1971.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "20-mark",
+      "catalog_number": "KM# 34",
+      "fields": {
+        "title": "20 марок · Эрнст Тельман · 1971",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-20-mark-1971/?tid=10207",
+        "category": "2",
+        "issue_range": "1971",
+        "metal": "Нейзильбер",
+        "weight_g": "15",
+        "diameter_mm": "33",
+        "shape": "Круглая",
+        "reverse_description": "Эрнст Тельман.",
+        "thickness_mm": "2.6",
+        "edge": "С надписью",
+        "edge_inscription": "20 MARK * 20 MARK * 20 MARK * 20 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 марок · Эрнст Тельман · 1971",
+            "mintage_unc": 4885517
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-34-obverse_reverse.jpg",
+          "source": "https://www.muenzenladen.de/shop/20-mark-ernst-thaelmann-ddr-1971/",
+          "credit": "Muenzenladen",
+          "terms_url": "https://www.muenzenladen.de/shop/20-mark-ernst-thaelmann-ddr-1971/",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "20-mark",
+      "catalog_number": "KM# 40",
+      "fields": {
+        "title": "20 марок · Фридрих Шиллер · 1972",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-20-mark-1972/?tid=13235",
+        "category": "2",
+        "issue_range": "1972",
+        "metal": "Нейзильбер",
+        "weight_g": "15",
+        "diameter_mm": "33",
+        "shape": "Круглая",
+        "reverse_description": "Фридрих Шиллер.",
+        "thickness_mm": "2.6",
+        "edge": "С надписью",
+        "edge_inscription": "20 MARK * 20 MARK * 20 MARK * 20 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 марок · Фридрих Шиллер · 1972",
+            "mintage_unc": 3654903
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-40-obverse_reverse.jpg",
+          "source": "https://www.muenzenladen.de/shop/20-mark-friedrich-von-schiller-ddr-1972/",
+          "credit": "Muenzenladen",
+          "terms_url": "https://www.muenzenladen.de/shop/20-mark-friedrich-von-schiller-ddr-1972/",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "20-mark",
+      "catalog_number": "KM# 42",
+      "fields": {
+        "title": "20 марок · Вильгельм Пик · 1972",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-20-mark-1972/?tid=13236",
+        "category": "2",
+        "issue_range": "1972",
+        "metal": "Нейзильбер",
+        "weight_g": "15",
+        "diameter_mm": "33",
+        "shape": "Круглая",
+        "reverse_description": "Вильгельм Пик.",
+        "thickness_mm": "2.46",
+        "edge": "С надписью",
+        "edge_inscription": "20 MARK * 20 MARK * 20 MARK * 20 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 марок · Вильгельм Пик · 1972",
+            "mintage_unc": 2385810
+          }
+        }
+      ],
+      "photos": {
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-42-reverse.jpg",
+          "source": "https://www.muenzenlager.de/20-Mark-DDR-1972-Wilhelm-Pieck",
+          "credit": "Muenzenlager",
+          "terms_url": "https://www.muenzenlager.de/20-Mark-DDR-1972-Wilhelm-Pieck",
+          "terms": "Условия использования указаны у источника."
+        },
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-42-obverse.jpg",
+          "source": "https://www.muenzenlager.de/20-Mark-DDR-1972-Wilhelm-Pieck",
+          "credit": "Muenzenlager",
+          "terms_url": "https://www.muenzenlager.de/20-Mark-DDR-1972-Wilhelm-Pieck",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "20-mark",
+      "catalog_number": "KM# 47",
+      "fields": {
+        "title": "20 марок · Отто Гротеволь · 1973",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-20-mark-1973/?tid=13237",
+        "category": "2",
+        "issue_range": "1973",
+        "metal": "Нейзильбер",
+        "weight_g": "15",
+        "diameter_mm": "33",
+        "shape": "Круглая",
+        "reverse_description": "Отто Гротеволь.",
+        "thickness_mm": "2.6",
+        "edge": "С надписью",
+        "edge_inscription": "20 MARK * 20 MARK * 20 MARK * 20 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 марок · Отто Гротеволь · 1973",
+            "mintage_unc": 1531207
+          }
+        }
+      ],
+      "photos": {
+        "reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-47-reverse.jpg",
+          "source": "https://www.muenzenlager.de/20-Mark-DDR-1973-Otto-Grotewohl",
+          "credit": "Muenzenlager",
+          "terms_url": "https://www.muenzenlager.de/20-Mark-DDR-1973-Otto-Grotewohl",
+          "terms": "Условия использования указаны у источника."
+        },
+        "obverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-47-obverse.jpg",
+          "source": "https://www.muenzenlager.de/20-Mark-DDR-1973-Otto-Grotewohl",
+          "credit": "Muenzenlager",
+          "terms_url": "https://www.muenzenlager.de/20-Mark-DDR-1973-Otto-Grotewohl",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "20-mark",
+      "catalog_number": "KM# 75",
+      "fields": {
+        "title": "20 марок · 30 лет ГДР · 1979",
+        "source_url": "https://de.wikipedia.org/wiki/Liste_der_Gedenkm%C3%BCnzen_der_DDR",
+        "category": "2",
+        "issue_range": "1979",
+        "metal": "Нейзильбер",
+        "weight_g": "15",
+        "diameter_mm": "33",
+        "shape": "Круглая",
+        "reverse_description": "30 лет ГДР."
+      },
+      "issues": [
+        {
+          "year": 1979,
+          "mint": "Берлин",
+          "fields": {
+            "title": "20 марок · 30 лет ГДР · 1979",
+            "mintage_unc": 975050,
+            "mintage_note": "Первоначальный тираж обычного чекана — 25 950 шт. В UNC указано число сохранившихся экземпляров по справочнику."
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-75-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/20-mark-30-jahre-ddr-1979.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/20-mark-30-jahre-ddr-1979.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "20-mark",
+      "catalog_number": "KM# 95",
+      "fields": {
+        "title": "20 марок · Карл Маркс · 1983",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-20-mark-1983/?tid=13240",
+        "category": "2",
+        "issue_range": "1983",
+        "metal": "Нейзильбер",
+        "weight_g": "15",
+        "diameter_mm": "33",
+        "shape": "Круглая",
+        "reverse_description": "Карл Маркс.",
+        "thickness_mm": "2.6",
+        "edge": "С надписью",
+        "edge_inscription": "20 MARK * 20 MARK * 20 MARK * 20 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 марок · Карл Маркс · 1983",
+            "mintage_unc": 655614,
+            "mintage_proof": 6000
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-95-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/20-mark-marx-1983.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/20-mark-marx-1983.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-44",
+      "currency": "ddr-mark",
+      "denomination": "20-mark",
+      "catalog_number": "KM# 139",
+      "fields": {
+        "title": "20 марок · Открытие Бранденбургских ворот · 1990",
+        "source_url": "https://en.ucoin.net/coin/german_democratic_republic-20-mark-1990/?tid=13241",
+        "category": "2",
+        "issue_range": "1990",
+        "metal": "Нейзильбер",
+        "weight_g": "15",
+        "diameter_mm": "33",
+        "shape": "Круглая",
+        "reverse_description": "Открытие Бранденбургских ворот.",
+        "thickness_mm": "2.6",
+        "edge": "С надписью",
+        "edge_inscription": "20 MARK * 20 MARK * 20 MARK * 20 MARK *"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "A — Берлин",
+          "fields": {
+            "title": "20 марок · Открытие Бранденбургских ворот · 1990",
+            "mintage_unc": 302005
+          }
+        }
+      ],
+      "photos": {
+        "obverse_reverse": {
+          "path": "coins/germany/east-germany-ddr-1948-1990/km-139-obverse_reverse.jpg",
+          "source": "https://www.muenzen.eu/ddr/20-mark-brandenburger-tor-1990.html",
+          "credit": "Muenzen.eu",
+          "terms_url": "https://www.muenzen.eu/ddr/20-mark-brandenburger-tor-1990.html",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    }
+  ]
+}
