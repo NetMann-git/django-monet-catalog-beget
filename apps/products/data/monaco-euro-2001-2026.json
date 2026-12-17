@@ -1,0 +1,2845 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 167",
+      "fields": {
+        "title": "1 евроцент · Герб Гримальди · 2001–2005",
+        "source_url": "https://en.ucoin.net/coin/monaco-1-euro-cent-2001-2005/?tid=581",
+        "category": "1",
+        "issue_range": "2001–2005",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "shape": "Круглая",
+        "obverse_description": "Герб Гримальди.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Гладкий",
+        "thickness_mm": "1.67"
+      },
+      "issues": [
+        {
+          "year": 2005,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2005",
+            "mintage_proof": 35000,
+            "mintage_note": "В каталоге — 35 000 Proof. Общий объём по Journal de Monaco, указ № 12.109 от 3 сентября 2026 года — 35 300."
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2004",
+            "mintage_proof": 14999,
+            "mintage_note": "Указанный в Journal de Monaco, указ № 12.109 от 3 сентября 2026 года тираж — 14 999."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2002",
+            "mintage_bu": 40000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2001",
+            "mintage_unc": 327200,
+            "mintage_bu": 20000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-167-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-167-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 188",
+      "fields": {
+        "title": "1 евроцент · Герб Гримальди · 2006–2025",
+        "source_url": "https://en.ucoin.net/coin/monaco-1-euro-cent-2006-2025/?tid=585",
+        "category": "1",
+        "issue_range": "2006–2025",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "shape": "Круглая",
+        "obverse_description": "Герб Гримальди.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Гладкий",
+        "thickness_mm": "1.67"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2020",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2017",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2014",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2013",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2011",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2009",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Герб Гримальди · 2006",
+            "mintage_proof": 11180
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-188-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-188-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "obverse_alternate": {
+          "path": "coins/monaco/euro-2001-2026/km-188-obverse-alternate.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Национальная сторона серии 2025 года."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 168",
+      "fields": {
+        "title": "2 евроцента · Герб Гримальди · 2001–2005",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-cent-2001-2005/?tid=588",
+        "category": "1",
+        "issue_range": "2001–2005",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "shape": "Круглая",
+        "obverse_description": "Герб Гримальди.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Гладкий с желобком",
+        "thickness_mm": "1.67"
+      },
+      "issues": [
+        {
+          "year": 2005,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2005",
+            "mintage_proof": 35000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2004",
+            "mintage_proof": 14999,
+            "mintage_note": "Указанный в Journal de Monaco, указ № 12.109 от 3 сентября 2026 года тираж — 14 999."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2002",
+            "mintage_bu": 40000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2001",
+            "mintage_unc": 373400,
+            "mintage_bu": 20000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-168-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-168-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 189",
+      "fields": {
+        "title": "2 евроцента · Герб Гримальди · 2006–2025",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-cent-2006-2025/?tid=593",
+        "category": "1",
+        "issue_range": "2006–2025",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "shape": "Круглая",
+        "obverse_description": "Герб Гримальди.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Гладкий с желобком",
+        "thickness_mm": "1.67"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2020",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2017",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2014",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2013",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2011",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2009",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2006",
+            "mintage_proof": 11180
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Пессак — Парижский монетный двор",
+          "variety": "В официальном футляре для гостей",
+          "fields": {
+            "title": "2 евроцента · Герб Гримальди · 2006",
+            "mintage_proof": 80,
+            "mintage_note": "Дополнительно к 11 180 экземплярам в наборе Proof. Общий тираж по указу — 11 260."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-189-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-189-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "obverse_alternate": {
+          "path": "coins/monaco/euro-2001-2026/km-189-obverse-alternate.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Национальная сторона серии 2025 года."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 169",
+      "fields": {
+        "title": "5 евроцентов · Герб Гримальди · 2001–2005",
+        "source_url": "https://en.ucoin.net/coin/monaco-5-euro-cent-2001-2005/?tid=596",
+        "category": "1",
+        "issue_range": "2001–2005",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "shape": "Круглая",
+        "obverse_description": "Герб Гримальди.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Гладкий",
+        "thickness_mm": "1.67"
+      },
+      "issues": [
+        {
+          "year": 2005,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2005",
+            "mintage_proof": 35000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2004",
+            "mintage_proof": 14999,
+            "mintage_note": "Указанный в Journal de Monaco, указ № 12.109 от 3 сентября 2026 года тираж — 14 999."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2002",
+            "mintage_bu": 40000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2001",
+            "mintage_unc": 300000,
+            "mintage_bu": 20000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-169-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-169-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 190",
+      "fields": {
+        "title": "5 евроцентов · Герб Гримальди · 2006–2025",
+        "source_url": "https://en.ucoin.net/coin/monaco-5-euro-cent-2006-2025/?tid=600",
+        "category": "1",
+        "issue_range": "2006–2025",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "shape": "Круглая",
+        "obverse_description": "Герб Гримальди.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Гладкий"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2020",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2017",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2014",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2013",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2011",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2009",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Герб Гримальди · 2006",
+            "mintage_proof": 11180
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-190-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-190-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "obverse_alternate": {
+          "path": "coins/monaco/euro-2001-2026/km-190-obverse-alternate.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Национальная сторона серии 2025 года."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 172",
+      "fields": {
+        "title": "50 евроцентов · Княжеская печать · 2001–2004",
+        "source_url": "https://en.ucoin.net/coin/monaco-50-euro-cent-2001-2004/?tid=619",
+        "category": "1",
+        "issue_range": "2001–2004",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "shape": "Круглая",
+        "obverse_description": "Княжеская печать.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Мелкое рифление",
+        "thickness_mm": "2.38"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Княжеская печать · 2004",
+            "mintage_proof": 14999,
+            "mintage_note": "Указанный в Journal de Monaco, указ № 12.109 от 3 сентября 2026 года тираж — 14 999."
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Княжеская печать · 2003",
+            "mintage_unc": 100000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Княжеская печать · 2002",
+            "mintage_unc": 324000,
+            "mintage_bu": 40000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Княжеская печать · 2001",
+            "mintage_unc": 300000,
+            "mintage_bu": 20000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-172-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-172-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 183",
+      "fields": {
+        "title": "50 евроцентов · Монограмма Альбера II · 2006",
+        "source_url": "https://en.ucoin.net/coin/monaco-50-euro-cent-2006/?tid=624",
+        "category": "1",
+        "issue_range": "2006",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "shape": "Круглая",
+        "obverse_description": "Монограмма Альбера II.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Монограмма Альбера II · 2006",
+            "mintage_proof": 11180
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-183-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-183-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 193",
+      "fields": {
+        "title": "50 евроцентов · Монограмма Альбера II · 2009–2025",
+        "source_url": "https://en.ucoin.net/coin/monaco-50-euro-cent-2009-2025/?tid=14197",
+        "category": "1",
+        "issue_range": "2009–2025",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "shape": "Круглая",
+        "obverse_description": "Монограмма Альбера II.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Мелкое рифление",
+        "thickness_mm": "2.38"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Монограмма Альбера II · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Монограмма Альбера II · 2020",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Монограмма Альбера II · 2017",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Монограмма Альбера II · 2014",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Монограмма Альбера II · 2013",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Монограмма Альбера II · 2011",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Монограмма Альбера II · 2009",
+            "mintage_bu": 8000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-193-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/monaco-50-cent-2009/mon67",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/monaco-50-cent-2009/mon67",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-193-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "obverse_alternate": {
+          "path": "coins/monaco/euro-2001-2026/km-193-obverse-alternate.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Национальная сторона серии 2025 года."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 173",
+      "fields": {
+        "title": "1 евро · Ренье III и наследный принц Альбер · 2001–2004",
+        "source_url": "https://en.ucoin.net/coin/monaco-1-euro-2001-2004/?tid=627",
+        "category": "1",
+        "issue_range": "2001–2004",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Ренье III и наследный принц Альбер.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "thickness_mm": "2.33"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Ренье III и наследный принц Альбер · 2004",
+            "mintage_proof": 14999,
+            "mintage_note": "Указанный в Journal de Monaco, указ № 12.109 от 3 сентября 2026 года тираж — 14 999."
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Ренье III и наследный принц Альбер · 2003",
+            "mintage_unc": 135000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Ренье III и наследный принц Альбер · 2002",
+            "mintage_unc": 472500,
+            "mintage_bu": 40000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Ренье III и наследный принц Альбер · 2001",
+            "mintage_unc": 971100,
+            "mintage_bu": 20000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-173-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-173-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 184",
+      "fields": {
+        "title": "1 евро · Альбер II · портрет в профиль · 2006",
+        "source_url": "https://en.ucoin.net/coin/monaco-1-euro-2006/?tid=632",
+        "category": "1",
+        "issue_range": "2006",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Альбер II · портрет в профиль.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "thickness_mm": "2.33"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2006",
+            "mintage_proof": 11180
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-184-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-184-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 194",
+      "fields": {
+        "title": "1 евро · Альбер II · портрет в профиль · 2007–2024",
+        "source_url": "https://en.ucoin.net/coin/monaco-1-euro-2007-2024/?tid=633",
+        "category": "1",
+        "issue_range": "2007–2024",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Альбер II · портрет в профиль.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "thickness_mm": "2.33"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2024",
+            "mintage_unc": 1531092
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2023",
+            "mintage_unc": 1256833
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2022",
+            "mintage_unc": 1180912
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2021",
+            "mintage_unc": 1167728
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2020",
+            "mintage_unc": 1087017,
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2019",
+            "mintage_unc": 550000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2018",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2017",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2016",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2014",
+            "mintage_unc": 1000272,
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2013",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2011",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2009",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Пессак — Парижский монетный двор",
+          "variety": "Со знаками монетного двора и гравёра",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2007",
+            "mintage_unc": 97009,
+            "mintage_note": "Общий тираж 100 000. Разбивка по разновидностям приведена по uCoin и Numista."
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Пессак — Парижский монетный двор",
+          "variety": "Без знаков монетного двора и гравёра",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет в профиль · 2007",
+            "mintage_unc": 2991,
+            "mintage_note": "Общий тираж 100 000. Разбивка по разновидностям приведена по uCoin и Numista."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-194-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/monaco-1-euro-2007/mon50",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/monaco-1-euro-2007/mon50",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-194-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "UC# 212",
+      "fields": {
+        "title": "1 евро · Альбер II · портрет анфас · 2025–2026",
+        "source_url": "https://en.ucoin.net/coin/monaco-1-euro-2025/?tid=187314",
+        "category": "1",
+        "issue_range": "2025–2026",
+        "metal": "Биметалл",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "shape": "Круглая",
+        "obverse_description": "Альбер II · портрет анфас.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "thickness_mm": "2.33"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет анфас · 2026",
+            "mintage_unc": 1492673,
+            "mintage_note": "Объём выпуска по Journal de Monaco, указ № 12.109 от 3 сентября 2026 года."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "1 евро · Альбер II · портрет анфас · 2025",
+            "mintage_unc": 1566583,
+            "mintage_bu": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-212-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-212-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 174",
+      "fields": {
+        "title": "2 евро · Ренье III · 2001–2004",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2001-2004/?tid=635",
+        "category": "1",
+        "issue_range": "2001–2004",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Ренье III.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Ренье III · 2004",
+            "mintage_proof": 14999,
+            "mintage_note": "Указанный в Journal de Monaco, указ № 12.109 от 3 сентября 2026 года тираж — 14 999."
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Ренье III · 2003",
+            "mintage_unc": 228000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Ренье III · 2002",
+            "mintage_unc": 456000,
+            "mintage_bu": 40000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Ренье III · 2001",
+            "mintage_unc": 899800,
+            "mintage_bu": 20000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-174-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-174-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 185",
+      "fields": {
+        "title": "2 евро · Альбер II · портрет в профиль · 2006",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2006/?tid=640",
+        "category": "1",
+        "issue_range": "2006",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Альбер II · портрет в профиль.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2006",
+            "mintage_proof": 11180
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-185-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-185-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 195",
+      "fields": {
+        "title": "2 евро · Альбер II · портрет в профиль · 2009–2024",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2009-2024/?tid=14199",
+        "category": "1",
+        "issue_range": "2009–2024",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Альбер II · портрет в профиль.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2024",
+            "mintage_unc": 1100000
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2023",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2022",
+            "mintage_unc": 1050000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2021",
+            "mintage_unc": 1035000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2020",
+            "mintage_unc": 1000000,
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2019",
+            "mintage_unc": 1195119
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2018",
+            "mintage_unc": 934771
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2017",
+            "mintage_unc": 1383528,
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2016",
+            "mintage_unc": 864645
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2015",
+            "mintage_unc": 1306782
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2014",
+            "mintage_unc": 772000,
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2013",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2012",
+            "mintage_unc": 1082373
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2011",
+            "mintage_unc": 1039052,
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2010",
+            "mintage_proof": 25000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет в профиль · 2009",
+            "mintage_unc": 250000,
+            "mintage_bu": 8000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-195-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/monaco-2-euro-2009/mon65",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/monaco-2-euro-2009/mon65",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-195-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 213",
+      "fields": {
+        "title": "2 евро · Альбер II · портрет анфас · 2025–2026",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2025-2026/?tid=187315",
+        "category": "1",
+        "issue_range": "2025–2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Альбер II · портрет анфас.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет анфас · 2026",
+            "mintage_unc": 1350000
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Альбер II · портрет анфас · 2025",
+            "mintage_unc": 1200000,
+            "mintage_bu": 7000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-213-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-213-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 186",
+      "fields": {
+        "title": "2 евро · 25 лет со дня смерти княгини Грейс · 2007",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2007/?tid=1077",
+        "category": "2",
+        "issue_range": "2007",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "25 лет со дня смерти княгини Грейс.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 25 лет со дня смерти княгини Грейс · 2007",
+            "mintage_bu": 20001
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-186-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/38-monaco-2007-25th-anniversary-of-the-death-of-gracia-patricia",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/38-monaco-2007-25th-anniversary-of-the-death-of-gracia-patricia",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-186-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/38-monaco-2007-25th-anniversary-of-the-death-of-gracia-patricia",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/38-monaco-2007-25th-anniversary-of-the-death-of-gracia-patricia",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 196",
+      "fields": {
+        "title": "2 евро · Свадьба Альбера II и Шарлен Виттсток · 2011",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2011/?tid=14295",
+        "category": "2",
+        "issue_range": "2011",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Свадьба Альбера II и Шарлен Виттсток.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2011,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Свадьба Альбера II и Шарлен Виттсток · 2011",
+            "mintage_unc": 81057,
+            "mintage_bu": 66820,
+            "mintage_note": "Из 66 820 BU — 59 820 в отдельных футлярах и 7 000 в наборах."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-196-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/100-monaco-2011-wedding-of-the-princely-couple?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/100-monaco-2011-wedding-of-the-princely-couple?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-196-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/100-monaco-2011-wedding-of-the-princely-couple?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/100-monaco-2011-wedding-of-the-princely-couple?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 199",
+      "fields": {
+        "title": "2 евро · 500 лет суверенитету Монако · Люсьен Гримальди · 2012",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2012/?tid=19155",
+        "category": "2",
+        "issue_range": "2012",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "500 лет суверенитету Монако · Люсьен Гримальди.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2012,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 500 лет суверенитету Монако · Люсьен Гримальди · 2012",
+            "mintage_unc": 100000,
+            "mintage_proof": 10000,
+            "mintage_note": "В 100 000 экземпляров первой группы входят 1 500 экземпляров в нумизматических конвертах."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-199-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/129-monaco-2012-500-years-of-sovereignty-of-monaco?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/129-monaco-2012-500-years-of-sovereignty-of-monaco?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-199-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/129-monaco-2012-500-years-of-sovereignty-of-monaco?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/129-monaco-2012-500-years-of-sovereignty-of-monaco?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 200",
+      "fields": {
+        "title": "2 евро · 20 лет вступлению Монако в ООН · 2013",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2013/?tid=26563",
+        "category": "2",
+        "issue_range": "2013",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "20 лет вступлению Монако в ООН.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 20 лет вступлению Монако в ООН · 2013",
+            "mintage_unc": 1229131,
+            "mintage_bu": 10000,
+            "mintage_proof": 10000,
+            "mintage_note": "В 1 229 131 экземпляр первой группы входят 2 500 экземпляров в нумизматических конвертах. Отдельно 10 000 BU в наборах и 10 000 Proof."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-200-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/monaco-2-euro-2013-20th-anniversary-of-admission-to-the-united-nations-marks-small/cmon20",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/monaco-2-euro-2013-20th-anniversary-of-admission-to-the-united-nations-marks-small/cmon20",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Разновидность с мелкими знаками."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-200-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/144-monaco-2013-20-years-of-membership-in-the-un?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/144-monaco-2013-20-years-of-membership-in-the-un?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "obverse_alternate": {
+          "path": "coins/monaco/euro-2001-2026/km-200-obverse-alternate.jpg",
+          "source": "https://eurocollection.eu/coin/monaco-2-euro-2013-20th-anniversary-of-admission-to-the-united-nations-marks-large/cmon21",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/monaco-2-euro-2013-20th-anniversary-of-admission-to-the-united-nations-marks-large/cmon21",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Разновидность с крупными знаками."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "2 евро · 800 лет закладке первой крепости на скале Монако · 2015",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2015/?tid=54324",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "800 лет закладке первой крепости на скале Монако.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 800 лет закладке первой крепости на скале Монако · 2015",
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-100-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/207-monaco-2015-800th-anniversary-of-the-laying-of-the",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/207-monaco-2015-800th-anniversary-of-the-laying-of-the",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-100-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/207-monaco-2015-800th-anniversary-of-the-laying-of-the",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/207-monaco-2015-800th-anniversary-of-the-laying-of-the",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 101",
+      "fields": {
+        "title": "2 евро · 150 лет основанию Монте-Карло · 2016",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2016/?tid=62211",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "150 лет основанию Монте-Карло.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 150 лет основанию Монте-Карло · 2016",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-101-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/248-monaco-2016-150th-anniversary-of-the-founding-of-monte",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/248-monaco-2016-150th-anniversary-of-the-founding-of-monte",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-101-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/248-monaco-2016-150th-anniversary-of-the-founding-of-monte",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/248-monaco-2016-150th-anniversary-of-the-founding-of-monte",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 102",
+      "fields": {
+        "title": "2 евро · 200 лет роте княжеских карабинеров · 2017",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2017/?tid=74601",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200 лет роте княжеских карабинеров.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 200 лет роте княжеских карабинеров · 2017",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-102-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/290-monaco-2017-200-years-of-the-prince-s-carabiniers-company",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/290-monaco-2017-200-years-of-the-prince-s-carabiniers-company",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-102-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/290-monaco-2017-200-years-of-the-prince-s-carabiniers-company",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/290-monaco-2017-200-years-of-the-prince-s-carabiniers-company",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 103",
+      "fields": {
+        "title": "2 евро · 250 лет со дня рождения Франсуа-Жозефа Бозио · 2018",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2018/?tid=78584",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "250 лет со дня рождения Франсуа-Жозефа Бозио.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 250 лет со дня рождения Франсуа-Жозефа Бозио · 2018",
+            "mintage_proof": 16000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-103-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/318-monaco-2018-250th-birthday-of-francois-joseph-bosio?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/318-monaco-2018-250th-birthday-of-francois-joseph-bosio?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-103-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/318-monaco-2018-250th-birthday-of-francois-joseph-bosio?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/318-monaco-2018-250th-birthday-of-francois-joseph-bosio?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 104",
+      "fields": {
+        "title": "2 евро · 200 лет восшествию на престол Оноре V · 2019",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2019/?tid=85690",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "200 лет восшествию на престол Оноре V.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 200 лет восшествию на престол Оноре V · 2019",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-104-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/353-monaco-2019-200th-anniversary-of-the-accession-to-the",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/353-monaco-2019-200th-anniversary-of-the-accession-to-the",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-104-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/353-monaco-2019-200th-anniversary-of-the-accession-to-the",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/353-monaco-2019-200th-anniversary-of-the-accession-to-the",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 105",
+      "fields": {
+        "title": "2 евро · 300 лет со дня рождения Оноре III · 2020",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2020/?tid=102301",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "300 лет со дня рождения Оноре III.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 300 лет со дня рождения Оноре III · 2020",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-105-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/388-monaco-2020-300th-anniversary-of-the-birth-of-prince-honore?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/388-monaco-2020-300th-anniversary-of-the-birth-of-prince-honore?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-105-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/388-monaco-2020-300th-anniversary-of-the-birth-of-prince-honore?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/388-monaco-2020-300th-anniversary-of-the-birth-of-prince-honore?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 106",
+      "fields": {
+        "title": "2 евро · 10 лет свадьбе Альбера II и княгини Шарлен · 2021",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2021/?tid=117368",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "10 лет свадьбе Альбера II и княгини Шарлен.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 10 лет свадьбе Альбера II и княгини Шарлен · 2021",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-106-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/420-monaco-2021-10th-wedding-anniversary-of-prince-albert-ii?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/420-monaco-2021-10th-wedding-anniversary-of-prince-albert-ii?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-106-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/420-monaco-2021-10th-wedding-anniversary-of-prince-albert-ii?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/420-monaco-2021-10th-wedding-anniversary-of-prince-albert-ii?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 107",
+      "fields": {
+        "title": "2 евро · 100 лет со дня смерти Альбера I · 2022",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2022/?tid=138768",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100 лет со дня смерти Альбера I.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 100 лет со дня смерти Альбера I · 2022",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-107-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/468-monaco-2022-100th-anniversary-of-the-death-of-prince-albert?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/468-monaco-2022-100th-anniversary-of-the-death-of-prince-albert?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-107-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/468-monaco-2022-100th-anniversary-of-the-death-of-prince-albert?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/468-monaco-2022-100th-anniversary-of-the-death-of-prince-albert?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 108",
+      "fields": {
+        "title": "2 евро · 100 лет со дня рождения Ренье III · 2023",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2023/?tid=152536",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "100 лет со дня рождения Ренье III.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 100 лет со дня рождения Ренье III · 2023",
+            "mintage_proof": 15000,
+            "mintage_note": "Основной выпуск. Общий тираж двух выпусков Proof — 25 000."
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Пессак — Парижский монетный двор",
+          "variety": "Выпуск для жителей Монако",
+          "fields": {
+            "title": "2 евро · 100 лет со дня рождения Ренье III · 2023",
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-108-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/492-monaco-2023-100th-birthday-of-prince-rainier-iii?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/492-monaco-2023-100th-birthday-of-prince-rainier-iii?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-108-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/492-monaco-2023-100th-birthday-of-prince-rainier-iii?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/492-monaco-2023-100th-birthday-of-prince-rainier-iii?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 109",
+      "fields": {
+        "title": "2 евро · 500 лет Бургосскому договору с Карлом V · 2024",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2024/?tid=161041",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "500 лет Бургосскому договору с Карлом V.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · 500 лет Бургосскому договору с Карлом V · 2024",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-109-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/532-monaco-2024-500-years-of-the-treaty-of-burgos-with-charles-v?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/532-monaco-2024-500-years-of-the-treaty-of-burgos-with-charles-v?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-109-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/532-monaco-2024-500-years-of-the-treaty-of-burgos-with-charles-v?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/532-monaco-2024-500-years-of-the-treaty-of-burgos-with-charles-v?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 110",
+      "fields": {
+        "title": "2 евро · Графство Карладес · 2025",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2025/?tid=183924",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Графство Карладес.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Графство Карладес · 2025",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-110-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/564-monaco-2025-former-fief-of-carlades?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/564-monaco-2025-former-fief-of-carlades?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-110-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/564-monaco-2025-former-fief-of-carlades?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/564-monaco-2025-former-fief-of-carlades?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 111",
+      "fields": {
+        "title": "2 евро · Маркизат Бо · 2025",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2025/?tid=189268",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Маркизат Бо.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Маркизат Бо · 2025",
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-111-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/577-monaco-2025-former-fief-of-les-baux?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/577-monaco-2025-former-fief-of-les-baux?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-111-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/577-monaco-2025-former-fief-of-les-baux?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/577-monaco-2025-former-fief-of-les-baux?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 112",
+      "fields": {
+        "title": "2 евро · Герцогство Валентинуа · 2026",
+        "source_url": "https://en.ucoin.net/coin/monaco-2-euro-2026/?tid=193527",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "shape": "Круглая",
+        "obverse_description": "Герцогство Валентинуа.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Рифлёный с надписью",
+        "edge_inscription": "2 ★ ★, шесть повторов с чередованием ориентации",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "2 евро · Герцогство Валентинуа · 2026",
+            "mintage_proof": 15000,
+            "mintage_note": "Дата выпуска — 16 июня 2026 года."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-112-obverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/603-monaco-2026-duchy-of-valentinois?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/603-monaco-2026-duchy-of-valentinois?country=MC",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/uc-112-reverse.jpg",
+          "source": "https://2euro.emuenzen.de/en/coins/603-monaco-2026-duchy-of-valentinois?country=MC",
+          "credit": "2euro.emuenzen.de",
+          "terms_url": "https://2euro.emuenzen.de/en/coins/603-monaco-2026-duchy-of-valentinois?country=MC",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 170",
+      "fields": {
+        "title": "10 евроцентов · Княжеская печать · 2001–2004",
+        "source_url": "https://en.ucoin.net/coin/monaco-10-euro-cent-2001-2004/?tid=603",
+        "category": "1",
+        "issue_range": "2001–2004",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "shape": "Круглая",
+        "obverse_description": "Княжеская печать.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Мелкое рифление",
+        "thickness_mm": "1.93"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Княжеская печать · 2004",
+            "mintage_proof": 14999,
+            "mintage_note": "Указанный в Journal de Monaco, указ № 12.109 от 3 сентября 2026 года тираж — 14 999."
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Княжеская печать · 2003",
+            "mintage_unc": 100800
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Княжеская печать · 2002",
+            "mintage_unc": 367200,
+            "mintage_bu": 40000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Княжеская печать · 2001",
+            "mintage_unc": 300000,
+            "mintage_bu": 20000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-170-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-170-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 181",
+      "fields": {
+        "title": "10 евроцентов · Монограмма Альбера II · 2006",
+        "source_url": "https://en.ucoin.net/coin/monaco-10-euro-cent-2006/?tid=608",
+        "category": "1",
+        "issue_range": "2006",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "shape": "Круглая",
+        "obverse_description": "Монограмма Альбера II.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Монограмма Альбера II · 2006",
+            "mintage_proof": 11180
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-181-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-181-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 191",
+      "fields": {
+        "title": "10 евроцентов · Монограмма Альбера II · 2009–2025",
+        "source_url": "https://en.ucoin.net/coin/monaco-10-euro-cent-2009-2025/?tid=14195",
+        "category": "1",
+        "issue_range": "2009–2025",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "shape": "Круглая",
+        "obverse_description": "Монограмма Альбера II.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Мелкое рифление"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Монограмма Альбера II · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Монограмма Альбера II · 2020",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Монограмма Альбера II · 2017",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Монограмма Альбера II · 2014",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Монограмма Альбера II · 2013",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Монограмма Альбера II · 2011",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Монограмма Альбера II · 2009",
+            "mintage_bu": 8000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-191-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/monaco-10-cent-2009/mon69",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/monaco-10-cent-2009/mon69",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-191-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "obverse_alternate": {
+          "path": "coins/monaco/euro-2001-2026/km-191-obverse-alternate.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Национальная сторона серии 2025 года."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 171",
+      "fields": {
+        "title": "20 евроцентов · Княжеская печать · 2001–2004",
+        "source_url": "https://en.ucoin.net/coin/monaco-20-euro-cent-2001-2004/?tid=611",
+        "category": "1",
+        "issue_range": "2001–2004",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "shape": "Круглая",
+        "obverse_description": "Княжеская печать.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Гладкий с семью выемками",
+        "thickness_mm": "2.14"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Княжеская печать · 2004",
+            "mintage_proof": 14999,
+            "mintage_note": "Указанный в Journal de Monaco, указ № 12.109 от 3 сентября 2026 года тираж — 14 999."
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Княжеская печать · 2003",
+            "mintage_unc": 100000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Княжеская печать · 2002",
+            "mintage_unc": 336000,
+            "mintage_bu": 40000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Княжеская печать · 2001",
+            "mintage_unc": 366400,
+            "mintage_bu": 20000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-171-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-171-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 182",
+      "fields": {
+        "title": "20 евроцентов · Монограмма Альбера II · 2006",
+        "source_url": "https://en.ucoin.net/coin/monaco-20-euro-cent-2006/?tid=616",
+        "category": "1",
+        "issue_range": "2006",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "shape": "Круглая",
+        "obverse_description": "Монограмма Альбера II.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Гладкий с семью выемками"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Монограмма Альбера II · 2006",
+            "mintage_proof": 11180
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-182-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-182-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "monaco",
+      "period": "ucoin-319",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 192",
+      "fields": {
+        "title": "20 евроцентов · Монограмма Альбера II · 2009–2025",
+        "source_url": "https://en.ucoin.net/coin/monaco-20-euro-cent-2009-2025/?tid=14196",
+        "category": "1",
+        "issue_range": "2009–2025",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "shape": "Круглая",
+        "obverse_description": "Монограмма Альбера II.",
+        "reverse_description": "Номинал и общая сторона евро.",
+        "reverse_designer": "Люк Люикс",
+        "edge": "Гладкий с семью выемками",
+        "thickness_mm": "2.14"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Монограмма Альбера II · 2025",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Монограмма Альбера II · 2020",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Монограмма Альбера II · 2017",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Монограмма Альбера II · 2014",
+            "mintage_bu": 8000
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Монограмма Альбера II · 2013",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Монограмма Альбера II · 2011",
+            "mintage_bu": 7000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Пессак — Парижский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Монограмма Альбера II · 2009",
+            "mintage_bu": 8000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/monaco/euro-2001-2026/km-192-obverse.jpg",
+          "source": "https://eurocollection.eu/coin/monaco-20-cent-2009/mon68",
+          "credit": "Euro Collection",
+          "terms_url": "https://eurocollection.eu/coin/monaco-20-cent-2009/mon68",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/monaco/euro-2001-2026/km-192-reverse.jpg",
+          "source": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "obverse_alternate": {
+          "path": "coins/monaco/euro-2001-2026/km-192-obverse-alternate.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/mo.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Национальная сторона серии 2025 года."
+        }
+      }
+    }
+  ]
+}
