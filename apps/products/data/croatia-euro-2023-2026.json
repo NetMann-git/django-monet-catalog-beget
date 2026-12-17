@@ -1,0 +1,1149 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "UC# 1",
+      "fields": {
+        "title": "1 евроцент · Глаголица · 2023–2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-1-euro-cent-2023-2026/?tid=137234",
+        "category": "1",
+        "issue_range": "2023–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Литеры HR угловатой глаголицей на фоне хорватской шаховницы.",
+        "obverse_legend": "HR (глаголицей) · HRVATSKA · год чеканки",
+        "obverse_designer": "Майя Шкрипель",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "1 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Глаголица · 2026",
+            "mintage_unc": 46006,
+            "mintage_bu": 5000,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Глаголица · 2025",
+            "mintage_unc": 26872000,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Глаголица · 2024",
+            "mintage_unc": 1081506,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Глаголица · 2023",
+            "mintage_unc": 92975550,
+            "mintage_bu": 30000,
+            "mintage_proof": 500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-1-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/hr/Croatia_1cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/hr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-1-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756732/766b6c944f4dee9426ba88a8fd71a657/472B63F073F071307366337C94F8C870/euro-muenzen-1-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "UC# 2",
+      "fields": {
+        "title": "2 евроцента · Глаголица · 2023–2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-2-euro-cent-2023-2026/?tid=137237",
+        "category": "1",
+        "issue_range": "2023–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с продольной канавкой",
+        "obverse_description": "Литеры HR угловатой глаголицей на фоне хорватской шаховницы.",
+        "obverse_legend": "HR (глаголицей) · HRVATSKA · год чеканки",
+        "obverse_designer": "Майя Шкрипель",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "2 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Глаголица · 2026",
+            "mintage_unc": 45006,
+            "mintage_bu": 5000,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Глаголица · 2025",
+            "mintage_unc": 21652000,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Глаголица · 2024",
+            "mintage_unc": 1080006,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Глаголица · 2023",
+            "mintage_unc": 69282500,
+            "mintage_bu": 30000,
+            "mintage_proof": 500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-2-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/hr/Croatia_2cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/hr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-2-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756728/4cfbd8c695737b770e4285e8c054ce84/472B63F073F071307366337C94F8C870/euro-muenzen-2-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "UC# 3",
+      "fields": {
+        "title": "5 евроцентов · Глаголица · 2023–2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-5-euro-cent-2023-2026/?tid=137238",
+        "category": "1",
+        "issue_range": "2023–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Литеры HR угловатой глаголицей на фоне хорватской шаховницы.",
+        "obverse_legend": "HR (глаголицей) · HRVATSKA · год чеканки",
+        "obverse_designer": "Майя Шкрипель",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "5 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Глаголица · 2026",
+            "mintage_unc": 45006,
+            "mintage_bu": 5000,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Глаголица · 2025",
+            "mintage_unc": 18892000,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Глаголица · 2024",
+            "mintage_unc": 13080006,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Глаголица · 2023",
+            "mintage_unc": 95434000,
+            "mintage_bu": 30000,
+            "mintage_proof": 500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-3-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/hr/Croatia_5cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/hr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-3-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756724/8542b78b483fc782e494f96debaafa42/472B63F073F071307366337C94F8C870/euro-muenzen-5-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "UC# 4",
+      "fields": {
+        "title": "10 евроцентов · Никола Тесла · 2023–2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-10-euro-cent-2023-2026/?tid=137239",
+        "category": "1",
+        "issue_range": "2023–2026",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "thickness_mm": "1.93",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Портрет Николы Теслы, линии магнитного поля и хорватская шаховница.",
+        "obverse_legend": "HRVATSKA · год чеканки",
+        "obverse_designer": "Иван Домагой Рачич",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "10 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Никола Тесла · 2026",
+            "mintage_unc": 45006,
+            "mintage_bu": 5000,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Никола Тесла · 2025",
+            "mintage_unc": 44072000,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Никола Тесла · 2024",
+            "mintage_unc": 1200006,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Никола Тесла · 2023",
+            "mintage_unc": 103009240,
+            "mintage_bu": 30000,
+            "mintage_proof": 500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-4-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/hr/Croatia_10cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/hr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-4-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756720/a8ef101239fa11e65e2f6abe76c5488d/472B63F073F071307366337C94F8C870/euro-muenzen-10-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "UC# 5",
+      "fields": {
+        "title": "20 евроцентов · Никола Тесла · 2023–2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-20-euro-cent-2023-2026/?tid=137241",
+        "category": "1",
+        "issue_range": "2023–2026",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "thickness_mm": "2.14",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с семью выемками",
+        "obverse_description": "Портрет Николы Теслы, линии магнитного поля и хорватская шаховница.",
+        "obverse_legend": "HRVATSKA · год чеканки",
+        "obverse_designer": "Иван Домагой Рачич",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "20 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Никола Тесла · 2026",
+            "mintage_unc": 45006,
+            "mintage_bu": 5000,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Никола Тесла · 2025",
+            "mintage_unc": 28292000,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Никола Тесла · 2024",
+            "mintage_unc": 4500006,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Никола Тесла · 2023",
+            "mintage_unc": 89149520,
+            "mintage_bu": 30000,
+            "mintage_proof": 500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-5-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/hr/Croatia_20cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/hr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-5-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756716/9af91f8aeec3f1c85646e1a9457d4742/472B63F073F071307366337C94F8C870/euro-muenzen-20-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "UC# 6",
+      "fields": {
+        "title": "50 евроцентов · Никола Тесла · 2023–2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-50-euro-cent-2023-2026/?tid=137242",
+        "category": "1",
+        "issue_range": "2023–2026",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "thickness_mm": "2.38",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с семью выемками",
+        "obverse_description": "Портрет Николы Теслы, линии магнитного поля и хорватская шаховница.",
+        "obverse_legend": "HRVATSKA · год чеканки",
+        "obverse_designer": "Иван Домагой Рачич",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "50 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Никола Тесла · 2026",
+            "mintage_unc": 45006,
+            "mintage_bu": 5000,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Никола Тесла · 2025",
+            "mintage_unc": 42000,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Никола Тесла · 2024",
+            "mintage_unc": 1020006,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Никола Тесла · 2023",
+            "mintage_unc": 65008979,
+            "mintage_bu": 30000,
+            "mintage_proof": 500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-6-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/hr/Croatia_50cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/hr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-6-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756712/6d7370b2db57a34db1876044982f9f34/472B63F073F071307366337C94F8C870/euro-muenzen-50-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "UC# 7",
+      "fields": {
+        "title": "1 евро · Куница · 2023–2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-1-euro-2023-2026/?tid=137243",
+        "category": "1",
+        "issue_range": "2023–2026",
+        "metal": "Биметалл: центр — никель с медно-никелевым покрытием, кольцо — никелевая латунь",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "thickness_mm": "2.33",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "obverse_description": "Куница на фоне хорватской шаховницы.",
+        "obverse_legend": "HRVATSKA · год чеканки",
+        "obverse_designer": "Ягор Шунде, Давид Чемелич, Фран Зекан",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "1 EURO · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "1 евро · Куница · 2026",
+            "mintage_unc": 45006,
+            "mintage_bu": 5000,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "1 евро · Куница · 2025",
+            "mintage_unc": 42000,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "1 евро · Куница · 2024",
+            "mintage_unc": 1020006,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "1 евро · Куница · 2023",
+            "mintage_unc": 48030550,
+            "mintage_bu": 30000,
+            "mintage_proof": 500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-7-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/hr/Croatia_1euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/hr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-7-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756708/8d426b56ecb8e14a25acfcdefbeae3a9/472B63F073F071307366337C94F8C870/euro-muenzen-1-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 8",
+      "fields": {
+        "title": "2 евро · Карта Хорватии · 2023–2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-2-euro-2023-2026/?tid=137244",
+        "category": "1",
+        "issue_range": "2023–2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Карта Хорватии на фоне хорватской шаховницы.",
+        "obverse_legend": "HRVATSKA · год чеканки",
+        "obverse_designer": "Иван Шивак",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "O LIJEPA O DRAGA O SLATKA SLOBODO"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · Карта Хорватии · 2026",
+            "mintage_unc": 45006,
+            "mintage_bu": 5000,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · Карта Хорватии · 2025",
+            "mintage_unc": 92000,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · Карта Хорватии · 2024",
+            "mintage_unc": 1000006,
+            "mintage_bu": 7500,
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · Карта Хорватии · 2023",
+            "mintage_unc": 79337950,
+            "mintage_bu": 30000,
+            "mintage_proof": 500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-8-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/hr/Croatia_2euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/hr.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-8-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        },
+        "edge": {
+          "path": "coins/croatia/euro-2023-2026/uc-8-edge.jpg",
+          "source": "https://www.2euros.org/wp-content/uploads/2023/10/tranche_croatie-1.png",
+          "credit": "2Euros.org",
+          "terms_url": "https://www.2euros.org/en/2-euro-commemorative-croatia/2026-croatia-vukovar/",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте хорватских монет номиналом 2 евро."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "2 евро · Введение евро · 2023",
+        "source_url": "https://en.ucoin.net/coin/croatia-2-euro-2023/?tid=156465",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Хорватская шаховница и надписи о вступлении страны в еврозону.",
+        "obverse_legend": "ČLANICA EUROPODRUČJA · HRVATSKA · 2023",
+        "obverse_designer": "Никола Вудраг",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "O LIJEPA O DRAGA O SLATKA SLOBODO"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · Введение евро · 2023",
+            "mintage_unc": 50000,
+            "mintage_bu": 195000,
+            "mintage_proof": 5000,
+            "mintage_note": "Общий тираж 250 000 шт. Разбивка по качеству по uCoin. Дата выпуска в обращение — 15.09.2023."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-100-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023/Croatia_introduction_euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-100-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        },
+        "edge": {
+          "path": "coins/croatia/euro-2023-2026/uc-100-edge.jpg",
+          "source": "https://www.2euros.org/wp-content/uploads/2023/10/tranche_croatie-1.png",
+          "credit": "2Euros.org",
+          "terms_url": "https://www.2euros.org/en/2-euro-commemorative-croatia/2026-croatia-vukovar/",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте хорватских монет номиналом 2 евро."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 101",
+      "fields": {
+        "title": "2 евро · Вараждин. Старый город · 2024",
+        "source_url": "https://en.ucoin.net/coin/croatia-2-euro-2024/?tid=170572",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Крепость Старого города Вараждина.",
+        "obverse_legend": "HRVATSKA · STARI GRAD VARAŽDIN · 2024",
+        "obverse_designer": "Степан Дивкович",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "O LIJEPA O DRAGA O SLATKA SLOBODO"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · Вараждин. Старый город · 2024",
+            "mintage_unc": 50000,
+            "mintage_bu": 145000,
+            "mintage_proof": 5000,
+            "mintage_note": "Общий тираж 200 000 шт. Разбивка по качеству по uCoin. Дата выпуска в обращение — 02.07.2024."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-101-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024/Croatia1.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-101-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        },
+        "edge": {
+          "path": "coins/croatia/euro-2023-2026/uc-101-edge.jpg",
+          "source": "https://www.2euros.org/wp-content/uploads/2023/10/tranche_croatie-1.png",
+          "credit": "2Euros.org",
+          "terms_url": "https://www.2euros.org/en/2-euro-commemorative-croatia/2026-croatia-vukovar/",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте хорватских монет номиналом 2 евро."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 102",
+      "fields": {
+        "title": "2 евро · 500 лет со смерти Марко Марулича · 2024",
+        "source_url": "https://en.ucoin.net/coin/croatia-2-euro-2024/?tid=175130",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Портрет писателя Марко Марулича.",
+        "obverse_legend": "MARKO MARULIĆ · HR · 2024",
+        "obverse_designer": "Степан Дивкович",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "O LIJEPA O DRAGA O SLATKA SLOBODO"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · 500 лет со смерти Марко Марулича · 2024",
+            "mintage_unc": 50000,
+            "mintage_bu": 145000,
+            "mintage_proof": 5000,
+            "mintage_note": "Общий тираж 200 000 шт. Разбивка по качеству по uCoin. Дата выпуска в обращение — 15.10.2024."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-102-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024/Croatia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-102-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        },
+        "edge": {
+          "path": "coins/croatia/euro-2023-2026/uc-102-edge.jpg",
+          "source": "https://www.2euros.org/wp-content/uploads/2023/10/tranche_croatie-1.png",
+          "credit": "2Euros.org",
+          "terms_url": "https://www.2euros.org/en/2-euro-commemorative-croatia/2026-croatia-vukovar/",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте хорватских монет номиналом 2 евро."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 103",
+      "fields": {
+        "title": "2 евро · 1100 лет Хорватскому королевству и коронации Томислава · 2025",
+        "source_url": "https://en.ucoin.net/coin/croatia-2-euro-2025/?tid=184453",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Король Томислав верхом на коне.",
+        "obverse_legend": "KRALJ TOMISLAV 925 · REPUBLIKA HRVATSKA · 2025",
+        "obverse_designer": "Никола Вудраг",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "O LIJEPA O DRAGA O SLATKA SLOBODO"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · 1100 лет Хорватскому королевству и коронации Томислава · 2025",
+            "mintage_unc": 390000,
+            "mintage_bu": 5000,
+            "mintage_proof": 5000,
+            "mintage_note": "Общий тираж 400 000 шт. Разбивка по качеству по uCoin. Дата выпуска в обращение — 14.07.2025. По сообщению монетного двора, 382 400 монет выделено для обмена населению."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-103-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025/Croatia_540x540.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-103-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        },
+        "edge": {
+          "path": "coins/croatia/euro-2023-2026/uc-103-edge.jpg",
+          "source": "https://www.2euros.org/wp-content/uploads/2023/10/tranche_croatie-1.png",
+          "credit": "2Euros.org",
+          "terms_url": "https://www.2euros.org/en/2-euro-commemorative-croatia/2026-croatia-vukovar/",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте хорватских монет номиналом 2 евро."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 104",
+      "fields": {
+        "title": "2 евро · Пула. Арена · 2025",
+        "source_url": "https://en.ucoin.net/coin/croatia-2-euro-2025/?tid=188060",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Римский амфитеатр Пулы, Адриатическое море и церковь Святого Антония.",
+        "obverse_legend": "GRAD PULA – ARENA · HRVATSKA · 2025 · DB",
+        "obverse_designer": "Дуе Боттери",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "O LIJEPA O DRAGA O SLATKA SLOBODO"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · Пула. Арена · 2025",
+            "mintage_unc": 190000,
+            "mintage_bu": 5000,
+            "mintage_proof": 5000,
+            "mintage_note": "Общий тираж 200 000 шт. Разбивка по качеству по uCoin. Дата выпуска в обращение — 24.10.2025."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-104-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025/Croatia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-104-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        },
+        "edge": {
+          "path": "coins/croatia/euro-2023-2026/uc-104-edge.jpg",
+          "source": "https://www.2euros.org/wp-content/uploads/2023/10/tranche_croatie-1.png",
+          "credit": "2Euros.org",
+          "terms_url": "https://www.2euros.org/en/2-euro-commemorative-croatia/2026-croatia-vukovar/",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте хорватских монет номиналом 2 евро."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 105",
+      "fields": {
+        "title": "2 евро · 100 лет Хорватскому радио и телевидению · 2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-2-euro-2026/?tid=193528",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Пять линий радиоволн напоминают о первой передаче Радио Загреб в 1926 году.",
+        "obverse_legend": "100 GODINA HRVATSKE RADIOTELEVIZIJE · HR · 2026 · KG",
+        "obverse_designer": "Карло Гросс",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "O LIJEPA O DRAGA O SLATKA SLOBODO"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · 100 лет Хорватскому радио и телевидению · 2026",
+            "mintage_unc": 190000,
+            "mintage_bu": 5000,
+            "mintage_proof": 5000,
+            "mintage_note": "Общий тираж 200 000 шт. Разбивка по качеству по uCoin. Дата выпуска в обращение — 16.07.2026."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-105-obverse.jpg",
+          "source": "https://www.emuenzen.de/bilder/detail/51194r.jpg?v=107",
+          "credit": "emuenzen.de",
+          "terms_url": "https://www.emuenzen.de/verkauf/en/2-Euro-Radio-und-Fernsehen-2026-PP-Kroatien-51194.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-105-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        },
+        "edge": {
+          "path": "coins/croatia/euro-2023-2026/uc-105-edge.jpg",
+          "source": "https://www.2euros.org/wp-content/uploads/2023/10/tranche_croatie-1.png",
+          "credit": "2Euros.org",
+          "terms_url": "https://www.2euros.org/en/2-euro-commemorative-croatia/2026-croatia-vukovar/",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте хорватских монет номиналом 2 евро."
+        }
+      }
+    },
+    {
+      "country": "croatia",
+      "period": "ucoin-2009",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 264",
+      "fields": {
+        "title": "2 евро · Вуковар. Водонапорная башня · 2026",
+        "source_url": "https://en.ucoin.net/coin/croatia-2-euro-2026/?tid=195800",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Вуковарская водонапорная башня с флагом Хорватии и Дунай.",
+        "obverse_legend": "GRAD VUKOVAR · HRVATSKA · 2026 · MD",
+        "obverse_designer": "Дуе Матетич",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "O LIJEPA O DRAGA O SLATKA SLOBODO"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Света-Неделя — Хорватский монетный двор",
+          "fields": {
+            "title": "2 евро · Вуковар. Водонапорная башня · 2026",
+            "mintage_unc": 490000,
+            "mintage_bu": 5000,
+            "mintage_proof": 5000,
+            "mintage_note": "Общий тираж 500 000 шт. Разбивка по качеству по uCoin. Дата выпуска в обращение — 21.09.2026."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-264-obverse.jpg",
+          "source": "https://zwei-euro.com/images/wp/2026-09-HR-2026-1.webp",
+          "credit": "zwei-euro.com",
+          "terms_url": "https://zwei-euro.com/en/news/2-euro-commemorative-coin-croatia-2026-vukovar-motif/",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/croatia/euro-2023-2026/uc-264-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для этого номинала."
+        },
+        "edge": {
+          "path": "coins/croatia/euro-2023-2026/uc-264-edge.jpg",
+          "source": "https://www.2euros.org/wp-content/uploads/2023/10/tranche_croatie-1.png",
+          "credit": "2Euros.org",
+          "terms_url": "https://www.2euros.org/en/2-euro-commemorative-croatia/2026-croatia-vukovar/",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте хорватских монет номиналом 2 евро."
+        }
+      }
+    }
+  ]
+}
