@@ -1,0 +1,12 @@
+{
+  "name": "MOONeta.ru",
+  "short_name": "MOONeta",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "icons": [
+    {"src": "mooneta-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "mooneta-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

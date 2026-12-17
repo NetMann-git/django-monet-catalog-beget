@@ -3,6 +3,8 @@
 from django.conf import settings
 from django.conf.urls.static import static
 from django.contrib import admin
+from django.shortcuts import redirect
+from django.templatetags.static import static as static_url
 from django.urls import include, path
 
 from apps.home.coin_home import coin_home
@@ -11,7 +13,12 @@ from .coin_admin import remove_legacy_admin_sections
 
 remove_legacy_admin_sections()
 
+def favicon(request):
+    return redirect(static_url("icons/favicon.ico"))
+
+
 urlpatterns = [
+    path('favicon.ico', favicon, name='favicon'),
     path('admin/', admin.site.urls),
     path('', coin_home, name='home'),
     path('coins/', coin_directory.index, name='coin_directory'),
