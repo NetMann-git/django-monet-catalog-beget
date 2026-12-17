@@ -1,7 +1,11 @@
+{% load coin_euro_directory %}
 {% load static %}
 <ul class="coin-country-list">
   {% for country in countries %}
     <li class="coin-country-list__item" id="country-{{ country.slug }}"{% if forloop.counter > 5 %} data-directory-extra{% endif %}>
+      {% if country.slug == "eu" %}
+        {% coin_euro_directory country %}
+      {% else %}
       <details>
         <summary class="coin-country-list__row">
           {% if country.flag_code %}
@@ -28,6 +32,7 @@
           </ul>
         </div>
       </details>
+      {% endif %}
     </li>
   {% endfor %}
 </ul>

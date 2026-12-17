@@ -1,0 +1,27 @@
+{% load static %}
+<details>
+  <summary class="coin-country-list__row">
+    {% if country.flag_code %}
+      {% with asset="products/flags/"|add:country.flag_code|add:".png" %}
+        <img class="coin-country-list__flag" src="{% static asset %}" alt="" loading="lazy" decoding="async">
+      {% endwith %}
+    {% endif %}
+    <strong>{{ country.name }}</strong>
+    <span class="coin-country-list__count">Монет: {{ coin_count }}</span>
+  </summary>
+  <div class="coin-country-list__body">
+    <h3>Монеты евро по странам и эмитентам</h3>
+    <ul class="coin-country-list__periods">
+      {% for period in periods %}
+        <li>
+          <a href="{% url 'coin_period' period.country.slug period.slug %}">
+            {{ period.country.name }}{% if period.catalog_years %} · {{ period.catalog_years }}{% endif %}
+            <span>Монет: {{ period.coin_count }}</span>
+          </a>
+        </li>
+      {% empty %}
+        <li>Периоды евро ещё не добавлены.</li>
+      {% endfor %}
+    </ul>
+  </div>
+</details>
