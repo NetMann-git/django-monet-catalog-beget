@@ -1,11 +1,17 @@
 {% load l10n %}
-<section data-collection-checklist class="coin-detail__panel" aria-labelledby="checklist-title">
-  <h2 id="checklist-title">Погодовка</h2>
+<section data-collection-checklist{% if quick_entry %} data-collection-entry{% endif %} class="coin-detail__panel" aria-labelledby="checklist-title">
+  <h2 id="checklist-title">{% if quick_entry %}Добавить монету{% else %}Погодовка{% endif %}</h2>
+  {% if quick_entry %}
+    <p><a href="{% url 'coin_collection' %}{% if entry_scope %}?{{ entry_scope }}{% endif %}">К погодовке</a></p>
+  {% else %}
+    <p><a class="coin-collection__button" href="?entry=1{% if entry_scope %}&amp;{{ entry_scope }}{% endif %}">Добавить монету</a></p>
+  {% endif %}
   <form method="get" class="coin-collection__filters" data-collection-filters>
+    {% if quick_entry %}<input type="hidden" name="entry" value="1">{% endif %}
     {% for field in filters %}
       {% if field.name == "q" %}
         {% include "coins/_collection_query.html" %}
-      {% else %}
+      {% elif not quick_entry or field.name != "mode" and field.name != "status" %}
         <div>
           {{ field.label_tag }}
           {{ field }}
@@ -13,15 +19,17 @@
         </div>
       {% endif %}
     {% endfor %}
-    <button class="coin-collection__button" type="submit">Показать</button>
-    <a href="{% url 'coin_collection' %}">Сбросить</a>
+    <button class="coin-collection__button" type="submit">{% if quick_entry %}Найти{% else %}Показать{% endif %}</button>
+    <a href="{% url 'coin_collection' %}{% if quick_entry %}?entry=1{% endif %}">Сбросить</a>
   </form>
   {% if not filters.errors %}
+    {% if not quick_entry %}
     <p><strong>Собрано {{ owned }} из {{ total }}</strong> · Экземпляров {{ specimens }}</p>
     {% if total %}
       <progress value="{{ owned|unlocalize }}" max="{{ total|unlocalize }}" aria-label="Собрано позиций"></progress>
     {% endif %}
     <p>Прогресс рассчитан по выпускам, внесённым в каталог, в пределах выбранных страны, периода и вида чекана.</p>
+    {% endif %}
     {% if page.object_list %}
       <div data-collection-table class="coin-detail__table" tabindex="0" role="region" aria-label="Погодовка коллекции">
         <table>
@@ -55,12 +63,14 @@
                             class="coin-collection__quick-actions" data-collection-action>
                         {% csrf_token %}
                         <input type="hidden" name="issue" value="{{ issue.pk|unlocalize }}">
-                        {% if not group.owned_count %}
-                          <button class="coin-collection__button" type="submit" name="action" value="add">Добавить</button>
-                        {% endif %}
+                        <input type="hidden" name="expected_count" value="{{ group.owned_count|unlocalize }}">
+                        <button class="coin-collection__button" type="submit" name="action" value="add">{% if group.owned_count %}Добавить экземпляр{% else %}Добавить{% endif %}</button>
                         <button class="coin-collection__button coin-collection__wish" type="submit" name="action"
                                 value="{% if group.wanted %}unwish{% else %}wish{% endif %}"
                                 aria-pressed="{{ group.wanted|yesno:'true,false' }}">Хочу</button>
+                        {% if added_specimen.issue_id == issue.pk %}
+                          <a href="{% url 'coin_collection_specimen' added_specimen.pk %}">Добавить детали</a>
+                        {% endif %}
                         <a href="{% url 'coin_collection_issue' issue.pk %}">К выпуску</a>
                       </form>
                     {% else %}
@@ -93,7 +103,11 @@
         </nav>
       {% endif %}
     {% else %}
-      <p>По выбранным фильтрам позиций нет.</p>
+      {% if quick_entry and not has_entry_query %}
+        <p>Введите название, номер, год или монетный двор.</p>
+      {% else %}
+        <p>По выбранным фильтрам позиций нет.</p>
+      {% endif %}
     {% endif %}
   {% endif %}
 </section>

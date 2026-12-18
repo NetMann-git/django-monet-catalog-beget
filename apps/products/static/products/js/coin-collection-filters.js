@@ -53,14 +53,25 @@ document.addEventListener("submit", async (event) => {
         checklist.replaceWith(updated);
         const table = updated.querySelector("[data-collection-table]");
         if (table) table.scrollLeft = tableScroll;
-        if (returnFocus) {
+        if (updated.matches("[data-collection-entry]") && button.value === "add") {
+            const query = updated.querySelector("[data-coin-query]");
+            query.focus({preventScroll: true});
+            query.select();
+            query.scrollIntoView({block: "nearest"});
+        } else if (returnFocus) {
             const row = document.getElementById(rowId);
             const target = row?.querySelector('[aria-invalid="true"], [aria-pressed]')
                 ?? row?.querySelector("[data-collection-action] button") ?? updated.querySelector("select");
             target?.focus({preventScroll: true});
         }
-        window.scrollTo(window.scrollX, scroll);
-        collectionNotice.textContent = invalid ? "Проверьте поля покупки." : actionMessages[button.value];
+        if (!updated.matches("[data-collection-entry]") || button.value !== "add") {
+            window.scrollTo(window.scrollX, scroll);
+        }
+        if (response.headers.get("X-Collection-Count-Changed") === "1") {
+            collectionNotice.textContent = "Число экземпляров уже изменилось. Проверьте строку выпуска.";
+        } else {
+            collectionNotice.textContent = invalid ? "Проверьте поля покупки." : actionMessages[button.value];
+        }
     } catch {
         collectionNotice.textContent = "Не удалось обновить список. Повторите действие.";
     } finally {

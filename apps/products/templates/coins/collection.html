@@ -2,12 +2,13 @@
 {% load static %}
 {% block extra_head %}
 {{ block.super }}
-<script src="{% static 'products/js/coin-collection-filters.js' %}?v=182" defer></script>
+<script src="{% static 'products/js/coin-collection-filters.js' %}?v=235" defer></script>
 {% endblock %}
 {% block title %}Моя коллекция{% endblock %}
 {% block content %}
 <h1>Моя коллекция</h1>
 {% include "coins/_collection_tabs.html" %}
+{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
 <div class="coin-collection__notice" role="status" data-collection-notice></div>
 {% include "coins/_collection_checklist.html" %}
 {% endblock %}

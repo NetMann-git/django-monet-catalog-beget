@@ -131,7 +131,7 @@ def collection_tab_query(params):
     })
 
 
-def search_collection_issues(issues, params):
+def search_collection_issues(issues, params, *, match_release_year=False):
     query = params.get("q", "")[:COLLECTION_QUERY_LENGTH].strip()
     if not query:
         params.pop("q", None)
@@ -141,6 +141,11 @@ def search_collection_issues(issues, params):
     if not terms:
         return issues.none()
 
+    year_terms = {term for term in terms if match_release_year and len(term) == 4 and term.isdecimal()}
+    numeric_terms = {
+        term: re.compile(rf"(?<!\d){re.escape(term)}(?!\d)")
+        for term in terms if match_release_year and term.isdecimal()
+    }
     fields = issues.order_by().values_list(
         "pk", "year", "title", "denomination", "coin_type__title", "coin_type__denomination__name",
         "catalog_number", "coin_type__catalog_number", "mint", "variety",
@@ -153,7 +158,14 @@ def search_collection_issues(issues, params):
             "".join(number.casefold().replace("#", "").split())
             for number in (issue_number, type_number) if number
         }
-        if all((year is not None and term == str(year)) or term in searchable or term in compact_numbers for term in terms):
+        catalog_numbers = " ".join(number for number in (issue_number, type_number) if number)
+        if any(term != str(year) and not numeric_terms[term].search(catalog_numbers) for term in year_terms):
+            continue
+        if all(
+            term in year_terms or term == str(year) or term in compact_numbers
+            or (numeric_terms[term].search(searchable) if term in numeric_terms else term in searchable)
+            for term in terms
+        ):
             matching.append(pk)
     return issues.filter(pk__in=matching)
 
@@ -281,16 +293,25 @@ class CollectionAction(forms.Form):
     action = forms.ChoiceField(choices=[("add", "Добавить"), ("wish", "Хочу"), ("unwish", "Снять отметку")])
 
 
+class ChecklistAction(CollectionAction):
+    expected_count = forms.IntegerField(min_value=0, max_value=2**63 - 1, required=False)
+
+
 class WishCollectionAction(CollectionAction):
     action = forms.ChoiceField(choices=[("add", "Добавить"), ("unwish", "Снять отметку"), ("purchase", "Записать покупку")])
 
 
 def add_first_specimen(issue, owner):
-    # Serialize first additions for this account, including repeated submissions.
+    return add_specimen_at_count(issue, owner, 0)
+
+
+def add_specimen_at_count(issue, owner, expected_count):
+    # Repeating the same submission must not create another copy.
     with transaction.atomic():
         get_user_model().objects.select_for_update().get(pk=owner.pk)
-        if not CoinSpecimen.objects.filter(issue=issue, owner=owner).exists():
-            CoinSpecimen.objects.create(issue=issue, owner=owner)
+        if CoinSpecimen.objects.filter(issue=issue, owner=owner).count() == expected_count:
+            return CoinSpecimen.objects.create(issue=issue, owner=owner)
+        return None
 
 
 def set_issue_wish(issue, owner, wanted):
@@ -335,16 +356,27 @@ def index(request):
     suggest = collection_suggestions_requested(request)
     if suggest and not collection_suggestions_ready(params):
         return HttpResponse()
+    quick_entry = params.get("entry") == "1"
+    if quick_entry:
+        params.pop("status", None)
+        params["mode"] = "issues"
+    added_specimen = None
     updated = request.method == "POST"
     fragment = updated and request.headers.get("X-Collection-Fragment") == "1"
     if updated:
-        action_form = CollectionAction(request.POST)
+        action_form = ChecklistAction(request.POST)
         if not action_form.is_valid():
             return HttpResponseBadRequest()
         issue = get_object_or_404(CoinIssue, pk=action_form.cleaned_data["issue"], coin_type__isnull=False)
         action = action_form.cleaned_data["action"]
         if action == "add":
-            add_first_specimen(issue, request.user)
+            expected_count = action_form.cleaned_data["expected_count"] or 0
+            added_specimen = add_specimen_at_count(issue, request.user, expected_count)
+            if not fragment:
+                if added_specimen:
+                    messages.success(request, "Экземпляр добавлен.")
+                else:
+                    messages.info(request, "Число экземпляров уже изменилось. Проверьте строку выпуска.")
         else:
             set_issue_wish(issue, request.user, wanted=action == "wish")
         if not fragment:
@@ -356,8 +388,16 @@ def index(request):
         CoinIssue.objects.filter(coin_type__isnull=False), filters,
     )
 
-    issues = search_collection_issues(issues, params)
+    issues = search_collection_issues(issues, params, match_release_year=quick_entry)
     mode = filters.set_choices("mode", MODES if known_categories else MODES[:1], default="issues")
+    if quick_entry and not params.get("q"):
+        issues = issues.none()
+    if quick_entry and not suggest and params.get("release"):
+        try:
+            release = forms.IntegerField(min_value=1, max_value=2**63 - 1).clean(params["release"])
+        except forms.ValidationError:
+            return HttpResponseBadRequest()
+        issues = issues.filter(pk=release)
     issues = with_collection_status(issues, request.user).select_related(
         ISSUE_PERIOD + "__country",
     ).only(
@@ -383,7 +423,14 @@ def index(request):
     if suggest:
         rows = visible[:8]
         attach_collection_covers(rows)
-        return render(request, "coins/_collection_suggestions.html", {"rows": rows})
+        suggestion_query = ""
+        if quick_entry:
+            suggestion_query = urlencode({
+                name: params[name] for name in ("entry", "q", "country", "period", "category") if params.get(name)
+            })
+        return render(request, "coins/_collection_suggestions.html", {
+            "rows": rows, "entry_suggestion_query": suggestion_query,
+        })
     page = Paginator(visible, 40).get_page(request.GET.get("page"))
     attach_collection_covers(page)
     query = params.copy()
@@ -394,9 +441,17 @@ def index(request):
         "total": len(groups),
         "owned": sum(group["owned_count"] > 0 for group in groups),
         "specimens": sum(group["owned_count"] for group in groups),
+        "quick_entry": quick_entry,
+        "entry_scope": urlencode({
+            name: params[name] for name in ("country", "period", "category") if params.get(name)
+        }),
+        "has_entry_query": bool(params.get("q")),
+        "added_specimen": added_specimen,
     })
     if fragment:
         response.headers["X-Collection-Fragment"] = "1"
+        if action == "add" and not added_specimen:
+            response.headers["X-Collection-Count-Changed"] = "1"
     return response
 
 
