@@ -315,7 +315,7 @@ class SpecimenSaleForm(forms.ModelForm):
 def record_specimen_sale(owner, pk, data):
     get_user_model().objects.select_for_update().get(pk=owner.pk)
     specimen = get_object_or_404(CoinSpecimen.objects.select_for_update(), pk=pk, owner=owner)
-    if specimen.sold_on or specimen.exchanged_on:
+    if specimen.sold_on or specimen.exchanged_on or specimen.cancelled_receipt:
         return False
     specimen.sold_on = data["sold_on"]
     specimen.sale_price = data["sale_price"]
@@ -346,7 +346,7 @@ def revise_specimen_sale(owner, pk, revision, sale_data):
 
 def with_collection_status(issues, owner):
     return issues.annotate(
-        owned_count=Count("specimens", filter=Q(specimens__owner=owner, specimens__sold_on__isnull=True, specimens__exchanged_on__isnull=True)),
+        owned_count=Count("specimens", filter=Q(specimens__owner=owner, specimens__sold_on__isnull=True, specimens__exchanged_on__isnull=True, specimens__cancelled_receipt=False)),
         wanted=Exists(CoinIssueWish.objects.filter(owner=owner, issue_id=OuterRef("pk"))),
     )
 
@@ -366,7 +366,7 @@ def attach_specimen_previews(specimens):
 
 def with_specimen_controls(issues, owner):
     return with_collection_status(issues, owner).prefetch_related(Prefetch(
-        "specimens", queryset=CoinSpecimen.objects.filter(owner=owner, sold_on__isnull=True, exchanged_on__isnull=True, incoming_exchange__isnull=True).only(
+        "specimens", queryset=CoinSpecimen.objects.filter(owner=owner, sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False, incoming_exchange__isnull=True).only(
             "issue_id", "condition", "finish", "purchase_date",
         ).order_by("pk"),
         to_attr="removable_specimens",
@@ -410,7 +410,7 @@ def remove_specimen(request, specimens):
         specimens.select_related(None).select_for_update(),
         pk=form.cleaned_data["specimen_id"], owner=request.user, sold_on__isnull=True,
     )
-    if specimen.exchanged_on or hasattr(specimen, "incoming_exchange"):
+    if specimen.exchanged_on or specimen.cancelled_receipt or hasattr(specimen, "incoming_exchange"):
         return HttpResponseBadRequest("Экземпляр связан с обменом.")
     specimen.delete()
     return None
@@ -432,7 +432,7 @@ def add_specimen_at_count(issue, owner, expected_count):
     # Repeating the same submission must not create another copy.
     with transaction.atomic():
         get_user_model().objects.select_for_update().get(pk=owner.pk)
-        if CoinSpecimen.objects.filter(issue=issue, owner=owner, sold_on__isnull=True, exchanged_on__isnull=True).count() == expected_count:
+        if CoinSpecimen.objects.filter(issue=issue, owner=owner, sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False).count() == expected_count:
             return CoinSpecimen.objects.create(issue=issue, owner=owner)
         return None
 
@@ -569,7 +569,7 @@ def index(request):
     if release_ids:
         for specimen in CoinSpecimen.objects.filter(
             owner=request.user, issue_id__in=release_ids, sold_on__isnull=True,
-            exchanged_on__isnull=True, incoming_exchange__isnull=True,
+            exchanged_on__isnull=True, cancelled_receipt=False, incoming_exchange__isnull=True,
         ).select_related("issue__coin_type").order_by("issue_id", "pk"):
             specimens_by_issue.setdefault(specimen.issue_id, []).append(specimen)
     attach_specimen_previews([specimen for entries in specimens_by_issue.values() for specimen in entries])
@@ -673,7 +673,7 @@ def wishes(request):
 def summary(request):
     periods = (
         CoinIssue.objects.filter(coin_type__isnull=False)
-        .annotate(owner_specimens=FilteredRelation("specimens", condition=Q(specimens__owner=request.user, specimens__sold_on__isnull=True, specimens__exchanged_on__isnull=True)))
+        .annotate(owner_specimens=FilteredRelation("specimens", condition=Q(specimens__owner=request.user, specimens__sold_on__isnull=True, specimens__exchanged_on__isnull=True, specimens__cancelled_receipt=False)))
         .values(
             country_slug=F(ISSUE_PERIOD + "__country__slug"),
             country_name=F(ISSUE_PERIOD + "__country__name"),
@@ -711,7 +711,7 @@ def inventory_selection(params, owner):
     purchases = params.get("view") == "purchases"
     filters = CollectionPurchaseFilters(params) if purchases else CollectionInventoryFilters(params)
     issues, _ = filter_collection_scope(CoinIssue.objects.all(), filters)
-    owned = CoinSpecimen.objects.filter(owner=owner)
+    owned = CoinSpecimen.objects.filter(owner=owner, cancelled_receipt=False)
     if not purchases:
         sales = params.get("view") == "sales"
         owned = owned.filter(sold_on__isnull=not sales)
@@ -1009,7 +1009,7 @@ def update_type_collection(request, issue):
             specimen = issue.specimens.select_for_update().filter(
                 owner=request.user, pk=form.cleaned_data["specimen_id"], sold_on__isnull=True,
             ).first()
-            deleted = bool(specimen and not specimen.exchanged_on and not hasattr(specimen, "incoming_exchange"))
+            deleted = bool(specimen and not specimen.exchanged_on and not specimen.cancelled_receipt and not hasattr(specimen, "incoming_exchange"))
             if deleted:
                 specimen.delete()
         if not deleted:
@@ -1049,7 +1049,7 @@ def issue_detail(request, pk):
         CoinIssue.objects.select_related(ISSUE_PERIOD + "__country"),
         pk=pk, coin_type__isnull=False,
     )
-    specimens = CoinSpecimen.objects.filter(issue=issue, owner=request.user, sold_on__isnull=True, exchanged_on__isnull=True)
+    specimens = CoinSpecimen.objects.filter(issue=issue, owner=request.user, sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False)
     wishes = CoinIssueWish.objects.filter(issue=issue, owner=request.user)
     form = SpecimenForm()
     if request.method == "POST":
@@ -1116,7 +1116,7 @@ def specimen_detail(request, pk):
             return redirect(sales_url)
         if action == "record_sale" and specimen.sold_on:
             return redirect(sales_url)
-        if specimen.sold_on or specimen.exchanged_on:
+        if specimen.sold_on or specimen.exchanged_on or specimen.cancelled_receipt:
             return HttpResponseBadRequest()
         if action == "create_listing":
             if not can_sell:
@@ -1131,7 +1131,7 @@ def specimen_detail(request, pk):
                 active = get_object_or_404(
                     CoinSpecimen.objects.select_for_update(), pk=pk, owner=request.user, sold_on__isnull=True,
                 )
-                if active.exchanged_on or hasattr(active, "incoming_exchange"):
+                if active.exchanged_on or active.cancelled_receipt or hasattr(active, "incoming_exchange"):
                     return HttpResponseBadRequest("Экземпляр связан с обменом.")
                 active.delete()
             if issue.coin_type_id and request.POST.get("response") == "collection_controls":
@@ -1197,15 +1197,10 @@ def render_specimen_detail(request, specimen, form, sale_form, can_sell, photo_e
     }, status=status)
 
 
-class SpecimenExchangeForm(forms.Form):
+class ExchangeDateForm(forms.Form):
     exchanged_on = forms.DateField(
         label="Дата обмена", widget=forms.DateInput(format="%Y-%m-%d", attrs={"type": "date"}),
     )
-    received_issue = forms.ModelChoiceField(
-        label="Полученный выпуск", queryset=CoinIssue.objects.filter(coin_type__isnull=False),
-        widget=forms.HiddenInput,
-    )
-
     def clean_exchanged_on(self):
         day = self.cleaned_data["exchanged_on"]
         if day > timezone.localdate():
@@ -1213,11 +1208,18 @@ class SpecimenExchangeForm(forms.Form):
         return day
 
 
+class SpecimenExchangeForm(ExchangeDateForm):
+    received_issue = forms.ModelChoiceField(
+        label="Полученный выпуск", queryset=CoinIssue.objects.filter(coin_type__isnull=False),
+        widget=forms.HiddenInput,
+    )
+
+
 @transaction.atomic
 def record_specimen_exchange(owner, pk, data):
     get_user_model().objects.select_for_update().get(pk=owner.pk)
     given = get_object_or_404(CoinSpecimen.objects.select_for_update(), pk=pk, owner=owner)
-    if given.exchanged_on or given.sold_on:
+    if given.exchanged_on or given.sold_on or given.cancelled_receipt:
         return False
     received = CoinSpecimen.objects.create(owner=owner, issue=data["received_issue"])
     CoinSpecimenExchange.objects.create(owner=owner, given=given, received=received)
@@ -1236,7 +1238,7 @@ def specimen_exchange(request, pk):
     given = get_object_or_404(CoinSpecimen.objects.select_related("issue__coin_type"), pk=pk, owner=request.user)
     if given.exchanged_on:
         return redirect("coin_collection_exchanges")
-    if given.sold_on:
+    if given.sold_on or given.cancelled_receipt:
         return HttpResponseBadRequest()
     params = request.GET.copy()
     form = SpecimenExchangeForm(initial={"exchanged_on": timezone.localdate()})
@@ -1271,13 +1273,81 @@ def specimen_exchange(request, pk):
 @require_safe
 @never_cache
 def exchange_history(request):
-    exchanges = CoinSpecimenExchange.objects.filter(owner=request.user).select_related(
-        "given__issue__coin_type", "received__issue__coin_type",
-    ).order_by("-given__exchanged_on", "-pk")
+    exchanges = owner_exchanges(request.user).order_by("-given__exchanged_on", "-pk")
     return render(request, "coins/collection_exchange_history.html", {
         "page": Paginator(exchanges, INVENTORY_PAGE_SIZE).get_page(request.GET.get("page")),
         "inventory_tab": True,
     })
+
+
+def owner_exchanges(owner):
+    return CoinSpecimenExchange.objects.filter(owner=owner).select_related(
+        "given__issue__coin_type", "received__issue__coin_type", "received__outgoing_exchange",
+    )
+
+
+@transaction.atomic
+def revise_exchange(owner, pk, revision, day):
+    get_user_model().objects.select_for_update().get(pk=owner.pk)
+    exchange = CoinSpecimenExchange.objects.select_for_update().filter(pk=pk, owner=owner).first()
+    if not exchange:
+        return "missing"
+    specimens = CoinSpecimen.objects.select_for_update().filter(
+        owner=owner, pk__in=(exchange.given_id, exchange.received_id),
+    ).order_by("pk")
+    entries = {entry.pk: entry for entry in specimens}
+    given, received = entries[exchange.given_id], entries[exchange.received_id]
+    if given.updated_at.isoformat() != revision:
+        return "stale"
+    if day is not None:
+        given.exchanged_on = day
+        given.save(update_fields=["exchanged_on", "updated_at"])
+        return "edited"
+    if received.sold_on or received.exchanged_on:
+        return "blocked"
+
+    exchange.delete()
+    given.exchanged_on = None
+    given.save(update_fields=["exchanged_on", "updated_at"])
+    received.cancelled_receipt = True
+    received.save(update_fields=["cancelled_receipt", "updated_at"])
+    if Product.objects.filter(source_specimen=received, is_active=True).update(is_active=False):
+        transaction.on_commit(CatalogCache.clear_catalog)
+    return "cancelled"
+
+
+@login_required(login_url="users:login")
+@require_http_methods(["GET", "HEAD", "POST"])
+@never_cache
+def exchange_detail(request, pk):
+    exchange = get_object_or_404(owner_exchanges(request.user), pk=pk)
+    date_form = ExchangeDateForm(initial={"exchanged_on": exchange.given.exchanged_on})
+    if request.method == "POST":
+        action = request.POST.get("action")
+        if action not in {"edit_date", "cancel_exchange"}:
+            return HttpResponseBadRequest()
+        if action == "edit_date":
+            date_form = ExchangeDateForm(request.POST)
+        if action == "cancel_exchange" or date_form.is_valid():
+            result = revise_exchange(
+                request.user, pk, request.POST.get("exchange_revision"),
+                date_form.cleaned_data["exchanged_on"] if action == "edit_date" else None,
+            )
+            if result == "edited":
+                messages.success(request, "Дата обмена обновлена.")
+            elif result == "cancelled":
+                messages.success(request, "Обмен отменён. Отданный экземпляр возвращён в коллекцию.")
+            elif result == "blocked":
+                messages.info(request, "Сначала исправьте связанную сделку с полученным экземпляром.")
+                return redirect("coin_collection_exchange_detail", pk=pk)
+            else:
+                messages.info(request, "Запись обмена изменилась. Проверьте историю обменов.")
+            return redirect("coin_collection_exchanges")
+    return render(request, "coins/collection_exchange_detail.html", {
+        "exchange": exchange,
+        "date_form": date_form,
+        "exchange_revision": exchange.given.updated_at.isoformat(),
+    }, status=422 if date_form.errors else 200)
 
 
 @never_cache

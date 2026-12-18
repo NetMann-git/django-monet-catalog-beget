@@ -1,0 +1,41 @@
+{% extends "coins/collection_base.html" %}
+{% load l10n %}
+{% block title %}Запись об обмене{% endblock %}
+{% block content %}
+<h1>Запись об обмене</h1>
+<p><a href="{% url 'coin_collection_exchanges' %}">История обменов</a></p>
+{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
+<section class="coin-detail__panel">
+  <dl>
+    <dt>Отдали</dt>
+    <dd><a href="{% url 'coin_collection_specimen' exchange.given_id %}">{{ exchange.given.issue.coin_type.title|default:exchange.given.issue.title }} · №{{ exchange.given_id|unlocalize }}</a></dd>
+    <dt>Получили</dt>
+    <dd><a href="{% url 'coin_collection_specimen' exchange.received_id %}">{{ exchange.received.issue.coin_type.title|default:exchange.received.issue.title }} · №{{ exchange.received_id|unlocalize }}</a></dd>
+  </dl>
+  <form method="post" class="coin-collection__form">
+    {% csrf_token %}
+    <input type="hidden" name="exchange_revision" value="{{ exchange_revision }}">
+    {{ date_form.as_p }}
+    <button class="coin-collection__button" type="submit" name="action" value="edit_date">Изменить дату</button>
+  </form>
+  {% if exchange.received.sold_on %}
+    <p>Полученный экземпляр продан {{ exchange.received.sold_on|date:"d.m.Y" }}.
+      <a href="{% url 'coin_collection_specimen' exchange.received_id %}#recorded-sale-title">Открыть связанную продажу</a>
+    </p>
+  {% elif exchange.received.exchanged_on %}
+    <p>Полученный экземпляр отдан по обмену {{ exchange.received.exchanged_on|date:"d.m.Y" }}.
+      <a href="{% url 'coin_collection_exchange_detail' exchange.received.outgoing_exchange.pk %}">Открыть следующий обмен</a>
+    </p>
+  {% else %}
+    <details class="coin-collection__remove">
+      <summary class="coin-collection__button coin-collection__button--danger">Отменить обмен</summary>
+      <form method="post" class="coin-collection__form">
+        {% csrf_token %}
+        <input type="hidden" name="exchange_revision" value="{{ exchange_revision }}">
+        <p>Отданный экземпляр вернётся в погодовку. Полученный экземпляр будет исключён из активной коллекции.</p>
+        <button class="coin-collection__button coin-collection__button--danger" type="submit" name="action" value="cancel_exchange">Подтвердить отмену</button>
+      </form>
+    </details>
+  {% endif %}
+</section>
+{% endblock %}

@@ -8,13 +8,14 @@
 {% if page.object_list %}
   <div class="coin-detail__table" role="region" aria-label="История обменов" tabindex="0">
     <table>
-      <thead><tr><th scope="col">Дата</th><th scope="col">Отдали</th><th scope="col">Получили</th></tr></thead>
+      <thead><tr><th scope="col">Дата</th><th scope="col">Отдали</th><th scope="col">Получили</th><th scope="col">Действия</th></tr></thead>
       <tbody>
         {% for exchange in page %}
           <tr>
             <td><time datetime="{{ exchange.given.exchanged_on|date:'Y-m-d' }}">{{ exchange.given.exchanged_on|date:"d.m.Y" }}</time></td>
             <td><a href="{% url 'coin_collection_specimen' exchange.given_id %}">{{ exchange.given.issue.coin_type.title|default:exchange.given.issue.title }} · №{{ exchange.given_id|unlocalize }}</a></td>
             <td><a href="{% url 'coin_collection_specimen' exchange.received_id %}">{{ exchange.received.issue.coin_type.title|default:exchange.received.issue.title }} · №{{ exchange.received_id|unlocalize }}</a></td>
+            <td><a href="{% url 'coin_collection_exchange_detail' exchange.pk %}">Открыть запись</a></td>
           </tr>
         {% endfor %}
       </tbody>

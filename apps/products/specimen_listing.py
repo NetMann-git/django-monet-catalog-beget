@@ -63,7 +63,7 @@ def create_specimen_listing(owner, pk):
             specimen = get_object_or_404(
                 CoinSpecimen.objects.select_for_update(), pk=pk, owner=owner, sold_on__isnull=True,
             )
-            if specimen.exchanged_on:
+            if specimen.exchanged_on or specimen.cancelled_receipt:
                 raise Http404
             listing = Product.objects.filter(source_specimen=specimen).first()
             if listing is not None:

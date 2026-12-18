@@ -144,6 +144,7 @@ class CoinSpecimen(models.Model):
         "Валюта покупки", max_length=3, blank=True,
         validators=[RegexValidator(r"\A[A-Z]{3}\Z", "Укажите трёхбуквенный код валюты, например RUB или EUR.")],
     )
+    cancelled_receipt = models.BooleanField("Получение по отменённому обмену", default=False)
     exchanged_on = models.DateField("Дата обмена", null=True, blank=True)
     sold_on = models.DateField("Дата продажи", null=True, blank=True)
     sale_price = models.DecimalField(
