@@ -4958,5 +4958,55 @@
         "source": "https://en.ucoin.net/catalog/?country=finland&period=309"
       }
     ]
+  },
+  {
+    "country_slug": "france",
+    "period_slug": "ucoin-310",
+    "currency": {
+      "slug": "euro",
+      "name": "Евро"
+    },
+    "denominations": [
+      {
+        "slug": "1-eurocent",
+        "name": "1 евроцент",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=310"
+      },
+      {
+        "slug": "2-eurocent",
+        "name": "2 евроцента",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=310"
+      },
+      {
+        "slug": "5-eurocent",
+        "name": "5 евроцентов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=310"
+      },
+      {
+        "slug": "10-eurocent",
+        "name": "10 евроцентов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=310"
+      },
+      {
+        "slug": "20-eurocent",
+        "name": "20 евроцентов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=310"
+      },
+      {
+        "slug": "50-eurocent",
+        "name": "50 евроцентов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=310"
+      },
+      {
+        "slug": "1-euro",
+        "name": "1 евро",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=310"
+      },
+      {
+        "slug": "2-euro",
+        "name": "2 евро",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=310"
+      }
+    ]
   }
 ]
