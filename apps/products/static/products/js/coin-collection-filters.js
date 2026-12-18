@@ -7,6 +7,7 @@ document.addEventListener("change", (event) => {
 const collectionNotice = document.querySelector("[data-collection-notice]");
 const actionMessages = {
     add: "Экземпляр добавлен.",
+    remove_specimen: "Экземпляр удалён.",
     purchase: "Покупка записана.",
     wish: "Отмечено «Хочу».",
     unwish: "Отметка «Хочу» снята.",

@@ -293,6 +293,19 @@ class CollectionAction(forms.Form):
     action = forms.ChoiceField(choices=[("add", "Добавить"), ("wish", "Хочу"), ("unwish", "Снять отметку")])
 
 
+class RemoveSpecimenForm(forms.Form):
+    specimen_id = forms.IntegerField(min_value=1, max_value=2**63 - 1)
+
+
+def remove_specimen(request, specimens):
+    form = RemoveSpecimenForm(request.POST)
+    if not form.is_valid():
+        return HttpResponseBadRequest()
+    specimen = get_object_or_404(specimens, pk=form.cleaned_data["specimen_id"], owner=request.user)
+    specimen.delete()
+    return None
+
+
 class ChecklistAction(CollectionAction):
     expected_count = forms.IntegerField(min_value=0, max_value=2**63 - 1, required=False)
 
@@ -364,21 +377,29 @@ def index(request):
     updated = request.method == "POST"
     fragment = updated and request.headers.get("X-Collection-Fragment") == "1"
     if updated:
-        action_form = ChecklistAction(request.POST)
-        if not action_form.is_valid():
-            return HttpResponseBadRequest()
-        issue = get_object_or_404(CoinIssue, pk=action_form.cleaned_data["issue"], coin_type__isnull=False)
-        action = action_form.cleaned_data["action"]
-        if action == "add":
-            expected_count = action_form.cleaned_data["expected_count"] or 0
-            added_specimen = add_specimen_at_count(issue, request.user, expected_count)
+        action = request.POST.get("action")
+        if action == "remove_specimen":
+            error = remove_specimen(request, CoinSpecimen.objects.filter(issue__coin_type__isnull=False))
+            if error is not None:
+                return error
             if not fragment:
-                if added_specimen:
-                    messages.success(request, "Экземпляр добавлен.")
-                else:
-                    messages.info(request, "Число экземпляров уже изменилось. Проверьте строку выпуска.")
+                messages.success(request, "Экземпляр удалён.")
         else:
-            set_issue_wish(issue, request.user, wanted=action == "wish")
+            action_form = ChecklistAction(request.POST)
+            if not action_form.is_valid():
+                return HttpResponseBadRequest()
+            issue = get_object_or_404(CoinIssue, pk=action_form.cleaned_data["issue"], coin_type__isnull=False)
+            action = action_form.cleaned_data["action"]
+            if action == "add":
+                expected_count = action_form.cleaned_data["expected_count"] or 0
+                added_specimen = add_specimen_at_count(issue, request.user, expected_count)
+                if not fragment:
+                    if added_specimen:
+                        messages.success(request, "Экземпляр добавлен.")
+                    else:
+                        messages.info(request, "Число экземпляров уже изменилось. Проверьте строку выпуска.")
+            else:
+                set_issue_wish(issue, request.user, wanted=action == "wish")
         if not fragment:
             params["keep_status"] = "1"
             return redirect(reverse("coin_collection") + "?" + params.urlencode())
@@ -433,6 +454,17 @@ def index(request):
         })
     page = Paginator(visible, 40).get_page(request.GET.get("page"))
     attach_collection_covers(page)
+    specimens_by_issue = {}
+    release_ids = {issue.pk for group in page for issue in group["issues"] if issue.owned_count}
+    if release_ids:
+        for specimen in CoinSpecimen.objects.filter(
+            owner=request.user, issue_id__in=release_ids,
+        ).select_related("issue__coin_type").order_by("issue_id", "pk"):
+            specimens_by_issue.setdefault(specimen.issue_id, []).append(specimen)
+    for group in page:
+        group["removable_specimens"] = [
+            specimen for issue in group["issues"] for specimen in specimens_by_issue.get(issue.pk, ())
+        ]
     query = params.copy()
     query.pop("page", None)
     template = "coins/_collection_checklist.html" if fragment else "coins/collection.html"
@@ -667,6 +699,12 @@ def inventory(request):
     edit_form = None
     editing_id = None
     purchases = params.get("view") == "purchases"
+    if request.method == "POST" and request.POST.get("action") == "remove_specimen":
+        error = remove_specimen(request, specimens)
+        if error is not None:
+            return error
+        messages.success(request, "Экземпляр удалён.")
+        return redirect(reverse("coin_collection_inventory") + "?" + params.urlencode())
     if request.method == "POST" and request.POST.get("action") == "edit_purchase":
         if not purchases or suggest or not filters.is_valid():
             return HttpResponseBadRequest()

@@ -104,7 +104,7 @@
             <th scope="col">Качество чеканки</th>
             <th scope="col">Цена покупки</th>
             <th scope="col"{% if purchases %} aria-sort="descending"{% endif %}>Дата покупки</th>
-            {% if purchases %}<th scope="col">Действия</th>{% endif %}
+            <th scope="col">Действия</th>
           </tr>
         </thead>
         <tbody>
@@ -131,8 +131,8 @@
               <td>{{ specimen.get_finish_display|default:"—" }}</td>
               <td>{% if specimen.purchase_price is not None %}{{ specimen.purchase_price|floatformat:2 }}{% if specimen.purchase_currency %} {{ specimen.purchase_currency }}{% else %}<small> · Валюта не указана</small>{% endif %}{% else %}—{% endif %}</td>
               <td>{% if specimen.purchase_date %}<time datetime="{{ specimen.purchase_date|date:'Y-m-d' }}">{{ specimen.purchase_date|date:"d.m.Y" }}</time>{% else %}—{% endif %}</td>
-              {% if purchases %}
-                <td>
+              <td>
+                {% if purchases %}
                   {% with form=specimen.purchase_edit_form %}
                     <details class="coin-collection__purchase-edit"{% if form.is_bound %} open{% endif %}>
                       <summary aria-label="Изменить покупку №{{ specimen.pk|unlocalize }}">Изменить покупку</summary>
@@ -148,8 +148,9 @@
                       </form>
                     </details>
                   {% endwith %}
-                </td>
-              {% endif %}
+                {% endif %}
+                {% include "coins/_collection_remove_specimen.html" with single_specimen=specimen %}
+              </td>
             </tr>
           {% endfor %}
         </tbody>

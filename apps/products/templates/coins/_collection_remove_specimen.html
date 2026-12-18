@@ -1,0 +1,29 @@
+{% load l10n %}
+{% if removable_specimens or single_specimen %}
+  <details class="coin-collection__remove">
+    <summary class="coin-collection__button coin-collection__button--danger">Удалить экземпляр</summary>
+    <form method="post" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"{% if checklist_remove %} data-collection-action{% endif %}>
+      {% csrf_token %}
+      {% if single_specimen %}
+        <input type="hidden" name="specimen_id" value="{{ single_specimen.pk|unlocalize }}">
+        <p>Удалить экземпляр №{{ single_specimen.pk|unlocalize }} вместе с его фотографиями?</p>
+      {% elif removable_specimens|length == 1 %}
+        <input type="hidden" name="specimen_id" value="{{ removable_specimens.0.pk|unlocalize }}">
+        <p>Удалить экземпляр №{{ removable_specimens.0.pk|unlocalize }} вместе с его фотографиями?</p>
+      {% else %}
+        <label>
+          Какой экземпляр удалить?
+          <select name="specimen_id" required>
+            <option value="">Выберите экземпляр</option>
+            {% for entry in removable_specimens %}
+              <option value="{{ entry.pk|unlocalize }}">№{{ entry.pk|unlocalize }} · {{ entry.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if entry.issue.mint %} · {{ entry.issue.mint }}{% endif %}{% if entry.issue.variety %} · {{ entry.issue.variety }}{% endif %}{% if entry.condition %} · {{ entry.get_condition_display }}{% endif %}{% if entry.purchase_date %} · {{ entry.purchase_date|date:"d.m.Y" }}{% endif %}</option>
+            {% endfor %}
+          </select>
+        </label>
+        <p>Фотографии выбранного экземпляра тоже будут удалены.</p>
+      {% endif %}
+      <button class="coin-collection__button coin-collection__button--danger" type="submit"
+              name="action" value="remove_specimen">Подтвердить удаление</button>
+    </form>
+  </details>
+{% endif %}

@@ -88,6 +88,7 @@
                         </ul>
                       </details>
                     {% endif %}
+                    {% include "coins/_collection_remove_specimen.html" with removable_specimens=group.removable_specimens checklist_remove=True %}
                   </td>
                 </tr>
               {% endwith %}
