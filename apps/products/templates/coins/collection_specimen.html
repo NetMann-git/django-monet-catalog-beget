@@ -26,7 +26,9 @@
              title="Удалить экземпляр" aria-label="Удалить экземпляр">−</summary>
     <form method="post">
       {% csrf_token %}
-      <button class="coin-collection__button" type="submit" name="action" value="remove">Подтвердить удаление</button>
+      {% include "coins/_collection_specimen_choice.html" with entry=specimen %}
+      <p>Фотографии экземпляра тоже будут удалены.</p>
+      <button class="coin-collection__button coin-collection__button--danger" type="submit" name="action" value="remove">Подтвердить удаление</button>
     </form>
   </details>
 </section>

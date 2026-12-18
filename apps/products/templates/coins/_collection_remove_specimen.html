@@ -11,22 +11,23 @@
       {% endif %}
       {% if single_specimen %}
         <input type="hidden" name="specimen_id" value="{{ single_specimen.pk|unlocalize }}">
-        <p>Удалить экземпляр №{{ single_specimen.pk|unlocalize }} вместе с его фотографиями?</p>
+        {% include "coins/_collection_specimen_choice.html" with entry=single_specimen %}
       {% elif removable_specimens|length == 1 %}
         <input type="hidden" name="specimen_id" value="{{ removable_specimens.0.pk|unlocalize }}"{% if remove_issue_id %} data-specimen-url="{% url 'coin_collection_specimen' removable_specimens.0.pk %}"{% endif %}>
-        <p>Удалить экземпляр №{{ removable_specimens.0.pk|unlocalize }} вместе с его фотографиями?</p>
+        {% include "coins/_collection_specimen_choice.html" with entry=removable_specimens.0 %}
       {% else %}
-        <label>
-          Какой экземпляр удалить?
-          <select name="specimen_id" required>
-            <option value="">Выберите экземпляр</option>
-            {% for entry in removable_specimens %}
-              <option value="{{ entry.pk|unlocalize }}"{% if remove_issue_id %} data-specimen-url="{% url 'coin_collection_specimen' entry.pk %}"{% endif %}>№{{ entry.pk|unlocalize }} · {{ entry.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if entry.issue.mint %} · {{ entry.issue.mint }}{% endif %}{% if entry.issue.variety %} · {{ entry.issue.variety }}{% endif %}{% if entry.condition %} · {{ entry.get_condition_display }}{% endif %}{% if entry.purchase_date %} · {{ entry.purchase_date|date:"d.m.Y" }}{% endif %}</option>
-            {% endfor %}
-          </select>
-        </label>
-        <p>Фотографии выбранного экземпляра тоже будут удалены.</p>
+        <fieldset class="coin-collection__remove-choices">
+          <legend>Какой экземпляр удалить?</legend>
+          {% for entry in removable_specimens %}
+            <label class="coin-collection__remove-option">
+              <input type="radio" name="specimen_id" value="{{ entry.pk|unlocalize }}" required
+                     {% if remove_issue_id %}data-specimen-url="{% url 'coin_collection_specimen' entry.pk %}"{% endif %}>
+              {% include "coins/_collection_specimen_choice.html" %}
+            </label>
+          {% endfor %}
+        </fieldset>
       {% endif %}
+      <p>Фотографии экземпляра тоже будут удалены.</p>
       <button class="coin-collection__button coin-collection__button--danger" type="submit"
               {% if not remove_issue_id %}name="action" value="remove_specimen"{% endif %}>Подтвердить удаление</button>
     </form>

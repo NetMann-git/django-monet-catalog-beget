@@ -11,8 +11,8 @@ document.addEventListener("submit", async (event) => {
     const data = new URLSearchParams(new FormData(form));
     data.set("response", "collection_controls");
     const removing = data.get("action") === "remove_specimen";
-    const specimenField = removing ? form.elements.namedItem("specimen_id") : null;
-    const specimenUrl = (specimenField?.selectedOptions?.[0] ?? specimenField)?.dataset.specimenUrl;
+    const specimenField = removing ? form.querySelector('[name="specimen_id"]:checked, input[type="hidden"][name="specimen_id"]') : null;
+    const specimenUrl = specimenField?.dataset.specimenUrl;
     const actionUrl = specimenUrl || form.action;
     if (specimenUrl) data.set("action", "remove");
     controls.setAttribute("aria-busy", "true");

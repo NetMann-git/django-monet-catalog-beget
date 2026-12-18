@@ -328,3 +328,25 @@
 .coin-collection__stepper::-webkit-details-marker {
   display: none;
 }
+
+.coin-collection__remove-choices {
+  margin: .4rem 0;
+  padding: .35rem;
+  border: 1px solid currentColor;
+}
+
+.coin-collection__remove-option,
+.coin-collection__specimen-choice {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+}
+
+.coin-collection__remove-option {
+  padding: .3rem;
+  cursor: pointer;
+}
+
+.coin-collection__specimen-choice small {
+  display: block;
+}

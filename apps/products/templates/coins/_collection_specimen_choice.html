@@ -1,0 +1,13 @@
+{% load l10n %}
+<span class="coin-collection__specimen-choice">
+  {% if entry.preview_side %}
+    <img class="coin-collection__specimen-preview"
+         src="{% url 'coin_collection_specimen_photo' entry.pk entry.preview_side %}"
+         alt="" width="40" height="40" loading="lazy" decoding="async">
+  {% endif %}
+  <span>
+    <strong>Экземпляр №{{ entry.pk|unlocalize }}</strong>
+    <small>{{ entry.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if entry.issue.mint %} · {{ entry.issue.mint }}{% endif %}{% if entry.issue.variety %} · {{ entry.issue.variety }}{% endif %}</small>
+    <small>{{ entry.get_condition_display|default:"Сохранность не указана" }}{% if entry.finish %} · {{ entry.get_finish_display }}{% endif %}{% if entry.purchase_date %} · {{ entry.purchase_date|date:"d.m.Y" }}{% endif %}</small>
+  </span>
+</span>

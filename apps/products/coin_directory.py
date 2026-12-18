@@ -7,7 +7,7 @@ from django.db.models import Case, Count, F, IntegerField, Max, Min, Q, When
 from django.shortcuts import get_object_or_404, render
 from django.utils.cache import patch_cache_control, patch_vary_headers
 
-from .coin_collection import type_collection_action, with_specimen_controls
+from .coin_collection import attach_specimen_previews, type_collection_action, with_specimen_controls
 from .coin_denominations import denomination_name_order, denomination_value
 from .coin_flags import COUNTRY_FLAGS
 from .coin_photos import COMBINED_PHOTO_SIDE, coin_face_cover, coin_photos
@@ -327,6 +327,8 @@ def type_detail(request, pk):
     if request.user.is_authenticated:
         issue_queryset = with_specimen_controls(issue_queryset, request.user)
     issues = list(issue_queryset)
+    if request.user.is_authenticated:
+        attach_specimen_previews([specimen for issue in issues for specimen in issue.removable_specimens])
     photos = list(coin_photos(coin_type, period))
     side_photos = {}
     for photo in photos:

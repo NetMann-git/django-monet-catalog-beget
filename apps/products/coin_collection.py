@@ -291,10 +291,23 @@ def with_collection_status(issues, owner):
     )
 
 
+def attach_specimen_previews(specimens):
+    photo_sides = {}
+    for specimen_id, side in CoinSpecimenPhoto.objects.filter(
+        specimen_id__in=[specimen.pk for specimen in specimens],
+    ).values_list("specimen_id", "side"):
+        photo_sides.setdefault(specimen_id, set()).add(side)
+    for specimen in specimens:
+        specimen.preview_side = next(
+            (side for side in CoinSpecimenPhoto.Side.values if side in photo_sides.get(specimen.pk, ())),
+            None,
+        )
+
+
 def with_specimen_controls(issues, owner):
     return with_collection_status(issues, owner).prefetch_related(Prefetch(
         "specimens", queryset=CoinSpecimen.objects.filter(owner=owner).only(
-            "issue_id", "condition", "purchase_date",
+            "issue_id", "condition", "finish", "purchase_date",
         ).order_by("pk"),
         to_attr="removable_specimens",
     ))
@@ -492,6 +505,7 @@ def index(request):
             owner=request.user, issue_id__in=release_ids,
         ).select_related("issue__coin_type").order_by("issue_id", "pk"):
             specimens_by_issue.setdefault(specimen.issue_id, []).append(specimen)
+    attach_specimen_previews([specimen for entries in specimens_by_issue.values() for specimen in entries])
     for group in page:
         group["removable_specimens"] = [
             specimen for issue in group["issues"] for specimen in specimens_by_issue.get(issue.pk, ())
@@ -779,17 +793,8 @@ def inventory(request):
 
     page = list(specimens[:8]) if suggest else Paginator(specimens, INVENTORY_PAGE_SIZE).get_page(params.get("page"))
     params.pop("page", None)
-    photo_sides = {}
-    for specimen_id, side in CoinSpecimenPhoto.objects.filter(
-        specimen_id__in=[specimen.pk for specimen in page],
-    ).values_list("specimen_id", "side"):
-        photo_sides.setdefault(specimen_id, set()).add(side)
+    attach_specimen_previews(page)
     for specimen in page:
-        specimen.preview_side = next(
-            (side for side in CoinSpecimenPhoto.Side.values if side in photo_sides.get(specimen.pk, ())),
-            None,
-        )
-
         if purchases and not suggest:
             specimen.purchase_edit_form = edit_form if specimen.pk == editing_id else PurchaseEditForm(
                 instance=specimen, auto_id=f"purchase-{specimen.pk}-%s",
@@ -945,6 +950,7 @@ def update_type_collection(request, issue):
 
 def type_collection_fragment(request, issue, notice=""):
     updated_issue = with_specimen_controls(CoinIssue.objects.filter(pk=issue.pk), request.user).get()
+    attach_specimen_previews(updated_issue.removable_specimens)
     response = render(request, "coins/_type_collection_controls.html", {
         "issue": updated_issue, "collection_notice": notice,
     })
@@ -1042,6 +1048,7 @@ def specimen_detail(request, pk):
             return HttpResponseBadRequest()
 
     present = set(specimen.photos.values_list("side", flat=True))
+    specimen.preview_side = next((side for side in CoinSpecimenPhoto.Side.values if side in present), None)
     return render(request, "coins/collection_specimen.html", {
         "specimen": specimen,
         "can_sell": can_sell,
