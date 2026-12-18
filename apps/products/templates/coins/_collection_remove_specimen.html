@@ -9,6 +9,7 @@
     {% endif %}
     <form method="post" action="{% if remove_action_url %}{{ remove_action_url }}{% else %}?{{ query }}&amp;page={{ page.number|unlocalize }}{% endif %}"{% if checklist_remove %} data-collection-action{% endif %}>
       {% csrf_token %}
+      {% if remove_issue_id %}<input type="hidden" name="issue" value="{{ remove_issue_id|unlocalize }}">{% endif %}
       {% if compact_remove %}<input type="hidden" name="action" value="remove_specimen">{% endif %}
       {% if single_specimen %}
         <input type="hidden" name="specimen_id" value="{{ single_specimen.pk|unlocalize }}">

@@ -898,10 +898,36 @@ def inventory_export(request):
 @never_cache
 def quick_add(request, pk):
     issue = get_object_or_404(CoinIssue, pk=pk, coin_type__isnull=False)
+    return update_type_collection(request, issue)
+
+
+@login_required(login_url="users:login")
+@require_POST
+@never_cache
+def type_collection_action(request, type_id):
+    try:
+        issue_id = CollectionAction.base_fields["issue"].clean(request.POST.get("issue"))
+    except forms.ValidationError:
+        return HttpResponseBadRequest()
+    issue = get_object_or_404(CoinIssue, pk=issue_id, coin_type_id=type_id)
+    return update_type_collection(request, issue)
+
+
+def update_type_collection(request, issue):
+    fragment = (
+        request.POST.get("response") == "collection_controls"
+        or request.headers.get("X-Collection-Fragment") == "type"
+    )
+    collection_notice = ""
     if request.POST.get("action") == "remove_specimen":
-        error = remove_specimen(request, issue.specimens.all())
-        if error is not None:
-            return error
+        form = RemoveSpecimenForm(request.POST)
+        if not form.is_valid():
+            return HttpResponseBadRequest()
+        deleted, _ = issue.specimens.filter(owner=request.user, pk=form.cleaned_data["specimen_id"]).delete()
+        if not deleted:
+            if not fragment:
+                return HttpResponseNotFound()
+            collection_notice = "Выбранного экземпляра уже нет в этой строке. Счётчик обновлён."
     elif "expected_count" in request.POST:
         try:
             expected_count = forms.IntegerField(min_value=1, max_value=2**63 - 1).clean(
@@ -912,9 +938,11 @@ def quick_add(request, pk):
         add_specimen_at_count(issue, request.user, expected_count)
     else:
         add_first_specimen(issue, request.user)
-    if request.POST.get("response") == "collection_controls" or request.headers.get("X-Collection-Fragment") == "type":
-        updated_issue = with_specimen_controls(CoinIssue.objects.filter(pk=pk), request.user).get()
-        response = render(request, "coins/_type_collection_controls.html", {"issue": updated_issue})
+    if fragment:
+        updated_issue = with_specimen_controls(CoinIssue.objects.filter(pk=issue.pk), request.user).get()
+        response = render(request, "coins/_type_collection_controls.html", {
+            "issue": updated_issue, "collection_notice": collection_notice,
+        })
         response.headers["X-Collection-Fragment"] = "type"
         return response
     return redirect(reverse("coin_type", args=[issue.coin_type_id]) + f"#issue-{issue.pk}")

@@ -7,7 +7,7 @@ from django.db.models import Case, Count, F, IntegerField, Max, Min, Q, When
 from django.shortcuts import get_object_or_404, render
 from django.utils.cache import patch_cache_control, patch_vary_headers
 
-from .coin_collection import with_specimen_controls
+from .coin_collection import type_collection_action, with_specimen_controls
 from .coin_denominations import denomination_name_order, denomination_value
 from .coin_flags import COUNTRY_FLAGS
 from .coin_photos import COMBINED_PHOTO_SIDE, coin_face_cover, coin_photos
@@ -315,6 +315,9 @@ def period_detail(request, country_slug, period_slug):
 
 
 def type_detail(request, pk):
+    if request.method == "POST":
+        return type_collection_action(request, pk)
+
     coin_type = get_object_or_404(
         CoinType.objects.select_related("denomination__currency_system__period__country__continent"),
         pk=pk,
