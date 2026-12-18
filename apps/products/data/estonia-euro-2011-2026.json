@@ -1,0 +1,2019 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 61",
+      "fields": {
+        "title": "1 евроцент · Карта Эстонии · 2011–2022",
+        "source_url": "https://en.ucoin.net/coin/estonia-1-euro-cent-2011-2022/?tid=9074",
+        "category": "1",
+        "issue_range": "2011–2022",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Карта Эстонии, надпись EESTI, год чеканки и двенадцать звёзд ЕС.",
+        "obverse_legend": "EESTI · год чеканки",
+        "obverse_designer": "Лембит Лыхмус",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "1 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Лиссабон — Португальский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Карта Эстонии · 2022",
+            "mintage_unc": 10000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "fields": {
+            "title": "1 евроцент · Карта Эстонии · 2019",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "1 евроцент · Карта Эстонии · 2018",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Numista отмечает разновидность с крупными звёздами. В таблице приведена разбивка тиража по uCoin."
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "1 евроцент · Карта Эстонии · 2017",
+            "mintage_unc": 29000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Eesti Pank указал 9 000 000 монет в первой партии 2017 года. В графе UNC приведён тираж года по uCoin."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Карта Эстонии · 2016",
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "1 евроцент · Карта Эстонии · 2015",
+            "mintage_unc": 14000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Карта Эстонии · 2012",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "1 евроцент · Карта Эстонии · 2011",
+            "mintage_unc": 32000000,
+            "mintage_bu": 50000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/km-61-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/et/Estonia_1cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/et.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/km-61-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756732/766b6c944f4dee9426ba88a8fd71a657/472B63F073F071307366337C94F8C870/euro-muenzen-1-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 62",
+      "fields": {
+        "title": "2 евроцента · Карта Эстонии · 2011–2022",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-cent-2011-2022/?tid=9075",
+        "category": "1",
+        "issue_range": "2011–2022",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с продольной канавкой",
+        "obverse_description": "Карта Эстонии, надпись EESTI, год чеканки и двенадцать звёзд ЕС.",
+        "obverse_legend": "EESTI · год чеканки",
+        "obverse_designer": "Лембит Лыхмус",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "2 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Лиссабон — Португальский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Карта Эстонии · 2022",
+            "mintage_unc": 10000000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Карта Эстонии · 2021",
+            "mintage_unc": 8000000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "2 евроцента · Карта Эстонии · 2020",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "2 евроцента · Карта Эстонии · 2018",
+            "mintage_unc": 8495000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "2 евроцента · Карта Эстонии · 2017",
+            "mintage_unc": 9000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Eesti Pank указал 4 000 000 монет в первой партии 2017 года. В графе UNC приведён тираж года по uCoin."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Карта Эстонии · 2016",
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евроцента · Карта Эстонии · 2015",
+            "mintage_unc": 17119500,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Карта Эстонии · 2012",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "2 евроцента · Карта Эстонии · 2011",
+            "mintage_unc": 30000000,
+            "mintage_bu": 50000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/km-62-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/et/Estonia_2cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/et.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/km-62-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756728/4cfbd8c695737b770e4285e8c054ce84/472B63F073F071307366337C94F8C870/euro-muenzen-2-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 63",
+      "fields": {
+        "title": "5 евроцентов · Карта Эстонии · 2011–2023",
+        "source_url": "https://en.ucoin.net/coin/estonia-5-euro-cent-2011-2023/?tid=9076",
+        "category": "1",
+        "issue_range": "2011–2023",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Карта Эстонии, надпись EESTI, год чеканки и двенадцать звёзд ЕС.",
+        "obverse_legend": "EESTI · год чеканки",
+        "obverse_designer": "Лембит Лыхмус",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "5 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "",
+          "fields": {
+            "title": "5 евроцентов · Карта Эстонии · 2023",
+            "mintage_unc": 5600000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Лиссабон — Португальский монетный двор",
+          "fields": {
+            "title": "5 евроцентов · Карта Эстонии · 2022",
+            "mintage_unc": 4200000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "5 евроцентов · Карта Эстонии · 2018",
+            "mintage_unc": 4495000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "5 евроцентов · Карта Эстонии · 2017",
+            "mintage_unc": 4550000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Карта Эстонии · 2016",
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "5 евроцентов · Карта Эстонии · 2011",
+            "mintage_unc": 30000000,
+            "mintage_bu": 50000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/km-63-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/et/Estonia_5cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/et.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/km-63-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756724/8542b78b483fc782e494f96debaafa42/472B63F073F071307366337C94F8C870/euro-muenzen-5-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 64",
+      "fields": {
+        "title": "10 евроцентов · Карта Эстонии · 2011–2023",
+        "source_url": "https://en.ucoin.net/coin/estonia-10-euro-cent-2011-2023/?tid=9077",
+        "category": "1",
+        "issue_range": "2011–2023",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "thickness_mm": "1.93",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Карта Эстонии, надпись EESTI, год чеканки и двенадцать звёзд ЕС.",
+        "obverse_legend": "EESTI · год чеканки",
+        "obverse_designer": "Лембит Лыхмус",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "10 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "",
+          "fields": {
+            "title": "10 евроцентов · Карта Эстонии · 2023",
+            "mintage_unc": 4200000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Лиссабон — Португальский монетный двор",
+          "fields": {
+            "title": "10 евроцентов · Карта Эстонии · 2022",
+            "mintage_unc": 2800000,
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "10 евроцентов · Карта Эстонии · 2018",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Карта Эстонии · 2016",
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "10 евроцентов · Карта Эстонии · 2011",
+            "mintage_unc": 30000000,
+            "mintage_bu": 50000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/km-64-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/et/Estonia_10cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/et.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/km-64-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756720/a8ef101239fa11e65e2f6abe76c5488d/472B63F073F071307366337C94F8C870/euro-muenzen-10-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 65",
+      "fields": {
+        "title": "20 евроцентов · Карта Эстонии · 2011–2023",
+        "source_url": "https://en.ucoin.net/coin/estonia-20-euro-cent-2011-2023/?tid=9078",
+        "category": "1",
+        "issue_range": "2011–2023",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "thickness_mm": "2.14",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с семью выемками",
+        "obverse_description": "Карта Эстонии, надпись EESTI, год чеканки и двенадцать звёзд ЕС.",
+        "obverse_legend": "EESTI · год чеканки",
+        "obverse_designer": "Лембит Лыхмус",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "20 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Карта Эстонии · 2023",
+            "mintage_unc": 4890000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Лиссабон — Португальский монетный двор",
+          "fields": {
+            "title": "20 евроцентов · Карта Эстонии · 2022",
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Карта Эстонии · 2021",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "fields": {
+            "title": "20 евроцентов · Карта Эстонии · 2020",
+            "mintage_unc": 1500000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "20 евроцентов · Карта Эстонии · 2018",
+            "mintage_unc": 3995000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "20 евроцентов · Карта Эстонии · 2017",
+            "mintage_unc": 3250000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Карта Эстонии · 2016",
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "20 евроцентов · Карта Эстонии · 2011",
+            "mintage_unc": 25000000,
+            "mintage_bu": 50000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/km-65-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/et/Estonia_20cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/et.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/km-65-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756716/9af91f8aeec3f1c85646e1a9457d4742/472B63F073F071307366337C94F8C870/euro-muenzen-20-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 66",
+      "fields": {
+        "title": "50 евроцентов · Карта Эстонии · 2011–2022",
+        "source_url": "https://en.ucoin.net/coin/estonia-50-euro-cent-2011-2022/?tid=9079",
+        "category": "1",
+        "issue_range": "2011–2022",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "thickness_mm": "2.38",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Карта Эстонии, надпись EESTI, год чеканки и двенадцать звёзд ЕС.",
+        "obverse_legend": "EESTI · год чеканки",
+        "obverse_designer": "Лембит Лыхмус",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "50 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Лиссабон — Португальский монетный двор",
+          "fields": {
+            "title": "50 евроцентов · Карта Эстонии · 2022",
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "50 евроцентов · Карта Эстонии · 2018",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Карта Эстонии · 2016",
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "50 евроцентов · Карта Эстонии · 2011",
+            "mintage_unc": 20000000,
+            "mintage_bu": 50000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/km-66-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/et/Estonia_50cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/et.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/km-66-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756712/6d7370b2db57a34db1876044982f9f34/472B63F073F071307366337C94F8C870/euro-muenzen-50-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 67",
+      "fields": {
+        "title": "1 евро · Карта Эстонии · 2011–2022",
+        "source_url": "https://en.ucoin.net/coin/estonia-1-euro-2011-2022/?tid=9080",
+        "category": "1",
+        "issue_range": "2011–2022",
+        "metal": "Биметалл: центр — никель с медно-никелевым покрытием, кольцо — никелевая латунь",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "thickness_mm": "2.33",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "obverse_description": "Карта Эстонии, надпись EESTI, год чеканки и двенадцать звёзд ЕС.",
+        "obverse_legend": "EESTI · год чеканки",
+        "obverse_designer": "Лембит Лыхмус",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "1 EURO · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Лиссабон — Португальский монетный двор",
+          "fields": {
+            "title": "1 евро · Карта Эстонии · 2022",
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "1 евро · Карта Эстонии · 2018",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Карта Эстонии · 2016",
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "1 евро · Карта Эстонии · 2011",
+            "mintage_unc": 16000000,
+            "mintage_bu": 50000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/km-67-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/et/Estonia_1Euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/et.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/km-67-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756708/8d426b56ecb8e14a25acfcdefbeae3a9/472B63F073F071307366337C94F8C870/euro-muenzen-1-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 68",
+      "fields": {
+        "title": "2 евро · Карта Эстонии · 2011–2023",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2011-2023/?tid=9081",
+        "category": "1",
+        "issue_range": "2011–2023",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Карта Эстонии, надпись EESTI, год чеканки и двенадцать звёзд ЕС.",
+        "obverse_legend": "EESTI · год чеканки",
+        "obverse_designer": "Лембит Лыхмус",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "",
+          "fields": {
+            "title": "2 евро · Карта Эстонии · 2023",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Лиссабон — Португальский монетный двор",
+          "fields": {
+            "title": "2 евро · Карта Эстонии · 2022",
+            "mintage_bu": 7500
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "2 евро · Карта Эстонии · 2018",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Карта Эстонии · 2016",
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "2 евро · Карта Эстонии · 2011",
+            "mintage_unc": 11000000,
+            "mintage_bu": 50000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/km-68-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/et/Estonia_2Euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/et.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/km-68-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/km-68-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 70",
+      "fields": {
+        "title": "2 евро · 10 лет наличному евро · 2012",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2012/?tid=14191",
+        "category": "2",
+        "issue_range": "2012",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Знак евро на фоне земного шара. Люди, корабль, завод и ветрогенераторы обозначают сферы применения единой валюты.",
+        "obverse_legend": "2002 · 2012 · EESTI",
+        "obverse_designer": "Хельмут Андекслингер",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2012,
+          "mint": "Берлин — Государственный монетный двор",
+          "fields": {
+            "title": "2 евро · 10 лет наличному евро · 2012",
+            "mintage_unc": 2000000,
+            "mintage_note": "Дата выпуска в обращение — 02.01.2012."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/km-70-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/styles/large/public/2021-06/eurosula10.png?itok=QyzptWSq",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/km-70-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/km-70-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "2 евро · 30 лет флагу Европейского союза · 2015",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2015/?tid=52608",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Двенадцать стилизованных фигур окружают флаг Европейского союза.",
+        "obverse_legend": "1985 - 2015 · EESTI",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 30 лет флагу Европейского союза · 2015",
+            "mintage_unc": 346500,
+            "mintage_bu": 3500,
+            "mintage_note": "Дата выпуска в обращение — 10.12.2015."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-100-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/joint_comm_2015_Estonia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-100-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-100-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 101",
+      "fields": {
+        "title": "2 евро · 100 лет со дня рождения Пауля Кереса · 2016",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2016/?tid=52838",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Портрет эстонского шахматиста Пауля Кереса и шахматные фигуры.",
+        "obverse_legend": "2016 · EESTI · PAUL KERES",
+        "obverse_designer": "Рихо Луусе",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 100 лет со дня рождения Пауля Кереса · 2016",
+            "mintage_unc": 495000,
+            "mintage_bu": 5000,
+            "mintage_note": "Дата выпуска в обращение — 07.01.2016."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-101-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_estonia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-101-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-101-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 102",
+      "fields": {
+        "title": "2 евро · Путь Эстонии к независимости · 2017",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2017/?tid=71836",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Изогнутый ствол дуба символизирует путь к независимости. Выпуск посвящён событиям 1917 года и Земскому совету.",
+        "obverse_legend": "1917 · 2017 · EESTI · MAAPÄEV",
+        "obverse_designer": "Яан Меристо",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · Путь Эстонии к независимости · 2017",
+            "mintage_unc": 1490000,
+            "mintage_bu": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-102-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017/comm_2017_Estonia_Independence.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-102-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-102-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 103",
+      "fields": {
+        "title": "2 евро · 100 лет независимости стран Балтии · 2018",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2018/?tid=75405",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Три переплетённые ленты обозначают общую историю Эстонии, Латвии и Литвы. Над ними помещены гербы трёх государств.",
+        "obverse_legend": "2018 · EESTI",
+        "obverse_designer": "Юстас Петрулис",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 100 лет независимости стран Балтии · 2018",
+            "mintage_unc": 485000,
+            "mintage_bu": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-103-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018/comm_2018_estonia_joint.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-103-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-103-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 104",
+      "fields": {
+        "title": "2 евро · 100 лет Эстонской Республике · 2018",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2018/?tid=75815",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Юбилейный знак объединяет числа 18 и 100, отсылая к 1918 году и столетию республики.",
+        "obverse_legend": "2018 · EESTI · SADA AASTAT EESTI VABARIIKI",
+        "obverse_designer": "Меэлис Опман, Ионель Лехари",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 100 лет Эстонской Республике · 2018",
+            "mintage_unc": 1302800,
+            "mintage_bu": 15000,
+            "mintage_note": "Дата выпуска в обращение — 19.02.2018."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-104-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/styles/large/public/2021-06/ev100.png?itok=THlRVoWQ",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-104-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-104-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 105",
+      "fields": {
+        "title": "2 евро · 150 лет Эстонскому празднику песни · 2019",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2019/?tid=84888",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Хор и фигура дирижёра в центре композиции. Сюжет посвящён традиции певческих праздников и первому празднику 1869 года.",
+        "obverse_legend": "2019 · EESTI · LAULUPIDU 150",
+        "obverse_designer": "Грете-Лизетте Гульбис",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 150 лет Эстонскому празднику песни · 2019",
+            "mintage_unc": 987500,
+            "mintage_bu": 12500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-105-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019/comm_2019_et_150yrSongfestival.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-105-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-105-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 106",
+      "fields": {
+        "title": "2 евро · 100 лет эстоноязычному Тартускому университету · 2019",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2019/?tid=87534",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Главное здание Тартуского университета. Выпуск отмечает столетие перехода университета на эстонский язык в 1919 году.",
+        "obverse_legend": "2019 · EESTI · RAHVUSÜLIKOOL 100 · UNIVERSITAS TARTUENSIS 1632",
+        "obverse_designer": "Ивар Сакк",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 100 лет эстоноязычному Тартускому университету · 2019",
+            "mintage_unc": 981500,
+            "mintage_bu": 18500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-106-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2021-05/ty.png",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-106-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-106-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 107",
+      "fields": {
+        "title": "2 евро · 200 лет открытию Антарктиды · 2020",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2020/?tid=91230",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Парусное судно экспедиции Фаддея Беллинсгаузена и имя мореплавателя.",
+        "obverse_legend": "2020 · ANTARKTIKA 200 · EESTI · Fabian Gottlieb von Bellingshausen",
+        "obverse_designer": "Тийу Пирско, Мати Веэрметс",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 200 лет открытию Антарктиды · 2020",
+            "mintage_unc": 740000,
+            "mintage_bu": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-107-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020/comm_2020_et_bicdiscAnt.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-107-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-107-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 108",
+      "fields": {
+        "title": "2 евро · 100 лет Тартускому мирному договору · 2020",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2020/?tid=91514",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Стилизованное дерево. Выпуск посвящён договору, подписанному 2 февраля 1920 года.",
+        "obverse_legend": "02.02.2020 · EESTI · TARTU RAHU",
+        "obverse_designer": "Ивар Сакк",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 100 лет Тартускому мирному договору · 2020",
+            "mintage_unc": 990000,
+            "mintage_bu": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-108-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020/comm_2020_et_centTartuPeaceTreaty.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-108-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-108-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 109",
+      "fields": {
+        "title": "2 евро · Финно-угорские народы · 2021",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2021/?tid=107432",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Мотив наскального рисунка с водоплавающей птицей, связанный с мифологией финно-угорских народов.",
+        "obverse_legend": "2021 · EESTI · FENNO-UGRIA",
+        "obverse_designer": "Ал Палдрок, Мадис Пылдсаар",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · Финно-угорские народы · 2021",
+            "mintage_unc": 988000,
+            "mintage_bu": 12000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-109-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2021-07/soomeugr_trns.png",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-109-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-109-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 110",
+      "fields": {
+        "title": "2 евро · Волк — национальное животное Эстонии · 2021",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2021/?tid=107433",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Силуэт воющего волка и сосновый лес.",
+        "obverse_legend": "CANIS LUPUS · EESTI · 2021",
+        "obverse_designer": "Мария Меос",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · Волк — национальное животное Эстонии · 2021",
+            "mintage_unc": 988000,
+            "mintage_bu": 12000,
+            "mintage_note": "Дата выпуска в обращение — 20.10.2021."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-110-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2021-10/rahvusloom_hunt.png",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-110-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-110-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 111",
+      "fields": {
+        "title": "2 евро · 150 лет Обществу эстонских литераторов · Без даты (2022)",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2022/?tid=126991",
+        "category": "2",
+        "issue_range": "Без даты (2022)",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Типографическая композиция с названием общества и высказыванием Якоба Хурта о духовном величии.",
+        "obverse_legend": "150 EESTI KIRJAMEESTE SELTS · 2022 1872 · KUI ME EI SAA SUUREKS RAHVAARVULT PEAME SAAMA SUUREKS VAIMULT",
+        "obverse_designer": "Рихо Луусе",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "2 евро · 150 лет Обществу эстонских литераторов · 2022",
+            "mintage_unc": 990000,
+            "mintage_bu": 10000,
+            "mintage_note": "Дата выпуска в обращение — 09.03.2022. Eesti Pank указывает общий тираж 1 000 000. Отдельный выпуск Proof не подтверждён."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-111-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2022-03/ekms150.png",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-111-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-111-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 112",
+      "fields": {
+        "title": "2 евро · 35 лет программе Erasmus · 2022",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2022/?tid=128466",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Портрет Эразма Роттердамского и геометрические линии, образующие число 35.",
+        "obverse_legend": "1987–2022 · EESTI · ERASMUSE PROGRAMM · J.J.",
+        "obverse_designer": "Хоакин Хименес",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 35 лет программе Erasmus · 2022",
+            "mintage_unc": 988000,
+            "mintage_bu": 12000,
+            "mintage_note": "Дата выпуска в обращение — 01.07.2022."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-112-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2022-07/erasmus_trn.png",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-112-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-112-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 113",
+      "fields": {
+        "title": "2 евро · Украина и свобода · 2022",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2022/?tid=136355",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Девушка держит птицу. Рядом изображён колос и помещён девиз SLAVA UKRAINI.",
+        "obverse_legend": "2022 · EESTI · SLAVA UKRAINI",
+        "obverse_designer": "Дарья Титова",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "fields": {
+            "title": "2 евро · Украина и свобода · 2022",
+            "mintage_bu": 40000,
+            "mintage_note": "Монеты в карточках по uCoin. Партия для обращения приведена отдельной строкой."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "2 евро · Украина и свобода · 2022",
+            "mintage_unc": 2000000,
+            "mintage_note": "Дата выпуска в обращение — 29.11.2022."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-113-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2022-12/ukr_transparent.png",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-113-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-113-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 114",
+      "fields": {
+        "title": "2 евро · Деревенская ласточка — национальная птица Эстонии · 2023",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2023/?tid=145291",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Силуэт деревенской ласточки и её латинское название Hirundo rustica.",
+        "obverse_legend": "HIRUNDO RUSTICA · EESTI · 2023",
+        "obverse_designer": "Каупо Кангро",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · Деревенская ласточка — национальная птица Эстонии · 2023",
+            "mintage_unc": 988000,
+            "mintage_bu": 12000,
+            "mintage_note": "Дата выпуска в обращение — 12.05.2023."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-114-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2023-05/paasuke_transparent.png",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-114-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-114-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 115",
+      "fields": {
+        "title": "2 евро · Василёк — национальный цветок Эстонии · 2024",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2024/?tid=161046",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Соцветие василька.",
+        "obverse_legend": "2024 · CENTAUREA CYANUS · EESTI",
+        "obverse_designer": "Каупо Кангро",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "fields": {
+            "title": "2 евро · Василёк — национальный цветок Эстонии · 2024",
+            "mintage_unc": 988000,
+            "mintage_bu": 12000,
+            "mintage_note": "Дата выпуска в обращение — 21.05.2024."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-115-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2024-05/rukkilill_trns1.png",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-115-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-115-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 116",
+      "fields": {
+        "title": "2 евро · 500 лет эстонской книге · 2025",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2025/?tid=173840",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Четыре стилизованные книги образуют букву E. Даты 1525 и 2025 отмечают 500-летие первого печатного текста на эстонском языке.",
+        "obverse_legend": "1525 · 2025 · EESTI RAAMAT 500",
+        "obverse_designer": "Светлин Балездров",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · 500 лет эстонской книге · 2025",
+            "mintage_unc": 841500,
+            "mintage_bu": 8500,
+            "mintage_note": "Дата выпуска в обращение — 30.01.2025. По отчёту Eesti Pank, из 850 000 монет 8 500 выпущено в карточках BU."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-116-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2025-02/eestiraamat500-1.png",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/notes-coins/2e-commemorative-coins",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-116-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-116-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-308",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 117",
+      "fields": {
+        "title": "2 евро · Сипсик · 2026",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-euro-2026/?tid=192555",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Тряпичная кукла Сипсик, персонаж детских книг Эно Рауда.",
+        "obverse_legend": "2026 · EESTI · SIPSIK",
+        "obverse_designer": "Ивар Сакк",
+        "reverse_description": "Номинал, карта Европы и звёзды ЕС.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "EESTI · EESTI, одна надпись перевёрнута"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "fields": {
+            "title": "2 евро · Сипсик · 2026",
+            "mintage_unc": 983000,
+            "mintage_bu": 17000,
+            "mintage_note": "Дата выпуска в обращение — 05.06.2026. Из 1 000 000 монет 17 000 упаковано в карточки. Две партии по 8 500 входят в общий тираж (Eesti Pank, 31.07.2026)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-117-obverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2026-05/sipsik_front.jpg",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/museum/products/2-euro-commemorative-coin-coin-dedicated-sipsik",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/estonia/euro-2011-2026/uc-117-reverse.jpg",
+          "source": "https://haldus.eestipank.ee/sites/default/files/2026-05/sipsik_back.jpg",
+          "credit": "Eesti Pank",
+          "terms_url": "https://www.eestipank.ee/en/museum/products/2-euro-commemorative-coin-coin-dedicated-sipsik",
+          "terms": "Условия использования указаны у источника."
+        },
+        "edge": {
+          "path": "coins/estonia/euro-2011-2026/uc-117-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623572/eed778c189a7eddf6e28264bb3a66afe/472B63F073F071307366337C94F8C870/estland-data.png",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/estonia-623554",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте эстонских монет 2 евро."
+        }
+      }
+    }
+  ]
+}
