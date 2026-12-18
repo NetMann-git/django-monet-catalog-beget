@@ -1,0 +1,52 @@
+{% extends "coins/collection_base.html" %}
+{% load l10n %}
+{% block title %}Дубли в коллекции{% endblock %}
+{% block content %}
+<h1>Дубли</h1>
+{% include "coins/_collection_tabs.html" %}
+{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
+{% for issue in page %}
+  <section class="coin-detail__panel" id="duplicate-{{ issue.pk|unlocalize }}">
+    <h2>{{ issue.coin_type.title|default:issue.title }}</h2>
+    <p>{{ issue.coin_type.denomination.currency_system.period.country.name|default:issue.issuer }} · {{ issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if issue.mint %} · {{ issue.mint }}{% endif %}{% if issue.variety %} · {{ issue.variety }}{% endif %}</p>
+    <div class="coin-collection__duplicate-grid">
+      {% for specimen in issue.duplicates %}
+        <article class="coin-collection__duplicate">
+          <h3><a href="{% url 'coin_collection_specimen' specimen.pk %}">Экземпляр №{{ specimen.pk|unlocalize }}</a></h3>
+          {% if specimen.preview_sides %}
+            <div class="coin-collection__duplicate-photos">
+              {% for side, label in specimen.preview_sides %}
+                {% url 'coin_collection_specimen_photo' specimen.pk side as photo_url %}
+                <a href="{{ photo_url }}"><img src="{{ photo_url }}" alt="{{ label }} экземпляра №{{ specimen.pk|unlocalize }}" width="90" height="90" loading="lazy" decoding="async"></a>
+              {% endfor %}
+            </div>
+          {% else %}
+            <p>Фото не добавлено.</p>
+          {% endif %}
+          <p>Сохранность {{ specimen.get_condition_display|default:"не указана" }}{% if specimen.finish %} · {{ specimen.get_finish_display }}{% endif %}</p>
+          <form method="post" class="coin-collection__form">
+            {% csrf_token %}
+            <input type="hidden" name="specimen_id" value="{{ specimen.pk|unlocalize }}">
+            <label for="intent-{{ specimen.pk|unlocalize }}">Личная отметка</label>
+            <select id="intent-{{ specimen.pk|unlocalize }}" name="intent">
+              {% for value, label in intent_choices %}
+                <option value="{{ value }}"{% if specimen.intent == value %} selected{% endif %}>{{ label }}</option>
+              {% endfor %}
+            </select>
+            <button type="submit" class="coin-collection__button">Сохранить отметку</button>
+          </form>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+{% empty %}
+  <p>В коллекции пока нет выпусков с несколькими экземплярами.</p>
+{% endfor %}
+{% if page.has_other_pages %}
+  <nav class="coin-collection__actions" aria-label="Страницы дублей">
+    {% if page.has_previous %}<a href="?page={{ page.previous_page_number|unlocalize }}">Назад</a>{% endif %}
+    <span>Страница {{ page.number }} из {{ page.paginator.num_pages }}</span>
+    {% if page.has_next %}<a href="?page={{ page.next_page_number|unlocalize }}">Далее</a>{% endif %}
+  </nav>
+{% endif %}
+{% endblock %}

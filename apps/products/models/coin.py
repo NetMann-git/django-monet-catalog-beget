@@ -124,6 +124,12 @@ class CoinSpecimen(models.Model):
         BU = "BU", "BU"
         PROOF = "PROOF", "Proof"
 
+    class Intent(models.TextChoices):
+        NONE = "", "Без отметки"
+        EXCHANGE = "exchange", "На обмен"
+        SALE = "sale", "На продажу"
+
+    intent = models.CharField("Личная отметка", max_length=8, choices=Intent.choices, blank=True, default=Intent.NONE)
     owner = models.ForeignKey(
         settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="coin_specimens",
         verbose_name="Владелец", null=True, blank=True,

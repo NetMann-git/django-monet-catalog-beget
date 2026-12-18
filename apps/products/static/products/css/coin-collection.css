@@ -350,3 +350,30 @@
 .coin-collection__specimen-choice small {
   display: block;
 }
+
+.coin-collection__duplicate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .75rem;
+}
+
+.coin-collection__duplicate {
+  padding: .8rem;
+  border: 1px solid currentColor;
+  border-radius: .4rem;
+}
+
+.coin-collection__duplicate h3 {
+  margin-block-start: 0;
+}
+
+.coin-collection__duplicate-photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+.coin-collection__duplicate-photos img {
+  display: block;
+  object-fit: contain;
+}

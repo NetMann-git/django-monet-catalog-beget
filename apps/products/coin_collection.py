@@ -358,10 +358,10 @@ def attach_specimen_previews(specimens):
     ).values_list("specimen_id", "side"):
         photo_sides.setdefault(specimen_id, set()).add(side)
     for specimen in specimens:
-        specimen.preview_side = next(
-            (side for side in CoinSpecimenPhoto.Side.values if side in photo_sides.get(specimen.pk, ())),
-            None,
-        )
+        specimen.preview_sides = [
+            (side, label) for side, label in CoinSpecimenPhoto.Side.choices if side in photo_sides.get(specimen.pk, ())
+        ]
+        specimen.preview_side = specimen.preview_sides[0][0] if specimen.preview_sides else None
 
 
 def with_specimen_controls(issues, owner):
@@ -1348,6 +1348,48 @@ def exchange_detail(request, pk):
         "date_form": date_form,
         "exchange_revision": exchange.given.updated_at.isoformat(),
     }, status=422 if date_form.errors else 200)
+
+
+class SpecimenIntentForm(forms.Form):
+    specimen_id = forms.IntegerField(min_value=1, max_value=2**63 - 1)
+    intent = forms.ChoiceField(choices=CoinSpecimen.Intent.choices, required=False)
+
+
+@login_required(login_url="users:login")
+@require_http_methods(["GET", "HEAD", "POST"])
+@never_cache
+def duplicates(request):
+    active = CoinSpecimen.objects.filter(
+        owner=request.user, sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False,
+    )
+    duplicate_ids = active.order_by().values("issue_id").annotate(total=Count("pk")).filter(total__gt=1)
+    if request.method == "POST":
+        form = SpecimenIntentForm(request.POST)
+        if "intent" not in request.POST or not form.is_valid():
+            return HttpResponseBadRequest()
+        with transaction.atomic():
+            get_user_model().objects.select_for_update().get(pk=request.user.pk)
+            specimen = get_object_or_404(
+                active.select_for_update(), pk=form.cleaned_data["specimen_id"],
+                issue_id__in=duplicate_ids.values("issue_id"),
+            )
+            specimen.intent = form.cleaned_data["intent"]
+            specimen.save(update_fields=["intent", "updated_at"])
+        url = reverse("coin_collection_duplicates")
+        page_query = "?" + urlencode({"page": request.GET["page"]}) if request.GET.get("page") else ""
+        messages.success(request, "Отметка экземпляра сохранена.")
+        return redirect(f"{url}{page_query}#duplicate-{specimen.issue_id}")
+
+    issues = CoinIssue.objects.filter(pk__in=duplicate_ids.values("issue_id")).select_related(
+        "coin_type", ISSUE_PERIOD + "__country",
+    ).prefetch_related(Prefetch("specimens", queryset=active.order_by("pk"), to_attr="duplicates"))
+    page = Paginator(issues.order_by("coin_type__title", F("year").desc(nulls_last=True), "pk"), 15).get_page(
+        request.GET.get("page"),
+    )
+    attach_specimen_previews([entry for issue in page for entry in issue.duplicates])
+    return render(request, "coins/collection_duplicates.html", {
+        "page": page, "duplicates_tab": True, "intent_choices": CoinSpecimen.Intent.choices,
+    })
 
 
 @never_cache
