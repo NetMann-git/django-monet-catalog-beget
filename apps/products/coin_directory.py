@@ -3,15 +3,15 @@ from collections import Counter
 
 from django.core.paginator import Paginator
 from django.http import JsonResponse
-from django.db.models import Case, Count, F, IntegerField, Max, Min, Prefetch, Q, When
+from django.db.models import Case, Count, F, IntegerField, Max, Min, Q, When
 from django.shortcuts import get_object_or_404, render
 from django.utils.cache import patch_cache_control, patch_vary_headers
 
-from .coin_collection import with_collection_status
+from .coin_collection import with_specimen_controls
 from .coin_denominations import denomination_name_order, denomination_value
 from .coin_flags import COUNTRY_FLAGS
 from .coin_photos import COMBINED_PHOTO_SIDE, coin_face_cover, coin_photos
-from .models import CoinIssue, CoinSpecimen, CoinType, Continent, Country, Period
+from .models import CoinIssue, CoinType, Continent, Country, Period
 
 
 def period_order(period):
@@ -322,12 +322,7 @@ def type_detail(request, pk):
     period = coin_type.denomination.currency_system.period
     issue_queryset = coin_type.issues.order_by(F("year").desc(nulls_last=True), "mint", "variety", "pk")
     if request.user.is_authenticated:
-        issue_queryset = with_collection_status(issue_queryset, request.user).prefetch_related(Prefetch(
-            "specimens", queryset=CoinSpecimen.objects.filter(owner=request.user).only(
-                "issue_id", "condition", "purchase_date",
-            ).order_by("pk"),
-            to_attr="removable_specimens",
-        ))
+        issue_queryset = with_specimen_controls(issue_queryset, request.user)
     issues = list(issue_queryset)
     photos = list(coin_photos(coin_type, period))
     side_photos = {}

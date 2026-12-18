@@ -1,0 +1,26 @@
+{% load l10n %}
+<div data-type-collection-controls>
+  {% if user.is_authenticated %}
+    {% if issue.owned_count %}
+      <a href="{% url 'coin_collection_issue' issue.pk %}">Есть · {{ issue.owned_count }} экз.</a>
+      <div class="coin-collection__quick-actions coin-collection__type-actions">
+        {% url 'coin_collection_add' issue.pk as action_url %}
+        <form method="post" action="{{ action_url }}">
+          {% csrf_token %}
+          <input type="hidden" name="expected_count" value="{{ issue.owned_count|unlocalize }}">
+          <button class="coin-collection__button coin-collection__stepper" type="submit"
+                  title="Добавить экземпляр" aria-label="Добавить экземпляр">+</button>
+        </form>
+        {% include "coins/_collection_remove_specimen.html" with removable_specimens=issue.removable_specimens remove_action_url=action_url compact_remove=True %}
+      </div>
+    {% else %}
+      <form method="post" action="{% url 'coin_collection_add' issue.pk %}">
+        {% csrf_token %}
+        <button class="coin-collection__button" type="submit">Добавить</button>
+      </form>
+      <a href="{% url 'coin_collection_issue' issue.pk %}">{% if issue.wanted %}Хочу ✓{% else %}К выпуску{% endif %}</a>
+    {% endif %}
+  {% else %}
+    <a href="{% url 'users:login' %}?next={{ request.path|urlencode }}%23issue-{{ issue.pk|unlocalize }}">Войти</a>
+  {% endif %}
+</div>

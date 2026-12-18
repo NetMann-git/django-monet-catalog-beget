@@ -6,6 +6,9 @@
 {% block header %}{% include "home/_coin_header.html" %}{% endblock %}
 {% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block extra_head %}
+{% if user.is_authenticated %}
+<script src="{% static 'products/js/coin-type-collection.js' %}?v=241" defer></script>
+{% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}?v=160">
 <link rel="stylesheet" href="{% static 'products/css/coin-collection.css' %}?v=240">
@@ -97,29 +100,8 @@
                 <td>{% if issue.mintage_proof is not None %}{{ issue.mintage_proof|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_proof_unknown %}+{% else %}—{% endif %}</td>
                 {% if has_legacy_mintage %}<td>{{ issue.mintage|default_if_none:"—" }}</td>{% endif %}
                 <td>
-                  {% if user.is_authenticated %}
-                    {% if issue.owned_count %}
-                      <a href="{% url 'coin_collection_issue' issue.pk %}">Есть · {{ issue.owned_count }} экз.</a>
-                      <div class="coin-collection__quick-actions coin-collection__type-actions">
-                        {% url 'coin_collection_add' issue.pk as action_url %}
-                        <form method="post" action="{{ action_url }}">
-                          {% csrf_token %}
-                          <input type="hidden" name="expected_count" value="{{ issue.owned_count|unlocalize }}">
-                          <button class="coin-collection__button coin-collection__stepper" type="submit"
-                                  title="Добавить экземпляр" aria-label="Добавить экземпляр">+</button>
-                        </form>
-                        {% include "coins/_collection_remove_specimen.html" with removable_specimens=issue.removable_specimens remove_action_url=action_url compact_remove=True %}
-                      </div>
-                    {% else %}
-                      <form method="post" action="{% url 'coin_collection_add' issue.pk %}">
-                        {% csrf_token %}
-                        <button class="coin-collection__button" type="submit">Добавить</button>
-                      </form>
-                      <a href="{% url 'coin_collection_issue' issue.pk %}">{% if issue.wanted %}Хочу ✓{% else %}К выпуску{% endif %}</a>
-                    {% endif %}
-                  {% else %}
-                    <a href="{% url 'users:login' %}?next={{ request.path|urlencode }}%23issue-{{ issue.pk|unlocalize }}">Войти</a>
-                  {% endif %}
+                  {% include "coins/_type_collection_controls.html" %}
+                  {% if user.is_authenticated %}<p role="status" data-type-collection-status hidden></p>{% endif %}
                 </td>
               </tr>
             {% endfor %}

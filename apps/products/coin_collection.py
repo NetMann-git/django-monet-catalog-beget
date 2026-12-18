@@ -11,7 +11,7 @@ from django.contrib.auth import get_user_model
 from django.contrib.auth.decorators import login_required
 from django.core.paginator import Paginator
 from django.db import transaction
-from django.db.models import Count, Exists, F, FilteredRelation, OuterRef, Q, Sum
+from django.db.models import Count, Exists, F, FilteredRelation, OuterRef, Prefetch, Q, Sum
 from django.db.models.functions import Coalesce, TruncMonth
 from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseForbidden, HttpResponseNotFound, StreamingHttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
@@ -289,6 +289,15 @@ def with_collection_status(issues, owner):
         owned_count=Count("specimens", filter=Q(specimens__owner=owner)),
         wanted=Exists(CoinIssueWish.objects.filter(owner=owner, issue_id=OuterRef("pk"))),
     )
+
+
+def with_specimen_controls(issues, owner):
+    return with_collection_status(issues, owner).prefetch_related(Prefetch(
+        "specimens", queryset=CoinSpecimen.objects.filter(owner=owner).only(
+            "issue_id", "condition", "purchase_date",
+        ).order_by("pk"),
+        to_attr="removable_specimens",
+    ))
 
 
 def collection_groups(issues, mode):
@@ -903,6 +912,11 @@ def quick_add(request, pk):
         add_specimen_at_count(issue, request.user, expected_count)
     else:
         add_first_specimen(issue, request.user)
+    if request.headers.get("X-Collection-Fragment") == "type":
+        updated_issue = with_specimen_controls(CoinIssue.objects.filter(pk=pk), request.user).get()
+        response = render(request, "coins/_type_collection_controls.html", {"issue": updated_issue})
+        response.headers["X-Collection-Fragment"] = "type"
+        return response
     return redirect(reverse("coin_type", args=[issue.coin_type_id]) + f"#issue-{issue.pk}")
 
 

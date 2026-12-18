@@ -9,6 +9,7 @@
     {% endif %}
     <form method="post" action="{% if remove_action_url %}{{ remove_action_url }}{% else %}?{{ query }}&amp;page={{ page.number|unlocalize }}{% endif %}"{% if checklist_remove %} data-collection-action{% endif %}>
       {% csrf_token %}
+      {% if compact_remove %}<input type="hidden" name="action" value="remove_specimen">{% endif %}
       {% if single_specimen %}
         <input type="hidden" name="specimen_id" value="{{ single_specimen.pk|unlocalize }}">
         <p>Удалить экземпляр №{{ single_specimen.pk|unlocalize }} вместе с его фотографиями?</p>
@@ -28,7 +29,7 @@
         <p>Фотографии выбранного экземпляра тоже будут удалены.</p>
       {% endif %}
       <button class="coin-collection__button coin-collection__button--danger" type="submit"
-              name="action" value="remove_specimen">Подтвердить удаление</button>
+              {% if not compact_remove %}name="action" value="remove_specimen"{% endif %}>Подтвердить удаление</button>
     </form>
   </details>
 {% endif %}
