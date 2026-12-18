@@ -1,0 +1,3354 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 95",
+      "fields": {
+        "title": "1 евроцент · Кривань · 2009–2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-1-euro-cent-2009-2026/?tid=2089",
+        "category": "1",
+        "issue_range": "2009–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Гора Кривань в Высоких Татрах и герб Словакии.",
+        "obverse_legend": "SLOVENSKO · MK · год чеканки",
+        "obverse_designer": "Драгомир Зобек",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "1 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2026",
+            "mintage_bu": 4200,
+            "mintage_proof": 2800,
+            "mintage_note": "Разбивка по uCoin. NBS публикует план выпуска: 0,009 млн шт. с учётом наборов."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2025",
+            "mintage_bu": 6000,
+            "mintage_proof": 1300
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2024",
+            "mintage_bu": 21000,
+            "mintage_proof": 3400
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2023",
+            "mintage_bu": 12000,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2022",
+            "mintage_bu": 11000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2021",
+            "mintage_unc": 14650000,
+            "mintage_bu": 17500,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2020",
+            "mintage_unc": 57674000,
+            "mintage_bu": 25000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2019",
+            "mintage_unc": 32000000,
+            "mintage_bu": 18000,
+            "mintage_proof": 2100
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2018",
+            "mintage_unc": 20580000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2017",
+            "mintage_unc": 20520000,
+            "mintage_bu": 15000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2016",
+            "mintage_unc": 28873000,
+            "mintage_bu": 23000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2015",
+            "mintage_unc": 23086000,
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2014",
+            "mintage_unc": 26250000,
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2013",
+            "mintage_unc": 26030000,
+            "mintage_bu": 20000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2012",
+            "mintage_unc": 10500000,
+            "mintage_bu": 39000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2011",
+            "mintage_unc": 20400000,
+            "mintage_bu": 49000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2010",
+            "mintage_unc": 30000000,
+            "mintage_bu": 65000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евроцент · Кривань · 2009",
+            "mintage_unc": 90718000,
+            "mintage_bu": 95100,
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-95-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sk/Slovakia_1cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sk.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-95-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756732/766b6c944f4dee9426ba88a8fd71a657/472B63F073F071307366337C94F8C870/euro-muenzen-1-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 96",
+      "fields": {
+        "title": "2 евроцента · Кривань · 2009–2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-cent-2009-2026/?tid=2090",
+        "category": "1",
+        "issue_range": "2009–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с продольной канавкой",
+        "obverse_description": "Гора Кривань в Высоких Татрах и герб Словакии.",
+        "obverse_legend": "SLOVENSKO · MK · год чеканки",
+        "obverse_designer": "Драгомир Зобек",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "2 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2026",
+            "mintage_bu": 4200,
+            "mintage_proof": 2800,
+            "mintage_note": "Разбивка по uCoin. NBS публикует план выпуска: 0,009 млн шт. с учётом наборов."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2025",
+            "mintage_bu": 6000,
+            "mintage_proof": 1300
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2024",
+            "mintage_bu": 21000,
+            "mintage_proof": 3400
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2023",
+            "mintage_bu": 12000,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2022",
+            "mintage_bu": 11000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2021",
+            "mintage_unc": 7316000,
+            "mintage_bu": 17500,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2020",
+            "mintage_unc": 25094000,
+            "mintage_bu": 25000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2019",
+            "mintage_unc": 14000000,
+            "mintage_bu": 18000,
+            "mintage_proof": 2100
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2018",
+            "mintage_unc": 12104000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2017",
+            "mintage_unc": 13650000,
+            "mintage_bu": 15000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2016",
+            "mintage_unc": 17000000,
+            "mintage_bu": 23000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2015",
+            "mintage_unc": 12539000,
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2014",
+            "mintage_unc": 5000000,
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2012",
+            "mintage_bu": 39000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2011",
+            "mintage_unc": 15000000,
+            "mintage_bu": 49000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2010",
+            "mintage_unc": 50000000,
+            "mintage_bu": 65000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евроцента · Кривань · 2009",
+            "mintage_unc": 80795000,
+            "mintage_bu": 95100,
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-96-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sk/Slovakia_2cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sk.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-96-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756728/4cfbd8c695737b770e4285e8c054ce84/472B63F073F071307366337C94F8C870/euro-muenzen-2-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 97",
+      "fields": {
+        "title": "5 евроцентов · Кривань · 2009–2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-5-euro-cent-2009-2026/?tid=2091",
+        "category": "1",
+        "issue_range": "2009–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Гора Кривань в Высоких Татрах и герб Словакии.",
+        "obverse_legend": "SLOVENSKO · MK · год чеканки",
+        "obverse_designer": "Драгомир Зобек",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "5 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2026",
+            "mintage_unc": 10000000,
+            "mintage_bu": 4200,
+            "mintage_proof": 2800,
+            "mintage_note": "Разбивка по uCoin. NBS публикует план выпуска: 10,009 млн шт. с учётом наборов."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2025",
+            "mintage_unc": 17000000,
+            "mintage_bu": 6000,
+            "mintage_proof": 1300
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2024",
+            "mintage_unc": 7000000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3400
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2023",
+            "mintage_unc": 3050000,
+            "mintage_bu": 12000,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2022",
+            "mintage_unc": 10500000,
+            "mintage_bu": 11000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2021",
+            "mintage_unc": 6300000,
+            "mintage_bu": 17500,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2020",
+            "mintage_unc": 16482000,
+            "mintage_bu": 25000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2019",
+            "mintage_unc": 4000000,
+            "mintage_bu": 18000,
+            "mintage_proof": 2100
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2018",
+            "mintage_unc": 8000000,
+            "mintage_bu": 15000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2017",
+            "mintage_unc": 6120000,
+            "mintage_bu": 15000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2016",
+            "mintage_bu": 23000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2015",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2014",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2012",
+            "mintage_bu": 39000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2011",
+            "mintage_bu": 49000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2010",
+            "mintage_bu": 65000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "5 евроцентов · Кривань · 2009",
+            "mintage_unc": 84857000,
+            "mintage_bu": 95100,
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-97-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sk/Slovakia_5cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sk.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-97-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756724/8542b78b483fc782e494f96debaafa42/472B63F073F071307366337C94F8C870/euro-muenzen-5-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 98",
+      "fields": {
+        "title": "10 евроцентов · Братиславский град · 2009–2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-10-euro-cent-2009-2026/?tid=2092",
+        "category": "1",
+        "issue_range": "2009–2026",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "thickness_mm": "1.93",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Братиславский град и герб Словакии.",
+        "obverse_legend": "SLOVENSKO · MK · год чеканки",
+        "obverse_designer": "Ян Чернай, Павол Карой",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "10 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2026",
+            "mintage_unc": 4000000,
+            "mintage_bu": 4200,
+            "mintage_proof": 2800,
+            "mintage_note": "Разбивка по uCoin. NBS публикует план выпуска: 4,009 млн шт. с учётом наборов."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2025",
+            "mintage_unc": 9000000,
+            "mintage_bu": 6000,
+            "mintage_proof": 1300
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2024",
+            "mintage_unc": 5000000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3400
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2023",
+            "mintage_unc": 3000000,
+            "mintage_bu": 12000,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2022",
+            "mintage_unc": 2100000,
+            "mintage_bu": 11000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2021",
+            "mintage_unc": 4000000,
+            "mintage_bu": 17500,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2020",
+            "mintage_unc": 12109000,
+            "mintage_bu": 25000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2019",
+            "mintage_unc": 1500000,
+            "mintage_bu": 18000,
+            "mintage_proof": 2100
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2018",
+            "mintage_bu": 15000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2017",
+            "mintage_bu": 15000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2016",
+            "mintage_bu": 23000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2015",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2014",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 5500
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2012",
+            "mintage_bu": 39000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2011",
+            "mintage_bu": 49000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2010",
+            "mintage_bu": 65000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "10 евроцентов · Братиславский град · 2009",
+            "mintage_unc": 74690000,
+            "mintage_bu": 95100,
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-98-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sk/Slovakia_10cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sk.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-98-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756720/a8ef101239fa11e65e2f6abe76c5488d/472B63F073F071307366337C94F8C870/euro-muenzen-10-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 99",
+      "fields": {
+        "title": "20 евроцентов · Братиславский град · 2009–2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-20-euro-cent-2009-2026/?tid=2094",
+        "category": "1",
+        "issue_range": "2009–2026",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "thickness_mm": "2.14",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с семью выемками",
+        "obverse_description": "Братиславский град и герб Словакии.",
+        "obverse_legend": "SLOVENSKO · MK · год чеканки",
+        "obverse_designer": "Ян Чернай, Павол Карой",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "20 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2026",
+            "mintage_unc": 1500000,
+            "mintage_bu": 4200,
+            "mintage_proof": 2800,
+            "mintage_note": "Разбивка по uCoin. NBS публикует план выпуска: 1,509 млн шт. с учётом наборов."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2025",
+            "mintage_bu": 6000,
+            "mintage_proof": 1300
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2024",
+            "mintage_bu": 21000,
+            "mintage_proof": 3400
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2023",
+            "mintage_bu": 12000,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2022",
+            "mintage_bu": 11000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2021",
+            "mintage_bu": 17500,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2020",
+            "mintage_bu": 25000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2019",
+            "mintage_bu": 18000,
+            "mintage_proof": 2100
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2018",
+            "mintage_bu": 15000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2017",
+            "mintage_bu": 15000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2016",
+            "mintage_bu": 23000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2015",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2014",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2012",
+            "mintage_bu": 39000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2011",
+            "mintage_bu": 49000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2010",
+            "mintage_bu": 65000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "20 евроцентов · Братиславский град · 2009",
+            "mintage_unc": 66492000,
+            "mintage_bu": 95100,
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-99-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sk/Slovakia_20cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sk.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-99-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756716/9af91f8aeec3f1c85646e1a9457d4742/472B63F073F071307366337C94F8C870/euro-muenzen-20-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 100",
+      "fields": {
+        "title": "50 евроцентов · Братиславский град · 2009–2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-50-euro-cent-2009-2026/?tid=2093",
+        "category": "1",
+        "issue_range": "2009–2026",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "thickness_mm": "2.38",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Братиславский град и герб Словакии.",
+        "obverse_legend": "SLOVENSKO · MK · год чеканки",
+        "obverse_designer": "Ян Чернай, Павол Карой",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "50 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2026",
+            "mintage_bu": 4200,
+            "mintage_proof": 2800,
+            "mintage_note": "Разбивка по uCoin. NBS публикует план выпуска: 0,009 млн шт. с учётом наборов."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2025",
+            "mintage_bu": 6000,
+            "mintage_proof": 1300
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2024",
+            "mintage_bu": 21000,
+            "mintage_proof": 3400
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2023",
+            "mintage_bu": 12000,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2022",
+            "mintage_bu": 11000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2021",
+            "mintage_bu": 17500,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2020",
+            "mintage_bu": 25000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2019",
+            "mintage_bu": 18000,
+            "mintage_proof": 2100
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2018",
+            "mintage_bu": 15000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2017",
+            "mintage_bu": 15000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2016",
+            "mintage_bu": 23000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2015",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2014",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2012",
+            "mintage_bu": 39000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2011",
+            "mintage_bu": 49000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2010",
+            "mintage_bu": 65000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "50 евроцентов · Братиславский град · 2009",
+            "mintage_unc": 59290000,
+            "mintage_bu": 95100,
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-100-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sk/Slovakia_50cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sk.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-100-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756712/6d7370b2db57a34db1876044982f9f34/472B63F073F071307366337C94F8C870/euro-muenzen-50-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 101",
+      "fields": {
+        "title": "1 евро · Двойной крест · 2009–2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-1-euro-2009-2026/?tid=2095",
+        "category": "1",
+        "issue_range": "2009–2026",
+        "metal": "Биметалл: центр — никель с медно-никелевым покрытием, кольцо — никелевая латунь",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "thickness_mm": "2.33",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "obverse_description": "Двойной крест на трёх холмах по мотивам герба Словакии.",
+        "obverse_legend": "SLOVENSKO · MK · год чеканки",
+        "obverse_designer": "Иван Ржегак",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "1 EURO · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2026",
+            "mintage_bu": 4200,
+            "mintage_proof": 2800,
+            "mintage_note": "Разбивка по uCoin. NBS публикует план выпуска: 0,009 млн шт. с учётом наборов."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2025",
+            "mintage_unc": 1000000,
+            "mintage_bu": 6000,
+            "mintage_proof": 1300
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2024",
+            "mintage_unc": 1000000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3400
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2023",
+            "mintage_bu": 12000,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2022",
+            "mintage_bu": 11000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2021",
+            "mintage_unc": 1425000,
+            "mintage_bu": 17500,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2020",
+            "mintage_bu": 25000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2019",
+            "mintage_bu": 18000,
+            "mintage_proof": 2100
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2018",
+            "mintage_bu": 15000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2017",
+            "mintage_bu": 15000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2016",
+            "mintage_bu": 23000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2015",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2014",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2012",
+            "mintage_bu": 39000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2011",
+            "mintage_bu": 49000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2010",
+            "mintage_bu": 65000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "1 евро · Двойной крест · 2009",
+            "mintage_unc": 46750000,
+            "mintage_bu": 95100,
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-101-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sk/Slovakia_1Euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sk.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-101-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756708/8d426b56ecb8e14a25acfcdefbeae3a9/472B63F073F071307366337C94F8C870/euro-muenzen-1-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 102",
+      "fields": {
+        "title": "2 евро · Двойной крест · 2009–2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2009-2026/?tid=2096",
+        "category": "1",
+        "issue_range": "2009–2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Двойной крест на трёх холмах по мотивам герба Словакии.",
+        "obverse_legend": "SLOVENSKO · MK · год чеканки",
+        "obverse_designer": "Иван Ржегак",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2026",
+            "mintage_unc": 11000000,
+            "mintage_bu": 4200,
+            "mintage_proof": 2800,
+            "mintage_note": "Разбивка по uCoin. NBS публикует план выпуска: 13,009 млн шт. с учётом наборов. В плане NBS также учтены юбилейные 2 евро."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2025",
+            "mintage_unc": 5000000,
+            "mintage_bu": 6000,
+            "mintage_proof": 1300
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2024",
+            "mintage_unc": 2300000,
+            "mintage_bu": 21000,
+            "mintage_proof": 3400
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2023",
+            "mintage_bu": 12000,
+            "mintage_proof": 2800
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2022",
+            "mintage_unc": 3000000,
+            "mintage_bu": 11000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2021",
+            "mintage_bu": 17500,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2020",
+            "mintage_unc": 3106000,
+            "mintage_bu": 25000,
+            "mintage_proof": 1900
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2019",
+            "mintage_bu": 18000,
+            "mintage_proof": 2100
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2018",
+            "mintage_bu": 15000,
+            "mintage_proof": 2300
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2017",
+            "mintage_unc": 2100000,
+            "mintage_bu": 15000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2016",
+            "mintage_unc": 2000000,
+            "mintage_bu": 23000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2015",
+            "mintage_unc": 7325000,
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2014",
+            "mintage_bu": 21500,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2013",
+            "mintage_bu": 20000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2012",
+            "mintage_bu": 39000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2011",
+            "mintage_unc": 5000000,
+            "mintage_bu": 49000,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2010",
+            "mintage_bu": 65000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · Двойной крест · 2009",
+            "mintage_unc": 35640000,
+            "mintage_bu": 95100,
+            "mintage_proof": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-102-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sk/Slovakia_2Euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sk.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-102-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/km-102-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 103",
+      "fields": {
+        "title": "2 евро · 10 лет Экономическому и валютному союзу · 2009",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2009/?tid=4395",
+        "category": "2",
+        "issue_range": "2009",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Стилизованный человек и знак евро образуют единый рисунок.",
+        "obverse_legend": "1999 - 2009 · HMÚ · SLOVENSKO",
+        "obverse_designer": "George Stamatopoulos",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · 10 лет Экономическому и валютному союзу · 07.01.2009",
+            "mintage_unc": 2500000,
+            "mintage_bu": 87000,
+            "mintage_proof": 15000,
+            "mintage_note": "Дата выпуска 07.01.2009. Общий тираж по NBS — 2 500 000 шт. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 2500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-103-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009/joint_comm_2009_Slovakia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-103-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/km-103-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 107",
+      "fields": {
+        "title": "2 евро · 20 лет Бархатной революции · 2009",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2009/?tid=5547",
+        "category": "2",
+        "issue_range": "2009",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Колокол из ключей напоминает о демонстрациях ноября 1989 года.",
+        "obverse_legend": "17. NOVEMBER SLOBODA DEMOKRACIA · 1989 - 2009 · SLOVENSKO",
+        "obverse_designer": "Pavel Károly",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2009,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · 20 лет Бархатной революции · 10.11.2009",
+            "mintage_unc": 1000000,
+            "mintage_bu": 120000,
+            "mintage_proof": 13000,
+            "mintage_note": "Дата выпуска 10.11.2009. Общий тираж по NBS — 1 000 000 шт. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-107-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009/comm_2009_sk.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-107-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/km-107-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 114",
+      "fields": {
+        "title": "2 евро · 20 лет Вишеградской группе · 2011",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2011/?tid=10030",
+        "category": "2",
+        "issue_range": "2011",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Карта четырёх стран и знак V4.",
+        "obverse_legend": "15.2.1991 · 2011 · SLOVENSKO · VISEGRAD GROUP · VYŠEHRADSKÁ SKUPINA",
+        "obverse_designer": "Miroslav Rónai",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2011,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · 20 лет Вишеградской группе · 10.01.2011",
+            "mintage_unc": 1000000,
+            "mintage_bu": 25000,
+            "mintage_proof": 6000,
+            "mintage_note": "Дата выпуска 10.01.2011. Общий тираж по NBS — 1 000 000 шт. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-114-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011/comm_2011_sk.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-114-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/km-114-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 120",
+      "fields": {
+        "title": "2 евро · 10 лет наличному евро · 2012",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2012/?tid=14473",
+        "category": "2",
+        "issue_range": "2012",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Знак евро на фоне земного шара. Вокруг него сюжеты из повседневной жизни, торговли, промышленности и энергетики.",
+        "obverse_legend": "2002 · 2012 · SLOVENSKO",
+        "obverse_designer": "Helmut Andexlinger",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · 10 лет наличному евро · 02.01.2012",
+            "mintage_unc": 1000000,
+            "mintage_bu": 23000,
+            "mintage_proof": 6000,
+            "mintage_note": "Дата выпуска 02.01.2012. Общий тираж по NBS — 1 000 000 шт. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-120-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012/joint_comm_2012_Slovakia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-120-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/km-120-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 128",
+      "fields": {
+        "title": "2 евро · 1150 лет миссии Кирилла и Мефодия · 2013",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2013/?tid=23519",
+        "category": "2",
+        "issue_range": "2013",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Кирилл и Мефодий держат двойной крест, книгу и церковь.",
+        "obverse_legend": "2013 · 863 · KONŠTANTÍN METOD · SLOVENSKO",
+        "obverse_designer": "Miroslav Hric",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 1150 лет миссии Кирилла и Мефодия · 05.07.2013",
+            "mintage_unc": 1000000,
+            "mintage_bu": 7000,
+            "mintage_proof": 10300,
+            "mintage_note": "Дата выпуска 05.07.2013. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-128-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_sk.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-128-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/km-128-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 134",
+      "fields": {
+        "title": "2 евро · 10 лет вступлению Словакии в Европейский союз · 2014",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2014/?tid=33224",
+        "category": "2",
+        "issue_range": "2014",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Буквы EÚ и герб Словакии.",
+        "obverse_legend": "10. VÝROČIE VSTUPU DO EURÓPSKEJ ÚNIE · 1.5.2004 · 2014 · MP · SLOVENSKO",
+        "obverse_designer": "Mária Poldaufová",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2014,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · 10 лет вступлению Словакии в Европейский союз · 01.04.2014",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Дата выпуска 01.04.2014. Общий тираж по NBS — 1 000 000 шт. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-134-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014/comm_2014_Slovakia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/km-134-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/km-134-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "2 евро · 30 лет флагу Европейского союза · 2015",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2015/?tid=50323",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Двенадцать стилизованных фигур окружают флаг Европейского союза.",
+        "obverse_legend": "1985 - 2015 · SLOVENSKO · ΓΣ",
+        "obverse_designer": "George Stamatopoulos",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · 30 лет флагу Европейского союза · 24.09.2015",
+            "mintage_unc": 994000,
+            "mintage_bu": 6000,
+            "mintage_note": "Дата выпуска 24.09.2015. Общий тираж по NBS — 1 000 000 шт. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-100-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/joint_comm_2015_Slovakia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-100-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-100-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 101",
+      "fields": {
+        "title": "2 евро · 200 лет со дня рождения Людовита Штура · 2015",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2015/?tid=50970",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет словацкого языковеда и общественного деятеля Людовита Штура.",
+        "obverse_legend": "1815 - 1856 · 2015 · IŘ · ĽUDOVÍT ŠTÚR · MK · SLOVENSKO",
+        "obverse_designer": "Ivan Řehák",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK",
+          "fields": {
+            "title": "2 евро · 200 лет со дня рождения Людовита Штура · 23.10.2015",
+            "mintage_unc": 988500,
+            "mintage_bu": 9500,
+            "mintage_note": "Дата выпуска 23.10.2015. Общий тираж по NBS — 1 000 000 шт. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-101-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/comm_2015_Slovakia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-101-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-101-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 102",
+      "fields": {
+        "title": "2 евро · Первое председательство Словакии в Совете ЕС · 2016",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2016/?tid=56034",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Герб Словакии на фоне радиальной композиции.",
+        "obverse_legend": "2016 · MK · PREDSEDNÍCTVO SR V RADE EÚ · SLOVENSKO · VP",
+        "obverse_designer": "Vladimír Pavlica",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · Первое председательство Словакии в Совете ЕС · 07.03.2016",
+            "mintage_unc": 988500,
+            "mintage_bu": 8500,
+            "mintage_proof": 1000,
+            "mintage_note": "Дата выпуска 07.03.2016. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-102-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_slovakia_presidency.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-102-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-102-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 103",
+      "fields": {
+        "title": "2 евро · 550 лет открытию Университета Истрополитана · 2017",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2017/?tid=67024",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Преподаватель и студенты. На заднем плане здание университета в Братиславе.",
+        "obverse_legend": "1467 · 2017 · SLOVENSKO · UNIVERZITA ISTROPOLITANA",
+        "obverse_designer": "Mária Poldaufová",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 550 лет открытию Университета Истрополитана · 04.01.2017",
+            "mintage_unc": 990000,
+            "mintage_bu": 7000,
+            "mintage_proof": 1500,
+            "mintage_note": "Дата выпуска 04.01.2017. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-103-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017/comm_2017_slovakia_university.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-103-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-103-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 104",
+      "fields": {
+        "title": "2 евро · 25 лет Словацкой Республике · 2018",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2018/?tid=74958",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Арка над картой Словакии, знаком евро и звёздами ЕС.",
+        "obverse_legend": "1.1.1993 · 2018 · SLOVENSKÁ REPUBLIKA",
+        "obverse_designer": "Pavel Károly",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 25 лет Словацкой Республике · 03.01.2018",
+            "mintage_unc": 987700,
+            "mintage_bu": 7000,
+            "mintage_proof": 3500,
+            "mintage_note": "Дата выпуска 03.01.2018. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-104-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018/comm_2018_slovakia_anniversary.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-104-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-104-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 105",
+      "fields": {
+        "title": "2 евро · 100 лет со дня гибели Милана Растислава Штефаника · 2019",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2019/?tid=84583",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Портрет Милана Растислава Штефаника.",
+        "obverse_legend": "1880 · 1919 · 2019 · MILAN RASTISLAV ŠTEFÁNIK · SLOVENSKO",
+        "obverse_designer": "Peter Valach",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 100 лет со дня гибели Милана Растислава Штефаника · 25.04.2019",
+            "mintage_unc": 989000,
+            "mintage_bu": 7000,
+            "mintage_proof": 2000,
+            "mintage_note": "Дата выпуска 25.04.2019. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-105-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019/comm_2019_sk_100annivdeathMRS.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-105-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-105-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 106",
+      "fields": {
+        "title": "2 евро · 20 лет вступлению Словакии в ОЭСР · 2020",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2020/?tid=102885",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Стилизованное изображение человеческого мозга и электронных цепей.",
+        "obverse_legend": "2020 · 20 VÝROČIE VSTUP SR DO OECD · SLOVENSKO",
+        "obverse_designer": "Peter Valach",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 20 лет вступлению Словакии в ОЭСР · 11.11.2020",
+            "mintage_unc": 990000,
+            "mintage_bu": 7000,
+            "mintage_proof": 3000,
+            "mintage_note": "Дата выпуска 11.11.2020. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-106-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020/comm_2020_sk_anniversary_oecd.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-106-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-106-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 107",
+      "fields": {
+        "title": "2 евро · 100 лет со дня рождения Александра Дубчека · 2021",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2021/?tid=107434",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Портрет Александра Дубчека в профиль.",
+        "obverse_legend": "1921 · 1992 · 2021 · Alexander Dubček · BR · MK · SLOVENSKO",
+        "obverse_designer": "Branislav Ronai",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 100 лет со дня рождения Александра Дубчека · 26.11.2021",
+            "mintage_unc": 990800,
+            "mintage_bu": 5000,
+            "mintage_proof": 4200,
+            "mintage_note": "Дата выпуска 26.11.2021. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like. Разбивка по uCoin справочная и может пересекаться с общим выпуском NBS.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-107-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2021/comm_2021_sk_november.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2021.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-107-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-107-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 108",
+      "fields": {
+        "title": "2 евро · 300 лет первой атмосферной паровой машине в континентальной Европе · Без даты (2022)",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2022/?tid=126990",
+        "category": "2",
+        "issue_range": "Без даты (2022)",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Атмосферная машина для откачки воды из шахт.",
+        "obverse_legend": "1722 2022 · SLOVENSKO",
+        "obverse_designer": "Peter Valach",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 300 лет первой атмосферной паровой машине в континентальной Европе · 05.10.2022",
+            "mintage_unc": 995000,
+            "mintage_proof": 5000,
+            "mintage_note": "Дата выпуска 05.10.2022. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-108-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/0441-23r.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-108-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-108-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 109",
+      "fields": {
+        "title": "2 евро · 35 лет программе Erasmus · 2022",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2022/?tid=128486",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Портрет Эразма Роттердамского и линии, образующие число 35.",
+        "obverse_legend": "1987 - 2022 · ERASMUS PROGRAMME · SLOVENSKO",
+        "obverse_designer": "Joaquin Jimenez",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 35 лет программе Erasmus · 01.07.2022",
+            "mintage_unc": 995000,
+            "mintage_proof": 5000,
+            "mintage_note": "Дата выпуска 01.07.2022. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-109-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/Slovakia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-109-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-109-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 110",
+      "fields": {
+        "title": "2 евро · 100 лет первому переливанию крови в Словакии · 2023",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2023/?tid=145287",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Медицинский крест с обозначениями четырёх групп крови: A, B, 0 и AB.",
+        "obverse_legend": "PRVA TRANSFUZIA KRVI 1923-2023 · SLOVENSKO",
+        "obverse_designer": "Mária Poldaufová",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 100 лет первому переливанию крови в Словакии · 02.03.2023",
+            "mintage_unc": 995000,
+            "mintage_proof": 5000,
+            "mintage_note": "Дата выпуска 02.03.2023. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-110-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023/0443-23r.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-110-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-110-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 111",
+      "fields": {
+        "title": "2 евро · 200 лет конной экспресс-почте Вена — Братислава · 2023",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2023/?tid=146043",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Почтовая карета, запряжённая лошадьми.",
+        "obverse_legend": "1823 · VIEDEŇ · BRATISLAVA · SLOVENSKO · 2023 · MP · MK",
+        "obverse_designer": "Mária Poldaufová",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 200 лет конной экспресс-почте Вена — Братислава · 11.10.2023",
+            "mintage_unc": 995000,
+            "mintage_proof": 5000,
+            "mintage_note": "Дата выпуска 11.10.2023. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-111-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023/IMG_0049.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-111-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-111-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 112",
+      "fields": {
+        "title": "2 евро · 100 лет Кошицкому марафону мира · Без даты (2024)",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2024/?tid=161044",
+        "category": "2",
+        "issue_range": "Без даты (2024)",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Бегун и изображение собора Святой Елизаветы в Кошице.",
+        "obverse_legend": "1924-2024 · KOŠICKÝ MARATÓN · LR · SLOVENSKO",
+        "obverse_designer": "Roman Lugár",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 100 лет Кошицкому марафону мира · 19.09.2024",
+            "mintage_unc": 995000,
+            "mintage_proof": 5000,
+            "mintage_note": "Дата выпуска 19.09.2024. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-112-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024/Slovakia1.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-112-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-112-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 113",
+      "fields": {
+        "title": "2 евро · 100 лет чемпионату Европы по хоккею в Татрах · Без даты (2025)",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2025/?tid=175024",
+        "category": "2",
+        "issue_range": "Без даты (2025)",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Хоккеист в форме 1920-х годов на фоне Высоких Татр.",
+        "obverse_legend": "1925 2025 · KL · MAJSTROVSTVA EUROPY V HOKEJI · SLOVENSKO",
+        "obverse_designer": "Karol Ličko",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 100 лет чемпионату Европы по хоккею в Татрах · 20.01.2025",
+            "mintage_unc": 995000,
+            "mintage_proof": 5000,
+            "mintage_note": "Дата выпуска 20.01.2025. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-113-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025/Slovakia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-113-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-113-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 114",
+      "fields": {
+        "title": "2 евро · Тренчин — европейская столица культуры 2026 · 2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2026/?tid=188902",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Тренчинский замок, палитра, кинокамера и театральные маски.",
+        "obverse_legend": "SLOVENSKO · TRENČÍN · EURÓPSKE HLAVNÉ MESTO KULTÚRY · 2026 · K · MK",
+        "obverse_designer": "Klára Markl Fojtů",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · Тренчин — европейская столица культуры 2026 · 13.01.2026",
+            "mintage_unc": 995000,
+            "mintage_proof": 5000,
+            "mintage_note": "Дата выпуска 13.01.2026. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-114-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Slovakia_02_resize540p.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-114-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-114-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "slovakia",
+      "period": "ucoin-323",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 115",
+      "fields": {
+        "title": "2 евро · 50 лет победе Чехословакии на Евро-1976 · 2026",
+        "source_url": "https://en.ucoin.net/coin/slovakia-2-euro-2026/?tid=189947",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Футболист с мячом между двумя лавровыми ветвями.",
+        "obverse_legend": "MAJSTRI EURÓPY 1976 · SLOVENSKO · 2026 · MH · MK",
+        "obverse_designer": "Matěj Hanuš",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENSKÁ REPUBLIKA · липовый лист · липовый лист"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "MK · Proof-like",
+          "fields": {
+            "title": "2 евро · 50 лет победе Чехословакии на Евро-1976 · 15.06.2026",
+            "mintage_unc": 995000,
+            "mintage_proof": 5000,
+            "mintage_note": "Дата выпуска 15.06.2026. Общий тираж по NBS — 1 000 000 шт. В графе Proof указан тираж исполнения Proof-like.",
+            "mintage": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-115-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Slovakia_01_resize540p.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/slovakia/euro-2009-2026/uc-115-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "path": "coins/slovakia/euro-2009-2026/uc-115-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623848/7cd3c5a76d3d2c22d0ae39e9da299fe9/472B63F073F071307366337C94F8C870/slowakei-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovakia-623836",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовая схема надписи на гурте словацких монет 2 евро."
+        }
+      }
+    }
+  ]
+}
