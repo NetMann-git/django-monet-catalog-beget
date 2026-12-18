@@ -25,7 +25,7 @@
     {% for field in filters %}
       {% if field.name == "q" %}
         {% include "coins/_collection_query.html" %}
-      {% elif field.name == "duplicates" or field.name == "undated" %}
+      {% elif field.field.widget.input_type == "checkbox" %}
         <label class="coin-collection__checkbox">{{ field }} {{ field.label }}</label>
       {% else %}
         <div>{{ field.label_tag }} {{ field }} {{ field.errors }}</div>

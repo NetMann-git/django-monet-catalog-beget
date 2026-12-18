@@ -100,6 +100,9 @@ class ActiveInventoryFilters(StorageLocationFilter, CollectionInventoryFilters):
                  ("unmarked", CoinSpecimen.Intent.NONE.label)],
     )
 
+    no_photo = forms.BooleanField(label="Без фото", required=False)
+    no_condition = forms.BooleanField(label="Без сохранности", required=False)
+    no_storage = forms.BooleanField(label="Без места хранения", required=False)
 
 class CollectionPurchaseFilters(CollectionInventoryFilters):
     purchase_from = forms.DateField(
@@ -790,6 +793,13 @@ def inventory_selection(params, owner):
     if location := filters.cleaned_data.get("storage_location"):
         specimens = specimens.filter(storage_location=location)
 
+    if filters.cleaned_data.get("no_photo"):
+        specimens = specimens.filter(~Exists(CoinSpecimenPhoto.objects.filter(specimen_id=OuterRef("pk"))))
+    if filters.cleaned_data.get("no_condition"):
+        specimens = specimens.filter(condition="")
+    if filters.cleaned_data.get("no_storage"):
+        specimens = specimens.filter(storage_location="")
+
     specimens = specimens.select_related("issue__" + ISSUE_PERIOD + "__country", "incoming_exchange")
     if purchases:
         specimens = specimens.filter(
@@ -932,7 +942,10 @@ def inventory(request):
         return render(request, "coins/_collection_suggestions.html", {"rows": rows})
 
     mode_query = params.copy()
-    for field in ("view", "purchase_from", "purchase_to", "currency", "undated", "intent", "storage_location"):
+    for field in (
+        "view", "purchase_from", "purchase_to", "currency", "undated", "intent", "storage_location",
+        "no_photo", "no_condition", "no_storage",
+    ):
         mode_query.pop(field, None)
     all_currency_params = params.copy()
     all_currency_params.pop("currency", None)
