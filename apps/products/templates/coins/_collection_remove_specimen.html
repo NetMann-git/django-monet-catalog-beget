@@ -15,7 +15,7 @@
         <input type="hidden" name="specimen_id" value="{{ single_specimen.pk|unlocalize }}">
         <p>Удалить экземпляр №{{ single_specimen.pk|unlocalize }} вместе с его фотографиями?</p>
       {% elif removable_specimens|length == 1 %}
-        <input type="hidden" name="specimen_id" value="{{ removable_specimens.0.pk|unlocalize }}">
+        <input type="hidden" name="specimen_id" value="{{ removable_specimens.0.pk|unlocalize }}"{% if compact_remove %} data-specimen-url="{% url 'coin_collection_specimen' removable_specimens.0.pk %}"{% endif %}>
         <p>Удалить экземпляр №{{ removable_specimens.0.pk|unlocalize }} вместе с его фотографиями?</p>
       {% else %}
         <label>
@@ -23,7 +23,7 @@
           <select name="specimen_id" required>
             <option value="">Выберите экземпляр</option>
             {% for entry in removable_specimens %}
-              <option value="{{ entry.pk|unlocalize }}">№{{ entry.pk|unlocalize }} · {{ entry.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if entry.issue.mint %} · {{ entry.issue.mint }}{% endif %}{% if entry.issue.variety %} · {{ entry.issue.variety }}{% endif %}{% if entry.condition %} · {{ entry.get_condition_display }}{% endif %}{% if entry.purchase_date %} · {{ entry.purchase_date|date:"d.m.Y" }}{% endif %}</option>
+              <option value="{{ entry.pk|unlocalize }}"{% if compact_remove %} data-specimen-url="{% url 'coin_collection_specimen' entry.pk %}"{% endif %}>№{{ entry.pk|unlocalize }} · {{ entry.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if entry.issue.mint %} · {{ entry.issue.mint }}{% endif %}{% if entry.issue.variety %} · {{ entry.issue.variety }}{% endif %}{% if entry.condition %} · {{ entry.get_condition_display }}{% endif %}{% if entry.purchase_date %} · {{ entry.purchase_date|date:"d.m.Y" }}{% endif %}</option>
             {% endfor %}
           </select>
         </label>

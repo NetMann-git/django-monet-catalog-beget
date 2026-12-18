@@ -11,11 +11,15 @@ document.addEventListener("submit", async (event) => {
     const data = new URLSearchParams(new FormData(form));
     data.set("response", "collection_controls");
     const removing = data.get("action") === "remove_specimen";
+    const specimenField = removing ? form.elements.namedItem("specimen_id") : null;
+    const specimenUrl = (specimenField?.selectedOptions?.[0] ?? specimenField)?.dataset.specimenUrl;
+    const actionUrl = specimenUrl || form.action;
+    if (specimenUrl) data.set("action", "remove");
     controls.setAttribute("aria-busy", "true");
     status.hidden = true;
 
     try {
-        const response = await fetch(form.action, {
+        const response = await fetch(actionUrl, {
             method: "POST",
             body: data,
             headers: {"X-Collection-Fragment": "type"},
@@ -24,8 +28,14 @@ document.addEventListener("submit", async (event) => {
             status.textContent = response.status === 403
                 ? "Обновите страницу и повторите действие."
                 : response.status === 404
-                    ? "Сервер не нашёл выпуск для этой строки (404). Обновите страницу."
+                    ? "Сервер вернул 404 для " + new URL(actionUrl, location.href).pathname + "."
                     : "Сервер не смог обновить коллекцию. Обновите страницу перед повтором.";
+            if (response.status === 404 && specimenUrl) {
+                const link = document.createElement("a");
+                link.href = specimenUrl;
+                link.textContent = "Открыть карточку экземпляра";
+                status.append(" ", link);
+            }
             status.hidden = false;
             return;
         }

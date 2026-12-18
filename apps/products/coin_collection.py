@@ -939,13 +939,17 @@ def update_type_collection(request, issue):
     else:
         add_first_specimen(issue, request.user)
     if fragment:
-        updated_issue = with_specimen_controls(CoinIssue.objects.filter(pk=issue.pk), request.user).get()
-        response = render(request, "coins/_type_collection_controls.html", {
-            "issue": updated_issue, "collection_notice": collection_notice,
-        })
-        response.headers["X-Collection-Fragment"] = "type"
-        return response
+        return type_collection_fragment(request, issue, collection_notice)
     return redirect(reverse("coin_type", args=[issue.coin_type_id]) + f"#issue-{issue.pk}")
+
+
+def type_collection_fragment(request, issue, notice=""):
+    updated_issue = with_specimen_controls(CoinIssue.objects.filter(pk=issue.pk), request.user).get()
+    response = render(request, "coins/_type_collection_controls.html", {
+        "issue": updated_issue, "collection_notice": notice,
+    })
+    response.headers["X-Collection-Fragment"] = "type"
+    return response
 
 
 @login_required(login_url="users:login")
@@ -1004,7 +1008,10 @@ def specimen_detail(request, pk):
                 messages.success(request, "Черновик создан. Укажите цену продажи перед публикацией.")
             return redirect("catalog:product_edit", product_id=created_listing.pk)
         if action == "remove":
+            issue = specimen.issue
             specimen.delete()
+            if issue.coin_type_id and request.POST.get("response") == "collection_controls":
+                return type_collection_fragment(request, issue)
             return redirect(return_url)
         if action == "save":
             form = SpecimenForm(request.POST, instance=specimen)
