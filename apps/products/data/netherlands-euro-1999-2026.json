@@ -1,0 +1,3935 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 234",
+      "fields": {
+        "title": "1 евроцент · Беатрикс · 1999–2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-1-euro-cent-1999-2013/?tid=643",
+        "category": "1",
+        "issue_range": "1999–2013",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "1 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2013",
+            "mintage_unc": 35200000,
+            "mintage_bu": 41263,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2012",
+            "mintage_unc": 400000,
+            "mintage_bu": 38253,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2011",
+            "mintage_unc": 300000,
+            "mintage_bu": 38768,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2010",
+            "mintage_unc": 200000,
+            "mintage_bu": 36931,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2009",
+            "mintage_unc": 200000,
+            "mintage_bu": 98017,
+            "mintage_proof": 7500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2008",
+            "mintage_unc": 200000,
+            "mintage_bu": 51008,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2007",
+            "mintage_unc": 200000,
+            "mintage_bu": 54007,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2006",
+            "mintage_unc": 200000,
+            "mintage_bu": 54006,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2005",
+            "mintage_unc": 400000,
+            "mintage_bu": 162505,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2004",
+            "mintage_unc": 113900000,
+            "mintage_bu": 102004,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2003",
+            "mintage_unc": 58100000,
+            "mintage_bu": 217503,
+            "mintage_proof": 13000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2002",
+            "mintage_unc": 800000,
+            "mintage_bu": 245852,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2001",
+            "mintage_unc": 179300000,
+            "mintage_bu": 80000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 2000",
+            "mintage_unc": 276800000,
+            "mintage_bu": 68000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Беатрикс · 1999",
+            "mintage_unc": 47800000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-234-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_1cent_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-234-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756732/766b6c944f4dee9426ba88a8fd71a657/472B63F073F071307366337C94F8C870/euro-muenzen-1-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 344",
+      "fields": {
+        "title": "1 евроцент · Виллем-Александр · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/netherlands-1-euro-cent-2014-2026/?tid=31102",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Профиль короля Виллема-Александра и двенадцать звёзд ЕС.",
+        "obverse_legend": "WILLEM-ALEXANDER KONING DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "1 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Эрвин Олаф"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2026",
+            "mintage_bu": 10000,
+            "mintage_proof": 2000,
+            "mintage_note": "Учтены опубликованные тиражи годовых наборов KNM: 10 000 BU и 2 000 Proof. Возможны дополнительные партии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2025",
+            "mintage_bu": 18500,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2024",
+            "mintage_bu": 11500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2023",
+            "mintage_bu": 37023,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2022",
+            "mintage_bu": 37022,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2021",
+            "mintage_bu": 40521,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2020",
+            "mintage_bu": 40520,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2019",
+            "mintage_bu": 42769,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2018",
+            "mintage_bu": 42518,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2017",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2017",
+            "mintage_unc": 100000,
+            "mintage_bu": 28017,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2016",
+            "mintage_unc": 400000,
+            "mintage_bu": 46516,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2015",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2015",
+            "mintage_unc": 400000,
+            "mintage_bu": 34015,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евроцент · Виллем-Александр · 2014",
+            "mintage_unc": 530000,
+            "mintage_bu": 48014,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-344-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_1cent_2014.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-344-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756732/766b6c944f4dee9426ba88a8fd71a657/472B63F073F071307366337C94F8C870/euro-muenzen-1-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 235",
+      "fields": {
+        "title": "2 евроцента · Беатрикс · 1999–2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-cent-1999-2013/?tid=653",
+        "category": "1",
+        "issue_range": "1999–2013",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с продольной канавкой",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "2 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2013",
+            "mintage_unc": 200000,
+            "mintage_bu": 41263,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2012",
+            "mintage_unc": 200000,
+            "mintage_bu": 38253,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2011",
+            "mintage_unc": 300000,
+            "mintage_bu": 38768,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2010",
+            "mintage_unc": 200000,
+            "mintage_bu": 36913,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2009",
+            "mintage_unc": 200000,
+            "mintage_bu": 98017,
+            "mintage_proof": 7500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2008",
+            "mintage_unc": 200000,
+            "mintage_bu": 51008,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2007",
+            "mintage_unc": 200000,
+            "mintage_bu": 54007,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2006",
+            "mintage_unc": 200000,
+            "mintage_bu": 54006,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2005",
+            "mintage_unc": 400000,
+            "mintage_bu": 162505,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2004",
+            "mintage_unc": 115700000,
+            "mintage_bu": 102004,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2003",
+            "mintage_unc": 151200000,
+            "mintage_bu": 217503,
+            "mintage_proof": 13000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2002",
+            "mintage_unc": 53100000,
+            "mintage_bu": 245852,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2001",
+            "mintage_unc": 145800000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 2000",
+            "mintage_unc": 122000000,
+            "mintage_bu": 68000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Беатрикс · 1999",
+            "mintage_unc": 109000000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-235-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_2cent_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-235-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756728/4cfbd8c695737b770e4285e8c054ce84/472B63F073F071307366337C94F8C870/euro-muenzen-2-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 345",
+      "fields": {
+        "title": "2 евроцента · Виллем-Александр · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-cent-2014-2026/?tid=31103",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с продольной канавкой",
+        "obverse_description": "Профиль короля Виллема-Александра и двенадцать звёзд ЕС.",
+        "obverse_legend": "WILLEM-ALEXANDER KONING DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "2 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Эрвин Олаф"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2026",
+            "mintage_bu": 10000,
+            "mintage_proof": 2000,
+            "mintage_note": "Учтены опубликованные тиражи годовых наборов KNM: 10 000 BU и 2 000 Proof. Возможны дополнительные партии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2025",
+            "mintage_bu": 14500,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2024",
+            "mintage_bu": 11500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2023",
+            "mintage_bu": 37023,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2022",
+            "mintage_bu": 37022,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2021",
+            "mintage_bu": 40521,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2020",
+            "mintage_bu": 40520,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2019",
+            "mintage_bu": 42759,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2018",
+            "mintage_bu": 42518,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2017",
+            "mintage_bu": 28017,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2017",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2016,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2016",
+            "mintage_unc": 400000,
+            "mintage_bu": 31516,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2015",
+            "mintage_unc": 400000,
+            "mintage_bu": 34015,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2015",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2014,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евроцента · Виллем-Александр · 2014",
+            "mintage_unc": 530000,
+            "mintage_bu": 48014,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-345-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_2cent_2014.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-345-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756728/4cfbd8c695737b770e4285e8c054ce84/472B63F073F071307366337C94F8C870/euro-muenzen-2-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 236",
+      "fields": {
+        "title": "5 евроцентов · Беатрикс · 1999–2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-5-euro-cent-1999-2013/?tid=663",
+        "category": "1",
+        "issue_range": "1999–2013",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "5 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2013",
+            "mintage_unc": 26200000,
+            "mintage_bu": 41263,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2012",
+            "mintage_unc": 10500000,
+            "mintage_bu": 38253,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2011",
+            "mintage_unc": 20300000,
+            "mintage_bu": 38768,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2010",
+            "mintage_unc": 40100000,
+            "mintage_bu": 50510,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2009",
+            "mintage_unc": 40200000,
+            "mintage_bu": 98017,
+            "mintage_proof": 7500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2008",
+            "mintage_unc": 74700000,
+            "mintage_bu": 51008,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2007",
+            "mintage_unc": 78600000,
+            "mintage_bu": 54007,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2006",
+            "mintage_unc": 60100000,
+            "mintage_bu": 54006,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2005",
+            "mintage_unc": 80400000,
+            "mintage_bu": 162505,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2004",
+            "mintage_unc": 400000,
+            "mintage_bu": 102004,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2003",
+            "mintage_unc": 1400000,
+            "mintage_bu": 217503,
+            "mintage_proof": 13000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2002",
+            "mintage_unc": 900000,
+            "mintage_bu": 245852,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2001",
+            "mintage_unc": 205900000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 2000",
+            "mintage_unc": 184200000,
+            "mintage_bu": 68000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Беатрикс · 1999",
+            "mintage_unc": 213000000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-236-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_5cent_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-236-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756724/8542b78b483fc782e494f96debaafa42/472B63F073F071307366337C94F8C870/euro-muenzen-5-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 346",
+      "fields": {
+        "title": "5 евроцентов · Виллем-Александр · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/netherlands-5-euro-cent-2014-2026/?tid=31104",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Профиль короля Виллема-Александра и двенадцать звёзд ЕС.",
+        "obverse_legend": "WILLEM-ALEXANDER KONING DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "5 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Эрвин Олаф"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2026",
+            "mintage_bu": 10000,
+            "mintage_proof": 2000,
+            "mintage_note": "Учтены опубликованные тиражи годовых наборов KNM: 10 000 BU и 2 000 Proof. Возможны дополнительные партии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 14500,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2024",
+            "mintage_unc": 5000000,
+            "mintage_bu": 11500,
+            "mintage_proof": 2500,
+            "mintage_note": "Тираж для обращения по European Numismatics. Разбивка BU и Proof сохранена по uCoin."
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2023",
+            "mintage_unc": 25000000,
+            "mintage_bu": 37023,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2022",
+            "mintage_unc": 3000000,
+            "mintage_bu": 37022,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2021",
+            "mintage_bu": 40521,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2020",
+            "mintage_bu": 28020,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2020",
+            "mintage_unc": 10000000,
+            "mintage_bu": 12500,
+            "mintage_note": "uCoin приводит отдельной строкой 10 000 000 UNC и 12 500 экземпляров из наборов."
+          },
+          "variety": "Отдельная партия, включая набор «Роттердам»"
+        },
+        {
+          "year": 2019,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2019",
+            "mintage_unc": 30000000,
+            "mintage_bu": 42769,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2018",
+            "mintage_unc": 60000000,
+            "mintage_bu": 42518,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2017",
+            "mintage_unc": 63100000,
+            "mintage_bu": 28017,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2017",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2016,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2016",
+            "mintage_unc": 70400000,
+            "mintage_bu": 46516,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2015",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2015",
+            "mintage_unc": 55400000,
+            "mintage_bu": 34015,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "5 евроцентов · Виллем-Александр · 2014",
+            "mintage_unc": 30000000,
+            "mintage_bu": 48014,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-346-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_5cent_2014.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-346-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756724/8542b78b483fc782e494f96debaafa42/472B63F073F071307366337C94F8C870/euro-muenzen-5-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 237",
+      "fields": {
+        "title": "10 евроцентов · Беатрикс · 1999–2006",
+        "source_url": "https://en.ucoin.net/coin/netherlands-10-euro-cent-1999-2006/?tid=673",
+        "category": "1",
+        "issue_range": "1999–2006",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "thickness_mm": "1.93",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и карта Европы. На карте выделены страны ЕС в составе до расширения 2004 года.",
+        "reverse_legend": "10 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2006",
+            "mintage_unc": 100000,
+            "mintage_bu": 54006,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2005",
+            "mintage_unc": 300000,
+            "mintage_bu": 162505,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2004",
+            "mintage_unc": 400000,
+            "mintage_bu": 102004,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2003",
+            "mintage_unc": 1200000,
+            "mintage_bu": 217503,
+            "mintage_proof": 13000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2002",
+            "mintage_unc": 800000,
+            "mintage_bu": 245852,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2001",
+            "mintage_unc": 193500000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2000",
+            "mintage_unc": 156700000,
+            "mintage_bu": 68000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 1999",
+            "mintage_unc": 149700000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-237-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_10cent_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-237-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/646578/66960fb6d23a70c42408e4d69f7529d1/472B63F073F071307366337C94F8C870/euro-muenzen-10-cent-2006-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 268",
+      "fields": {
+        "title": "10 евроцентов · Беатрикс · 2007–2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-10-euro-cent-2007-2013/?tid=681",
+        "category": "1",
+        "issue_range": "2007–2013",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "thickness_mm": "1.93",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "10 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2013",
+            "mintage_unc": 200000,
+            "mintage_bu": 41263,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2012",
+            "mintage_unc": 200000,
+            "mintage_bu": 38253,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2011",
+            "mintage_unc": 200000,
+            "mintage_bu": 38768,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2010",
+            "mintage_unc": 100000,
+            "mintage_bu": 36913,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2009",
+            "mintage_unc": 200000,
+            "mintage_bu": 98017,
+            "mintage_proof": 7500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2008",
+            "mintage_unc": 100000,
+            "mintage_bu": 51008,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Беатрикс · 2007",
+            "mintage_unc": 200000,
+            "mintage_bu": 54007,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-268-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_10cent_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-268-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756720/a8ef101239fa11e65e2f6abe76c5488d/472B63F073F071307366337C94F8C870/euro-muenzen-10-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 347",
+      "fields": {
+        "title": "10 евроцентов · Виллем-Александр · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/netherlands-10-euro-cent-2014-2026/?tid=31105",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "thickness_mm": "1.93",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Профиль короля Виллема-Александра и двенадцать звёзд ЕС.",
+        "obverse_legend": "WILLEM-ALEXANDER KONING DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "10 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Эрвин Олаф"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2026",
+            "mintage_bu": 10000,
+            "mintage_proof": 2000,
+            "mintage_note": "Учтены опубликованные тиражи годовых наборов KNM: 10 000 BU и 2 000 Proof. Возможны дополнительные партии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2025",
+            "mintage_bu": 14500,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2024",
+            "mintage_bu": 11500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2023",
+            "mintage_unc": 12000000,
+            "mintage_bu": 37023,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2022",
+            "mintage_unc": 2000000,
+            "mintage_bu": 37022,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2021",
+            "mintage_bu": 40521,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2020",
+            "mintage_bu": 40520,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2019",
+            "mintage_unc": 15000000,
+            "mintage_bu": 42769,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2018",
+            "mintage_unc": 12500000,
+            "mintage_bu": 42518,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2017",
+            "mintage_unc": 20300000,
+            "mintage_bu": 28017,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2017",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2016,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2016",
+            "mintage_unc": 400000,
+            "mintage_bu": 46516,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2015",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2015",
+            "mintage_unc": 400000,
+            "mintage_bu": 34015,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "10 евроцентов · Виллем-Александр · 2014",
+            "mintage_unc": 5000000,
+            "mintage_bu": 48014,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-347-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_10cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-347-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756720/a8ef101239fa11e65e2f6abe76c5488d/472B63F073F071307366337C94F8C870/euro-muenzen-10-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 238",
+      "fields": {
+        "title": "20 евроцентов · Беатрикс · 1999–2006",
+        "source_url": "https://en.ucoin.net/coin/netherlands-20-euro-cent-1999-2006/?tid=683",
+        "category": "1",
+        "issue_range": "1999–2006",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "thickness_mm": "2.14",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с семью выемками",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и карта Европы. На карте выделены страны ЕС в составе до расширения 2004 года.",
+        "reverse_legend": "20 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2006",
+            "mintage_unc": 100000,
+            "mintage_bu": 54006,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2005",
+            "mintage_unc": 300000,
+            "mintage_bu": 162505,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2004",
+            "mintage_unc": 20500000,
+            "mintage_bu": 102004,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2003",
+            "mintage_unc": 58200000,
+            "mintage_bu": 217503,
+            "mintage_proof": 13000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2002",
+            "mintage_unc": 51200000,
+            "mintage_bu": 245852,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2001",
+            "mintage_unc": 97600000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2000",
+            "mintage_unc": 67500000,
+            "mintage_bu": 68000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 1999",
+            "mintage_unc": 86500000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-238-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_20cent_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-238-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/646574/72ac51ac0584a4f32210a3ad2631c7df/472B63F073F071307366337C94F8C870/euro-muenzen-20-cent-2006-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 269",
+      "fields": {
+        "title": "20 евроцентов · Беатрикс · 2007–2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-20-euro-cent-2007-2013/?tid=691",
+        "category": "1",
+        "issue_range": "2007–2013",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "thickness_mm": "2.14",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с семью выемками",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "20 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2013",
+            "mintage_unc": 200000,
+            "mintage_bu": 41263,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2012",
+            "mintage_unc": 200000,
+            "mintage_bu": 38253,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2011",
+            "mintage_unc": 200000,
+            "mintage_bu": 38768,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2010",
+            "mintage_unc": 100000,
+            "mintage_bu": 36913,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2009",
+            "mintage_unc": 200000,
+            "mintage_bu": 98017,
+            "mintage_proof": 7500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2008",
+            "mintage_unc": 100000,
+            "mintage_bu": 51008,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Беатрикс · 2007",
+            "mintage_unc": 200000,
+            "mintage_bu": 54007,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-269-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_20cent_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-269-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756716/9af91f8aeec3f1c85646e1a9457d4742/472B63F073F071307366337C94F8C870/euro-muenzen-20-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 348",
+      "fields": {
+        "title": "20 евроцентов · Виллем-Александр · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/netherlands-20-euro-cent-2014-2026/?tid=31106",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "thickness_mm": "2.14",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с семью выемками",
+        "obverse_description": "Профиль короля Виллема-Александра и двенадцать звёзд ЕС.",
+        "obverse_legend": "WILLEM-ALEXANDER KONING DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "20 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Эрвин Олаф"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2026",
+            "mintage_bu": 10000,
+            "mintage_proof": 2000,
+            "mintage_note": "Учтены опубликованные тиражи годовых наборов KNM: 10 000 BU и 2 000 Proof. Возможны дополнительные партии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2025",
+            "mintage_bu": 14500,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2024",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 11500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2023",
+            "mintage_unc": 16000000,
+            "mintage_bu": 37023,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2022",
+            "mintage_unc": 1000000,
+            "mintage_bu": 37022,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2021",
+            "mintage_bu": 40521,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2020",
+            "mintage_bu": 40520,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2019",
+            "mintage_bu": 42769,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2018",
+            "mintage_unc": 20000000,
+            "mintage_bu": 42518,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2017",
+            "mintage_unc": 100000,
+            "mintage_bu": 28017,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2017",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2016,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2016",
+            "mintage_unc": 30400000,
+            "mintage_bu": 45516,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2015",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2015",
+            "mintage_unc": 400000,
+            "mintage_bu": 34015,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "20 евроцентов · Виллем-Александр · 2014",
+            "mintage_unc": 5000000,
+            "mintage_bu": 48014,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-348-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_20cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-348-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756716/9af91f8aeec3f1c85646e1a9457d4742/472B63F073F071307366337C94F8C870/euro-muenzen-20-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 239",
+      "fields": {
+        "title": "50 евроцентов · Беатрикс · 1999–2006",
+        "source_url": "https://en.ucoin.net/coin/netherlands-50-euro-cent-1999-2006/?tid=693",
+        "category": "1",
+        "issue_range": "1999–2006",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "thickness_mm": "2.38",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и карта Европы. На карте выделены страны ЕС в составе до расширения 2004 года.",
+        "reverse_legend": "50 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2006",
+            "mintage_unc": 100000,
+            "mintage_bu": 54006,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2005",
+            "mintage_unc": 300000,
+            "mintage_bu": 162505,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2004",
+            "mintage_unc": 300000,
+            "mintage_bu": 102004,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2003",
+            "mintage_unc": 1200000,
+            "mintage_bu": 217503,
+            "mintage_proof": 13000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2002",
+            "mintage_unc": 80900000,
+            "mintage_bu": 245852,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2001",
+            "mintage_unc": 94500000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2000",
+            "mintage_unc": 87000000,
+            "mintage_bu": 68000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 1999",
+            "mintage_unc": 99600000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-239-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_50cents_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-239-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/646556/a994e56a8668d58c2bc59db1544cd604/472B63F073F071307366337C94F8C870/euro-muenzen-50-cent-2006-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 270",
+      "fields": {
+        "title": "50 евроцентов · Беатрикс · 2007–2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-50-euro-cent-2007-2013/?tid=701",
+        "category": "1",
+        "issue_range": "2007–2013",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "thickness_mm": "2.38",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "50 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2013",
+            "mintage_unc": 200000,
+            "mintage_bu": 41263,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2012",
+            "mintage_unc": 200000,
+            "mintage_bu": 38253,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2011",
+            "mintage_unc": 200000,
+            "mintage_bu": 38768,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2010",
+            "mintage_unc": 100000,
+            "mintage_bu": 36913,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2009",
+            "mintage_unc": 200000,
+            "mintage_bu": 98017,
+            "mintage_proof": 7500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2008",
+            "mintage_unc": 100000,
+            "mintage_bu": 51008,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Беатрикс · 2007",
+            "mintage_unc": 200000,
+            "mintage_bu": 54007,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-270-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_50cents_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-270-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756712/6d7370b2db57a34db1876044982f9f34/472B63F073F071307366337C94F8C870/euro-muenzen-50-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 349",
+      "fields": {
+        "title": "50 евроцентов · Виллем-Александр · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/netherlands-50-euro-cent-2014-2026/?tid=31108",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "thickness_mm": "2.38",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Профиль короля Виллема-Александра и двенадцать звёзд ЕС.",
+        "obverse_legend": "WILLEM-ALEXANDER KONING DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "50 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Эрвин Олаф"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2026",
+            "mintage_bu": 10000,
+            "mintage_proof": 2000,
+            "mintage_note": "Учтены опубликованные тиражи годовых наборов KNM: 10 000 BU и 2 000 Proof. Возможны дополнительные партии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2025",
+            "mintage_bu": 14500,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2024",
+            "mintage_bu": 11500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2023",
+            "mintage_unc": 5000000,
+            "mintage_bu": 37023,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2022",
+            "mintage_bu": 37022,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2021",
+            "mintage_bu": 40521,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2020",
+            "mintage_bu": 40520,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2019",
+            "mintage_bu": 42769,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2018",
+            "mintage_bu": 42518,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2017",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2017",
+            "mintage_bu": 28017,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2016",
+            "mintage_unc": 400000,
+            "mintage_bu": 46516,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2015",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2015",
+            "mintage_unc": 400000,
+            "mintage_bu": 34015,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "50 евроцентов · Виллем-Александр · 2014",
+            "mintage_unc": 5000000,
+            "mintage_bu": 48014,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-349-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_50cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-349-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756712/6d7370b2db57a34db1876044982f9f34/472B63F073F071307366337C94F8C870/euro-muenzen-50-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 240",
+      "fields": {
+        "title": "1 евро · Беатрикс · 1999–2006",
+        "source_url": "https://en.ucoin.net/coin/netherlands-1-euro-1999-2006/?tid=713",
+        "category": "1",
+        "issue_range": "1999–2006",
+        "metal": "Биметалл: центр — никель с медно-никелевым покрытием, кольцо — никелевая латунь",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "thickness_mm": "2.33",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и карта Европы. На карте выделены страны ЕС в составе до расширения 2004 года.",
+        "reverse_legend": "1 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2006",
+            "mintage_unc": 393000,
+            "mintage_bu": 54006,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2005",
+            "mintage_unc": 332000,
+            "mintage_bu": 162505,
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2004",
+            "mintage_unc": 235000,
+            "mintage_bu": 102004,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2003",
+            "mintage_unc": 950000,
+            "mintage_bu": 217503,
+            "mintage_proof": 13000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2002",
+            "mintage_unc": 22560000,
+            "mintage_bu": 245852,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2001",
+            "mintage_unc": 67200000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2000",
+            "mintage_unc": 62800000,
+            "mintage_bu": 68000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 1999",
+            "mintage_unc": 63500000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-240-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_1euro_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-240-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/646554/5114fffe605248560adbe9ec9a41345f/472B63F073F071307366337C94F8C870/euro-muenzen-1-euro-2006-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 271",
+      "fields": {
+        "title": "1 евро · Беатрикс · 2007–2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-1-euro-2007-2013/?tid=721",
+        "category": "1",
+        "issue_range": "2007–2013",
+        "metal": "Биметалл: центр — никель с медно-никелевым покрытием, кольцо — никелевая латунь",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "thickness_mm": "2.33",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "1 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2013",
+            "mintage_unc": 200000,
+            "mintage_bu": 41263,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2012",
+            "mintage_unc": 200000,
+            "mintage_bu": 38253,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2011",
+            "mintage_unc": 200000,
+            "mintage_bu": 38768,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2010",
+            "mintage_unc": 100000,
+            "mintage_bu": 36913,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2009",
+            "mintage_unc": 100000,
+            "mintage_bu": 98017,
+            "mintage_proof": 7500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2008",
+            "mintage_unc": 100000,
+            "mintage_bu": 51008,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Беатрикс · 2007",
+            "mintage_unc": 100000,
+            "mintage_bu": 54007,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-271-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_1euro_2000.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-271-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756708/8d426b56ecb8e14a25acfcdefbeae3a9/472B63F073F071307366337C94F8C870/euro-muenzen-1-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 350",
+      "fields": {
+        "title": "1 евро · Виллем-Александр · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/netherlands-1-euro-2014-2026/?tid=31109",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Биметалл: центр — никель с медно-никелевым покрытием, кольцо — никелевая латунь",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "thickness_mm": "2.33",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "obverse_description": "Профиль короля Виллема-Александра и двенадцать звёзд ЕС.",
+        "obverse_legend": "WILLEM-ALEXANDER KONING DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "1 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Эрвин Олаф"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2026",
+            "mintage_bu": 10000,
+            "mintage_proof": 2000,
+            "mintage_note": "Учтены опубликованные тиражи годовых наборов KNM: 10 000 BU и 2 000 Proof. Возможны дополнительные партии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2025",
+            "mintage_bu": 14500,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2024",
+            "mintage_bu": 11500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2023",
+            "mintage_bu": 37023,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2022",
+            "mintage_bu": 37022,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2021",
+            "mintage_bu": 40521,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2020",
+            "mintage_bu": 40520,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2019",
+            "mintage_bu": 42769,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2018",
+            "mintage_bu": 42518,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2017",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2017",
+            "mintage_bu": 28017,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2016",
+            "mintage_unc": 300000,
+            "mintage_bu": 46516,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2015",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2015",
+            "mintage_unc": 300000,
+            "mintage_bu": 34015,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "1 евро · Виллем-Александр · 2014",
+            "mintage_unc": 5000000,
+            "mintage_bu": 48014,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-350-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_1euro_2014.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-350-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756708/8d426b56ecb8e14a25acfcdefbeae3a9/472B63F073F071307366337C94F8C870/euro-muenzen-1-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 241",
+      "fields": {
+        "title": "2 евро · Беатрикс · 1999–2006",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-1999-2006/?tid=703",
+        "category": "1",
+        "issue_range": "1999–2006",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и карта Европы. На карте выделены страны ЕС в составе до расширения 2004 года.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2006",
+            "mintage_unc": 100000,
+            "mintage_bu": 54006,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2005",
+            "mintage_unc": 200000,
+            "mintage_bu": 162505,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2004",
+            "mintage_unc": 300000,
+            "mintage_bu": 102004,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2003",
+            "mintage_unc": 1200000,
+            "mintage_bu": 217503,
+            "mintage_proof": 13000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2002",
+            "mintage_unc": 37200000,
+            "mintage_bu": 245852,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2001",
+            "mintage_unc": 140500000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2000",
+            "mintage_unc": 24400000,
+            "mintage_bu": 68000,
+            "mintage_proof": 16500
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 1999",
+            "mintage_unc": 9900000,
+            "mintage_bu": 65000,
+            "mintage_proof": 16500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-241-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_2euro_2001.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-241-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/646546/a7c1da24f561d58eb0fc4047eb756ac5/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2006-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-241-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 272",
+      "fields": {
+        "title": "2 евро · Беатрикс · 2007–2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2007-2013/?tid=711",
+        "category": "1",
+        "issue_range": "2007–2013",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Профиль королевы Беатрикс и двенадцать звёзд ЕС.",
+        "obverse_legend": "BEATRIX KONINGIN DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Бруно Нинабер ван Эйбен",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2013",
+            "mintage_unc": 100000,
+            "mintage_bu": 41263,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2012",
+            "mintage_unc": 200000,
+            "mintage_bu": 38253,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2011",
+            "mintage_unc": 200000,
+            "mintage_bu": 38768,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2010",
+            "mintage_unc": 100000,
+            "mintage_bu": 36913,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2009",
+            "mintage_unc": 100000,
+            "mintage_bu": 98017,
+            "mintage_proof": 7500
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2008",
+            "mintage_unc": 100000,
+            "mintage_bu": 51008,
+            "mintage_proof": 10000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Беатрикс · 2007",
+            "mintage_unc": 100000,
+            "mintage_bu": 54007,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-272-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_2euro_2001.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-272-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-272-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 351",
+      "fields": {
+        "title": "2 евро · Виллем-Александр · 2014–2026",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2014-2026/?tid=31110",
+        "category": "1",
+        "issue_range": "2014–2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Профиль короля Виллема-Александра и двенадцать звёзд ЕС.",
+        "obverse_legend": "WILLEM-ALEXANDER KONING DER NEDERLANDEN · год чеканки",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Эрвин Олаф",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2026",
+            "mintage_bu": 10000,
+            "mintage_proof": 2000,
+            "mintage_note": "Учтены опубликованные тиражи годовых наборов KNM: 10 000 BU и 2 000 Proof. Возможны дополнительные партии."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 18500,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2024",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 11500,
+            "mintage_proof": 2500
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2023",
+            "mintage_bu": 37023,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2022",
+            "mintage_bu": 37022,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2021",
+            "mintage_bu": 40521,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2020",
+            "mintage_bu": 40520,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2019",
+            "mintage_bu": 42769,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2018",
+            "mintage_bu": 42518,
+            "mintage_proof": 3500
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2017",
+            "mintage_bu": 28017,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2017",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2016,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2016",
+            "mintage_unc": 325000,
+            "mintage_bu": 46516,
+            "mintage_proof": 4000
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2015",
+            "mintage_bu": 15000,
+            "mintage_note": "В uCoin указана отдельная партия из 15 000 экземпляров."
+          },
+          "variety": "Отдельная партия из набора"
+        },
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2015",
+            "mintage_unc": 300000,
+            "mintage_bu": 34015,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Виллем-Александр · 2014",
+            "mintage_unc": 9000000,
+            "mintage_bu": 48014,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-351-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/nl/Netherlands_2Euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/nl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны. Год на фото может отличаться от годов типа с таким же аверсом."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-351-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-351-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 273",
+      "fields": {
+        "title": "2 евро · 50 лет Римскому договору · 2007",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2007/?tid=1087",
+        "category": "2",
+        "issue_range": "2007",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Раскрытый экземпляр договора на фоне мощения площади Капитолия в Риме.",
+        "obverse_legend": "2007 · 50 JAAR · EUROPA · KONINKRIJK DER NEDERLANDEN · VERDRAG VAN ROME",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · 50 лет Римскому договору · 2007",
+            "mintage_unc": 6333000,
+            "mintage_bu": 40000,
+            "mintage_proof": 7500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-273-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007/joint_comm_2007_Netherlands.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-273-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-273-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 282",
+      "fields": {
+        "title": "2 евро · 10 лет Экономическому и валютному союзу · 2009",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2009/?tid=4360",
+        "category": "2",
+        "issue_range": "2009",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Стилизованная фигура человека соединена со знаком евро.",
+        "obverse_legend": "EMU 1999 - 2009 · NEDERLAND",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2009,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · 10 лет Экономическому и валютному союзу · 2009",
+            "mintage_unc": 5300000,
+            "mintage_bu": 35000,
+            "mintage_proof": 7500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-282-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009/joint_comm_2009_Netherlands.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-282-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-282-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 303",
+      "fields": {
+        "title": "2 евро · 500 лет «Похвале глупости» · 2011",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2011/?tid=10532",
+        "category": "2",
+        "issue_range": "2011",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Эразм Роттердамский за письменным столом и профиль королевы Беатрикс.",
+        "obverse_legend": "2011 · BEATRIX KONINGIN DER NEDERLANDEN",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Дилан Схилдс",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2011,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · 500 лет «Похвале глупости» · 2011",
+            "mintage_unc": 4000000,
+            "mintage_bu": 25000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-303-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011/comm_2011_nl.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-303-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-303-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 315",
+      "fields": {
+        "title": "2 евро · 10 лет наличному евро · 2012",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2012/?tid=14960",
+        "category": "2",
+        "issue_range": "2012",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Знак евро на фоне земного шара. Человек, корабль, завод и ветрогенераторы обозначают сферы применения единой валюты.",
+        "obverse_legend": "€ · 2002 · 2012 · NEDERLAND",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Хельмут Андекслингер",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2012,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · 10 лет наличному евро · 2012",
+            "mintage_unc": 3500000,
+            "mintage_bu": 25000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-315-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012/joint_comm_2012_Netherlands.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-315-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-315-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 324",
+      "fields": {
+        "title": "2 евро · 200 лет Королевству Нидерландов · 2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2013/?tid=29201",
+        "category": "2",
+        "issue_range": "2013",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Линия образует профили семи нидерландских монархов.",
+        "obverse_legend": "200 JAAR KONINKRIJK · 2013 · WILLEM-ALEXANDER KONING DER NEDERLANDEN",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Росье Клап, Клаудиа Линдерс",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · 200 лет Королевству Нидерландов · 2013",
+            "mintage_unc": 3500000,
+            "mintage_bu": 25000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-324-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_Netherlands.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-324-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-324-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 332",
+      "fields": {
+        "title": "2 евро · Смена монарха. Беатрикс и принц Виллем-Александр · 2013",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2013/?tid=21559",
+        "category": "2",
+        "issue_range": "2013",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Двойной портрет Беатрикс и наследника. Дата 28 января 2013 года обозначает объявление об отречении.",
+        "obverse_legend": "28 JANUARI 2013 · BEATRIX KONINGIN DER NEDERLANDEN · WILLEM-ALEXANDER PRINS VAN ORANJE",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Паннос Гутземисис",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Смена монарха. Беатрикс и принц Виллем-Александр · 2013",
+            "mintage_unc": 20000000,
+            "mintage_bu": 285000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-332-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_Netherlands_Abdication.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-332-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-332-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 356",
+      "fields": {
+        "title": "2 евро · Вступление на престол Виллема-Александра · 2014",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2014/?tid=34811",
+        "category": "2",
+        "issue_range": "2014",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Двойной портрет короля Виллема-Александра и принцессы Беатрикс. Выпуск посвящён официальному прощанию с бывшей королевой.",
+        "obverse_legend": "2014 · BEATRIX PRINSES DER NEDERLANDEN · WILLEM-ALEXANDER KONING DER NEDERLANDEN",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Паннос Гутземисис",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2014,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · Вступление на престол Виллема-Александра · 2014",
+            "mintage_unc": 5000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 10500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-356-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014/comm_2014_Netherlands.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-356-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-356-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 357",
+      "fields": {
+        "title": "2 евро · 30 лет флагу Европейского союза · 2015",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2015/?tid=51457",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Двенадцать стилизованных фигур окружают флаг Европейского союза.",
+        "obverse_legend": "1985 - 2015 · NEDERLAND",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Георгиос Стаматопулос",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Утрехт — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · 30 лет флагу Европейского союза · 2015",
+            "mintage_unc": 1000000,
+            "mintage_bu": 15000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-357-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/joint_comm_2015_Nederland.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/km-357-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/km-357-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-320",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "2 евро · 35 лет программе Erasmus · 2022",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-euro-2022/?tid=128481",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный с надписью",
+        "obverse_description": "Портрет Эразма Роттердамского и линии, образующие число 35.",
+        "obverse_legend": "1987 - 2022 · ERASMUS PROGRAMMA · NL",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "obverse_designer": "Хоакин Хименес",
+        "edge_inscription": "GOD ★ ZIJ ★ MET ★ ONS ★"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Хаутен — Королевский монетный двор Нидерландов",
+          "fields": {
+            "title": "2 евро · 35 лет программе Erasmus · 2022",
+            "mintage_unc": 500000,
+            "mintage_bu": 75000,
+            "mintage_proof": 2500,
+            "mintage_note": "В обращение выпущено 500 000, в карточках 75 000 (учтены в графе BU), Proof — 2 500. В uCoin приведён лимит ЕС 570 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/netherlands/euro-1999-2026/uc-100-obverse.jpg",
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/Netherlands.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+          "terms": "Условия использования указаны у источника."
+        },
+        "reverse": {
+          "path": "coins/netherlands/euro-1999-2026/uc-100-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро для данного варианта карты."
+        },
+        "edge": {
+          "path": "coins/netherlands/euro-1999-2026/uc-100-edge.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/623748/57c3cd7a517ed6aeb5ac9e2d0d7e0cbc/472B63F073F071307366337C94F8C870/niederlande-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/netherlands-623728",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение надписи на гурте нидерландских монет 2 евро."
+        }
+      }
+    }
+  ]
+}
