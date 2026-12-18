@@ -1,8 +1,13 @@
 {% load l10n %}
 {% if removable_specimens or single_specimen %}
   <details class="coin-collection__remove">
-    <summary class="coin-collection__button coin-collection__button--danger">Удалить экземпляр</summary>
-    <form method="post" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"{% if checklist_remove %} data-collection-action{% endif %}>
+    {% if compact_remove %}
+      <summary class="coin-collection__button coin-collection__button--danger coin-collection__stepper"
+               title="Удалить экземпляр" aria-label="Удалить экземпляр">−</summary>
+    {% else %}
+      <summary class="coin-collection__button coin-collection__button--danger">Удалить экземпляр</summary>
+    {% endif %}
+    <form method="post" action="{% if remove_action_url %}{{ remove_action_url }}{% else %}?{{ query }}&amp;page={{ page.number|unlocalize }}{% endif %}"{% if checklist_remove %} data-collection-action{% endif %}>
       {% csrf_token %}
       {% if single_specimen %}
         <input type="hidden" name="specimen_id" value="{{ single_specimen.pk|unlocalize }}">

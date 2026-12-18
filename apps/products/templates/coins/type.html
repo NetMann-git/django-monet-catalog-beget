@@ -8,7 +8,7 @@
 {% block extra_head %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/coin-countries.css' %}?v=160">
-<link rel="stylesheet" href="{% static 'products/css/coin-collection.css' %}">
+<link rel="stylesheet" href="{% static 'products/css/coin-collection.css' %}?v=240">
 {% if photos %}
 <link rel="stylesheet" href="{% static 'products/css/product/_gallery.css' %}">
 <script src="{% static 'products/js/product_gallery.js' %}" defer></script>
@@ -100,6 +100,16 @@
                   {% if user.is_authenticated %}
                     {% if issue.owned_count %}
                       <a href="{% url 'coin_collection_issue' issue.pk %}">Есть · {{ issue.owned_count }} экз.</a>
+                      <div class="coin-collection__quick-actions coin-collection__type-actions">
+                        {% url 'coin_collection_add' issue.pk as action_url %}
+                        <form method="post" action="{{ action_url }}">
+                          {% csrf_token %}
+                          <input type="hidden" name="expected_count" value="{{ issue.owned_count|unlocalize }}">
+                          <button class="coin-collection__button coin-collection__stepper" type="submit"
+                                  title="Добавить экземпляр" aria-label="Добавить экземпляр">+</button>
+                        </form>
+                        {% include "coins/_collection_remove_specimen.html" with removable_specimens=issue.removable_specimens remove_action_url=action_url compact_remove=True %}
+                      </div>
                     {% else %}
                       <form method="post" action="{% url 'coin_collection_add' issue.pk %}">
                         {% csrf_token %}

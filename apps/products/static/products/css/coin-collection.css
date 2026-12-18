@@ -304,3 +304,27 @@
   display: block;
   max-inline-size: 15rem;
 }
+
+.coin-collection__type-actions {
+  align-items: flex-start;
+}
+
+.coin-collection__type-actions .coin-collection__remove {
+  margin-block-start: 0;
+}
+
+.coin-collection__stepper {
+  display: inline-grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-inline-size: 2rem;
+  min-block-size: 2rem;
+  padding: .2rem;
+  font-weight: 700;
+  line-height: 1;
+  list-style: none;
+}
+
+.coin-collection__stepper::-webkit-details-marker {
+  display: none;
+}

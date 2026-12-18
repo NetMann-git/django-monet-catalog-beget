@@ -889,7 +889,20 @@ def inventory_export(request):
 @never_cache
 def quick_add(request, pk):
     issue = get_object_or_404(CoinIssue, pk=pk, coin_type__isnull=False)
-    add_first_specimen(issue, request.user)
+    if request.POST.get("action") == "remove_specimen":
+        error = remove_specimen(request, issue.specimens.all())
+        if error is not None:
+            return error
+    elif "expected_count" in request.POST:
+        try:
+            expected_count = forms.IntegerField(min_value=1, max_value=2**63 - 1).clean(
+                request.POST["expected_count"],
+            )
+        except forms.ValidationError:
+            return HttpResponseBadRequest()
+        add_specimen_at_count(issue, request.user, expected_count)
+    else:
+        add_first_specimen(issue, request.user)
     return redirect(reverse("coin_type", args=[issue.coin_type_id]) + f"#issue-{issue.pk}")
 
 
