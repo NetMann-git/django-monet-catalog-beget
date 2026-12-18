@@ -109,6 +109,7 @@
             {% if sales %}
               <th scope="col">Цена продажи</th>
               <th scope="col" aria-sort="descending">Дата продажи</th>
+              <th scope="col">Действия</th>
             {% else %}
             <th scope="col">Цена покупки</th>
             <th scope="col"{% if purchases %} aria-sort="descending"{% endif %}>Дата покупки</th>
@@ -141,6 +142,7 @@
               {% if sales %}
                 <td>{{ specimen.sale_price|floatformat:2 }} {{ specimen.sale_currency }}</td>
                 <td><time datetime="{{ specimen.sold_on|date:'Y-m-d' }}">{{ specimen.sold_on|date:"d.m.Y" }}</time></td>
+                <td><a href="{% url 'coin_collection_specimen' specimen.pk %}?edit_sale=1#edit-sale">Изменить продажу</a></td>
               {% else %}
               <td>{% if specimen.purchase_price is not None %}{{ specimen.purchase_price|floatformat:2 }}{% if specimen.purchase_currency %} {{ specimen.purchase_currency }}{% else %}<small> · Валюта не указана</small>{% endif %}{% else %}—{% endif %}</td>
               <td>{% if specimen.purchase_date %}<time datetime="{{ specimen.purchase_date|date:'Y-m-d' }}">{{ specimen.purchase_date|date:"d.m.Y" }}</time>{% else %}—{% endif %}</td>

@@ -15,12 +15,32 @@
 </nav>
 <h1>Экземпляр №{{ specimen.pk|unlocalize }}</h1>
 <p>{{ specimen.issue.coin_type.title|default:specimen.issue.title }} · {{ specimen.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if specimen.issue.mint %} · {{ specimen.issue.mint }}{% endif %}{% if specimen.issue.variety %} · {{ specimen.issue.variety }}{% endif %}</p>
+{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
 {% if specimen.sold_on %}
 <section class="coin-detail__panel" aria-labelledby="recorded-sale-title">
   <h2 id="recorded-sale-title">Продан</h2>
   <p>{{ specimen.sold_on|date:"d.m.Y" }} · {{ specimen.sale_price|floatformat:2 }} {{ specimen.sale_currency }}</p>
   <p>{{ specimen.get_condition_display|default:"Сохранность не указана" }}{% if specimen.notes %} · {{ specimen.notes }}{% endif %}</p>
   <a href="{% url 'coin_collection_inventory' %}?view=sales">История продаж</a>
+  <details id="edit-sale"{% if edit_sale %} open{% endif %}>
+    <summary class="coin-collection__button">Изменить продажу</summary>
+    <form method="post" class="coin-collection__form">
+      {% csrf_token %}
+      <input type="hidden" name="sale_revision" value="{{ sale_revision }}">
+      {{ sale_form.as_p }}
+      <button class="coin-collection__button" type="submit" name="action" value="edit_sale">Сохранить продажу</button>
+    </form>
+  </details>
+  <details class="coin-collection__remove">
+    <summary class="coin-collection__button">Вернуть в коллекцию</summary>
+    <form method="post" class="coin-collection__form">
+      {% csrf_token %}
+      <input type="hidden" name="sale_revision" value="{{ sale_revision }}">
+      <p>Запись о продаже исчезнет из истории, а экземпляр снова будет учитываться в погодовке.</p>
+      {% if shop_listing %}<p>Статус объявления в магазине можно изменить отдельно.</p>{% endif %}
+      <button class="coin-collection__button" type="submit" name="action" value="restore_specimen">Подтвердить возврат</button>
+    </form>
+  </details>
 </section>
 {% else %}
 <section class="coin-detail__panel">

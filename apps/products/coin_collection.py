@@ -329,6 +329,20 @@ def record_specimen_sale(owner, pk, data):
         transaction.on_commit(CatalogCache.clear_catalog)
 
 
+@transaction.atomic
+def revise_specimen_sale(owner, pk, revision, sale_data):
+    get_user_model().objects.select_for_update().get(pk=owner.pk)
+    specimen = get_object_or_404(CoinSpecimen.objects.select_for_update(), pk=pk, owner=owner)
+    if not specimen.sold_on or specimen.updated_at.isoformat() != revision:
+        return False
+
+    specimen.sold_on = sale_data["sold_on"] if sale_data else None
+    specimen.sale_price = sale_data["sale_price"] if sale_data else None
+    specimen.sale_currency = sale_data["sale_currency"] if sale_data else ""
+    specimen.save(update_fields=["sold_on", "sale_price", "sale_currency", "updated_at"])
+    return True
+
+
 def with_collection_status(issues, owner):
     return issues.annotate(
         owned_count=Count("specimens", filter=Q(specimens__owner=owner, specimens__sold_on__isnull=True)),
@@ -1061,7 +1075,11 @@ def specimen_detail(request, pk):
     )
     can_sell = can_list_specimen(request.user)
     form = SpecimenForm(instance=specimen)
-    sale_form = SpecimenSaleForm(initial={"sold_on": timezone.localdate()})
+    sale_form = (
+        SpecimenSaleForm(instance=specimen) if specimen.sold_on
+        else SpecimenSaleForm(initial={"sold_on": timezone.localdate()})
+    )
+    sales_url = reverse("coin_collection_inventory") + "?view=sales"
     photo_errors = {}
     if request.method == "POST":
         return_url = (
@@ -1069,8 +1087,28 @@ def specimen_detail(request, pk):
             if specimen.issue.coin_type_id else reverse("coin_collection_inventory")
         )
         action = request.POST.get("action")
+        if action in {"edit_sale", "restore_specimen"}:
+            if not specimen.sold_on:
+                messages.info(request, "Экземпляр уже в коллекции.")
+                return redirect("coin_collection_specimen", pk=pk)
+            if action == "edit_sale":
+                sale_form = SpecimenSaleForm(request.POST)
+                if not sale_form.is_valid():
+                    return render_specimen_detail(request, specimen, form, sale_form, can_sell, photo_errors, status=422)
+            saved = revise_specimen_sale(
+                request.user, pk, request.POST.get("sale_revision"),
+                sale_form.cleaned_data if action == "edit_sale" else None,
+            )
+            if not saved:
+                messages.info(request, "Запись изменилась. Проверьте её перед повторным действием.")
+                return redirect("coin_collection_specimen", pk=pk)
+            if action == "restore_specimen":
+                messages.success(request, "Экземпляр возвращён в коллекцию.")
+                return redirect("coin_collection_specimen", pk=pk)
+            messages.success(request, "Данные продажи обновлены.")
+            return redirect(sales_url)
         if action == "record_sale" and specimen.sold_on:
-            return redirect(reverse("coin_collection_inventory") + "?view=sales")
+            return redirect(sales_url)
         if specimen.sold_on:
             return HttpResponseBadRequest()
         if action == "create_listing":
@@ -1095,7 +1133,7 @@ def specimen_detail(request, pk):
             if sale_form.is_valid():
                 record_specimen_sale(request.user, pk, sale_form.cleaned_data)
                 messages.success(request, "Продажа записана.")
-                return redirect(reverse("coin_collection_inventory") + "?view=sales")
+                return redirect(sales_url)
         elif action == "save":
             form = SpecimenForm(request.POST, instance=specimen)
             if form.is_valid():
@@ -1124,6 +1162,10 @@ def specimen_detail(request, pk):
         else:
             return HttpResponseBadRequest()
 
+    return render_specimen_detail(request, specimen, form, sale_form, can_sell, photo_errors)
+
+
+def render_specimen_detail(request, specimen, form, sale_form, can_sell, photo_errors, *, status=200):
     present = set(specimen.photos.values_list("side", flat=True))
     specimen.preview_side = next((side for side in CoinSpecimenPhoto.Side.values if side in present), None)
     return render(request, "coins/collection_specimen.html", {
@@ -1132,12 +1174,14 @@ def specimen_detail(request, pk):
         "shop_listing": getattr(specimen, "shop_listing", None) if can_sell else None,
         "form": form,
         "sale_form": sale_form,
+        "edit_sale": request.GET.get("edit_sale") == "1" or (sale_form.is_bound and specimen.sold_on),
+        "sale_revision": specimen.updated_at.isoformat(),
         "photo_count": len(present),
         "photo_slots": [
             {"side": side, "label": label, "present": side in present, "errors": photo_errors.get(side)}
             for side, label in CoinSpecimenPhoto.Side.choices
         ],
-    })
+    }, status=status)
 
 
 @never_cache
