@@ -22,7 +22,8 @@
     <button class="coin-collection__button" type="submit" name="action" value="save">Сохранить</button>
   </form>
   <details class="coin-collection__remove">
-    <summary>Удалить экземпляр</summary>
+    <summary class="coin-collection__button coin-collection__button--danger coin-collection__stepper"
+             title="Удалить экземпляр" aria-label="Удалить экземпляр">−</summary>
     <form method="post">
       {% csrf_token %}
       <button class="coin-collection__button" type="submit" name="action" value="remove">Подтвердить удаление</button>

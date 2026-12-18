@@ -12,7 +12,7 @@
           <button class="coin-collection__button coin-collection__stepper" type="submit"
                   title="Добавить экземпляр" aria-label="Добавить экземпляр">+</button>
         </form>
-        {% include "coins/_collection_remove_specimen.html" with removable_specimens=issue.removable_specimens remove_action_url=action_url compact_remove=True remove_issue_id=issue.pk %}
+        {% include "coins/_collection_remove_specimen.html" with removable_specimens=issue.removable_specimens remove_action_url=action_url remove_issue_id=issue.pk %}
       </div>
     {% else %}
       <form method="post" action="{{ action_url }}">

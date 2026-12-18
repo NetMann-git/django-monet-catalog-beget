@@ -64,7 +64,12 @@
                         {% csrf_token %}
                         <input type="hidden" name="issue" value="{{ issue.pk|unlocalize }}">
                         <input type="hidden" name="expected_count" value="{{ group.owned_count|unlocalize }}">
-                        <button class="coin-collection__button" type="submit" name="action" value="add">{% if group.owned_count %}Добавить экземпляр{% else %}Добавить{% endif %}</button>
+                        {% if group.owned_count %}
+                          <button class="coin-collection__button coin-collection__stepper" type="submit" name="action" value="add"
+                                  title="Добавить экземпляр" aria-label="Добавить экземпляр">+</button>
+                        {% else %}
+                          <button class="coin-collection__button" type="submit" name="action" value="add">Добавить</button>
+                        {% endif %}
                         <button class="coin-collection__button coin-collection__wish" type="submit" name="action"
                                 value="{% if group.wanted %}unwish{% else %}wish{% endif %}"
                                 aria-pressed="{{ group.wanted|yesno:'true,false' }}">Хочу</button>

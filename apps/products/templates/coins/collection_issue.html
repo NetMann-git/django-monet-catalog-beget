@@ -34,7 +34,8 @@
   <form method="post" class="coin-collection__form">
     {% csrf_token %}
     {{ form.as_p }}
-    <button class="coin-collection__button" type="submit" name="action" value="add">Добавить экземпляр</button>
+    <button class="coin-collection__button coin-collection__stepper" type="submit" name="action" value="add"
+            title="Добавить экземпляр" aria-label="Добавить экземпляр">+</button>
   </form>
 </section>
 {% endblock %}
