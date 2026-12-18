@@ -87,9 +87,13 @@ def storage_locations(specimens):
 class StorageLocationFilter(forms.Form):
     storage_location = forms.ChoiceField(label="Место хранения", required=False)
 
-    def set_storage_locations(self, specimens):
+    def set_storage_locations(self, specimens, *, keep_selected=False):
+        locations = list(storage_locations(specimens))
+        selected = self.data.get("storage_location", "")
+        if keep_selected and 0 < len(selected) <= 160 and selected not in locations:
+            locations.append(selected)
         self.fields["storage_location"].choices = [
-            ("", "Все места"), *((location, location) for location in storage_locations(specimens)),
+            ("", "Все места"), *((location, location) for location in locations),
         ]
 
 
@@ -760,7 +764,7 @@ def inventory_selection(params, owner):
         if not sales:
             owned = owned.filter(exchanged_on__isnull=True)
     if not purchases and not sales:
-        filters.set_storage_locations(owned)
+        filters.set_storage_locations(owned, keep_selected=True)
     if params.get("q", "").strip():
         issues = issues.filter(Exists(owned.filter(issue_id=OuterRef("pk"))))
     issues = search_collection_issues(issues, params)
@@ -859,6 +863,47 @@ class BulkPurchaseCurrencyForm(forms.Form):
     )
 
 
+class BulkSpecimenForm(forms.Form):
+    storage_location = forms.CharField(
+        label="Место хранения", max_length=160, required=False,
+        widget=forms.TextInput(attrs={"list": "bulk-storage-locations"}),
+    )
+    intent = forms.ChoiceField(
+        label="Личная отметка", required=False,
+        choices=[("", "Выберите отметку"), *[(value, label) for value, label in CoinSpecimen.Intent.choices if value]],
+    )
+    specimen = forms.MultipleChoiceField(
+        error_messages={"required": "Выберите экземпляры.", "invalid_choice": "Проверьте выбор на текущей странице."},
+    )
+
+    def clean(self):
+        data = super().clean()
+        field = self.data.get("action")
+        if field in self.fields and field in data and not data[field]:
+            self.add_error(field, "Укажите значение для выбранного действия.")
+        return data
+
+
+@transaction.atomic
+def update_bulk_specimens(owner, specimens, page_number, form):
+    get_user_model().objects.select_for_update().get(pk=owner.pk)
+    page = Paginator(specimens, INVENTORY_PAGE_SIZE).get_page(page_number)
+    form.fields["specimen"].choices = [(str(entry.pk), str(entry.pk)) for entry in page]
+    if not form.is_valid():
+        return None
+
+    selected = form.cleaned_data["specimen"]
+    eligible = CoinSpecimen.objects.filter(
+        owner=owner, pk__in=selected, sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False,
+    )
+    locked = list(eligible.order_by("pk").select_for_update().values_list("pk", flat=True))
+    if len(locked) != len(set(selected)):
+        form.add_error("specimen", "Список изменился. Проверьте выбранные экземпляры.")
+        return None
+    field = form.data["action"]
+    return eligible.update(**{field: form.cleaned_data[field], "updated_at": timezone.now()})
+
+
 @login_required(login_url="users:login")
 @require_http_methods(["GET", "HEAD", "POST"])
 @never_cache
@@ -876,6 +921,21 @@ def inventory(request):
     editing_id = None
     purchases = params.get("view") == "purchases"
     sales = params.get("view") == "sales"
+    bulk_specimen_form = BulkSpecimenForm(auto_id="bulk-%s") if not purchases and not sales else None
+    bulk_specimen_selected = set()
+    bulk_specimen_action = request.POST.get("action") in {"storage_location", "intent"}
+    if bulk_specimen_action:
+        if not bulk_specimen_form or not filters.is_valid():
+            return HttpResponseBadRequest()
+        bulk_specimen_form = BulkSpecimenForm(request.POST, auto_id="bulk-%s")
+        updated = update_bulk_specimens(request.user, specimens, params.get("page"), bulk_specimen_form)
+        if updated is not None:
+            messages.success(request, f"Обновлено экземпляров: {updated}.")
+            return redirect(reverse("coin_collection_inventory") + "?" + params.urlencode())
+        bulk_specimen_selected = {
+            int(value) for value, _ in bulk_specimen_form.fields["specimen"].choices
+            if value in request.POST.getlist("specimen")
+        }
     if sales and request.method == "POST":
         return HttpResponseBadRequest()
     if request.method == "POST" and request.POST.get("action") == "remove_specimen":
@@ -901,7 +961,7 @@ def inventory(request):
                 specimen.save(update_fields=[*changed_fields, "updated_at"])
             messages.success(request, "Данные покупки сохранены.")
             return redirect(reverse("coin_collection_inventory") + "?" + params.urlencode())
-    elif request.method == "POST":
+    elif request.method == "POST" and not bulk_specimen_action:
         if not bulk_enabled or not filters.is_valid():
             return HttpResponseBadRequest()
         bulk_form = BulkPurchaseCurrencyForm(request.POST)
@@ -976,6 +1036,9 @@ def inventory(request):
         "tab_query": collection_tab_query(params), "purchases": purchases, "sales": sales,
         "spending_by_currency": spending_by_currency, "unknown_currency_count": unknown_currency_count,
         "mode_query": mode_query.urlencode(), "unknown_currency_query": unknown_currency_query,
+        "bulk_specimen_form": bulk_specimen_form,
+        "bulk_specimen_selected": bulk_specimen_selected,
+        "bulk_storage_locations": storage_locations(CoinSpecimen.objects.filter(owner=request.user)) if bulk_specimen_form else (),
         "bulk_form": bulk_form, "bulk_error": bulk_error, "selected_ids": selected_ids,
         "all_currency_query": all_currency_params.urlencode(),
         "monthly_spending": monthly_purchase_spending(specimens, params, filters) if purchases else [],

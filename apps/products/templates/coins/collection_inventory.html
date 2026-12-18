@@ -87,6 +87,21 @@
       <span>Экземпляров в выборке: {{ page.paginator.count }}</span>
       {% if not sales %}<a href="{% url 'coin_collection_inventory_export' %}{% if query %}?{{ query }}{% endif %}">Скачать CSV</a>{% endif %}
     </div>
+    {% if bulk_specimen_form %}
+      <form method="post" id="bulk-specimen-form" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"
+            class="coin-collection__filters">
+        {% csrf_token %}
+        <div>{{ bulk_specimen_form.storage_location.label_tag }} {{ bulk_specimen_form.storage_location }} {{ bulk_specimen_form.storage_location.errors }}</div>
+        <datalist id="bulk-storage-locations">
+          {% for location in bulk_storage_locations %}<option value="{{ location }}"></option>{% endfor %}
+        </datalist>
+        <button class="coin-collection__button" type="submit" name="action" value="storage_location">Задать место</button>
+        <div>{{ bulk_specimen_form.intent.label_tag }} {{ bulk_specimen_form.intent }} {{ bulk_specimen_form.intent.errors }}</div>
+        <button class="coin-collection__button" type="submit" name="action" value="intent">Задать отметку</button>
+      </form>
+      <p>Отметьте экземпляры на текущей странице.</p>
+      {{ bulk_specimen_form.specimen.errors }}
+    {% endif %}
     {% if bulk_form %}
       <form method="post" id="bulk-purchase-currency" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"
             class="coin-collection__filters">
@@ -101,7 +116,7 @@
       <table>
         <thead>
           <tr>
-            {% if bulk_form %}<th scope="col">Выбрать</th>{% endif %}
+            {% if bulk_form or bulk_specimen_form %}<th scope="col">Выбрать</th>{% endif %}
             <th scope="col">Экземпляр</th>
             <th scope="col">Год</th>
             <th scope="col">Монетный двор</th>
@@ -122,7 +137,11 @@
         <tbody>
           {% for specimen in page %}
             <tr>
-              {% if bulk_form %}
+              {% if bulk_specimen_form %}
+                <td><input type="checkbox" name="specimen" value="{{ specimen.pk|unlocalize }}"
+                           form="bulk-specimen-form" aria-label="Выбрать экземпляр №{{ specimen.pk|unlocalize }}"
+                           {% if specimen.pk in bulk_specimen_selected %}checked{% endif %}></td>
+              {% elif bulk_form %}
                 <td><input type="checkbox" name="specimen" value="{{ specimen.pk|unlocalize }}"
                            form="bulk-purchase-currency" aria-label="Выбрать экземпляр №{{ specimen.pk|unlocalize }}"
                            {% if specimen.pk in selected_ids %}checked{% endif %}></td>
