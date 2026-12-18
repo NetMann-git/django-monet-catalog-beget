@@ -3,6 +3,7 @@
 {% block extra_head %}
 {{ block.super }}
 <script src="{% static 'products/js/coin-collection-filters.js' %}?v=182" defer></script>
+<script src="{% static 'products/js/coin-collection-inventory.js' %}?v=246" defer></script>
 {% endblock %}
 {% block title %}Мои экземпляры{% endblock %}
 {% block content %}
@@ -31,6 +32,8 @@
     <button class="coin-collection__button" type="submit">Показать</button>
     <a href="{{ inventory_url }}{% if purchases %}?view=purchases{% endif %}">Сбросить</a>
   </form>
+  <p role="status" data-inventory-status hidden></p>
+<div data-inventory-results tabindex="-1">
   {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
   {% if bulk_form %}
     <p><a href="?{{ all_currency_query }}">Все валюты и итоги расходов</a></p>
@@ -52,7 +55,7 @@
       {% endif %}
     </section>
     {% if monthly_spending %}
-      <details>
+      <details data-inventory-monthly>
         <summary>Расходы по месяцам</summary>
         <div class="coin-detail__table" role="region" aria-label="Расходы по месяцам" tabindex="0">
           <table>
@@ -149,7 +152,7 @@
                     </details>
                   {% endwith %}
                 {% endif %}
-                {% include "coins/_collection_remove_specimen.html" with single_specimen=specimen %}
+                {% include "coins/_collection_remove_specimen.html" with single_specimen=specimen inventory_remove=True %}
               </td>
             </tr>
           {% endfor %}
@@ -166,5 +169,6 @@
   {% else %}
     <p>По выбранным фильтрам {% if purchases %}покупок{% else %}экземпляров{% endif %} нет.</p>
   {% endif %}
+</div>
 </section>
 {% endblock %}

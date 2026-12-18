@@ -3,7 +3,7 @@
   <details class="coin-collection__remove">
     <summary class="coin-collection__button coin-collection__button--danger coin-collection__stepper"
              title="Удалить экземпляр" aria-label="Удалить экземпляр">−</summary>
-    <form method="post" action="{% if remove_action_url %}{{ remove_action_url }}{% else %}?{{ query }}&amp;page={{ page.number|unlocalize }}{% endif %}"{% if checklist_remove %} data-collection-action{% endif %}>
+    <form method="post" action="{% if remove_action_url %}{{ remove_action_url }}{% else %}?{{ query }}&amp;page={{ page.number|unlocalize }}{% endif %}"{% if checklist_remove %} data-collection-action{% endif %}{% if inventory_remove %} data-inventory-remove{% endif %}>
       {% csrf_token %}
       {% if remove_issue_id %}
         <input type="hidden" name="issue" value="{{ remove_issue_id|unlocalize }}">
