@@ -41,7 +41,7 @@ STATUSES = [
 
 
 COLLECTION_QUERY_LENGTH = 100
-COLLECTION_SCOPE_FIELDS = ("country", "period", "category", "denomination")
+COLLECTION_SCOPE_FIELDS = ("country", "period", "category", "denomination", "year")
 
 
 class CollectionScopeFilters(forms.Form):
@@ -56,6 +56,7 @@ class CollectionScopeFilters(forms.Form):
     period = forms.ChoiceField(label="Период", required=False)
     category = forms.ChoiceField(label="Вид чекана", required=False)
     denomination = forms.ChoiceField(label="Номинал", required=False)
+    year = forms.ChoiceField(label="Год выпуска", required=False)
 
     def set_choices(self, name, choices, default=""):
         self.fields[name].choices = choices
@@ -136,6 +137,11 @@ def filter_collection_scope(issues, filters):
     ])
     if denomination:
         issues = issues.filter(scope_denomination=denomination)
+
+    years = issues.filter(year__isnull=False).order_by("-year").values_list("year", flat=True).distinct()
+    year = filters.set_choices("year", [("", "Все годы"), *((str(value), str(value)) for value in years)])
+    if year:
+        issues = issues.filter(year=year)
 
     return issues, known_categories
 
