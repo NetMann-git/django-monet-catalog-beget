@@ -1,0 +1,4146 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "1-eurocent",
+      "catalog_number": "KM# 68",
+      "fields": {
+        "title": "1 евроцент · Аист · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/slovenia-1-euro-cent-2007-2026/?tid=835",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "2.3",
+        "diameter_mm": "16.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Аист, мотив словенской монеты в 20 толаров.",
+        "obverse_legend": "SLOVENIJA · год чеканки",
+        "obverse_designer": "Мильенко Лицул, Майя Лицул, Янез Болька",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "1 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2026 · для обращения",
+            "mintage_unc": 8000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2026 · годовые наборы",
+            "mintage_bu": 5000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2026-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2025 · для обращения",
+            "mintage_unc": 14000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2025 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2025-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Лиссабон — Монетный двор Португалии (INCM)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2024 · для обращения",
+            "mintage_unc": 12000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2024 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2024-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2023 · для обращения",
+            "mintage_unc": 4000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2023 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2023-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2022 · для обращения",
+            "mintage_unc": 9000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2022 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2022-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2021 · для обращения",
+            "mintage_unc": 13000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2021 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2021-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2020 · для обращения",
+            "mintage_unc": 14000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2020 · годовые наборы",
+            "mintage_bu": 7000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2020-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2019 · для обращения",
+            "mintage_unc": 38000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2019 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2019-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2018 · для обращения",
+            "mintage_unc": 16000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2018 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2018-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2017 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2017-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2016 · для обращения",
+            "mintage_unc": 15000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2016 · годовые наборы",
+            "mintage_bu": 10500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2016-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2015 · для обращения",
+            "mintage_unc": 20000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2015 · годовые наборы",
+            "mintage_bu": 13500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2015-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2014 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2014-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2013 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2013-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2012 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2012-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2011 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2011-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2010 · годовые наборы",
+            "mintage_bu": 70000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2010-euro-coins",
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2009 · для обращения",
+            "mintage_unc": 17900000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2009 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2009-euro-coins"
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2008 · годовые наборы",
+            "mintage_bu": 148000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2008-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евроцент · Аист · 2007 · для обращения",
+            "mintage_unc": 44600000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евроцент · Аист · 2007 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2007-euro-coins"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sl/Slovenia_1cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-68-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-68-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756732/766b6c944f4dee9426ba88a8fd71a657/472B63F073F071307366337C94F8C870/euro-muenzen-1-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-eurocent",
+      "catalog_number": "KM# 69",
+      "fields": {
+        "title": "2 евроцента · Княжеский камень · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-cent-2007-2026/?tid=837",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.06",
+        "diameter_mm": "18.75",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с продольной канавкой",
+        "obverse_description": "Княжеский камень, на котором возводили на престол правителей Карантании.",
+        "obverse_legend": "SLOVENIJA · год чеканки",
+        "obverse_designer": "Мильенко Лицул, Майя Лицул, Янез Болька",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "2 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2026 · годовые наборы",
+            "mintage_bu": 5000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2026-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2025 · для обращения",
+            "mintage_unc": 9000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2025 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2025-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2024 · для обращения",
+            "mintage_unc": 11000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2024 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2024-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2023 · для обращения",
+            "mintage_unc": 6000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2023 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2023-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2022 · для обращения",
+            "mintage_unc": 5000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2022 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2022-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2021 · для обращения",
+            "mintage_unc": 7000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2021 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2021-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2020 · для обращения",
+            "mintage_unc": 11000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2020 · годовые наборы",
+            "mintage_bu": 7000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2020-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2019 · для обращения",
+            "mintage_unc": 22000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2019 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2019-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2018 · для обращения",
+            "mintage_unc": 6000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2018 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2018-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2017 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2017-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2016 · годовые наборы",
+            "mintage_bu": 10500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2016-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2015 · годовые наборы",
+            "mintage_bu": 13500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2015-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2014 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2014-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2013 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2013-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2012 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2012-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2011 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2011-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2010 · годовые наборы",
+            "mintage_bu": 70000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2010-euro-coins",
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2009 · для обращения",
+            "mintage_unc": 12300000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2009 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2009-euro-coins"
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2008 · годовые наборы",
+            "mintage_bu": 148000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2008-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2007 · для обращения",
+            "mintage_unc": 44150000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евроцента · Княжеский камень · 2007 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2007-euro-coins"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sl/Slovenia_2cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-69-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-69-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756728/4cfbd8c695737b770e4285e8c054ce84/472B63F073F071307366337C94F8C870/euro-muenzen-2-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "5-eurocent",
+      "catalog_number": "KM# 70",
+      "fields": {
+        "title": "5 евроцентов · Сеятель · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/slovenia-5-euro-cent-2007-2026/?tid=839",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Сталь с медным покрытием",
+        "weight_g": "3.92",
+        "diameter_mm": "21.25",
+        "thickness_mm": "1.67",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Сеятель по мотивам картины Ивана Грохара разбрасывает звёзды.",
+        "obverse_legend": "SLOVENIJA · год чеканки",
+        "obverse_designer": "Мильенко Лицул, Майя Лицул, Янез Болька",
+        "reverse_description": "Номинал, глобус с Европой и звёзды ЕС.",
+        "reverse_legend": "5 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2026 · для обращения",
+            "mintage_unc": 8000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2026 · годовые наборы",
+            "mintage_bu": 5000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2026-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2025 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2025-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2024 · для обращения",
+            "mintage_unc": 6000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2024 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2024-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2023 · для обращения",
+            "mintage_unc": 12000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2023 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2023-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2022 · для обращения",
+            "mintage_unc": 4000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2022 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2022-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2021 · для обращения",
+            "mintage_unc": 7000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2021 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2021-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2020 · годовые наборы",
+            "mintage_bu": 7000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2020-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2019 · для обращения",
+            "mintage_unc": 17000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2019 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2019-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2018 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2018-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2017 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2017-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2016 · годовые наборы",
+            "mintage_bu": 10500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2016-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2015 · годовые наборы",
+            "mintage_bu": 13500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2015-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2014 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2014-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2013 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2013-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2012 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2012-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2011 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2011-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2010 · годовые наборы",
+            "mintage_bu": 70000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2010-euro-coins",
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2009 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2009-euro-coins"
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2008 · годовые наборы",
+            "mintage_bu": 148000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2008-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2007 · для обращения",
+            "mintage_unc": 43700000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "5 евроцентов · Сеятель · 2007 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2007-euro-coins"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sl/Slovenia_5cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-70-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-70-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756724/8542b78b483fc782e494f96debaafa42/472B63F073F071307366337C94F8C870/euro-muenzen-5-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "10-eurocent",
+      "catalog_number": "KM# 71",
+      "fields": {
+        "title": "10 евроцентов · Собор Свободы · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/slovenia-10-euro-cent-2007-2026/?tid=841",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Северное золото",
+        "weight_g": "4.1",
+        "diameter_mm": "19.75",
+        "thickness_mm": "1.93",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Неосуществлённый проект здания парламента Йоже Плечника.",
+        "obverse_legend": "KATEDRALA SVOBODE · SLOVENIJA · год чеканки",
+        "obverse_designer": "Мильенко Лицул, Майя Лицул, Янез Болька",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "10 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Лиссабон — Монетный двор Португалии (INCM)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2026 · для обращения",
+            "mintage_unc": 13000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2026 · годовые наборы",
+            "mintage_bu": 5000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2026-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2025 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2025-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Лиссабон — Монетный двор Португалии (INCM)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2024 · для обращения",
+            "mintage_unc": 6000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2024 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2024-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2023 · для обращения",
+            "mintage_unc": 5000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2023 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2023-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2022 · для обращения",
+            "mintage_unc": 13000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2022 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2022-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2021 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2021-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2020 · годовые наборы",
+            "mintage_bu": 7000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2020-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2019 · для обращения",
+            "mintage_unc": 22000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2019 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2019-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2018 · для обращения",
+            "mintage_unc": 3000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2018 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2018-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2017 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2017-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2016 · годовые наборы",
+            "mintage_bu": 10500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2016-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2015 · годовые наборы",
+            "mintage_bu": 13500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2015-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2014 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2014-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2013 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2013-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2012 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2012-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2011 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2011-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2010 · годовые наборы",
+            "mintage_bu": 70000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2010-euro-coins",
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2009 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2009-euro-coins"
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2008 · годовые наборы",
+            "mintage_bu": 148000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2008-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2007 · для обращения",
+            "mintage_unc": 42700000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "10 евроцентов · Собор Свободы · 2007 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2007-euro-coins"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sl/Slovenia_10cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-71-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-71-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756720/a8ef101239fa11e65e2f6abe76c5488d/472B63F073F071307366337C94F8C870/euro-muenzen-10-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "20-eurocent",
+      "catalog_number": "KM# 72",
+      "fields": {
+        "title": "20 евроцентов · Липицианские лошади · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/slovenia-20-euro-cent-2007-2026/?tid=843",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Северное золото",
+        "weight_g": "5.74",
+        "diameter_mm": "22.25",
+        "thickness_mm": "2.14",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с семью выемками",
+        "obverse_description": "Две лошади липицианской породы.",
+        "obverse_legend": "LIPICANEC · SLOVENIJA · год чеканки",
+        "obverse_designer": "Мильенко Лицул, Майя Лицул, Янез Болька",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "20 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2026 · годовые наборы",
+            "mintage_bu": 5000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2026-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2025 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2025-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2024 · для обращения",
+            "mintage_unc": 6000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2024 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2024-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2023 · для обращения",
+            "mintage_unc": 6000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2023 · для обращения",
+            "mintage_unc": 11000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2023 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2023-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2022 · для обращения",
+            "mintage_unc": 5000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2022 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2022-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2021 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2021-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2020 · годовые наборы",
+            "mintage_bu": 7000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2020-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2019 · для обращения",
+            "mintage_unc": 8000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2019 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2019-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2018 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2018-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2017 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2017-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2016 · годовые наборы",
+            "mintage_bu": 10500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2016-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2015 · годовые наборы",
+            "mintage_bu": 13500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2015-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2014 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2014-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2013 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2013-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2012 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2012-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2011 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2011-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2010 · годовые наборы",
+            "mintage_bu": 70000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2010-euro-coins",
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2009 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2009-euro-coins"
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2008 · годовые наборы",
+            "mintage_bu": 148000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2008-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2007 · для обращения",
+            "mintage_unc": 37150000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "20 евроцентов · Липицианские лошади · 2007 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2007-euro-coins"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sl/Slovenia_20cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-72-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-72-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756716/9af91f8aeec3f1c85646e1a9457d4742/472B63F073F071307366337C94F8C870/euro-muenzen-20-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "50-eurocent",
+      "catalog_number": "KM# 73",
+      "fields": {
+        "title": "50 евроцентов · Триглав · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/slovenia-50-euro-cent-2007-2026/?tid=845",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Северное золото",
+        "weight_g": "7.8",
+        "diameter_mm": "24.25",
+        "thickness_mm": "2.38",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление",
+        "obverse_description": "Гора Триглав и созвездие Рака.",
+        "obverse_legend": "OJ TRIGLAV MOJ DOM · SLOVENIJA · год чеканки",
+        "obverse_designer": "Мильенко Лицул, Майя Лицул, Янез Болька",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "50 EURO CENT · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2026 · годовые наборы",
+            "mintage_bu": 5000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2026-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2025 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2025-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2024 · для обращения",
+            "mintage_unc": 3000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2024 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2024-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2023 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2023-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2022 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2022-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2021 · для обращения",
+            "mintage_unc": 4000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2021 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2021-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2020 · годовые наборы",
+            "mintage_bu": 7000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2020-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2019 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2019-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2018 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2018-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2017 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2017-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2016 · годовые наборы",
+            "mintage_bu": 10500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2016-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2015 · годовые наборы",
+            "mintage_bu": 13500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2015-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2014 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2014-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2013 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2013-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2012 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2012-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2011 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2011-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2010 · годовые наборы",
+            "mintage_bu": 70000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2010-euro-coins",
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2009 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2009-euro-coins"
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2008 · годовые наборы",
+            "mintage_bu": 148000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2008-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2007 · для обращения",
+            "mintage_unc": 32300000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "50 евроцентов · Триглав · 2007 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2007-euro-coins"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sl/Slovenia_50cent.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-73-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-73-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756712/6d7370b2db57a34db1876044982f9f34/472B63F073F071307366337C94F8C870/euro-muenzen-50-cent-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "1-euro",
+      "catalog_number": "KM# 74",
+      "fields": {
+        "title": "1 евро · Примож Трубар · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/slovenia-1-euro-2007-2026/?tid=847",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Биметалл: центр — никель с медно-никелевым покрытием, кольцо — никелевая латунь",
+        "weight_g": "7.5",
+        "diameter_mm": "23.25",
+        "thickness_mm": "2.33",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередующиеся гладкие и рифлёные участки",
+        "obverse_description": "Примож Трубар, автор первой книги, напечатанной на словенском языке.",
+        "obverse_legend": "STATI INU OBSTATI · PRIMOŽ TRUBAR · SLOVENIJA · год чеканки",
+        "obverse_designer": "Мильенко Лицул, Майя Лицул, Янез Болька",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "1 EURO · LL",
+        "reverse_designer": "Люк Люикс"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2026 · годовые наборы",
+            "mintage_bu": 5000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2026-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2025 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2025-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2024 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2024-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2023 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2023-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2022 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2022-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2021 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2021-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2020 · годовые наборы",
+            "mintage_bu": 7000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2020-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2019 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2019-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2018 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2018-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2017 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2017-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2016 · годовые наборы",
+            "mintage_bu": 10500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2016-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2015 · годовые наборы",
+            "mintage_bu": 13500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2015-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2014 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2014-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2013 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2013-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2012 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2012-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2011 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2011-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2010 · годовые наборы",
+            "mintage_bu": 70000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2010-euro-coins",
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2009 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2009-euro-coins"
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2008 · годовые наборы",
+            "mintage_bu": 148000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2008-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2007 · для обращения",
+            "mintage_unc": 29650000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "1 евро · Примож Трубар · 2007 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2007-euro-coins"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sl/Slovenia_1Euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-74-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-74-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756708/8d426b56ecb8e14a25acfcdefbeae3a9/472B63F073F071307366337C94F8C870/euro-muenzen-1-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 75",
+      "fields": {
+        "title": "2 евро · Франце Прешерен · 2007–2026",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2007-2026/?tid=849",
+        "category": "1",
+        "issue_range": "2007–2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Поэт Франце Прешерен и строка из стихотворения «Здравица».",
+        "obverse_legend": "SHIVÉ NAJ VSI NARÓDI · FRANCE PREŠEREN · SLOVENIJA · год чеканки",
+        "obverse_designer": "Мильенко Лицул, Майя Лицул, Янез Болька",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Лиссабон — Монетный двор Португалии (INCM)",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2026 · для обращения",
+            "mintage_unc": 3000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2026 · годовые наборы",
+            "mintage_bu": 5000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2026-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2025 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2025-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2024 · для обращения",
+            "mintage_unc": 4000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2024 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2024-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2023 · для обращения",
+            "mintage_unc": 3000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2023 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2023-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2022 · для обращения",
+            "mintage_unc": 3000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2022 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2022-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2021 · годовые наборы",
+            "mintage_bu": 6000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2021-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2020 · для обращения",
+            "mintage_unc": 4000000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2020 · годовые наборы",
+            "mintage_bu": 7000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2020-euro-coins",
+            "mintage_proof": 500
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2019 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2019-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2018 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2018-euro-coins",
+            "mintage_proof": 750
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2017 · годовые наборы",
+            "mintage_bu": 8000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2017-euro-coins",
+            "mintage_proof": 1000
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2016 · годовые наборы",
+            "mintage_bu": 10500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2016-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2015 · годовые наборы",
+            "mintage_bu": 13500,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2015-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2014 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2014-euro-coins",
+            "mintage_proof": 1500
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2013 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2013-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2012 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2012-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2011 · годовые наборы",
+            "mintage_bu": 15000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2011-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2010 · годовые наборы",
+            "mintage_bu": 70000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2010-euro-coins",
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2009 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2009-euro-coins"
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2008 · годовые наборы",
+            "mintage_bu": 148000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2008-euro-coins",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Для обращения",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2007 · для обращения",
+            "mintage_unc": 21250000,
+            "mintage_note": "Банк Словении, таблица от 17.03.2026. Чеканка для обращения, без монет из наборов. https://www.bsi.si/storage/uploads/ade6f09c-4854-4b47-aa43-51d05e34b8f8/Nakovani-te%C4%8Dajni-kovanci-po-letih_EN-2026.pdf"
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "Годовой набор",
+          "fields": {
+            "title": "2 евро · Франце Прешерен · 2007 · годовые наборы",
+            "mintage_bu": 100000,
+            "mintage_note": "Годовой набор Банка Словении. https://www.bsi.si/en/cash/numismatics/set-of-2007-euro-coins"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/common/shared/img/sl/Slovenia_2Euro.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/html/sl.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-75-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-75-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/km-75-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 106",
+      "fields": {
+        "title": "2 евро · 50 лет Римскому договору",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2007/?tid=1089",
+        "category": "2",
+        "issue_range": "2007",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Римский договор на фоне мощения площади Капитолия в Риме.",
+        "obverse_legend": "RIMSKA POGODBA · 50 LET · EVROPA · SLOVENIJA · 2007",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 50 лет Римскому договору · 25.03.2007",
+            "mintage": 400000,
+            "mintage_unc": 399010,
+            "mintage_note": "Банк Словении. 990 монет в акриловых кубах. https://www.bsi.si/en/cash/numismatics/50th-anniversary-of-the-treaty-of-rome-2007",
+            "mintage_bu": 990
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007/joint_comm_2007_Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2007.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-106-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-106-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/km-106-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 80",
+      "fields": {
+        "title": "2 евро · 500 лет со дня рождения Приможа Трубара",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2008/?tid=1095",
+        "category": "2",
+        "issue_range": "2008",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Портрет Приможа Трубара.",
+        "obverse_legend": "PRIMOŽ TRUBAR · 1508–1586 · SLOVENIJA · 2008",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2008,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 500 лет со дня рождения Приможа Трубара · 26.05.2008",
+            "mintage": 1000000,
+            "mintage_unc": 950000,
+            "mintage_note": "Банк Словении. 10 000 BU в карточках и 40 000 Proof в капсулах. https://www.bsi.si/en/cash/numismatics/500th-anniversary-of-the-birth-of-primoz-trubar-2008",
+            "mintage_bu": 10000,
+            "mintage_proof": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2008/comm_2008_Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2008.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-80-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-80-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/km-80-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 82",
+      "fields": {
+        "title": "2 евро · 10 лет Экономическому и валютному союзу",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2009/?tid=4396",
+        "category": "2",
+        "issue_range": "2009",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Стилизованная человеческая фигура и знак евро.",
+        "obverse_legend": "EMU · 1999–2009 · SLOVENIJA · 2009",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2009,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 10 лет Экономическому и валютному союзу · 01.2009",
+            "mintage": 1000000,
+            "mintage_unc": 1000000,
+            "mintage_note": "Банк Словении. Банк Словении указывает Вантаа и миллион монет. https://www.bsi.si/en/cash/numismatics/10th-anniversary-of-the-economic-and-monetary-union-2009"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009/joint_comm_2009_Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2009.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-82-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-82-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/km-82-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 94",
+      "fields": {
+        "title": "2 евро · 200 лет Ботаническому саду Любляны",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2010/?tid=6874",
+        "category": "2",
+        "issue_range": "2010",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Эндемичное растение Hladnikia pastinacifolia.",
+        "obverse_legend": "HLADNIKIA PASTINACIFOLIA · BOTANIČNI VRT LJUBLJANA · 200 LET · SLOVENIJA · 2010",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2010,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 200 лет Ботаническому саду Любляны · 10.05.2010",
+            "mintage": 1000000,
+            "mintage_unc": 910000,
+            "mintage_note": "Банк Словении. Proof: 10 000 в капсулах, 5 000 в карточках и 5 000 в годовых наборах. https://www.bsi.si/en/cash/numismatics/200th-anniversary-of-the-botanic-gardens-in-ljubljana-2010",
+            "mintage_bu": 70000,
+            "mintage_proof": 20000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010/comm_2010_sl.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2010.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-94-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-94-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/km-94-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 100",
+      "fields": {
+        "title": "2 евро · 100 лет со дня рождения Франца Розмана — Стане",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2011/?tid=10533",
+        "category": "2",
+        "issue_range": "2011",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Стилизованный портрет Франца Розмана и пятиконечная звезда.",
+        "obverse_legend": "FRANC ROZMAN STANE · 1911–1944 · SLOVENIJA · 2011",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2011,
+          "mint": "Вантаа — Монетный двор Финляндии",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 100 лет со дня рождения Франца Розмана — Стане · 21.03.2011",
+            "mintage": 1000000,
+            "mintage_unc": 971000,
+            "mintage_note": "Банк Словении. Proof: 10 000 в капсулах, 2 000 в карточках и 2 000 в годовых наборах. https://www.bsi.si/en/cash/numismatics/100th-anniversary-of-the-birth-of-the-national-hero-franc-rozman-stane-2011",
+            "mintage_bu": 15000,
+            "mintage_proof": 14000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011/comm_2011_sl.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2011.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-100-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-100-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/km-100-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 107",
+      "fields": {
+        "title": "2 евро · 10 лет наличному евро",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2012/?tid=14474",
+        "category": "2",
+        "issue_range": "2012",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Знак евро в центре, вокруг символы жизни, торговли и промышленности.",
+        "obverse_legend": "2002–2012 · SLOVENIJA · 2012",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2012,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 10 лет наличному евро · 03.01.2012",
+            "mintage": 1000000,
+            "mintage_unc": 971000,
+            "mintage_note": "Банк Словении. Proof: 10 000 в капсулах, 2 000 в карточках и 2 000 в годовых наборах. https://www.bsi.si/en/cash/numismatics/10th-anniversary-of-euro-cash-2012",
+            "mintage_bu": 15000,
+            "mintage_proof": 14000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012/joint_comm_2012_Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2012.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-107-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-107-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/km-107-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 112",
+      "fields": {
+        "title": "2 евро · 800 лет первому упоминанию о посещении Постойнской пещеры",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2013/?tid=19892",
+        "category": "2",
+        "issue_range": "2013",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Спираль из линий, обозначающая пещеру.",
+        "obverse_legend": "POSTOJNSKA JAMA · 1213–2013 · SLOVENIJA · 2013",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2013,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 800 лет первому упоминанию о посещении Постойнской пещеры · 04.02.2013",
+            "mintage": 1000000,
+            "mintage_unc": 975000,
+            "mintage_note": "Банк Словении. Proof: 8 000 в капсулах и 2 000 в годовых наборах. https://www.bsi.si/en/cash/numismatics/800th-anniversary-of-visits-to-postojna-cave-2013",
+            "mintage_bu": 15000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013/comm_2013_sl.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2013.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-112-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-112-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/km-112-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "KM# 117",
+      "fields": {
+        "title": "2 евро · 600 лет со дня коронации Барбары Цельской",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2014/?tid=39431",
+        "category": "2",
+        "issue_range": "2014",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Стилизованный портрет королевы и три звезды герба Целе.",
+        "obverse_legend": "BARBARA CELJSKA · 1414–2014 · SLOVENIJA · 2014",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2014,
+          "mint": "Королевский монетный двор Нидерландов",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 600 лет со дня коронации Барбары Цельской · 17.11.2014",
+            "mintage": 1000000,
+            "mintage_unc": 978500,
+            "mintage_note": "Банк Словении. Proof: 5 000 отдельных монет и 1 500 в годовых наборах. https://www.bsi.si/en/cash/numismatics/600th-anniversary-of-the-coronation-of-barbara-of-celje-2014",
+            "mintage_bu": 15000,
+            "mintage_proof": 6500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014/comm_2014_Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2014.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/km-117-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/km-117-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/km-117-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "2 евро · 30 лет флагу Европейского союза",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2015/?tid=52607",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Двенадцать фигур окружают флаг Европейского союза.",
+        "obverse_legend": "1985–2015 · SLOVENIJA · 2015",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 30 лет флагу Европейского союза · 07.12.2015",
+            "mintage": 1000000,
+            "mintage_unc": 1000000,
+            "mintage_note": "Банк Словении. Банк Словении приводит общий тираж обычного чекана. https://www.bsi.si/en/cash/numismatics/30th-anniversary-of-the-european-union-flag-2015"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/joint_comm_2015_Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-100-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-100-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-100-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 101",
+      "fields": {
+        "title": "2 евро · Эмона — Любляна",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2015/?tid=51526",
+        "category": "2",
+        "issue_range": "2015",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Буквы EMONA и стилизованный план римского поселения.",
+        "obverse_legend": "EMONA LJUBLJANA · SLOVENIJA · 2015",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2015,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · Эмона — Любляна · 09.11.2015",
+            "mintage": 1000000,
+            "mintage_unc": 980000,
+            "mintage_note": "Банк Словении. Proof: 5 000 в капсулах и 1 500 в годовых наборах. https://www.bsi.si/en/cash/numismatics/emona-ljubljana-2015",
+            "mintage_bu": 13500,
+            "mintage_proof": 6500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015/comm_2015_Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2015.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-101-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-101-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-101-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 102",
+      "fields": {
+        "title": "2 евро · 25 лет независимости Словении",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2016/?tid=59972",
+        "category": "2",
+        "issue_range": "2016",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Строка из гимна Словении и указание юбилея.",
+        "obverse_legend": "DOČÁKATʼ DAN · 25 LET · REPUBLIKA SLOVENIJA · SLOVENIJA · 2016",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 25 лет независимости Словении · 20.06.2016",
+            "mintage": 1000000,
+            "mintage_unc": 984500,
+            "mintage_note": "Банк Словении. Proof: 3 500 в капсулах и 1 500 в годовых наборах. https://www.bsi.si/en/cash/numismatics/25th-anniversary-of-independence-of-the-republic-of-slovenia-2016",
+            "mintage_bu": 10500,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016/comm_2016_slovenia_independence.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2016.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-102-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-102-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-102-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 103",
+      "fields": {
+        "title": "2 евро · 10 лет введению евро в Словении",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2017/?tid=68031",
+        "category": "2",
+        "issue_range": "2017",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Десять ласточек, образующих круг.",
+        "obverse_legend": "10 LET SKUPNE EVROPSKE VALUTE · SLOVENIJA · 2017",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 10 лет введению евро в Словении · 02.02.2017",
+            "mintage": 1000000,
+            "mintage_unc": 988500,
+            "mintage_note": "Банк Словении. Proof: 2 500 в капсулах и 1 000 в годовых наборах. https://www.bsi.si/en/cash/numismatics/10th-anniversary-of-the-introduction-of-the-euro-in-slovenia-2017",
+            "mintage_bu": 8000,
+            "mintage_proof": 3500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017/comm_2017_slovenia_anniversary.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2017.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-103-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-103-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-103-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 104",
+      "fields": {
+        "title": "2 евро · Всемирный день пчёл",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2018/?tid=77595",
+        "category": "2",
+        "issue_range": "2018",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Земной шар, составленный из пчелиных сот.",
+        "obverse_legend": "SVETOVNI DAN ČEBEL · SLOVENIJA · 2018",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · Всемирный день пчёл · 14.05.2018",
+            "mintage": 1000000,
+            "mintage_unc": 989250,
+            "mintage_note": "Банк Словении. Proof: 2 000 отдельных монет и 750 в годовых наборах. https://www.bsi.si/en/cash/numismatics/world-bee-day-2018",
+            "mintage_bu": 8000,
+            "mintage_proof": 2750
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018/comm_2018_slovenia_bee.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2018.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-104-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-104-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-104-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 105",
+      "fields": {
+        "title": "2 евро · 100 лет Люблянскому университету",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2019/?tid=87529",
+        "category": "2",
+        "issue_range": "2019",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Стилизованная композиция из элементов фасада университета.",
+        "obverse_legend": "100 LET UNIVERZE V LJUBLJANI · SLOVENIJA · 2019",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 100 лет Люблянскому университету · 25.11.2019",
+            "mintage": 1000000,
+            "mintage_unc": 989250,
+            "mintage_note": "Банк Словении. Proof: 2 000 отдельных монет и 750 в годовых наборах. https://www.bsi.si/en/cash/numismatics/centenary-of-the-founding-of-the-university-of-ljubljana-2019",
+            "mintage_bu": 8000,
+            "mintage_proof": 2750
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019/comm_2019_sv_100anni_university_ljublja.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2019.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-105-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-105-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-105-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 106",
+      "fields": {
+        "title": "2 евро · 500 лет со дня рождения Адама Бохорича",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2020/?tid=102887",
+        "category": "2",
+        "issue_range": "2020",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Цитата из грамматики Адама Бохорича на словенском языке в исторической орфографии и на латыни.",
+        "obverse_legend": "ADAM BOHORIČ · 1520 · SLOVENIJA · 2020",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2020,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 500 лет со дня рождения Адама Бохорича · 23.12.2020",
+            "mintage": 1000000,
+            "mintage_unc": 990500,
+            "mintage_note": "Банк Словении. Proof: 2 000 отдельных монет и 500 в годовых наборах. https://www.bsi.si/en/cash/numismatics/500th-anniversary-of-the-birth-of-adam-bohoric-2020",
+            "mintage_bu": 7000,
+            "mintage_proof": 2500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020/comm_2020_sl_birth_bohoric.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2020.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-106-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-106-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-106-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 107",
+      "fields": {
+        "title": "2 евро · 200 лет Крайнскому провинциальному музею",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2021/?tid=107429",
+        "category": "2",
+        "issue_range": "2021",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Типографическая композиция с названием музея.",
+        "obverse_legend": "DEŽELNI MUZEJ ZA KRANJSKO · SLOVENIJA · 2021",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2021,
+          "mint": "Кремница — Монетный двор Кремницы",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 200 лет Крайнскому провинциальному музею · 25.10.2021",
+            "mintage": 1000000,
+            "mintage_unc": 991000,
+            "mintage_note": "Банк Словении. Proof: 2 500 отдельных монет и 500 в годовых наборах. https://www.bsi.si/en/cash/numismatics/200th-anniversary-of-the-founding-of-the-provincial-museum-for-carniola-the-first-museum-in-slovenia-2021",
+            "mintage_bu": 6000,
+            "mintage_proof": 3000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2021/SL_Oct21.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2021.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-107-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-107-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-107-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 108",
+      "fields": {
+        "title": "2 евро · 150 лет со дня рождения Йоже Плечника",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2022/?tid=126997",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Деталь окна Национальной и университетской библиотеки, спроектированной Плечником.",
+        "obverse_legend": "JOŽE PLEČNIK · 1872 · SLOVENIJA · 2022",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 150 лет со дня рождения Йоже Плечника · 02.03.2022",
+            "mintage": 1000000,
+            "mintage_unc": 991000,
+            "mintage_note": "Банк Словении. Proof: 2 500 отдельных монет и 500 в годовых наборах. https://www.bsi.si/en/cash/numismatics/150th-anniversary-of-the-birth-of-architect-joze-plecnik-2022",
+            "mintage_bu": 6000,
+            "mintage_proof": 3000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/SL-slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-108-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-108-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-108-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 109",
+      "fields": {
+        "title": "2 евро · 35 лет программе Erasmus",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2022/?tid=128484",
+        "category": "2",
+        "issue_range": "2022",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Портрет Эразма Роттердамского и сеть линий, символизирующая обмены между студентами.",
+        "obverse_legend": "ERASMUS PROGRAMME · 1987–2022 · SLOVENIJA · 2022",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2022,
+          "mint": "Вильнюс — Литовский монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 35 лет программе Erasmus · 01.07.2022",
+            "mintage": 1000000,
+            "mintage_unc": 997500,
+            "mintage_note": "Банк Словении. Банк Словении публикует 997 500 обычных монет и 2 500 Proof. https://www.bsi.si/sl/gotovina/numizmatika/35-obletnica-programa-erasmus-2022",
+            "mintage_proof": 2500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022/Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2022.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-109-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-109-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-109-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 110",
+      "fields": {
+        "title": "2 евро · 150 лет со дня рождения Йосипа Племеля",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2023/?tid=146588",
+        "category": "2",
+        "issue_range": "2023",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Цифры и знаки, отсылающие к математике и астрономии, вокруг стилизованной композиции.",
+        "obverse_legend": "JOSIP PLEMELJ · 1873 · SLOVENIJA · 2023",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2023,
+          "mint": "Рим — Монетный двор Италии (IPZS)",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 150 лет со дня рождения Йосипа Племеля · 19.12.2023",
+            "mintage": 1000000,
+            "mintage_unc": 990250,
+            "mintage_note": "Банк Словении. Proof: 3 000 отдельных монет и 750 в годовых наборах. https://www.bsi.si/en/cash/numismatics/150th-anniversary-of-josip-plemelj-s-birth-2023",
+            "mintage_bu": 6000,
+            "mintage_proof": 3750
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023/coins14.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2023.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-110-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-110-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-110-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 111",
+      "fields": {
+        "title": "2 евро · 250 лет Национальной и университетской библиотеке",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2024/?tid=161043",
+        "category": "2",
+        "issue_range": "2024",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Дверная ручка библиотеки в виде Пегаса.",
+        "obverse_legend": "NARODNA IN UNIVERZITETNA KNJIŽNICA · SLOVENIJA · 2024",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2024,
+          "mint": "Лиссабон — Монетный двор Португалии (INCM)",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 250 лет Национальной и университетской библиотеке · 18.12.2024",
+            "mintage": 1000000,
+            "mintage_unc": 990250,
+            "mintage_note": "Банк Словении. Proof: 3 000 отдельных монет и 750 в годовых наборах. Монетный двор указан по Банку Словении. https://www.bsi.si/en/cash/numismatics/250th-anniversary-of-the-national-and-university-library-2024",
+            "mintage_bu": 6000,
+            "mintage_proof": 3750
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024/Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2024.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-111-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-111-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-111-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 112",
+      "fields": {
+        "title": "2 евро · 100 лет со дня рождения Мики Мустера",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2025/?tid=175025",
+        "category": "2",
+        "issue_range": "2025",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Три персонажа комиксов Мустера: Звиторепец, Лакотник и Трдоня.",
+        "obverse_legend": "MIKI MUSTER · 1925 · SLOVENIJA · 2025",
+        "obverse_designer": "",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2025,
+          "mint": "Лиссабон — Монетный двор Португалии (INCM)",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 100 лет со дня рождения Мики Мустера · 26.11.2025",
+            "mintage": 1000000,
+            "mintage_unc": 990000,
+            "mintage_note": "Банк Словении. Proof: 3 000 отдельных монет и 1 000 в годовых наборах. https://www.bsi.si/en/cash/numismatics/100th-anniversary-of-the-birth-of-miki-muster-2025",
+            "mintage_bu": 6000,
+            "mintage_proof": 4000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025/Slovenia.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2025.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-112-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-112-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-112-edge.jpg"
+        }
+      }
+    },
+    {
+      "country": "slovenia",
+      "period": "ucoin-324",
+      "currency": "euro",
+      "denomination": "2-euro",
+      "catalog_number": "UC# 113",
+      "fields": {
+        "title": "2 евро · 150 лет со дня рождения Ивана Цанкара",
+        "source_url": "https://en.ucoin.net/coin/slovenia-2-euro-2026/?tid=188903",
+        "category": "2",
+        "issue_range": "2026",
+        "metal": "Биметалл: центр — никель с покрытием из никелевой латуни, кольцо — медно-никелевый сплав",
+        "weight_g": "8.5",
+        "diameter_mm": "25.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Мелкое рифление с надписью",
+        "obverse_description": "Портрет писателя из концентрических колец по мотивам скульптуры Славко Тихеца.",
+        "obverse_legend": "IVAN CANKAR · 1876 · SLOVENIJA · 2026",
+        "obverse_designer": "Адам Брезник",
+        "reverse_description": "Номинал и общая карта Европы без внутренних границ.",
+        "reverse_legend": "2 EURO · LL",
+        "reverse_designer": "Люк Люикс",
+        "edge_inscription": "SLOVENIJA •"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Лиссабон — Монетный двор Португалии (INCM)",
+          "variety": "",
+          "fields": {
+            "title": "2 евро · 150 лет со дня рождения Ивана Цанкара · 17.06.2026",
+            "mintage": 1000000,
+            "mintage_unc": 991000,
+            "mintage_note": "Банк Словении. Proof: 3 000 отдельных монет и 1 000 в годовых наборах. https://www.bsi.si/en/cash/numismatics/150th-anniversary-of-ivan-cankar-s-birth-2026",
+            "mintage_bu": 5000,
+            "mintage_proof": 4000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026/Slovenia_resize540p.jpg",
+          "credit": "Европейский центральный банк",
+          "terms_url": "https://www.ecb.europa.eu/euro/coins/comm/html/comm_2026.en.html",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение национальной стороны.",
+          "path": "coins/slovenia/euro-2007-2026/uc-113-obverse.jpg"
+        },
+        "reverse": {
+          "path": "coins/slovenia/euro-2007-2026/uc-113-reverse.jpg",
+          "source": "https://www.bundesbank.de/resource/blob/756704/70190cdfada06f8239fafcead5b7e182/472B63F073F071307366337C94F8C870/euro-muenzen-2-euro-2007-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение общей стороны евро."
+        },
+        "edge": {
+          "source": "https://www.bundesbank.de/resource/blob/659276/0fbf9f306d5f3f164e558e49cf6f55f8/472B63F073F071307366337C94F8C870/slowenien-data.jpg",
+          "credit": "Deutsche Bundesbank",
+          "terms_url": "https://www.bundesbank.de/en/tasks/cash-management/euro-coins/regular-coins/slovenia-623822",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Схема надписи на гурте словенских монет 2 евро.",
+          "path": "coins/slovenia/euro-2007-2026/uc-113-edge.jpg"
+        }
+      }
+    }
+  ]
+}
