@@ -16,13 +16,16 @@ from django.db.models.functions import Coalesce, TruncMonth
 from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseForbidden, HttpResponseNotFound, StreamingHttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
+from django.utils import timezone
 from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_http_methods, require_POST, require_safe
 from PIL import Image
 
+from .cache import CatalogCache
+from .constants import AVAILABILITY_SOLD
 from .coin_denominations import denomination_name_order
 from .coin_photos import coin_face_cover
-from .models import CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenPhoto, CoinType, Country, Period
+from .models import CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenPhoto, CoinType, Country, Period, Product
 
 from .specimen_listing import can_list_specimen, create_specimen_listing
 
@@ -284,9 +287,51 @@ class SpecimenPhotoForm(forms.Form):
         return data, content_type
 
 
+class SpecimenSaleForm(forms.ModelForm):
+    class Meta:
+        model = CoinSpecimen
+        fields = ("sold_on", "sale_price", "sale_currency")
+        widgets = {
+            "sold_on": forms.DateInput(format="%Y-%m-%d", attrs={"type": "date"}),
+            "sale_currency": forms.TextInput(attrs={"placeholder": "RUB, EUR, USD", "autocapitalize": "characters"}),
+        }
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        for field in self.fields.values():
+            field.required = True
+
+    def clean_sold_on(self):
+        sold_on = self.cleaned_data["sold_on"]
+        if sold_on > timezone.localdate():
+            raise forms.ValidationError("Дата продажи не может быть в будущем.")
+        return sold_on
+
+    def clean_sale_currency(self):
+        return self.cleaned_data["sale_currency"].upper()
+
+
+@transaction.atomic
+def record_specimen_sale(owner, pk, data):
+    get_user_model().objects.select_for_update().get(pk=owner.pk)
+    specimen = get_object_or_404(CoinSpecimen.objects.select_for_update(), pk=pk, owner=owner)
+    if specimen.sold_on:
+        return
+    specimen.sold_on = data["sold_on"]
+    specimen.sale_price = data["sale_price"]
+    specimen.sale_currency = data["sale_currency"]
+    specimen.save(update_fields=["sold_on", "sale_price", "sale_currency", "updated_at"])
+
+    listing = Product.objects.select_for_update().filter(source_specimen=specimen).first()
+    if listing and listing.availability_status != AVAILABILITY_SOLD:
+        listing.availability_status = AVAILABILITY_SOLD
+        listing.save(update_fields=["availability_status"])
+        transaction.on_commit(CatalogCache.clear_catalog)
+
+
 def with_collection_status(issues, owner):
     return issues.annotate(
-        owned_count=Count("specimens", filter=Q(specimens__owner=owner)),
+        owned_count=Count("specimens", filter=Q(specimens__owner=owner, specimens__sold_on__isnull=True)),
         wanted=Exists(CoinIssueWish.objects.filter(owner=owner, issue_id=OuterRef("pk"))),
     )
 
@@ -306,7 +351,7 @@ def attach_specimen_previews(specimens):
 
 def with_specimen_controls(issues, owner):
     return with_collection_status(issues, owner).prefetch_related(Prefetch(
-        "specimens", queryset=CoinSpecimen.objects.filter(owner=owner).only(
+        "specimens", queryset=CoinSpecimen.objects.filter(owner=owner, sold_on__isnull=True).only(
             "issue_id", "condition", "finish", "purchase_date",
         ).order_by("pk"),
         to_attr="removable_specimens",
@@ -341,11 +386,15 @@ class RemoveSpecimenForm(forms.Form):
     specimen_id = forms.IntegerField(min_value=1, max_value=2**63 - 1)
 
 
+@transaction.atomic
 def remove_specimen(request, specimens):
     form = RemoveSpecimenForm(request.POST)
     if not form.is_valid():
         return HttpResponseBadRequest()
-    specimen = get_object_or_404(specimens, pk=form.cleaned_data["specimen_id"], owner=request.user)
+    specimen = get_object_or_404(
+        specimens.select_related(None).select_for_update(),
+        pk=form.cleaned_data["specimen_id"], owner=request.user, sold_on__isnull=True,
+    )
     specimen.delete()
     return None
 
@@ -366,7 +415,7 @@ def add_specimen_at_count(issue, owner, expected_count):
     # Repeating the same submission must not create another copy.
     with transaction.atomic():
         get_user_model().objects.select_for_update().get(pk=owner.pk)
-        if CoinSpecimen.objects.filter(issue=issue, owner=owner).count() == expected_count:
+        if CoinSpecimen.objects.filter(issue=issue, owner=owner, sold_on__isnull=True).count() == expected_count:
             return CoinSpecimen.objects.create(issue=issue, owner=owner)
         return None
 
@@ -502,7 +551,7 @@ def index(request):
     release_ids = {issue.pk for group in page for issue in group["issues"] if issue.owned_count}
     if release_ids:
         for specimen in CoinSpecimen.objects.filter(
-            owner=request.user, issue_id__in=release_ids,
+            owner=request.user, issue_id__in=release_ids, sold_on__isnull=True,
         ).select_related("issue__coin_type").order_by("issue_id", "pk"):
             specimens_by_issue.setdefault(specimen.issue_id, []).append(specimen)
     attach_specimen_previews([specimen for entries in specimens_by_issue.values() for specimen in entries])
@@ -606,7 +655,7 @@ def wishes(request):
 def summary(request):
     periods = (
         CoinIssue.objects.filter(coin_type__isnull=False)
-        .annotate(owner_specimens=FilteredRelation("specimens", condition=Q(specimens__owner=request.user)))
+        .annotate(owner_specimens=FilteredRelation("specimens", condition=Q(specimens__owner=request.user, specimens__sold_on__isnull=True)))
         .values(
             country_slug=F(ISSUE_PERIOD + "__country__slug"),
             country_name=F(ISSUE_PERIOD + "__country__name"),
@@ -645,6 +694,8 @@ def inventory_selection(params, owner):
     filters = CollectionPurchaseFilters(params) if purchases else CollectionInventoryFilters(params)
     issues, _ = filter_collection_scope(CoinIssue.objects.all(), filters)
     owned = CoinSpecimen.objects.filter(owner=owner)
+    if not purchases:
+        owned = owned.filter(sold_on__isnull=params.get("view") != "sales")
     if params.get("q", "").strip():
         issues = issues.filter(Exists(owned.filter(issue_id=OuterRef("pk"))))
     issues = search_collection_issues(issues, params)
@@ -688,6 +739,8 @@ def inventory_selection(params, owner):
                 purchase_currency="" if currency == "unknown" else currency,
             )
         specimens = specimens.order_by(F("purchase_date").desc(nulls_last=True), "-pk")
+    elif params.get("view") == "sales":
+        specimens = specimens.order_by("-sold_on", "-pk")
     else:
         specimens = specimens.order_by("-pk")
     return filters, specimens
@@ -744,6 +797,9 @@ def inventory(request):
     edit_form = None
     editing_id = None
     purchases = params.get("view") == "purchases"
+    sales = params.get("view") == "sales"
+    if sales and request.method == "POST":
+        return HttpResponseBadRequest()
     if request.method == "POST" and request.POST.get("action") == "remove_specimen":
         error = remove_specimen(request, specimens)
         if error is not None:
@@ -836,7 +892,7 @@ def inventory(request):
     undated_query["undated"] = "on"
     return render(request, "coins/collection_inventory.html", {
         "filters": filters, "page": page, "query": params.urlencode(), "inventory_tab": True,
-        "tab_query": collection_tab_query(params), "purchases": purchases,
+        "tab_query": collection_tab_query(params), "purchases": purchases, "sales": sales,
         "spending_by_currency": spending_by_currency, "unknown_currency_count": unknown_currency_count,
         "mode_query": mode_query.urlencode(), "unknown_currency_query": unknown_currency_query,
         "bulk_form": bulk_form, "bulk_error": bulk_error, "selected_ids": selected_ids,
@@ -928,7 +984,13 @@ def update_type_collection(request, issue):
         form = RemoveSpecimenForm(request.POST)
         if not form.is_valid():
             return HttpResponseBadRequest()
-        deleted, _ = issue.specimens.filter(owner=request.user, pk=form.cleaned_data["specimen_id"]).delete()
+        with transaction.atomic():
+            specimen = issue.specimens.select_for_update().filter(
+                owner=request.user, pk=form.cleaned_data["specimen_id"], sold_on__isnull=True,
+            ).first()
+            if specimen:
+                specimen.delete()
+        deleted = specimen is not None
         if not deleted:
             if not fragment:
                 return HttpResponseNotFound()
@@ -966,7 +1028,7 @@ def issue_detail(request, pk):
         CoinIssue.objects.select_related(ISSUE_PERIOD + "__country"),
         pk=pk, coin_type__isnull=False,
     )
-    specimens = CoinSpecimen.objects.filter(issue=issue, owner=request.user)
+    specimens = CoinSpecimen.objects.filter(issue=issue, owner=request.user, sold_on__isnull=True)
     wishes = CoinIssueWish.objects.filter(issue=issue, owner=request.user)
     form = SpecimenForm()
     if request.method == "POST":
@@ -999,6 +1061,7 @@ def specimen_detail(request, pk):
     )
     can_sell = can_list_specimen(request.user)
     form = SpecimenForm(instance=specimen)
+    sale_form = SpecimenSaleForm(initial={"sold_on": timezone.localdate()})
     photo_errors = {}
     if request.method == "POST":
         return_url = (
@@ -1006,6 +1069,10 @@ def specimen_detail(request, pk):
             if specimen.issue.coin_type_id else reverse("coin_collection_inventory")
         )
         action = request.POST.get("action")
+        if action == "record_sale" and specimen.sold_on:
+            return redirect(reverse("coin_collection_inventory") + "?view=sales")
+        if specimen.sold_on:
+            return HttpResponseBadRequest()
         if action == "create_listing":
             if not can_sell:
                 return HttpResponseForbidden()
@@ -1015,14 +1082,24 @@ def specimen_detail(request, pk):
             return redirect("catalog:product_edit", product_id=created_listing.pk)
         if action == "remove":
             issue = specimen.issue
-            specimen.delete()
+            with transaction.atomic():
+                active = get_object_or_404(
+                    CoinSpecimen.objects.select_for_update(), pk=pk, owner=request.user, sold_on__isnull=True,
+                )
+                active.delete()
             if issue.coin_type_id and request.POST.get("response") == "collection_controls":
                 return type_collection_fragment(request, issue)
             return redirect(return_url)
-        if action == "save":
+        if action == "record_sale":
+            sale_form = SpecimenSaleForm(request.POST)
+            if sale_form.is_valid():
+                record_specimen_sale(request.user, pk, sale_form.cleaned_data)
+                messages.success(request, "Продажа записана.")
+                return redirect(reverse("coin_collection_inventory") + "?view=sales")
+        elif action == "save":
             form = SpecimenForm(request.POST, instance=specimen)
             if form.is_valid():
-                form.save()
+                specimen.save(update_fields=[*form.fields, "updated_at"])
                 return redirect(return_url)
         elif action in {"upload_photo", "remove_photo"}:
             side = request.POST.get("side")
@@ -1054,6 +1131,7 @@ def specimen_detail(request, pk):
         "can_sell": can_sell,
         "shop_listing": getattr(specimen, "shop_listing", None) if can_sell else None,
         "form": form,
+        "sale_form": sale_form,
         "photo_count": len(present),
         "photo_slots": [
             {"side": side, "label": label, "present": side in present, "errors": photo_errors.get(side)}

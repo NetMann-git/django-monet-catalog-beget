@@ -15,12 +15,28 @@
 </nav>
 <h1>Экземпляр №{{ specimen.pk|unlocalize }}</h1>
 <p>{{ specimen.issue.coin_type.title|default:specimen.issue.title }} · {{ specimen.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if specimen.issue.mint %} · {{ specimen.issue.mint }}{% endif %}{% if specimen.issue.variety %} · {{ specimen.issue.variety }}{% endif %}</p>
+{% if specimen.sold_on %}
+<section class="coin-detail__panel" aria-labelledby="recorded-sale-title">
+  <h2 id="recorded-sale-title">Продан</h2>
+  <p>{{ specimen.sold_on|date:"d.m.Y" }} · {{ specimen.sale_price|floatformat:2 }} {{ specimen.sale_currency }}</p>
+  <p>{{ specimen.get_condition_display|default:"Сохранность не указана" }}{% if specimen.notes %} · {{ specimen.notes }}{% endif %}</p>
+  <a href="{% url 'coin_collection_inventory' %}?view=sales">История продаж</a>
+</section>
+{% else %}
 <section class="coin-detail__panel">
   <form method="post" class="coin-collection__form">
     {% csrf_token %}
     {{ form.as_p }}
     <button class="coin-collection__button" type="submit" name="action" value="save">Сохранить</button>
   </form>
+  <details{% if sale_form.errors %} open{% endif %}>
+    <summary class="coin-collection__button">Продан</summary>
+    <form method="post" class="coin-collection__form">
+      {% csrf_token %}
+      {{ sale_form.as_p }}
+      <button class="coin-collection__button" type="submit" name="action" value="record_sale">Записать продажу</button>
+    </form>
+  </details>
   <details class="coin-collection__remove">
     <summary class="coin-collection__button coin-collection__button--danger coin-collection__stepper"
              title="Удалить экземпляр" aria-label="Удалить экземпляр">−</summary>
@@ -32,7 +48,8 @@
     </form>
   </details>
 </section>
-{% if can_sell %}
+{% endif %}
+{% if can_sell and not specimen.sold_on %}
 <section class="coin-detail__panel" aria-labelledby="specimen-sale-title">
   <h2 id="specimen-sale-title">Продажа</h2>
   {% if shop_listing %}
@@ -52,7 +69,7 @@
 {% endif %}
 <section id="photos" class="coin-detail__panel" aria-labelledby="specimen-photos-title">
   <h2 id="specimen-photos-title">Фотографии экземпляра</h2>
-  <p>JPEG, PNG или WebP. До 8 МБ и 25 мегапикселей на снимок.</p>
+  {% if not specimen.sold_on %}<p>JPEG, PNG или WebP. До 8 МБ и 25 мегапикселей на снимок.</p>{% endif %}
   <div class="coin-collection__photos">
     {% for slot in photo_slots %}
       <div class="coin-collection__photo-slot">
@@ -63,6 +80,7 @@
             <img src="{{ photo_url }}" alt="{{ slot.label }} экземпляра №{{ specimen.pk|unlocalize }}">
           </a>
         {% endif %}
+        {% if not specimen.sold_on %}
         <form method="post" action="#photos" enctype="multipart/form-data">
           {% csrf_token %}
           <input type="hidden" name="side" value="{{ slot.side }}">
@@ -78,6 +96,7 @@
             <input type="hidden" name="side" value="{{ slot.side }}">
             <button type="submit" name="action" value="remove_photo">Удалить фото</button>
           </form>
+        {% endif %}
         {% endif %}
       </div>
     {% endfor %}

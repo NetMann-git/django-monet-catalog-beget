@@ -144,6 +144,15 @@ class CoinSpecimen(models.Model):
         "Валюта покупки", max_length=3, blank=True,
         validators=[RegexValidator(r"\A[A-Z]{3}\Z", "Укажите трёхбуквенный код валюты, например RUB или EUR.")],
     )
+    sold_on = models.DateField("Дата продажи", null=True, blank=True)
+    sale_price = models.DecimalField(
+        "Цена продажи", max_digits=14, decimal_places=2, null=True, blank=True,
+        validators=[MinValueValidator(Decimal("0.01"))],
+    )
+    sale_currency = models.CharField(
+        "Валюта продажи", max_length=3, blank=True,
+        validators=[RegexValidator(r"\A[A-Z]{3}\Z", "Укажите трёхбуквенный код валюты, например RUB или EUR.")],
+    )
     estimated_value = models.DecimalField(
         "Оценочная стоимость", max_digits=14, decimal_places=2, null=True, blank=True,
         validators=[MinValueValidator(Decimal("0"))],

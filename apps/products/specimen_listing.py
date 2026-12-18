@@ -60,7 +60,7 @@ def create_specimen_listing(owner, pk):
     try:
         with transaction.atomic():
             specimen = get_object_or_404(
-                CoinSpecimen.objects.select_for_update(), pk=pk, owner=owner,
+                CoinSpecimen.objects.select_for_update(), pk=pk, owner=owner, sold_on__isnull=True,
             )
             listing = Product.objects.filter(source_specimen=specimen).first()
             if listing is not None:

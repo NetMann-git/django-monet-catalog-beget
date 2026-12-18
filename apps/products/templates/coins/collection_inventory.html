@@ -10,16 +10,17 @@
 <h1>Моя коллекция</h1>
 {% include "coins/_collection_tabs.html" %}
 <section class="coin-detail__panel" aria-labelledby="inventory-title">
-  <h2 id="inventory-title">{% if purchases %}История покупок{% else %}Мои экземпляры{% endif %}</h2>
+  <h2 id="inventory-title">{% if sales %}История продаж{% elif purchases %}История покупок{% else %}Мои экземпляры{% endif %}</h2>
   {% url 'coin_collection_inventory' as inventory_url %}
   <nav class="coin-tabs" aria-label="Режим списка экземпляров">
     <ul>
-      <li><a href="{{ inventory_url }}{% if mode_query %}?{{ mode_query }}{% endif %}"{% if not purchases %} aria-current="page"{% endif %}>Все экземпляры</a></li>
+      <li><a href="{{ inventory_url }}{% if mode_query %}?{{ mode_query }}{% endif %}"{% if not purchases and not sales %} aria-current="page"{% endif %}>Все экземпляры</a></li>
       <li><a href="{{ inventory_url }}?view=purchases{% if mode_query %}&amp;{{ mode_query }}{% endif %}"{% if purchases %} aria-current="page"{% endif %}>История покупок</a></li>
+      <li><a href="{{ inventory_url }}?view=sales{% if mode_query %}&amp;{{ mode_query }}{% endif %}"{% if sales %} aria-current="page"{% endif %}>История продаж</a></li>
     </ul>
   </nav>
   <form method="get" class="coin-collection__filters" data-collection-filters>
-    {% if purchases %}<input type="hidden" name="view" value="purchases">{% endif %}
+    {% if sales %}<input type="hidden" name="view" value="sales">{% elif purchases %}<input type="hidden" name="view" value="purchases">{% endif %}
     {% for field in filters %}
       {% if field.name == "q" %}
         {% include "coins/_collection_query.html" %}
@@ -30,7 +31,7 @@
       {% endif %}
     {% endfor %}
     <button class="coin-collection__button" type="submit">Показать</button>
-    <a href="{{ inventory_url }}{% if purchases %}?view=purchases{% endif %}">Сбросить</a>
+    <a href="{{ inventory_url }}{% if sales %}?view=sales{% elif purchases %}?view=purchases{% endif %}">Сбросить</a>
   </form>
   <p role="status" data-inventory-status hidden></p>
 <div data-inventory-results tabindex="-1">
@@ -83,7 +84,7 @@
   {% if page.object_list %}
     <div class="coin-collection__actions">
       <span>Экземпляров в выборке: {{ page.paginator.count }}</span>
-      <a href="{% url 'coin_collection_inventory_export' %}{% if query %}?{{ query }}{% endif %}">Скачать CSV</a>
+      {% if not sales %}<a href="{% url 'coin_collection_inventory_export' %}{% if query %}?{{ query }}{% endif %}">Скачать CSV</a>{% endif %}
     </div>
     {% if bulk_form %}
       <form method="post" id="bulk-purchase-currency" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"
@@ -105,9 +106,14 @@
             <th scope="col">Монетный двор</th>
             <th scope="col">Сохранность</th>
             <th scope="col">Качество чеканки</th>
+            {% if sales %}
+              <th scope="col">Цена продажи</th>
+              <th scope="col" aria-sort="descending">Дата продажи</th>
+            {% else %}
             <th scope="col">Цена покупки</th>
             <th scope="col"{% if purchases %} aria-sort="descending"{% endif %}>Дата покупки</th>
             <th scope="col">Действия</th>
+            {% endif %}
           </tr>
         </thead>
         <tbody>
@@ -132,6 +138,10 @@
               <td>{{ specimen.issue.mint|default:"—" }}</td>
               <td>{{ specimen.get_condition_display|default:"—" }}</td>
               <td>{{ specimen.get_finish_display|default:"—" }}</td>
+              {% if sales %}
+                <td>{{ specimen.sale_price|floatformat:2 }} {{ specimen.sale_currency }}</td>
+                <td><time datetime="{{ specimen.sold_on|date:'Y-m-d' }}">{{ specimen.sold_on|date:"d.m.Y" }}</time></td>
+              {% else %}
               <td>{% if specimen.purchase_price is not None %}{{ specimen.purchase_price|floatformat:2 }}{% if specimen.purchase_currency %} {{ specimen.purchase_currency }}{% else %}<small> · Валюта не указана</small>{% endif %}{% else %}—{% endif %}</td>
               <td>{% if specimen.purchase_date %}<time datetime="{{ specimen.purchase_date|date:'Y-m-d' }}">{{ specimen.purchase_date|date:"d.m.Y" }}</time>{% else %}—{% endif %}</td>
               <td>
@@ -152,8 +162,13 @@
                     </details>
                   {% endwith %}
                 {% endif %}
-                {% include "coins/_collection_remove_specimen.html" with single_specimen=specimen inventory_remove=True %}
+                {% if specimen.sold_on %}
+                  <span>Продан</span>
+                {% else %}
+                  {% include "coins/_collection_remove_specimen.html" with single_specimen=specimen inventory_remove=True %}
+                {% endif %}
               </td>
+              {% endif %}
             </tr>
           {% endfor %}
         </tbody>
@@ -167,7 +182,7 @@
       </nav>
     {% endif %}
   {% else %}
-    <p>По выбранным фильтрам {% if purchases %}покупок{% else %}экземпляров{% endif %} нет.</p>
+    <p>По выбранным фильтрам {% if sales %}продаж{% elif purchases %}покупок{% else %}экземпляров{% endif %} нет.</p>
   {% endif %}
 </div>
 </section>
