@@ -78,6 +78,14 @@ class CollectionInventoryFilters(CollectionScopeFilters):
     duplicates = forms.BooleanField(label="Только дубли", required=False)
 
 
+class ActiveInventoryFilters(CollectionInventoryFilters):
+    intent = forms.ChoiceField(
+        label="Личная отметка", required=False,
+        choices=[("", "Все"), *[(value, label) for value, label in CoinSpecimen.Intent.choices if value],
+                 ("unmarked", CoinSpecimen.Intent.NONE.label)],
+    )
+
+
 class CollectionPurchaseFilters(CollectionInventoryFilters):
     purchase_from = forms.DateField(
         label="Куплено с", required=False,
@@ -709,11 +717,16 @@ def summary(request):
 
 def inventory_selection(params, owner):
     purchases = params.get("view") == "purchases"
-    filters = CollectionPurchaseFilters(params) if purchases else CollectionInventoryFilters(params)
+    sales = params.get("view") == "sales"
+    if purchases:
+        filters = CollectionPurchaseFilters(params)
+    elif sales:
+        filters = CollectionInventoryFilters(params)
+    else:
+        filters = ActiveInventoryFilters(params)
     issues, _ = filter_collection_scope(CoinIssue.objects.all(), filters)
     owned = CoinSpecimen.objects.filter(owner=owner, cancelled_receipt=False)
     if not purchases:
-        sales = params.get("view") == "sales"
         owned = owned.filter(sold_on__isnull=not sales)
         if not sales:
             owned = owned.filter(exchanged_on__isnull=True)
@@ -742,6 +755,9 @@ def inventory_selection(params, owner):
             .filter(total__gt=1).values("issue_id")
         )
         specimens = specimens.filter(issue_id__in=duplicate_issues)
+
+    if intent := filters.cleaned_data.get("intent"):
+        specimens = specimens.filter(intent="" if intent == "unmarked" else intent)
 
     specimens = specimens.select_related("issue__" + ISSUE_PERIOD + "__country", "incoming_exchange")
     if purchases:
@@ -885,7 +901,7 @@ def inventory(request):
         return render(request, "coins/_collection_suggestions.html", {"rows": rows})
 
     mode_query = params.copy()
-    for field in ("view", "purchase_from", "purchase_to", "currency", "undated"):
+    for field in ("view", "purchase_from", "purchase_to", "currency", "undated", "intent"):
         mode_query.pop(field, None)
     all_currency_params = params.copy()
     all_currency_params.pop("currency", None)
@@ -1118,6 +1134,19 @@ def specimen_detail(request, pk):
             return redirect(sales_url)
         if specimen.sold_on or specimen.exchanged_on or specimen.cancelled_receipt:
             return HttpResponseBadRequest()
+        if action == "set_intent":
+            intent_form = IntentForm(request.POST)
+            if "intent" not in request.POST or not intent_form.is_valid():
+                return HttpResponseBadRequest()
+            with transaction.atomic():
+                active = get_object_or_404(
+                    CoinSpecimen.objects.select_for_update(), pk=pk, owner=request.user,
+                    sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False,
+                )
+                active.intent = intent_form.cleaned_data["intent"]
+                active.save(update_fields=["intent", "updated_at"])
+            messages.success(request, "Отметка экземпляра сохранена.")
+            return redirect(reverse("coin_collection_specimen", args=[pk]) + "#specimen-intent")
         if action == "create_listing":
             if not can_sell:
                 return HttpResponseForbidden()
@@ -1186,6 +1215,8 @@ def render_specimen_detail(request, specimen, form, sale_form, can_sell, photo_e
         "shop_listing": getattr(specimen, "shop_listing", None) if can_sell else None,
         "form": form,
         "sale_form": sale_form,
+        "intent_form": IntentForm(initial={"intent": specimen.intent}),
+        "open_record_sale": request.GET.get("record_sale") == "1",
         "exchange_received": getattr(specimen, "incoming_exchange", None),
         "edit_sale": request.GET.get("edit_sale") == "1" or (sale_form.is_bound and specimen.sold_on),
         "sale_revision": specimen.updated_at.isoformat(),
@@ -1350,9 +1381,12 @@ def exchange_detail(request, pk):
     }, status=422 if date_form.errors else 200)
 
 
-class SpecimenIntentForm(forms.Form):
+class IntentForm(forms.Form):
+    intent = forms.ChoiceField(label="Личная отметка", choices=CoinSpecimen.Intent.choices, required=False)
+
+
+class SpecimenIntentForm(IntentForm):
     specimen_id = forms.IntegerField(min_value=1, max_value=2**63 - 1)
-    intent = forms.ChoiceField(choices=CoinSpecimen.Intent.choices, required=False)
 
 
 @login_required(login_url="users:login")

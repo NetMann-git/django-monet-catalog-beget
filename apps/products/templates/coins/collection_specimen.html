@@ -15,9 +15,6 @@
 </nav>
 <h1>Экземпляр №{{ specimen.pk|unlocalize }}</h1>
 <p>{{ specimen.issue.coin_type.title|default:specimen.issue.title }} · {{ specimen.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if specimen.issue.mint %} · {{ specimen.issue.mint }}{% endif %}{% if specimen.issue.variety %} · {{ specimen.issue.variety }}{% endif %}</p>
-{% if specimen.intent and not specimen.sold_on and not specimen.exchanged_on and not specimen.cancelled_receipt %}
-  <p>Личная отметка · {{ specimen.get_intent_display }}</p>
-{% endif %}
 {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
 {% if exchange_received %}
   <p>Получен по обмену за <a href="{% url 'coin_collection_specimen' exchange_received.given_id %}">экземпляр №{{ exchange_received.given_id|unlocalize }}</a>.</p>
@@ -65,7 +62,13 @@
     {{ form.as_p }}
     <button class="coin-collection__button" type="submit" name="action" value="save">Сохранить</button>
   </form>
-  <details{% if sale_form.errors %} open{% endif %}>
+  <form method="post" class="coin-collection__form" id="specimen-intent">
+    {% csrf_token %}
+    {{ intent_form.intent.label_tag }}
+    {{ intent_form.intent }}
+    <button class="coin-collection__button" type="submit" name="action" value="set_intent">Сохранить отметку</button>
+  </form>
+  <details id="record-sale"{% if open_record_sale or sale_form.errors %} open{% endif %}>
     <summary class="coin-collection__button">Продан</summary>
     <form method="post" class="coin-collection__form">
       {% csrf_token %}

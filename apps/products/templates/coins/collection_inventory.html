@@ -165,6 +165,14 @@
                     </details>
                   {% endwith %}
                 {% endif %}
+                {% if not purchases and specimen.intent %}
+                  <span>{{ specimen.get_intent_display }}</span>
+                  {% if specimen.intent == "exchange" %}
+                    <a href="{% url 'coin_collection_specimen_exchange' specimen.pk %}">Обмен</a>
+                  {% elif specimen.intent == "sale" %}
+                    <a href="{% url 'coin_collection_specimen' specimen.pk %}?record_sale=1#record-sale">Продан</a>
+                  {% endif %}
+                {% endif %}
                 {% if specimen.sold_on %}
                   <span>Продан</span>
                 {% elif specimen.exchanged_on %}
