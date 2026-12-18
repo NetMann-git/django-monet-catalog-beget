@@ -144,6 +144,7 @@ class CoinSpecimen(models.Model):
         "Валюта покупки", max_length=3, blank=True,
         validators=[RegexValidator(r"\A[A-Z]{3}\Z", "Укажите трёхбуквенный код валюты, например RUB или EUR.")],
     )
+    exchanged_on = models.DateField("Дата обмена", null=True, blank=True)
     sold_on = models.DateField("Дата продажи", null=True, blank=True)
     sale_price = models.DecimalField(
         "Цена продажи", max_digits=14, decimal_places=2, null=True, blank=True,
@@ -169,6 +170,19 @@ class CoinSpecimen(models.Model):
 
     def __str__(self):
         return f"{self.issue} · №{self.pk}" if self.pk else str(self.issue)
+
+
+class CoinSpecimenExchange(models.Model):
+    owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    given = models.OneToOneField(CoinSpecimen, on_delete=models.RESTRICT, related_name="outgoing_exchange")
+    received = models.OneToOneField(CoinSpecimen, on_delete=models.RESTRICT, related_name="incoming_exchange")
+
+    class Meta:
+        constraints = [
+            models.CheckConstraint(
+                condition=~models.Q(given=models.F("received")), name="coin_exchange_distinct_specimens",
+            ),
+        ]
 
 
 class CoinIssueWish(models.Model):

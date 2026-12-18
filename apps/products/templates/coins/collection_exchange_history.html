@@ -1,0 +1,33 @@
+{% extends "coins/collection_base.html" %}
+{% load l10n %}
+{% block title %}История обменов{% endblock %}
+{% block content %}
+<h1>История обменов</h1>
+{% include "coins/_collection_tabs.html" %}
+{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
+{% if page.object_list %}
+  <div class="coin-detail__table" role="region" aria-label="История обменов" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Дата</th><th scope="col">Отдали</th><th scope="col">Получили</th></tr></thead>
+      <tbody>
+        {% for exchange in page %}
+          <tr>
+            <td><time datetime="{{ exchange.given.exchanged_on|date:'Y-m-d' }}">{{ exchange.given.exchanged_on|date:"d.m.Y" }}</time></td>
+            <td><a href="{% url 'coin_collection_specimen' exchange.given_id %}">{{ exchange.given.issue.coin_type.title|default:exchange.given.issue.title }} · №{{ exchange.given_id|unlocalize }}</a></td>
+            <td><a href="{% url 'coin_collection_specimen' exchange.received_id %}">{{ exchange.received.issue.coin_type.title|default:exchange.received.issue.title }} · №{{ exchange.received_id|unlocalize }}</a></td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if page.has_other_pages %}
+    <nav class="coin-collection__actions" aria-label="Страницы истории обменов">
+      {% if page.has_previous %}<a href="?page={{ page.previous_page_number|unlocalize }}">Назад</a>{% endif %}
+      <span>Страница {{ page.number }} из {{ page.paginator.num_pages }}</span>
+      {% if page.has_next %}<a href="?page={{ page.next_page_number|unlocalize }}">Далее</a>{% endif %}
+    </nav>
+  {% endif %}
+{% else %}
+  <p>Обменов пока нет.</p>
+{% endif %}
+{% endblock %}

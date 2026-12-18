@@ -17,6 +17,7 @@
       <li><a href="{{ inventory_url }}{% if mode_query %}?{{ mode_query }}{% endif %}"{% if not purchases and not sales %} aria-current="page"{% endif %}>Все экземпляры</a></li>
       <li><a href="{{ inventory_url }}?view=purchases{% if mode_query %}&amp;{{ mode_query }}{% endif %}"{% if purchases %} aria-current="page"{% endif %}>История покупок</a></li>
       <li><a href="{{ inventory_url }}?view=sales{% if mode_query %}&amp;{{ mode_query }}{% endif %}"{% if sales %} aria-current="page"{% endif %}>История продаж</a></li>
+      <li><a href="{% url 'coin_collection_exchanges' %}">История обменов</a></li>
     </ul>
   </nav>
   <form method="get" class="coin-collection__filters" data-collection-filters>
@@ -166,7 +167,9 @@
                 {% endif %}
                 {% if specimen.sold_on %}
                   <span>Продан</span>
-                {% else %}
+                {% elif specimen.exchanged_on %}
+                  <span>Отдан по обмену</span>
+                {% elif not specimen.incoming_exchange %}
                   {% include "coins/_collection_remove_specimen.html" with single_specimen=specimen inventory_remove=True %}
                 {% endif %}
               </td>

@@ -6,6 +6,7 @@ from uuid import uuid4
 
 from django.core.files.base import ContentFile
 from django.db import transaction
+from django.http import Http404
 from django.shortcuts import get_object_or_404
 from PIL import Image, ImageOps
 
@@ -62,6 +63,8 @@ def create_specimen_listing(owner, pk):
             specimen = get_object_or_404(
                 CoinSpecimen.objects.select_for_update(), pk=pk, owner=owner, sold_on__isnull=True,
             )
+            if specimen.exchanged_on:
+                raise Http404
             listing = Product.objects.filter(source_specimen=specimen).first()
             if listing is not None:
                 return listing, False

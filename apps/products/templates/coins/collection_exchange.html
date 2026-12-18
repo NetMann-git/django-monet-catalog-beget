@@ -1,0 +1,43 @@
+{% extends "coins/collection_base.html" %}
+{% load l10n %}
+{% block title %}Обмен экземпляра{% endblock %}
+{% block content %}
+<h1>Обмен экземпляра</h1>
+<p>Отдаёте <a href="{% url 'coin_collection_specimen' given.pk %}">{{ given.issue.coin_type.title|default:given.issue.title }} · №{{ given.pk|unlocalize }}</a></p>
+<section class="coin-detail__panel">
+  <h2>Полученный выпуск</h2>
+  <form method="get" class="coin-collection__filters">
+    <label for="exchange-query">Название, каталожный номер или год</label>
+    <input id="exchange-query" name="q" type="search" value="{{ q }}" maxlength="100" required>
+    <button class="coin-collection__button" type="submit">Найти выпуск</button>
+  </form>
+  {% if selected %}
+    <p>Получаете {{ selected.coin_type.title }} · {{ selected.year|default_if_none:"Год неизвестен"|unlocalize }}{% if selected.mint %} · {{ selected.mint }}{% endif %}{% if selected.variety %} · {{ selected.variety }}{% endif %}</p>
+    <form method="post" class="coin-collection__form">
+      {% csrf_token %}
+      {{ exchange_form.as_p }}
+      <button class="coin-collection__button" type="submit">Подтвердить обмен</button>
+    </form>
+  {% elif exchange_form.errors %}
+    {{ exchange_form.errors }}
+  {% endif %}
+  {% if page.object_list %}
+    <ul>
+      {% for issue in page %}
+        <li><a href="?q={{ q|urlencode }}&amp;received={{ issue.pk|unlocalize }}">
+          {{ issue.coin_type.title }} · {{ issue.coin_type.denomination.currency_system.period.country.name }} · {{ issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if issue.mint %} · {{ issue.mint }}{% endif %}{% if issue.variety %} · {{ issue.variety }}{% endif %}{% if issue.catalog_number %} · {{ issue.catalog_number }}{% endif %}
+        </a></li>
+      {% endfor %}
+    </ul>
+    {% if page.has_other_pages %}
+      <nav class="coin-collection__actions" aria-label="Страницы поиска">
+        {% if page.has_previous %}<a href="?q={{ q|urlencode }}&amp;page={{ page.previous_page_number|unlocalize }}">Назад</a>{% endif %}
+        <span>Страница {{ page.number }} из {{ page.paginator.num_pages }}</span>
+        {% if page.has_next %}<a href="?q={{ q|urlencode }}&amp;page={{ page.next_page_number|unlocalize }}">Далее</a>{% endif %}
+      </nav>
+    {% endif %}
+  {% elif q %}
+    <p>Подходящие выпуски не найдены.</p>
+  {% endif %}
+</section>
+{% endblock %}
