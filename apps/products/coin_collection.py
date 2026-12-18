@@ -912,7 +912,7 @@ def quick_add(request, pk):
         add_specimen_at_count(issue, request.user, expected_count)
     else:
         add_first_specimen(issue, request.user)
-    if request.headers.get("X-Collection-Fragment") == "type":
+    if request.POST.get("response") == "collection_controls" or request.headers.get("X-Collection-Fragment") == "type":
         updated_issue = with_specimen_controls(CoinIssue.objects.filter(pk=pk), request.user).get()
         response = render(request, "coins/_type_collection_controls.html", {"issue": updated_issue})
         response.headers["X-Collection-Fragment"] = "type"

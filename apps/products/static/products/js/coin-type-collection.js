@@ -8,7 +8,8 @@ document.addEventListener("submit", async (event) => {
     const row = controls.closest("tr");
     const table = row.closest(".coin-detail__table");
     const status = row.querySelector("[data-type-collection-status]");
-    const data = new FormData(form, event.submitter ?? undefined);
+    const data = new URLSearchParams(new FormData(form));
+    data.set("response", "collection_controls");
     const removing = data.get("action") === "remove_specimen";
     controls.setAttribute("aria-busy", "true");
     status.hidden = true;
@@ -18,15 +19,24 @@ document.addEventListener("submit", async (event) => {
             method: "POST",
             body: data,
             headers: {"X-Collection-Fragment": "type"},
-            redirect: "error",
         });
-        if (!response.ok || response.headers.get("X-Collection-Fragment") !== "type") {
-            throw new Error("Unexpected collection response");
+        if (!response.ok) {
+            status.textContent = response.status === 403
+                ? "Обновите страницу и повторите действие."
+                : response.status === 404
+                    ? "Экземпляр недоступен. Обновите страницу, чтобы сверить коллекцию."
+                    : "Сервер не смог обновить коллекцию. Обновите страницу перед повтором.";
+            status.hidden = false;
+            return;
         }
 
         const template = document.createElement("template");
         template.innerHTML = await response.text();
-        const replacement = template.content.querySelector("[data-type-collection-controls]");
+        // An older server may respond with a redirect to the complete type page.
+        const returnedRow = template.content.getElementById(row.id);
+        const replacement = response.redirected
+            ? returnedRow?.querySelector("[data-type-collection-controls]")
+            : template.content.querySelector("[data-type-collection-controls]");
         if (!replacement) throw new Error("Missing collection controls");
 
         const {scrollX, scrollY} = window;
@@ -40,7 +50,7 @@ document.addEventListener("submit", async (event) => {
         table.scrollTo({left: scrollLeft, top: scrollTop, behavior: "instant"});
         window.scrollTo({left: scrollX, top: scrollY, behavior: "instant"});
     } catch {
-        status.textContent = "Не удалось обновить коллекцию. Проверьте соединение и повторите действие.";
+        status.textContent = "Не удалось получить состояние коллекции. Обновите страницу перед повтором.";
         status.hidden = false;
     } finally {
         controls.removeAttribute("aria-busy");
