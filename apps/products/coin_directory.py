@@ -1,6 +1,5 @@
 import re
 from collections import Counter
-from fractions import Fraction
 
 from django.core.paginator import Paginator
 from django.http import JsonResponse
@@ -9,6 +8,7 @@ from django.shortcuts import get_object_or_404, render
 from django.utils.cache import patch_cache_control, patch_vary_headers
 
 from .coin_collection import with_collection_status
+from .coin_denominations import denomination_name_order, denomination_value
 from .coin_flags import COUNTRY_FLAGS
 from .coin_photos import COMBINED_PHOTO_SIDE, coin_face_cover, coin_photos
 from .models import CoinIssue, CoinType, Continent, Country, Period
@@ -121,26 +121,6 @@ def index(request):
         "filters": filters,
         "filtered": filtered,
     })
-
-
-def denomination_value(name):
-    amount, _, unit = name.casefold().strip().partition(" ")
-    match = re.fullmatch(r"(\d+(?:[.,]\d+)?)?([¼½¾⅓⅔⅛⅜⅝⅞])?", amount)
-    if not match or not amount:
-        return None
-    whole, fraction = match.groups()
-    value = Fraction((whole or "0").replace(",", "."))
-    if fraction:
-        value += {
-            "¼": Fraction(1, 4), "½": Fraction(1, 2), "¾": Fraction(3, 4),
-            "⅓": Fraction(1, 3), "⅔": Fraction(2, 3), "⅛": Fraction(1, 8),
-            "⅜": Fraction(3, 8), "⅝": Fraction(5, 8), "⅞": Fraction(7, 8),
-        }[fraction]
-    if unit.startswith(("евроцент", "цент", "сантим", "раппен", "геллер", "грош", "сен", "гяпик")):
-        return value / 100
-    if unit == "рин":
-        return value / 1000
-    return value
 
 
 def denomination_order(denomination, descending):
@@ -430,6 +410,8 @@ def catalog_filters(params):
             rows = list(coins.order_by(title_field, *context_fields, field).values_list(
                 field, title_field, *context_fields,
             ).distinct())
+            if name == "denomination":
+                rows.sort(key=lambda row: denomination_name_order(row[1]))
             options = contextual_filter_options(rows)
         else:
             options = coins.order_by(title_field, field).values_list(field, title_field).distinct()

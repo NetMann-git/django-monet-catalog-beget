@@ -20,6 +20,7 @@ from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_http_methods, require_POST, require_safe
 from PIL import Image
 
+from .coin_denominations import denomination_name_order
 from .coin_photos import coin_face_cover
 from .models import CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenPhoto, CoinType, Country, Period
 
@@ -129,11 +130,11 @@ def filter_collection_scope(issues, filters):
     denominations = (
         issues.annotate(denomination_name=F("scope_denomination"))
         .exclude(denomination_name="")
-        .order_by("denomination_name")
+        .order_by()
         .values_list("denomination_name", flat=True).distinct()
     )
     denomination = filters.set_choices("denomination", [
-        ("", "Все номиналы"), *((name, name) for name in denominations),
+        ("", "Все номиналы"), *((name, name) for name in sorted(denominations, key=denomination_name_order)),
     ])
     if denomination:
         issues = issues.filter(scope_denomination=denomination)
