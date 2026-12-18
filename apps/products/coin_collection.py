@@ -12,7 +12,7 @@ from django.contrib.auth.decorators import login_required
 from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.models import Count, Exists, F, FilteredRelation, OuterRef, Q, Sum
-from django.db.models.functions import TruncMonth
+from django.db.models.functions import Coalesce, TruncMonth
 from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseForbidden, HttpResponseNotFound, StreamingHttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -41,6 +41,7 @@ STATUSES = [
 
 
 COLLECTION_QUERY_LENGTH = 100
+COLLECTION_SCOPE_FIELDS = ("country", "period", "category", "denomination")
 
 
 class CollectionScopeFilters(forms.Form):
@@ -54,6 +55,7 @@ class CollectionScopeFilters(forms.Form):
     country = forms.ChoiceField(label="Страна", required=False)
     period = forms.ChoiceField(label="Период", required=False)
     category = forms.ChoiceField(label="Вид чекана", required=False)
+    denomination = forms.ChoiceField(label="Номинал", required=False)
 
     def set_choices(self, name, choices, default=""):
         self.fields[name].choices = choices
@@ -122,12 +124,25 @@ def filter_collection_scope(issues, filters):
     if category:
         issues = issues.filter(coin_type__category="" if category == "uncategorized" else category)
 
+    issues = issues.alias(scope_denomination=Coalesce("coin_type__denomination__name", "denomination"))
+    denominations = (
+        issues.annotate(denomination_name=F("scope_denomination"))
+        .exclude(denomination_name="")
+        .order_by("denomination_name")
+        .values_list("denomination_name", flat=True).distinct()
+    )
+    denomination = filters.set_choices("denomination", [
+        ("", "Все номиналы"), *((name, name) for name in denominations),
+    ])
+    if denomination:
+        issues = issues.filter(scope_denomination=denomination)
+
     return issues, known_categories
 
 
 def collection_tab_query(params):
     return urlencode({
-        name: params[name] for name in ("q", "country", "period", "category") if params.get(name)
+        name: params[name] for name in ("q", *COLLECTION_SCOPE_FIELDS) if params.get(name)
     })
 
 
@@ -447,7 +462,7 @@ def index(request):
         suggestion_query = ""
         if quick_entry:
             suggestion_query = urlencode({
-                name: params[name] for name in ("entry", "q", "country", "period", "category") if params.get(name)
+                name: params[name] for name in ("entry", "q", *COLLECTION_SCOPE_FIELDS) if params.get(name)
             })
         return render(request, "coins/_collection_suggestions.html", {
             "rows": rows, "entry_suggestion_query": suggestion_query,
@@ -475,7 +490,7 @@ def index(request):
         "specimens": sum(group["owned_count"] for group in groups),
         "quick_entry": quick_entry,
         "entry_scope": urlencode({
-            name: params[name] for name in ("country", "period", "category") if params.get(name)
+            name: params[name] for name in COLLECTION_SCOPE_FIELDS if params.get(name)
         }),
         "has_entry_query": bool(params.get("q")),
         "added_specimen": added_specimen,
