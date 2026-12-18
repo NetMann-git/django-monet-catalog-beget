@@ -166,6 +166,7 @@ class CoinSpecimen(models.Model):
         validators=[MinValueValidator(Decimal("0"))],
     )
     source = models.CharField("Источник покупки", max_length=255, blank=True)
+    storage_location = models.CharField("Место хранения", max_length=160, blank=True)
     notes = models.TextField("Личные заметки", blank=True)
     created_at = models.DateTimeField("Добавлен", auto_now_add=True)
     updated_at = models.DateTimeField("Обновлён", auto_now=True)

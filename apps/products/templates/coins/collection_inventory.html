@@ -107,6 +107,7 @@
             <th scope="col">Монетный двор</th>
             <th scope="col">Сохранность</th>
             <th scope="col">Качество чеканки</th>
+            {% if not sales and not purchases %}<th scope="col">Место хранения</th>{% endif %}
             {% if sales %}
               <th scope="col">Цена продажи</th>
               <th scope="col" aria-sort="descending">Дата продажи</th>
@@ -140,6 +141,7 @@
               <td>{{ specimen.issue.mint|default:"—" }}</td>
               <td>{{ specimen.get_condition_display|default:"—" }}</td>
               <td>{{ specimen.get_finish_display|default:"—" }}</td>
+              {% if not sales and not purchases %}<td>{{ specimen.storage_location|default:"—" }}</td>{% endif %}
               {% if sales %}
                 <td>{{ specimen.sale_price|floatformat:2 }} {{ specimen.sale_currency }}</td>
                 <td><time datetime="{{ specimen.sold_on|date:'Y-m-d' }}">{{ specimen.sold_on|date:"d.m.Y" }}</time></td>

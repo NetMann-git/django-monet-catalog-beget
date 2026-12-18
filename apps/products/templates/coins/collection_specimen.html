@@ -60,6 +60,9 @@
   <form method="post" class="coin-collection__form">
     {% csrf_token %}
     {{ form.as_p }}
+    <datalist id="specimen-storage-locations">
+      {% for location in storage_locations %}<option value="{{ location }}"></option>{% endfor %}
+    </datalist>
     <button class="coin-collection__button" type="submit" name="action" value="save">Сохранить</button>
   </form>
   <form method="post" class="coin-collection__form" id="specimen-intent">

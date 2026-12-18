@@ -78,7 +78,22 @@ class CollectionInventoryFilters(CollectionScopeFilters):
     duplicates = forms.BooleanField(label="Только дубли", required=False)
 
 
-class ActiveInventoryFilters(CollectionInventoryFilters):
+def storage_locations(specimens):
+    return specimens.exclude(storage_location="").order_by("storage_location").values_list(
+        "storage_location", flat=True,
+    ).distinct()
+
+
+class StorageLocationFilter(forms.Form):
+    storage_location = forms.ChoiceField(label="Место хранения", required=False)
+
+    def set_storage_locations(self, specimens):
+        self.fields["storage_location"].choices = [
+            ("", "Все места"), *((location, location) for location in storage_locations(specimens)),
+        ]
+
+
+class ActiveInventoryFilters(StorageLocationFilter, CollectionInventoryFilters):
     intent = forms.ChoiceField(
         label="Личная отметка", required=False,
         choices=[("", "Все"), *[(value, label) for value, label in CoinSpecimen.Intent.choices if value],
@@ -214,6 +229,17 @@ class SpecimenForm(forms.ModelForm):
             "purchase_currency": forms.TextInput(attrs={"placeholder": "RUB, EUR, USD", "autocapitalize": "characters"}),
             "purchase_date": forms.DateInput(format="%Y-%m-%d", attrs={"type": "date"}),
             "notes": forms.Textarea(attrs={"rows": 4}),
+        }
+
+
+class SpecimenDetailForm(SpecimenForm):
+    class Meta(SpecimenForm.Meta):
+        fields = (*SpecimenForm.Meta.fields[:-1], "storage_location", "notes")
+        widgets = {
+            **SpecimenForm.Meta.widgets,
+            "storage_location": forms.TextInput(attrs={
+                "list": "specimen-storage-locations", "placeholder": "Альбом 2 · лист 5 · ячейка 8",
+            }),
         }
 
 
@@ -730,6 +756,8 @@ def inventory_selection(params, owner):
         owned = owned.filter(sold_on__isnull=not sales)
         if not sales:
             owned = owned.filter(exchanged_on__isnull=True)
+    if not purchases and not sales:
+        filters.set_storage_locations(owned)
     if params.get("q", "").strip():
         issues = issues.filter(Exists(owned.filter(issue_id=OuterRef("pk"))))
     issues = search_collection_issues(issues, params)
@@ -758,6 +786,9 @@ def inventory_selection(params, owner):
 
     if intent := filters.cleaned_data.get("intent"):
         specimens = specimens.filter(intent="" if intent == "unmarked" else intent)
+
+    if location := filters.cleaned_data.get("storage_location"):
+        specimens = specimens.filter(storage_location=location)
 
     specimens = specimens.select_related("issue__" + ISSUE_PERIOD + "__country", "incoming_exchange")
     if purchases:
@@ -901,7 +932,7 @@ def inventory(request):
         return render(request, "coins/_collection_suggestions.html", {"rows": rows})
 
     mode_query = params.copy()
-    for field in ("view", "purchase_from", "purchase_to", "currency", "undated", "intent"):
+    for field in ("view", "purchase_from", "purchase_to", "currency", "undated", "intent", "storage_location"):
         mode_query.pop(field, None)
     all_currency_params = params.copy()
     all_currency_params.pop("currency", None)
@@ -1097,7 +1128,7 @@ def specimen_detail(request, pk):
         CoinSpecimen.objects.select_related("issue__coin_type"), pk=pk, owner=request.user,
     )
     can_sell = can_list_specimen(request.user)
-    form = SpecimenForm(instance=specimen)
+    form = SpecimenDetailForm(instance=specimen)
     sale_form = (
         SpecimenSaleForm(instance=specimen) if specimen.sold_on
         else SpecimenSaleForm(initial={"sold_on": timezone.localdate()})
@@ -1176,7 +1207,9 @@ def specimen_detail(request, pk):
                     return redirect("coin_collection_specimen", pk=pk)
                 return redirect(sales_url)
         elif action == "save":
-            form = SpecimenForm(request.POST, instance=specimen)
+            form = SpecimenDetailForm(request.POST, instance=specimen)
+            if "storage_location" not in request.POST:
+                form.fields.pop("storage_location")
             if form.is_valid():
                 specimen.save(update_fields=[*form.fields, "updated_at"])
                 return redirect(return_url)
@@ -1209,11 +1242,16 @@ def specimen_detail(request, pk):
 def render_specimen_detail(request, specimen, form, sale_form, can_sell, photo_errors, *, status=200):
     present = set(specimen.photos.values_list("side", flat=True))
     specimen.preview_side = next((side for side in CoinSpecimenPhoto.Side.values if side in present), None)
+    locations = (
+        storage_locations(CoinSpecimen.objects.filter(owner=request.user))
+        if not (specimen.sold_on or specimen.exchanged_on or specimen.cancelled_receipt) else ()
+    )
     return render(request, "coins/collection_specimen.html", {
         "specimen": specimen,
         "can_sell": can_sell,
         "shop_listing": getattr(specimen, "shop_listing", None) if can_sell else None,
         "form": form,
+        "storage_locations": locations,
         "sale_form": sale_form,
         "intent_form": IntentForm(initial={"intent": specimen.intent}),
         "open_record_sale": request.GET.get("record_sale") == "1",
@@ -1397,6 +1435,11 @@ def duplicates(request):
         owner=request.user, sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False,
     )
     duplicate_ids = active.order_by().values("issue_id").annotate(total=Count("pk")).filter(total__gt=1)
+    location_filter = StorageLocationFilter(request.GET)
+    location_filter.set_storage_locations(active.filter(issue_id__in=duplicate_ids.values("issue_id")))
+    valid_location = location_filter.is_valid()
+    location = location_filter.cleaned_data.get("storage_location", "")
+    location_params = {"storage_location": location} if location else {}
     if request.method == "POST":
         form = SpecimenIntentForm(request.POST)
         if "intent" not in request.POST or not form.is_valid():
@@ -1410,18 +1453,26 @@ def duplicates(request):
             specimen.intent = form.cleaned_data["intent"]
             specimen.save(update_fields=["intent", "updated_at"])
         url = reverse("coin_collection_duplicates")
-        page_query = "?" + urlencode({"page": request.GET["page"]}) if request.GET.get("page") else ""
+        page_params = location_params.copy()
+        if request.GET.get("page"):
+            page_params["page"] = request.GET["page"]
+        page_query = "?" + urlencode(page_params) if page_params else ""
         messages.success(request, "Отметка экземпляра сохранена.")
         return redirect(f"{url}{page_query}#duplicate-{specimen.issue_id}")
 
     issues = CoinIssue.objects.filter(pk__in=duplicate_ids.values("issue_id")).select_related(
         "coin_type", ISSUE_PERIOD + "__country",
     ).prefetch_related(Prefetch("specimens", queryset=active.order_by("pk"), to_attr="duplicates"))
+    if not valid_location:
+        issues = issues.none()
+    elif location:
+        issues = issues.filter(Exists(active.filter(issue_id=OuterRef("pk"), storage_location=location)))
     page = Paginator(issues.order_by("coin_type__title", F("year").desc(nulls_last=True), "pk"), 15).get_page(
         request.GET.get("page"),
     )
     attach_specimen_previews([entry for issue in page for entry in issue.duplicates])
     return render(request, "coins/collection_duplicates.html", {
+        "location_filter": location_filter, "location_query": urlencode(location_params),
         "page": page, "duplicates_tab": True, "intent_choices": CoinSpecimen.Intent.choices,
     })
 
