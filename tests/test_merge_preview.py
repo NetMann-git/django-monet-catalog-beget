@@ -39,7 +39,10 @@ class MergeTest(SimpleTestCase):
         self.assertEqual(plan["pending"], [{"local_id": 3, "server_ids": [3]}])
         self.assertEqual(UUID(plan["pairs"][0]["uuid"]).version, 5)
         self.assertEqual(plan["pairs"][0]["changes"][0]["field"], "notes")
-        self.assertNotIn("<script>", (self.root / "out/preview.html").read_text(encoding="utf-8"))
+        html = (self.root / "out/preview.html").read_text(encoding="utf-8")
+        self.assertEqual(html.count("<select "), 1)
+        self.assertIn("mooneta-field-decisions-v1", html)
+        self.assertNotIn("<script>local", (self.root / "out/preview.html").read_text(encoding="utf-8"))
         with self.assertRaises(CommandError):
             self.make()
 

@@ -1,29 +1,135 @@
 {% load l10n %}<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MOONeta · План объединения</title>
+<title>MOONeta · Выбор полей 264а</title>
 <style>
 body{background:#f5f4ee;color:#173c3b;font:16px/1.5 system-ui;margin:4vw auto;max-width:980px;padding:0 14px;overflow-wrap:anywhere}
 h1{font: bold clamp(26px,5vw,40px) Georgia}details{background:white;border:1px solid #deded5;border-radius:12px;padding:14px;margin:12px 0}
 summary{cursor:pointer;font-weight:650}article{border-top:1px solid #ddd;margin-top:12px;padding-top:12px}
 table{width:100%;table-layout:fixed;border-collapse:collapse}td,th{padding:6px;text-align:left;white-space:pre-wrap;border-bottom:1px solid #eee}
 th{background:#f8eedc}strong{color:#98420b}small{color:#556660}
+.tools{position:sticky;top:0;background:#173c3b;color:white;padding:10px;border-radius:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:inherit;padding:8px;border:1px solid #acbcb7;background:white;color:#173c3b;border-radius:6px;cursor:pointer;max-width:100%}
+button{background:#ffdf95}td.chosen{background:#daf1e3;box-shadow:inset 4px 0 #16724a}
+@media(max-width:650px){table,tr,td{display:block;width:auto}tr:first-child{display:none}td[data-side]::before{content:attr(data-side) " · ";font-weight:bold}td:first-child{background:#f8eedc}td select{width:100%}.tools{position:static}}
 </style></head><body>
-<b>MOONeta · Моя коллекция</b><h1>План объединения</h1>
-<p>Базы не изменены. Общий UUID записан только в plan.json для этой пары выгрузок. Сравнивается наличие сторон фото, без содержимого файлов.</p>
+<b>MOONeta · Моя коллекция · шаг 264а</b>
+<h1>{% if fields_only %}Выбор значений полей{% else %}План объединения{% endif %}</h1>
 {% localize off %}
+<p>Подтверждённых пар — {{ matches|length }} · с различиями — {{ conflicts }} · требуют сверки — {{ pending|length }}.</p>
+<div class="tools"><output id="progress">Подготовка полей…</output>
+<button id="save" type="button">Скачать решения в JSON</button>
+<button id="resume" type="button">Загрузить решения</button>
+<input type="file" id="file" accept=".json" hidden><span id="status" role="status"></span></div>
+<noscript>Для выбора и скачивания решений откройте файл в браузере с включённым JavaScript.</noscript>
+{% if conflicts %}
+<p><a href="#first-change">К первому расхождению</a> · В столбце «Источник» выберите компьютер или сервер. «Без решения» снимает выбор. Скачайте JSON до закрытия страницы.</p>
+{% elif not matches %}
+<p><strong>Нет подтверждённых пар.</strong> Выбор значений доступен только для пар «Один экземпляр». Для разных экземпляров поля остаются отдельными.</p>
+{% else %}
+<p><strong>У подтверждённых пар все сравниваемые поля совпадают.</strong> Выбирать значения не требуется.</p>
+{% endif %}
+{% if pending %}<p>Есть непроверенные экземпляры. В отчёте шага 262 отметьте «Один экземпляр» или «Разные экземпляры», сохраните решения и пересоздайте план.</p>{% endif %}
+{% if not conflicts %}<p>Можно скачать JSON с пустым списком решений. В следующих командах параметр --fields можно пропустить.</p>{% endif %}
+<small>Базы и план не меняются. Для фото сравнивается только наличие сторон.</small>
+<details open><summary>Один экземпляр · {{ matches|length }} пар · <strong>с расхождениями {{ conflicts }}</strong></summary>
+{% for p,r in matches %}<article style="scroll-margin-top:100px"><b>{{ r.issue.title }} {{ r.issue.year }}</b> · ПК №{{ p.local_id }} ↔ сервер №{{ p.server_id }}<br><small>UUID {{ p.uuid }}</small>
+{% if p.changes %}<table><tr><th>Поле</th><th>Компьютер</th><th>Сервер</th><th>Источник</th></tr>
+{% for d in p.changes %}<tr>
+<td>{{ d.label }}</td><td data-side="Компьютер">{{ d.local|default_if_none:"Не задано" }}</td><td data-side="Сервер">{{ d.server|default_if_none:"Не задано" }}</td>
+<td><select autocomplete="off" aria-label="{{ d.label }} · ПК №{{ p.local_id }}">
+<option value="">Без решения</option><option value="local">Компьютер</option><option value="server">Сервер</option>
+</select></td></tr>{% endfor %}</table>
+{% else %} · Данные совпадают{% endif %}</article>{% endfor %}</details>
 <details open><summary>Нужно проверить · {{ pending|length }} локальных</summary>
 {% for r, ids in pending %}<article>ПК №{{ r.id }} · {{ r.issue.title }} {{ r.issue.year }} → сервер №{{ ids|join:", " }}</article>{% empty %}Нет открытых пар одного выпуска.{% endfor %}
 </details>
-<details open><summary>Один экземпляр · {{ matches|length }} пар · <strong>с расхождениями {{ conflicts }}</strong></summary>
-{% for p,r in matches %}<article><b>{{ r.issue.title }} {{ r.issue.year }}</b> · ПК №{{ p.local_id }} ↔ сервер №{{ p.server_id }}<br><small>UUID {{ p.uuid }}</small>
-{% if p.changes %}<table><tr><th>Поле</th><th>ПК</th><th>Сервер</th></tr>
-{% for d in p.changes %}<tr><td>{{ d.label }}</td><td>{{ d.local|default_if_none:"—" }}</td><td>{{ d.server|default_if_none:"—" }}</td></tr>{% endfor %}</table>
-{% else %} · Данные совпадают{% endif %}</article>{% endfor %}</details>
-<details><summary>Оставить отдельно · {{ separate|length }} пар</summary>
+{% if not fields_only %}<details><summary>Оставить отдельно · {{ separate|length }} пар</summary>
 {% for a,b in separate %}<article>ПК №{{ a.id }} · {{ a.issue.title }} {{ a.issue.year }} / сервер №{{ b.id }} · {{ b.issue.title }} {{ b.issue.year }}</article>{% endfor %}</details>
 <p>Предлагаемые добавления включают разные экземпляры и выбывшие записи. Проверьте выпуски с разными описаниями в каталогах перед переносом.</p>
 <details><summary>Добавить на сервер · {{ to_server|length }}</summary>
 {% for row in to_server %}<article>{{ row.issue.title }} {{ row.issue.year }}{% include "coins/_collection_reconciliation_specimen.html" %}</article>{% endfor %}</details>
 <details><summary>Добавить на компьютер · {{ to_local|length }}</summary>
 {% for row in to_local %}<article>{{ row.issue.title }} {{ row.issue.year }}{% include "coins/_collection_reconciliation_specimen.html" %}</article>{% endfor %}</details>
-{% endlocalize %}</body></html>
+{% endif %}{% endlocalize %}
+{{ plan|json_script:"merge-plan" }}
+<script>
+"use strict";
+const plan = JSON.parse(document.getElementById("merge-plan").textContent);
+const format = "mooneta-field-decisions-v1";
+const statusLine = document.getElementById("status");
+const controls = [...document.querySelectorAll("select")];
+const fields = plan.pairs.flatMap(pair => pair.changes.map(change => ({
+    uuid: pair.uuid, field: change.field, local: change.local, server: change.server
+})));
+function display(value) {
+    if (value === null) return "Не задано";
+    if (value === "") return "Пустая строка";
+    if (typeof value === "boolean") return value ? "Да" : "Нет";
+    if (Array.isArray(value)) {
+        const labels = {obverse: "Аверс", reverse: "Реверс", edge: "Гурт"};
+        return value.map(side => labels[side] || side).join(", ") || "Нет фото";
+    }
+    return String(value);
+}
+function refresh() {
+    let count = 0;
+    controls.forEach(control => {
+        if (control.value) count++;
+        for (const cell of control.closest("tr").querySelectorAll("[data-side]")) {
+            cell.classList.toggle("chosen", cell.dataset.source === control.value);
+        }
+    });
+    document.getElementById("progress").textContent = "Выбрано " + count + " из " + fields.length;
+}
+if (controls.length) controls[0].closest("article").id = "first-change";
+controls.forEach((control, i) => {
+    const cells = control.closest("tr").querySelectorAll("[data-side]");
+    ["local", "server"].forEach((side, index) => {
+        cells[index].dataset.source = side;
+        cells[index].textContent = display(fields[i][side]);
+    });
+    control.onchange = () => { statusLine.textContent = ""; refresh(); };
+});
+refresh();
+document.getElementById("save").onclick = () => {
+    const decisions = fields.map(({uuid, field}, i) => {
+        const source = controls[i].value;
+        return source ? {uuid, field, source, value: fields[i][source]} : {uuid, field, source:null};
+    });
+    const data = {format, local_snapshot:plan.local_snapshot, server_snapshot:plan.server_snapshot, decisions};
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], {type:"application/json"}));
+    link.download = "mooneta-field-decisions.json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+};
+const file = document.getElementById("file");
+document.getElementById("resume").onclick = () => file.click();
+file.onchange = async () => {
+    if (!file.files.length) return;
+    try {
+        const data = JSON.parse(await file.files[0].text());
+        if (data.format !== format || data.local_snapshot !== plan.local_snapshot ||
+            data.server_snapshot !== plan.server_snapshot || !Array.isArray(data.decisions) ||
+            data.decisions.length !== fields.length) throw Error();
+        const key = item => JSON.stringify([item.uuid, item.field]);
+        const saved = new Map(data.decisions.map(item => [key(item), item]));
+        const sources = fields.map(item => {
+            const {source, value} = saved.get(key(item));
+            if (source === null && value === undefined) return "";
+            if (!["local","server"].includes(source) ||
+                JSON.stringify(value) !== JSON.stringify(item[source])) throw Error();
+            return source;
+        });
+        if (controls.some(c => c.value) && !confirm("Заменить текущий выбор решениями из файла?")) return;
+        controls.forEach((control, i) => control.value = sources[i]);
+        refresh();
+        statusLine.textContent = "Решения загружены";
+    } catch {
+        statusLine.textContent = "Файл повреждён или относится к другому отчёту. Выбор сохранён на странице.";
+    } finally {
+        file.value = "";
+    }
+};
+</script>
+</body></html>
