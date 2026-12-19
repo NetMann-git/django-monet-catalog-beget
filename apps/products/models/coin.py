@@ -255,3 +255,13 @@ class CoinSpecimenPhoto(models.Model):
         constraints = [
             models.UniqueConstraint(fields=["specimen", "side"], name="coin_specimen_photo_unique_side"),
         ]
+
+
+class CoinImportReceipt(models.Model):
+    """Keep initial merge retries idempotent even after a specimen is removed."""
+
+    owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    operation = models.CharField(max_length=64, unique=True)
+    checksum = models.CharField(max_length=64)
+    added = models.PositiveIntegerField()
+    created_at = models.DateTimeField(auto_now_add=True)
