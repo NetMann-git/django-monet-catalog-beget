@@ -75,6 +75,28 @@ def choose(report):
     return dict(format="mooneta-sync-choices-v1", review_id=report["review_id"], choices=result)
 
 
+def apply_run(user, home, run, key, reply, write):
+    pending = home / "pending.json"
+    base = home / "baseline.json"
+    packages, users = run["packages"], run["users"]
+    if pending.exists():
+        require(load(pending) == run, "Есть другая незавершённая операция.")
+    else:
+        save(pending, run)
+    (home / "preview.json").unlink(missing_ok=True)
+    server = remote(key, action="apply", package=packages["server"], ticket=reply["ticket"])["result"]
+    local = execute(user, "local", packages["local"], True, home)
+    write(f"Копии: ПК {local['backup'] or '—'}, Beget {server['backup'] or '—'}.")
+    final = fetch(user, users["server"], key)
+    if identical(final):
+        save(base, dict(users=users, pair=final, completed=digest(run)))
+        write(f"Сверка пройдена. Общих UUID: {len(final['local']['specimens'])}. Точка обновлена.")
+    else:
+        write("Остались различия. Предыдущая точка сохранена. Повторите просмотр.")
+    os.replace(pending, home / f"completed-{uuid4()}.json")
+    (home / "preview.json").unlink(missing_ok=True)
+
+
 class Command(BaseCommand):
     help = "Синхронизация с mooneta.ru по HTTPS. По умолчанию только просмотр."
     requires_system_checks = []
@@ -156,17 +178,4 @@ class Command(BaseCommand):
             save(home / "preview.json", run)
             self.stdout.write("Базы не изменены. Для записи повторите с --apply.")
             return
-        if not pending.exists():
-            save(pending, run)
-        (home / "preview.json").unlink(missing_ok=True)
-        server = remote(key, action="apply", package=packages["server"], ticket=reply["ticket"])["result"]
-        local = execute(user, "local", packages["local"], True, home)
-        self.stdout.write(f"Копии: ПК {local['backup'] or '—'}, Beget {server['backup'] or '—'}.")
-        final = fetch(user, users["server"], key)
-        if identical(final):
-            save(base, dict(users=users, pair=final, completed=digest(run)))
-            self.stdout.write(f"Сверка пройдена. Общих UUID: {len(final['local']['specimens'])}. Точка обновлена.")
-        else:
-            self.stdout.write("Остались различия. Предыдущая точка сохранена. Повторите просмотр.")
-        os.replace(pending, home / f"completed-{uuid4()}.json")
-        (home / "preview.json").unlink(missing_ok=True)
+        apply_run(user, home, run, key, reply, self.stdout.write)

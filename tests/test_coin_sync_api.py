@@ -126,3 +126,83 @@ class SyncApiTests(TestCase):
         with self.assertRaises(CommandError):
             self.sync(init=True)
         self.assertFalse((self.home/"baseline.json").exists())
+
+    def web_setup(self):
+        self.sync(init=True)
+        self.settings_ctx2 = self.settings(MOONETA_SYNC_CLIENT_DIR=self.home)
+        self.settings_ctx2.enable()
+        self.addCleanup(self.settings_ctx2.disable)
+        self.web = Client(HTTP_HOST="localhost")
+        self.web.force_login(self.user)
+        self.url = "/coins/collection/sync/"
+        remote = patch(CLI+".remote", side_effect=self.remote)
+        remote.start()
+        self.addCleanup(remote.stop)
+
+    def step(self, stage="preview", **fields):
+        response = self.web.post(self.url, dict(device=self.key, stage=stage, **fields))
+        self.assertNotContains(response, self.key)
+        self.assertNotContains(response, 'role="alert"')
+        return response
+
+    def test_ui_access(self):
+        self.web_setup()
+        self.assertContains(self.web.get("/coins/collection/"), 'id="cs-open"')
+        self.assertEqual(self.web.get(self.url).status_code, 405)
+        self.assertEqual(self.web.post(self.url, REMOTE_ADDR="10.0.0.8").status_code, 403)
+        self.assertEqual(self.web.post(self.url, HTTP_HOST="testserver").status_code, 403)
+        self.assertEqual(Client(enforce_csrf_checks=True).post(self.url).status_code, 403)
+        self.assertContains(self.step(), "Стороны совпадают")
+        self.web.force_login(get_user_model().objects.create_user(username="other"))
+        self.assertEqual(self.web.post(self.url).status_code, 403)
+        self.assertNotContains(self.web.get("/coins/collection/"), 'id="cs-open"')
+
+    def test_ui_conflict(self):
+        self.web_setup()
+        self.coin.notes = "ПК"
+        self.coin.save()
+        self.server["notes"] = "сайт"
+        first = self.step()
+        self.assertContains(first, 'data-next="resolve"')
+        choice = first.context["report"]["rows"][0]["choices"][0]["key"]
+        plan = self.step("resolve", token=first.context["token"], **{choice: "server"})
+        self.assertContains(plan, 'data-next="apply"')
+        self.assertEqual(self.read()["notes"], "ПК")
+        token = plan.context["token"]
+        self.assertContains(self.step("apply", token=token), "Сверка пройдена")
+        self.assertEqual(self.read()["notes"], "сайт")
+        self.assertTrue(list((self.home/"backups").glob("*.zip")))
+        self.assertContains(self.web.post(self.url, dict(device=self.key, stage="apply", token=token)), "устарел")
+
+    def test_ui_stale(self):
+        self.web_setup()
+        self.server["notes"] = "сервер"
+        plan = self.step()
+        self.coin.notes = "позже"
+        self.coin.save()
+        response = self.web.post(self.url, dict(device=self.key, stage="apply", token=plan.context["token"]))
+        self.assertContains(response, 'role="alert"')
+        self.assertEqual(self.read()["notes"], "позже")
+        self.assertFalse((self.home/"pending.json").exists())
+
+    def test_ui_resume(self):
+        self.web_setup()
+        self.coin.notes = "изменено"
+        self.coin.save()
+        token = self.step().context["token"]
+
+        def disconnect(key, **data):
+            result = self.remote(key, **data)
+            if data["action"] == "apply":
+                raise CommandError("Нет ответа")
+            return result
+
+        with patch(CLI+".remote", side_effect=disconnect):
+            response = self.web.post(self.url, dict(device=self.key, stage="apply", token=token))
+        self.assertContains(response, "Нет ответа")
+        retry = self.step()
+        self.assertContains(retry, "Незавершённая операция")
+        self.assertContains(self.step("apply", token=retry.context["token"]), "Сверка пройдена")
+        self.assertEqual(self.server["notes"], "изменено")
+        self.assertEqual(CoinImportReceipt.objects.count(), 1)
+        self.assertFalse((self.home/"pending.json").exists())

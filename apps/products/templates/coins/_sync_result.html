@@ -1,0 +1,36 @@
+{% if error %}<p role="alert">{{ error }}</p>{% endif %}
+{% if message %}<p>{{ message }}</p>{% endif %}
+{% for text in messages %}<p>{{ text }}</p>{% endfor %}
+{% if resume %}<p>Незавершённая операция. Проверьте прежние пакеты перед повторным запуском.</p>{% endif %}
+{% if local %}
+<p><b>ПК</b> · обновить {{ local.updated }}, добавить {{ local.added }}{% if local.repeated %} (уже применено){% endif %}<br>
+<b>Beget</b> · обновить {{ server.updated }}, добавить {{ server.added }}{% if server.repeated %} (уже применено){% endif %}<br>
+Отложено {{ local.deferred }}</p>
+{% endif %}
+{% if report %}
+<p>Конфликтов при сверке · {{ report.conflicts }}</p>
+{% for row in report.rows %}
+{% if row.status != 'same' and row.status != 'unchanged' and row.status != 'missing_both' and row.status != 'new_both' %}
+<article>
+<b>{{ row.issue.issuer }} · {{ row.issue.title }} {{ row.issue.year|default:"" }}</b>
+<div>ПК №{{ row.local_id|default:"—" }} / Beget №{{ row.server_id|default:"—" }} · {{ row.label }}</div>
+{% for c in row.changes %}
+{% if c.local != c.server %}<p><b>{{ c.label }}</b> · {{ c.direction }}<br>ПК · {{ c.local|default_if_none:"—" }}<br>Beget · {{ c.server|default_if_none:"—" }}</p>{% endif %}
+{% endfor %}
+{% if row.defer %}Отложено из-за фото, выпуска или сделки.{% endif %}
+{% for item in row.choices %}
+<label>{{ item.label }}
+{% if item.selected %} · {{ item.selected }}{% else %}
+<select name="{{ item.key }}" required>
+<option value="">Выберите решение</option>
+{% if item.field == 'restore' %}<option value="restore">Восстановить</option>{% else %}
+<option value="local">Взять с ПК</option><option value="server">Взять с Beget</option>{% endif %}
+<option value="skip">Отложить весь экземпляр</option>
+</select>{% endif %}</label>
+{% endfor %}
+</article>
+{% endif %}
+{% endfor %}
+{% endif %}
+{% if stage == "apply" %}<p>Перед записью будут созданы резервные копии.</p>{% endif %}
+<input type="hidden" name="token" value="{{ token }}" data-next="{% if error %}preview{% elif applied %}refresh{% else %}{{ stage }}{% endif %}">

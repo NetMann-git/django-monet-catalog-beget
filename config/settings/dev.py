@@ -47,3 +47,5 @@ DEBUG = True
 
 # Каталог журналов отсутствует после нового клонирования репозитория.
 LOGGING['handlers']['file']['filename'].parent.mkdir(exist_ok=True)
+
+MOONETA_SYNC_CLIENT_DIR = Path(config("MOONETA_SYNC_CLIENT_DIR", default=str(BASE_DIR.parent.parent / "sync273")))
