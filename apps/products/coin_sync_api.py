@@ -1,0 +1,107 @@
+"""Private, explicitly paired collection API. No browser/session authentication."""
+import hashlib
+import json
+import secrets
+from io import StringIO
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from uuid import uuid4
+
+from django.conf import settings
+from django.contrib.auth import get_user_model
+from django.core import signing
+from django.core.exceptions import RequestDataTooBig
+from django.core.management import call_command, CommandError
+from django.http import JsonResponse
+from django.utils import timezone
+from django.views.decorators.cache import never_cache
+from django.views.decorators.csrf import csrf_exempt
+from django.views.decorators.debug import sensitive_variables
+
+from .coin_backup import require
+from .management.commands.apply_coin_sync import validate
+from .management.commands.export_coin_collection import export_rows
+from .management.commands.prepare_coin_uuids import digest
+from .management.commands.preview_coin_merge import unique_keys
+from .models import CoinSpecimen
+
+SALT = "mooneta.sync.preview.v1"
+LIMIT = 2_000_000
+
+
+def private_dir():
+    return Path(getattr(settings, "MOONETA_SYNC_HOME", Path.home() / ".mooneta-sync"))
+
+
+def token_hash(token):
+    return hashlib.sha256(token.encode()).hexdigest()
+
+
+def snapshot(user):
+    return dict(format="mooneta-specimen-snapshot-v1", snapshot_id=str(uuid4()),
+                created_at=timezone.now(), specimens=list(export_rows(CoinSpecimen.objects.filter(owner=user))))
+
+
+def execute(user, side, package, apply=False, root=None):
+    options = dict(username=user.get_username(), side=side)
+    validate(package, options)
+    with TemporaryDirectory() as tmp:
+        path = Path(tmp) / "package.json"
+        path.write_text(json.dumps(package), encoding="utf-8")
+        output = StringIO()
+        if apply:
+            backups = root / "backups"
+            backups.mkdir(mode=0o700, parents=True, exist_ok=True)
+            backup = backups / f"before-{side}-{uuid4()}.zip"
+            options.update(apply=True, confirm=digest(package), backup_before=backup)
+        call_command("apply_coin_sync", package=path, stdout=output, **options)
+        return dict(updated=len(package["updates"]), added=len(package["incoming"]),
+                    deferred=len(package["deferred"]), checksum=digest(package),
+                    repeated="Пакет уже применён" in output.getvalue(),
+                    backup=backup.name if apply and backup.exists() else None)
+
+
+def reply(**data):
+    return JsonResponse(dict(protocol=1, **data))
+
+
+@csrf_exempt
+@never_cache
+@sensitive_variables()
+def endpoint(request):
+    if request.method != "POST" or not request.is_secure() or request.content_type != "application/json":
+        return JsonResponse({"error": "Требуется POST JSON по HTTPS."}, status=400)
+    try:
+        auth = json.loads((private_dir() / "device.json").read_text(encoding="utf-8"))
+        token = request.headers.get("X-Mooneta-Key", "")
+        if len(token) != 64 or not secrets.compare_digest(auth["hash"], token_hash(token)):
+            raise ValueError
+        user = get_user_model().objects.get(pk=auth["user"], is_active=True, username=auth["username"])
+    except (OSError, KeyError, ValueError, TypeError, get_user_model().DoesNotExist):
+        return JsonResponse({"error": "Проверьте ключ устройства."}, status=403)
+    try:
+        if len(request.body) > LIMIT:
+            raise RequestDataTooBig
+        data = json.loads(request.body, object_pairs_hook=unique_keys)
+        action = data["action"]
+        if action == "snapshot":
+            return reply(username=user.get_username(), snapshot=snapshot(user))
+        require(action in ("check", "apply"), "Неизвестная операция.")
+        package = data["package"]
+        binding = [user.pk, auth["hash"], digest(package)]
+        if action == "check":
+            result = execute(user, "server", package)
+            return reply(result=result, ticket=signing.dumps(binding, salt=SALT))
+        require(signing.loads(data["ticket"], salt=SALT, max_age=600) == binding,
+                "Пакет изменился после проверки.")
+        return reply(result=execute(user, "server", package, True, private_dir()))
+    except RequestDataTooBig:
+        return JsonResponse({"error": "Пакет больше 2 МБ."}, status=413)
+    except signing.BadSignature:
+        return JsonResponse({"error": "Повторите проверку пакета."}, status=409)
+    except CommandError as error:
+        return JsonResponse({"error": str(error)[:500]}, status=409)
+    except (KeyError, TypeError, ValueError, AttributeError, RecursionError):
+        return JsonResponse({"error": "Некорректный запрос."}, status=400)
+    except OSError:
+        return JsonResponse({"error": "Проверьте доступ к каталогу резервных копий."}, status=503)

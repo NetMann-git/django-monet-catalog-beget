@@ -9,6 +9,7 @@ from django.urls import include, path
 
 from apps.home.coin_home import coin_home
 from apps.products import coin_collection, coin_directory
+from apps.products.coin_sync_api import endpoint as collection_sync_endpoint
 from .coin_admin import remove_legacy_admin_sections
 
 remove_legacy_admin_sections()
@@ -18,6 +19,7 @@ def favicon(request):
 
 
 urlpatterns = [
+    path('api/v1/collection/sync/', collection_sync_endpoint, name='collection_sync_api'),
     path('favicon.ico', favicon, name='favicon'),
     path('admin/', admin.site.urls),
     path('', coin_home, name='home'),
