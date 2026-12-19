@@ -9,13 +9,19 @@ details{background:white;border-radius:10px;padding:15px;margin:14px 0}article{p
 summary{font-weight:bold;cursor:pointer}small{color:#516a66}.alert{color:#963409;background:#ffeddf}
 table{width:100%;table-layout:fixed;border-collapse:collapse}td,th{padding:7px;text-align:left;border-bottom:1px solid #eee;vertical-align:top;white-space:pre-wrap}th{background:#edf3ef}
 @media(max-width:680px){table,tr,td{display:block;width:auto}tr:first-child{display:none}td:before{content:attr(data-name) " · ";font-weight:bold}td:first-child{background:#edf3ef}}
+
+button,select{font:inherit;padding:9px;border-radius:7px;border:1px solid #9faea1;max-width:100%}
+button{color:white;background:#154744;cursor:pointer}label{display:block;margin:10px 0}
 </style></head><body>{% localize off %}
-MOONeta · Моя коллекция · шаг 271
+MOONeta · Моя коллекция · шаг 272
 <h1>Изменения после синхронизации</h1>
 <section><div>Было<b>{{ r.baseline }}</b></div><div>Компьютер<b>{{ r.local }}</b></div><div>Сервер<b>{{ r.server }}</b></div>
 <div>Без изменений<b>{{ r.unchanged }}</b></div><div>Исчезли<b>{{ r.missing }}</b></div><div class="{% if r.conflicts %}alert{% endif %}">Конфликты<b>{{ r.conflicts }}</b></div></section>
 <p>Базы не изменены. Направления передачи — предложения. Отсутствие записи требует проверки. При конфликте удаления и правки экземпляр входит в оба счётчика.</p>
 <small>ПК · {{ r.dates.base_local }} → {{ r.dates.local }}<br>Сервер · {{ r.dates.base_server }} → {{ r.dates.server }}</small>
+{% if r.choice_count %}<p>Для каждого конфликта выберите источник. «Отложить» исключает весь экземпляр из обоих пакетов.</p>
+<button id="save">Скачать решения в JSON</button> <output id="progress"></output>
+{% else %}<p>Ручной выбор не требуется. Пакеты можно подготовить без файла решений.</p>{% endif %}
 {% regroup r.rows by status as groups %}
 {% for group in groups %}
 <details {% if group.grouper != "unchanged" %}open{% endif %}><summary>{{ group.list.0.label }} · {{ group.list|length }}</summary>
@@ -24,6 +30,37 @@ MOONeta · Моя коллекция · шаг 271
 <small>{{ row.uuid }} · ранее ПК №{{ row.base_local_id|default_if_none:"—" }} / сервер №{{ row.base_server_id|default_if_none:"—" }}</small>
 {% if row.changes %}<table><tr><th>Поле</th><th>Было</th><th>Компьютер</th><th>Сервер</th><th>Предложение</th></tr>
 {% for c in row.changes %}<tr {% if c.action == "conflict" %}class="alert"{% endif %}><td data-name="Поле">{{ c.label }}</td><td data-name="Было">{% if c.base == "" %}Пусто{% else %}{{ c.base|default_if_none:"—" }}{% endif %}</td><td data-name="ПК">{% if row.local_id %}{% if c.local == "" %}Пусто{% else %}{{ c.local|default_if_none:"—" }}{% endif %}{% else %}Нет записи{% endif %}</td><td data-name="Сервер">{% if row.server_id %}{% if c.server == "" %}Пусто{% else %}{{ c.server|default_if_none:"—" }}{% endif %}{% else %}Нет записи{% endif %}</td><td data-name="Предложение">{{ c.direction }}</td></tr>{% endfor %}</table>{% endif %}
+{% if row.defer %}<strong>Отложено. Изменились фото, выпуск или данные сделки.</strong>{% endif %}
+{% for choice in row.choices %}<label>{{ choice.label }} <select data-key="{{ choice.key }}" autocomplete="off">
+<option value="">Выберите</option>{% if choice.field == "restore" %}<option value="restore">Восстановить из сохранившейся записи</option>{% else %}<option value="local">Компьютер</option><option value="server">Сервер</option>{% endif %}<option value="skip">Отложить экземпляр</option>
+</select></label>{% endfor %}
 </article>{% endfor %}</details>{% empty %}<p>Все выгрузки пусты.</p>{% endfor %}
 <small>Цена и валюта проверяются вместе. Для фото учитывается наличие сторон. Технические даты исключены. Изменения выпуска и сделок требуют отдельной проверки.</small>
-{% endlocalize %}</body></html>
+{% endlocalize %}{% if r.choice_count %}
+{{ r.review_id|json_script:"review-id" }}
+<script>
+const inputs = [...document.querySelectorAll("select[data-key]")];
+function update() {
+    const done = inputs.filter(e => e.value).length;
+    document.getElementById("progress").textContent = "Выбрано " + done + " из " + inputs.length;
+}
+inputs.forEach(e => e.onchange = update);
+update();
+document.getElementById("save").onclick = () => {
+    const empty = inputs.find(e => !e.value);
+    if (empty) {
+        empty.closest("details").open = true;
+        empty.focus();
+        alert("Выберите источник или отложите экземпляр.");
+        return;
+    }
+    const data = {format:"mooneta-sync-choices-v1",
+        review_id: JSON.parse(document.getElementById("review-id").textContent),
+        choices: Object.fromEntries(inputs.map(e => [e.dataset.key, e.value]))};
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([JSON.stringify(data,null,2)], {type:"application/json"}));
+    link.download = "mooneta-decisions-272.json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+};
+</script>{% endif %}</body></html>

@@ -6,6 +6,7 @@ from uuid import UUID
 
 from django.core.management.base import BaseCommand, CommandError
 from django.template.loader import render_to_string
+from apps.products.coin_sync import review
 
 from .compare_coin_collections import read_snapshot
 from .compare_coin_uuids import index_snapshot
@@ -151,7 +152,8 @@ class Command(BaseCommand):
             parser.add_argument("--" + name.replace("_", "-"), type=Path, required=True)
 
     def handle(self, *args, **opts):
-        result = reconcile({k: read_snapshot(opts[k]) for k in SIDES})
+        snapshots = {k: read_snapshot(opts[k]) for k in SIDES}
+        result = review(reconcile(snapshots), snapshots)
         html = render_to_string("coins/three_way.html", {"r": result})
         folder = opts["output"]
         try:
