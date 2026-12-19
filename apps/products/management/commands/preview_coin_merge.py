@@ -77,11 +77,30 @@ def preview(local, server, path):
                     or not all(isinstance(side, str) for side in row["photos"])):
                 raise CommandError(f"Неполная запись №{row['id']}")
     same, different = import_pairs(path, local, server)
+    known = {}
+    for side, records in (("local", left), ("server", right)):
+        for pk, row in records.items():
+            uid = row.get("sync_uuid")
+            if uid is None:
+                continue
+            try:
+                if str(UUID(uid)) != uid or side in known.get(uid, {}):
+                    raise ValueError
+            except (ValueError, TypeError, AttributeError) as error:
+                raise CommandError(f"Некорректный или повторный UUID у №{pk}.") from error
+            known.setdefault(uid, {})[side] = pk
+    confirmed = set(same)
+    for ids in known.values():
+        if len(ids) == 2 and (ids["local"], ids["server"]) not in confirmed:
+            raise CommandError(f"Подтвердите уже связанную пару ПК №{ids['local']} и сервер №{ids['server']}.")
     plan = dict(format="mooneta-merge-preview-v1", local_snapshot=str(namespace),
                 server_snapshot=server["snapshot_id"], pairs=[], different_pairs=[],
                 add_to_server=[], add_to_local=[], pending=[])
     for a, b in same:
-        uid = str(uuid5(namespace, f"mooneta:{server['snapshot_id']}:{a}:{b}"))
+        first, second = left[a].get("sync_uuid"), right[b].get("sync_uuid")
+        if first and second and first != second:
+            raise CommandError(f"ПК №{a} и сервер №{b} уже имеют разные UUID.")
+        uid = first or second or str(uuid5(namespace, f"mooneta:{server['snapshot_id']}:{a}:{b}"))
         plan["pairs"].append(dict(local_id=a, server_id=b, uuid=uid,
                                   changes=differences(left[a], right[b])))
     rejected = set(different)

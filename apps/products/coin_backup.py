@@ -118,6 +118,14 @@ def write_archive(path, user):
 
 def validate(data, user):
     ids = {row["id"] for row in data["specimens"]}
+    current = dict(scoped(CoinSpecimen, user).values_list("pk", "sync_uuid"))
+    for row in data["specimens"]:
+        # Older archives predate sync_uuid. Never erase a live identity on restore.
+        uid = current.get(row["id"])
+        if uid and row.get("sync_uuid") not in (None, str(uid)):
+            raise CommandError(f"UUID экземпляра №{row['id']} отличается от архива.")
+        if not row.get("sync_uuid"):
+            row["sync_uuid"] = str(uid) if uid else None
     check_exchanges(user, data, ids)
     require(data["issues"] == catalog(data), "Изменились выпуски каталога.")
     require(data["products"] == links(user), "Изменились связи с магазином. Восстановление остановлено.")

@@ -1,3 +1,4 @@
+import uuid
 from decimal import Decimal
 
 from django.conf import settings
@@ -141,6 +142,7 @@ class CoinSpecimen(models.Model):
         verbose_name="Выпуск",
     )
     condition = models.CharField("Состояние", max_length=3, choices=Condition.choices, blank=True)
+    sync_uuid = models.UUIDField(default=uuid.uuid4, null=True, unique=True, editable=False)
     purchase_request_id = models.UUIDField(null=True, unique=True, editable=False)
     purchase_date = models.DateField("Дата покупки", null=True, blank=True)
     purchase_price = models.DecimalField(
@@ -171,6 +173,18 @@ class CoinSpecimen(models.Model):
     notes = models.TextField("Личные заметки", blank=True)
     created_at = models.DateTimeField("Добавлен", auto_now_add=True)
     updated_at = models.DateTimeField("Обновлён", auto_now=True)
+
+    def save(self, *args, **kwargs):
+        # A form opened before assignment must not write an old NULL back.
+        if not self._state.adding and self.pk is not None:
+            if "sync_uuid" in (kwargs.get("update_fields") or ()):
+                raise ValueError("UUID назначается только при создании или проверенной сверке.")
+            if kwargs.get("update_fields") is None and not args:
+                kwargs["update_fields"] = [
+                    f.attname for f in self._meta.concrete_fields
+                    if not f.primary_key and f.name != "sync_uuid" and f.attname in self.__dict__
+                ]
+        super().save(*args, **kwargs)
 
     class Meta:
         verbose_name = "экземпляр монеты"

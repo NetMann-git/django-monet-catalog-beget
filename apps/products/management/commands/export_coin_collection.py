@@ -37,6 +37,23 @@ def issue_snapshot(issue):
     return snapshot
 
 
+def export_rows(specimens):
+    fields = SPECIMEN_FIELDS
+
+    specimens = specimens.select_related(
+        "issue__" + ISSUE_PERIOD + "__country",
+    ).order_by("pk")
+
+    for page in Paginator(specimens, 200):
+        attach_specimen_previews(page.object_list)
+        for specimen in page:
+            values = {name: getattr(specimen, name) for name in fields}
+            yield {
+                "id": specimen.pk, "sync_uuid": specimen.sync_uuid, "issue": issue_snapshot(specimen.issue), "values": values,
+                "photos": [side for side, _ in specimen.preview_sides],
+            }
+
+
 class Command(BaseCommand):
     help = "Выгрузить экземпляры одного пользователя для сверки без записи в базу."
 
@@ -48,20 +65,7 @@ class Command(BaseCommand):
         user = get_user_model().objects.filter(username=options["username"]).first()
         if user is None:
             raise CommandError("Пользователь не найден.")
-        fields = SPECIMEN_FIELDS
-        records = []
-        specimens = CoinSpecimen.objects.filter(owner=user).select_related(
-            "issue__" + ISSUE_PERIOD + "__country",
-        ).order_by("pk")
-
-        for page in Paginator(specimens, 200):
-            attach_specimen_previews(page.object_list)
-            for specimen in page:
-                values = {name: getattr(specimen, name) for name in fields}
-                records.append({
-                    "id": specimen.pk, "issue": issue_snapshot(specimen.issue), "values": values,
-                    "photos": [side for side, _ in specimen.preview_sides],
-                })
+        records = list(export_rows(CoinSpecimen.objects.filter(owner=user)))
         snapshot = {
             "format": "mooneta-specimen-snapshot-v1", "snapshot_id": str(uuid4()),
             "created_at": timezone.now(), "specimens": records,
