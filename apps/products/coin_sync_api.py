@@ -19,6 +19,7 @@ from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.debug import sensitive_variables
 
 from .coin_backup import require
+from .coin_sync_diagnostics import diagnose
 from .management.commands.apply_coin_sync import validate
 from .management.commands.export_coin_collection import export_rows
 from .management.commands.prepare_coin_uuids import digest
@@ -30,7 +31,8 @@ LIMIT = 2_000_000
 
 
 def private_dir():
-    return Path(getattr(settings, "MOONETA_SYNC_HOME", Path.home() / ".mooneta-sync"))
+    configured = getattr(settings, "MOONETA_SYNC_HOME", "")
+    return Path(configured) if configured else Path.home() / ".mooneta-sync"
 
 
 def token_hash(token):
@@ -72,16 +74,22 @@ def endpoint(request):
     if request.method != "POST" or not request.is_secure() or request.content_type != "application/json":
         return JsonResponse({"error": "Требуется POST JSON по HTTPS."}, status=400)
     try:
+        if len(request.body) > LIMIT:
+            raise RequestDataTooBig
+        result = diagnose(request, private_dir)
+        if result is not None:
+            return reply(diagnostic=result)
+    except RequestDataTooBig:
+        return JsonResponse({"error": "Пакет больше 2 МБ."}, status=413)
+    try:
         auth = json.loads((private_dir() / "device.json").read_text(encoding="utf-8"))
         token = request.headers.get("X-Mooneta-Key", "")
         if len(token) != 64 or not secrets.compare_digest(auth["hash"], token_hash(token)):
             raise ValueError
         user = get_user_model().objects.get(pk=auth["user"], is_active=True, username=auth["username"])
-    except (OSError, KeyError, ValueError, TypeError, get_user_model().DoesNotExist):
+    except (RuntimeError, OSError, KeyError, ValueError, TypeError, get_user_model().DoesNotExist):
         return JsonResponse({"error": "Проверьте ключ устройства."}, status=403)
     try:
-        if len(request.body) > LIMIT:
-            raise RequestDataTooBig
         data = json.loads(request.body, object_pairs_hook=unique_keys)
         action = data["action"]
         if action == "snapshot":
@@ -95,8 +103,6 @@ def endpoint(request):
         require(signing.loads(data["ticket"], salt=SALT, max_age=600) == binding,
                 "Пакет изменился после проверки.")
         return reply(result=execute(user, "server", package, True, private_dir()))
-    except RequestDataTooBig:
-        return JsonResponse({"error": "Пакет больше 2 МБ."}, status=413)
     except signing.BadSignature:
         return JsonResponse({"error": "Повторите проверку пакета."}, status=409)
     except CommandError as error:

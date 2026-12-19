@@ -4,6 +4,13 @@ from .base import *
 
 DEBUG = False
 
+# Optional absolute private directory shared by SSH and Passenger.
+MOONETA_SYNC_HOME = config("MOONETA_SYNC_HOME", default="").strip()
+if MOONETA_SYNC_HOME:
+    _sync_path = Path(MOONETA_SYNC_HOME)
+    if not _sync_path.is_absolute() or "public_html" in _sync_path.resolve().parts:
+        raise ValueError("MOONETA_SYNC_HOME должен быть абсолютным путём вне public_html.")
+
 
 def _env_list(name):
     """Читает список значений из .env, разделённых запятыми."""
