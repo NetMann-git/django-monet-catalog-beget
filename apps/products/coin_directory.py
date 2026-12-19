@@ -10,16 +10,9 @@ from django.utils.cache import patch_cache_control, patch_vary_headers
 from .coin_collection import attach_specimen_previews, type_collection_action, with_specimen_controls
 from .coin_denominations import denomination_name_order, denomination_value
 from .coin_flags import COUNTRY_FLAGS
+from .coin_periods import period_order
 from .coin_photos import COMBINED_PHOTO_SIDE, coin_face_cover, coin_photos
 from .models import CoinIssue, CoinType, Continent, Country, Period
-
-
-def period_order(period):
-    years = re.findall(r"[0-9]+", period.catalog_years)
-    if not years:
-        return (True, 0, 0, period.name.casefold(), period.pk)
-    start, end = sorted((int(years[0]), int(years[-1])))
-    return (False, -start, -end, period.name.casefold(), period.pk)
 
 
 def catalog_period_counts(coins):

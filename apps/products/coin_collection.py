@@ -25,6 +25,7 @@ from PIL import Image
 from .cache import CatalogCache
 from .constants import AVAILABILITY_SOLD
 from .coin_denominations import denomination_name_order
+from .coin_periods import period_order
 from .coin_photos import coin_face_cover
 from .models import CoinCollectionPreset, CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenExchange, CoinSpecimenPhoto, CoinType, Country, Period, Product
 
@@ -139,14 +140,12 @@ def filter_collection_scope(issues, filters):
         issues = issues.filter(**{ISSUE_PERIOD + "__country__slug": country})
 
     period_ids = issues.order_by().values(ISSUE_PERIOD)
-    periods = Period.objects.filter(pk__in=period_ids).select_related("country").order_by(
-        "country__name", "name", "pk",
-    )
+    periods = Period.objects.filter(pk__in=period_ids).select_related("country")
     period_choices = [
         (str(period.pk), " · ".join(filter(None, (
             "" if country else period.country.name, period.name, period.catalog_years,
         ))))
-        for period in periods
+        for period in sorted(periods, key=period_order)
     ]
     period = filters.set_choices("period", [("", "Все периоды"), *period_choices])
     if period:
