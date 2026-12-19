@@ -13,6 +13,7 @@ from django.views.decorators.cache import never_cache
 from django.views.decorators.debug import sensitive_post_parameters
 from django.views.decorators.http import require_POST
 
+from . import coin_sync_credentials as vault
 from .management.commands import sync_coin_collection as sync
 
 lock = Lock()
@@ -52,16 +53,34 @@ def synchronize(request):
 
 
 def panel(request, **data):
-    return render(request, "coins/_sync_result.html", data)
+    response = render(request, "coins/_sync_result.html", data)
+    response["X-Checkpoint"] = vault.last_check()
+    if hasattr(request, "credential_status"):
+        response["X-Credential"] = request.credential_status
+    return response
 
 
 def process(request, state):
     home = settings.MOONETA_SYNC_CLIENT_DIR
     pending = home / "pending.json"
     users = state["users"]
-    key = request.POST.get("device", "").strip()
-    sync.require(re.fullmatch("[0-9a-f]{64}", key), "Проверьте ключ устройства.")
     stage = request.POST.get("stage")
+    name = vault.target(request.user, users)
+    if stage == "forget":
+        vault.credential(name, "forget")
+        request.credential_status = "removed"
+        return panel(request, message="Ключ удалён с этого компьютера. На Beget он продолжает действовать.")
+    key = request.POST.get("device", "").strip()
+    if request.POST.get("saved") == "1":
+        key = vault.credential(name) or ""
+        if not key:
+            request.credential_status = "removed"
+    sync.require(re.fullmatch("[0-9a-f]{64}", key), "Проверьте ключ устройства.")
+    verified = None
+    if stage == "preview" and request.POST.get("remember") == "1" and request.POST.get("saved") != "1":
+        verified = sync.fetch(request.user, users["server"], key)
+        vault.credential(name, "write", key)
+        request.credential_status = "saved"
     prefix = f"coin-sync:{request.user.pk}:{request.session.session_key}:"
     base = sync.digest(state)
     stale = "План устарел. Повторите сверку."
@@ -74,7 +93,7 @@ def process(request, state):
                 return panel(request, message="Сверка уже завершена. Повторите проверку.")
             data = dict(run=run, resume=True)
         else:
-            pair = sync.fetch(request.user, users["server"], key)
+            pair = verified or sync.fetch(request.user, users["server"], key)
             if sync.identical(pair):
                 sync.save(home / "baseline.json", dict(users=users, pair=pair))
                 return panel(request, message=f"Стороны совпадают. Общих UUID: {len(pair['local']['specimens'])}. "

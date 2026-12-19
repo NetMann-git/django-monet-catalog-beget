@@ -206,3 +206,53 @@ class SyncApiTests(TestCase):
         self.assertEqual(self.server["notes"], "изменено")
         self.assertEqual(CoinImportReceipt.objects.count(), 1)
         self.assertFalse((self.home/"pending.json").exists())
+
+    def vault_setup(self):
+        from apps.products import coin_sync_credentials as vault
+        self.web_setup()
+        store = {}
+        mock = patch.object(vault, "win32cred")
+        api = mock.start()
+        self.addCleanup(mock.stop)
+        api.CRED_TYPE_GENERIC = 1
+        api.CRED_PERSIST_LOCAL_MACHINE = 2
+
+        def read(name, kind, flags):
+            if name not in store:
+                exc = OSError()
+                exc.winerror = 1168
+                raise exc
+            return store[name]
+
+        api.CredRead.side_effect = read
+        api.CredWrite.side_effect = lambda data, flags: store.update({data["TargetName"]: data})
+        api.CredDelete.side_effect = lambda name, kind, flags: store.pop(name)
+        return store
+
+    def test_windows_save_replace_forget(self):
+        store = self.vault_setup()
+        self.step()
+        self.assertFalse(store)
+        self.assertEqual(self.step(remember="1")["X-Credential"], "saved")
+        name, item = next(iter(store.items()))
+        self.assertEqual(item["Persist"], 2)
+        self.assertEqual(item["CredentialBlob"], self.key.encode())
+        self.assertNotContains(self.web.get("/coins/collection/"), self.key)
+        bad = self.web.post(self.url, dict(stage="preview", device="b"*64, remember="1"))
+        self.assertContains(bad, 'role="alert"')
+        self.assertEqual(store[name], item)
+        out = StringIO()
+        call_command("coin_sync_key", username="admin", stdout=out)
+        self.key = out.getvalue().strip().splitlines()[-1]
+        self.step(remember="1")
+        self.assertNotEqual(store[name], item)
+        self.assertEqual(len(store), 1)
+        self.server["notes"] = "новое"
+        plan = self.web.post(self.url, dict(stage="preview", saved="1"))
+        self.assertNotContains(plan, self.key)
+        done = self.web.post(self.url, dict(stage="apply", saved="1", token=plan.context["token"]))
+        self.assertContains(done, "Сверка пройдена")
+        self.assertEqual(self.read()["notes"], "новое")
+        self.assertEqual(self.web.post(self.url, dict(stage="forget"))["X-Credential"], "removed")
+        self.assertFalse(store)
+        self.assertContains(self.step(), "Стороны совпадают")

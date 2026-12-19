@@ -11,7 +11,13 @@
 #cs-dialog article {padding:12px 0;border-top:1px solid #dae2df}
 #cs-dialog p {margin:8px 0}
 #cs-dialog label {display:block;margin:10px 0;font-weight:600}
-#cs-dialog input:not([type=hidden]),#cs-dialog select {box-sizing:border-box;width:100%;margin-top:5px;border:1px solid #93aaa7;border-radius:7px;padding:10px;font-size:16px}
+#cs-dialog input[type=password],#cs-dialog select {box-sizing:border-box;width:100%;margin-top:5px;border:1px solid #93aaa7;border-radius:7px;padding:10px;font-size:16px}
 #cs-dialog [role=alert] {color:#a12719}
 #cs-dialog button:disabled {opacity:.55;cursor:wait}
 @media(max-width:540px){#cs-open {width:100%}}
+#cs-dialog [hidden] {display:none!important}
+#cs-vault {display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}
+#cs-vault span {width:100%;color:#125c56}
+#cs-vault button {padding:6px 10px;background:#eef5f3;color:#125c56}
+#cs-vault #cs-forget {background:#fff0eb;color:#992c14}
+#cs-dialog input[type=checkbox] {width:auto;vertical-align:middle;margin:0 6px 0 0}

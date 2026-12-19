@@ -8,10 +8,29 @@
   const status = form.querySelector('[role=status]');
   const labels = {preview: 'Проверить изменения', resolve: 'Проверить решения',
     apply: 'Подтвердить запись', refresh: 'Обновить коллекцию', '': 'Закрыть'};
+  const vault = form.querySelector('#cs-vault');
+  const change = form.querySelector('#cs-change');
+  const forget = form.querySelector('#cs-forget');
+  const device = form.elements.device;
+  const remember = form.elements.remember;
+  let saved = !vault.hidden;
+  let useSaved = saved;
   let stage;
+  function manual() {
+    useSaved = false;
+    result.replaceChildren();
+    show('preview');
+    if (remember) remember.checked = saved;
+    device.focus();
+  }
+  change.onclick = manual;
+  forget.onclick = () => {
+    if (confirm('Удалить сохранённый ключ только с этого компьютера?')) send('forget');
+  };
   function show(next) {
     stage = next;
-    auth.hidden = next !== 'preview';
+    auth.hidden = next !== 'preview' || useSaved;
+    vault.hidden = !saved;
     form.elements.device.required = !auth.hidden;
     if (!next || next === 'refresh' || next === 'preview') form.elements.device.value = '';
     submit.textContent = labels[next];
@@ -19,12 +38,15 @@
   }
   document.querySelector('#cs-open').onclick = () => {
     result.replaceChildren();
+    useSaved = saved;
     show('preview');
     dialog.showModal();
+    if (saved) send('preview');
   };
   close.onclick = () => dialog.close();
   dialog.oncancel = event => { if (submit.disabled) event.preventDefault(); };
   dialog.onclose = () => {
+    status.textContent = '';
     form.reset();
     result.replaceChildren();
     if (stage === 'refresh') window.location.reload();
@@ -33,10 +55,20 @@
     event.preventDefault();
     if (submit.disabled) return;
     if (!stage || stage === 'refresh') return dialog.close();
+    send(stage);
+  };
+  async function send(action) {
     const data = new FormData(form);
-    data.set('stage', stage);
-    close.disabled = submit.disabled = true;
-    status.textContent = stage === 'apply' ? 'Сохраняем…' : 'Проверяем…';
+    if (useSaved || action === 'forget') {
+      data.delete('device');
+      data.delete('remember');
+      data.set('saved', '1');
+    }
+    data.set('stage', action);
+    change.disabled = forget.disabled = close.disabled = submit.disabled = true;
+    device.disabled = true;
+    if (remember) remember.disabled = true;
+    status.textContent = action === 'apply' ? 'Сохраняем…' : 'Проверяем…';
     try {
       const response = await fetch(form.action, {method: 'POST', body: data, redirect: 'error'});
       if (!response.ok) throw Error();
@@ -45,13 +77,24 @@
       const token = template.content.querySelector('input[name=token]');
       if (!token) throw Error();
       result.replaceChildren(template.content);
-      show(token.dataset.next);
+      const state = response.headers.get('X-Credential');
+      if (state) {
+        useSaved = saved = state === 'saved';
+        device.value = '';
+        if (remember) remember.checked = false;
+      }
+      const time = response.headers.get('X-Checkpoint');
+      if (time) form.querySelector('#cs-time').textContent = time;
+      show(action === 'forget' ? 'preview' : token.dataset.next);
+      if (state === 'saved') status.textContent = 'Ключ сохранён';
     } catch {
       result.textContent = 'Нет подтверждения. Проверьте подключение и повторите сверку.';
       show('preview');
     } finally {
-      close.disabled = submit.disabled = false;
-      status.textContent = '';
+      change.disabled = forget.disabled = close.disabled = submit.disabled = false;
+      device.disabled = false;
+      if (remember) remember.disabled = false;
+      if (status.textContent !== 'Ключ сохранён') status.textContent = '';
     }
   };
 })();
