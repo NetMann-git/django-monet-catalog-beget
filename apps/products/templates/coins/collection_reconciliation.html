@@ -17,8 +17,8 @@ button, select { font: inherit; max-width: 100%; }
 <body data-local="{{ local.snapshot_id }}" data-server="{{ server.snapshot_id }}">
 <h1>Сверка коллекций MOONeta</h1>
 <p>Локально — {{ local.specimens|length }}, на сервере — {{ server.specimens|length }}.</p>
-<p>Номера экземпляров относятся к своей базе. Выберите пары вручную. Совпадающие сведения и стороны фото сами по себе не подтверждают совпадение монет.</p>
-<button type="button" id="download">Скачать подтверждённые пары</button>
+<p>Номера экземпляров относятся к своей базе. Выберите серверный экземпляр и отметьте, одна ли это монета. Записи без решения останутся непроверенными.</p>
+<button type="button" id="download">Скачать решения в JSON</button>
 <p id="message" role="status"></p>
 {% for group in groups %}
 <section>
@@ -29,12 +29,12 @@ button, select { font: inherit; max-width: 100%; }
     <div>
       <h3>Локально</h3>
       {% for row in group.local %}
-      <article>
+      <article data-local-record="{{ row.id|unlocalize }}">
         {% include "coins/_collection_reconciliation_specimen.html" %}
         {% if group.server %}
           <label>Пара на сервере для локального №{{ row.id|unlocalize }}
             <select data-local-id="{{ row.id|unlocalize }}">
-              <option value="">Не подтверждено</option>
+              <option value="">Выберите экземпляр</option>
               {% for candidate in group.server %}
                 <option value="{{ candidate.id|unlocalize }}">№{{ candidate.id|unlocalize }}{% if candidate.values.condition %} · {{ candidate.values.condition }}{% endif %}{% if candidate.values.storage_location %} · {{ candidate.values.storage_location }}{% endif %}</option>
               {% endfor %}
@@ -45,6 +45,12 @@ button, select { font: inherit; max-width: 100%; }
           <label>Серверный № вручную
             <input type="text" inputmode="numeric" pattern="[0-9]+" data-manual-local-id="{{ row.id|unlocalize }}">
           </label>
+          <div>
+            <button type="button" data-decision="same">Один экземпляр</button>
+            <button type="button" data-decision="different">Разные экземпляры</button>
+          </div>
+          <p data-decision-message role="status"></p>
+          <ul data-decisions aria-label="Решения для экземпляра"></ul>
         {% endif %}
       </article>
       {% endfor %}
@@ -61,31 +67,84 @@ button, select { font: inherit; max-width: 100%; }
 <p>Обе выгрузки пусты.</p>
 {% endfor %}
 <script>
+const decisions = new Map();
+const serverIds = new Set(Array.from(document.querySelectorAll("[data-server-id]"), (row) => row.dataset.serverId));
+
+for (const article of document.querySelectorAll("[data-local-record]")) {
+    const localId = article.dataset.localRecord;
+    const manual = article.querySelector("[data-manual-local-id]");
+    const options = article.querySelector("select[data-local-id]");
+    const message = article.querySelector("[data-decision-message]");
+    const list = article.querySelector("[data-decisions]");
+    if (!manual) continue;
+
+    const localDecisions = new Map();
+    decisions.set(localId, localDecisions);
+
+    function showDecisions() {
+        list.replaceChildren();
+        for (const [serverId, decision] of localDecisions) {
+            const item = document.createElement("li");
+            const label = decision === "same" ? "Один экземпляр" : "Разные экземпляры";
+            item.append("Серверный №" + serverId + " · " + label + " ");
+            const remove = document.createElement("button");
+            remove.type = "button";
+            remove.textContent = "Снять решение";
+            remove.addEventListener("click", () => {
+                localDecisions.delete(serverId);
+                showDecisions();
+                message.textContent = "Пара снова не проверена.";
+            });
+            item.append(remove);
+            list.append(item);
+        }
+    }
+
+    for (const button of article.querySelectorAll("[data-decision]")) {
+        button.addEventListener("click", () => {
+            const entered = manual.value.trim();
+            const selected = options?.value;
+            const serverId = entered || selected;
+            if (entered && selected && entered !== selected) {
+                message.textContent = "Укажите один серверный номер.";
+                return;
+            }
+            if (!serverIds.has(serverId)) {
+                message.textContent = "Выберите серверный экземпляр или укажите его номер из отчёта.";
+                return;
+            }
+            const decision = button.dataset.decision;
+            if (decision === "same") {
+                const usedByAnother = Array.from(decisions).some(([id, pairs]) =>
+                    id !== localId && pairs.get(serverId) === "same"
+                );
+                const anotherPair = Array.from(localDecisions).some(([id, state]) =>
+                    id !== serverId && state === "same"
+                );
+                if (usedByAnother || anotherPair) {
+                    message.textContent = "У одного экземпляра может быть только одно подтверждённое совпадение.";
+                    return;
+                }
+            }
+            localDecisions.set(serverId, decision);
+            showDecisions();
+            message.textContent = "Решение отмечено для серверного №" + serverId + ".";
+        });
+    }
+}
+
 document.getElementById("download").addEventListener("click", () => {
     const message = document.getElementById("message");
     const pairs = [];
-    const used = new Set();
-    const serverIds = new Set(Array.from(document.querySelectorAll("[data-server-id]"), (row) => row.dataset.serverId));
-    for (const input of document.querySelectorAll("[data-manual-local-id]")) {
-        const selected = input.closest("article").querySelector("select[data-local-id]")?.value;
-        const manual = input.value.trim();
-        const serverId = manual || selected;
-        if (!serverId) continue;
-        if (manual && selected && manual !== selected) {
-            message.textContent = "Для одного локального экземпляра указаны две разные пары.";
-            input.focus();
-            return;
+    const differentPairs = [];
+    for (const [localId, entries] of decisions) {
+        for (const [serverId, decision] of entries) {
+            const target = decision === "same" ? pairs : differentPairs;
+            target.push({local_id: localId, server_id: serverId});
         }
-        if (!serverIds.has(serverId) || used.has(serverId)) {
-            message.textContent = "Серверный №" + serverId + " отсутствует в выгрузке или уже выбран.";
-            input.focus();
-            return;
-        }
-        used.add(serverId);
-        pairs.push({local_id: input.dataset.manualLocalId, server_id: serverId});
     }
-    if (!pairs.length) {
-        message.textContent = "Выберите хотя бы одну пару.";
+    if (!pairs.length && !differentPairs.length) {
+        message.textContent = "Отметьте хотя бы одно решение.";
         return;
     }
     const data = {
@@ -93,14 +152,15 @@ document.getElementById("download").addEventListener("click", () => {
         local_snapshot: document.body.dataset.local,
         server_snapshot: document.body.dataset.server,
         pairs,
+        different_pairs: differentPairs,
     };
     const blob = new Blob([JSON.stringify(data, null, 2) + "\n"], {type: "application/json"});
     const link = document.createElement("a");
     link.href = URL.createObjectURL(blob);
-    link.download = "mooneta-confirmed-pairs.json";
+    link.download = "mooneta-reconciliation-decisions.json";
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
-    message.textContent = "Подтверждённых пар: " + pairs.length + ".";
+    message.textContent = "Совпадений: " + pairs.length + ". Разных экземпляров: " + differentPairs.length + ".";
 });
 </script>
 </body>
