@@ -1,0 +1,29 @@
+{% load l10n %}<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOONeta · Сверка UUID</title>
+<style>
+body{font:16px/1.5 system-ui;color:#173c3b;background:#f6f5ef;max-width:980px;margin:4vw auto;padding:0 16px;overflow-wrap:anywhere}
+h1{font: bold clamp(26px,5vw,40px) Georgia}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+section div{background:#154744;color:white;border-radius:12px;padding:14px}b{display:block;font-size:26px}
+details{background:white;border-radius:10px;padding:15px;margin:14px 0}article{padding:10px 0;border-top:1px solid #ddd;margin-top:8px}
+summary{font-weight:bold;cursor:pointer}small{color:#516a66}a{display:inline-block;background:#ffdf95;color:#173c3b;border-radius:8px;padding:10px}
+</style></head><body>{% localize off %}
+MOONeta · Моя коллекция · шаг 268
+<h1>Сверка по постоянным UUID</h1>
+<section><div>Компьютер<b>{{ stats.local }}</b></div><div>Сервер<b>{{ stats.server }}</b></div>
+<div>Общие UUID<b>{{ stats.common }}</b></div><div>С различиями<b>{{ stats.conflicts }}</b></div>
+<div>Всего уникальных<b>{{ stats.total }}</b></div></section>
+<p>Совпадения определены автоматически. Разные UUID учитываются отдельно даже при одинаковом выпуске. В итог входят выбывшие записи. Базы не изменены.</p>
+{% if conflicts %}<a href="fields.html">Сравнить поля и выбрать значения</a>
+<details open><summary>Общие экземпляры с различиями · {{ conflicts }}</summary>
+{% for p,r in matches %}{% if p.changes %}<article>{{ r.issue.title }} {{ r.issue.year }} · ПК №{{ p.local_id }} ↔ сервер №{{ p.server_id }}
+<br><small>{{ p.uuid }}</small><br>{% for d in p.changes %}{{ d.label }}{% if not forloop.last %}, {% endif %}{% endfor %}</article>{% endif %}{% endfor %}</details>
+{% else %}<p>{% if stats.common %}У общих экземпляров нет расхождений в сравниваемых полях.{% else %}Общих UUID нет.{% endif %} Выбор значений не требуется.</p>{% endif %}
+<details><summary>Совпадают без различий · {{ stats.identical }}</summary>
+{% for p,r in matches %}{% if not p.changes %}<article>{{ r.issue.title }} {{ r.issue.year }} · ПК №{{ p.local_id }} ↔ сервер №{{ p.server_id }}<br><small>{{ p.uuid }}</small></article>{% endif %}{% endfor %}</details>
+<details open><summary>Только на компьютере · {{ only_local|length }}</summary>
+{% for row in only_local %}<article>№{{ row.id }} · {{ row.issue.title }} {{ row.issue.year }} · {{ row.values.condition }} · {{ row.values.storage_location }}<br><small>{{ row.sync_uuid }}</small></article>{% endfor %}</details>
+<details open><summary>Только на сервере · {{ only_server|length }}</summary>
+{% for row in only_server %}<article>№{{ row.id }} · {{ row.issue.title }} {{ row.issue.year }} · {{ row.values.condition }} · {{ row.values.storage_location }}<br><small>{{ row.sync_uuid }}</small></article>{% endfor %}</details>
+<small>Сравниваются поля экземпляра и выпуска без технических дат. Для фотографий проверяется наличие сторон. По двум снимкам нельзя отличить добавление от удаления на другой стороне.</small>
+{% endlocalize %}</body></html>
