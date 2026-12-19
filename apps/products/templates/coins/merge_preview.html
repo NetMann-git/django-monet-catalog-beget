@@ -1,0 +1,29 @@
+{% load l10n %}<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOONeta · План объединения</title>
+<style>
+body{background:#f5f4ee;color:#173c3b;font:16px/1.5 system-ui;margin:4vw auto;max-width:980px;padding:0 14px;overflow-wrap:anywhere}
+h1{font: bold clamp(26px,5vw,40px) Georgia}details{background:white;border:1px solid #deded5;border-radius:12px;padding:14px;margin:12px 0}
+summary{cursor:pointer;font-weight:650}article{border-top:1px solid #ddd;margin-top:12px;padding-top:12px}
+table{width:100%;table-layout:fixed;border-collapse:collapse}td,th{padding:6px;text-align:left;white-space:pre-wrap;border-bottom:1px solid #eee}
+th{background:#f8eedc}strong{color:#98420b}small{color:#556660}
+</style></head><body>
+<b>MOONeta · Моя коллекция</b><h1>План объединения</h1>
+<p>Базы не изменены. Общий UUID записан только в plan.json для этой пары выгрузок. Сравнивается наличие сторон фото, без содержимого файлов.</p>
+{% localize off %}
+<details open><summary>Нужно проверить · {{ pending|length }} локальных</summary>
+{% for r, ids in pending %}<article>ПК №{{ r.id }} · {{ r.issue.title }} {{ r.issue.year }} → сервер №{{ ids|join:", " }}</article>{% empty %}Нет открытых пар одного выпуска.{% endfor %}
+</details>
+<details open><summary>Один экземпляр · {{ matches|length }} пар · <strong>с расхождениями {{ conflicts }}</strong></summary>
+{% for p,r in matches %}<article><b>{{ r.issue.title }} {{ r.issue.year }}</b> · ПК №{{ p.local_id }} ↔ сервер №{{ p.server_id }}<br><small>UUID {{ p.uuid }}</small>
+{% if p.changes %}<table><tr><th>Поле</th><th>ПК</th><th>Сервер</th></tr>
+{% for d in p.changes %}<tr><td>{{ d.label }}</td><td>{{ d.local|default_if_none:"—" }}</td><td>{{ d.server|default_if_none:"—" }}</td></tr>{% endfor %}</table>
+{% else %} · Данные совпадают{% endif %}</article>{% endfor %}</details>
+<details><summary>Оставить отдельно · {{ separate|length }} пар</summary>
+{% for a,b in separate %}<article>ПК №{{ a.id }} · {{ a.issue.title }} {{ a.issue.year }} / сервер №{{ b.id }} · {{ b.issue.title }} {{ b.issue.year }}</article>{% endfor %}</details>
+<p>Предлагаемые добавления включают разные экземпляры и выбывшие записи. Проверьте выпуски с разными описаниями в каталогах перед переносом.</p>
+<details><summary>Добавить на сервер · {{ to_server|length }}</summary>
+{% for row in to_server %}<article>{{ row.issue.title }} {{ row.issue.year }}{% include "coins/_collection_reconciliation_specimen.html" %}</article>{% endfor %}</details>
+<details><summary>Добавить на компьютер · {{ to_local|length }}</summary>
+{% for row in to_local %}<article>{{ row.issue.title }} {{ row.issue.year }}{% include "coins/_collection_reconciliation_specimen.html" %}</article>{% endfor %}</details>
+{% endlocalize %}</body></html>
