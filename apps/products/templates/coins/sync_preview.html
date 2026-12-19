@@ -1,0 +1,31 @@
+{% load l10n %}<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOONeta · Предпросмотр синхронизации</title>
+<style>
+body{font:16px/1.5 system-ui;color:#173c3b;background:#f6f5ef;max-width:980px;margin:4vw auto;padding:0 16px;overflow-wrap:anywhere}
+h1{font: bold clamp(26px,5vw,40px) Georgia}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+section div{background:#154744;color:white;border-radius:12px;padding:14px}b{display:block;font-size:26px}
+details{background:white;border-radius:10px;padding:15px;margin:14px 0}article{padding:10px 0;border-top:1px solid #ddd;margin-top:8px}
+summary{font-weight:bold;cursor:pointer}small{color:#516a66}strong{color:#a0390e}.ok{color:#176442}
+</style></head><body>{% localize off %}
+MOONeta · Моя коллекция · шаг 269
+<h1>Предпросмотр синхронизации</h1>
+<p>Каталоги проверены по описаниям выпусков. На ПК {{ p.local_catalog }} выпусков, на сервере {{ p.server_catalog }}. Серверный снимок от {{ p.server_catalog_at }}.</p>
+<section><div>ПК → сервер<b>{{ p.stats.to_server }}</b></div><div>Сервер → ПК<b>{{ p.stats.to_local }}</b></div>
+<div>Заблокировано<b>{{ p.stats.blocked }}</b></div><div>Общих на проверку<b>{{ p.stats.shared_review }}</b></div></section>
+<p>В первых двух счётчиках только однозначные соответствия. Базы не изменены. Включены выбывшие записи. Отсутствие UUID на одной стороне может означать удаление.</p>
+<details open><summary>Предлагаемые добавления и препятствия · {{ p.actions|length }}</summary>
+{% for a in p.actions %}<article>
+<strong {% if a.matched %}class="ok"{% endif %}>{% if a.to == "server" %}ПК → сервер{% else %}Сервер → ПК{% endif %} · {% if a.matched %}Выпуск подтверждён{% else %}Перенос заблокирован{% endif %}</strong>
+<br>Экземпляр №{{ a.specimen_id }} · {{ a.issue.issuer }} · {{ a.issue.title }} · {{ a.issue.year|default:"год не указан" }} · {{ a.issue.catalog_number }}<br>
+{{ a.issue.mint }} {{ a.issue.variety }}<br>
+Источник · {{ a.source.label }} {% if a.source.ids %}№{{ a.source.ids|join:", " }}{% endif %}<br>
+Назначение · {{ a.target.label }} {% if a.target.ids %}№{{ a.target.ids|join:", " }}{% endif %}<br>
+<small>{{ a.uuid }}</small></article>{% empty %}Нет односторонних записей.{% endfor %}</details>
+<details {% if p.stats.shared_review %}open{% endif %}><summary>Уже связаны по UUID · {{ p.stats.common }}</summary>
+{% for s in p.shared %}<article>ПК №{{ s.local_id }} ↔ сервер №{{ s.server_id }}<br>
+ПК · {{ s.local_issue.label }} {{ s.local_issue.ids|join:", " }} / сервер · {{ s.server_issue.label }} {{ s.server_issue.ids|join:", " }}
+{% if not s.aligned %}<br><strong>Проверьте соответствие выпусков</strong>{% endif %}
+{% for d in s.changes %}<br>{{ d.label }} · {{ d.local|default_if_none:"—" }} → {{ d.server|default_if_none:"—" }}{% empty %}<br>Поля совпадают{% endfor %}<br><small>{{ s.uuid }}</small></article>{% endfor %}</details>
+<small>Всего уникальных UUID — {{ p.stats.total }}. Номера выпусков могут различаться между базами. Проверка не охватывает содержимое фотографий и связи сделок.</small>
+{% endlocalize %}</body></html>
