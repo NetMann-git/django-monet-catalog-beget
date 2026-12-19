@@ -1,0 +1,13 @@
+{% load l10n %}
+<h4>Экземпляр №{{ row.id|unlocalize }}</h4>
+<dl>
+  <dt>Сохранность и чеканка</dt><dd>{{ row.values.condition|default:"—" }} / {{ row.values.finish|default:"—" }}</dd>
+  <dt>Место хранения</dt><dd>{{ row.values.storage_location|default:"—" }}</dd>
+  <dt>Покупка</dt><dd>{{ row.values.purchase_date|default:"—" }} · {{ row.values.purchase_price|default_if_none:"—" }} {{ row.values.purchase_currency }}{% if row.values.source %} · {{ row.values.source }}{% endif %}</dd>
+  <dt>Состояние записи</dt><dd>{% if row.values.cancelled_receipt %}Получение отменено{% elif row.values.sold_on %}Продан {{ row.values.sold_on }} · {{ row.values.sale_price|default_if_none:"—" }} {{ row.values.sale_currency }}{% elif row.values.exchanged_on %}Отдан по обмену {{ row.values.exchanged_on }}{% else %}В коллекции{% endif %}</dd>
+  <dt>Последнее изменение</dt><dd>{{ row.values.updated_at|default:"—" }}</dd>
+  <dt>Стороны фото</dt><dd>{% for side in row.photos %}{% if side == "obverse" %}Аверс{% elif side == "reverse" %}Реверс{% else %}Гурт{% endif %}{% if not forloop.last %}, {% endif %}{% empty %}—{% endfor %}</dd>
+  {% if row.values.intent %}<dt>Личная отметка</dt><dd>{% if row.values.intent == "sale" %}На продажу{% else %}На обмен{% endif %}</dd>{% endif %}
+  {% if row.values.estimated_value != None %}<dt>Оценочная стоимость</dt><dd>{{ row.values.estimated_value }}</dd>{% endif %}
+  {% if row.values.notes %}<dt>Заметки</dt><dd>{{ row.values.notes }}</dd>{% endif %}
+</dl>
