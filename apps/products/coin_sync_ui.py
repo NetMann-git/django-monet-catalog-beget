@@ -60,6 +60,11 @@ def panel(request, **data):
     return response
 
 
+def without_photos(snaps):
+    return {k: dict(v, specimens=[dict(r, photos=[]) for r in v["specimens"]])
+            for k, v in snaps.items()}
+
+
 def process(request, state):
     home = settings.MOONETA_SYNC_CLIENT_DIR
     pending = home / "pending.json"
@@ -82,6 +87,9 @@ def process(request, state):
         vault.credential(name, "write", key)
         request.credential_status = "saved"
     prefix = f"coin-sync:{request.user.pk}:{request.session.session_key}:"
+    if request.POST.get("mode") == "photos":
+        from .coin_sync_photo_ui import process as photo_process
+        return photo_process(request, state, key, prefix)
     base = sync.digest(state)
     stale = "План устарел. Повторите сверку."
     if stage == "preview":
@@ -96,10 +104,14 @@ def process(request, state):
             pair = verified or sync.fetch(request.user, users["server"], key)
             if sync.identical(pair):
                 sync.save(home / "baseline.json", dict(users=users, pair=pair))
-                return panel(request, message=f"Стороны совпадают. Общих UUID: {len(pair['local']['specimens'])}. "
+                return panel(request, message=f"Стороны совпадают. Файлы проверяются кнопкой «Синхронизировать фото». Общих UUID: {len(pair['local']['specimens'])}. "
                              "Контрольная точка обновлена. Базы не изменены.")
             snaps = dict(base_local=state["pair"]["local"], base_server=state["pair"]["server"], **pair)
-            report = sync.review(sync.reconcile(snaps), snaps)
+            # Compare specimen fields independently; retain actual side lists
+            # in optimistic concurrency checks for existing rows.
+            fields = without_photos(snaps)
+            report = sync.review(sync.reconcile(fields), fields)
+            report["photo_notice"] = any(row["photos"] for side in users for row in snaps[side]["specimens"])
             data = dict(report=report, snaps=snaps)
             if report["choice_count"]:
                 return advance(request, prefix, base, data, "resolve")
@@ -113,7 +125,11 @@ def process(request, state):
         report = data["report"]
         choices = {i["key"]: request.POST.get(i["key"]) for r in report["rows"] for i in r["choices"]}
         decisions = dict(format="mooneta-sync-choices-v1", review_id=report["review_id"], choices=choices)
-        packages = sync.make_packages(report, data.pop("snaps"), decisions, users)
+        snaps = data.pop("snaps")
+        fields = without_photos(snaps)
+        packages = sync.make_packages(report, fields, decisions, users)
+        for side, package in packages.items():
+            package["baseline"] = {r["sync_uuid"]: sync.digest(r) for r in snaps[side]["specimens"]}
         data.update(run=dict(users=users, packages=packages, base=base))
         for row in report["rows"]:
             for item in row["choices"]:
@@ -128,10 +144,11 @@ def process(request, state):
         cache.delete(token)
         messages = []
         sync.apply_run(request.user, home, run, key, reply, messages.append)
+        messages.append("Для переноса снимков используйте «Синхронизировать фото».")
         return panel(request, messages=messages, applied=True)
     data.update(local=local, server=reply["result"])
     if not any(p["updates"] or p["incoming"] for p in packages.values()):
-        return panel(request, **data, message="Нет изменений для записи. Контрольная точка сохранена.")
+        return panel(request, **data, message="Нет изменений полей для записи. Проверьте «Синхронизировать фото».")
     return advance(request, prefix, base, data, "apply")
 
 

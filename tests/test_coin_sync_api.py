@@ -277,3 +277,163 @@ class SyncApiTests(TestCase):
             self.assertIn("CredWrite", str(caught.exception))
             self.assertIn(label, str(caught.exception))
             self.assertNotIn(self.key, str(caught.exception))
+
+    def photo_setup(self):
+        self.web_setup()
+        self.remote_images = {}
+        self.actions = []
+        self.pc = self.coin.photos
+
+        def restore(images):
+            self.pc.all().delete()
+            for side, raw in images.items():
+                self.pc.create(side=side, image=raw, content_type="image/png")
+
+        def transport(key, **data):
+            self.actions.append(data["action"])
+            local = dict(self.pc.values_list("side", "image"))
+            restore(self.remote_images)
+            try:
+                result = self.remote(key, **data)
+                self.remote_images = dict(self.pc.values_list("side", "image"))
+                return result
+            finally:
+                restore(local)
+        remote = patch(CLI+".remote", side_effect=transport)
+        remote.start()
+        self.addCleanup(remote.stop)
+
+    def picture(self, color):
+        from io import BytesIO
+        from PIL import Image
+        output = BytesIO()
+        Image.new("RGB", (30, 25), color).save(output, "PNG")
+        return output.getvalue()
+
+    def photo_step(self, **args):
+        return self.step("photos" if "token" in args else "preview", mode="photos", **args)
+
+    def test_photo_transfer(self):
+        self.photo_setup()
+        a, b, c = (self.picture(s) for s in ("red", "blue", "white"))
+        self.pc.create(side="obverse", image=a, content_type="image/png")
+        self.pc.create(side="edge", image=c, content_type="image/png")
+        self.remote_images = dict(reverse=b, edge=b)
+        plan = self.photo_step()
+        self.assertContains(plan, "Разные снимки")
+        self.assertContains(plan, "data:image/jpeg;base64,", count=4)
+        self.assertNotIn("photo_part", self.actions)
+        self.assertEqual(self.pc.count(), 2)
+        args = {r["field"]: "server" if r["side"] == "reverse" else "local" for r in plan.context["cards"]}
+        with patch("apps.products.coin_sync_photos.CHUNK", 32):
+            done = self.photo_step(token=plan.context["token"], **args)
+        self.assertGreater(self.actions.count("photo_part"), 2)
+        self.assertContains(done, "Осталось различий: 0")
+        self.assertEqual(self.remote_images, dict(obverse=a, reverse=b, edge=c))
+        self.assertEqual(self.remote_images, dict(self.pc.values_list("side", "image")))
+        self.assertEqual(len(list(self.root.rglob("*.zip"))), 2)
+        self.actions.clear()
+        self.assertContains(self.photo_step(), "Фотографии совпадают")
+        self.assertEqual(self.actions, ["photo_index"])
+        self.assertEqual(self.pc.count(), 3)
+
+    def test_photo_stale_and_skipped(self):
+        self.photo_setup()
+        self.pc.create(side="edge", image=self.picture("blue"), content_type="image/png")
+        self.remote_images["edge"] = self.picture("red")
+        plan = self.photo_step()
+        self.photo_step(token=plan.context["token"], photo0="skip")
+        plan = self.photo_step()
+        self.remote_images["edge"] = self.picture("black")
+        response = self.web.post(self.url, dict(mode="photos", stage="photos", device=self.key,
+                                 token=plan.context["token"], photo0="local"))
+        self.assertContains(response, 'role="alert"')
+        self.assertNotIn("photo_part", self.actions)
+        self.assertFalse(list(self.root.rglob("*.zip")))
+
+    def test_photo_corruption_and_owner(self):
+        self.photo_setup()
+        from apps.products import coin_sync_photos as images
+        row = images.index(self.user)[str(self.coin.sync_uuid)]
+        item = dict(uid=str(self.coin.sync_uuid), issue=row["issue"], side="edge", old=None,
+                    new=images.sha(b"corrupt"))
+        other = get_user_model().objects.create_user(username="other")
+        with self.assertRaises(CommandError):
+            images.check(other, [item])
+        for raw in (b"corrupt", self.picture("green")):
+            with self.assertRaises(CommandError):
+                images.apply(self.user, self.home, [item], lambda i: raw)
+        self.assertFalse(self.pc.exists())
+        self.assertFalse(list(self.root.rglob("*.zip")))
+
+    def test_photo_does_not_block_fields(self):
+        self.photo_setup()
+        self.pc.create(side="edge", image=self.picture("blue"), content_type="image/png")
+        self.server["notes"] = "правка"
+        plan = self.step()
+        self.step("apply", token=plan.context["token"])
+        self.assertEqual(self.read()["notes"], "правка")
+        self.assertEqual(self.pc.count(), 1)
+        self.assertFalse(self.remote_images)
+
+    def test_photo_big_and_interrupted(self):
+        from io import BytesIO
+        from PIL import Image
+        self.photo_setup()
+        buf = BytesIO()
+        Image.new("RGB", (1100, 900), "gold").save(buf, "PNG", compress_level=0)
+        raw = buf.getvalue()
+        self.assertGreater(len(raw), 2_000_000)
+        self.pc.create(side="reverse", image=raw, content_type="image/png")
+        plan = self.photo_step()
+        from apps.products.management.commands import sync_coin_collection as sync
+        real = sync.remote
+
+        def disconnect(key, **data):
+            answer = real(key, **data)
+            if data["action"] == "photo_commit":
+                raise CommandError("Обрыв")
+            return answer
+
+        with patch(CLI+".remote", side_effect=disconnect):
+            result = self.web.post(self.url, dict(device=self.key, mode="photos", stage="photos",
+                                   token=plan.context["token"], photo0="local"))
+        self.assertContains(result, "Повторите сверку фото")
+        self.assertEqual(self.remote_images["reverse"], raw)
+        self.assertEqual(self.actions.count("photo_part"), 3)
+        self.actions.clear()
+        self.assertContains(self.photo_step(), "Фотографии совпадают")
+        self.assertEqual(self.actions, ["photo_index"])
+        self.assertFalse(list(self.root.rglob("*.part")))
+        self.assertEqual(len(list(self.root.rglob("*.zip"))), 1)
+
+    def test_photo_ticket_and_issue(self):
+        from apps.products import coin_sync_photos as images
+        self.photo_setup()
+        uid = str(self.coin.sync_uuid)
+        row = images.index(self.user)[uid]
+        item = dict(uid=uid, issue=row["issue"], side="edge", old=None,
+                    new=images.sha(self.picture("red")), size=1)
+        plan = self.post(self.key, action="photo_check", items=[item], username="admin").json()
+        item["side"] = "obverse"
+        response = self.post(self.key, action="photo_commit", items=[item], username="admin",
+                             ticket=plan["ticket"])
+        self.assertEqual(response.status_code, 409)
+        self.assertEqual(self.post("0"*64, action="photo_index", username="admin").status_code, 403)
+        self.assertEqual(self.post(self.key, action="photo_index", username="other").status_code, 409)
+        item["issue"] = "invalid"
+        with self.assertRaises(CommandError):
+            images.check(self.user, [item])
+        self.assertFalse(self.pc.exists())
+
+    def test_photo_missing_mismatch_and_pagination(self):
+        from apps.products.coin_sync_photo_ui import differences
+        left = dict(photos={"edge": "a"}, issue="x")
+        right = dict(photos={"edge": "b"}, issue="y")
+        self.assertEqual(differences({"1": left, "2": left}, {"1": right}), ([], 0, 2))
+        self.photo_setup()
+        self.remote_images = dict(obverse=self.picture("red"), reverse=self.picture("green"))
+        with patch("apps.products.coin_sync_photos.BATCH", 1):
+            self.assertContains(self.photo_step(), "Далее")
+            self.assertContains(self.photo_step(page="1"), "Назад")
+        self.assertFalse(self.pc.exists())

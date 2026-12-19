@@ -11,8 +11,8 @@
 {% load static collection_sync %}
 {% can_sync request as sync_enabled %}
 {% if sync_enabled %}
-<link rel="stylesheet" href="{% static 'products/css/coin-collection-sync.css' %}?v=275">
-<div class="cs-bar"><button type="button" id="cs-open"><span aria-hidden="true">↻</span> Синхронизировать</button></div>
+<link rel="stylesheet" href="{% static 'products/css/coin-collection-sync.css' %}?v=276">
+<div class="cs-bar"><button type="button" id="cs-open"><span aria-hidden="true">↻</span> Синхронизировать</button><button type="button" id="cs-photos">Синхронизировать фото</button></div>
 <dialog id="cs-dialog" aria-labelledby="cs-title">
   <form method="post" action="{% url 'coin_collection_sync' %}">
     {% csrf_token %}
@@ -25,7 +25,7 @@
         <button type="button" id="cs-forget">Забыть ключ</button>
       </div>
       <div id="cs-auth">
-        <p>Сравним экземпляры на этом компьютере и на mooneta.ru. Запись только после подтверждения. Файлы фотографий не передаются.</p>
+        <p>Сравним экземпляры на этом компьютере и на mooneta.ru. Запись только после подтверждения. Для файлов есть отдельная кнопка «Синхронизировать фото».</p>
         <label>Ключ синхронизации Beget<input name="device" type="password" autocomplete="off" required autofocus maxlength="64" pattern="[a-f0-9]{64}"></label>
         {% if sync_enabled.available %}
         <label><input type="checkbox" name="remember" value="1"> Запомнить ключ на этом компьютере</label>
@@ -36,5 +36,5 @@
     <footer><span role="status"></span><button type="submit">Проверить изменения</button></footer>
   </form>
 </dialog>
-<script defer src="{% static 'products/js/coin-collection-sync.js' %}?v=275"></script>
+<script defer src="{% static 'products/js/coin-collection-sync.js' %}?v=276"></script>
 {% endif %}

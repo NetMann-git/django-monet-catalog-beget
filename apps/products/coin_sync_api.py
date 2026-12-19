@@ -92,6 +92,9 @@ def endpoint(request):
     try:
         data = json.loads(request.body, object_pairs_hook=unique_keys)
         action = data["action"]
+        if action.startswith("photo_"):
+            from .coin_sync_photos import api
+            return reply(**api(user, private_dir(), data, auth["hash"]))
         if action == "snapshot":
             return reply(username=user.get_username(), snapshot=snapshot(user))
         require(action in ("check", "apply"), "Неизвестная операция.")

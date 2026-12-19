@@ -6,7 +6,7 @@
   const submit = form.querySelector('[type=submit]');
   const close = form.querySelector('header button');
   const status = form.querySelector('[role=status]');
-  const labels = {preview: 'Проверить изменения', resolve: 'Проверить решения',
+  const labels = {photos: 'Подтвердить передачу', preview: 'Проверить изменения', resolve: 'Проверить решения',
     apply: 'Подтвердить запись', refresh: 'Обновить коллекцию', '': 'Закрыть'};
   const vault = form.querySelector('#cs-vault');
   const change = form.querySelector('#cs-change');
@@ -36,7 +36,19 @@
     submit.textContent = labels[next];
     form.querySelector('section').scrollTop = 0;
   }
-  document.querySelector('#cs-open').onclick = () => {
+  let photos = false;
+  const intro = auth.querySelector('p');
+  const normal = intro.textContent;
+  document.querySelector('#cs-open').onclick = () => openSync(false);
+  document.querySelector('#cs-photos').onclick = () => openSync(true);
+  result.onclick = event => {
+    const page = event.target.dataset.page;
+    if (page !== undefined && !submit.disabled) send('preview', page);
+  };
+  function openSync(photoMode) {
+    photos = photoMode;
+    form.querySelector('#cs-title').textContent = photos ? 'Синхронизация фото' : 'Синхронизация коллекции';
+    intro.textContent = photos ? 'Сравним аверс, реверс и гурт по содержимому. Запись после подтверждения.' : normal;
     result.replaceChildren();
     useSaved = saved;
     show('preview');
@@ -57,18 +69,23 @@
     if (!stage || stage === 'refresh') return dialog.close();
     send(stage);
   };
-  async function send(action) {
+  async function send(action, page = '0') {
     const data = new FormData(form);
     if (useSaved || action === 'forget') {
       data.delete('device');
       data.delete('remember');
       data.set('saved', '1');
     }
+    if (photos) {
+      data.set('mode', 'photos');
+      data.set('page', page);
+    }
     data.set('stage', action);
+    result.inert = true;
     change.disabled = forget.disabled = close.disabled = submit.disabled = true;
     device.disabled = true;
     if (remember) remember.disabled = true;
-    status.textContent = action === 'apply' ? 'Сохраняем…' : 'Проверяем…';
+    status.textContent = ['apply', 'photos'].includes(action) ? 'Сохраняем…' : 'Проверяем…';
     try {
       const response = await fetch(form.action, {method: 'POST', body: data, redirect: 'error'});
       if (!response.ok) throw Error();
@@ -91,6 +108,7 @@
       result.textContent = 'Нет подтверждения. Проверьте подключение и повторите сверку.';
       show('preview');
     } finally {
+      result.inert = false;
       change.disabled = forget.disabled = close.disabled = submit.disabled = false;
       device.disabled = false;
       if (remember) remember.disabled = false;

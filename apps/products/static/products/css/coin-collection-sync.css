@@ -21,3 +21,11 @@
 #cs-vault button {padding:6px 10px;background:#eef5f3;color:#125c56}
 #cs-vault #cs-forget {background:#fff0eb;color:#992c14}
 #cs-dialog input[type=checkbox] {width:auto;vertical-align:middle;margin:0 6px 0 0}
+.cs-bar {gap:8px;flex-wrap:wrap}
+#cs-photos {padding:10px 16px;font:inherit;font-weight:600;background:#eff7f5;color:#125c56;border:1px solid #639992;border-radius:9px;cursor:pointer}
+#cs-photos:hover {background:#dceee9}
+.cs-compare {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px;text-align:center}
+.cs-compare img,.cs-compare span {width:100%;height:clamp(110px,35vw,190px);object-fit:contain;display:grid;place-items:center;background:#f2f4f4;border-radius:9px;margin:6px 0}
+.cs-compare small {font-size:11px;color:#40575b}
+.cs-conflict {display:block;color:#9e4510}
+@media(max-width:540px){#cs-photos {width:100%}}

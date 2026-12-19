@@ -1,3 +1,4 @@
+{% if photo_review %}{% include "coins/_sync_photos.html" %}{% endif %}
 {% if error %}<p role="alert">{{ error }}</p>{% endif %}
 {% if message %}<p>{{ message }}</p>{% endif %}
 {% for text in messages %}<p>{{ text }}</p>{% endfor %}
@@ -8,6 +9,7 @@
 Отложено {{ local.deferred }}</p>
 {% endif %}
 {% if report %}
+{% if report.photo_notice %}<p>Сейчас переносятся только карточки. Затем нажмите «Синхронизировать фото».</p>{% endif %}
 <p>Конфликтов при сверке · {{ report.conflicts }}</p>
 {% for row in report.rows %}
 {% if row.status != 'same' and row.status != 'unchanged' and row.status != 'missing_both' and row.status != 'new_both' %}
