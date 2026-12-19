@@ -1197,6 +1197,35 @@ def issue_detail(request, pk):
     })
 
 
+def specimen_sequence_params(request):
+    if request.GET.get("sequence") != "1":
+        return None
+    return {
+        name: request.GET[name] for name in (*ActiveInventoryFilters.base_fields, "page")
+        if request.GET.get(name)
+    }
+
+
+def sequence_specimen_url(pk, params, anchor=""):
+    path = reverse("coin_collection_specimen", args=[pk])
+    query = "?" + urlencode({"sequence": "1", **params}) if params is not None else ""
+    return path + query + anchor
+
+
+def sequence_inventory_url(params):
+    path = reverse("coin_collection_inventory")
+    return f"{path}?{urlencode(params)}" if params else path
+
+
+def open_next_specimen(request, pk, params, anchor=""):
+    _, specimens = inventory_selection(QueryDict(urlencode(params), mutable=True), request.user)
+    next_id = specimens.filter(pk__lt=pk).values_list("pk", flat=True).first()
+    if next_id is not None:
+        return redirect(sequence_specimen_url(next_id, params, anchor))
+    messages.info(request, "Следующих экземпляров в этой выборке нет.")
+    return redirect(sequence_inventory_url(params))
+
+
 @login_required(login_url="users:login")
 @require_http_methods(["GET", "POST"])
 @never_cache
@@ -1204,6 +1233,7 @@ def specimen_detail(request, pk):
     specimen = get_object_or_404(
         CoinSpecimen.objects.select_related("issue__coin_type"), pk=pk, owner=request.user,
     )
+    sequence = specimen_sequence_params(request)
     can_sell = can_list_specimen(request.user)
     form = SpecimenDetailForm(instance=specimen)
     sale_form = (
@@ -1217,7 +1247,11 @@ def specimen_detail(request, pk):
             reverse("coin_collection_issue", args=[specimen.issue_id])
             if specimen.issue.coin_type_id else reverse("coin_collection_inventory")
         )
+        if sequence is not None:
+            return_url = sequence_inventory_url(sequence)
         action = request.POST.get("action")
+        if action in {"save_next", "upload_photo_next"} and sequence is None:
+            return HttpResponseBadRequest()
         if action in {"edit_sale", "restore_specimen"}:
             if not specimen.sold_on:
                 messages.info(request, "Экземпляр уже в коллекции.")
@@ -1254,7 +1288,7 @@ def specimen_detail(request, pk):
                 active.intent = intent_form.cleaned_data["intent"]
                 active.save(update_fields=["intent", "updated_at"])
             messages.success(request, "Отметка экземпляра сохранена.")
-            return redirect(reverse("coin_collection_specimen", args=[pk]) + "#specimen-intent")
+            return redirect(sequence_specimen_url(pk, sequence, "#specimen-intent"))
         if action == "create_listing":
             if not can_sell:
                 return HttpResponseForbidden()
@@ -1283,20 +1317,23 @@ def specimen_detail(request, pk):
                     messages.info(request, "Экземпляр уже выбыл из коллекции.")
                     return redirect("coin_collection_specimen", pk=pk)
                 return redirect(sales_url)
-        elif action == "save":
+        elif action in {"save", "save_next"}:
             form = SpecimenDetailForm(request.POST, instance=specimen)
             if "storage_location" not in request.POST:
                 form.fields.pop("storage_location")
             if form.is_valid():
                 specimen.save(update_fields=[*form.fields, "updated_at"])
+                if action == "save_next":
+                    messages.success(request, "Данные экземпляра сохранены.")
+                    return open_next_specimen(request, pk, sequence)
                 return redirect(return_url)
-        elif action in {"upload_photo", "remove_photo"}:
+        elif action in {"upload_photo", "upload_photo_next", "remove_photo"}:
             side = request.POST.get("side")
             if side not in CoinSpecimenPhoto.Side.values:
                 return HttpResponseBadRequest()
             if action == "remove_photo":
                 specimen.photos.filter(side=side).delete()
-                return redirect(reverse("coin_collection_specimen", args=[pk]) + "#photos")
+                return redirect(sequence_specimen_url(pk, sequence, "#photos"))
 
             photo_form = SpecimenPhotoForm(request.POST, request.FILES)
             if photo_form.is_valid():
@@ -1308,7 +1345,10 @@ def specimen_detail(request, pk):
                     locked.photos.update_or_create(
                         side=side, defaults={"image": image, "content_type": content_type},
                     )
-                return redirect(reverse("coin_collection_specimen", args=[pk]) + "#photos")
+                if action == "upload_photo_next":
+                    messages.success(request, "Фото сохранено.")
+                    return open_next_specimen(request, pk, sequence, "#photos")
+                return redirect(sequence_specimen_url(pk, sequence, "#photos"))
             photo_errors[side] = photo_form.errors["photo"]
         else:
             return HttpResponseBadRequest()
@@ -1323,7 +1363,10 @@ def render_specimen_detail(request, specimen, form, sale_form, can_sell, photo_e
         storage_locations(CoinSpecimen.objects.filter(owner=request.user))
         if not (specimen.sold_on or specimen.exchanged_on or specimen.cancelled_receipt) else ()
     )
+    sequence = specimen_sequence_params(request)
     return render(request, "coins/collection_specimen.html", {
+        "sequence_active": sequence is not None,
+        "inventory_return_url": sequence_inventory_url(sequence),
         "specimen": specimen,
         "can_sell": can_sell,
         "shop_listing": getattr(specimen, "shop_listing", None) if can_sell else None,

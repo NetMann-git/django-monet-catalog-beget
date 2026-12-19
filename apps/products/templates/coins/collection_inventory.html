@@ -148,7 +148,7 @@
                            {% if specimen.pk in selected_ids %}checked{% endif %}></td>
               {% endif %}
               <th scope="row" class="coin-collection__type-cell">
-                <a class="coin-collection__type-link" href="{% url 'coin_collection_specimen' specimen.pk %}">
+                <a class="coin-collection__type-link" href="{% url 'coin_collection_specimen' specimen.pk %}{% if not purchases and not sales %}?sequence=1{% if query %}&amp;{{ query }}{% endif %}&amp;page={{ page.number|unlocalize }}{% endif %}">
                   {% if specimen.preview_side %}
                     <img class="coin-collection__specimen-preview"
                          src="{% url 'coin_collection_specimen_photo' specimen.pk specimen.preview_side %}"

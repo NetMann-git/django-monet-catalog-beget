@@ -10,7 +10,7 @@
 {% block title %}Экземпляр в коллекции{% endblock %}
 {% block content %}
 <nav class="coin-collection__actions" aria-label="Возврат к коллекции">
-  <a href="{% url 'coin_collection_inventory' %}">Мои экземпляры</a>
+  <a href="{{ inventory_return_url }}">Мои экземпляры</a>
   {% if specimen.issue.coin_type_id %}<a href="{% url 'coin_collection_issue' specimen.issue_id %}">К экземплярам выпуска</a>{% endif %}
 </nav>
 <h1>Экземпляр №{{ specimen.pk|unlocalize }}</h1>
@@ -64,6 +64,9 @@
       {% for location in storage_locations %}<option value="{{ location }}"></option>{% endfor %}
     </datalist>
     <button class="coin-collection__button" type="submit" name="action" value="save">Сохранить</button>
+    {% if sequence_active %}
+      <button class="coin-collection__button" type="submit" name="action" value="save_next">Сохранить и открыть следующий</button>
+    {% endif %}
   </form>
   <form method="post" class="coin-collection__form" id="specimen-intent">
     {% csrf_token %}
@@ -134,6 +137,9 @@
                  {% if slot.errors %}aria-invalid="true" aria-describedby="photo-errors-{{ slot.side }}"{% endif %}>
           {% if slot.errors %}<div id="photo-errors-{{ slot.side }}">{{ slot.errors }}</div>{% endif %}
           <button class="coin-collection__button" type="submit" name="action" value="upload_photo">{% if slot.present %}Заменить{% else %}Загрузить{% endif %}</button>
+          {% if sequence_active %}
+            <button class="coin-collection__button" type="submit" name="action" value="upload_photo_next">Загрузить и открыть следующий</button>
+          {% endif %}
         </form>
         {% if slot.present %}
           <form method="post">
