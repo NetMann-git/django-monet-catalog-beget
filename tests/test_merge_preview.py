@@ -56,3 +56,64 @@ class MergeTest(SimpleTestCase):
         with self.assertRaises(CommandError):
             self.make()
         self.assertFalse((self.root / "out").exists())
+
+    def check_plan(self, plan, output="check", source="local"):
+        decisions = dict(format="mooneta-field-decisions-v1", local_snapshot=plan["local_snapshot"],
+                         server_snapshot=plan["server_snapshot"], decisions=[])
+        for pair in plan["pairs"]:
+            for change in pair["changes"]:
+                item = dict(uuid=pair["uuid"], field=change["field"], source=source)
+                if source:
+                    item["value"] = change[source]
+                decisions["decisions"].append(item)
+        file = self.root / "fields.json"
+        file.write_text(json.dumps(decisions))
+        call_command("check_coin_merge", **self.files, fields=file, plan=self.root / "out/plan.json",
+                     output=self.root / output)
+        return json.loads((self.root / output / "check.json").read_text(encoding="utf-8"))
+
+    def test_partial_and_tampered(self):
+        plan = self.make()
+        check = self.check_plan(plan, source=None)
+        self.assertEqual((check["minimum"], check["maximum"]), (6, 7))
+        self.assertIsNone(check["total"])
+        self.assertFalse(check["ready"])
+        self.assertEqual(check["unresolved"], 1)
+        plan["pairs"][0]["changes"][0]["local"] = "tampered"
+        with self.assertRaises(CommandError):
+            self.check_plan(plan, "invalid")
+        with self.assertRaises(CommandError):
+            call_command("check_coin_merge", **self.files, plan=self.root / "check/check.json",
+                         output=self.root / "invalid")
+        self.assertFalse((self.root / "invalid").exists())
+
+    def test_final_counts(self):
+        self.data["different_pairs"].append(dict(local_id="3", server_id="3"))
+        file = self.files["server"]
+        data = json.loads(file.read_text())
+        data["specimens"][0]["values"].update(sold_on="2025-01-01", sale_price="12.00", sale_currency="EUR")
+        data["specimens"][1]["values"]["cancelled_receipt"] = True
+        data["specimens"][2]["values"]["exchanged_on"] = "2024-12-01"
+        file.write_text(json.dumps(data))
+        plan = self.make()
+        result = self.check_plan(plan, source="server")
+        self.assertTrue(result["ready"])
+        self.assertEqual((result["total"], result["active"], result["inactive"]), (7, 4, 3))
+        self.assertEqual(self.check_plan(plan, "other")["active"], 5)
+        self.assertNotIn("<script>server", (self.root / "check/check.html").read_text(encoding="utf-8"))
+
+    def test_inconsistent_status(self):
+        file = self.files["local"]
+        data = json.loads(file.read_text())
+        data["specimens"][0]["values"].update(sold_on="2025-01-01", exchanged_on="2025-01-02")
+        file.write_text(json.dumps(data))
+        result = self.check_plan(self.make())
+        self.assertEqual(len(result["errors"][0]["messages"]), 2)
+        self.assertFalse(result["ready"])
+
+    def test_shared_candidates(self):
+        from apps.products.management.commands.check_coin_merge import possible_matches
+        rows = [dict(local_id=1, server_ids=[1, 2]), dict(local_id=2, server_ids=[1]),
+                dict(local_id=3, server_ids=[2])]
+        self.assertEqual(possible_matches(rows[:2]), 2)
+        self.assertEqual(possible_matches(rows), 2)

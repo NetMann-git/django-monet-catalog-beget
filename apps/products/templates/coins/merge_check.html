@@ -1,0 +1,35 @@
+{% load l10n %}<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOONeta · Проверка объединения</title>
+<style>
+body{background:#f6f5f0;color:#163d38;font:16px/1.55 system-ui;max-width:920px;margin:4vw auto;padding:0 16px;overflow-wrap:anywhere}
+h1{font: bold clamp(26px,5vw,39px) Georgia}section,details{background:white;border-radius:14px;padding:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.grid div{background:#184440;color:white;padding:16px;border-radius:12px}
+b{display:block;font-size:26px}strong{color:#9e4108}summary{cursor:pointer;font-weight:650}article{border-top:1px solid #ddd;padding:8px 0}small{color:#536b68}span{white-space:pre-wrap}
+</style></head><body>{% localize off %}
+MOONeta · Моя коллекция
+<h1>Проверка плана объединения</h1>
+{% if r.ready %}<h2>Проверка пройдена</h2>{% else %}<h2><strong>Нужно уточнить решения</strong></h2>{% endif %}
+<p>Базы не изменены. Расчёт относится к двум выгрузкам и учитывает выбывшие записи.</p>
+<div class="grid">
+<div>Компьютер<b>{{ r.local }}</b></div><div>Сервер<b>{{ r.server }}</b></div>
+<div>Совпадения<b>{{ r.matched }}</b></div>
+<div>После объединения<b>{% if r.pending %}{{ r.minimum }}–{{ r.maximum }}{% else %}{{ r.total }}{% endif %}</b></div>
+</div>
+{% if r.ready %}<section>В наличии <b>{{ r.active }}</b>Проданы, отданы по обмену или получены по отменённому обмену <b>{{ r.inactive }}</b></section>{% endif %}
+<section>Подтверждено разных пар — {{ r.separate }}. Выбрано полей — {{ r.resolved }}. Без решения — {{ r.unresolved }}.
+{% if r.pending %}<p>Диапазон учитывает только найденных кандидатов. Нижняя граница предполагает максимум дополнительных совпадений, верхняя — что все оставшиеся экземпляры разные.</p>
+<h3>Вернитесь к сверке пар шага 262</h3>
+{% for p in r.pending %}<article>ПК №{{ p.local_id }} ↔ сервер №{{ p.server_ids|join:", " }}</article>{% endfor %}{% endif %}
+{% if r.warnings %}<h3>Проверьте сочетания цен и валют</h3>{% for warning in r.warnings %}<article>{{ warning }}</article>{% endfor %}{% endif %}
+{% if r.errors %}<h3>Несогласованные данные</h3>{% for e in r.errors %}<article>{{ e.record }} · <strong>{{ e.messages|join:" · " }}</strong></article>{% endfor %}{% endif %}
+{% if r.unresolved %}<h3>Дополните выбор в отчёте шага 264</h3>
+{% for p in r.pairs %}{% for d in p.decisions %}{% if not d.source %}<article>ПК №{{ p.local_id }} ↔ сервер №{{ p.server_id }} · <strong>{{ d.label }}</strong></article>{% endif %}{% endfor %}{% endfor %}{% endif %}</section>
+<details><summary>Предлагаемые добавления на компьютер · {{ r.add_to_local|length }}</summary>Номера на сервере — {{ r.add_to_local|join:", "|default:"—" }}</details>
+<details><summary>Предлагаемые добавления на сервер · {{ r.add_to_server|length }}</summary>Номера на ПК — {{ r.add_to_server|join:", "|default:"—" }}</details>
+<details><summary>Подтверждённые совпадения · {{ r.matched }}</summary>
+{% for p in r.pairs %}<article>ПК №{{ p.local_id }} ↔ сервер №{{ p.server_id }}<br><small>{{ p.uuid }}</small>
+{% for d in p.decisions %}<div>{{ d.label }} · {% if d.source %}{% if d.source == "local" %}ПК{% else %}Сервер{% endif %} → <span>{% if d.value == "" %}Пустая строка{% else %}{{ d.value|default_if_none:"Не задано" }}{% endif %}</span>{% else %}Без решения{% endif %}</div>{% empty %}<div>Расхождений нет</div>{% endfor %}</article>{% endfor %}</details>
+<small>Проверка ограничена данными выгрузок. Проверьте вручную выпуски с разными описаниями, цены и валюты. Сами снимки монет и связи сделок в выгрузки не входят.</small>
+{% endlocalize %}</body></html>
