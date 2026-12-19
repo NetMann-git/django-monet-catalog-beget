@@ -225,7 +225,12 @@ class SyncApiTests(TestCase):
             return store[name]
 
         api.CredRead.side_effect = read
-        api.CredWrite.side_effect = lambda data, flags: store.update({data["TargetName"]: data})
+        def write(data, flags):
+            if not isinstance(data["CredentialBlob"], str):
+                raise TypeError("Unicode required")
+            store[data["TargetName"]] = dict(data, CredentialBlob=data["CredentialBlob"].encode("utf-16-le"))
+
+        api.CredWrite.side_effect = write
         api.CredDelete.side_effect = lambda name, kind, flags: store.pop(name)
         return store
 
@@ -236,7 +241,7 @@ class SyncApiTests(TestCase):
         self.assertEqual(self.step(remember="1")["X-Credential"], "saved")
         name, item = next(iter(store.items()))
         self.assertEqual(item["Persist"], 2)
-        self.assertEqual(item["CredentialBlob"], self.key.encode())
+        self.assertEqual(item["CredentialBlob"], self.key.encode("utf-16-le"))
         self.assertNotContains(self.web.get("/coins/collection/"), self.key)
         bad = self.web.post(self.url, dict(stage="preview", device="b"*64, remember="1"))
         self.assertContains(bad, 'role="alert"')
@@ -256,3 +261,19 @@ class SyncApiTests(TestCase):
         self.assertEqual(self.web.post(self.url, dict(stage="forget"))["X-Credential"], "removed")
         self.assertFalse(store)
         self.assertContains(self.step(), "Стороны совпадают")
+
+    def test_windows_credential_formats_and_diagnostics(self):
+        from apps.products import coin_sync_credentials as vault
+        store = self.vault_setup()
+        for value in (self.key, self.key.encode("ascii"), self.key.encode("utf-16-le")):
+            store["test"] = {"CredentialBlob": value}
+            self.assertEqual(vault.credential("test"), self.key)
+        failure = OSError(self.key)
+        failure.winerror = 1312
+        for error, label in [(failure, "WinError 1312"), (TypeError(self.key), "TypeError")]:
+            vault.win32cred.CredWrite.side_effect = error
+            with self.assertRaises(CommandError) as caught:
+                vault.credential("test", "write", self.key)
+            self.assertIn("CredWrite", str(caught.exception))
+            self.assertIn(label, str(caught.exception))
+            self.assertNotIn(self.key, str(caught.exception))

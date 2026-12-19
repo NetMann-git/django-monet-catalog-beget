@@ -1,4 +1,5 @@
 """One Windows generic credential per local installation and owner pair."""
+import re
 from datetime import datetime
 
 from django.conf import settings
@@ -27,14 +28,23 @@ def credential(name, action="read", key=None):
             win32cred.CredDelete(name, kind, 0)
         elif action == "write":
             win32cred.CredWrite(dict(Type=kind, TargetName=name, UserName="mooneta.ru",
-                                     CredentialBlob=key.encode("ascii"),
+                                     CredentialBlob=key,
                                      Persist=win32cred.CRED_PERSIST_LOCAL_MACHINE), 0)
         else:
-            return win32cred.CredRead(name, kind, 0)["CredentialBlob"].decode("ascii")
+            # pywin32 accepts Unicode on write but returns raw WCHAR bytes on read.
+            blob = win32cred.CredRead(name, kind, 0)["CredentialBlob"]
+            if isinstance(blob, bytes):
+                blob = blob.decode("ascii" if len(blob) == 64 else "utf-16-le")
+            if not isinstance(blob, str) or not re.fullmatch("[0-9a-f]{64}", blob):
+                raise ValueError()
+            return blob
     except Exception as exc:
         if getattr(exc, "winerror", None) == 1168 and action != "write":
             return None
-        raise CommandError("Ошибка диспетчера учётных данных Windows. Проверьте доступ.") from None
+        operation = {"write": "CredWrite", "forget": "CredDelete"}.get(action, "CredRead")
+        code = getattr(exc, "winerror", None)
+        detail = f"WinError {code}" if isinstance(code, int) else type(exc).__name__
+        raise CommandError(f"Диспетчер учётных данных Windows · {operation} · {detail}") from None
 
 
 def last_check():
