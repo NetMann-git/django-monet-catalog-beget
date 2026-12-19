@@ -1,0 +1,29 @@
+{% load l10n %}<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOONeta · Изменения коллекции</title>
+<style>
+body{font:16px/1.5 system-ui;color:#183f39;background:#f6f5ef;max-width:1080px;margin:4vw auto;padding:0 14px;overflow-wrap:anywhere}
+h1{font: bold clamp(26px,5vw,40px) Georgia}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}
+section div{background:#154744;color:white;border-radius:12px;padding:14px}b{display:block;font-size:26px}
+details{background:white;border-radius:10px;padding:15px;margin:14px 0}article{padding:10px 0;border-top:1px solid #ddd;margin-top:8px}
+summary{font-weight:bold;cursor:pointer}small{color:#516a66}.alert{color:#963409;background:#ffeddf}
+table{width:100%;table-layout:fixed;border-collapse:collapse}td,th{padding:7px;text-align:left;border-bottom:1px solid #eee;vertical-align:top;white-space:pre-wrap}th{background:#edf3ef}
+@media(max-width:680px){table,tr,td{display:block;width:auto}tr:first-child{display:none}td:before{content:attr(data-name) " · ";font-weight:bold}td:first-child{background:#edf3ef}}
+</style></head><body>{% localize off %}
+MOONeta · Моя коллекция · шаг 271
+<h1>Изменения после синхронизации</h1>
+<section><div>Было<b>{{ r.baseline }}</b></div><div>Компьютер<b>{{ r.local }}</b></div><div>Сервер<b>{{ r.server }}</b></div>
+<div>Без изменений<b>{{ r.unchanged }}</b></div><div>Исчезли<b>{{ r.missing }}</b></div><div class="{% if r.conflicts %}alert{% endif %}">Конфликты<b>{{ r.conflicts }}</b></div></section>
+<p>Базы не изменены. Направления передачи — предложения. Отсутствие записи требует проверки. При конфликте удаления и правки экземпляр входит в оба счётчика.</p>
+<small>ПК · {{ r.dates.base_local }} → {{ r.dates.local }}<br>Сервер · {{ r.dates.base_server }} → {{ r.dates.server }}</small>
+{% regroup r.rows by status as groups %}
+{% for group in groups %}
+<details {% if group.grouper != "unchanged" %}open{% endif %}><summary>{{ group.list.0.label }} · {{ group.list|length }}</summary>
+{% for row in group.list %}<article>
+<strong>{{ row.issue.issuer }} · {{ row.issue.title }} {{ row.issue.year|default:"" }}</strong> · ПК №{{ row.local_id|default_if_none:"—" }} / сервер №{{ row.server_id|default_if_none:"—" }}<br>
+<small>{{ row.uuid }} · ранее ПК №{{ row.base_local_id|default_if_none:"—" }} / сервер №{{ row.base_server_id|default_if_none:"—" }}</small>
+{% if row.changes %}<table><tr><th>Поле</th><th>Было</th><th>Компьютер</th><th>Сервер</th><th>Предложение</th></tr>
+{% for c in row.changes %}<tr {% if c.action == "conflict" %}class="alert"{% endif %}><td data-name="Поле">{{ c.label }}</td><td data-name="Было">{% if c.base == "" %}Пусто{% else %}{{ c.base|default_if_none:"—" }}{% endif %}</td><td data-name="ПК">{% if row.local_id %}{% if c.local == "" %}Пусто{% else %}{{ c.local|default_if_none:"—" }}{% endif %}{% else %}Нет записи{% endif %}</td><td data-name="Сервер">{% if row.server_id %}{% if c.server == "" %}Пусто{% else %}{{ c.server|default_if_none:"—" }}{% endif %}{% else %}Нет записи{% endif %}</td><td data-name="Предложение">{{ c.direction }}</td></tr>{% endfor %}</table>{% endif %}
+</article>{% endfor %}</details>{% empty %}<p>Все выгрузки пусты.</p>{% endfor %}
+<small>Цена и валюта проверяются вместе. Для фото учитывается наличие сторон. Технические даты исключены. Изменения выпуска и сделок требуют отдельной проверки.</small>
+{% endlocalize %}</body></html>
