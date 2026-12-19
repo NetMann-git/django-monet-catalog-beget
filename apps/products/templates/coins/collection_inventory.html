@@ -34,6 +34,7 @@
     <button class="coin-collection__button" type="submit">Показать</button>
     <a href="{{ inventory_url }}{% if sales %}?view=sales{% elif purchases %}?view=purchases{% endif %}">Сбросить</a>
   </form>
+{% include "coins/_collection_save_preset.html" with target="coin_collection_inventory" preset_query=query %}
   <p role="status" data-inventory-status hidden></p>
 <div data-inventory-results tabindex="-1">
   {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}

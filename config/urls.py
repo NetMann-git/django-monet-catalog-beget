@@ -27,6 +27,7 @@ urlpatterns = [
     path('coins/collection/', coin_collection.index, name='coin_collection'),
     path('coins/collection/wishes/', coin_collection.wishes, name='coin_collection_wishes'),
     path('coins/collection/duplicates/', coin_collection.duplicates, name='coin_collection_duplicates'),
+    path('coins/collection/presets/', coin_collection.presets, name='coin_collection_presets'),
     path('coins/collection/summary/', coin_collection.summary, name='coin_collection_summary'),
     path('coins/collection/specimens/', coin_collection.inventory, name='coin_collection_inventory'),
     path('coins/collection/exchanges/', coin_collection.exchange_history, name='coin_collection_exchanges'),

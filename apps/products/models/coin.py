@@ -3,6 +3,7 @@ from decimal import Decimal
 from django.conf import settings
 from django.core.validators import MinValueValidator, RegexValidator
 from django.db import models
+from django.urls import reverse
 
 
 class CoinType(models.Model):
@@ -178,6 +179,28 @@ class CoinSpecimen(models.Model):
 
     def __str__(self):
         return f"{self.issue} · №{self.pk}" if self.pk else str(self.issue)
+
+
+class CoinCollectionPreset(models.Model):
+    class Target(models.TextChoices):
+        CHECKLIST = "coin_collection", "Погодовка"
+        INVENTORY = "coin_collection_inventory", "Мои экземпляры"
+        WISHES = "coin_collection_wishes", "Хочу купить"
+        DUPLICATES = "coin_collection_duplicates", "Дубли"
+
+    owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    name = models.CharField("Название подборки", max_length=80)
+    target = models.CharField(max_length=32, choices=Target.choices)
+    query = models.TextField(blank=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["owner", "name"], name="coin_preset_unique_owner_name"),
+        ]
+
+    def get_absolute_url(self):
+        path = reverse(self.Target(self.target))
+        return f"{path}?{self.query}" if self.query else path
 
 
 class CoinSpecimenExchange(models.Model):

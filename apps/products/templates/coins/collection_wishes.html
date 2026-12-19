@@ -8,6 +8,7 @@
 {% block content %}
 <h1>Моя коллекция</h1>
 {% include "coins/_collection_tabs.html" %}
+{% include "coins/_collection_save_preset.html" with target="coin_collection_wishes" preset_query=query %}
 <div class="coin-collection__notice" role="status" data-collection-notice></div>
 {% include "coins/_collection_wishes.html" %}
 {% endblock %}

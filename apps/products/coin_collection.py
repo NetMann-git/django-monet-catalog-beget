@@ -9,11 +9,12 @@ from django import forms
 from django.contrib import messages
 from django.contrib.auth import get_user_model
 from django.contrib.auth.decorators import login_required
+from django.core.exceptions import TooManyFieldsSent
 from django.core.paginator import Paginator
 from django.db import transaction
 from django.db.models import Count, Exists, F, FilteredRelation, OuterRef, Prefetch, Q, Sum
 from django.db.models.functions import Coalesce, TruncMonth
-from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseForbidden, HttpResponseNotFound, StreamingHttpResponse
+from django.http import HttpResponse, HttpResponseBadRequest, HttpResponseForbidden, HttpResponseNotFound, QueryDict, StreamingHttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import timezone
@@ -25,7 +26,7 @@ from .cache import CatalogCache
 from .constants import AVAILABILITY_SOLD
 from .coin_denominations import denomination_name_order
 from .coin_photos import coin_face_cover
-from .models import CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenExchange, CoinSpecimenPhoto, CoinType, Country, Period, Product
+from .models import CoinCollectionPreset, CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenExchange, CoinSpecimenPhoto, CoinType, Country, Period, Product
 
 from .specimen_listing import can_list_specimen, create_specimen_listing
 
@@ -1551,6 +1552,81 @@ def duplicates(request):
         "location_filter": location_filter, "location_query": urlencode(location_params),
         "page": page, "duplicates_tab": True, "intent_choices": CoinSpecimen.Intent.choices,
     })
+
+
+class CollectionPresetForm(forms.Form):
+    name = forms.CharField(label="Название подборки", max_length=80)
+    target = forms.ChoiceField(choices=CoinCollectionPreset.Target.choices, widget=forms.HiddenInput)
+    query = forms.CharField(max_length=8192, required=False, widget=forms.HiddenInput)
+
+    def clean(self):
+        data = super().clean()
+        target = data.get("target")
+        if not target or "query" not in data:
+            return data
+        try:
+            requested = QueryDict(data["query"])
+        except TooManyFieldsSent:
+            self.add_error("query", "Слишком много параметров подборки.")
+            return data
+        scopes = {
+            CoinCollectionPreset.Target.CHECKLIST: CollectionFilters,
+            CoinCollectionPreset.Target.WISHES: CollectionScopeFilters,
+            CoinCollectionPreset.Target.DUPLICATES: StorageLocationFilter,
+        }
+        modes = {
+            "purchases": CollectionPurchaseFilters,
+            "sales": CollectionInventoryFilters,
+        }
+        saved = {}
+        if target == CoinCollectionPreset.Target.INVENTORY:
+            mode = requested.get("view")
+            field_class = modes.get(mode, ActiveInventoryFilters)
+            if mode in modes:
+                saved["view"] = mode
+        else:
+            field_class = scopes[target]
+        saved.update({field: requested[field] for field in field_class.base_fields if requested.get(field)})
+        if target == CoinCollectionPreset.Target.CHECKLIST and saved.get("status"):
+            saved["keep_status"] = "1"
+        data["query"] = urlencode(saved)
+        return data
+
+
+@login_required(login_url="users:login")
+@require_http_methods(["GET", "HEAD", "POST"])
+@never_cache
+def presets(request):
+    selections = CoinCollectionPreset.objects.filter(owner=request.user)
+    form = None
+    if request.method == "POST":
+        action = request.POST.get("action")
+        if action == "delete":
+            try:
+                pk = forms.IntegerField(min_value=1, max_value=2**63 - 1).clean(request.POST.get("preset_id"))
+            except forms.ValidationError:
+                return HttpResponseBadRequest()
+            get_object_or_404(selections, pk=pk).delete()
+            messages.success(request, "Подборка удалена.")
+            return redirect("coin_collection_presets")
+        if action != "save":
+            return HttpResponseBadRequest()
+        form = CollectionPresetForm(request.POST)
+        if form.is_valid():
+            preset, created = selections.get_or_create(
+                owner=request.user, name=form.cleaned_data["name"],
+                defaults={field: form.cleaned_data[field] for field in ("target", "query")},
+            )
+            if created:
+                messages.success(request, "Подборка сохранена.")
+                return redirect("coin_collection_presets")
+            if preset.target == form.cleaned_data["target"] and preset.query == form.cleaned_data["query"]:
+                messages.info(request, "Эта подборка уже сохранена.")
+                return redirect("coin_collection_presets")
+            form.add_error("name", "Подборка с таким названием уже есть.")
+    return render(request, "coins/collection_presets.html", {
+        "presets": selections.order_by("name", "pk"), "presets_tab": True, "preset_form": form,
+    }, status=422 if form else 200)
 
 
 @never_cache

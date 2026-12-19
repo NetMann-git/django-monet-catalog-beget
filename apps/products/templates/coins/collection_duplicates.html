@@ -4,6 +4,7 @@
 {% block content %}
 <h1>Дубли</h1>
 {% include "coins/_collection_tabs.html" %}
+{% include "coins/_collection_save_preset.html" with target="coin_collection_duplicates" preset_query=location_query %}
 {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
 <form method="get" class="coin-collection__filters" aria-label="Фильтр дублей">
   {{ location_filter.storage_location.label_tag }}

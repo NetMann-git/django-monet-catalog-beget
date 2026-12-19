@@ -1,0 +1,30 @@
+{% extends "coins/collection_base.html" %}
+{% load l10n %}
+{% block title %}Подборки коллекции{% endblock %}
+{% block content %}
+<h1>Подборки</h1>
+{% include "coins/_collection_tabs.html" %}
+{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
+{% if preset_form %}
+  <form method="post" class="coin-collection__form">
+    {% csrf_token %}
+    {{ preset_form.as_p }}
+    <button class="coin-collection__button" name="action" value="save">Сохранить</button>
+  </form>
+{% endif %}
+<ul>
+  {% for preset in presets %}
+    <li class="coin-collection__actions">
+      <a href="{{ preset.get_absolute_url }}">{{ preset.name }}</a>
+      <span>{{ preset.get_target_display }}</span>
+      <form method="post">
+        {% csrf_token %}
+        <input type="hidden" name="preset_id" value="{{ preset.pk|unlocalize }}">
+        <button type="submit" name="action" value="delete" aria-label="Удалить подборку «{{ preset.name }}»">Удалить</button>
+      </form>
+    </li>
+  {% empty %}
+    <li>Сохраните поиск и фильтры с нужной вкладки коллекции.</li>
+  {% endfor %}
+</ul>
+{% endblock %}

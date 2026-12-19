@@ -1,0 +1,11 @@
+<details>
+  <summary>Сохранить подборку</summary>
+  <form method="post" action="{% url 'coin_collection_presets' %}" class="coin-collection__form">
+    {% csrf_token %}
+    <input type="hidden" name="target" value="{{ target }}">
+    <input type="hidden" name="query" value="{{ preset_query }}">
+    <label for="preset-name">Название подборки</label>
+    <input id="preset-name" name="name" type="text" maxlength="80" required>
+    <button class="coin-collection__button" type="submit" name="action" value="save">Сохранить</button>
+  </form>
+</details>

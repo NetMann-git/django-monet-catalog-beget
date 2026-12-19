@@ -8,6 +8,9 @@
 {% block content %}
 <h1>Моя коллекция</h1>
 {% include "coins/_collection_tabs.html" %}
+{% if not quick_entry %}
+{% include "coins/_collection_save_preset.html" with target="coin_collection" preset_query=query %}
+{% endif %}
 {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
 <div class="coin-collection__notice" role="status" data-collection-notice></div>
 {% include "coins/_collection_checklist.html" %}
