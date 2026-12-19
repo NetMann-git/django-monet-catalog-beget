@@ -3,7 +3,7 @@
 {% block extra_head %}
 {{ block.super }}
 <script src="{% static 'products/js/coin-collection-filters.js' %}?v=182" defer></script>
-<script src="{% static 'products/js/coin-collection-inventory.js' %}?v=246" defer></script>
+<script src="{% static 'products/js/coin-collection-inventory.js' %}?v=260" defer></script>
 {% endblock %}
 {% block title %}Мои экземпляры{% endblock %}
 {% block content %}
@@ -194,6 +194,9 @@
                   {% elif specimen.intent == "sale" %}
                     <a href="{% url 'coin_collection_specimen' specimen.pk %}?record_sale=1#record-sale">Продан</a>
                   {% endif %}
+                {% endif %}
+                {% if not purchases %}
+                  {% include "coins/_collection_inventory_photos.html" %}
                 {% endif %}
                 {% if specimen.sold_on %}
                   <span>Продан</span>

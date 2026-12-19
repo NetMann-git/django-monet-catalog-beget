@@ -1,0 +1,30 @@
+{% load l10n %}
+<details class="coin-collection__remove"{% if specimen.pk == photo_specimen_id %} open{% endif %}>
+  <summary>{% if specimen.preview_sides %}Добавить или заменить фото{% else %}Добавить фото{% endif %}</summary>
+  <form method="post" enctype="multipart/form-data" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"
+        class="coin-collection__form" data-inventory-photos>
+    {% csrf_token %}
+    <input type="hidden" name="action" value="upload_specimen_photos">
+    <input type="hidden" name="specimen_id" value="{{ specimen.pk|unlocalize }}">
+    <p>Экземпляр №{{ specimen.pk|unlocalize }} · JPEG, PNG или WebP, до 8 МБ на фото</p>
+    {% for side, label in photo_sides %}
+      <div>
+        <label for="inventory-photo-{{ specimen.pk|unlocalize }}-{{ side }}">{{ label }}</label>
+        {% for existing_side, existing_label in specimen.preview_sides %}
+          {% if existing_side == side %}
+            <img class="coin-collection__specimen-preview" src="{% url 'coin_collection_specimen_photo' specimen.pk side %}"
+                 alt="{{ existing_label }} экземпляра №{{ specimen.pk|unlocalize }}" width="40" height="40" loading="lazy"
+                 data-existing-photo>
+          {% endif %}
+        {% endfor %}
+        <img class="coin-collection__specimen-preview" alt="Предпросмотр: {{ label }}" width="40" height="40"
+             data-photo-preview hidden>
+        <input id="inventory-photo-{{ specimen.pk|unlocalize }}-{{ side }}" type="file" name="{{ side }}"
+               accept="image/jpeg,image/png,image/webp">
+      </div>
+    {% endfor %}
+    {% if specimen.pk == photo_specimen_id %}<div data-inventory-photo-errors>{{ photo_form.errors }}</div>{% endif %}
+    <p role="status" data-inventory-photo-status hidden></p>
+    <button class="coin-collection__button" type="submit">Сохранить фото</button>
+  </form>
+</details>

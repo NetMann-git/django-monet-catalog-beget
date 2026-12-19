@@ -304,28 +304,55 @@ class SpecimenPhotoForm(forms.Form):
 
     def clean_photo(self):
         upload = self.cleaned_data["photo"]
-        if upload.size > MAX_PHOTO_BYTES:
-            raise forms.ValidationError("Размер файла должен быть не больше 8 МБ.")
+        return clean_specimen_photo(upload)
 
-        data = upload.read(MAX_PHOTO_BYTES + 1)
-        if len(data) > MAX_PHOTO_BYTES:
-            raise forms.ValidationError("Размер файла должен быть не больше 8 МБ.")
 
-        try:
-            with Image.open(BytesIO(data), formats=list(PHOTO_CONTENT_TYPES)) as image:
-                if image.width * image.height > MAX_PHOTO_PIXELS:
-                    raise forms.ValidationError("Разрешение должно быть не больше 25 мегапикселей.")
-                if getattr(image, "is_animated", False):
-                    raise forms.ValidationError("Выберите фотографию без анимации.")
-                content_type = PHOTO_CONTENT_TYPES[image.format]
-                image.verify()
-            with Image.open(BytesIO(data), formats=list(PHOTO_CONTENT_TYPES)) as image:
-                image.load()
-        except Image.DecompressionBombError as error:
-            raise forms.ValidationError("Разрешение должно быть не больше 25 мегапикселей.") from error
-        except (OSError, EOFError, SyntaxError, ValueError) as error:
-            raise forms.ValidationError("Загрузите исправную фотографию JPEG, PNG или WebP.") from error
-        return data, content_type
+def clean_specimen_photo(upload):
+    if upload.size > MAX_PHOTO_BYTES:
+        raise forms.ValidationError("Размер файла должен быть не больше 8 МБ.")
+
+    data = upload.read(MAX_PHOTO_BYTES + 1)
+    if len(data) > MAX_PHOTO_BYTES:
+        raise forms.ValidationError("Размер файла должен быть не больше 8 МБ.")
+
+    try:
+        with Image.open(BytesIO(data), formats=list(PHOTO_CONTENT_TYPES)) as image:
+            if image.width * image.height > MAX_PHOTO_PIXELS:
+                raise forms.ValidationError("Разрешение должно быть не больше 25 мегапикселей.")
+            if getattr(image, "is_animated", False):
+                raise forms.ValidationError("Выберите фотографию без анимации.")
+            content_type = PHOTO_CONTENT_TYPES[image.format]
+            image.verify()
+        with Image.open(BytesIO(data), formats=list(PHOTO_CONTENT_TYPES)) as image:
+            image.load()
+    except Image.DecompressionBombError as error:
+        raise forms.ValidationError("Разрешение должно быть не больше 25 мегапикселей.") from error
+    except (OSError, EOFError, SyntaxError, ValueError) as error:
+        raise forms.ValidationError("Загрузите исправную фотографию JPEG, PNG или WebP.") from error
+    return data, content_type
+
+
+class InventoryPhotoForm(forms.Form):
+    specimen_id = forms.IntegerField(min_value=1, max_value=2**63 - 1)
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        for side, label in CoinSpecimenPhoto.Side.choices:
+            self.fields[side] = forms.FileField(label=label, required=False)
+
+    def clean(self):
+        data = super().clean()
+        has_photo = False
+        for side in CoinSpecimenPhoto.Side.values:
+            if upload := data.get(side):
+                has_photo = True
+                try:
+                    data[side] = clean_specimen_photo(upload)
+                except forms.ValidationError as error:
+                    self.add_error(side, error)
+        if not has_photo and not self.errors:
+            raise forms.ValidationError("Выберите хотя бы одну фотографию.")
+        return data
 
 
 class SpecimenSaleForm(forms.ModelForm):
@@ -921,6 +948,30 @@ def inventory(request):
     editing_id = None
     purchases = params.get("view") == "purchases"
     sales = params.get("view") == "sales"
+    photo_form = None
+    photo_specimen_id = None
+    upload_photos = request.POST.get("action") == "upload_specimen_photos"
+    if upload_photos:
+        if purchases or sales or not filters.is_valid():
+            return HttpResponseBadRequest()
+        photo_form = InventoryPhotoForm(request.POST, request.FILES)
+        valid_photos = photo_form.is_valid()
+        photo_specimen_id = photo_form.cleaned_data.get("specimen_id")
+        if photo_specimen_id is None:
+            return HttpResponseBadRequest()
+        scoped = specimens.select_related(None)
+        if valid_photos:
+            with transaction.atomic():
+                specimen = get_object_or_404(scoped.select_for_update(), pk=photo_specimen_id)
+                count = 0
+                for side in CoinSpecimenPhoto.Side.values:
+                    if photo := photo_form.cleaned_data.get(side):
+                        image, content_type = photo
+                        specimen.photos.update_or_create(side=side, defaults={"image": image, "content_type": content_type})
+                        count += 1
+            messages.success(request, f"Фото сохранено: {count}.")
+            return redirect(reverse("coin_collection_inventory") + "?" + params.urlencode())
+        get_object_or_404(scoped, pk=photo_specimen_id)
     bulk_specimen_form = BulkSpecimenForm(auto_id="bulk-%s") if not purchases and not sales else None
     bulk_specimen_selected = set()
     bulk_specimen_action = request.POST.get("action") in {"storage_location", "intent"}
@@ -961,7 +1012,7 @@ def inventory(request):
                 specimen.save(update_fields=[*changed_fields, "updated_at"])
             messages.success(request, "Данные покупки сохранены.")
             return redirect(reverse("coin_collection_inventory") + "?" + params.urlencode())
-    elif request.method == "POST" and not bulk_specimen_action:
+    elif request.method == "POST" and not (bulk_specimen_action or upload_photos):
         if not bulk_enabled or not filters.is_valid():
             return HttpResponseBadRequest()
         bulk_form = BulkPurchaseCurrencyForm(request.POST)
@@ -1036,6 +1087,9 @@ def inventory(request):
         "tab_query": collection_tab_query(params), "purchases": purchases, "sales": sales,
         "spending_by_currency": spending_by_currency, "unknown_currency_count": unknown_currency_count,
         "mode_query": mode_query.urlencode(), "unknown_currency_query": unknown_currency_query,
+        "photo_sides": CoinSpecimenPhoto.Side.choices,
+        "photo_form": photo_form,
+        "photo_specimen_id": photo_specimen_id,
         "bulk_specimen_form": bulk_specimen_form,
         "bulk_specimen_selected": bulk_specimen_selected,
         "bulk_storage_locations": storage_locations(CoinSpecimen.objects.filter(owner=request.user)) if bulk_specimen_form else (),
