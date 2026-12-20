@@ -801,3 +801,9 @@ KM# 74, KM# 75 и KM# 76 относятся к коллекционным мон
 В период /coins/denmark/ucoin-45/ добавлены 19 регулярных и 48 юбилейных типов.
 Данные находятся в denmark-margrethe-ii-1989-2024.json, фотографии —
 в media/coins/denmark/margrethe-ii-1989-2024/.
+
+## Шаг 287 · Дания, Королева Маргрете II, 1973–1989
+
+В период /coins/denmark/ucoin-98/ добавлены 6 регулярных типов и 1 юбилейный тип.
+Данные находятся в denmark-margrethe-ii-1973-1989.json, фотографии —
+в media/coins/denmark/margrethe-ii-1973-1989/.
