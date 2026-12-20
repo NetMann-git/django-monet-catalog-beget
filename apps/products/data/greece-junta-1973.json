@@ -1,0 +1,464 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "greece",
+      "period": "ucoin-196",
+      "currency": "greek-drachma",
+      "denomination": "10-lepta",
+      "catalog_number": "KM# 103",
+      "fields": {
+        "category": "1",
+        "title": "10 лепт · Трезубец · 1973",
+        "source_url": "https://en.ucoin.net/coin/greece-10-lepta-1973/?tid=27034",
+        "issue_range": "1973",
+        "metal": "Алюминий",
+        "weight_g": "1.1",
+        "diameter_mm": "20",
+        "thickness_mm": "1.68",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Феникс восстаёт из пламени. Внизу год чеканки.",
+        "obverse_legend": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1973",
+        "obverse_designer": "Яннис Стинис",
+        "reverse_description": "Трезубец между двумя дельфинами.",
+        "reverse_legend": "10 ΛΕΠΤΑ"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 лепт · Трезубец · 1973",
+            "mintage_unc": 9998000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж UNC по uCoin. В Numista указано 15 134 472."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/423924A_d92cb3dd-980e-417f-9e24-f90479cc5ea0.jpg",
+          "terms_url": "https://www.numiscorner.com/products/423924-coin-greece-10-lepta-1973-au-50-53-aluminum-km-103",
+          "credit": "NumisCorner",
+          "path": "coins/greece/junta-1973/km-103-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/423924R_f7fb6e61-3939-4bbe-ab92-3cf98cb6fc8e.jpg",
+          "terms_url": "https://www.numiscorner.com/products/423924-coin-greece-10-lepta-1973-au-50-53-aluminum-km-103",
+          "credit": "NumisCorner",
+          "path": "coins/greece/junta-1973/km-103-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-196",
+      "currency": "greek-drachma",
+      "denomination": "20-lepta",
+      "catalog_number": "KM# 105",
+      "fields": {
+        "category": "1",
+        "title": "20 лепт · Оливковая ветвь · 1973",
+        "source_url": "https://en.ucoin.net/coin/greece-20-lepta-1973/?tid=27035",
+        "issue_range": "1973",
+        "metal": "Алюминий",
+        "weight_g": "1.3",
+        "diameter_mm": "22",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Феникс восстаёт из пламени. Внизу год чеканки.",
+        "obverse_legend": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1973",
+        "obverse_designer": "Яннис Стинис",
+        "reverse_description": "Оливковая ветвь с плодами.",
+        "reverse_legend": "20 ΛΕΠΤΑ"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 лепт · Оливковая ветвь · 1973",
+            "mintage_unc": 12354000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж UNC по uCoin. В Numista указано 15 265 797."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-lepta-phoenix-without-soldier-1973-greece-o-52857.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-lepta-phoenix-without-soldier-km-105-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-105-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-lepta-phoenix-without-soldier-1973-greece-r-52857.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-lepta-phoenix-without-soldier-km-105-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-105-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-196",
+      "currency": "greek-drachma",
+      "denomination": "50-lepta",
+      "catalog_number": "KM# 106",
+      "fields": {
+        "category": "1",
+        "title": "50 лепт · Пальметта · 1973",
+        "source_url": "https://en.ucoin.net/coin/greece-50-lepta-1973/?tid=27045",
+        "issue_range": "1973",
+        "metal": "Медно-цинково-никелевый сплав",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "thickness_mm": "1.4",
+        "shape": "Круглая",
+        "edge": "Рифлёный",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Феникс восстаёт из пламени. Внизу год чеканки.",
+        "obverse_legend": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1973",
+        "obverse_designer": "Яннис Стинис",
+        "reverse_description": "Орнамент в форме пальметты.",
+        "reverse_legend": "50 ΛΕΠΤΑ"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 лепт · Пальметта · 1973",
+            "mintage_unc": 44654000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж UNC по uCoin. В Numista указано 55 231 898."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-lepta-phoenix-1973-greece-o-52855.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-lepta-p-km-106-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-106-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-lepta-phoenix-1973-greece-r-52855.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-lepta-p-km-106-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-106-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-196",
+      "currency": "greek-drachma",
+      "denomination": "1-drachma",
+      "catalog_number": "KM# 107",
+      "fields": {
+        "category": "1",
+        "title": "1 драхма · Сова · 1973",
+        "source_url": "https://en.ucoin.net/coin/greece-1-drachma-1973/?tid=27046",
+        "issue_range": "1973",
+        "metal": "Медно-цинково-никелевый сплав",
+        "weight_g": "3.96",
+        "diameter_mm": "21",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "edge": "Рифлёный",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Феникс восстаёт из пламени. Внизу год чеканки.",
+        "obverse_legend": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1973",
+        "obverse_designer": "Яннис Стинис",
+        "reverse_description": "Сова по образцу древнеафинской монеты.",
+        "reverse_legend": "1 ΔΡΑΧΜΗ"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Сова · 1973",
+            "mintage_unc": 36852000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж UNC по uCoin. В Numista указано 45 218 431."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/1-drachma-owl-1973-greece-o-52853.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-1-drachma-owl-km-107-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-107-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/1-drachma-owl-1973-greece-r-52853.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-1-drachma-owl-km-107-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-107-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-196",
+      "currency": "greek-drachma",
+      "denomination": "2-drachmas",
+      "catalog_number": "KM# 108",
+      "fields": {
+        "category": "1",
+        "title": "2 драхмы · Сова · 1973",
+        "source_url": "https://en.ucoin.net/coin/greece-2-drachmas-1973/?tid=27047",
+        "issue_range": "1973",
+        "metal": "Медно-цинково-никелевый сплав",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "edge": "Рифлёный",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Феникс восстаёт из пламени. Внизу год чеканки.",
+        "obverse_legend": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1973",
+        "obverse_designer": "Яннис Стинис",
+        "reverse_description": "Сова по образцу древнеафинской монеты.",
+        "reverse_legend": "2 ΔΡΑΧΜΑΙ"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Сова · 1973",
+            "mintage_unc": 40390000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж UNC по uCoin. В Numista указано 51 163 812."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmai-owl-1973-greece-o-52849.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmai-owl-km-108-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-108-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmai-owl-1973-greece-r-52849.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmai-owl-km-108-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-108-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-196",
+      "currency": "greek-drachma",
+      "denomination": "5-drachmas",
+      "catalog_number": "KM# 109",
+      "fields": {
+        "category": "1",
+        "title": "5 драхм · Пегас · 1973",
+        "source_url": "https://en.ucoin.net/coin/greece-5-drachmas-1973/?tid=27048",
+        "issue_range": "1973",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "9.1",
+        "diameter_mm": "25",
+        "thickness_mm": "2.44",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Феникс восстаёт из пламени. Внизу год чеканки.",
+        "obverse_legend": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1973",
+        "obverse_designer": "Яннис Стинис",
+        "reverse_description": "Крылатый конь Пегас.",
+        "reverse_legend": "5 ΔΡΑΧΜΑΙ"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "KM# 109.1 · ΔΡΑΧΜΑΙ",
+          "fields": {
+            "title": "5 драхм · Пегас · 1973",
+            "mintage_unc": 29948000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin приводит общий для KM# 109 тираж 29 948 000 и подтверждает BU без количества. Numista указывает 13 931 000 для KM# 109.1. Общий тираж в таблице внесён один раз."
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "KM# 109.2 · ΔΡΑΧΜΑ",
+          "fields": {
+            "title": "5 драхм · Пегас · 1973 · без конечной Ι",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Разновидность с надписью ΔΡΑΧΜΑ без конечной Ι, по Numista. Отдельный тираж не указан. Типовое фото показывает KM# 109.1."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmai-phoenix-1973-greece-o-52845.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmai-phoenix-km-109-1-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-109-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Фото разновидности KM# 109.1."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmai-phoenix-1973-greece-r-52845.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmai-phoenix-km-109-1-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-109-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Фото разновидности KM# 109.1."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-196",
+      "currency": "greek-drachma",
+      "denomination": "10-drachmas",
+      "catalog_number": "KM# 110",
+      "fields": {
+        "category": "1",
+        "title": "10 драхм · Пегас · 1973",
+        "source_url": "https://en.ucoin.net/coin/greece-10-drachmas-1973/?tid=27049",
+        "issue_range": "1973",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "7.5",
+        "diameter_mm": "26",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "edge": "Рифлёный",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Феникс восстаёт из пламени. Внизу год чеканки.",
+        "obverse_legend": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1973",
+        "obverse_designer": "Яннис Стинис",
+        "reverse_description": "Крылатый конь Пегас.",
+        "reverse_legend": "10 ΔΡΑΧΜΑΙ"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Пегас · 1973",
+            "mintage_unc": 16874000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж UNC по uCoin. В Numista указано 6 456 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmai-phoenix-1973-greece-o-52839.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmai-phoenix-km-110-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-110-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmai-phoenix-1973-greece-r-52839.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmai-phoenix-km-110-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-110-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-196",
+      "currency": "greek-drachma",
+      "denomination": "20-drachmas",
+      "catalog_number": "KM# 112",
+      "fields": {
+        "category": "1",
+        "title": "20 драхм · Афина · 1973",
+        "source_url": "https://en.ucoin.net/coin/greece-20-drachmas-1973/?tid=27050",
+        "issue_range": "1973",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "11.12",
+        "diameter_mm": "29",
+        "thickness_mm": "2.32",
+        "shape": "Круглая",
+        "edge": "С надписью",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Феникс восстаёт из пламени. Внизу год чеканки.",
+        "obverse_legend": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ · 1973",
+        "obverse_designer": "Яннис Стинис",
+        "reverse_description": "Профиль Афины в шлеме.",
+        "reverse_legend": "20 ΔΡΧ.",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Афина · 1973",
+            "mintage_unc": 17058000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж UNC по uCoin. В Numista указано 10 079 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmai-regime-of-the-colonels-1973-greece-o-52836.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmai-regime-of-the-colonels-km-112-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-112-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmai-regime-of-the-colonels-1973-greece-r-52836.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmai-regime-of-the-colonels-km-112-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/junta-1973/km-112-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    }
+  ]
+}

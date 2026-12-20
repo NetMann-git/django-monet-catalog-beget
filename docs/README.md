@@ -759,3 +759,9 @@ sync273 рядом с public_html. Можно задать MOONETA_SYNC_CLIENT_D
 В период /coins/greece/ucoin-33/ добавлены 19 регулярных и 15 юбилейных типов.
 Данные находятся в greece-third-republic-1976-2002.json, фотографии —
 в media/coins/greece/third-republic-1976-2002/.
+
+## Шаг 280 · Греция, Хунта (1973), 1973–1973
+
+В период /coins/greece/ucoin-196/ добавлены 8 регулярных типов и 9 записей о выпусках
+с учётом двух разновидностей 5 драхм. Данные находятся в greece-junta-1973.json,
+фотографии — в media/coins/greece/junta-1973/.
