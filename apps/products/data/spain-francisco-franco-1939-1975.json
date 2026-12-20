@@ -1,0 +1,1924 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "5-centimos",
+      "catalog_number": "KM# 765",
+      "fields": {
+        "title": "5 сентимо · Иберийский всадник · 1940–1953",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-5-centimos-1940-1953/?tid=14337",
+        "issue_range": "1940–1953",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Мелкие насечки",
+        "weight_g": "1.2",
+        "diameter_mm": "20",
+        "thickness_mm": "1.71",
+        "obverse_description": "Иберийский всадник.",
+        "description": "Тираж для вариантов легенды приведён один раз за год."
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "",
+          "fields": {
+            "title": "5 сентимо · Иберийский всадник · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 31573000
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Мадрид",
+          "variety": "",
+          "fields": {
+            "title": "5 сентимо · Иберийский всадник · 1945",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 221500000
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Мадрид",
+          "variety": "",
+          "fields": {
+            "title": "5 сентимо · Иберийский всадник · 1941",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 202107000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Мадрид",
+          "variety": "PLUS",
+          "fields": {
+            "title": "5 сентимо · Иберийский всадник · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 175000000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Мадрид",
+          "variety": "PLVS",
+          "fields": {
+            "title": "5 сентимо · Иберийский всадник · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum4-espana-5-centimos-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-765-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/4-5-centimos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum4-espana-5-centimos-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-765-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/4-5-centimos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "10-centimos",
+      "catalog_number": "KM# 766",
+      "fields": {
+        "title": "10 сентимо · Иберийский всадник · 1940–1953",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-10-centimos-1940-1953/?tid=14375",
+        "issue_range": "1940–1953",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Мелкие насечки",
+        "weight_g": "1.9",
+        "diameter_mm": "23",
+        "thickness_mm": "2",
+        "obverse_description": "Иберийский всадник.",
+        "description": "Тираж для вариантов легенды приведён один раз за год."
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "",
+          "fields": {
+            "title": "10 сентимо · Иберийский всадник · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 865850000
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Мадрид",
+          "variety": "",
+          "fields": {
+            "title": "10 сентимо · Иберийский всадник · 1945",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 250000000
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Мадрид",
+          "variety": "PLUS · UNA",
+          "fields": {
+            "title": "10 сентимо · Иберийский всадник · 1941",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 247981000
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Мадрид",
+          "variety": "PLVS · UNA",
+          "fields": {
+            "title": "10 сентимо · Иберийский всадник · 1941",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Мадрид",
+          "variety": "PLVS · UNA",
+          "fields": {
+            "title": "10 сентимо · Иберийский всадник · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Мадрид",
+          "variety": "PLUS · UNA",
+          "fields": {
+            "title": "10 сентимо · Иберийский всадник · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 255000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum5-espana-10-centimos-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-766-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/5-10-centimos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum5-espana-10-centimos-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-766-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/5-10-centimos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "10-centimos",
+      "catalog_number": "KM# 790",
+      "fields": {
+        "title": "10 сентимо · Франсиско Франко · 1959",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-10-centimos-1959/?tid=14380",
+        "issue_range": "1959",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "0.75",
+        "diameter_mm": "18",
+        "thickness_mm": "1.4",
+        "obverse_description": "Портрет Франсиско Франко."
+      },
+      "issues": [
+        {
+          "year": 1959,
+          "mint": "Мадрид",
+          "variety": "",
+          "fields": {
+            "title": "10 сентимо · Франсиско Франко · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 900000000,
+            "mintage_proof": 101000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum6-espana-10-centimos-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-790-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/6-10-centimos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum6-espana-10-centimos-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-790-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/6-10-centimos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "50-centimos",
+      "catalog_number": "KM# 776",
+      "fields": {
+        "title": "50 сентимо · Стрелы вниз · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-50-centimos-1949/?tid=38893",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.95",
+        "obverse_description": "Якорь и название страны.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 51",
+          "fields": {
+            "title": "50 сентимо · Стрелы вниз · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 990000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum983-espana-50-centimos-flechas-invertidas-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-776-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/983-50-centimos-inverted-arrows",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum983-espana-50-centimos-flechas-invertidas-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-776-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/983-50-centimos-inverted-arrows",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "50-centimos",
+      "catalog_number": "KM# 777",
+      "fields": {
+        "title": "50 сентимо · Стрелы вверх · 1949–1963",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-50-centimos-1949-1963/?tid=14383",
+        "issue_range": "1949–1963",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.95",
+        "obverse_description": "Якорь и название страны.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1963,
+          "mint": "Мадрид",
+          "variety": "★ 64",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Мадрид",
+          "variety": "★ 65",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 14000000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Мадрид",
+          "variety": "★ 63",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 51",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8010000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 52",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18567000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 53",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 17500000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 54",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 37000000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 56",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 38000000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 62",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 31000000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ E-51",
+          "fields": {
+            "title": "50 сентимо · Стрелы вверх · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum984-espana-50-centimos-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-777-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/984-50-centimos-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum984-espana-50-centimos-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-777-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/984-50-centimos-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "50-centimos",
+      "catalog_number": "KM# 795",
+      "fields": {
+        "title": "50 сентимо · Франсиско Франко · 1966",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-50-centimos-1966/?tid=14401",
+        "issue_range": "1966",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "1.1",
+        "diameter_mm": "20.1",
+        "thickness_mm": "1.5",
+        "obverse_description": "Портрет Франсиско Франко.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 68",
+          "fields": {
+            "title": "50 сентимо · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 100000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 70",
+          "fields": {
+            "title": "50 сентимо · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по Numista, № 792.",
+            "mintage_proof": 6000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 71",
+          "fields": {
+            "title": "50 сентимо · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 99000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 74",
+          "fields": {
+            "title": "50 сентимо · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 23000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 75",
+          "fields": {
+            "title": "50 сентимо · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 75000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 69",
+          "fields": {
+            "title": "50 сентимо · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 72",
+          "fields": {
+            "title": "50 сентимо · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2283000,
+            "mintage_proof": 30000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 73",
+          "fields": {
+            "title": "50 сентимо · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000,
+            "mintage_proof": 25000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 67",
+          "fields": {
+            "title": "50 сентимо · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 80000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum985-445021-espana-50-centimos-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-795-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/985-50-cents-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum985-445021-espana-50-centimos-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-795-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/985-50-cents-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "1-peseta",
+      "catalog_number": "KM# 767",
+      "fields": {
+        "title": "1 песета · Герб Испании · 1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-1-peseta-1944/?tid=14427",
+        "issue_range": "1944",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "3.5",
+        "diameter_mm": "21",
+        "thickness_mm": "1.35",
+        "obverse_description": "Герб Испании."
+      },
+      "issues": [
+        {
+          "year": 1944,
+          "mint": "Мадрид",
+          "variety": "",
+          "fields": {
+            "title": "1 песета · Герб Испании · 1944",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 150000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1826-espana-1-peseta-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-767-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1826-1-peseta",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1826-espana-1-peseta-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-767-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1826-1-peseta",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "1-peseta",
+      "catalog_number": "KM# 775",
+      "fields": {
+        "title": "1 песета · Франсиско Франко · 1946–1963",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-1-peseta-1946-1963/?tid=14428",
+        "issue_range": "1946–1963",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "3.5",
+        "diameter_mm": "21",
+        "thickness_mm": "1.35",
+        "obverse_description": "Портрет Франсиско Франко.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Мадрид",
+          "variety": "★ 48",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1946",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 5000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Мадрид",
+          "variety": "★ 48",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1947",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Мадрид",
+          "variety": "★ 49",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1947",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 27600000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Мадрид",
+          "variety": "★ 50",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1947",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Мадрид",
+          "variety": "★ 51",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1947",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 9185000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Мадрид",
+          "variety": "★ 52",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1947",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 19195000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Мадрид",
+          "variety": "★ 53",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1947",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 34000000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Мадрид",
+          "variety": "★ 54",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1947",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Мадрид",
+          "variety": "★ 56",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1947",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Мадрид",
+          "variety": "★ E-51",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1947",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 5000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 54",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1953",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 40272000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 56",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1953",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 118000000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 60",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1953",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 45160000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 61",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1953",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 25830000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 62",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1953",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 66252000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 63",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1953",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 37000000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Мадрид",
+          "variety": "★ 63",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1963",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 36000000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Мадрид",
+          "variety": "★ 64",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1963",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 80000000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Мадрид",
+          "variety": "★ 65",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1963",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 70000000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Мадрид",
+          "variety": "★ 66",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1963",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 63000000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Мадрид",
+          "variety": "★ 67",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1963",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 11300000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1843-espana-1-peseta-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-775-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1843-1-peseta-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1843-espana-1-peseta-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-775-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1843-1-peseta-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "1-peseta",
+      "catalog_number": "KM# 796",
+      "fields": {
+        "title": "1 песета · Франсиско Франко · 1966",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-1-peseta-1966/?tid=14431",
+        "issue_range": "1966",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "3.5",
+        "diameter_mm": "21",
+        "thickness_mm": "1.35",
+        "obverse_description": "Портрет Франсиско Франко.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 67",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 59000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 68",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 120000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 69",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 120000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 70",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 75000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 71",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 115267308
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 72",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 106018000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 73",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 116000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 74",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 181000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 75",
+          "fields": {
+            "title": "1 песета · Франсиско Франко · 1966",
+            "mintage_note": "Тираж по World Coins Catalog. Для 1953 ★ 61 — по uCoin и World Coin Shop.",
+            "mintage_unc": 228245000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1844-espana-1-peseta-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-796-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1844-1-peseta",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1844-espana-1-peseta-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-796-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1844-1-peseta",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "2-5-pesetas",
+      "catalog_number": "KM# 785",
+      "fields": {
+        "title": "2½ песеты · Франсиско Франко · 1953",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-2-1-2-pesetas-1953/?tid=14432",
+        "issue_range": "1953",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "7.1",
+        "diameter_mm": "25.3",
+        "thickness_mm": "2.2",
+        "obverse_description": "Портрет Франсиско Франко.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 56",
+          "fields": {
+            "title": "2½ песеты · Франсиско Франко · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 30322000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 54",
+          "fields": {
+            "title": "2½ песеты · Франсиско Франко · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22729000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 71",
+          "fields": {
+            "title": "2½ песеты · Франсиско Франко · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 10000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 68",
+          "fields": {
+            "title": "2½ песеты · Франсиско Франко · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 1000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 70",
+          "fields": {
+            "title": "2½ песеты · Франсиско Франко · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Мадрид",
+          "variety": "★ 69",
+          "fields": {
+            "title": "2½ песеты · Франсиско Франко · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum986-92799-espana-250-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-785-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/986-250-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum986-92799-espana-250-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-785-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/986-250-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "5-pesetas",
+      "catalog_number": "KM# 778",
+      "fields": {
+        "title": "5 песет · Франсиско Франко · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-5-pesetas-1949/?tid=14462",
+        "issue_range": "1949",
+        "metal": "Никель",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "15",
+        "diameter_mm": "32",
+        "thickness_mm": "2.5",
+        "obverse_description": "Портрет Франсиско Франко.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 49",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 612000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 50",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21000000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 19-51",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 145000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ 52",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 200000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Мадрид",
+          "variety": "★ E-51",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum987-333047-espana-5-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-778-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/987-5-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum987-333047-espana-5-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-778-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/987-5-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "5-pesetas",
+      "catalog_number": "KM# 786",
+      "fields": {
+        "title": "5 песет · Франсиско Франко · 1957",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-5-pesetas-1957/?tid=14463",
+        "issue_range": "1957",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "5.7",
+        "diameter_mm": "23",
+        "thickness_mm": "1.8",
+        "obverse_description": "Портрет Франсиско Франко.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 65",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 71",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 77000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 66",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 28000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 58",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 13000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 61",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 78992000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 60",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 26000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 67",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 64",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 51000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 68",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 75",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 139047000,
+            "mintage_proof": 25000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 69",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 40000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 63",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 59",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 107000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 70",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 43000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 73",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 78000000,
+            "mintage_proof": 25000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 62",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 40963000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 72",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 70000000,
+            "mintage_proof": 30000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 74",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 100000000,
+            "mintage_proof": 23000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "BA",
+          "fields": {
+            "title": "5 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 43000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1838-898009-espana-5-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-786-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1838-5-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1838-898009-espana-5-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-786-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1838-5-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "25-pesetas",
+      "catalog_number": "KM# 787",
+      "fields": {
+        "title": "25 песет · Франсиско Франко · 1957",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-25-pesetas-1957/?tid=14466",
+        "issue_range": "1957",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Надпись «UNA GRANDE LIBRE»",
+        "weight_g": "8.6",
+        "diameter_mm": "26.6",
+        "thickness_mm": "2.15",
+        "obverse_description": "Портрет Франсиско Франко.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 70",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 58",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8635000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 72",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4733000,
+            "mintage_proof": 23000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 71",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7800000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 65",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 68",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 66",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 64",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 42200000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 69",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 73",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 28000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 67",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 75",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10270000,
+            "mintage_proof": 25000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 59",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 42185000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 74",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000,
+            "mintage_proof": 25000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 61",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24120000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "BA",
+          "fields": {
+            "title": "25 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 43000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1839-271717-espana-25-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-787-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1839-25-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1839-271717-espana-25-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-787-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1839-25-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "50-pesetas",
+      "catalog_number": "KM# 788",
+      "fields": {
+        "title": "50 песет · Франсиско Франко · 1957",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-50-pesetas-1957/?tid=14467",
+        "issue_range": "1957",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Надпись «UNA GRANDE LIBRE» или «UNA LIBRE GRANDE»",
+        "weight_g": "12.4",
+        "diameter_mm": "30",
+        "thickness_mm": "2.4",
+        "obverse_description": "Портрет Франсиско Франко.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 58 · UNA LIBRE GRANDE",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 59",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 28000000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 58 · UNA GRANDE LIBRE",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21471000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 68",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 1000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 69",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 70",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 19000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 71",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4400000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 74",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 23000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 72",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тираж Proof по Numista, № 1884.",
+            "mintage_proof": 30000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 73",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тираж Proof по Numista, № 1884.",
+            "mintage_proof": 25000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 75",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 75000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 67",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 850000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "★ 60",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24845000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Мадрид",
+          "variety": "BA",
+          "fields": {
+            "title": "50 песет · Франсиско Франко · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 43000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1840-769128-espana-50-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-788-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1840-50-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1840-769128-espana-50-pesetas-francisco-franco-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-788-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1840-50-pesetas-francisco-franco",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-112",
+      "currency": "spanish-peseta",
+      "denomination": "100-pesetas",
+      "catalog_number": "KM# 797",
+      "fields": {
+        "title": "100 песет · Франсиско Франко · 1966",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-100-pesetas-1966/?tid=14468",
+        "issue_range": "1966",
+        "metal": "Серебро 800 пробы",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Надпись «UNA GRANDE LIBRE»",
+        "weight_g": "19",
+        "diameter_mm": "34",
+        "thickness_mm": "2.4",
+        "obverse_description": "Портрет Франсиско Франко.",
+        "description": "Год выпуска соответствует основной дате монеты. Дата в звезде или специальный знак указаны в разновидности."
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 68",
+          "fields": {
+            "title": "100 песет · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 66",
+          "fields": {
+            "title": "100 песет · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15045000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 67",
+          "fields": {
+            "title": "100 песет · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 69",
+          "fields": {
+            "title": "100 песет · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Мадрид",
+          "variety": "★ 70",
+          "fields": {
+            "title": "100 песет · Франсиско Франко · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1841-espana-100-pesetas-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-797-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1841-100-pesetas",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1841-espana-100-pesetas-sf.webp",
+          "path": "coins/spain/francisco-franco-1939-1975/km-797-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1841-100-pesetas",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    }
+  ]
+}

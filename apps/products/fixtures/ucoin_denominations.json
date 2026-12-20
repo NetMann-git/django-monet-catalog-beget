@@ -6108,5 +6108,60 @@
         "source": "https://en.ucoin.net/catalog/?country=spain&period=67&type=1"
       }
     ]
+  },
+  {
+    "country_slug": "spain",
+    "period_slug": "ucoin-112",
+    "currency": {
+      "slug": "spanish-peseta",
+      "name": "Испанская песета"
+    },
+    "denominations": [
+      {
+        "slug": "5-centimos",
+        "name": "5 сентимо",
+        "source": "https://en.ucoin.net/catalog/?country=spain&period=112"
+      },
+      {
+        "slug": "10-centimos",
+        "name": "10 сентимо",
+        "source": "https://en.ucoin.net/catalog/?country=spain&period=112"
+      },
+      {
+        "slug": "50-centimos",
+        "name": "50 сентимо",
+        "source": "https://en.ucoin.net/catalog/?country=spain&period=112"
+      },
+      {
+        "slug": "1-peseta",
+        "name": "1 песета",
+        "source": "https://en.ucoin.net/catalog/?country=spain&period=112"
+      },
+      {
+        "slug": "2-5-pesetas",
+        "name": "2½ песеты",
+        "source": "https://en.ucoin.net/catalog/?country=spain&period=112"
+      },
+      {
+        "slug": "5-pesetas",
+        "name": "5 песет",
+        "source": "https://en.ucoin.net/catalog/?country=spain&period=112"
+      },
+      {
+        "slug": "25-pesetas",
+        "name": "25 песет",
+        "source": "https://en.ucoin.net/catalog/?country=spain&period=112"
+      },
+      {
+        "slug": "50-pesetas",
+        "name": "50 песет",
+        "source": "https://en.ucoin.net/catalog/?country=spain&period=112"
+      },
+      {
+        "slug": "100-pesetas",
+        "name": "100 песет",
+        "source": "https://en.ucoin.net/catalog/?country=spain&period=112"
+      }
+    ]
   }
 ]
