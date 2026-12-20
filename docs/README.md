@@ -747,3 +747,9 @@ sync273 рядом с public_html. Можно задать MOONETA_SYNC_CLIENT_D
 В период /coins/italy/ucoin-69/ добавлены 20 регулярных и 23 юбилейных типа
 монет итальянской лиры. Данные находятся в italy-republic-1946-2001.json,
 изображения — в media/coins/italy/republic-1946-2001/.
+
+## Шаг 278 · Италия, король Виктор Эммануил III, 1900–1946
+
+В период /coins/italy/ucoin-102/ добавлены 56 регулярных и 8 юбилейных типов.
+Данные находятся в italy-victor-emmanuel-iii-1900-1946.json, изображения —
+в media/coins/italy/victor-emmanuel-iii-1900-1946/.

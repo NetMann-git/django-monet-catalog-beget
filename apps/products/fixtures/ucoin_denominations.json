@@ -5068,5 +5068,85 @@
         "source": "https://en.ucoin.net/catalog/?country=italy&period=69"
       }
     ]
+  },
+  {
+    "country_slug": "italy",
+    "period_slug": "ucoin-102",
+    "currency": {
+      "slug": "italian-lira",
+      "name": "Итальянская лира"
+    },
+    "denominations": [
+      {
+        "slug": "1-centesimo",
+        "name": "1 чентезимо",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "2-centesimi",
+        "name": "2 чентезими",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "5-centesimi",
+        "name": "5 чентезими",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "10-centesimi",
+        "name": "10 чентезими",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "20-centesimi",
+        "name": "20 чентезими",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "25-centesimi",
+        "name": "25 чентезими",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "50-centesimi",
+        "name": "50 чентезими",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "1-lira",
+        "name": "1 лира",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "2-lire",
+        "name": "2 лиры",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "5-lire",
+        "name": "5 лир",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "10-lire",
+        "name": "10 лир",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "20-lire",
+        "name": "20 лир",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "50-lire",
+        "name": "50 лир",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      },
+      {
+        "slug": "100-lire",
+        "name": "100 лир",
+        "source": "https://en.ucoin.net/catalog/?country=italy&period=102"
+      }
+    ]
   }
 ]
