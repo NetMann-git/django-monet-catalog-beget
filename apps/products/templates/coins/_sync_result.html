@@ -8,9 +8,20 @@
 <b>Beget</b> · обновить {{ server.updated }}, добавить {{ server.added }}{% if server.repeated %} (уже применено){% endif %}<br>
 Отложено {{ local.deferred }}</p>
 {% endif %}
+{% if unified %}
+<table class="cs-summary"><thead><tr><th>Изменения</th><th>На ПК</th><th>На Beget</th><th>Конфликты</th></tr></thead>
+<tbody>
+<tr><th>Новые</th>{% for s in summary %}<td>{{ s.new }}</td>{% endfor %}<td>—</td></tr>
+<tr><th>Карточки</th>{% for s in summary %}<td>{{ s.edits }}</td>{% endfor %}<td>{{ report.conflicts }}</td></tr>
+<tr><th>Фото</th>{% for s in summary %}<td>{{ s.photos }}</td>{% endfor %}<td>{{ conflicts }}</td></tr>
+</tbody></table>
+<small>Направления указаны до ручного выбора. Совпало фото · {{ equal }}.</small>
+{% if deferred or blocked %}<p class="cs-conflict">Отложено карточек · {{ deferred }}. Заблокировано фото · {{ blocked }}.</p>{% endif %}
+<p>Сначала запишем карточки, затем снимки. Перед записью каждой партии создаётся резервная копия. Если отложить экземпляр, его фото тоже будут отложены.</p>
+{% endif %}
 {% if report %}
 {% if report.photo_notice %}<p>Сейчас переносятся только карточки. Затем нажмите «Синхронизировать фото».</p>{% endif %}
-<p>Конфликтов при сверке · {{ report.conflicts }}</p>
+{% if not unified %}<p>Конфликтов при сверке · {{ report.conflicts }}</p>{% endif %}
 {% for row in report.rows %}
 {% if row.status != 'same' and row.status != 'unchanged' and row.status != 'missing_both' and row.status != 'new_both' %}
 <article>
@@ -34,5 +45,6 @@
 {% endif %}
 {% endfor %}
 {% endif %}
+{% if unified and cards %}<h3>Фотографии · {{ cards|length }}</h3>{% include "coins/_sync_photos.html" %}{% endif %}
 {% if stage == "apply" %}<p>Перед записью будут созданы резервные копии.</p>{% endif %}
-<input type="hidden" name="token" value="{{ token }}" data-next="{% if error %}preview{% elif applied %}refresh{% else %}{{ stage }}{% endif %}">
+<input type="hidden" name="token" data-done="{{ done|default:0 }}" data-total="{{ total|default:0 }}" value="{{ token }}" data-next="{% if error %}preview{% elif applied %}refresh{% else %}{{ stage }}{% endif %}">

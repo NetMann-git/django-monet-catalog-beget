@@ -437,3 +437,144 @@ class SyncApiTests(TestCase):
             self.assertContains(self.photo_step(), "Далее")
             self.assertContains(self.photo_step(page="1"), "Назад")
         self.assertFalse(self.pc.exists())
+
+    def unified(self, previous=None, **fields):
+        if previous is None:
+            return self.step(mode="all")
+        return self.step(previous.context["stage"], mode="all", token=previous.context["token"], **fields)
+
+    def test_unified_conflicts(self):
+        self.photo_setup()
+        self.coin.notes = "дома"
+        self.coin.save()
+        self.server["notes"] = "на сайте"
+        self.pc.create(side="edge", image=self.picture("red"), content_type="image/png")
+        self.remote_images["edge"] = self.picture("blue")
+        self.remote_images["reverse"] = self.picture("green")
+        page = self.web.get("/coins/collection/")
+        self.assertNotContains(page, 'id="cs-photos"')
+        self.assertContains(page, 'id="cs-progress"')
+        plan = self.unified()
+        self.assertContains(plan, "Разные снимки")
+        self.assertContains(plan, "на сайте")
+        self.assertContains(plan, "дома")
+        self.assertNotIn("apply", self.actions)
+        field = plan.context["report"]["rows"][0]["choices"][0]["key"]
+        choices = {r["field"]: "server" if r["side"] == "reverse" else "local"
+                   for r in plan.context["cards"]}
+        choices[field] = "server"
+        with patch("apps.products.coin_sync_photos.BATCH", 1):
+            first = self.unified(plan, **choices)
+            self.assertEqual(self.read()["notes"], "на сайте")
+            self.assertEqual(first.context["stage"], "batch")
+            second = self.unified(first)
+            self.assertEqual(second.context["done"], 1)
+            third = self.unified(second)
+            self.assertEqual(third.context["stage"], "verify")
+            done = self.unified(third)
+        self.assertContains(done, "Коллекция актуальна")
+        self.assertEqual(self.remote_images["edge"], self.picture("red"))
+        self.assertEqual(dict(self.pc.values_list("side", "image")), self.remote_images)
+        self.assertTrue(done["X-Last-Sync"])
+        self.actions.clear()
+        self.assertContains(self.unified(), "Коллекция актуальна")
+        self.assertNotIn("photo_part", self.actions)
+
+    def test_unified_stale_before_fields(self):
+        self.photo_setup()
+        self.server["notes"] = "тест"
+        self.remote_images["edge"] = self.picture("red")
+        plan = self.unified()
+        self.remote_images["edge"] = self.picture("blue")
+        result = self.web.post(self.url, dict(device=self.key, mode="all", stage="confirm",
+                               token=plan.context["token"], photo0="server"))
+        self.assertContains(result, "изменились")
+        self.assertNotIn("apply", self.actions)
+        self.assertEqual(self.read()["notes"], "до")
+
+    def test_unified_skip(self):
+        self.photo_setup()
+        self.remote_images["edge"] = self.picture("red")
+        plan = self.unified()
+        progress = self.unified(plan, photo0="skip")
+        self.assertEqual(progress.context["stage"], "verify")
+        result = self.unified(progress)
+        self.assertContains(result, "Остались различия")
+        self.assertFalse(self.pc.exists())
+        self.assertFalse((self.home/"last-complete.json").exists())
+
+    def test_unified_fields_only(self):
+        self.photo_setup()
+        self.server["notes"] = "тест"
+        step = self.unified(self.unified())
+        self.assertEqual(step.context["stage"], "verify")
+        self.assertContains(self.unified(step), "Коллекция актуальна")
+        self.assertEqual(self.read()["notes"], "тест")
+
+    def test_unified_new_with_photo(self):
+        from django.db import transaction
+        from uuid import uuid4
+        self.web_setup()
+        uid = uuid4()
+        raw = self.picture("purple")
+
+        def remote_with_new(key, **data):
+            with transaction.atomic():
+                CoinSpecimen.objects.filter(sync_uuid=uid).delete()
+                coin = CoinSpecimen.objects.create(owner=self.user, issue=self.issue, sync_uuid=uid)
+                coin.photos.create(side="obverse", content_type="image/png", image=raw)
+                # Keep the remote row's id and dates stable across simulated calls.
+                if not hasattr(self, "new_row"):
+                    self.new_row = CoinSpecimen.objects.values().get(pk=coin.pk)
+                else:
+                    coin.photos.all().delete()
+                    coin.delete()
+                    coin = CoinSpecimen(**self.new_row)
+                    coin.save_base(raw=True, force_insert=True)
+                    coin.photos.create(side="obverse", content_type="image/png", image=raw)
+                answer = self.remote(key, **data)
+                transaction.set_rollback(True)
+                return answer
+
+        with patch(CLI+".remote", side_effect=remote_with_new):
+            plan = self.unified()
+            self.assertEqual(len(plan.context["cards"]), 1)
+            first = self.unified(plan, photo0="server")
+            coin = CoinSpecimen.objects.get(sync_uuid=uid)
+            self.assertFalse(coin.photos.exists())
+            done = self.unified(self.unified(first))
+            self.assertContains(done, "Коллекция актуальна")
+            self.assertEqual(coin.photos.get().image, raw)
+
+    def test_unified_windows_key(self):
+        self.vault_setup()
+        saved = self.step(mode="all", remember="1")
+        self.assertEqual(saved["X-Credential"], "saved")
+        self.server["notes"] = "новая запись"
+        for stage in ("preview", "confirm", "verify"):
+            payload = dict(mode="all", saved="1", stage=stage)
+            if stage != "preview":
+                payload["token"] = response.context["token"]
+            response = self.web.post(self.url, payload)
+            self.assertNotContains(response, self.key)
+        self.assertContains(response, "Коллекция актуальна")
+        self.assertEqual(self.read()["notes"], "новая запись")
+
+    def test_unified_photo_only_recheck_and_replay(self):
+        self.photo_setup()
+        self.remote_images["edge"] = self.picture("red")
+        plan = self.unified()
+        self.server["notes"] = "после сверки"
+        response = self.web.post(self.url, dict(mode="all", device=self.key, stage="confirm",
+                                 token=plan.context["token"], photo0="server"))
+        self.assertContains(response, "устарел")
+        self.assertFalse(self.pc.exists())
+        self.server["notes"] = "до"
+        batch = self.unified(self.unified(), photo0="server")
+        self.assertEqual(batch.context["stage"], "batch")
+        verify = self.unified(batch)
+        replay = self.web.post(self.url, dict(mode="all", device=self.key, stage="batch",
+                               token=batch.context["token"]))
+        self.assertContains(replay, "устарел")
+        self.assertContains(self.unified(verify), "Коллекция актуальна")
+        self.assertEqual(self.pc.count(), 1)

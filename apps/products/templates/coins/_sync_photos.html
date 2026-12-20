@@ -1,12 +1,13 @@
-<p><b>Совпадают · {{ equal }}</b> &nbsp; Различаются · {{ total }} &nbsp; Конфликты · {{ conflicts }}</p>
+{% if not unified %}<p><b>Совпадают · {{ equal }}</b> &nbsp; Различаются · {{ total }} &nbsp; Конфликты · {{ conflicts }}</p>
 {% if blocked %}<p role="alert">Заблокировано сторон · {{ blocked }}. Сначала синхронизируйте экземпляры и проверьте соответствие выпусков.</p>{% endif %}
+{% endif %}
 {% if cards %}
 <p>Проверьте направление копирования. Для разных снимков выберите оригинал. Удаления не переносятся.</p>
 {% for card in cards %}
 <article>
 <b>{{ card.title }} · {{ card.label }}</b>
 {% if card.local and card.server %}<strong class="cs-conflict">Разные снимки</strong>{% endif %}
-<div class="cs-compare">
+{% if not unified or card.pc_image %}<div class="cs-compare">
 <div>ПК №{{ card.pc }}
 {% if card.local %}<img alt="{{ card.label }} на ПК" src="data:image/jpeg;base64,{{ card.pc_image }}"><small title="{{ card.local }}">SHA-256 · {{ card.local|slice:":10" }}</small>{% else %}<span>Нет фото</span>{% endif %}
 </div>
@@ -14,6 +15,7 @@
 {% if card.server %}<img alt="{{ card.label }} на Beget" src="data:image/jpeg;base64,{{ card.site_image }}"><small title="{{ card.server }}">SHA-256 · {{ card.server|slice:":10" }}</small>{% else %}<span>Нет фото</span>{% endif %}
 </div>
 </div>
+{% else %}<div>ПК №{{ card.pc|default:"новый" }} · Beget №{{ card.site|default:"новый" }}</div>{% endif %}
 <label>Действие · {{ card.label }}
 <select name="{{ card.field }}" required>
 {% if card.local and card.server %}<option value="">Выберите источник</option>{% endif %}
@@ -23,7 +25,7 @@
 </select></label>
 </article>
 {% endfor %}
-<p>Запись только выбранных фото этой страницы с резервной копией.</p>
+{% if not unified %}<p>Запись только выбранных фото этой страницы с резервной копией.</p>{% endif %}
 {% if page or more %}
 <p>Страница {{ page|add:1 }}. Переход сбрасывает выбор без записи.</p>
 {% if page %}<button type="button" data-page="{{ page|add:'-1' }}">Назад</button>{% endif %}

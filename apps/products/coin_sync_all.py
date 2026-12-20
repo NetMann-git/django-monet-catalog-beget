@@ -1,0 +1,162 @@
+"""One reviewed plan, sequential writes using the existing Beget API."""
+from uuid import uuid4
+
+from django.conf import settings
+from django.core.cache import cache
+from django.utils import timezone
+
+from . import coin_sync_photos as photos
+from .coin_backup import require
+from .coin_sync_photo_ui import differences, spec, transfer
+from .coin_sync_ui import build_packages, panel, without_photos
+from .management.commands import sync_coin_collection as sync
+
+STALE = "План устарел. Повторите общую сверку."
+SIDES = ("local", "server")
+
+
+def project(indexes, report):
+    # A new coin receives its actual database id only after the field import.
+    left, right = (dict(i) for i in indexes)
+    for row in report["rows"]:
+        uid = row["uuid"]
+        if row.get("defer"):
+            continue
+        for source, target in ((left, right), (right, left)):
+            if uid in source and uid not in target:
+                target[uid] = dict(source[uid], number=None, photos={})
+    return differences(left, right)
+
+
+def summary(report, rows):
+    changes = [r for r in report["rows"] if not r.get("defer")]
+    result = []
+    for side in SIDES:
+        result.append(dict(
+            new=sum(r["status"] == ("new_server" if side == "local" else "new_local") for r in changes),
+            edits=sum(any(c["action"] == "to_" + side for c in r["changes"]) for r in changes),
+            photos=sum(not row[side] for row in rows)))
+    return result
+
+
+def success(request, state, pair, count, messages, applied):
+    home = settings.MOONETA_SYNC_CLIENT_DIR
+    sync.save(home / "baseline.json", dict(users=state["users"], pair=pair))
+    when = timezone.localtime().strftime("%d.%m.%Y %H:%M")
+    sync.save(home / "last-complete.json", dict(users=state["users"], time=when))
+    response = panel(request, messages=messages, applied=applied,
+                     message=f"Коллекция актуальна. Экземпляров · {len(pair['local']['specimens'])}. Фото · {count}.")
+    response["X-Last-Sync"] = when
+    return response
+
+
+def combined(request, state, key, prefix, verified):
+    home = settings.MOONETA_SYNC_CLIENT_DIR
+    require(not (home / "pending.json").exists(), STALE)
+    user = request.user
+    users = state["users"]
+    stage = request.POST["stage"]
+
+    def remote(action, **kwargs):
+        return sync.remote(key, action=action, username=users["server"], **kwargs)
+
+    def indexes():
+        return photos.index(user), remote("photo_index")["coins"]
+
+    def advance(next_stage, payload, **context):
+        token = uuid4().hex
+        cache.set(prefix + token, (next_stage, sync.digest(sync.load(home / "baseline.json")), payload), 600)
+        return panel(request, token=token, stage=next_stage, **context)
+
+    if stage == "preview":
+        pair = verified or sync.fetch(user, users["server"], key)
+        actual = indexes()
+        snaps = dict(base_local=state["pair"]["local"], base_server=state["pair"]["server"], **pair)
+        fields = without_photos(snaps)
+        report = sync.review(sync.reconcile(fields), fields)
+        for side, index in zip(SIDES, actual):
+            require(set(index) == {r["sync_uuid"] for r in pair[side]["specimens"]}, STALE)
+        rows, equal, blocked = project(actual, report)
+        if not rows and not blocked and sync.identical(pair):
+            return success(request, state, pair, equal, [], False)
+        cards = []
+        for i, row in enumerate(rows):
+            card = dict(row, field=f"photo{i}")
+            if row["local"] and row["server"]:
+                card["pc_image"] = photos.encode(photos.source(user, spec(row, "local"), True))
+                card["site_image"] = remote("photo_get", item=spec(row, "server"), thumb=True)["image"]
+            cards.append(card)
+        data = dict(snaps=snaps, report=report, rows=rows, fingerprint=sync.digest(actual))
+        return advance("confirm", data, unified=True, report=report, cards=cards,
+                       summary=summary(report, rows), equal=equal, blocked=blocked,
+                       conflicts=sum(bool(r["local"] and r["server"]) for r in rows),
+                       deferred=sum(bool(r.get("defer")) for r in report["rows"]))
+
+    token = prefix + request.POST.get("token", "")
+    entry = cache.get(token)
+    require(entry and entry[:2] == (stage, sync.digest(state)), STALE)
+    data = entry[2]
+    if stage == "confirm":
+        packages, _ = build_packages(request, data["report"], data["snaps"], users)
+        deferred = set(packages["local"]["deferred"])
+        selected = []
+        for i, row in enumerate(data["rows"]):
+            choice = request.POST.get(f"photo{i}")
+            if choice == "skip" or row["uid"] in deferred:
+                continue
+            require(choice in SIDES and row[choice], "Выберите источник для каждой фотографии.")
+            selected.append((row, choice))
+        changed = any(p["updates"] or p["incoming"] for p in packages.values())
+        if changed:
+            sync.execute(user, "local", packages["local"])
+            reply = remote("check", package=packages["server"])
+        elif selected:
+            fresh = sync.fetch(user, users["server"], key)
+            require(all(fresh[k]["specimens"] == data["snaps"][k]["specimens"] for k in SIDES), STALE)
+        require(sync.digest(indexes()) == data["fingerprint"], photos.STALE)
+        cache.delete(token)
+        messages = []
+        if changed:
+            run = dict(users=users, packages=packages, base=sync.digest(state))
+            sync.apply_run(user, home, run, key, reply, messages.append)
+            # The field-only status is superseded by the final combined check.
+            messages = messages[:1]
+        data = dict(selected=selected, done=0, messages=messages, changed=changed)
+    elif stage == "batch":
+        cache.delete(token)
+        batch = data["selected"][data["done"]:data["done"] + photos.BATCH]
+        actual = indexes()
+        for row, origin in batch:
+            for index, side in zip(actual, SIDES):
+                coin = index.get(row["uid"])
+                require(coin and coin["issue"] == row["issue"] and
+                        coin["photos"].get(row["side"]) == row[side], photos.STALE)
+        data["messages"].extend(transfer(user, remote, batch))
+        data["done"] += len(batch)
+    elif stage == "verify":
+        cache.delete(token)
+        pair = sync.fetch(user, users["server"], key)
+        actual = indexes()
+        for row, origin in data["selected"]:
+            for index in actual:
+                coin = index.get(row["uid"])
+                require(coin and coin["issue"] == row["issue"] and
+                        coin["photos"].get(row["side"]) == row[origin], photos.STALE)
+        rows, equal, blocked = differences(*actual)
+        applied = bool(data["done"] or data["changed"])
+        messages = data["messages"]
+        if not rows and not blocked and sync.identical(pair):
+            return success(request, state, pair, equal, messages, applied)
+        remaining = without_photos(dict(base_local=state["pair"]["local"],
+                                        base_server=state["pair"]["server"], **pair))
+        report = sync.reconcile(remaining)
+        count = sum(r["status"] not in ("unchanged", "new_both", "same", "missing_both")
+                    for r in report["rows"])
+        return panel(request, applied=applied, messages=messages,
+                     message=f"Остались различия. Экземпляры · {count}. Фото · {len(rows)}. "
+                             f"Заблокировано фото · {blocked}. Повторите сверку.")
+    else:
+        require(False, STALE)
+    total = len(data["selected"])
+    return advance("batch" if data["done"] < total else "verify", data,
+                   done=data["done"], total=total)
