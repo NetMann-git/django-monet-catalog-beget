@@ -5318,5 +5318,65 @@
         "source": "https://en.ucoin.net/catalog/?country=greece&period=198"
       }
     ]
+  },
+  {
+    "country_slug": "greece",
+    "period_slug": "ucoin-227",
+    "currency": {
+      "slug": "greek-drachma",
+      "name": "Греческая драхма"
+    },
+    "denominations": [
+      {
+        "slug": "5-lepta",
+        "name": "5 лепт",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      },
+      {
+        "slug": "10-lepta",
+        "name": "10 лепт",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      },
+      {
+        "slug": "20-lepta",
+        "name": "20 лепт",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      },
+      {
+        "slug": "50-lepta",
+        "name": "50 лепт",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      },
+      {
+        "slug": "1-drachma",
+        "name": "1 драхма",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      },
+      {
+        "slug": "2-drachmas",
+        "name": "2 драхмы",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      },
+      {
+        "slug": "5-drachmas",
+        "name": "5 драхм",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      },
+      {
+        "slug": "10-drachmas",
+        "name": "10 драхм",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      },
+      {
+        "slug": "20-drachmas",
+        "name": "20 драхм",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      },
+      {
+        "slug": "30-drachmas",
+        "name": "30 драхм",
+        "source": "https://en.ucoin.net/catalog/?country=greece&period=227"
+      }
+    ]
   }
 ]

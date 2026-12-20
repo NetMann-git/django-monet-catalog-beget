@@ -771,3 +771,9 @@ sync273 рядом с public_html. Можно задать MOONETA_SYNC_CLIENT_D
 В период /coins/greece/ucoin-198/ добавлены 16 типов регулярного чекана с тиражами и фотографиями.
 Данные находятся в greece-constantine-ii-1966-1973.json, фотографии —
 в media/coins/greece/constantine-ii-1966-1973/.
+
+## Шаг 282 · Греция, Король Павел I, 1954–1965
+
+В период /coins/greece/ucoin-227/ добавлены 9 регулярных и 2 юбилейных типа.
+Данные находятся в greece-paul-i-1954-1965.json, фотографии —
+в media/coins/greece/paul-i-1954-1965/.
