@@ -5543,5 +5543,55 @@
         "source": "https://en.ucoin.net/catalog/?country=denmark&period=98"
       }
     ]
+  },
+  {
+    "country_slug": "denmark",
+    "period_slug": "ucoin-146",
+    "currency": {
+      "slug": "danish-krone",
+      "name": "Датская крона"
+    },
+    "denominations": [
+      {
+        "slug": "1-ore",
+        "name": "1 эре",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=146"
+      },
+      {
+        "slug": "2-ore",
+        "name": "2 эре",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=146"
+      },
+      {
+        "slug": "5-ore",
+        "name": "5 эре",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=146"
+      },
+      {
+        "slug": "10-ore",
+        "name": "10 эре",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=146"
+      },
+      {
+        "slug": "25-ore",
+        "name": "25 эре",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=146"
+      },
+      {
+        "slug": "1-krone",
+        "name": "1 крона",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=146"
+      },
+      {
+        "slug": "2-kroner",
+        "name": "2 кроны",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=146"
+      },
+      {
+        "slug": "5-kroner",
+        "name": "5 крон",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=146"
+      }
+    ]
   }
 ]
