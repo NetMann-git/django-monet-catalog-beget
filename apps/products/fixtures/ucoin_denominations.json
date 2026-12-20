@@ -5758,5 +5758,55 @@
         "source": "https://en.ucoin.net/catalog/?country=ireland&period=332"
       }
     ]
+  },
+  {
+    "country_slug": "ireland",
+    "period_slug": "ucoin-340",
+    "currency": {
+      "slug": "irish-pound",
+      "name": "Ирландский фунт"
+    },
+    "denominations": [
+      {
+        "slug": "1-farthing",
+        "name": "1 фартинг",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=340"
+      },
+      {
+        "slug": "half-penny",
+        "name": "½ пенни",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=340"
+      },
+      {
+        "slug": "1-penny",
+        "name": "1 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=340"
+      },
+      {
+        "slug": "3-pence",
+        "name": "3 пенса",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=340"
+      },
+      {
+        "slug": "6-pence",
+        "name": "6 пенсов",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=340"
+      },
+      {
+        "slug": "1-shilling",
+        "name": "1 шиллинг",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=340"
+      },
+      {
+        "slug": "2-shillings",
+        "name": "2 шиллинга (флорин)",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=340"
+      },
+      {
+        "slug": "half-crown",
+        "name": "½ кроны",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=340"
+      }
+    ]
   }
 ]

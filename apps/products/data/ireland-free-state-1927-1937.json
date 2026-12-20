@@ -1,0 +1,822 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "ireland",
+      "period": "ucoin-340",
+      "currency": "irish-pound",
+      "denomination": "1-farthing",
+      "catalog_number": "KM# 1",
+      "fields": {
+        "title": "1 фартинг · бронза · 1928–1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/ireland-1-farthing-1928-1937/?tid=44990",
+        "issue_range": "1928–1937",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Ирландская арфа, надпись «Saorstát Éireann» и год.",
+        "reverse_description": "Вальдшнеп.",
+        "weight_g": "2.83",
+        "diameter_mm": "20.3",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фартинг · бронза · 1937",
+            "mintage_unc": 480000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фартинг · бронза · 1936",
+            "mintage_unc": 192000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фартинг · бронза · 1935",
+            "mintage_unc": 192000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фартинг · бронза · 1933",
+            "mintage_unc": 480000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фартинг · бронза · 1932",
+            "mintage_unc": 192000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фартинг · бронза · 1931",
+            "mintage_unc": 192000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фартинг · бронза · 1930",
+            "mintage_unc": 288000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фартинг · бронза · 1928",
+            "mintage_unc": 300000,
+            "mintage_proof": 6001,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum7717-irlanda-14-penny-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/7717-14-penny",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum7717-irlanda-14-penny-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/7717-14-penny",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "ireland",
+      "period": "ucoin-340",
+      "currency": "irish-pound",
+      "denomination": "half-penny",
+      "catalog_number": "KM# 2",
+      "fields": {
+        "title": "½ пенни · бронза · 1928–1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/ireland-1-2-penny-1928-1937/?tid=44998",
+        "issue_range": "1928–1937",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Ирландская арфа, надпись «Saorstát Éireann» и год.",
+        "reverse_description": "Свинья с поросятами.",
+        "weight_g": "5.67",
+        "diameter_mm": "25.5",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ пенни · бронза · 1937",
+            "mintage_unc": 960000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ пенни · бронза · 1935",
+            "mintage_unc": 960000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ пенни · бронза · 1933",
+            "mintage_unc": 720000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ пенни · бронза · 1928",
+            "mintage_unc": 2880000,
+            "mintage_proof": 6001,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum7718-irlanda-12-penny-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/7718-12-penny",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum7718-irlanda-12-penny-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/7718-12-penny",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "ireland",
+      "period": "ucoin-340",
+      "currency": "irish-pound",
+      "denomination": "1-penny",
+      "catalog_number": "KM# 3",
+      "fields": {
+        "title": "1 пенни · бронза · 1928–1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/ireland-1-penny-1928-1937/?tid=45002",
+        "issue_range": "1928–1937",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Ирландская арфа, надпись «Saorstát Éireann» и год.",
+        "reverse_description": "Курица с цыплятами.",
+        "weight_g": "9.45",
+        "diameter_mm": "30.9",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · бронза · 1937",
+            "mintage_unc": 5400000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · бронза · 1935",
+            "mintage_unc": 5472000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · бронза · 1933",
+            "mintage_unc": 1680000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · бронза · 1931",
+            "mintage_unc": 2400000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · бронза · 1928",
+            "mintage_unc": 9000000,
+            "mintage_proof": 6001,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum12682-irlanda-1-penny-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-3-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/12682-1-penny",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum12682-irlanda-1-penny-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-3-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/12682-1-penny",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "ireland",
+      "period": "ucoin-340",
+      "currency": "irish-pound",
+      "denomination": "3-pence",
+      "catalog_number": "KM# 4",
+      "fields": {
+        "title": "3 пенса · никель · 1928–1935",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/ireland-3-pence-1928-1935/?tid=45013",
+        "issue_range": "1928–1935",
+        "metal": "Никель",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Ирландская арфа, надпись «Saorstát Éireann» и год.",
+        "reverse_description": "Заяц.",
+        "weight_g": "3.24",
+        "diameter_mm": "17.6",
+        "thickness_mm": "1.72"
+      },
+      "issues": [
+        {
+          "year": 1935,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "3 пенса · никель · 1935",
+            "mintage_unc": 240000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "3 пенса · никель · 1934",
+            "mintage_unc": 800000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "3 пенса · никель · 1933",
+            "mintage_unc": 320000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "3 пенса · никель · 1928",
+            "mintage_unc": 1500000,
+            "mintage_proof": 6001,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum14424-irlanda-3-pence-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-4-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/14424-3-pence",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum14424-irlanda-3-pence-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-4-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/14424-3-pence",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "ireland",
+      "period": "ucoin-340",
+      "currency": "irish-pound",
+      "denomination": "6-pence",
+      "catalog_number": "KM# 5",
+      "fields": {
+        "title": "6 пенсов · никель · 1928–1935",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/ireland-6-pence-1928-1935/?tid=45014",
+        "issue_range": "1928–1935",
+        "metal": "Никель",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Ирландская арфа, надпись «Saorstát Éireann» и год.",
+        "reverse_description": "Ирландский волкодав.",
+        "weight_g": "4.54",
+        "diameter_mm": "20.8",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1935,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "6 пенсов · никель · 1935",
+            "mintage_unc": 520000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "6 пенсов · никель · 1934",
+            "mintage_unc": 600000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "6 пенсов · никель · 1928",
+            "mintage_unc": 3201000,
+            "mintage_proof": 6001,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum6365-irlanda-6-pence-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-5-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/6365-6-pence",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum6365-irlanda-6-pence-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-5-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/6365-6-pence",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "ireland",
+      "period": "ucoin-340",
+      "currency": "irish-pound",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 6",
+      "fields": {
+        "title": "1 шиллинг · серебро 750 пробы · 1928–1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/ireland-1-shilling-1928-1937/?tid=45017",
+        "issue_range": "1928–1937",
+        "metal": "Серебро 750 пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Ирландская арфа, надпись «Saorstát Éireann» и год.",
+        "reverse_description": "Бык.",
+        "weight_g": "5.66",
+        "diameter_mm": "23.6",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 шиллинг · серебро 750 пробы · 1937",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 шиллинг · серебро 750 пробы · 1935",
+            "mintage_unc": 400000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 шиллинг · серебро 750 пробы · 1933",
+            "mintage_unc": 300000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 шиллинг · серебро 750 пробы · 1931",
+            "mintage_unc": 400000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 шиллинг · серебро 750 пробы · 1930",
+            "mintage_unc": 460000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 шиллинг · серебро 750 пробы · 1928",
+            "mintage_unc": 2700000,
+            "mintage_proof": 6001,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum14578-irlanda-1-shilling-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-6-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/14578-1-shilling",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum14578-irlanda-1-shilling-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-6-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/14578-1-shilling",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "ireland",
+      "period": "ucoin-340",
+      "currency": "irish-pound",
+      "denomination": "2-shillings",
+      "catalog_number": "KM# 7",
+      "fields": {
+        "title": "2 шиллинга (флорин) · серебро 750 пробы · 1928–1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/ireland-2-shillings-1928-1937/?tid=45018",
+        "issue_range": "1928–1937",
+        "metal": "Серебро 750 пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Ирландская арфа, надпись «Saorstát Éireann» и год.",
+        "reverse_description": "Лосось.",
+        "weight_g": "11.31",
+        "diameter_mm": "28.5",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 шиллинга (флорин) · серебро 750 пробы · 1937",
+            "mintage_unc": 150000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 шиллинга (флорин) · серебро 750 пробы · 1935",
+            "mintage_unc": 390000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 шиллинга (флорин) · серебро 750 пробы · 1934",
+            "mintage_unc": 150000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 шиллинга (флорин) · серебро 750 пробы · 1933",
+            "mintage_unc": 300000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 шиллинга (флорин) · серебро 750 пробы · 1931",
+            "mintage_unc": 200000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 шиллинга (флорин) · серебро 750 пробы · 1930",
+            "mintage_unc": 330000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 шиллинга (флорин) · серебро 750 пробы · 1928",
+            "mintage_unc": 2025000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 6001,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum14580-365041-irlanda-2-shillings-1-florin-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-7-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/14580-2-shillings-1-florin",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum14580-365041-irlanda-2-shillings-1-florin-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-7-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/14580-2-shillings-1-florin",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "ireland",
+      "period": "ucoin-340",
+      "currency": "irish-pound",
+      "denomination": "half-crown",
+      "catalog_number": "KM# 8",
+      "fields": {
+        "title": "½ кроны · серебро 750 пробы · 1928–1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/ireland-1-2-crown-1928-1937/?tid=45035",
+        "issue_range": "1928–1937",
+        "metal": "Серебро 750 пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Ирландская арфа, надпись «Saorstát Éireann» и год.",
+        "reverse_description": "Лошадь.",
+        "weight_g": "14.14",
+        "diameter_mm": "32.3",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ кроны · серебро 750 пробы · 1937",
+            "mintage_unc": 40000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ кроны · серебро 750 пробы · 1934",
+            "mintage_unc": 480000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ кроны · серебро 750 пробы · 1933",
+            "mintage_unc": 336000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ кроны · серебро 750 пробы · 1931",
+            "mintage_unc": 160000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ кроны · серебро 750 пробы · 1930",
+            "mintage_unc": 352000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "½ кроны · серебро 750 пробы · 1928",
+            "mintage_unc": 2160000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 6001,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum14579-irlanda-2-12-shillings-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-8-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/14579-2-12-shillings",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/irlanda/foronum14579-irlanda-2-12-shillings-sf.webp",
+          "path": "coins/ireland/free-state-1927-1937/km-8-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/ireland/14579-2-12-shillings",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    }
+  ]
+}
