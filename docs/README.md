@@ -843,3 +843,9 @@ KM# 74, KM# 75 и KM# 76 относятся к коллекционным мон
 В период /coins/netherlands/ucoin-52/ добавлены 6 регулярных и 2 юбилейных типа.
 Данные находятся в netherlands-beatrix-1980-2001.json, фотографии —
 в media/coins/netherlands/beatrix-1980-2001/.
+
+## Шаг 294 · Нидерланды, Королева Юлиана, 1949–1980
+
+В период /coins/netherlands/ucoin-92/ добавлены 8 регулярных и 5 юбилейных типов.
+Данные находятся в netherlands-juliana-1949-1980.json, фотографии —
+в media/coins/netherlands/juliana-1949-1980/.
