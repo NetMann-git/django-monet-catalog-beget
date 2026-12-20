@@ -753,3 +753,9 @@ sync273 рядом с public_html. Можно задать MOONETA_SYNC_CLIENT_D
 В период /coins/italy/ucoin-102/ добавлены 56 регулярных и 8 юбилейных типов.
 Данные находятся в italy-victor-emmanuel-iii-1900-1946.json, изображения —
 в media/coins/italy/victor-emmanuel-iii-1900-1946/.
+
+## Шаг 279 · Греция, Третья Республика, 1976–2002
+
+В период /coins/greece/ucoin-33/ добавлены 19 регулярных и 15 юбилейных типов.
+Данные находятся в greece-third-republic-1976-2002.json, фотографии —
+в media/coins/greece/third-republic-1976-2002/.

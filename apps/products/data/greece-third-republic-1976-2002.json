@@ -1,0 +1,2541 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "10-lepta",
+      "catalog_number": "KM# 113",
+      "fields": {
+        "title": "10 лепт · Бык · 1976–1978",
+        "category": "1",
+        "issue_range": "1976–1978",
+        "source_url": "https://en.ucoin.net/coin/greece-10-lepta-1976-1978/?tid=16167",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб Греции в венке.",
+        "reverse_description": "Атакующий бык и номинал.",
+        "weight_g": "1.1",
+        "diameter_mm": "20",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1978,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 лепт · Бык · 1978",
+            "mintage_unc": 791000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 20000,
+            "mintage_note": "Тираж UNC по uCoin и Numista. Тираж Proof по Numista."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 лепт · Бык · 1976",
+            "mintage_unc": 830000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж UNC по uCoin. В Numista указан тираж 2 043 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-lepta-charging-bull-1976-greece-o-52858.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-lepta-charging-bull-km-113-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-113-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-lepta-charging-bull-1976-greece-r-52858.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-lepta-charging-bull-km-113-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-113-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "20-lepta",
+      "catalog_number": "KM# 114",
+      "fields": {
+        "title": "20 лепт · Конь · 1976–1978",
+        "category": "1",
+        "issue_range": "1976–1978",
+        "source_url": "https://en.ucoin.net/coin/greece-20-lepta-1976-1978/?tid=16165",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб Греции в венке.",
+        "reverse_description": "Голова коня и номинал.",
+        "weight_g": "1.3",
+        "diameter_mm": "22",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1978,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 лепт · Конь · 1978",
+            "mintage_unc": 803000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 20000,
+            "mintage_note": "Тираж UNC по uCoin и Numista. Тираж Proof по Numista."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 лепт · Конь · 1976",
+            "mintage_unc": 1032000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тираж UNC по uCoin. В Numista указан тираж 2 506 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-lepta-stalion-1978-greece-o-52856.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-lepta-stalion-km-114-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-114-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-lepta-stalion-1978-greece-r-52856.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-lepta-stalion-km-114-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-114-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "50-lepta",
+      "catalog_number": "KM# 115",
+      "fields": {
+        "title": "50 лепт · Маркос Боцарис · 1976–1986",
+        "category": "1",
+        "issue_range": "1976–1986",
+        "source_url": "https://en.numista.com/539",
+        "metal": "Медно-цинково-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Маркоса Боцариса.",
+        "reverse_description": "Номинал.",
+        "weight_g": "2.51",
+        "diameter_mm": "18",
+        "thickness_mm": "1.45"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 лепт · Маркос Боцарис · 1986",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Год выпуска по Numista. Тираж не указан."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 лепт · Маркос Боцарис · 1984",
+            "mintage_unc": 1208000,
+            "mintage_note": "Тиражи по Numista."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 лепт · Маркос Боцарис · 1982",
+            "mintage_unc": 3365000,
+            "mintage_note": "Тиражи по Numista."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 лепт · Маркос Боцарис · 1980",
+            "mintage_unc": 6682000,
+            "mintage_note": "Тиражи по Numista."
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 лепт · Маркос Боцарис · 1978",
+            "mintage_unc": 12010000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по Numista."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 лепт · Маркос Боцарис · 1976",
+            "mintage_unc": 51016000,
+            "mintage_note": "Тиражи по Numista."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-lepta-markos-botsaris-1980-greece-o-52854.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-lepta-markos-botsaris-km-115-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-115-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-lepta-markos-botsaris-1980-greece-r-52854.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-lepta-markos-botsaris-km-115-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-115-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "1-drachma",
+      "catalog_number": "KM# 116",
+      "fields": {
+        "title": "1 драхма · Константинос Канарис · 1976–1986",
+        "category": "1",
+        "issue_range": "1976–1986",
+        "source_url": "https://en.ucoin.net/coin/greece-1-drachma-1976-1986/?tid=4369",
+        "metal": "Медно-цинково-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Парусный корабль и номинал.",
+        "reverse_description": "Портрет Константиноса Канариса.",
+        "weight_g": "4.1",
+        "diameter_mm": "21",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константинос Канарис · 1986",
+            "mintage_unc": 17901000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константинос Канарис · 1984",
+            "mintage_unc": 33665000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константинос Канарис · 1982",
+            "mintage_unc": 54186000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константинос Канарис · 1980",
+            "mintage_unc": 52503000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константинос Канарис · 1978",
+            "mintage_unc": 21220000,
+            "mintage_bu": 50000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константинос Канарис · 1976",
+            "mintage_unc": 26450000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/1-drachma-constantine-kanaris-1984-greece-o-52852.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-1-drachma-constantine-kanaris-km-116-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-116-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/1-drachma-constantine-kanaris-1984-greece-r-52852.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-1-drachma-constantine-kanaris-km-116-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-116-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "1-drachma",
+      "catalog_number": "KM# 150",
+      "fields": {
+        "title": "1 драхма · Ласкарина Бубулина · 1988–2000",
+        "category": "1",
+        "issue_range": "1988–2000",
+        "source_url": "https://en.ucoin.net/coin/greece-1-drachma-1988-2000/?tid=4375",
+        "metal": "Медь",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Парусный корабль и номинал.",
+        "reverse_description": "Портрет Ласкарины Бубулины.",
+        "weight_g": "2.75",
+        "diameter_mm": "18",
+        "thickness_mm": "1.46"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Ласкарина Бубулина · 2000",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Ласкарина Бубулина · 1998",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Ласкарина Бубулина · 1994",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Ласкарина Бубулина · 1993",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Ласкарина Бубулина · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Ласкарина Бубулина · 1990",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Ласкарина Бубулина · 1988",
+            "mintage_unc": 36707000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/1-drachma-laskarina-bouboulina-1988-greece-o-52851.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-1-drachma-laskarina-bouboulina-km-150-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-150-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/1-drachma-laskarina-bouboulina-1988-greece-r-52851.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-1-drachma-laskarina-bouboulina-km-150-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-150-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "2-drachmas",
+      "catalog_number": "KM# 117",
+      "fields": {
+        "title": "2 драхмы · Георгиос Караискакис · 1976–1980",
+        "category": "1",
+        "issue_range": "1976–1980",
+        "source_url": "https://en.ucoin.net/coin/greece-2-drachmas-1976-1980/?tid=4382",
+        "metal": "Медно-цинково-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Георгиоса Караискакиса.",
+        "reverse_description": "Скрещённое оружие и номинал.",
+        "weight_g": "6.1",
+        "diameter_mm": "24",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Георгиос Караискакис · 1980",
+            "mintage_unc": 45955000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Георгиос Караискакис · 1978",
+            "mintage_unc": 16792000,
+            "mintage_bu": 50000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Георгиос Караискакис · 1976",
+            "mintage_unc": 23950000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmai-georgios-karaiskakis-1976-greece-o-52848.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmai-georgios-karaiskakis-km-117-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-117-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmai-georgios-karaiskakis-1976-greece-r-52848.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmai-georgios-karaiskakis-km-117-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-117-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "2-drachmas",
+      "catalog_number": "KM# 130",
+      "fields": {
+        "title": "2 драхмы · Георгиос Караискакис · 1982–1986",
+        "category": "1",
+        "issue_range": "1982–1986",
+        "source_url": "https://en.ucoin.net/coin/greece-2-drachmas-1982-1986/?tid=4385",
+        "metal": "Медно-цинково-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Георгиоса Караискакиса.",
+        "reverse_description": "Скрещённое оружие и номинал.",
+        "weight_g": "6.1",
+        "diameter_mm": "24",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Георгиос Караискакис · 1986",
+            "mintage_unc": 21019000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Георгиос Караискакис · 1984",
+            "mintage_unc": 37861000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Георгиос Караискакис · 1982",
+            "mintage_unc": 64414000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmes-georgios-karaiskakis-1982-greece-o-52847.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmes-georgios-karaiskakis-km-130-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-130-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmes-georgios-karaiskakis-1982-greece-r-52847.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmes-georgios-karaiskakis-km-130-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-130-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "2-drachmas",
+      "catalog_number": "KM# 151",
+      "fields": {
+        "title": "2 драхмы · Манто Маврогенус · 1988–2000",
+        "category": "1",
+        "issue_range": "1988–2000",
+        "source_url": "https://en.ucoin.net/coin/greece-2-drachmas-1988-2000/?tid=4388",
+        "metal": "Медь",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Пушка и номинал.",
+        "reverse_description": "Портрет Манто Маврогенус.",
+        "weight_g": "3.75",
+        "diameter_mm": "21",
+        "thickness_mm": "1.48"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Манто Маврогенус · 2000",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 1292979,
+            "mintage_note": "Тираж UNC по Numista. Данные наборов по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Манто Маврогенус · 1998",
+            "mintage_unc": 499794,
+            "mintage_note": "Тираж UNC по Numista. Данные наборов по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Манто Маврогенус · 1994",
+            "mintage_unc": 257538,
+            "mintage_note": "Тираж UNC по Numista. Данные наборов по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Манто Маврогенус · 1993",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Манто Маврогенус · 1992",
+            "mintage_unc": 2987440,
+            "mintage_note": "Тираж UNC по Numista. Данные наборов по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Манто Маврогенус · 1990",
+            "mintage_unc": 45729948,
+            "mintage_note": "Тираж UNC по Numista. Данные наборов по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Манто Маврогенус · 1988",
+            "mintage_unc": 56531245,
+            "mintage_note": "Тираж UNC по Numista. Данные наборов по uCoin. В uCoin для UNC указано 36 707 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmes-manto-maurogenus-1988-greece-o-52846.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmes-manto-maurogenus-km-151-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-151-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmes-manto-maurogenus-1988-greece-r-52846.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmes-manto-maurogenus-km-151-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-151-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "5-drachmas",
+      "catalog_number": "KM# 118",
+      "fields": {
+        "title": "5 драхм · Аристотель · 1976–1980",
+        "category": "1",
+        "issue_range": "1976–1980",
+        "source_url": "https://en.ucoin.net/coin/greece-5-drachmas-1976-1980/?tid=4416",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Аристотеля.",
+        "reverse_description": "Номинал.",
+        "weight_g": "5.5",
+        "diameter_mm": "22.5",
+        "thickness_mm": "1.85"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1980",
+            "mintage_unc": 33701000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1978",
+            "mintage_unc": 17404000,
+            "mintage_bu": 50000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1976",
+            "mintage_unc": 85187000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmai-aristotle-1980-greece-o-52841.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmai-aristotle-km-118-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-118-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmai-aristotle-1980-greece-r-52841.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmai-aristotle-km-118-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-118-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "5-drachmas",
+      "catalog_number": "KM# 131",
+      "fields": {
+        "title": "5 драхм · Аристотель · 1982–2000",
+        "category": "1",
+        "issue_range": "1982–2000",
+        "source_url": "https://en.ucoin.net/coin/greece-5-drachmas-1982-2000/?tid=4419",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Аристотеля.",
+        "reverse_description": "Номинал.",
+        "weight_g": "5.5",
+        "diameter_mm": "22.5",
+        "thickness_mm": "1.85"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 2000",
+            "mintage_unc": 4451000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1998",
+            "mintage_unc": 17760000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1994",
+            "mintage_unc": 18734000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1993",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1992",
+            "mintage_unc": 21104000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1990",
+            "mintage_unc": 60624000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1988",
+            "mintage_unc": 30273000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1986",
+            "mintage_unc": 47316000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1984",
+            "mintage_unc": 29778000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Аристотель · 1982",
+            "mintage_unc": 42647000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmes-aristotle-2000-greece-o-52840.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmes-aristotle-km-131-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-131-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmes-aristotle-2000-greece-r-52840.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmes-aristotle-km-131-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-131-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "10-drachmas",
+      "catalog_number": "KM# 119",
+      "fields": {
+        "title": "10 драхм · Демокрит · 1976–1980",
+        "category": "1",
+        "issue_range": "1976–1980",
+        "source_url": "https://en.ucoin.net/coin/greece-10-drachmas-1976-1980/?tid=4430",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Демокрита.",
+        "reverse_description": "Модель атома и номинал.",
+        "weight_g": "7.5",
+        "diameter_mm": "26",
+        "thickness_mm": "1.95"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1980",
+            "mintage_unc": 28733000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1978",
+            "mintage_unc": 14637000,
+            "mintage_bu": 50000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1976",
+            "mintage_unc": 76816000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmai-democritus-1976-greece-o-52838.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmai-democritus-km-119-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-119-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmai-democritus-1976-greece-r-52838.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmai-democritus-km-119-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-119-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "10-drachmas",
+      "catalog_number": "KM# 132",
+      "fields": {
+        "title": "10 драхм · Демокрит · 1982–2000",
+        "category": "1",
+        "issue_range": "1982–2000",
+        "source_url": "https://en.ucoin.net/coin/greece-10-drachmas-1982-2000/?tid=4433",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Демокрита.",
+        "reverse_description": "Модель атома и номинал.",
+        "weight_g": "7.55",
+        "diameter_mm": "26",
+        "thickness_mm": "1.95"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 2000",
+            "mintage_unc": 17795000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1998",
+            "mintage_unc": 33604000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1994",
+            "mintage_unc": 59250000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1993",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1992",
+            "mintage_unc": 16819000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1990",
+            "mintage_unc": 59533000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1988",
+            "mintage_unc": 16869000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1986",
+            "mintage_unc": 24441000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1984",
+            "mintage_unc": 23802000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Демокрит · 1982",
+            "mintage_unc": 35539000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmes-democritus-1984-greece-o-52837.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmes-democritus-km-132-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-132-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmes-democritus-1984-greece-r-52837.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmes-democritus-km-132-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-132-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "20-drachmas",
+      "catalog_number": "KM# 120",
+      "fields": {
+        "title": "20 драхм · Перикл · 1976–1980",
+        "category": "1",
+        "issue_range": "1976–1980",
+        "source_url": "https://en.ucoin.net/coin/greece-20-drachmas-1976-1980/?tid=4444",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "С надписью",
+        "obverse_description": "Портрет Перикла в шлеме.",
+        "reverse_description": "Античное здание с колоннами и номинал.",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ' (Greek Democracy) followed by a star",
+        "weight_g": "11.5",
+        "diameter_mm": "29",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Перикл · 1980",
+            "mintage_unc": 17562000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Перикл · 1978",
+            "mintage_unc": 63353000,
+            "mintage_bu": 50000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Перикл · 1976",
+            "mintage_unc": 17825000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmai-pericles-1976-greece-o-52835.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmai-pericles-km-120-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-120-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmai-pericles-1976-greece-r-52835.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmai-pericles-km-120-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-120-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "20-drachmas",
+      "catalog_number": "KM# 133",
+      "fields": {
+        "title": "20 драхм · Перикл · 1982–1988",
+        "category": "1",
+        "issue_range": "1982–1988",
+        "source_url": "https://en.ucoin.net/coin/greece-20-drachmas-1982-1988/?tid=4447",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "С надписью",
+        "obverse_description": "Портрет Перикла в шлеме.",
+        "reverse_description": "Античное здание с колоннами и номинал.",
+        "edge_inscription": "ΕΛΛΗΝΙΚΗ ΔΗΜΟΚΡΑΤΙΑ' (Greek Democracy) followed by a star",
+        "weight_g": "11.5",
+        "diameter_mm": "29",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Перикл · 1988",
+            "mintage_unc": 16196000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Перикл · 1986",
+            "mintage_unc": 10553000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Перикл · 1984",
+            "mintage_unc": 16196000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Перикл · 1982",
+            "mintage_unc": 24299000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmes-pericles-1986-greece-o-52834.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmes-pericles-km-133-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-133-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmes-pericles-1986-greece-r-52834.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmes-pericles-km-133-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-133-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "20-drachmas",
+      "catalog_number": "KM# 154",
+      "fields": {
+        "title": "20 драхм · Дионисиос Соломос · 1990–2000",
+        "category": "1",
+        "issue_range": "1990–2000",
+        "source_url": "https://en.ucoin.net/coin/greece-20-drachmas-1990-2000/?tid=4451",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Дионисиоса Соломоса.",
+        "reverse_description": "Ветвь и номинал.",
+        "weight_g": "7",
+        "diameter_mm": "24.5",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Дионисиос Соломос · 2000",
+            "mintage_unc": 17048000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Дионисиос Соломос · 1998",
+            "mintage_unc": 26419000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Дионисиос Соломос · 1994",
+            "mintage_unc": 27640000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Дионисиос Соломос · 1993",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Дионисиос Соломос · 1992",
+            "mintage_unc": 18645000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 драхм · Дионисиос Соломос · 1990",
+            "mintage_unc": 60299000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmes-dionysos-solomos-1990-an-greece-o-52833.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmes-dionysos-solomos-km-154-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-154-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmes-dionysos-solomos-1990-an-greece-r-52833.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmes-dionysos-solomos-km-154-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-154-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "50-drachmas",
+      "catalog_number": "KM# 124",
+      "fields": {
+        "title": "50 драхм · Солон · 1980",
+        "category": "1",
+        "issue_range": "1980",
+        "source_url": "https://en.ucoin.net/coin/greece-50-drachmas-1980/?tid=4457",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Солона.",
+        "reverse_description": "Номинал.",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Солон · 1980",
+            "mintage_unc": 32250999,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmai-solon-1980-an-greece-o-52832.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmai-solon-km-124-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-124-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmai-solon-1980-an-greece-r-52832.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmai-solon-km-124-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-124-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "50-drachmas",
+      "catalog_number": "KM# 134",
+      "fields": {
+        "title": "50 драхм · Солон · 1982–1984",
+        "category": "1",
+        "issue_range": "1982–1984",
+        "source_url": "https://en.ucoin.net/coin/greece-50-drachmas-1982-1984/?tid=4458",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Солона.",
+        "reverse_description": "Номинал.",
+        "weight_g": "12",
+        "diameter_mm": "31",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Солон · 1984",
+            "mintage_unc": 11411000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Солон · 1982",
+            "mintage_unc": 18899000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-solon-1982-an-greece-o-52831.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-solon-km-134-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-134-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-solon-1982-an-greece-r-52831.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-solon-km-134-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-134-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "50-drachmas",
+      "catalog_number": "KM# 147",
+      "fields": {
+        "title": "50 драхм · Гомер · 1986–2000",
+        "category": "1",
+        "issue_range": "1986–2000",
+        "source_url": "https://en.ucoin.net/coin/greece-50-drachmas-1986-2000/?tid=4460",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Гомера.",
+        "reverse_description": "Античный парусный корабль и номинал.",
+        "weight_g": "9",
+        "diameter_mm": "27.5",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Гомер · 2000",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Гомер · 1998",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Гомер · 1994",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Гомер · 1993",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Гомер · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Гомер · 1990",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Гомер · 1988",
+            "mintage_unc": 23589000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Гомер · 1986",
+            "mintage_unc": 12078000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-homer-1986-an-greece-o-52830.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-homer-km-147-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-147-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-homer-1986-an-greece-r-52830.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-homer-km-147-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-147-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "100-drachmas",
+      "catalog_number": "KM# 159",
+      "fields": {
+        "title": "100 драхм · Александр Македонский · 1990–2000",
+        "category": "1",
+        "issue_range": "1990–2000",
+        "source_url": "https://en.ucoin.net/coin/greece-100-drachmas-1990-2000/?tid=4468",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкие и рифлёные участки",
+        "obverse_description": "Портрет Александра Македонского.",
+        "reverse_description": "Вергинская звезда и номинал.",
+        "weight_g": "10",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.22"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Александр Македонский · 2000",
+            "mintage_unc": 17563000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Александр Македонский · 1998",
+            "mintage_unc": 6985000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Александр Македонский · 1994",
+            "mintage_unc": 133670000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Александр Македонский · 1993",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Александр Македонский · 1992",
+            "mintage_unc": 129985000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Александр Македонский · 1990",
+            "mintage_unc": 949000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-alexander-the-great-2000-greece-o-52820.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-alexander-the-great-km-159-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-159-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-alexander-the-great-2000-greece-r-52820.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-alexander-the-great-km-159-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-159-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "50-drachmas",
+      "catalog_number": "KM# 164",
+      "fields": {
+        "title": "50 драхм · Димитриос Каллергис",
+        "category": "2",
+        "issue_range": "1994",
+        "source_url": "https://en.ucoin.net/coin/greece-50-drachmas-1994/?tid=5939",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Димитриоса Каллергиса.",
+        "reverse_description": "Здание парламента и номинал.",
+        "weight_g": "9",
+        "diameter_mm": "27.5",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Димитриос Каллергис · 1994",
+            "mintage_unc": 7500000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/418572A.jpg",
+          "terms_url": "https://www.numiscorner.com/products/418572-coin-greece-50-drachmes-1994-au-55-58-aluminum-bronze-km-164",
+          "credit": "NumisCorner",
+          "path": "coins/greece/third-republic-1976-2002/km-164-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/418572R.jpg",
+          "terms_url": "https://www.numiscorner.com/products/418572-coin-greece-50-drachmes-1994-au-55-58-aluminum-bronze-km-164",
+          "credit": "NumisCorner",
+          "path": "coins/greece/third-republic-1976-2002/km-164-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "50-drachmas",
+      "catalog_number": "KM# 168",
+      "fields": {
+        "title": "50 драхм · Яннис Макрияннис",
+        "category": "2",
+        "issue_range": "1994",
+        "source_url": "https://en.ucoin.net/coin/greece-50-drachmas-1994/?tid=5940",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Янниса Макриянниса.",
+        "reverse_description": "Здание парламента и номинал.",
+        "weight_g": "9",
+        "diameter_mm": "27.5",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Яннис Макрияннис · 1994",
+            "mintage_unc": 7500000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-150th-anniversary-of-constitution-makrigiann-1994-an-greece-o-52828.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-150th-anniversary-of-constitution-makrigiann-km-168-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-168-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-150th-anniversary-of-constitution-makrigiann-1994-an-greece-r-52828.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-150th-anniversary-of-constitution-makrigiann-km-168-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-168-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "50-drachmas",
+      "catalog_number": "KM# 171",
+      "fields": {
+        "title": "50 драхм · Ригас Фереос",
+        "category": "2",
+        "issue_range": "1998",
+        "source_url": "https://en.ucoin.net/coin/greece-50-drachmas-1998/?tid=5941",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Ригаса Фереоса.",
+        "reverse_description": "Герб Греции в венке и номинал.",
+        "weight_g": "9",
+        "diameter_mm": "27.5",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Ригас Фереос · 1998",
+            "mintage_unc": 2500000,
+            "mintage_note": "Тираж UNC по Numista. В uCoin указан тираж 25 000 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-rigas-feraios-1998-greece-o-52827.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-rigas-feraios-km-171-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-171-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-rigas-feraios-1998-greece-r-52827.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-rigas-feraios-km-171-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-171-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "50-drachmas",
+      "catalog_number": "KM# 172",
+      "fields": {
+        "title": "50 драхм · Дионисиос Соломос",
+        "category": "2",
+        "issue_range": "1998",
+        "source_url": "https://en.ucoin.net/coin/greece-50-drachmas-1998/?tid=5942",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Дионисиоса Соломоса.",
+        "reverse_description": "Герб Греции в венке и номинал.",
+        "weight_g": "9",
+        "diameter_mm": "27.5",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "50 драхм · Дионисиос Соломос · 1998",
+            "mintage_unc": 2500000,
+            "mintage_note": "Тираж UNC по Numista. В uCoin указан тираж 25 000 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-200th-birthday-of-dionysios-solomos-1998-greece-o-52826.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-200th-birthday-of-dionysios-solomos-km-172-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-172-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-drachmes-200th-birthday-of-dionysios-solomos-1998-greece-r-52826.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-drachmes-200th-birthday-of-dionysios-solomos-km-172-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-172-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "100-drachmas",
+      "catalog_number": "KM# 152",
+      "fields": {
+        "title": "100 драхм · 28-я шахматная олимпиада в Салониках",
+        "category": "2",
+        "issue_range": "1988",
+        "source_url": "https://en.numista.com/42297",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Шахматная доска и эмблемы олимпиады.",
+        "reverse_description": "Вид Салоник и номинал.",
+        "weight_g": "12.01",
+        "diameter_mm": "31",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · 28-я шахматная олимпиада в Салониках · 1988",
+            "mintage_unc": 30000,
+            "mintage_note": "Тираж по Numista."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-28th-chess-olympics-in-thessaloniki-1988-an-greece-o-52821.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-8th-chess-olympics-in-thessaloniki-km-152-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-152-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-28th-chess-olympics-in-thessaloniki-1988-an-greece-r-52821.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-8th-chess-olympics-in-thessaloniki-km-152-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-152-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "100-drachmas",
+      "catalog_number": "KM# 169",
+      "fields": {
+        "title": "100 драхм · Чемпионат мира по лёгкой атлетике",
+        "category": "2",
+        "issue_range": "1997",
+        "source_url": "https://en.ucoin.net/coin/greece-100-drachmas-1997/?tid=5943",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкие и рифлёные участки",
+        "obverse_description": "Стадион и номинал.",
+        "reverse_description": "Бегун и надпись о VI чемпионате мира.",
+        "weight_g": "10",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.22"
+      },
+      "issues": [
+        {
+          "year": 1997,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Чемпионат мира по лёгкой атлетике · 1997",
+            "mintage_unc": 5000000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-vi-universal-track-championship-games-1997-greece-o-52819.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-vi-universal-track-championship-games-km-169-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-169-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-vi-universal-track-championship-games-1997-greece-r-52819.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-vi-universal-track-championship-games-km-169-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-169-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "100-drachmas",
+      "catalog_number": "KM# 170",
+      "fields": {
+        "title": "100 драхм · Чемпионат мира по баскетболу",
+        "category": "2",
+        "issue_range": "1998",
+        "source_url": "https://en.ucoin.net/coin/greece-100-drachmas-1998/?tid=5944",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкие и рифлёные участки",
+        "obverse_description": "Кубок на фоне стилизованного мяча и номинал.",
+        "reverse_description": "Баскетболисты на площадке.",
+        "weight_g": "10",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.22"
+      },
+      "issues": [
+        {
+          "year": 1998,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Чемпионат мира по баскетболу · 1998",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тираж не указан в uCoin и Numista."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-13th-world-basketball-championships-1998-greece-o-52967.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-13th-world-basketball-championships-km-170-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-170-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-13th-world-basketball-championships-1998-greece-r-52967.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-13th-world-basketball-championships-km-170-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-170-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "100-drachmas",
+      "catalog_number": "KM# 173",
+      "fields": {
+        "title": "100 драхм · Чемпионат мира по греко-римской борьбе",
+        "category": "2",
+        "issue_range": "1999",
+        "source_url": "https://en.ucoin.net/coin/greece-100-drachmas-1999/?tid=5945",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкие и рифлёные участки",
+        "obverse_description": "Борцы и номинал.",
+        "reverse_description": "Сцена схватки борцов и надпись о чемпионате.",
+        "weight_g": "10",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.22"
+      },
+      "issues": [
+        {
+          "year": 1999,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Чемпионат мира по греко-римской борьбе · 1999",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тираж не указан в uCoin и Numista."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-wrestlers-championship-1999-greece-o-52966.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-wrestlers-championship-km-173-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-173-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/100-drachmes-wrestlers-championship-1999-greece-r-52966.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-100-drachmes-wrestlers-championship-km-173-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-173-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "100-drachmas",
+      "catalog_number": "KM# 174",
+      "fields": {
+        "title": "100 драхм · Чемпионат мира по тяжёлой атлетике",
+        "category": "2",
+        "issue_range": "1999",
+        "source_url": "https://en.ucoin.net/coin/greece-100-drachmas-1999/?tid=5946",
+        "metal": "Алюминиево-никелевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкие и рифлёные участки",
+        "obverse_description": "Античный рельеф с Гераклом и номинал.",
+        "reverse_description": "Штангист и надпись о чемпионате.",
+        "weight_g": "10",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.22"
+      },
+      "issues": [
+        {
+          "year": 1999,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "100 драхм · Чемпионат мира по тяжёлой атлетике · 1999",
+            "mintage_unc": 5000000,
+            "mintage_note": "Тираж по Numista."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/815731R_d2c0d910-f3f3-499c-ba54-b22d30b8c980.jpg",
+          "terms_url": "https://www.numiscorner.com/products/815731-coin-greece-100-drachmes-1999-athens-ef-40-45-aluminum-bronze-km-174",
+          "credit": "NumisCorner",
+          "path": "coins/greece/third-republic-1976-2002/km-174-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/815731A_2a31e91a-8af2-4f8d-a8ba-76ad37908c57.jpg",
+          "terms_url": "https://www.numiscorner.com/products/815731-coin-greece-100-drachmes-1999-athens-ef-40-45-aluminum-bronze-km-174",
+          "credit": "NumisCorner",
+          "path": "coins/greece/third-republic-1976-2002/km-174-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "500-drachmas",
+      "catalog_number": "KM# 175",
+      "fields": {
+        "title": "500 драхм · Олимпиада в Афинах · Стадион",
+        "category": "2",
+        "issue_range": "2000",
+        "source_url": "https://en.ucoin.net/coin/greece-500-drachmas-2000/?tid=8014",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Эмблема Олимпиады в Афинах и номинал.",
+        "reverse_description": "Вход на стадион в древней Олимпии.",
+        "weight_g": "9.54",
+        "diameter_mm": "28.5",
+        "thickness_mm": "1.98"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "500 драхм · Олимпиада в Афинах · Стадион · 2000",
+            "mintage_unc": 4000000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-the-stadium-2000-greece-o-52951.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-the-stadium-km-175-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-175-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-the-stadium-2000-greece-r-52951.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-the-stadium-km-175-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-175-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "500-drachmas",
+      "catalog_number": "KM# 176",
+      "fields": {
+        "title": "500 драхм · Олимпиада в Афинах · Олимпийский огонь",
+        "category": "2",
+        "issue_range": "2000",
+        "source_url": "https://en.ucoin.net/coin/greece-500-drachmas-2000/?tid=8013",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Эмблема Олимпиады в Афинах и номинал.",
+        "reverse_description": "Зажжение олимпийского огня.",
+        "weight_g": "9.54",
+        "diameter_mm": "28.5",
+        "thickness_mm": "1.98"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "500 драхм · Олимпиада в Афинах · Олимпийский огонь · 2000",
+            "mintage_unc": 4000000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-olympic-flame-2000-greece-o-52950.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-olympic-flame-km-176-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-176-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-olympic-flame-2000-greece-r-52950.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-olympic-flame-km-176-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-176-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "500-drachmas",
+      "catalog_number": "KM# 177",
+      "fields": {
+        "title": "500 драхм · Олимпиада в Афинах · Диагор Родосский",
+        "category": "2",
+        "issue_range": "2000",
+        "source_url": "https://en.ucoin.net/coin/greece-500-drachmas-2000/?tid=8012",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Эмблема Олимпиады в Афинах и номинал.",
+        "reverse_description": "Сыновья несут на плечах Диагора.",
+        "weight_g": "9.54",
+        "diameter_mm": "28.5",
+        "thickness_mm": "1.98"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "500 драхм · Олимпиада в Афинах · Диагор Родосский · 2000",
+            "mintage_unc": 4000000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "reverse": {
+          "source": "https://i.ebayimg.com/images/g/Y~YAAOSwwZdnGk5q/s-l1200.jpg",
+          "terms_url": "https://www.ebay.com/itm/326314231230",
+          "credit": "NumisCorner / eBay",
+          "path": "coins/greece/third-republic-1976-2002/km-177-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-president-vikelas-and-baron-coubertin-2000-greece-o-52948.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-president-vikelas-and-baron-coubertin-km-178-republic",
+          "credit": "CoinsCatalog.net",
+          "note": "Типовое фото общего аверса 500 драхм серии «Афины 2004». Реверс относится к типу «Диагор».",
+          "path": "coins/greece/third-republic-1976-2002/km-177-obverse.jpg",
+          "terms": "Условия использования указаны у источника."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "500-drachmas",
+      "catalog_number": "KM# 178",
+      "fields": {
+        "title": "500 драхм · Олимпиада в Афинах · Викелас и Кубертен",
+        "category": "2",
+        "issue_range": "2000",
+        "source_url": "https://en.ucoin.net/coin/greece-500-drachmas-2000/?tid=8011",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Эмблема Олимпиады в Афинах и номинал.",
+        "reverse_description": "Портреты Димитриоса Викеласа и Пьера де Кубертена.",
+        "weight_g": "9.54",
+        "diameter_mm": "28.5",
+        "thickness_mm": "1.98"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "500 драхм · Олимпиада в Афинах · Викелас и Кубертен · 2000",
+            "mintage_unc": 4000000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-president-vikelas-and-baron-coubertin-2000-greece-o-52948.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-president-vikelas-and-baron-coubertin-km-178-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-178-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-president-vikelas-and-baron-coubertin-2000-greece-r-52948.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-president-vikelas-and-baron-coubertin-km-178-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-178-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "500-drachmas",
+      "catalog_number": "KM# 179",
+      "fields": {
+        "title": "500 драхм · Олимпиада в Афинах · Спиридон Луис",
+        "category": "2",
+        "issue_range": "2000",
+        "source_url": "https://en.ucoin.net/coin/greece-500-drachmas-2000/?tid=8010",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Эмблема Олимпиады в Афинах и номинал.",
+        "reverse_description": "Изображение марафонца Спиридона Луиса.",
+        "weight_g": "9.54",
+        "diameter_mm": "28.5",
+        "thickness_mm": "1.98"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "500 драхм · Олимпиада в Афинах · Спиридон Луис · 2000",
+            "mintage_unc": 4000000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-spyros-luis-2000-greece-o-52947.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-spyros-luis-km-179-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-179-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-spyros-luis-2000-greece-r-52947.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-spyros-luis-km-179-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-179-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-33",
+      "currency": "greek-drachma",
+      "denomination": "500-drachmas",
+      "catalog_number": "KM# 180",
+      "fields": {
+        "title": "500 драхм · Олимпиада в Афинах · Медаль",
+        "category": "2",
+        "issue_range": "2000",
+        "source_url": "https://en.ucoin.net/coin/greece-500-drachmas-2000/?tid=8009",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Эмблема Олимпиады в Афинах и номинал.",
+        "reverse_description": "Олимпийская медаль.",
+        "weight_g": "9.54",
+        "diameter_mm": "28.5",
+        "thickness_mm": "1.98"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "500 драхм · Олимпиада в Афинах · Медаль · 2000",
+            "mintage_unc": 4000000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-olympic-gold-medal-2000-greece-o-52946.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-olympic-gold-medal-km-180-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-180-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/500-drachmes-olympic-gold-medal-2000-greece-r-52946.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-500-drachmes-olympic-gold-medal-km-180-republic",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/third-republic-1976-2002/km-180-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото монеты."
+        }
+      }
+    }
+  ]
+}
