@@ -837,3 +837,9 @@ KM# 74, KM# 75 и KM# 76 относятся к коллекционным мон
 В период /coins/ireland/ucoin-340/ добавлены 8 регулярных типов. Юбилейных выпусков в uCoin нет.
 Данные находятся в ireland-free-state-1927-1937.json, фотографии —
 в media/coins/ireland/free-state-1927-1937/.
+
+## Шаг 293 · Нидерланды, Королева Беатрикс, 1980–2001
+
+В период /coins/netherlands/ucoin-52/ добавлены 6 регулярных и 2 юбилейных типа.
+Данные находятся в netherlands-beatrix-1980-2001.json, фотографии —
+в media/coins/netherlands/beatrix-1980-2001/.

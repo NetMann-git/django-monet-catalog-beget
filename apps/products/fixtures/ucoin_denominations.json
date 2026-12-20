@@ -5808,5 +5808,45 @@
         "source": "https://en.ucoin.net/catalog/?country=ireland&period=340"
       }
     ]
+  },
+  {
+    "country_slug": "netherlands",
+    "period_slug": "ucoin-52",
+    "currency": {
+      "slug": "dutch-guilder",
+      "name": "Нидерландский гульден"
+    },
+    "denominations": [
+      {
+        "slug": "5-cents",
+        "name": "5 центов",
+        "source": "https://en.ucoin.net/catalog/?country=netherlands&period=52"
+      },
+      {
+        "slug": "10-cents",
+        "name": "10 центов",
+        "source": "https://en.ucoin.net/catalog/?country=netherlands&period=52"
+      },
+      {
+        "slug": "25-cents",
+        "name": "25 центов",
+        "source": "https://en.ucoin.net/catalog/?country=netherlands&period=52"
+      },
+      {
+        "slug": "1-gulden",
+        "name": "1 гульден",
+        "source": "https://en.ucoin.net/catalog/?country=netherlands&period=52"
+      },
+      {
+        "slug": "2-5-gulden",
+        "name": "2½ гульдена",
+        "source": "https://en.ucoin.net/catalog/?country=netherlands&period=52"
+      },
+      {
+        "slug": "5-gulden",
+        "name": "5 гульденов",
+        "source": "https://en.ucoin.net/catalog/?country=netherlands&period=52"
+      }
+    ]
   }
 ]

@@ -1,0 +1,1729 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "netherlands",
+      "period": "ucoin-52",
+      "currency": "dutch-guilder",
+      "denomination": "5-cents",
+      "catalog_number": "KM# 202",
+      "fields": {
+        "title": "5 центов · бронза · 1982–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/netherlands-5-cents-1982-2001/?tid=6011",
+        "issue_range": "1982–2001",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет королевы Беатрикс и надпись «BEATRIX KONINGIN DER NEDERLANDEN».",
+        "reverse_description": "Номинал на фоне геометрического узора.",
+        "weight_g": "3.47",
+        "diameter_mm": "21",
+        "thickness_mm": "1.45"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 2001",
+            "mintage_unc": 16100000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 2000",
+            "mintage_unc": 30000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1999",
+            "mintage_unc": 16340000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1998",
+            "mintage_unc": 65000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1997",
+            "mintage_unc": 36000000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1996",
+            "mintage_unc": 40000000,
+            "mintage_bu": 90000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1995",
+            "mintage_unc": 6000000,
+            "mintage_bu": 88000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1994",
+            "mintage_unc": 14000000,
+            "mintage_bu": 88000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1993",
+            "mintage_unc": 40000000,
+            "mintage_bu": 90000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1992",
+            "mintage_unc": 52700000,
+            "mintage_bu": 97000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1991",
+            "mintage_unc": 73100000,
+            "mintage_bu": 104000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1990",
+            "mintage_unc": 39300000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1989",
+            "mintage_unc": 27100000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1988",
+            "mintage_unc": 22600000,
+            "mintage_bu": 138000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1987",
+            "mintage_unc": 33300000,
+            "mintage_bu": 120000,
+            "mintage_proof": 18000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1986",
+            "mintage_unc": 7700000,
+            "mintage_bu": 110000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1985",
+            "mintage_unc": 36100000,
+            "mintage_bu": 113000,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1984",
+            "mintage_unc": 70700000,
+            "mintage_bu": 130000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1983",
+            "mintage_unc": 60200000,
+            "mintage_bu": 160000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · бронза · 1982",
+            "mintage_unc": 47100000,
+            "mintage_bu": 250000,
+            "mintage_proof": 10000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum3469-holanda-5-centimos-beatriz-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-202-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/3469-5-centimos-beatriz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum3469-holanda-5-centimos-beatriz-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-202-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/3469-5-centimos-beatriz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-52",
+      "currency": "dutch-guilder",
+      "denomination": "10-cents",
+      "catalog_number": "KM# 203",
+      "fields": {
+        "title": "10 центов · никель · 1982–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/netherlands-10-cents-1982-2001/?tid=6032",
+        "issue_range": "1982–2001",
+        "metal": "Никель",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет королевы Беатрикс и надпись «BEATRIX KONINGIN DER NEDERLANDEN».",
+        "reverse_description": "Номинал на фоне геометрического узора.",
+        "weight_g": "1.52",
+        "diameter_mm": "15",
+        "thickness_mm": "1.26"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 2001",
+            "mintage_unc": 25900000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 2000",
+            "mintage_unc": 75300000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1999",
+            "mintage_unc": 49900000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1998",
+            "mintage_unc": 24450000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1997",
+            "mintage_unc": 20000000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1996",
+            "mintage_unc": 34800000,
+            "mintage_bu": 90000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1995",
+            "mintage_unc": 35000000,
+            "mintage_bu": 88000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1994",
+            "mintage_unc": 25600000,
+            "mintage_bu": 88000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1993",
+            "mintage_unc": 30000000,
+            "mintage_bu": 90000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1992",
+            "mintage_unc": 41200000,
+            "mintage_bu": 97000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1991",
+            "mintage_unc": 41000000,
+            "mintage_bu": 104000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1990",
+            "mintage_unc": 13200000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1989",
+            "mintage_unc": 5200000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1988",
+            "mintage_unc": 2000000,
+            "mintage_bu": 138000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1987",
+            "mintage_unc": 21700000,
+            "mintage_bu": 120000,
+            "mintage_proof": 18000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1986",
+            "mintage_unc": 23100000,
+            "mintage_bu": 110000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1985",
+            "mintage_unc": 29100000,
+            "mintage_bu": 113000,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1984",
+            "mintage_unc": 42200000,
+            "mintage_bu": 130000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1983",
+            "mintage_unc": 38200000,
+            "mintage_bu": 160000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · никель · 1982",
+            "mintage_unc": 10300000,
+            "mintage_bu": 250000,
+            "mintage_proof": 10000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum3470-holanda-10-centimos-beatriz-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-203-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/3470-10-centimos-beatriz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum3470-holanda-10-centimos-beatriz-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-203-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/3470-10-centimos-beatriz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-52",
+      "currency": "dutch-guilder",
+      "denomination": "25-cents",
+      "catalog_number": "KM# 204",
+      "fields": {
+        "title": "25 центов · никель · 1982–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/netherlands-25-cents-1982-2001/?tid=6052",
+        "issue_range": "1982–2001",
+        "metal": "Никель",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет королевы Беатрикс и надпись «BEATRIX KONINGIN DER NEDERLANDEN».",
+        "reverse_description": "Номинал на фоне геометрического узора.",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1.55"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 2001",
+            "mintage_unc": 11800000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 2000",
+            "mintage_unc": 31000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1999",
+            "mintage_unc": 10560000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1998",
+            "mintage_unc": 69560000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1997",
+            "mintage_unc": 29760000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1996",
+            "mintage_unc": 24840000,
+            "mintage_bu": 90000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1995",
+            "mintage_unc": 30240000,
+            "mintage_bu": 88000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1994",
+            "mintage_unc": 1560000,
+            "mintage_bu": 88000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1993",
+            "mintage_unc": 15000000,
+            "mintage_bu": 90000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1992",
+            "mintage_unc": 41500000,
+            "mintage_bu": 97000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1991",
+            "mintage_unc": 25000000,
+            "mintage_bu": 104000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1990",
+            "mintage_unc": 23000000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1989",
+            "mintage_unc": 30400000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1988",
+            "mintage_unc": 17200000,
+            "mintage_bu": 138000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1987",
+            "mintage_unc": 30100000,
+            "mintage_bu": 120000,
+            "mintage_proof": 18000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1986",
+            "mintage_unc": 20300000,
+            "mintage_bu": 110000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1985",
+            "mintage_unc": 29100000,
+            "mintage_bu": 113000,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1984",
+            "mintage_unc": 19200000,
+            "mintage_bu": 130000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1983",
+            "mintage_unc": 18200000,
+            "mintage_bu": 160000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · никель · 1982",
+            "mintage_unc": 18300000,
+            "mintage_bu": 250000,
+            "mintage_proof": 10000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum3170-holanda-25-cents-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-204-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/3170-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum3170-holanda-25-cents-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-204-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/3170-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-52",
+      "currency": "dutch-guilder",
+      "denomination": "1-gulden",
+      "catalog_number": "KM# 205",
+      "fields": {
+        "title": "1 гульден · никель · 1982–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/netherlands-1-gulden-1982-2001/?tid=6072",
+        "issue_range": "1982–2001",
+        "metal": "Никель",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись «GOD ZIJ MET ONS»",
+        "obverse_description": "Портрет королевы Беатрикс и надпись «BEATRIX KONINGIN DER NEDERLANDEN».",
+        "reverse_description": "Номинал на фоне геометрического узора.",
+        "weight_g": "6",
+        "diameter_mm": "25",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 2001",
+            "mintage_unc": 6700000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 2000",
+            "mintage_unc": 37500000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1999",
+            "mintage_unc": 8740000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1998",
+            "mintage_unc": 15000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1997",
+            "mintage_unc": 12687000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1996",
+            "mintage_unc": 6500000,
+            "mintage_bu": 90000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1995",
+            "mintage_unc": 12500000,
+            "mintage_bu": 88000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1994",
+            "mintage_unc": 16500000,
+            "mintage_bu": 88000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1993",
+            "mintage_unc": 15100000,
+            "mintage_bu": 90000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1992",
+            "mintage_unc": 10000000,
+            "mintage_bu": 97000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1991",
+            "mintage_unc": 400000,
+            "mintage_bu": 100000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1990",
+            "mintage_unc": 1000000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1989",
+            "mintage_unc": 1100000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1988",
+            "mintage_unc": 13400000,
+            "mintage_bu": 138000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1987",
+            "mintage_unc": 20100000,
+            "mintage_bu": 120000,
+            "mintage_proof": 18000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1986",
+            "mintage_unc": 12100000,
+            "mintage_bu": 110000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1985",
+            "mintage_unc": 3100000,
+            "mintage_bu": 113000,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1984",
+            "mintage_unc": 4200000,
+            "mintage_bu": 130000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1983",
+            "mintage_unc": 5200000,
+            "mintage_bu": 160000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · никель · 1982",
+            "mintage_unc": 31300000,
+            "mintage_bu": 250000,
+            "mintage_proof": 10000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum3171-holanda-1-gulden-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-205-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/3171-1-gulden",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum3171-holanda-1-gulden-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-205-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/3171-1-gulden",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-52",
+      "currency": "dutch-guilder",
+      "denomination": "2-5-gulden",
+      "catalog_number": "KM# 206",
+      "fields": {
+        "title": "2½ гульдена · никель · 1982–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/netherlands-2-1-2-gulden-1982-2001/?tid=6092",
+        "issue_range": "1982–2001",
+        "metal": "Никель",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись «GOD * ZIJ * MET * ONS»",
+        "obverse_description": "Портрет королевы Беатрикс и надпись «BEATRIX KONINGIN DER NEDERLANDEN».",
+        "reverse_description": "Номинал на фоне геометрического узора.",
+        "weight_g": "10",
+        "diameter_mm": "29",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 2001",
+            "mintage_unc": 315000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 2000",
+            "mintage_unc": 300000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1999",
+            "mintage_unc": 240000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1998",
+            "mintage_unc": 200000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1997",
+            "mintage_unc": 180000,
+            "mintage_bu": 120000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1996",
+            "mintage_unc": 150000,
+            "mintage_bu": 100000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1995",
+            "mintage_unc": 150000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1994",
+            "mintage_unc": 420000,
+            "mintage_bu": 80000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1993",
+            "mintage_unc": 500000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1992",
+            "mintage_unc": 400000,
+            "mintage_bu": 100000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1991",
+            "mintage_unc": 400000,
+            "mintage_bu": 100000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1990",
+            "mintage_unc": 1000000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1989",
+            "mintage_unc": 4000000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1988",
+            "mintage_unc": 6200000,
+            "mintage_bu": 138000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1987",
+            "mintage_unc": 2500000,
+            "mintage_bu": 120000,
+            "mintage_proof": 18000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1986",
+            "mintage_unc": 5800000,
+            "mintage_bu": 110000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1985",
+            "mintage_unc": 3100000,
+            "mintage_bu": 113000,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1984",
+            "mintage_unc": 5200000,
+            "mintage_bu": 130000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1983",
+            "mintage_unc": 3800000,
+            "mintage_bu": 160000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "2½ гульдена · никель · 1982",
+            "mintage_unc": 14300000,
+            "mintage_bu": 250000,
+            "mintage_proof": 10000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum5695-holanda-2-12-gulden-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-206-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/5695-2-12-gulden",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum5695-holanda-2-12-gulden-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-206-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/5695-2-12-gulden",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-52",
+      "currency": "dutch-guilder",
+      "denomination": "5-gulden",
+      "catalog_number": "KM# 210",
+      "fields": {
+        "title": "5 гульденов · никель с бронзовым покрытием · 1988–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/netherlands-5-gulden-1988-2001/?tid=6114",
+        "issue_range": "1988–2001",
+        "metal": "Никель с бронзовым покрытием",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный, надпись «GOD ZIJ MET ONS»",
+        "obverse_description": "Портрет королевы Беатрикс и надпись «BEATRIX KONINGIN DER NEDERLANDEN».",
+        "reverse_description": "Номинал на фоне геометрического узора.",
+        "weight_g": "9.25",
+        "diameter_mm": "23.5",
+        "thickness_mm": "2.7"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 2001",
+            "mintage_unc": 115000,
+            "mintage_proof": 17000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 2000",
+            "mintage_unc": 200000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1999",
+            "mintage_unc": 120000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1998",
+            "mintage_unc": 100000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1997",
+            "mintage_unc": 170000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1996",
+            "mintage_unc": 150000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1995",
+            "mintage_unc": 400000,
+            "mintage_bu": 100000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1994",
+            "mintage_unc": 4000000,
+            "mintage_bu": 100000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1993",
+            "mintage_unc": 5400000,
+            "mintage_bu": 90000,
+            "mintage_proof": 12000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1992",
+            "mintage_unc": 400000,
+            "mintage_bu": 100000,
+            "mintage_proof": 13000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1991",
+            "mintage_unc": 17000000,
+            "mintage_bu": 104000,
+            "mintage_proof": 14000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1990",
+            "mintage_unc": 47200000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1989",
+            "mintage_unc": 69000000,
+            "mintage_bu": 103000,
+            "mintage_proof": 15000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · никель с бронзовым покрытием · 1988",
+            "mintage_unc": 73600000,
+            "mintage_bu": 138000,
+            "mintage_proof": 20000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum4854-holanda-5-gulden-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-210-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/4854-5-gulden",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum4854-holanda-5-gulden-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-210-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/4854-5-gulden",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-52",
+      "currency": "dutch-guilder",
+      "denomination": "1-gulden",
+      "catalog_number": "KM# 233",
+      "fields": {
+        "title": "1 гульден · Последний гульден",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/netherlands-1-gulden-2001/?tid=6128",
+        "issue_range": "2001",
+        "metal": "Никель",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись «GOD ZY MET ONS»",
+        "obverse_description": "Портрет королевы Беатрикс и надпись «BEATRIX KONINGIN DER NEDERLANDEN».",
+        "reverse_description": "Лев по детскому рисунку и обозначение номинала.",
+        "weight_g": "6",
+        "diameter_mm": "25",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 гульден · Последний гульден · 2001",
+            "mintage_unc": 16000000,
+            "mintage_bu": 45000,
+            "mintage_proof": 32000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum8476-holanda-1-florin-ltimo-florin-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-233-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/8476-1-florin-last-florin",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum8476-holanda-1-florin-ltimo-florin-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-233-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/8476-1-florin-last-florin",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "netherlands",
+      "period": "ucoin-52",
+      "currency": "dutch-guilder",
+      "denomination": "5-gulden",
+      "catalog_number": "KM# 231",
+      "fields": {
+        "title": "5 гульденов · Чемпионат Европы по футболу 2000",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/netherlands-5-gulden-2000/?tid=6129",
+        "issue_range": "2000",
+        "metal": "Никель с латунным покрытием",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный, надпись «GOD ZY MET ONS»",
+        "obverse_description": "Портрет королевы Беатрикс и надпись «BEATRIX KONINGIN DER NEDERLANDEN».",
+        "reverse_description": "Цифра 5 на фоне футбольного мяча.",
+        "weight_g": "9.25",
+        "diameter_mm": "23.5",
+        "thickness_mm": "2.7"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "5 гульденов · Чемпионат Европы по футболу 2000 · 2000",
+            "mintage_unc": 2500000,
+            "mintage_bu": 35000,
+            "mintage_proof": 19000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum10053-holanda-5-florines-campeonato-europeo-de-futbol-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-231-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/10053-5-florines-european-football-championship",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/holanda/foronum10053-holanda-5-florines-campeonato-europeo-de-futbol-sf.webp",
+          "path": "coins/netherlands/beatrix-1980-2001/km-231-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/netherlands/10053-5-florines-european-football-championship",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    }
+  ]
+}
