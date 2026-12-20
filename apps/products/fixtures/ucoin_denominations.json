@@ -5653,5 +5653,55 @@
         "source": "https://en.ucoin.net/catalog/?country=denmark&period=220"
       }
     ]
+  },
+  {
+    "country_slug": "ireland",
+    "period_slug": "ucoin-38",
+    "currency": {
+      "slug": "irish-pound",
+      "name": "Ирландский фунт"
+    },
+    "denominations": [
+      {
+        "slug": "half-penny",
+        "name": "½ пенни",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=38"
+      },
+      {
+        "slug": "1-penny",
+        "name": "1 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=38"
+      },
+      {
+        "slug": "2-pence",
+        "name": "2 пенса",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=38"
+      },
+      {
+        "slug": "5-pence",
+        "name": "5 пенсов",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=38"
+      },
+      {
+        "slug": "10-pence",
+        "name": "10 пенсов",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=38"
+      },
+      {
+        "slug": "20-pence",
+        "name": "20 пенсов",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=38"
+      },
+      {
+        "slug": "50-pence",
+        "name": "50 пенсов",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=38"
+      },
+      {
+        "slug": "1-pound",
+        "name": "1 фунт",
+        "source": "https://en.ucoin.net/catalog/?country=ireland&period=38"
+      }
+    ]
   }
 ]
