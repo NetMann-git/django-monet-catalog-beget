@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "denmark",
+      "period": "ucoin-3279",
+      "currency": "danish-krone",
+      "denomination": "1-krone",
+      "catalog_number": "KM# 975",
+      "fields": {
+        "title": "1 крона · Фредерик X · 2025–2026",
+        "category": "1",
+        "issue_range": "2025–2026",
+        "source_url": "https://en.ucoin.net/coin/denmark-1-krone-2025-2026/?tid=188916",
+        "description": "Каталожный номер uCoin — UC# 203.",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "3.6",
+        "diameter_mm": "20.25",
+        "thickness_mm": "1.6",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованная монограмма Фредерика X. По сторонам от неё цифры года.",
+        "reverse_description": "Номинал и надпись DANMARK. По сторонам — орнаменты из четырёх восьмиугольников.",
+        "obverse_legend": "ᖷFX",
+        "reverse_legend": "1 KRONE · DANMARK",
+        "obverse_designer": "Жанетт Сков Йенсен, Ронни Андерсен",
+        "reverse_designer": "Жанетт Сков Йенсен"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Фредерик X · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Чеканка для обращения и набор Nordfrim подтверждены. Тиражи UNC и BU в источниках не указаны."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Фредерик X · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 8000,
+            "mintage_note": "Тираж для обращения не опубликован. В наборе Nordfrim по одной монете этого номинала, выпущено 8 000 наборов."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.nationalbanken.dk/media/rblpkp4r/1kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-975-obverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        },
+        "reverse": {
+          "source": "https://www.nationalbanken.dk/media/rblpkp4r/1kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-975-reverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-3279",
+      "currency": "danish-krone",
+      "denomination": "2-kroner",
+      "catalog_number": "KM# 976",
+      "fields": {
+        "title": "2 кроны · Фредерик X · 2025–2026",
+        "category": "1",
+        "issue_range": "2025–2026",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-kroner-2025-2026/?tid=188917",
+        "description": "Каталожный номер uCoin — UC# 204.",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "5.9",
+        "diameter_mm": "24.5",
+        "thickness_mm": "1.8",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкие и рифлёные участки",
+        "obverse_description": "Коронованная монограмма Фредерика X. По сторонам от неё цифры года.",
+        "reverse_description": "Номинал и надпись DANMARK. По сторонам — орнаменты из четырёх восьмиугольников.",
+        "obverse_legend": "ᖷFX",
+        "reverse_legend": "2 KRONER · DANMARK",
+        "obverse_designer": "Жанетт Сков Йенсен, Ронни Андерсен",
+        "reverse_designer": "Жанетт Сков Йенсен"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · Фредерик X · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Чеканка для обращения и набор Nordfrim подтверждены. Тиражи UNC и BU в источниках не указаны."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · Фредерик X · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 8000,
+            "mintage_note": "Тираж для обращения не опубликован. В наборе Nordfrim по одной монете этого номинала, выпущено 8 000 наборов."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.nationalbanken.dk/media/3thgzqui/2kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-976-obverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        },
+        "reverse": {
+          "source": "https://www.nationalbanken.dk/media/3thgzqui/2kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-976-reverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-3279",
+      "currency": "danish-krone",
+      "denomination": "5-kroner",
+      "catalog_number": "KM# 977",
+      "fields": {
+        "title": "5 крон · Фредерик X · 2025–2026",
+        "category": "1",
+        "issue_range": "2025–2026",
+        "source_url": "https://en.ucoin.net/coin/denmark-5-kroner-2025-2026/?tid=188918",
+        "description": "Каталожный номер uCoin — UC# 205.",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "9.2",
+        "diameter_mm": "28.5",
+        "thickness_mm": "2",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованная монограмма Фредерика X. По сторонам от неё цифры года.",
+        "reverse_description": "Номинал и надпись DANMARK. По сторонам — орнаменты из четырёх восьмиугольников.",
+        "obverse_legend": "ᖷFX",
+        "reverse_legend": "5 KRONER · DANMARK",
+        "obverse_designer": "Жанетт Сков Йенсен, Ронни Андерсен",
+        "reverse_designer": "Жанетт Сков Йенсен"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Фредерик X · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Чеканка для обращения и набор Nordfrim подтверждены. Тиражи UNC и BU в источниках не указаны."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Фредерик X · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 8000,
+            "mintage_note": "Тираж для обращения не опубликован. В наборе Nordfrim по одной монете этого номинала, выпущено 8 000 наборов."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.nationalbanken.dk/media/vh5bhfsf/5kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-977-obverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        },
+        "reverse": {
+          "source": "https://www.nationalbanken.dk/media/vh5bhfsf/5kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-977-reverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-3279",
+      "currency": "danish-krone",
+      "denomination": "10-kroner",
+      "catalog_number": "KM# 978",
+      "fields": {
+        "title": "10 крон · Фредерик X · 2025–2026",
+        "category": "1",
+        "issue_range": "2025–2026",
+        "source_url": "https://en.ucoin.net/coin/denmark-10-kroner-2025-2026/?tid=188919",
+        "description": "Каталожный номер uCoin — UC# 206.",
+        "metal": "Алюминиевая бронза",
+        "weight_g": "7",
+        "diameter_mm": "23.35",
+        "thickness_mm": "2.3",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Фредерика X вправо. Надписи разделены сердцем — традиционным знаком датской чеканки.",
+        "reverse_description": "Коронованный королевский герб, по сторонам — год, внизу — номинал.",
+        "obverse_legend": "FREDERIK X · DANMARKS KONGE",
+        "reverse_legend": "10 KRONER",
+        "obverse_designer": "Эва Йорт",
+        "reverse_designer": "Ронни Андерсен"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Фредерик X · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Чеканка для обращения и набор Nordfrim подтверждены. Тиражи UNC и BU в источниках не указаны."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Фредерик X · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 8000,
+            "mintage_note": "Тираж для обращения не опубликован. В наборе Nordfrim по одной монете этого номинала, выпущено 8 000 наборов."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.nationalbanken.dk/media/t2tpbscc/10kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-978-obverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        },
+        "reverse": {
+          "source": "https://www.nationalbanken.dk/media/t2tpbscc/10kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-978-reverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-3279",
+      "currency": "danish-krone",
+      "denomination": "20-kroner",
+      "catalog_number": "KM# 979",
+      "fields": {
+        "title": "20 крон · Фредерик X · 2025–2026",
+        "category": "1",
+        "issue_range": "2025–2026",
+        "source_url": "https://en.ucoin.net/coin/denmark-20-kroner-2025-2026/?tid=188920",
+        "description": "Каталожный номер uCoin — UC# 207.",
+        "metal": "Алюминиевая бронза",
+        "weight_g": "9.3",
+        "diameter_mm": "27",
+        "thickness_mm": "2.35",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкие и рифлёные участки",
+        "obverse_description": "Портрет Фредерика X вправо. Надписи разделены сердцем — традиционным знаком датской чеканки.",
+        "reverse_description": "Коронованный королевский герб, по сторонам — год, внизу — номинал.",
+        "obverse_legend": "FREDERIK X · DANMARKS KONGE",
+        "reverse_legend": "20 KRONER",
+        "obverse_designer": "Эва Йорт",
+        "reverse_designer": "Ронни Андерсен"
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "20 крон · Фредерик X · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Чеканка для обращения и набор Nordfrim подтверждены. Тиражи UNC и BU в источниках не указаны."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Мадрид — Королевский монетный двор Испании",
+          "variety": "",
+          "fields": {
+            "title": "20 крон · Фредерик X · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 8000,
+            "mintage_note": "Тираж для обращения не опубликован. В наборе Nordfrim по одной монете этого номинала, выпущено 8 000 наборов."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.nationalbanken.dk/media/1awjymfl/20kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-979-obverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        },
+        "reverse": {
+          "source": "https://www.nationalbanken.dk/media/1awjymfl/20kroner-2026.png",
+          "path": "coins/denmark/frederik-x-2025-2026/km-979-reverse.jpg",
+          "terms_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/danish-coins-today/the-coin-sequence",
+          "credit": "Danmarks Nationalbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение монеты из каталога Национального банка Дании."
+        }
+      }
+    }
+  ]
+}
