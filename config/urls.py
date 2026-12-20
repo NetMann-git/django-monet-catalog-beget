@@ -5,7 +5,8 @@ from django.conf.urls.static import static
 from django.contrib import admin
 from django.shortcuts import redirect
 from django.templatetags.static import static as static_url
-from django.urls import include, path
+from django.urls import include, path, register_converter
+from .period_urls import PeriodConverter, legacy_period
 
 from apps.home.coin_home import coin_home
 from apps.products import coin_collection, coin_directory
@@ -18,6 +19,8 @@ remove_legacy_admin_sections()
 def favicon(request):
     return redirect(static_url("icons/favicon.ico"))
 
+
+register_converter(PeriodConverter, "coinperiod")
 
 urlpatterns = [
     path('api/v1/collection/sync/', collection_sync_endpoint, name='collection_sync_api'),
@@ -42,7 +45,8 @@ urlpatterns = [
     path('coins/collection/issue/<int:pk>/add/', coin_collection.quick_add, name='coin_collection_add'),
     path('coins/collection/specimen/<int:pk>/', coin_collection.specimen_detail, name='coin_collection_specimen'),
     path('coins/collection/specimen/<int:pk>/photo/<slug:side>/', coin_collection.specimen_photo, name='coin_collection_specimen_photo'),
-    path('coins/<slug:country_slug>/<slug:period_slug>/', coin_directory.period_detail, name='coin_period'),
+    path('coins/<slug:country_slug>/<coinperiod:period_slug>/', coin_directory.period_detail, name='coin_period'),
+    path("coins/<slug:country_slug>/ucoin-<slug:number>/", legacy_period),
     path('smart_selects/', include('smart_selects.urls')),
     path('catalog/', include('apps.products.urls')),
     path('search/', include('apps.search.urls')),
