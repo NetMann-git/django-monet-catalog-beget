@@ -5458,5 +5458,50 @@
         "source": "https://en.ucoin.net/catalog/?country=denmark&period=3279"
       }
     ]
+  },
+  {
+    "country_slug": "denmark",
+    "period_slug": "ucoin-45",
+    "currency": {
+      "slug": "danish-krone",
+      "name": "Датская крона"
+    },
+    "denominations": [
+      {
+        "slug": "25-ore",
+        "name": "25 эре",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=45"
+      },
+      {
+        "slug": "50-ore",
+        "name": "50 эре",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=45"
+      },
+      {
+        "slug": "1-krone",
+        "name": "1 крона",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=45"
+      },
+      {
+        "slug": "2-kroner",
+        "name": "2 кроны",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=45"
+      },
+      {
+        "slug": "5-kroner",
+        "name": "5 крон",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=45"
+      },
+      {
+        "slug": "10-kroner",
+        "name": "10 крон",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=45"
+      },
+      {
+        "slug": "20-kroner",
+        "name": "20 крон",
+        "source": "https://en.ucoin.net/catalog/?country=denmark&period=45"
+      }
+    ]
   }
 ]
