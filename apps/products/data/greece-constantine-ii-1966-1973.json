@@ -1,0 +1,1062 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "5-lepta",
+      "catalog_number": "KM# 77",
+      "fields": {
+        "title": "5 лепт · Колос · 1971",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-5-lepta-1954-1971/?tid=27071",
+        "issue_range": "1971",
+        "metal": "Алюминий",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Корона в венке и год чеканки.",
+        "reverse_description": "Пшеничный колос и номинал.",
+        "weight_g": "0.85",
+        "diameter_mm": "20.5",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Прага — Монетный двор",
+          "variety": "Малое центральное отверстие",
+          "fields": {
+            "title": "5 лепт · Колос · 1971",
+            "mintage_note": "Тиражи по uCoin. В Numista указано 1 002 174.",
+            "mintage_unc": 1002000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-lepta-wheat-1971-1971-dated-coins-have-smaller-hole-at-center-greece-o-52893.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-lepta-wheat-km-77-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-77-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-lepta-wheat-1971-1971-dated-coins-have-smaller-hole-at-center-greece-r-52893.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-lepta-wheat-km-77-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-77-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "10-lepta",
+      "catalog_number": "KM# 78",
+      "fields": {
+        "title": "10 лепт · Виноград · 1966–1971",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-10-lepta-1954-1971/?tid=27068",
+        "issue_range": "1966–1971",
+        "metal": "Алюминий",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Корона в венке и год чеканки.",
+        "reverse_description": "Виноградная лоза с гроздьями и номинал.",
+        "weight_g": "1",
+        "diameter_mm": "22",
+        "thickness_mm": "1.28"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "Малое центральное отверстие",
+          "fields": {
+            "title": "10 лепт · Виноград · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5922472,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "10 лепт · Виноград · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "10 лепт · Виноград · 1966",
+            "mintage_note": "Тиражи по uCoin. В Numista указано 20 000 000.",
+            "mintage_unc": 15000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-lepta-grape-vine-1966-greece-o-52892.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-lepta-grape-vine-km-78-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-78-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-lepta-grape-vine-1966-greece-r-52892.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-lepta-grape-vine-km-78-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-78-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "10-lepta",
+      "catalog_number": "KM# 102",
+      "fields": {
+        "title": "10 лепт · Трезубец · 1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-10-lepta-1973/?tid=27051",
+        "issue_range": "1973",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Солдат на фоне феникса и год чеканки.",
+        "reverse_description": "Трезубец между двумя дельфинами и номинал.",
+        "weight_g": "1.1",
+        "diameter_mm": "20",
+        "thickness_mm": "1.68"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 лепт · Трезубец · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2742000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/grecia/foronum8758-grecia-10-lepta-sf.webp",
+          "terms_url": "https://www.worldcoinscatalog.com/greece/8758-10-lepta",
+          "credit": "World Coins Catalog / Foronum",
+          "path": "coins/greece/constantine-ii-1966-1973/km-102-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/grecia/foronum8758-grecia-10-lepta-sf.webp",
+          "terms_url": "https://www.worldcoinscatalog.com/greece/8758-10-lepta",
+          "credit": "World Coins Catalog / Foronum",
+          "path": "coins/greece/constantine-ii-1966-1973/km-102-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "20-lepta",
+      "catalog_number": "KM# 79",
+      "fields": {
+        "title": "20 лепт · Оливковая ветвь · 1966–1971",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-20-lepta-1954-1971/?tid=27072",
+        "issue_range": "1966–1971",
+        "metal": "Алюминий",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Корона в венке и год чеканки.",
+        "reverse_description": "Оливковая ветвь и номинал.",
+        "weight_g": "1.2",
+        "diameter_mm": "24",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "Малое центральное отверстие",
+          "fields": {
+            "title": "20 лепт · Оливковая ветвь · 1971",
+            "mintage_note": "Тиражи по uCoin. В Numista указано 4 107 697.",
+            "mintage_unc": 4117697,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "20 лепт · Оливковая ветвь · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "20 лепт · Оливковая ветвь · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-lepta-olive-branch-1969-greece-o-52890.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-lepta-olive-branch-km-79-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-79-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-lepta-olive-branch-1969-greece-r-52890.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-lepta-olive-branch-km-79-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-79-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "20-lepta",
+      "catalog_number": "KM# 104",
+      "fields": {
+        "title": "20 лепт · Оливковая ветвь · 1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-20-lepta-1973/?tid=27052",
+        "issue_range": "1973",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Солдат на фоне феникса и год чеканки.",
+        "reverse_description": "Оливковая ветвь и номинал.",
+        "weight_g": "1.3",
+        "diameter_mm": "22",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "20 лепт · Оливковая ветвь · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2718000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/grecia/foronum8759-grecia-20-lepta-sf.webp",
+          "terms_url": "https://www.worldcoinscatalog.com/greece/8759-20-lepta",
+          "credit": "World Coins Catalog / Foronum",
+          "path": "coins/greece/constantine-ii-1966-1973/km-104-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/grecia/foronum8759-grecia-20-lepta-sf.webp",
+          "terms_url": "https://www.worldcoinscatalog.com/greece/8759-20-lepta",
+          "credit": "World Coins Catalog / Foronum",
+          "path": "coins/greece/constantine-ii-1966-1973/km-104-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "50-lepta",
+      "catalog_number": "KM# 88",
+      "fields": {
+        "title": "50 лепт · Константин II · Королевский герб · 1966–1970",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-50-lepta-1966-1970/?tid=27076",
+        "issue_range": "1966–1970",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Королевский герб и номинал.",
+        "weight_g": "2.25",
+        "diameter_mm": "18",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1970,
+          "mint": "Бомбей — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "50 лепт · Константин II · Королевский герб · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5108000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "50 лепт · Константин II · Королевский герб · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 37228000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-lepta-1970-greece-o-52887.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-lepta-km-88-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-88-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-lepta-1970-greece-r-52887.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-lepta-km-88-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-88-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "50-lepta",
+      "catalog_number": "KM# 97",
+      "fields": {
+        "title": "50 лепт · Константин II · Эмблема режима · 1971–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-50-lepta-1971-1973/?tid=27054",
+        "issue_range": "1971–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Солдат на фоне феникса, дата 21 апреля 1967 года и номинал.",
+        "weight_g": "2.25",
+        "diameter_mm": "18",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "KM# 97.1 · Малый портрет",
+          "fields": {
+            "title": "50 лепт · Константин II · Эмблема режима · 1973",
+            "mintage_note": "Общий тираж 1973 года для KM# 97.1 и KM# 97.2 по Numista.",
+            "mintage_unc": 9342306
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "KM# 97.2 · Крупный портрет",
+          "fields": {
+            "title": "50 лепт · Константин II · Эмблема режима · 1973 · KM# 97.2",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Общий тираж 1973 года указан в строке KM# 97.1. По Numista."
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "KM# 97.1 · Малый портрет",
+          "fields": {
+            "title": "50 лепт · Константин II · Эмблема режима · 1971",
+            "mintage_note": "Тираж по Numista.",
+            "mintage_unc": 10998712
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-lepta-1971-greece-o-52885.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-lepta-km-97-1-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-97-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/50-lepta-1971-greece-r-52885.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-50-lepta-km-97-1-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-97-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "1-drachma",
+      "catalog_number": "KM# 89",
+      "fields": {
+        "title": "1 драхма · Константин II · Королевский герб · 1966–1970",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-1-drachma-1966-1970/?tid=27079",
+        "issue_range": "1966–1970",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Королевский герб и номинал.",
+        "weight_g": "3.75",
+        "diameter_mm": "20.8",
+        "thickness_mm": "1.52"
+      },
+      "issues": [
+        {
+          "year": 1970,
+          "mint": "Бомбей — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константин II · Королевский герб · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7001000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константин II · Королевский герб · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константин II · Королевский герб · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/drachma-1966-greece-o-52881.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-drachma-km-89-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-89-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/drachma-1966-greece-r-52881.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-drachma-km-89-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-89-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "1-drachma",
+      "catalog_number": "KM# 98",
+      "fields": {
+        "title": "1 драхма · Константин II · Эмблема режима · 1971–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-1-drachma-1971-1973/?tid=27055",
+        "issue_range": "1971–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Солдат на фоне феникса, дата 21 апреля 1967 года и номинал.",
+        "weight_g": "3.75",
+        "diameter_mm": "20.8",
+        "thickness_mm": "1.52"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Берн — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константин II · Эмблема режима · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 драхма · Константин II · Эмблема режима · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 14000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/drachma-1971-greece-o-52880.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-drachma-km-98-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-98-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/drachma-1971-greece-r-52880.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-drachma-km-98-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-98-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "2-drachmas",
+      "catalog_number": "KM# 90",
+      "fields": {
+        "title": "2 драхмы · Константин II · Королевский герб · 1966–1970",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-2-drachmas-1966-1970/?tid=27084",
+        "issue_range": "1966–1970",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Королевский герб и номинал.",
+        "weight_g": "6.25",
+        "diameter_mm": "24",
+        "thickness_mm": "1.84"
+      },
+      "issues": [
+        {
+          "year": 1970,
+          "mint": "Бомбей — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Константин II · Королевский герб · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Константин II · Королевский герб · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Константин II · Королевский герб · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 1400
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmai-1966-greece-o-52878.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmai-km-90-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-90-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmai-1966-greece-r-52878.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmai-km-90-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-90-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "2-drachmas",
+      "catalog_number": "KM# 99",
+      "fields": {
+        "title": "2 драхмы · Константин II · Эмблема режима · 1971–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-2-drachmas-1971-1973/?tid=27057",
+        "issue_range": "1971–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Солдат на фоне феникса, дата 21 апреля 1967 года и номинал.",
+        "weight_g": "6.25",
+        "diameter_mm": "24",
+        "thickness_mm": "1.88"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Берн — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Константин II · Эмблема режима · 1973",
+            "mintage_note": "Тиражи по uCoin. В Numista указано 7 971 944.",
+            "mintage_unc": 7972000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 драхмы · Константин II · Эмблема режима · 1971",
+            "mintage_note": "Тиражи по uCoin. В Numista указано 9 997 531.",
+            "mintage_unc": 11000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmai-1971-greece-o-52877.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmai-km-99-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-99-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/2-drachmai-1971-greece-r-52877.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-2-drachmai-km-99-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-99-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "5-drachmas",
+      "catalog_number": "KM# 91",
+      "fields": {
+        "title": "5 драхм · Константин II · Королевский герб · 1966–1970",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-5-drachmas-1966-1970/?tid=27089",
+        "issue_range": "1966–1970",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Королевский герб и номинал.",
+        "weight_g": "9",
+        "diameter_mm": "27.5",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1970,
+          "mint": "Бомбей — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Константин II · Королевский герб · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Константин II · Королевский герб · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmai-constantine-ii-1966-greece-o-52875.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmai-constantine-ii-km-91-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-91-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmai-constantine-ii-1966-greece-r-52875.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmai-constantine-ii-km-91-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-91-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "5-drachmas",
+      "catalog_number": "KM# 100",
+      "fields": {
+        "title": "5 драхм · Константин II · Эмблема режима · 1971–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-5-drachmas-1971-1973/?tid=27059",
+        "issue_range": "1971–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Солдат на фоне феникса, дата 21 апреля 1967 года и номинал.",
+        "weight_g": "9",
+        "diameter_mm": "27.5",
+        "thickness_mm": "1.9"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "Штемпель аверса 1",
+          "fields": {
+            "title": "5 драхм · Константин II · Эмблема режима · 1973",
+            "mintage_note": "Тиражи по uCoin. В Numista указано 3 165 973. Общий тираж указан один раз. Разбивки по аверсам нет.",
+            "mintage_unc": 3000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "Штемпель аверса 2",
+          "fields": {
+            "title": "5 драхм · Константин II · Эмблема режима · 1973 · Штемпель аверса 2",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista различает два штемпеля по диакритическим знакам. Разбивка тиража неизвестна."
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "5 драхм · Константин II · Эмблема режима · 1971",
+            "mintage_note": "Тиражи по uCoin. В Numista указано 4 014 180.",
+            "mintage_unc": 4014000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmai-21-april-1967-revolution-1971-greece-o-52874.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmai-21-april-1967-revolution-km-100-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-100-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/5-drachmai-21-april-1967-revolution-1971-greece-r-52874.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-5-drachmai-21-april-1967-revolution-km-100-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-100-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "10-drachmas",
+      "catalog_number": "KM# 96",
+      "fields": {
+        "title": "10 драхм · Константин II · Королевский герб · 1968",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-10-drachmas-1968/?tid=27700",
+        "issue_range": "1968",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Королевский герб и номинал.",
+        "weight_g": "10.05",
+        "diameter_mm": "30",
+        "thickness_mm": "1.9"
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "Кремница — Монетный двор",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Константин II · Королевский герб · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 40000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmai-constantine-ii-1968-greece-o-52872.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmai-constantine-ii-km-96-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-96-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmai-constantine-ii-1968-greece-r-52872.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmai-constantine-ii-km-96-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-96-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "10-drachmas",
+      "catalog_number": "KM# 101",
+      "fields": {
+        "title": "10 драхм · Константин II · Эмблема режима · 1971–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-10-drachmas-1971-1973/?tid=27062",
+        "issue_range": "1971–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет короля Константина II.",
+        "reverse_description": "Солдат на фоне феникса, дата 21 апреля 1967 года и номинал.",
+        "weight_g": "10",
+        "diameter_mm": "30",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Константин II · Эмблема режима · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 541000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "",
+          "fields": {
+            "title": "10 драхм · Константин II · Эмблема режима · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 502000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmai-soldier-in-front-of-phoenix-1971-greece-o-52871.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmai-soldier-in-front-of-phoenix-km-101-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-101-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/10-drachmai-soldier-in-front-of-phoenix-1971-greece-r-52871.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-10-drachmai-soldier-in-front-of-phoenix-km-101-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-101-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    },
+    {
+      "country": "greece",
+      "period": "ucoin-198",
+      "currency": "greek-drachma",
+      "denomination": "20-drachmas",
+      "catalog_number": "KM# 111",
+      "fields": {
+        "title": "20 драхм · Селена · 1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/greece-20-drachmas-1973/?tid=27065",
+        "issue_range": "1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Селена верхом на коне над морскими волнами.",
+        "reverse_description": "Солдат на фоне феникса, дата 21 апреля 1967 года и номинал.",
+        "weight_g": "12",
+        "diameter_mm": "32",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "KM# 111.1 · Узкий кант",
+          "fields": {
+            "title": "20 драхм · Селена · 1973",
+            "mintage_note": "Тираж UNC по Numista. uCoin указывает 3 092 000 и подтверждённый выпуск BU без количества.",
+            "mintage_unc": 3092087,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "KM# 111.2 · Широкий кант, прерывистая волна",
+          "fields": {
+            "title": "20 драхм · Селена · 1973 · KM# 111.2",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тираж разновидности отдельно не опубликован. По Numista."
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Афины — Монетный двор Банка Греции",
+          "variety": "KM# 111.3 · Широкий кант, непрерывная волна",
+          "fields": {
+            "title": "20 драхм · Селена · 1973 · KM# 111.3",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тираж разновидности отдельно не опубликован. По Numista."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmai-21-april-1967-revolution-1973-greece-o-52867.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmai-21-april-1967-revolution-km-111-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-111-obverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-2x/33/20-drachmai-21-april-1967-revolution-1973-greece-r-52867.jpg",
+          "terms_url": "https://coinscatalog.net/greece/coin-20-drachmai-21-april-1967-revolution-km-111-kingdom",
+          "credit": "CoinsCatalog.net",
+          "path": "coins/greece/constantine-ii-1966-1973/km-111-reverse.jpg",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое фото. Дата на снимке может отличаться от года выпуска в таблице."
+        }
+      }
+    }
+  ]
+}

@@ -765,3 +765,9 @@ sync273 рядом с public_html. Можно задать MOONETA_SYNC_CLIENT_D
 В период /coins/greece/ucoin-196/ добавлены 8 регулярных типов и 9 записей о выпусках
 с учётом двух разновидностей 5 драхм. Данные находятся в greece-junta-1973.json,
 фотографии — в media/coins/greece/junta-1973/.
+
+## Шаг 281 · Греция, Король Константин II, 1966–1973
+
+В период /coins/greece/ucoin-198/ добавлены 16 типов регулярного чекана с тиражами и фотографиями.
+Данные находятся в greece-constantine-ii-1966-1973.json, фотографии —
+в media/coins/greece/constantine-ii-1966-1973/.
