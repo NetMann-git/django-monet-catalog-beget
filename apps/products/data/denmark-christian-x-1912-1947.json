@@ -1,0 +1,3554 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "1-ore",
+      "catalog_number": "KM# 812",
+      "fields": {
+        "title": "1 эре · Кристиан X · бронза · 1913–1923",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-1-ore-1913-1923/?tid=29922",
+        "issue_range": "1913–1923",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "2",
+        "diameter_mm": "16",
+        "thickness_mm": "1"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1923",
+            "mintage_unc": 2938000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1922",
+            "mintage_unc": 3267000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1921",
+            "mintage_unc": 3121000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1920",
+            "mintage_unc": 2367000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1919",
+            "mintage_unc": 4586000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1917",
+            "mintage_unc": 4564000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1916",
+            "mintage_unc": 2439000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1915",
+            "mintage_unc": 4940000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1913",
+            "mintage_unc": 5011000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum17278-dinamarca-1-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-812-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/17278-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum17278-dinamarca-1-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-812-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/17278-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "1-ore",
+      "catalog_number": "KM# 812a",
+      "fields": {
+        "title": "1 эре · Кристиан X · железо · 1918–1919",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-1-ore-1918-1919/?tid=29926",
+        "issue_range": "1918–1919",
+        "metal": "Железо",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "1.74",
+        "diameter_mm": "16",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 эре · Кристиан X · железо · 1919",
+            "mintage_unc": 931000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "1 эре · Кристиан X · железо · 1918",
+            "mintage_unc": 6776000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum17279-dinamarca-1-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-812a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/17279-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum17279-dinamarca-1-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-812a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/17279-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "1-ore",
+      "catalog_number": "KM# 826",
+      "fields": {
+        "title": "1 эре · Кристиан X · бронза · 1926–1940",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-1-ore-1926-1940/?tid=29933",
+        "issue_range": "1926–1940",
+        "metal": "Бронза",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "1.9",
+        "diameter_mm": "16",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1940",
+            "mintage_unc": 1965000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1939",
+            "mintage_unc": 5662000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1938",
+            "mintage_unc": 3850000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1937",
+            "mintage_unc": 6877000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1936",
+            "mintage_unc": 5584000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1935",
+            "mintage_unc": 5668000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1934",
+            "mintage_unc": 3665000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1933",
+            "mintage_unc": 2095000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1932",
+            "mintage_unc": 5089000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1930",
+            "mintage_unc": 5306000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1929",
+            "mintage_unc": 5172000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1928",
+            "mintage_unc": 29691000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1927",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1927",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 эре · Кристиан X · бронза · 1926",
+            "mintage_unc": 1572000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19479-dinamarca-1-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-826-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19479-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19479-dinamarca-1-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-826-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19479-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "1-ore",
+      "catalog_number": "KM# 832",
+      "fields": {
+        "title": "1 эре · Кристиан X · цинк · 1941–1946",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-1-ore-1941-1946/?tid=29948",
+        "issue_range": "1941–1946",
+        "metal": "Цинк",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "1.6",
+        "diameter_mm": "16",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · цинк · 1946",
+            "mintage_unc": 712000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · цинк · 1945",
+            "mintage_unc": 916000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · цинк · 1944",
+            "mintage_unc": 11981000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · цинк · 1943",
+            "mintage_unc": 15082000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · цинк · 1942",
+            "mintage_unc": 6997000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эре · Кристиан X · цинк · 1941",
+            "mintage_unc": 21570000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum12579-dinamarca-1-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-832-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/12579-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum12579-dinamarca-1-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-832-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/12579-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-ore",
+      "catalog_number": "KM# 813",
+      "fields": {
+        "title": "2 эре · Кристиан X · бронза · 1913–1923",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-ore-1913-1923/?tid=29954",
+        "issue_range": "1913–1923",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1923",
+            "mintage_unc": 2625000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1921",
+            "mintage_unc": 2158000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1920",
+            "mintage_unc": 2528000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1919",
+            "mintage_unc": 5503000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1917",
+            "mintage_unc": 1837000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1916",
+            "mintage_unc": 1383000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1915",
+            "mintage_unc": 2485000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1914",
+            "mintage_unc": 2126000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1913",
+            "mintage_unc": 373000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19255-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-813-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19255-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19255-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-813-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19255-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-ore",
+      "catalog_number": "KM# 813a",
+      "fields": {
+        "title": "2 эре · Кристиан X · железо · 1918–1919",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-ore-1918-1919/?tid=29959",
+        "issue_range": "1918–1919",
+        "metal": "Железо",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "3.47",
+        "diameter_mm": "21",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 эре · Кристиан X · железо · 1919",
+            "mintage_unc": 1944000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "2 эре · Кристиан X · железо · 1918",
+            "mintage_unc": 4160999,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19474-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-813a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19474-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19474-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-813a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19474-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-ore",
+      "catalog_number": "KM# 827",
+      "fields": {
+        "title": "2 эре · Кристиан X · бронза · 1926–1940",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-ore-1926-1940/?tid=29965",
+        "issue_range": "1926–1940",
+        "metal": "Бронза",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "3.8",
+        "diameter_mm": "21",
+        "thickness_mm": "1.55"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1940",
+            "mintage_unc": 1582000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1939",
+            "mintage_unc": 3165000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1938",
+            "mintage_unc": 2177000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1937",
+            "mintage_unc": 3437000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1936",
+            "mintage_unc": 2973000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1935",
+            "mintage_unc": 1391000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1934",
+            "mintage_unc": 756000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1932",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1931",
+            "mintage_unc": 5135000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1930",
+            "mintage_unc": 2327000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1929",
+            "mintage_unc": 6817000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1928",
+            "mintage_unc": 5758000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1927",
+            "mintage_unc": 15359000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1927",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 эре · Кристиан X · бронза · 1926",
+            "mintage_unc": 301000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum17513-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-827-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/17513-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum17513-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-827-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/17513-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-ore",
+      "catalog_number": "KM# 833",
+      "fields": {
+        "title": "2 эре · Кристиан X · алюминий · 1941",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-ore-1941/?tid=29980",
+        "issue_range": "1941",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "1.2",
+        "diameter_mm": "21",
+        "thickness_mm": "1.48"
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · алюминий · 1941",
+            "mintage_unc": 26205000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum3984-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-833-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/3984-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum3984-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-833-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/3984-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-ore",
+      "catalog_number": "KM# 833a",
+      "fields": {
+        "title": "2 эре · Кристиан X · цинк · 1942–1947",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-ore-1942-1947/?tid=29981",
+        "issue_range": "1942–1947",
+        "metal": "Цинк",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "3.2",
+        "diameter_mm": "21",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1947,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · цинк · 1947",
+            "mintage_unc": 589000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · цинк · 1945",
+            "mintage_unc": 329000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · цинк · 1944",
+            "mintage_unc": 6069000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · цинк · 1943",
+            "mintage_unc": 9603000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эре · Кристиан X · цинк · 1942",
+            "mintage_unc": 12934000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum10989-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-833a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/10989-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum10989-dinamarca-2-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-833a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/10989-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "5-ore",
+      "catalog_number": "KM# 814",
+      "fields": {
+        "title": "5 эре · Кристиан X · бронза · 1913–1923",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-5-ore-1913-1923/?tid=29986",
+        "issue_range": "1913–1923",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1923",
+            "mintage_unc": 369000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1921",
+            "mintage_unc": 3248000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1920",
+            "mintage_unc": 2618000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1919",
+            "mintage_unc": 994000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1917",
+            "mintage_unc": 494000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1916",
+            "mintage_unc": 887000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1914",
+            "mintage_unc": 785000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1913",
+            "mintage_unc": 216000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19476-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-814-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19476-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19476-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-814-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19476-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "5-ore",
+      "catalog_number": "KM# 814a",
+      "fields": {
+        "title": "5 эре · Кристиан X · железо · 1918–1919",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-5-ore-1918-1919/?tid=29990",
+        "issue_range": "1918–1919",
+        "metal": "Железо",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "6.94",
+        "diameter_mm": "27",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "5 эре · Кристиан X · железо · 1919",
+            "mintage_unc": 1034999,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "5 эре · Кристиан X · железо · 1918",
+            "mintage_unc": 1918000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19477-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-814a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19477-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum19477-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-814a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/19477-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "5-ore",
+      "catalog_number": "KM# 828",
+      "fields": {
+        "title": "5 эре · Кристиан X · бронза · 1927–1940",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-5-ore-1927-1940/?tid=29997",
+        "issue_range": "1927–1940",
+        "metal": "Бронза",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "7.6",
+        "diameter_mm": "27.4",
+        "thickness_mm": "1.88"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1940",
+            "mintage_unc": 2735000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1939",
+            "mintage_unc": 1402000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1938",
+            "mintage_unc": 1093000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1937",
+            "mintage_unc": 1209000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1936",
+            "mintage_unc": 1091000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1935",
+            "mintage_unc": 1124000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1934",
+            "mintage_unc": 524000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1932",
+            "mintage_unc": 1010999,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1930",
+            "mintage_unc": 1339000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1929",
+            "mintage_unc": 1387000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1928",
+            "mintage_unc": 4685000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1927",
+            "mintage_unc": 7129000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · бронза · 1927",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum13685-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-828-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/13685-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum13685-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-828-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/13685-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "5-ore",
+      "catalog_number": "KM# 834",
+      "fields": {
+        "title": "5 эре · Кристиан X · алюминий · 1941",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-5-ore-1941/?tid=30009",
+        "issue_range": "1941",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "2.4",
+        "diameter_mm": "27",
+        "thickness_mm": "1.69"
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · алюминий · 1941",
+            "mintage_unc": 16984000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum8688-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-834-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/8688-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum8688-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-834-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/8688-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "5-ore",
+      "catalog_number": "KM# 834a",
+      "fields": {
+        "title": "5 эре · Кристиан X · цинк · 1942–1945",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-5-ore-1942-1945/?tid=30010",
+        "issue_range": "1942–1945",
+        "metal": "Цинк",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "6.4",
+        "diameter_mm": "27",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1945,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · цинк · 1945",
+            "mintage_unc": 864000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · цинк · 1944",
+            "mintage_unc": 3744000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · цинк · 1943",
+            "mintage_unc": 4522000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эре · Кристиан X · цинк · 1942",
+            "mintage_unc": 2963000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum8960-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-834a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/8960-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum8960-dinamarca-5-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-834a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/8960-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "10-ore",
+      "catalog_number": "KM# 818",
+      "fields": {
+        "title": "10 эре · Кристиан X · серебро 400-й пробы · 1914–1919",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-10-ore-1914-1919/?tid=30014",
+        "issue_range": "1914–1919",
+        "metal": "Серебро 400-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "1.45",
+        "diameter_mm": "15",
+        "thickness_mm": "1"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эре · Кристиан X · серебро 400-й пробы · 1919",
+            "mintage_unc": 10184000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "10 эре · Кристиан X · серебро 400-й пробы · 1918",
+            "mintage_unc": 5042000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "10 эре · Кристиан X · серебро 400-й пробы · 1917",
+            "mintage_unc": 6003000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "10 эре · Кристиан X · серебро 400-й пробы · 1916",
+            "mintage_unc": 2699000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "10 эре · Кристиан X · серебро 400-й пробы · 1915",
+            "mintage_unc": 915000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "10 эре · Кристиан X · серебро 400-й пробы · 1914",
+            "mintage_unc": 2128000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum18350-dinamarca-10-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-818-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/18350-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum18350-dinamarca-10-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-818-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/18350-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "10-ore",
+      "catalog_number": "KM# 818a",
+      "fields": {
+        "title": "10 эре · Кристиан X · медно-никелевый сплав · 1920–1923",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-10-ore-1920-1923/?tid=30020",
+        "issue_range": "1920–1923",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "1.5",
+        "diameter_mm": "15",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1923",
+            "mintage_unc": 1790000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1922",
+            "mintage_unc": 3065000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1921",
+            "mintage_unc": 8064000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1920",
+            "mintage_unc": 10234000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum18352-dinamarca-10-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-818a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/18352-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum18352-dinamarca-10-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-818a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/18352-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "10-ore",
+      "catalog_number": "KM# 822",
+      "fields": {
+        "title": "10 эре · Кристиан X · медно-никелевый сплав · 1924–1947",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-10-ore-1924-1947/?tid=30024",
+        "issue_range": "1924–1947",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "3",
+        "diameter_mm": "18",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1947,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1947",
+            "mintage_unc": 1292000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1946",
+            "mintage_unc": 460000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1941",
+            "mintage_unc": 748000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1940",
+            "mintage_unc": 2998000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1939",
+            "mintage_unc": 2973000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1938",
+            "mintage_unc": 2991000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1937",
+            "mintage_unc": 2234000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1936",
+            "mintage_unc": 3320000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1935",
+            "mintage_unc": 2848000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1934",
+            "mintage_unc": 2013000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1933",
+            "mintage_unc": 1274000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1931",
+            "mintage_unc": 3054000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1929",
+            "mintage_unc": 5037000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1926",
+            "mintage_unc": 4107000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1925",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эре · Кристиан X · медно-никелевый сплав · 1924",
+            "mintage_unc": 14661000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum13055-dinamarca-10-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-822-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/13055-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum13055-dinamarca-10-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-822-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/13055-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "10-ore",
+      "catalog_number": "KM# 822a",
+      "fields": {
+        "title": "10 эре · Кристиан X · цинк · 1941–1945",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-10-ore-1941-1945/?tid=30037",
+        "issue_range": "1941–1945",
+        "metal": "Цинк",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "2.4",
+        "diameter_mm": "18",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1945,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · цинк · 1945",
+            "mintage_unc": 1280000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · цинк · 1944",
+            "mintage_unc": 7994000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · цинк · 1943",
+            "mintage_unc": 2181000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · цинк · 1942",
+            "mintage_unc": 8676000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эре · Кристиан X · цинк · 1941",
+            "mintage_unc": 7706000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum13044-dinamarca-10-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-822a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/13044-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum13044-dinamarca-10-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-822a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/13044-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "25-ore",
+      "catalog_number": "KM# 815",
+      "fields": {
+        "title": "25 эре · Кристиан X · серебро 600-й пробы · 1913–1919",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-25-ore-1913-1919/?tid=30045",
+        "issue_range": "1913–1919",
+        "metal": "Серебро 600-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "2.42",
+        "diameter_mm": "17",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эре · Кристиан X · серебро 600-й пробы · 1919",
+            "mintage_unc": 9295000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "25 эре · Кристиан X · серебро 600-й пробы · 1918",
+            "mintage_unc": 2089999,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "25 эре · Кристиан X · серебро 600-й пробы · 1917",
+            "mintage_unc": 1354000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "25 эре · Кристиан X · серебро 600-й пробы · 1916",
+            "mintage_unc": 938000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "25 эре · Кристиан X · серебро 600-й пробы · 1915",
+            "mintage_unc": 2862000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "25 эре · Кристиан X · серебро 600-й пробы · 1914",
+            "mintage_unc": 347000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "25 эре · Кристиан X · серебро 600-й пробы · 1913",
+            "mintage_unc": 2016000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum18456-dinamarca-25-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-815-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/18456-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum18456-dinamarca-25-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-815-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/18456-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "25-ore",
+      "catalog_number": "KM# 815a",
+      "fields": {
+        "title": "25 эре · Кристиан X · медно-никелевый сплав · 1920–1922",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-25-ore-1920-1922/?tid=30052",
+        "issue_range": "1920–1922",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "2.4",
+        "diameter_mm": "17",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1922,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1922",
+            "mintage_unc": 5701000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1921",
+            "mintage_unc": 9444000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1920",
+            "mintage_unc": 12288000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum18455-dinamarca-25-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-815a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/18455-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum18455-dinamarca-25-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-815a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/18455-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "25-ore",
+      "catalog_number": "KM# 823",
+      "fields": {
+        "title": "25 эре · Кристиан X · медно-никелевый сплав · 1924–1947",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-25-ore-1924-1947/?tid=30055",
+        "issue_range": "1924–1947",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "4.5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1947,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1947",
+            "mintage_unc": 1751000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1946",
+            "mintage_unc": 2323000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1940",
+            "mintage_unc": 1356000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1939",
+            "mintage_unc": 1972000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1938",
+            "mintage_unc": 1794000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1937",
+            "mintage_unc": 1612000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1936",
+            "mintage_unc": 1453000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1935",
+            "mintage_unc": 1032000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1934",
+            "mintage_unc": 1660000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1933",
+            "mintage_unc": 479000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1932",
+            "mintage_unc": 846000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1930",
+            "mintage_unc": 3423000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1929",
+            "mintage_unc": 886000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1926",
+            "mintage_unc": 2659000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1925",
+            "mintage_unc": 1906000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эре · Кристиан X · медно-никелевый сплав · 1924",
+            "mintage_unc": 8035000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum14498-dinamarca-25-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-823-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/14498-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum14498-dinamarca-25-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-823-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/14498-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "25-ore",
+      "catalog_number": "KM# 823a",
+      "fields": {
+        "title": "25 эре · Кристиан X · цинк · 1941–1945",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-25-ore-1941-1945/?tid=30071",
+        "issue_range": "1941–1945",
+        "metal": "Цинк",
+        "shape": "Круглая с круглым отверстием",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и обозначения выпуска.",
+        "weight_g": "3.6",
+        "diameter_mm": "23",
+        "thickness_mm": "1.64"
+      },
+      "issues": [
+        {
+          "year": 1945,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · цинк · 1945",
+            "mintage_unc": 4543000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · цинк · 1944",
+            "mintage_unc": 10665000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · цинк · 1943",
+            "mintage_unc": 5784000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · цинк · 1942",
+            "mintage_unc": 997000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эре · Кристиан X · цинк · 1941",
+            "mintage_unc": 15332000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum11834-dinamarca-25-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-823a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/11834-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum11834-dinamarca-25-ore-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-823a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/11834-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "1-2-krone",
+      "catalog_number": "KM# 831",
+      "fields": {
+        "title": "½ кроны · Кристиан X · алюминиевая бронза · 1924–1940",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-1-2-krone-1924-1940/?tid=30132",
+        "issue_range": "1924–1940",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и государственная символика.",
+        "weight_g": "3",
+        "diameter_mm": "20",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "½ кроны · Кристиан X · алюминиевая бронза · 1940",
+            "mintage_unc": 1871000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "½ кроны · Кристиан X · алюминиевая бронза · 1939",
+            "mintage_unc": 226000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "½ кроны · Кристиан X · алюминиевая бронза · 1926",
+            "mintage_unc": 716000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "½ кроны · Кристиан X · алюминиевая бронза · 1925",
+            "mintage_unc": 3432000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "½ кроны · Кристиан X · алюминиевая бронза · 1924",
+            "mintage_unc": 2150000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum30125-330042-dinamarca-12-krone.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-831-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/30125-12-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum30125-330042-dinamarca-12-krone.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-831-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/30125-12-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "1-krone",
+      "catalog_number": "KM# 819",
+      "fields": {
+        "title": "1 крона · Кристиан X · серебро 800-й пробы · 1915–1916",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-1-krone-1915-1916/?tid=30076",
+        "issue_range": "1915–1916",
+        "metal": "Серебро 800-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Кристиана X.",
+        "reverse_description": "Номинал и государственная символика.",
+        "weight_g": "7.5",
+        "diameter_mm": "25",
+        "thickness_mm": "1.9"
+      },
+      "issues": [
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "1 крона · Кристиан X · серебро 800-й пробы · 1916",
+            "mintage_unc": 992000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "1 крона · Кристиан X · серебро 800-й пробы · 1915",
+            "mintage_unc": 1410000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum30124-992333-dinamarca-1-krone.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-819-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/30124-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum30124-992333-dinamarca-1-krone.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-819-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/30124-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "1-krone",
+      "catalog_number": "KM# 824",
+      "fields": {
+        "title": "1 крона · Кристиан X · алюминиевая бронза · 1924–1941",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-1-krone-1924-1941/?tid=30078",
+        "issue_range": "1924–1941",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и государственная символика.",
+        "weight_g": "6.5",
+        "diameter_mm": "25.5",
+        "thickness_mm": "1.9"
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1941",
+            "mintage_unc": 661000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1940",
+            "mintage_unc": 1496000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1939",
+            "mintage_unc": 1517000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1938",
+            "mintage_unc": 407000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1936",
+            "mintage_unc": 558000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1935",
+            "mintage_unc": 505000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1934",
+            "mintage_unc": 529000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1931",
+            "mintage_unc": 540000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1930",
+            "mintage_unc": 540000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1929",
+            "mintage_unc": 501000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1926",
+            "mintage_unc": 2706000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1925",
+            "mintage_unc": 6314000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1924",
+            "mintage_unc": 999000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum8967-dinamarca-1-krone-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-824-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/8967-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum8967-dinamarca-1-krone-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-824-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/8967-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "1-krone",
+      "catalog_number": "KM# 835",
+      "fields": {
+        "title": "1 крона · Кристиан X · алюминиевая бронза · 1942–1947",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-1-krone-1942-1947/?tid=30091",
+        "issue_range": "1942–1947",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Кристиана X.",
+        "reverse_description": "Номинал и государственная символика.",
+        "weight_g": "6.5",
+        "diameter_mm": "25.5",
+        "thickness_mm": "1.85"
+      },
+      "issues": [
+        {
+          "year": 1947,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1947",
+            "mintage_unc": 5060000,
+            "mintage_note": "Тиражи по uCoin. По Numista общая цифра включает 1 крону Фредерика IX KM# 837."
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1946",
+            "mintage_unc": 4321000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1945",
+            "mintage_unc": 2581000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1944",
+            "mintage_unc": 1760000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1943",
+            "mintage_unc": 798000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1942",
+            "mintage_unc": 3952000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum8686-dinamarca-1-krone-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-835-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/8686-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum8686-dinamarca-1-krone-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-835-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/8686-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-kroner",
+      "catalog_number": "KM# 820",
+      "fields": {
+        "title": "2 кроны · Кристиан X · серебро 800-й пробы · 1915–1916",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-kroner-1915-1916/?tid=30097",
+        "issue_range": "1915–1916",
+        "metal": "Серебро 800-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Кристиана X.",
+        "reverse_description": "Номинал и государственная символика.",
+        "weight_g": "15",
+        "diameter_mm": "31",
+        "thickness_mm": "2.4"
+      },
+      "issues": [
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "2 кроны · Кристиан X · серебро 800-й пробы · 1916",
+            "mintage_unc": 402000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "2 кроны · Кристиан X · серебро 800-й пробы · 1915",
+            "mintage_unc": 657000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/14952A_29b14e60-3e31-4978-ae29-d4148ae3d36e_400x400@2x.progressive.jpg?v=1691556016",
+          "path": "coins/denmark/christian-x-1912-1947/km-820-obverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/14952-denmark-christian-x-2-kroner-1915-copenhagen-ef-40-45-silver-km-820",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/14952R_14d19dfa-fed4-4cc7-8a2e-70f9b2800545_400x400@2x.progressive.jpg?v=1691556016",
+          "path": "coins/denmark/christian-x-1912-1947/km-820-reverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/14952-denmark-christian-x-2-kroner-1915-copenhagen-ef-40-45-silver-km-820",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-kroner",
+      "catalog_number": "KM# 825",
+      "fields": {
+        "title": "2 кроны · Кристиан X · алюминиевая бронза · 1924–1941",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-kroner-1924-1941/?tid=30099",
+        "issue_range": "1924–1941",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X.",
+        "reverse_description": "Номинал и государственная символика.",
+        "weight_g": "13",
+        "diameter_mm": "31",
+        "thickness_mm": "2.4"
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1941",
+            "mintage_unc": 129000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1940",
+            "mintage_unc": 743000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1939",
+            "mintage_unc": 723000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1938",
+            "mintage_unc": 191000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1936",
+            "mintage_unc": 400000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1926",
+            "mintage_unc": 1126000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1925",
+            "mintage_unc": 3248000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1924",
+            "mintage_unc": 1138000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum10326-dinamarca-2-kroner-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-825-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/10326-2-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum10326-dinamarca-2-kroner-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-825-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/10326-2-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "10-kroner",
+      "catalog_number": "KM# 816",
+      "fields": {
+        "title": "10 крон · Кристиан X · золото 900-й пробы · 1913–1917",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-10-kroner-1913-1917/?tid=30107",
+        "issue_range": "1913–1917",
+        "metal": "Золото 900-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Кристиана X.",
+        "reverse_description": "Номинал и государственная символика.",
+        "weight_g": "4.48",
+        "diameter_mm": "18",
+        "thickness_mm": "1.27"
+      },
+      "issues": [
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "10 крон · Кристиан X · золото 900-й пробы · 1917",
+            "mintage_unc": 132000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "10 крон · Кристиан X · золото 900-й пробы · 1913",
+            "mintage_unc": 312000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum20350-989372-dinamarca-10-kroner-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-816-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/20350-10-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/dinamarca/foronum20350-989372-dinamarca-10-kroner-sf.webp",
+          "path": "coins/denmark/christian-x-1912-1947/km-816-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/denmark/20350-10-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "20-kroner",
+      "catalog_number": "KM# 817",
+      "fields": {
+        "title": "20 крон · Кристиан X · золото 900-й пробы · 1913–1931",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/denmark-20-kroner-1913-1931/?tid=30109",
+        "issue_range": "1913–1931",
+        "metal": "Золото 900-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Кристиана X.",
+        "reverse_description": "Номинал и государственная символика.",
+        "weight_g": "8.96",
+        "diameter_mm": "23",
+        "thickness_mm": "1.64"
+      },
+      "issues": [
+        {
+          "year": 1931,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "20 крон · Кристиан X · золото 900-й пробы · 1931",
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin. Numista отмечает, что монеты этих дат не выпускались в обращение."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "20 крон · Кристиан X · золото 900-й пробы · 1930",
+            "mintage_bu": 1285000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin. Numista отмечает, что монеты этих дат не выпускались в обращение."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "20 крон · Кристиан X · золото 900-й пробы · 1927",
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "20 крон · Кристиан X · золото 900-й пробы · 1926",
+            "mintage_bu": 358000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "20 крон · Кристиан X · золото 900-й пробы · 1917",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "20 крон · Кристиан X · золото 900-й пробы · 1916",
+            "mintage_unc": 1401000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "20 крон · Кристиан X · золото 900-й пробы · 1915",
+            "mintage_unc": 532000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "20 крон · Кристиан X · золото 900-й пробы · 1914",
+            "mintage_unc": 920000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "20 крон · Кристиан X · золото 900-й пробы · 1913",
+            "mintage_unc": 815000,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/files/1512316A_400x400@2x.progressive.jpg?v=1762373122",
+          "path": "coins/denmark/christian-x-1912-1947/km-817-obverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/1512316-denmark-christian-x-20-kroner-1916-copenhagen-gold-ef-40-45-km-817",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/files/1512316R_400x400@2x.progressive.jpg?v=1762373122",
+          "path": "coins/denmark/christian-x-1912-1947/km-817-reverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/1512316-denmark-christian-x-20-kroner-1916-copenhagen-gold-ef-40-45-km-817",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-kroner",
+      "catalog_number": "KM# 811",
+      "fields": {
+        "title": "2 кроны · Вступление Кристиана X на престол",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-kroner-1912/?tid=31057",
+        "issue_range": "1912",
+        "metal": "Серебро 800-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Кристиана X.",
+        "reverse_description": "Портрет Фредерика VIII и даты его правления.",
+        "weight_g": "15",
+        "diameter_mm": "31"
+      },
+      "issues": [
+        {
+          "year": 1912,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ VBP",
+          "fields": {
+            "title": "2 кроны · Вступление Кристиана X на престол · 1912",
+            "mintage_unc": 101917,
+            "mintage_note": "Тираж по Numista и Silver Age Coins."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/files/1048476A_400x400@2x.progressive.jpg?v=1731880845",
+          "path": "coins/denmark/christian-x-1912-1947/km-811-obverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/1048476-denmark-christian-x-2-kroner-1912-copenhagen-silver-au-50-53-km-811",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/files/1048476R_400x400@2x.progressive.jpg?v=1731880845",
+          "path": "coins/denmark/christian-x-1912-1947/km-811-reverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/1048476-denmark-christian-x-2-kroner-1912-copenhagen-silver-au-50-53-km-811",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-kroner",
+      "catalog_number": "KM# 821",
+      "fields": {
+        "title": "2 кроны · Серебряная свадьба Кристиана X и Александрины",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-kroner-1923/?tid=30119",
+        "issue_range": "1923",
+        "metal": "Серебро 800-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Совмещённые портреты Кристиана X и королевы Александрины.",
+        "reverse_description": "Памятный мотив «Серебряная свадьба Кристиана X и Александрины».",
+        "weight_g": "15",
+        "diameter_mm": "31",
+        "thickness_mm": "2.36"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 кроны · Серебряная свадьба Кристиана X и Александрины · 1923",
+            "mintage_unc": 203357,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.hobbyofkings.com/cdn/shop/products/Danish-Coin-2-Kroner-Christian-X-Silver-Wedding-KM821-Denmark-1923.jpg?v=1657059228&width=1920",
+          "path": "coins/denmark/christian-x-1912-1947/km-821-obverse.jpg",
+          "terms_url": "https://www.hobbyofkings.com/da/products/danish-coin-2-kroner-christian-x-silver-wedding-km821-denmark-1923",
+          "credit": "Hobby of Kings",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.hobbyofkings.com/cdn/shop/products/Danish-Coin-2-Kroner-Christian-X-Silver-Wedding-KM821-Denmark-1923-2_1024x.jpg",
+          "path": "coins/denmark/christian-x-1912-1947/km-821-reverse.jpg",
+          "terms_url": "https://www.hobbyofkings.com/da/products/danish-coin-2-kroner-christian-x-silver-wedding-km821-denmark-1923",
+          "credit": "Hobby of Kings",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-kroner",
+      "catalog_number": "KM# 829",
+      "fields": {
+        "title": "2 кроны · 60-летие Кристиана X",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-kroner-1930/?tid=30122",
+        "issue_range": "1930",
+        "metal": "Серебро 800-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Кристиана X.",
+        "reverse_description": "Памятный мотив «60-летие Кристиана X».",
+        "weight_g": "15",
+        "diameter_mm": "31",
+        "thickness_mm": "2.36"
+      },
+      "issues": [
+        {
+          "year": 1930,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 кроны · 60-летие Кристиана X · 1930",
+            "mintage_unc": 302640,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.hobbyofkings.com/cdn/shop/files/05b13787-151a-43ce-9125-a1d60e92f73f.jpg?v=1746596285&width=1800",
+          "path": "coins/denmark/christian-x-1912-1947/km-829-obverse.jpg",
+          "terms_url": "https://www.hobbyofkings.com/da-dk/products/denmark-2-kroner-coin-silver-king-christian-xs-60th-birthday-km-829-1930",
+          "credit": "Hobby of Kings",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.hobbyofkings.com/cdn/shop/files/6f71b6ef-1b05-4439-8092-fe380aa80b2c.jpg?v=1746596285&width=1920",
+          "path": "coins/denmark/christian-x-1912-1947/km-829-reverse.jpg",
+          "terms_url": "https://www.hobbyofkings.com/da-dk/products/denmark-2-kroner-coin-silver-king-christian-xs-60th-birthday-km-829-1930",
+          "credit": "Hobby of Kings",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-kroner",
+      "catalog_number": "KM# 830",
+      "fields": {
+        "title": "2 кроны · 25 лет правления Кристиана X",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-kroner-1937/?tid=30123",
+        "issue_range": "1937",
+        "metal": "Серебро 800-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Кристиана X.",
+        "reverse_description": "Памятный мотив «25 лет правления Кристиана X».",
+        "weight_g": "15",
+        "diameter_mm": "31",
+        "thickness_mm": "2.4"
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 кроны · 25 лет правления Кристиана X · 1937",
+            "mintage_unc": 208699,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/539280A_1e790eb4-37e8-46b4-8330-6da1218412c7_400x400@2x.progressive.jpg?v=1692899130",
+          "path": "coins/denmark/christian-x-1912-1947/km-830-obverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/539280-coin-denmark-christian-x-2-kroner-1937-copenhagen-ef-40-45-silver",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/products/539280R_a6936f11-3d98-405b-a41a-a15821c981ce_400x400@2x.progressive.jpg?v=1692899130",
+          "path": "coins/denmark/christian-x-1912-1947/km-830-reverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/539280-coin-denmark-christian-x-2-kroner-1937-copenhagen-ef-40-45-silver",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "denmark",
+      "period": "ucoin-220",
+      "currency": "danish-krone",
+      "denomination": "2-kroner",
+      "catalog_number": "KM# 836",
+      "fields": {
+        "title": "2 кроны · 75-летие Кристиана X",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/denmark-2-kroner-1945/?tid=30124",
+        "issue_range": "1945",
+        "metal": "Серебро 800-й пробы",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Портрет Кристиана X.",
+        "reverse_description": "Памятный мотив «75-летие Кристиана X».",
+        "weight_g": "15",
+        "diameter_mm": "31",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 1945,
+          "mint": "Королевский монетный двор Дании",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 кроны · 75-летие Кристиана X · 1945",
+            "mintage_unc": 156642,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/files/42315A_400x400@2x.progressive.jpg?v=1765557015",
+          "path": "coins/denmark/christian-x-1912-1947/km-836-obverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/42315-coin-denmark-christian-x-2-kroner-1945-ms-64-silver-km-836",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.numiscorner.com/cdn/shop/files/42315R_400x400@2x.progressive.jpg?v=1765557016",
+          "path": "coins/denmark/christian-x-1912-1947/km-836-reverse.jpg",
+          "terms_url": "https://www.numiscorner.com/products/42315-coin-denmark-christian-x-2-kroner-1945-ms-64-silver-km-836",
+          "credit": "NumisCorner",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    }
+  ]
+}
