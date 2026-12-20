@@ -1,0 +1,832 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "iceland",
+      "period": "ucoin-338",
+      "currency": "icelandic-krona",
+      "denomination": "1-eyrir",
+      "catalog_number": "KM# 5",
+      "fields": {
+        "title": "1 эйрир · Кристиан X · бронза · 1926–1942",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/iceland-1-eyrir-1926-1942/?tid=48610",
+        "issue_range": "1926–1942",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X и год чеканки.",
+        "reverse_description": "Номинал и растительный орнамент.",
+        "weight_g": "1.5",
+        "diameter_mm": "15",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1942,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 эйрир · Кристиан X · бронза · 1942",
+            "mintage_unc": 2000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 эйрир · Кристиан X · бронза · 1940",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эйрир · Кристиан X · бронза · 1939",
+            "mintage_unc": 305000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эйрир · Кристиан X · бронза · 1938",
+            "mintage_unc": 279000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эйрир · Кристиан X · бронза · 1937",
+            "mintage_unc": 211000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 эйрир · Кристиан X · бронза · 1931",
+            "mintage_unc": 462000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 эйрир · Кристиан X · бронза · 1926",
+            "mintage_unc": 405000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10486-islandia-1-eyrir-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-5-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10486-1-eyrir-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10486-islandia-1-eyrir-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-5-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10486-1-eyrir-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "iceland",
+      "period": "ucoin-338",
+      "currency": "icelandic-krona",
+      "denomination": "2-aurar",
+      "catalog_number": "KM# 6",
+      "fields": {
+        "title": "2 эйре · Кристиан X · бронза · 1926–1942",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/iceland-2-aurar-1926-1942/?tid=48618",
+        "issue_range": "1926–1942",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X и год чеканки.",
+        "reverse_description": "Номинал и растительный орнамент.",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1942,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "2 эйре · Кристиан X · бронза · 1942",
+            "mintage_unc": 2000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "2 эйре · Кристиан X · бронза · 1940",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эйре · Кристиан X · бронза · 1940",
+            "mintage_unc": 257000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эйре · Кристиан X · бронза · 1938",
+            "mintage_unc": 206000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 эйре · Кристиан X · бронза · 1931",
+            "mintage_unc": 446000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 эйре · Кристиан X · бронза · 1926",
+            "mintage_unc": 498000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10487-islandia-2-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-6-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10487-2-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10487-islandia-2-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-6-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10487-2-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "iceland",
+      "period": "ucoin-338",
+      "currency": "icelandic-krona",
+      "denomination": "5-aurar",
+      "catalog_number": "KM# 7",
+      "fields": {
+        "title": "5 эйре · Кристиан X · бронза · 1926–1942",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/iceland-5-aurar-1926-1942/?tid=48624",
+        "issue_range": "1926–1942",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованная монограмма Кристиана X и год чеканки.",
+        "reverse_description": "Номинал и растительный орнамент.",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1942,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "5 эйре · Кристиан X · бронза · 1942",
+            "mintage_unc": 2000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "5 эйре · Кристиан X · бронза · 1940",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "5 эйре · Кристиан X · бронза · 1931",
+            "mintage_unc": 311000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "5 эйре · Кристиан X · бронза · 1926",
+            "mintage_unc": 335000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10489-islandia-5-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-7-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10489-5-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10489-islandia-5-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-7-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10489-5-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "iceland",
+      "period": "ucoin-338",
+      "currency": "icelandic-krona",
+      "denomination": "10-aurar",
+      "catalog_number": "KM# 1",
+      "fields": {
+        "title": "10 эйре · Кристиан X · медно-никелевый сплав · 1922–1940",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/iceland-10-aurar-1922-1940/?tid=48628",
+        "issue_range": "1922–1940",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованный щит с крестом, монограмма Кристиана X и год чеканки.",
+        "reverse_description": "Номинал и растительный орнамент.",
+        "weight_g": "1.5",
+        "diameter_mm": "14.7",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "10 эйре · Кристиан X · медно-никелевый сплав · 1940",
+            "mintage_unc": 1500000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эйре · Кристиан X · медно-никелевый сплав · 1939",
+            "mintage_unc": 208000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эйре · Кристиан X · медно-никелевый сплав · 1936",
+            "mintage_unc": 213000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эйре · Кристиан X · медно-никелевый сплав · 1933",
+            "mintage_unc": 157000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "10 эйре · Кристиан X · медно-никелевый сплав · 1929",
+            "mintage_unc": 176000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эйре · Кристиан X · медно-никелевый сплав · 1925",
+            "mintage_unc": 321000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эйре · Кристиан X · медно-никелевый сплав · 1923",
+            "mintage_unc": 302000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "10 эйре · Кристиан X · медно-никелевый сплав · 1922",
+            "mintage_unc": 300000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10480-islandia-10-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10480-10-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10480-islandia-10-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10480-10-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "iceland",
+      "period": "ucoin-338",
+      "currency": "icelandic-krona",
+      "denomination": "10-aurar",
+      "catalog_number": "KM# 1a",
+      "fields": {
+        "title": "10 эйре · Кристиан X · цинк · 1942",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/iceland-10-aurar-1942/?tid=48636",
+        "issue_range": "1942",
+        "metal": "Цинк",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованный щит с крестом, монограмма Кристиана X и год чеканки.",
+        "reverse_description": "Номинал и растительный орнамент.",
+        "weight_g": "1.3",
+        "diameter_mm": "16",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1942,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "10 эйре · Кристиан X · цинк · 1942",
+            "mintage_unc": 2000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10482-islandia-10-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-1a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10482-10-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10482-islandia-10-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-1a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10482-10-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "iceland",
+      "period": "ucoin-338",
+      "currency": "icelandic-krona",
+      "denomination": "25-aurar",
+      "catalog_number": "KM# 2",
+      "fields": {
+        "title": "25 эйре · Кристиан X · медно-никелевый сплав · 1922–1940",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/iceland-25-aurar-1922-1940/?tid=48708",
+        "issue_range": "1922–1940",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованный щит с крестом, монограмма Кристиана X и год чеканки.",
+        "reverse_description": "Номинал и растительный орнамент.",
+        "weight_g": "2.4",
+        "diameter_mm": "17",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "25 эйре · Кристиан X · медно-никелевый сплав · 1940",
+            "mintage_unc": 1500000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эйре · Кристиан X · медно-никелевый сплав · 1937",
+            "mintage_unc": 201000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "25 эйре · Кристиан X · медно-никелевый сплав · 1933",
+            "mintage_unc": 104000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эйре · Кристиан X · медно-никелевый сплав · 1925",
+            "mintage_unc": 207000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эйре · Кристиан X · медно-никелевый сплав · 1923",
+            "mintage_unc": 304000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "25 эйре · Кристиан X · медно-никелевый сплав · 1922",
+            "mintage_unc": 300000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum7081-islandia-25-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/7081-25-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum7081-islandia-25-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/7081-25-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "iceland",
+      "period": "ucoin-338",
+      "currency": "icelandic-krona",
+      "denomination": "25-aurar",
+      "catalog_number": "KM# 2a",
+      "fields": {
+        "title": "25 эйре · Кристиан X · цинк · 1942",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/iceland-25-aurar-1942/?tid=48714",
+        "issue_range": "1942",
+        "metal": "Цинк",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованный щит с крестом, монограмма Кристиана X и год чеканки.",
+        "reverse_description": "Номинал и растительный орнамент.",
+        "weight_g": "2",
+        "diameter_mm": "17",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1942,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "25 эйре · Кристиан X · цинк · 1942",
+            "mintage_unc": 2000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10483-islandia-25-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-2a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10483-25-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10483-islandia-25-aurar-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-2a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10483-25-aurar-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "iceland",
+      "period": "ucoin-338",
+      "currency": "icelandic-krona",
+      "denomination": "1-krona",
+      "catalog_number": "KM# 3",
+      "fields": {
+        "title": "1 крона · Кристиан X · алюминиевая бронза · 1925–1940",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/iceland-1-krona-1925-1940/?tid=48715",
+        "issue_range": "1925–1940",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованный щит с крестом, монограмма Кристиана X и год чеканки.",
+        "reverse_description": "Номинал и растительный орнамент.",
+        "weight_g": "4.75",
+        "diameter_mm": "21.5",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1940",
+            "mintage_unc": 715000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1940",
+            "mintage_unc": 209000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1929",
+            "mintage_unc": 154000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "1 крона · Кристиан X · алюминиевая бронза · 1925",
+            "mintage_unc": 252000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum9040-islandia-1-corona-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-3-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/9040-1-corona-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum9040-islandia-1-corona-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-3-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/9040-1-corona-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    },
+    {
+      "country": "iceland",
+      "period": "ucoin-338",
+      "currency": "icelandic-krona",
+      "denomination": "2-kronur",
+      "catalog_number": "KM# 4",
+      "fields": {
+        "title": "2 кроны · Кристиан X · алюминиевая бронза · 1925–1940",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/iceland-2-kronur-1925-1940/?tid=48719",
+        "issue_range": "1925–1940",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "Коронованный щит с крестом, монограмма Кристиана X и год чеканки.",
+        "reverse_description": "Номинал и растительный орнамент.",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1940",
+            "mintage_unc": 546000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Копенгаген",
+          "variety": "♥ N",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1929",
+            "mintage_unc": 77000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Копенгаген",
+          "variety": "♥ HCN",
+          "fields": {
+            "title": "2 кроны · Кристиан X · алюминиевая бронза · 1925",
+            "mintage_unc": 126000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Тиражи по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10485-islandia-2-coronas-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-4-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10485-2-coronas-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/islandia/foronum10485-islandia-2-coronas-christian-x-sf.webp",
+          "path": "coins/iceland/christian-x-1922-1942/km-4-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/iceland/10485-2-coronas-christian-x",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Для многолетних типов дата на снимке может отличаться от года выпуска."
+        }
+      }
+    }
+  ]
+}
