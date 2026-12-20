@@ -6,6 +6,7 @@ from django.core.cache import cache
 from django.utils import timezone
 
 from . import coin_sync_photos as photos
+from . import coin_sync_wishes as wishes
 from .coin_backup import require
 from .coin_sync_photo_ui import differences, spec, transfer
 from .coin_sync_ui import build_packages, panel, without_photos
@@ -39,13 +40,13 @@ def summary(report, rows):
     return result
 
 
-def success(request, state, pair, count, messages, applied):
+def success(request, state, pair, count, messages, applied, wanted):
     home = settings.MOONETA_SYNC_CLIENT_DIR
     sync.save(home / "baseline.json", dict(users=state["users"], pair=pair))
     when = timezone.localtime().strftime("%d.%m.%Y %H:%M")
     sync.save(home / "last-complete.json", dict(users=state["users"], time=when))
     response = panel(request, messages=messages, applied=applied,
-                     message=f"Коллекция актуальна. Экземпляров · {len(pair['local']['specimens'])}. Фото · {count}.")
+                     message=f"Коллекция актуальна. Экземпляров · {len(pair['local']['specimens'])}. Фото · {count}. Хочу купить · {wanted}.")
     response["X-Last-Sync"] = when
     return response
 
@@ -77,8 +78,11 @@ def combined(request, state, key, prefix, verified):
         for side, index in zip(SIDES, actual):
             require(set(index) == {r["sync_uuid"] for r in pair[side]["specimens"]}, STALE)
         rows, equal, blocked = project(actual, report)
-        if not rows and not blocked and sync.identical(pair):
-            return success(request, state, pair, equal, [], False)
+        wishlist = wishes.plan(user, home, users, remote)
+        if not rows and not blocked and sync.identical(pair) and not wishlist["rows"] and not wishlist["duplicates"]:
+            wishes.save_common(home, users, wishlist["pair"])
+            return success(request, state, pair, equal, [], False, wishlist["common"])
+        wishlist.pop("pair")
         cards = []
         for i, row in enumerate(rows):
             card = dict(row, field=f"photo{i}")
@@ -86,8 +90,8 @@ def combined(request, state, key, prefix, verified):
                 card["pc_image"] = photos.encode(photos.source(user, spec(row, "local"), True))
                 card["site_image"] = remote("photo_get", item=spec(row, "server"), thumb=True)["image"]
             cards.append(card)
-        data = dict(snaps=snaps, report=report, rows=rows, fingerprint=sync.digest(actual))
-        return advance("confirm", data, unified=True, report=report, cards=cards,
+        data = dict(snaps=snaps, report=report, rows=rows, wishlist=wishlist, fingerprint=sync.digest(actual))
+        return advance("confirm", data, unified=True, report=report, cards=cards, wishlist=wishlist,
                        summary=summary(report, rows), equal=equal, blocked=blocked,
                        conflicts=sum(bool(r["local"] and r["server"]) for r in rows),
                        deferred=sum(bool(r.get("defer")) for r in report["rows"]))
@@ -106,11 +110,13 @@ def combined(request, state, key, prefix, verified):
                 continue
             require(choice in SIDES and row[choice], "Выберите источник для каждой фотографии.")
             selected.append((row, choice))
+        work = wishes.prepare(request, home, users, remote, data["wishlist"])
+        has_wishes = any(p["changes"] for p in work["packages"].values())
         changed = any(p["updates"] or p["incoming"] for p in packages.values())
         if changed:
             sync.execute(user, "local", packages["local"])
             reply = remote("check", package=packages["server"])
-        elif selected:
+        elif selected or has_wishes:
             fresh = sync.fetch(user, users["server"], key)
             require(all(fresh[k]["specimens"] == data["snaps"][k]["specimens"] for k in SIDES), STALE)
         require(sync.digest(indexes()) == data["fingerprint"], photos.STALE)
@@ -121,7 +127,13 @@ def combined(request, state, key, prefix, verified):
             sync.apply_run(user, home, run, key, reply, messages.append)
             # The field-only status is superseded by the final combined check.
             messages = messages[:1]
-        data = dict(selected=selected, done=0, messages=messages, changed=changed)
+        data = dict(selected=selected, done=0, messages=messages, changed=changed or has_wishes,
+                    work=work)
+        if has_wishes:
+            return advance("wishes", data, total=len(selected))
+    elif stage == "wishes":
+        cache.delete(token)
+        data["messages"].extend(wishes.execute(user, home, users, remote, data["work"]))
     elif stage == "batch":
         cache.delete(token)
         batch = data["selected"][data["done"]:data["done"] + photos.BATCH]
@@ -145,8 +157,17 @@ def combined(request, state, key, prefix, verified):
         rows, equal, blocked = differences(*actual)
         applied = bool(data["done"] or data["changed"])
         messages = data["messages"]
-        if not rows and not blocked and sync.identical(pair):
-            return success(request, state, pair, equal, messages, applied)
+        wanted = wishes.read_pair(user, remote)
+        for side in SIDES:
+            for change in data["work"]["packages"][side]["changes"]:
+                code = wishes.identity(change["issue"])
+                require(all((code in wanted[s]) == change["wanted"] for s in SIDES), wishes.STALE)
+        wish_count = len(wanted["local"].keys() ^ wanted["server"].keys())
+        wish_count += sum(any(len(wanted[s][k]["ids"]) != 1 for s in SIDES)
+                          for k in wanted["local"].keys() & wanted["server"].keys())
+        wishes.save_common(home, users, wanted)
+        if not rows and not blocked and sync.identical(pair) and not wish_count:
+            return success(request, state, pair, equal, messages, applied, len(wanted["local"]))
         remaining = without_photos(dict(base_local=state["pair"]["local"],
                                         base_server=state["pair"]["server"], **pair))
         report = sync.reconcile(remaining)

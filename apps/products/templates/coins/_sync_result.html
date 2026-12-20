@@ -13,11 +13,12 @@
 <tbody>
 <tr><th>Новые</th>{% for s in summary %}<td>{{ s.new }}</td>{% endfor %}<td>—</td></tr>
 <tr><th>Карточки</th>{% for s in summary %}<td>{{ s.edits }}</td>{% endfor %}<td>{{ report.conflicts }}</td></tr>
+<tr><th>Хочу купить</th><td>{{ wishlist.counts.local }}</td><td>{{ wishlist.counts.server }}</td><td>{{ wishlist.counts.choices }}</td></tr>
 <tr><th>Фото</th>{% for s in summary %}<td>{{ s.photos }}</td>{% endfor %}<td>{{ conflicts }}</td></tr>
 </tbody></table>
 <small>Направления указаны до ручного выбора. Совпало фото · {{ equal }}.</small>
 {% if deferred or blocked %}<p class="cs-conflict">Отложено карточек · {{ deferred }}. Заблокировано фото · {{ blocked }}.</p>{% endif %}
-<p>Сначала запишем карточки, затем снимки. Перед записью каждой партии создаётся резервная копия. Если отложить экземпляр, его фото тоже будут отложены.</p>
+<p>Порядок записи — карточки, «Хочу купить», фотографии. Перед записью каждой партии создаётся резервная копия. Если отложить экземпляр, его фото тоже будут отложены.</p>
 {% endif %}
 {% if report %}
 {% if report.photo_notice %}<p>Сейчас переносятся только карточки. Затем нажмите «Синхронизировать фото».</p>{% endif %}
@@ -45,6 +46,7 @@
 {% endif %}
 {% endfor %}
 {% endif %}
+{% if unified and wishlist.rows or wishlist.duplicates %}{% include "coins/_sync_wishes.html" %}{% endif %}
 {% if unified and cards %}<h3>Фотографии · {{ cards|length }}</h3>{% include "coins/_sync_photos.html" %}{% endif %}
 {% if stage == "apply" %}<p>Перед записью будут созданы резервные копии.</p>{% endif %}
 <input type="hidden" name="token" data-done="{{ done|default:0 }}" data-total="{{ total|default:0 }}" value="{{ token }}" data-next="{% if error %}preview{% elif applied %}refresh{% else %}{{ stage }}{% endif %}">

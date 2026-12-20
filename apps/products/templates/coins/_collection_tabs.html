@@ -11,7 +11,7 @@
 {% load static collection_sync %}
 {% can_sync request as sync_enabled %}
 {% if sync_enabled %}
-<link rel="stylesheet" href="{% static 'products/css/coin-collection-sync.css' %}?v=299">
+<link rel="stylesheet" href="{% static 'products/css/coin-collection-sync.css' %}?v=300">
 <div class="cs-bar"><small id="cs-last">{% if sync_enabled.complete %}Последняя синхронизация · {{ sync_enabled.complete }}{% else %}Общая сверка ещё не выполнена{% endif %}</small><button type="button" id="cs-open"><span aria-hidden="true">↻</span> Синхронизировать</button></div>
 <dialog id="cs-dialog" aria-labelledby="cs-title">
   <form method="post" action="{% url 'coin_collection_sync' %}">
@@ -25,7 +25,7 @@
         <button type="button" id="cs-forget">Забыть ключ</button>
       </div>
       <div id="cs-auth">
-        <p>Сравним экземпляры и фотографии с mooneta.ru. Перед записью вы увидите все изменения.</p>
+        <p>Сравним экземпляры, «Хочу купить» и фотографии с mooneta.ru. Перед записью вы увидите все изменения.</p>
         <label>Ключ синхронизации Beget<input name="device" type="password" autocomplete="off" required autofocus maxlength="64" pattern="[a-f0-9]{64}"></label>
         {% if sync_enabled.available %}
         <label><input type="checkbox" name="remember" value="1"> Запомнить ключ на этом компьютере</label>
@@ -37,5 +37,5 @@
     <footer><span role="status"></span><button type="button" id="cs-cancel">Отмена</button><button type="submit">Проверить изменения</button></footer>
   </form>
 </dialog>
-<script defer src="{% static 'products/js/coin-collection-sync.js' %}?v=299"></script>
+<script defer src="{% static 'products/js/coin-collection-sync.js' %}?v=300"></script>
 {% endif %}

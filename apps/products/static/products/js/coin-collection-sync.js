@@ -111,7 +111,7 @@
         const complete = response.headers.get('X-Last-Sync');
         if (complete) last.textContent = 'Последняя синхронизация · ' + complete;
         const next = token.dataset.next;
-        if (!['batch', 'verify'].includes(next)) {
+        if (!['wishes', 'batch', 'verify'].includes(next)) {
           result.replaceChildren(template.content);
           show(action === 'forget' ? 'preview' : next);
           if (writing && next === 'preview') {
@@ -120,9 +120,9 @@
           break;
         }
         const {done, total} = token.dataset;
-        bar.max = Number(total) + 2;
-        bar.value = Number(done) + 1;
-        status.textContent = next === 'verify' ? 'Итоговая проверка…' : 'Фото · ' + done + ' из ' + total;
+        bar.max = Number(total) + 3;
+        bar.value = next === 'wishes' ? 1 : Number(done) + 2;
+        status.textContent = next === 'wishes' ? 'Хочу купить…' : next === 'verify' ? 'Итоговая проверка…' : 'Фото · ' + done + ' из ' + total;
         data.set('token', token.value);
         action = next;
       }

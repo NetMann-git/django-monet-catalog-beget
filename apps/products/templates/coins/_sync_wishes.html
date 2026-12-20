@@ -1,0 +1,23 @@
+<h3>Хочу купить</h3>
+<p>Общих выпусков · {{ wishlist.common }}. Изменения списка не удаляют экземпляры и фотографии.</p>
+{% if wishlist.counts.blocked %}<p role="alert">Заблокировано · {{ wishlist.counts.blocked }}. Проверьте совпадение выпусков и дубли в каталогах.</p>{% endif %}
+{% for row in wishlist.rows %}
+<article>
+  <b>{{ row.issue.issuer }} · {{ row.issue.title }} · {{ row.issue.year|default:"—" }}</b>
+  <div>{{ row.issue.denomination }}{% if row.issue.mint %} · {{ row.issue.mint }}{% endif %}{% if row.issue.variety %} · {{ row.issue.variety }}{% endif %}{% if row.issue.catalog_number %} · {{ row.issue.catalog_number }}{% endif %}</div>
+  {% if row.blocked %}<span class="cs-conflict">Нет однозначного соответствия выпуска. Пропущено.</span>
+  {% else %}
+    <label>{% if row.removed %}Ранее в обоих списках. Сейчас {% else %}Новая отметка {% endif %}{% if row.source == "local" %}только на ПК{% else %}только на Beget{% endif %}
+    <select required name="{{ row.field }}">
+      {% if row.removed %}
+      <option value="">Выберите действие</option>
+      <option value="remove">Снять отметку {% if row.source == "local" %}на ПК{% else %}на Beget{% endif %}</option>
+      <option value="keep">Восстановить в обоих списках</option>
+      {% else %}
+      <option value="keep">Добавить {% if row.target == "local" %}на ПК{% else %}на Beget{% endif %}</option>
+      {% endif %}
+      <option value="skip">Отложить</option>
+    </select></label>
+  {% endif %}
+</article>
+{% endfor %}

@@ -578,3 +578,154 @@ class SyncApiTests(TestCase):
         self.assertContains(replay, "устарел")
         self.assertContains(self.unified(verify), "Коллекция актуальна")
         self.assertEqual(self.pc.count(), 1)
+
+    def wish_setup(self):
+        from django.db import transaction
+        from apps.products.models import CoinIssueWish
+        self.web_setup()
+        self.wishes = CoinIssueWish.objects.filter(owner=self.user)
+        self.wish_model = CoinIssueWish
+        self.remote_wishes = []
+        self.actions = []
+
+        def transport(key, **data):
+            self.actions.append(data["action"])
+            # Restore isolated server membership for each API request.
+            with transaction.atomic():
+                self.wishes.delete()
+                for row in self.remote_wishes:
+                    CoinIssueWish.objects.create(**row)
+                answer = self.remote(key, **data)
+                self.remote_wishes = list(self.wishes.values())
+                transaction.set_rollback(True)
+                return answer
+
+        remote = patch(CLI+".remote", side_effect=transport)
+        remote.start()
+        self.addCleanup(remote.stop)
+
+    def test_wishes_two_directions(self):
+        self.wish_setup()
+        other = CoinIssue.objects.create(issuer="Австрия", title="Евро", denomination="1 евро", year=2011)
+        self.wish_model.objects.create(owner=self.user, issue=self.issue)
+        self.remote_wishes = [dict(id=200, owner_id=self.user.pk, issue_id=other.pk)]
+        plan = self.unified()
+        self.assertContains(plan, "Хочу купить")
+        self.assertContains(plan, "Австрия")
+        self.assertEqual(self.wishes.count(), 1)
+        self.assertNotIn("wish_apply", self.actions)
+        first = self.unified(plan, wish0="keep", wish1="keep")
+        self.assertEqual(first.context["stage"], "wishes")
+        self.assertEqual(self.wishes.count(), 1)
+        verify = self.unified(first)
+        done = self.unified(verify)
+        self.assertContains(done, "Хочу купить · 2")
+        self.assertEqual(self.wishes.count(), 2)
+        self.assertEqual({w["issue_id"] for w in self.remote_wishes}, {other.pk, self.issue.pk})
+        self.assertEqual(len(list(self.root.rglob("before-wishes-*.zip"))), 2)
+        self.actions.clear()
+        self.assertContains(self.unified(), "Коллекция актуальна")
+        self.assertNotIn("wish_apply", self.actions)
+
+    def test_wishes_decisions(self):
+        self.wish_setup()
+        self.wish_model.objects.create(owner=self.user, issue=self.issue)
+        self.remote_wishes = list(self.wishes.values())
+        self.assertContains(self.unified(), "Хочу купить · 1")
+        self.wishes.delete()
+        plan = self.unified()
+        self.assertContains(plan, "Снять отметку на Beget")
+        self.assertContains(self.unified(self.unified(plan, wish0="skip")), "Остались различия")
+        self.assertEqual(len(self.remote_wishes), 1)
+        self.assertFalse(self.wishes.exists())
+        restore = self.unified(self.unified(), wish0="keep")
+        self.assertContains(self.unified(self.unified(restore)), "Коллекция актуальна")
+        self.assertEqual(self.wishes.count(), 1)
+        self.remote_wishes.clear()
+        remove = self.unified(self.unified(), wish0="remove")
+        self.assertContains(self.unified(self.unified(remove)), "Хочу купить · 0")
+        self.assertFalse(self.wishes.exists())
+        self.assertEqual(self.read()["notes"], "до")
+
+    def test_wishes_stale_and_owner(self):
+        self.wish_setup()
+        other = get_user_model().objects.create_user(username="other")
+        self.wish_model.objects.create(owner=other, issue=self.issue)
+        self.assertContains(self.unified(), "Хочу купить · 0")
+        self.assertEqual(self.post(self.key, action="wish_index", username="other").status_code, 409)
+        self.wish_model.objects.create(owner=self.user, issue=self.issue)
+        self.server["notes"] = "на сайте"
+        plan = self.unified()
+        self.wishes.delete()
+        result = self.web.post(self.url, dict(device=self.key, mode="all", stage="confirm",
+                               token=plan.context["token"], wish0="keep"))
+        self.assertContains(result, "изменился")
+        self.assertNotIn("apply", self.actions)
+        self.assertEqual(self.read()["notes"], "до")
+        self.assertTrue(self.wish_model.objects.filter(owner=other).exists())
+
+    def test_wishes_ambiguous(self):
+        self.wish_setup()
+        self.wish_model.objects.create(owner=self.user, issue=self.issue)
+        CoinIssue.objects.create(issuer="Россия", title="Рубль", denomination="1 рубль", year=1999)
+        plan = self.web.post(self.url, dict(device=self.key, mode="all", stage="preview"))
+        self.assertContains(plan, "Нет однозначного соответствия")
+        self.assertNotContains(plan, 'name="wish0"')
+        self.assertEqual(plan.context["wishlist"]["counts"]["blocked"], 1)
+        self.assertFalse(self.remote_wishes)
+
+    def test_wishes_wrong_ticket(self):
+        from apps.products import coin_sync_wishes as wishes
+        self.wish_setup()
+        self.wish_model.objects.create(owner=self.user, issue=self.issue)
+        before = wishes.index(self.user)
+        package = dict(before=wishes.sync.digest(before), changes=[dict(
+            issue=next(iter(before.values()))["issue"], wanted=False, pk=self.issue.pk)])
+        check = self.post(self.key, action="wish_check", username="admin", package=package)
+        self.assertEqual(check.status_code, 200)
+        package["changes"][0]["pk"] += 1
+        response = self.post(self.key, action="wish_apply", username="admin",
+                             package=package, ticket=check.json()["ticket"])
+        self.assertEqual(response.status_code, 409)
+        self.assertEqual(self.wishes.count(), 1)
+
+    def test_wishes_mixed_with_photo_and_card(self):
+        from apps.products.models import CoinIssueWish
+        from apps.products.management.commands import sync_coin_collection as sync
+        self.photo_setup()
+        self.server["notes"] = "сохранить желание после покупки"
+        self.remote_images["edge"] = self.picture("black")
+        old = sync.remote
+        self.wanted_on_server = False
+
+        def separate_lists(key, **data):
+            if self.wanted_on_server:
+                CoinIssueWish.objects.create(owner=self.user, issue=self.issue, pk=555)
+            try:
+                reply = old(key, **data)
+                self.wanted_on_server = CoinIssueWish.objects.filter(owner=self.user).exists()
+                return reply
+            finally:
+                CoinIssueWish.objects.filter(owner=self.user).delete()
+
+        # The server has an outstanding wish for an already owned issue.
+        self.wanted_on_server = True
+        def server(key, **data):
+            from django.db import transaction
+            with transaction.atomic():
+                CoinIssueWish.objects.filter(owner=self.user).delete()
+                reply = separate_lists(key, **data)
+                transaction.set_rollback(True)
+                return reply
+
+        with patch(CLI+".remote", side_effect=server):
+            plan = self.unified()
+            first = self.unified(plan, wish0="keep", photo0="server")
+            self.assertEqual(first.context["stage"], "wishes")
+            batch = self.unified(first)
+            self.assertEqual(batch.context["stage"], "batch")
+            done = self.unified(self.unified(batch))
+        self.assertContains(done, "Коллекция актуальна")
+        self.assertTrue(CoinIssueWish.objects.filter(owner=self.user, issue=self.issue).exists())
+        self.assertEqual(self.pc.get().image, self.picture("black"))
+        self.assertEqual(self.read()["notes"], self.server["notes"])
