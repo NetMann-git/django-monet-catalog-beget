@@ -5893,5 +5893,55 @@
         "source": "https://en.ucoin.net/catalog/?country=netherlands&period=92"
       }
     ]
+  },
+  {
+    "country_slug": "iceland",
+    "period_slug": "ucoin-129",
+    "currency": {
+      "slug": "icelandic-krona",
+      "name": "Исландская крона"
+    },
+    "denominations": [
+      {
+        "slug": "5-aurar",
+        "name": "5 эйре",
+        "source": "https://en.ucoin.net/catalog/?country=iceland&period=129"
+      },
+      {
+        "slug": "10-aurar",
+        "name": "10 эйре",
+        "source": "https://en.ucoin.net/catalog/?country=iceland&period=129"
+      },
+      {
+        "slug": "50-aurar",
+        "name": "50 эйре",
+        "source": "https://en.ucoin.net/catalog/?country=iceland&period=129"
+      },
+      {
+        "slug": "1-krona",
+        "name": "1 крона",
+        "source": "https://en.ucoin.net/catalog/?country=iceland&period=129"
+      },
+      {
+        "slug": "5-kronur",
+        "name": "5 крон",
+        "source": "https://en.ucoin.net/catalog/?country=iceland&period=129"
+      },
+      {
+        "slug": "10-kronur",
+        "name": "10 крон",
+        "source": "https://en.ucoin.net/catalog/?country=iceland&period=129"
+      },
+      {
+        "slug": "50-kronur",
+        "name": "50 крон",
+        "source": "https://en.ucoin.net/catalog/?country=iceland&period=129"
+      },
+      {
+        "slug": "100-kronur",
+        "name": "100 крон",
+        "source": "https://en.ucoin.net/catalog/?country=iceland&period=129"
+      }
+    ]
   }
 ]
