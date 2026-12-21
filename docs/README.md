@@ -930,3 +930,9 @@ KM# 74, KM# 75 и KM# 76 относятся к коллекционным мон
 В разделе /coins/norway/coin-267/ добавлены 41 регулярный и 4 юбилейных типа, 295 записей о выпусках и 90 фотографий.
 
 Данные в apps/products/data/norway-haakon-vii-1906-1957.json, фотографии в media/coins/norway/haakon-vii-1906-1957/.
+
+## Шаг 307 · Польша › Третья Республика › 1990–2026
+
+В разделе /coins/poland/coin-63/ добавлены 23 регулярных и 285 юбилейных типов, 544 записей о выпусках и 616 изображений.
+
+Данные в apps/products/data/poland-third-republic-1990-2026.json, фотографии в media/coins/poland/third-republic-1990-2026/.
