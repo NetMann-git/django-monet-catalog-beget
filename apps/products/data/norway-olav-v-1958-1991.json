@@ -1,0 +1,3357 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "1-ore",
+      "catalog_number": "KM# 403",
+      "fields": {
+        "title": "1 эре · Улаф V · 1958–1972",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-1-ore-1958-1972/?tid=16616",
+        "issue_range": "1958–1972",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "2",
+        "diameter_mm": "16",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21102984,
+            "mintage_bu": 13000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18966000,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6607500,
+            "mintage_bu": 9300
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6290500,
+            "mintage_bu": 3100
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 125500,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 13026000,
+            "mintage_bu": 2500
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12431000,
+            "mintage_bu": 1400
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8081000,
+            "mintage_bu": 1800
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11020000,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8010000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12180000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5670600,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7890000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9120000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 эре · Улаф V · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2820000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum8309-noruega-1-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-403-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/8309-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum8309-noruega-1-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-403-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/8309-1-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "2-ore",
+      "catalog_number": "KM# 404",
+      "fields": {
+        "title": "2 эре · Улаф V · 1958",
+        "category": "1",
+        "source_url": "https://fr.ucoin.net/coin/norway-2-ore-1958/?tid=16631",
+        "issue_range": "1958",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2700000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum21029-161465-noruega-2-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-404-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/21029-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum21029-161465-noruega-2-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-404-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/21029-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "2-ore",
+      "catalog_number": "KM# 410",
+      "fields": {
+        "title": "2 эре · Улаф V · 1959–1972",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-2-ore-1959-1972/?tid=16632",
+        "issue_range": "1959–1972",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.45"
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15897984,
+            "mintage_bu": 13000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15462000,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6794000,
+            "mintage_bu": 9300
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 315600,
+            "mintage_bu": 3100
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11993000,
+            "mintage_bu": 2500
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10485000,
+            "mintage_bu": 1400
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6241000,
+            "mintage_bu": 1800
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7250000,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4840000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6205000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4477000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3735000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "2 эре · Улаф V · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4125000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum8400-noruega-2-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-410-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/8400-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum8400-noruega-2-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-410-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/8400-2-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "5-ore",
+      "catalog_number": "KM# 405",
+      "fields": {
+        "title": "5 эре · Улаф V · 1958–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-5-ore-1958-1973/?tid=16646",
+        "issue_range": "1958–1973",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "1.75"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9584175,
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19001784,
+            "mintage_bu": 13000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 13450100,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7350600,
+            "mintage_bu": 9300
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4328000,
+            "mintage_bu": 3100
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4286000,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9071000,
+            "mintage_bu": 2500
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8415000,
+            "mintage_bu": 1400
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6841000,
+            "mintage_bu": 1800
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6108000,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3204000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7764000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4554000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5519000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3208000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 эре · Улаф V · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2205000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum7421-noruega-5-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-405-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/7421-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum7421-noruega-5-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-405-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/7421-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "5-ore",
+      "catalog_number": "KM# 415",
+      "fields": {
+        "title": "5 эре · Улаф V · 1973–1982",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-5-ore-1973-1982/?tid=16661",
+        "issue_range": "1973–1982",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "5 эре · Улаф V · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21900650,
+            "mintage_bu": 102500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "5 эре · Улаф V · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24529000,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "5 эре · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 27515000,
+            "mintage_bu": 80000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "AB*",
+          "fields": {
+            "title": "5 эре · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12315000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "5 эре · Улаф V · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 25255000,
+            "mintage_bu": 58000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "5 эре · Улаф V · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 13838000,
+            "mintage_bu": 35000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "5 эре · Улаф V · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 29646000,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "5 эре · Улаф V · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24232824,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "5 эре · Улаф V · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 32478744,
+            "mintage_bu": 35500
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "5 эре · Улаф V · 1974",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 37150223,
+            "mintage_bu": 40000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "5 эре · Улаф V · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 52886175,
+            "mintage_bu": 20000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum2934-noruega-5-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-415-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/2934-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum2934-noruega-5-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-415-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/2934-5-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "10-ore",
+      "catalog_number": "KM# 406",
+      "fields": {
+        "title": "10 эре · Улаф V · 1958",
+        "category": "1",
+        "source_url": "https://en.numista.com/19956",
+        "issue_range": "1958",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "1.5",
+        "diameter_mm": "15",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1958",
+            "mintage_note": "Тираж по Numista № 19956.",
+            "mintage_unc": 1425000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum11115-noruega-10-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-406-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/11115-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum11115-noruega-10-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-406-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/11115-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "10-ore",
+      "catalog_number": "KM# 411",
+      "fields": {
+        "title": "10 эре · Улаф V · 1959–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-10-ore-1959-1973/?tid=16673",
+        "issue_range": "1959–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "1.5",
+        "diameter_mm": "15",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22300925,
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24834484,
+            "mintage_bu": 13000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8903800,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 639300,
+            "mintage_bu": 9300
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 27157200,
+            "mintage_bu": 3100
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24998300,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18243000,
+            "mintage_bu": 2500
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16610000,
+            "mintage_bu": 1400
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10561000,
+            "mintage_bu": 1800
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9781000,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 17560000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16210000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10385000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12490200,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 эре · Улаф V · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6108-noruega-10-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-411-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6108-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6108-noruega-10-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-411-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6108-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "10-ore",
+      "catalog_number": "KM# 416",
+      "fields": {
+        "title": "10 эре · Улаф V · 1974–1991",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-10-ore-1974-1991/?tid=16688",
+        "issue_range": "1974–1991",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "1.5",
+        "diameter_mm": "15",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 79597000,
+            "mintage_bu": 200000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1990",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 150290000,
+            "mintage_bu": 103000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1989",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 97273500,
+            "mintage_bu": 101000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 94677000,
+            "mintage_bu": 102000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1987",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 166040000,
+            "mintage_bu": 85000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 146392000,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 103108000,
+            "mintage_bu": 110000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1984",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 100066000,
+            "mintage_bu": 101000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 45637300,
+            "mintage_bu": 102300
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 40974256,
+            "mintage_bu": 102500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "10 эре · Улаф V · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 43083400,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "10 эре · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 14050000,
+            "mintage_bu": 80000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "AB*",
+          "fields": {
+            "title": "10 эре · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 28620000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "10 эре · Улаф V · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 25808000,
+            "mintage_bu": 58000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "10 эре · Улаф V · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 37395000,
+            "mintage_bu": 35000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "10 эре · Улаф V · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 43304000,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "10 эре · Улаф V · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 42403074,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "10 эре · Улаф V · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21845496,
+            "mintage_bu": 35500
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "10 эре · Улаф V · 1974",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 309995000,
+            "mintage_bu": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6109-noruega-10-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-416-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6109-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6109-noruega-10-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-416-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6109-10-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "25-ore",
+      "catalog_number": "KM# 407",
+      "fields": {
+        "title": "25 эре · Улаф V · 1958–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-25-ore-1958-1973/?tid=16706",
+        "issue_range": "1958–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "2.4",
+        "diameter_mm": "17",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8516175,
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7928584,
+            "mintage_bu": 13000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5247200,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1545400,
+            "mintage_bu": 9300
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12426500,
+            "mintage_bu": 3100
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4963400,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6641000,
+            "mintage_bu": 2500
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6075000,
+            "mintage_bu": 1400
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2798000,
+            "mintage_bu": 1800
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4953000,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3640000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6304000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4656000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3964200,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1184000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "25 эре · Улаф V · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1316000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum7101-noruega-25-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-407-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/7101-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum7101-noruega-25-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-407-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/7101-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "25-ore",
+      "catalog_number": "KM# 417",
+      "fields": {
+        "title": "25 эре · Улаф V · 1974–1982",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/norway-25-ore-1974-1982/?tid=16722",
+        "issue_range": "1974–1982",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "2",
+        "diameter_mm": "17",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "25 эре · Улаф V · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16862650,
+            "mintage_bu": 102500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "25 эре · Улаф V · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 17971000,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "25 эре · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8176000,
+            "mintage_bu": 80000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "AB*",
+          "fields": {
+            "title": "25 эре · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6289000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "25 эре · Улаф V · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16666000,
+            "mintage_bu": 58000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "25 эре · Улаф V · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11259000,
+            "mintage_bu": 35000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "25 эре · Улаф V · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20150000,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "25 эре · Улаф V · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24721074,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "25 эре · Улаф V · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15594696,
+            "mintage_bu": 35500
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "25 эре · Улаф V · 1974",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8048223,
+            "mintage_bu": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum7128-noruega-25-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-417-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/7128-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum7128-noruega-25-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-417-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/7128-25-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "50-ore",
+      "catalog_number": "KM# 408",
+      "fields": {
+        "title": "50 эре · Улаф V · 1958–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-50-ore-1958-1973/?tid=16731",
+        "issue_range": "1958–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "4.8",
+        "diameter_mm": "22",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3317175,
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4452784,
+            "mintage_bu": 13000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2489300,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 481000,
+            "mintage_bu": 9300
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7591000,
+            "mintage_bu": 3100
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5430800,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4001000,
+            "mintage_bu": 2500
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4262000,
+            "mintage_bu": 1400
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1248000,
+            "mintage_bu": 1800
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2692000,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2168000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3064000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2424600,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1584200,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 340000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "50 эре · Улаф V · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1560000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6111-noruega-50-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-408-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6111-50-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6111-noruega-50-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-408-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6111-50-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "50-ore",
+      "catalog_number": "KM# 418",
+      "fields": {
+        "title": "50 эре · Улаф V · 1974–1991",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-50-ore-1974-1996/?tid=6777",
+        "issue_range": "1974–1991",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "4.8",
+        "diameter_mm": "22",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2924008,
+            "mintage_bu": 200000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1990",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1729000,
+            "mintage_bu": 103000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1989",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5785000,
+            "mintage_bu": 101000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9610000,
+            "mintage_bu": 102000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1987",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5167000,
+            "mintage_bu": 85000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4178000,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4444000,
+            "mintage_bu": 110000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1984",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8615000,
+            "mintage_bu": 101000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15762300,
+            "mintage_bu": 102300
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11156650,
+            "mintage_bu": 102500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "50 эре · Улаф V · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3402000,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "50 эре · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7066000,
+            "mintage_bu": 80000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "AB*",
+          "fields": {
+            "title": "50 эре · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7082000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "50 эре · Улаф V · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10152000,
+            "mintage_bu": 58000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "50 эре · Улаф V · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15305000,
+            "mintage_bu": 35000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "50 эре · Улаф V · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19411750,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "50 эре · Улаф V · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15177324,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "50 эре · Улаф V · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10123496,
+            "mintage_bu": 35500
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Конгсберг",
+          "variety": "AB",
+          "fields": {
+            "title": "50 эре · Улаф V · 1974",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8494223,
+            "mintage_bu": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum2933-noruega-50-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-418-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/2933-50-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum2933-noruega-50-ore-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-418-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/2933-50-ore",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "1-krone",
+      "catalog_number": "KM# 409",
+      "fields": {
+        "title": "1 крона · Улаф V · 1958–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-1-krone-1958-1973/?tid=16765",
+        "issue_range": "1958–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "7",
+        "diameter_mm": "25",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9140175,
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 13179394,
+            "mintage_bu": 13000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10257800,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8637900,
+            "mintage_bu": 9300
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5185500,
+            "mintage_bu": 3100
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6149200,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6680000,
+            "mintage_bu": 2500
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3084000,
+            "mintage_bu": 1400
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3222000,
+            "mintage_bu": 1800
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3469000,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4677000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6015000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3933600,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1790200,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4450000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 540000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum1833-noruega-1-krone-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-409-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/1833-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum1833-noruega-1-krone-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-409-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/1833-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "1-krone",
+      "catalog_number": "KM# 419",
+      "fields": {
+        "title": "1 крона · Улаф V · 1974–1991",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-1-krone-1974-1991/?tid=16781",
+        "issue_range": "1974–1991",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "7",
+        "diameter_mm": "25",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21064500,
+            "mintage_bu": 200000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1990",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8804000,
+            "mintage_bu": 103000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1989",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5605000,
+            "mintage_bu": 101000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 14880000,
+            "mintage_bu": 102000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1987",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11015500,
+            "mintage_bu": 85000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5612500,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10985000,
+            "mintage_bu": 110000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1984",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3677000,
+            "mintage_bu": 101000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24293300,
+            "mintage_bu": 102300
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 29187000,
+            "mintage_bu": 102500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16308150,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5918000,
+            "mintage_bu": 80000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15896500,
+            "mintage_bu": 58000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 23360000,
+            "mintage_bu": 35000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 26263500,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 35926574,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 26043966,
+            "mintage_bu": 35500
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · Улаф V · 1974",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16537223,
+            "mintage_bu": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum3468-noruega-1-krone-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-419-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/3468-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum3468-noruega-1-krone-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-419-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/3468-1-krone",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "5-kroner",
+      "catalog_number": "KM# 412",
+      "fields": {
+        "title": "5 крон · Улаф V · 1963–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-5-kroner-1963-1973/?tid=16799",
+        "issue_range": "1963–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Орнамент",
+        "weight_g": "11.5",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2778055,
+            "mintage_bu": 20000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2208704,
+            "mintage_bu": 13000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 177900,
+            "mintage_bu": 6000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 202300,
+            "mintage_bu": 9300
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2403700,
+            "mintage_bu": 3100
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1813400,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 583000,
+            "mintage_bu": 2500
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2502000,
+            "mintage_bu": 1400
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2233000,
+            "mintage_bu": 1800
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7346000,
+            "mintage_bu": 1200
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7074000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6117-noruega-5-kroner-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-412-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6117-5-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6117-noruega-5-kroner-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-412-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6117-5-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "5-kroner",
+      "catalog_number": "KM# 420",
+      "fields": {
+        "title": "5 крон · Улаф V · 1974–1988",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-5-kroner-1974-1988/?tid=16810",
+        "issue_range": "1974–1988",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Орнамент",
+        "weight_g": "11.5",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 865200,
+            "mintage_bu": 102000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1987",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 900200,
+            "mintage_bu": 85000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1399600,
+            "mintage_bu": 110000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1984",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1233000,
+            "mintage_bu": 101000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2932260,
+            "mintage_bu": 102300
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3919890,
+            "mintage_bu": 102500
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1104800,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1578400,
+            "mintage_bu": 80000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6818000,
+            "mintage_bu": 58000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5853000,
+            "mintage_bu": 35000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4629600,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9055574,
+            "mintage_bu": 30000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2946442,
+            "mintage_bu": 35500
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · Улаф V · 1974",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1983423,
+            "mintage_bu": 40000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6119-noruega-5-kroner-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-420-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6119-5-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6119-noruega-5-kroner-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-420-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6119-5-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "10-kroner",
+      "catalog_number": "KM# 427",
+      "fields": {
+        "title": "10 крон · Улаф V · 1983–1991",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/norway-10-kroner-1983-1991/?tid=16829",
+        "issue_range": "1983–1991",
+        "metal": "Никелевая латунь",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "9",
+        "diameter_mm": "24",
+        "thickness_mm": "2.8"
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Улаф V · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20287150,
+            "mintage_bu": 200000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Улаф V · 1990",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3004000,
+            "mintage_bu": 103000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Улаф V · 1989",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3259000,
+            "mintage_bu": 101000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Улаф V · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2630500,
+            "mintage_bu": 102000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Улаф V · 1987",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8809750,
+            "mintage_bu": 85000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Улаф V · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 29060950,
+            "mintage_bu": 100000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Улаф V · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22457550,
+            "mintage_bu": 110000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Улаф V · 1984",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11073500,
+            "mintage_bu": 101000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · Улаф V · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20193060
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6118-noruega-10-kroner-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-427-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6118-10-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum6118-noruega-10-kroner-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-427-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/6118-10-kroner",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "5-kroner",
+      "catalog_number": "KM# 421",
+      "fields": {
+        "title": "5 крон · 100 лет норвежской кроне · 1975",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/norway-5-kroner-1975/?tid=16824",
+        "issue_range": "1975",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "11.5",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 100 лет норвежской кроне · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1191813,
+            "mintage_bu": 35500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum16791-381981-noruega-5-kroner-100-aniversario-del-sistema-krone-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-421-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/16791-5-kroner-100th-anniversary-of-the-krone-system",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum16791-381981-noruega-5-kroner-100-aniversario-del-sistema-krone-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-421-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/16791-5-kroner-100th-anniversary-of-the-krone-system",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "5-kroner",
+      "catalog_number": "KM# 422",
+      "fields": {
+        "title": "5 крон · 150 лет эмиграции в Америку · 1975",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/norway-5-kroner-1975/?tid=16825",
+        "issue_range": "1975",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "11.5",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 150 лет эмиграции в Америку · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1222827,
+            "mintage_bu": 30200
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum16792-noruega-5-kroner-inmigracion-a-america-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-422-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/16792-5-kroner-immigration-to-america",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum16792-noruega-5-kroner-inmigracion-a-america-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-422-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/16792-5-kroner-immigration-to-america",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "5-kroner",
+      "catalog_number": "KM# 423",
+      "fields": {
+        "title": "5 крон · 350 лет норвежской армии · 1978",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/norway-5-kroner-1978/?tid=16826",
+        "issue_range": "1978",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "11.5",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1978,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 350 лет норвежской армии · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2989768
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum16757-noruega-5-kroner-350-aniversario-de-la-armada-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-423-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/16757-5-kroner-350th-anniversary-of-the-navy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum16757-noruega-5-kroner-350-aniversario-de-la-armada-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-423-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/16757-5-kroner-350th-anniversary-of-the-navy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "5-kroner",
+      "catalog_number": "KM# 428",
+      "fields": {
+        "title": "5 крон · 300 лет монетному двору в Конгсберге · 1986",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/norway-5-kroner-1986/?tid=16827",
+        "issue_range": "1986",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "11.5",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Конгсберг",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 300 лет монетному двору в Конгсберге · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2345500,
+            "mintage_bu": 100000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum18689-noruega-5-kroner-300-aniversario-de-la-casa-de-la-moneda-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-428-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/18689-5-kroner-300th-anniversary-of-the-mint",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/noruega/foronum18689-noruega-5-kroner-300-aniversario-de-la-casa-de-la-moneda-sf.webp",
+          "path": "coins/norway/olav-v-1958-1991/km-428-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/norway/18689-5-kroner-300th-anniversary-of-the-mint",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "norway",
+      "period": "ucoin-130",
+      "currency": "norwegian-krone",
+      "denomination": "5-kroner",
+      "catalog_number": "KM# 430",
+      "fields": {
+        "title": "5 крон · 175 лет Банку Норвегии · 1991",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/norway-5-kroner-1991/?tid=16828",
+        "issue_range": "1991",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "11.5",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "Конгсберг",
+          "variety": "K",
+          "fields": {
+            "title": "5 крон · 175 лет Банку Норвегии · 1991",
+            "mintage_note": "UNC по uCoin, BU и Proof по Numista № 14685.",
+            "mintage_unc": 532008,
+            "mintage_bu": 12000,
+            "mintage_proof": 20000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.norges-bank.no/globalassets/upload/sedler-og-mynter/minnemynter_norges_bank.pdf#page=9",
+          "path": "coins/norway/olav-v-1958-1991/km-430-obverse.jpg",
+          "terms_url": "https://www.norges-bank.no/globalassets/upload/sedler-og-mynter/minnemynter_norges_bank.pdf#page=9",
+          "credit": "Norges Bank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.norges-bank.no/globalassets/upload/sedler-og-mynter/minnemynter_norges_bank.pdf#page=9",
+          "path": "coins/norway/olav-v-1958-1991/km-430-reverse.jpg",
+          "terms_url": "https://www.norges-bank.no/globalassets/upload/sedler-og-mynter/minnemynter_norges_bank.pdf#page=9",
+          "credit": "Norges Bank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    }
+  ]
+}
