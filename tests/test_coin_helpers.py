@@ -407,3 +407,27 @@ class HelperTests(TestCase):
         CoinIssueWish.objects.filter(issue=self.hidden).delete()
         self.client.post(url, data)
         self.assertEqual(HelperGoal.objects.filter(quantity=0).count(), 2)
+
+    def test_guest_gallery_sides(self):
+        self.join()
+        coin = self.issue.coin_type
+        coin.obverse_image = "coins/face.jpg"
+        coin.reverse_image = "coins/back.jpg"
+        coin.save()
+        page = self.guest.get(self.path)
+        self.assertContains(page, 'data-face="Аверс"')
+        self.assertContains(page, 'data-face="Реверс"')
+        self.assertNotContains(page, 'data-face="Гурт"')
+        coin.edge_image = "coins/rim.jpg"
+        coin.save()
+        page = self.guest.get(self.path)
+        self.assertContains(page, 'data-face="Гурт"')
+        self.assertContains(page, 'id="hg"', count=1)
+        coin.obverse_image = coin.reverse_image = ""
+        coin.catalog_photos = {"obverse_reverse": {"path": "coins/both.jpg"}}
+        coin.save()
+        page = self.guest.get(self.path)
+        self.assertContains(page, 'data-face="Аверс и реверс"')
+        self.assertContains(page, 'data-face="Гурт"')
+        self.assertNotContains(page, 'data-face="Аверс"')
+        self.assertNotContains(Client().get(self.path), "coins/both.jpg")

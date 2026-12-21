@@ -6,6 +6,8 @@
 <link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=313">
 <script defer src="{% static 'products/js/coin-helpers.js' %}?v=315"></script>
 {% if role %}
+<link rel="stylesheet" href="{% static 'products/css/helper-gallery.css' %}?v=319">
+<script defer src="{% static 'products/js/helper-gallery.js' %}?v=319"></script>
 <link rel="stylesheet" href="{% static 'products/css/helper-years.css' %}?v=316">
 <script defer src="{% static 'products/js/helper-years.js' %}?v=316"></script>
 {% endif %}
@@ -23,4 +25,17 @@
 <noscript>Для первого входа включите JavaScript.</noscript></form></section>
 {% else %}
 {% include "coins/_helper_years.html" %}
-{% endif %}</main></body></html>
+{% endif %}</main>
+{% if active %}
+<dialog id="hg" aria-labelledby="hg-title" aria-describedby="hg-note">
+  <header><strong id="hg-title"></strong><button type="button" id="hg-close" autofocus aria-label="Закрыть">×</button></header>
+  <div id="hg-view"><img alt=""><span role="status" hidden>Не удалось загрузить фото</span></div>
+  <div id="hg-controls">
+    <button type="button" id="hg-prev" aria-label="Предыдущая сторона">‹</button>
+    <div id="hg-sides" role="group" aria-label="Сторона монеты"></div>
+    <button type="button" id="hg-next" aria-label="Следующая сторона">›</button>
+  </div>
+  <div id="hg-credit" aria-live="polite"></div>
+  <div id="hg-note">Фото периода · дата на монете может отличаться</div>
+</dialog>
+{% endif %}</body></html>

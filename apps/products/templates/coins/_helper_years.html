@@ -49,7 +49,12 @@
 {% for group in groups %}
 <article class="hy-group">
 <div class="hy-title">{{ group.category }} · {{ group.title }}{% if group.variety %} · <strong>{{ group.variety }}</strong>{% endif %}{% if group.number %} <small>{{ group.number }}</small>{% endif %}</div>
-<div class="hy-faces">{% for photo in group.photos %}<a href="{{ photo.url }}" target="_blank" rel="noopener"><img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit }}</small>{% endif %}</a>{% empty %}Фото периода пока нет{% endfor %}</div>
+<div class="hy-faces">
+{% for photo in group.photos %}
+<a href="{{ photo.url }}" data-face="{{ photo.label }}" aria-haspopup="dialog"{% if photo.side == "edge" and not forloop.first %} class="hg-edge"{% endif %}>
+<img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit }}</small>{% endif %}</a>
+{% empty %}Фото периода пока нет{% endfor %}
+</div>
 {% if group.photos %}<small>Фото периода · дата на монете может отличаться</small>{% endif %}
 <div class="hy-coins">
 {% for item in group.coins %}

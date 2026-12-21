@@ -5,13 +5,25 @@ from urllib.parse import urlencode
 from django.db.models import Q
 
 from .helper_orders import goals, holds
-from .coin_photos import coin_face_cover
+from .coin_photos import COMBINED_PHOTO_SIDE, coin_photos
 from .models import CoinType
 
 from .coin_denominations import denomination_name_order
 from .coin_periods import period_order
 
 DENOM = "coin_type__denomination_id"
+
+
+def gallery(coin, period):
+    sides = {}
+    for photo in coin_photos(coin, period):
+        sides.setdefault(photo["side"], photo)
+    keys = [side for side in ("obverse", "reverse") if side in sides]
+    if len(keys) < 2 and COMBINED_PHOTO_SIDE in sides:
+        keys.append(COMBINED_PHOTO_SIDE)
+    if "edge" in sides:
+        keys.append("edge")
+    return [sides[key] for key in keys]
 
 
 def links(params, **changes):
@@ -82,7 +94,7 @@ def build(request, helper, issues, writer):
     mints = set()
     types = CoinType.objects.filter(pk__in={r["coin_type_id"] for r in rows}).select_related(
         "denomination__currency_system").in_bulk()
-    photos = {pk: coin_face_cover(coin, current) for pk, coin in types.items()}
+    photos = {pk: gallery(coin, current) for pk, coin in types.items()}
     for row in rows:
         number = row["catalog_number"] or row["coin_type__catalog_number"]
         title = row["title"] or row["coin_type__title"]
