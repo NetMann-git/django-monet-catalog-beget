@@ -7,10 +7,9 @@ from itertools import groupby
 from django import forms
 from django.conf import settings
 from django.contrib.auth.decorators import login_required
-from django.core.paginator import Paginator
 from django.db import transaction
-from django.db.models import Exists, OuterRef, Q
-from django.http import HttpResponseBadRequest, HttpResponseForbidden
+from django.db.models import Exists, OuterRef
+from django.http import HttpResponseBadRequest, HttpResponseForbidden, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import timezone
@@ -18,13 +17,13 @@ from django.views.decorators.cache import never_cache
 from django.views.decorators.debug import sensitive_post_parameters, sensitive_variables
 from django.views.decorators.http import require_http_methods
 
+from . import helper_years
 from .coin_denominations import denomination_name_order
 from .coin_periods import period_order
 from .models import CoinHelper, CoinIssue, CoinSpecimen, Denomination
 
 COOKIE = "mooneta_guest"
 LIFETIME = timedelta(days=90)
-PERIOD = "coin_type__denomination__currency_system__period"
 
 
 def digest(value):
@@ -177,20 +176,13 @@ def guest(request, code):
             helper.reserved.add(issue)
         else:
             helper.reserved.remove(issue)
+        if request.headers.get("X-Requested-With") == "XMLHttpRequest":
+            return private(JsonResponse({"id": issue.pk, "marked": action == "reserve"}))
         return redirect(request.get_full_path())
     if not writer:
         reserved = CoinIssue.objects.none()
     else:
         reserved = helper.reserved.all()
     issues = issues.annotate(marked=Exists(reserved.filter(pk=OuterRef("pk"))))
-    q = request.GET.get("q", "").strip()[:100]
-    if q:
-        issues = issues.filter(Q(title__icontains=q) | Q(denomination__icontains=q) |
-                               Q(mint__icontains=q) | Q(year__icontains=q) |
-                               Q(coin_type__denomination__currency_system__period__country__name__icontains=q))
-    marked = writer and request.GET.get("list") == "saved"
-    count = issues.filter(marked=True).count()
-    page = Paginator(issues.filter(marked=marked).select_related(PERIOD + "__country").order_by(
-        PERIOD + "__country__name", "-year", "denomination", "mint", "pk"), 40).get_page(request.GET.get("page"))
-    return guest_page(request, writer=writer, role=helper.get_role_display(), page=page, q=q,
-                      marked=marked, count=count)
+    return guest_page(request, role=helper.get_role_display(),
+                      **helper_years.build(request, helper, issues, writer))

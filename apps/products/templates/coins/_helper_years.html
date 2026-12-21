@@ -1,0 +1,69 @@
+{% load l10n %}
+{% localize off %}
+<div id="hy" data-saved="{{ marked|yesno:'1,0' }}">
+<h1>Погодовка</h1>
+<nav class="hy-tabs" aria-label="Списки выпусков">
+  <a href="{{ need_url }}"{% if not marked %} aria-current="page"{% endif %}>Нужно найти <b id="hy-need">{{ need_count }}</b></a>
+  {% if writer %}<a href="{{ saved_url }}"{% if marked %} aria-current="page"{% endif %}>Отложил <b id="hy-saved">{{ saved_count }}</b></a>{% endif %}
+</nav>
+<details class="hy-search"{% if q %} open{% endif %}>
+  <summary>Поиск по всем доступным выпускам</summary>
+  <form method="get" class="mh-line">
+    {% if marked %}<input type="hidden" name="list" value="saved">{% endif %}
+    <input type="search" name="q" value="{{ q }}" maxlength="100" placeholder="Страна, год, двор, номер" aria-label="Поиск">
+    <button class="mh-btn">Найти</button>
+    {% if q %}<a href="?{% if marked %}list=saved{% endif %}">Сбросить</a>{% endif %}
+  </form>
+</details>
+{% if active %}
+<form method="get" id="hy-period">
+  {% if marked %}<input type="hidden" name="list" value="saved">{% endif %}
+  {% if q %}<input type="hidden" name="q" value="{{ q }}">{% endif %}
+  <label>Страна и период
+    <select name="period">
+      {% for p in periods %}<option value="{{ p.pk }}"{% if p == current %} selected{% endif %}>{{ p.country.name }} · {{ p.name }} {{ p.catalog_years }}</option>{% endfor %}
+    </select>
+  </label>
+  <noscript><button>Выбрать</button></noscript>
+</form>
+<nav class="hy-denoms" aria-label="Номиналы">
+{% for d in denoms %}
+<a href="{{ d.url }}"{% if d.pk == active.pk %} aria-current="true"{% endif %}>{{ d.name }}{% if systems %}<small>{{ d.currency_system.name }}</small>{% endif %}<b>{{ d.amount }}</b></a>
+{% endfor %}
+</nav>
+<div class="hy-tools" hidden>
+<label>Год<select id="hy-year"><option value="">Все годы</option>{% for year, groups in years %}<option value="{{ year|default:'?' }}">{{ year|default:"Без года" }}</option>{% endfor %}</select></label>
+<label>Монетный двор<select id="hy-mint"><option value="">Все дворы</option>{% for mint in mints %}<option value="m{{ mint }}">{{ mint|default:"Без знака" }}</option>{% endfor %}</select></label>
+</div>
+<div class="hy-intro"><strong>{{ active.name }}</strong> · <span id="hy-visible">{{ active.amount }}</span> вып.
+{% if writer %}<p>{% if marked %}Нажмите на отметку, чтобы снять её.{% else %}Нажмите «＋» у нужного двора, чтобы отложить монету.{% endif %}</p>{% endif %}
+</div>
+<p id="hy-empty" hidden>Для этого года и двора нет выпусков в выбранном списке. <button type="button">Сбросить фильтры</button></p>
+{% if writer %}<form method="post" id="hy-actions">{% csrf_token %}<input type="hidden" name="action" value="{% if marked %}undo{% else %}reserve{% endif %}">{% endif %}
+{% for year, groups in years %}
+<section class="hy-year" data-year="{{ year|default:'?' }}">
+<h2>{{ year|default:"Без года" }}</h2>
+{% for group in groups %}
+<article class="hy-group">
+<div class="hy-title">{{ group.title }}{% if group.variety %} · <strong>{{ group.variety }}</strong>{% endif %}{% if group.number %} <small>{{ group.number }}</small>{% endif %}</div>
+<div class="hy-coins">
+{% for item in group.coins %}
+<div class="hy-slot" data-mint="m{{ item.mint }}">
+{% if writer %}<button type="submit" name="issue" value="{{ item.id }}" aria-pressed="{{ marked|yesno:'true,false' }}" aria-label="{{ year|default:'Без года' }} · {{ group.title }} {{ group.variety }} · {{ item.mint|default:'Без знака' }}" title="{{ item.mint|default:'Без знака' }}">
+<span class="hy-symbol" aria-hidden="true">{% if marked %}✓{% else %}＋{% endif %}</span>{% endif %}
+<b>{{ item.short|default:"Без знака" }}</b>
+{% if writer %}</button>{% endif %}
+{% if item.city %}<small>{{ item.city }}</small>{% endif %}
+</div>
+{% endfor %}
+</div>
+</article>
+{% endfor %}
+</section>
+{% endfor %}
+{% if writer %}</form><div id="hy-feedback" role="status" hidden><span></span><button type="button">Отменить</button></div>{% endif %}
+{% else %}
+<p class="mh-box">{% if q %}Совпадений нет. Попробуйте другой запрос.{% elif marked %}Вы пока ничего не отложили.{% else %}Сейчас в этом списке нет недостающих выпусков.{% endif %}</p>
+{% endif %}
+</div>
+{% endlocalize %}

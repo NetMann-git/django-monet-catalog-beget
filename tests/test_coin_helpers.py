@@ -166,3 +166,53 @@ class HelperTests(TestCase):
         self.join()
         self.assertContains(self.guest.get(self.path), "Выпуск de")
         self.assertNotContains(self.guest.get(self.path + "?list=saved"), "Выпуск de")
+
+    def test_mobile_years_and_mints(self):
+        self.join()
+        create = CoinIssue.objects.create
+        typ = self.issue.coin_type
+        create(coin_type=typ, year=2018, title=self.issue.title, mint="A — Берлин")
+        create(coin_type=typ, year=2018, title=self.issue.title, mint="F", variety="Вариант")
+        create(coin_type=typ, year=2022, title="Новый выпуск")
+        page = self.guest.get(self.path, {"denom": self.other_denom.pk})
+        years = page.context["years"]
+        self.assertEqual([y for y, _ in years], [2022, 2018])
+        self.assertEqual(sorted(len(g["coins"]) for g in years[1][1]), [1, 2])
+        self.assertContains(page, "Без знака")
+        self.assertContains(page, "Берлин")
+        self.assertNotContains(page, "Выпуск pl")
+        self.assertEqual(page.context["need_count"], 4)
+
+    def test_choose_denom(self):
+        self.join()
+        for value in (10, 2):
+            d = Denomination.objects.create(currency_system=self.denom.currency_system,
+                                            name=f"{value} евро", slug=str(value))
+            self.helper.denominations.add(d)
+            typ = CoinType.objects.create(denomination=d, title=d.name, category="1")
+            CoinIssue.objects.create(coin_type=typ, year=2019, title=d.name)
+        page = self.guest.get(self.path, {"denom": d.pk})
+        self.assertEqual([i.name for i in page.context["denoms"]], ["1 евро", "2 евро", "10 евро"])
+        self.assertEqual(page.context["active"], d)
+        self.assertNotContains(page, self.issue.title)
+
+    def test_quick_mark(self):
+        self.join()
+
+        def mark(issue, action="reserve"):
+            return self.guest.post(self.path, {"action": action, "issue": issue.pk},
+                                   HTTP_X_REQUESTED_WITH="XMLHttpRequest")
+
+        for issue in (self.hidden, self.held):
+            self.assertEqual(mark(issue).status_code, 404)
+        for _ in range(2):
+            self.assertEqual(mark(self.issue).json(), {"id": self.issue.pk, "marked": True})
+        page = self.guest.get(self.path, {"list": "saved"})
+        self.assertEqual(page.context["saved_count"], 1)
+        self.assertEqual(page.context["need_count"], 0)
+        self.assertFalse(mark(self.issue, "undo").json()["marked"])
+        self.helper.role = "observer"
+        self.helper.save()
+        self.assertNotContains(self.guest.get(self.path), 'id="hy-actions"')
+        self.assertEqual(mark(self.issue).status_code, 403)
+        self.assertFalse(self.helper.reserved.exists())
