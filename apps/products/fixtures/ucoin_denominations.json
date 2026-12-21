@@ -6603,5 +6603,35 @@
         "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
       }
     ]
+  },
+  {
+    "country_slug": "poland",
+    "period_slug": "ucoin-265",
+    "currency": {
+      "slug": "polish-marka",
+      "name": "Польская марка"
+    },
+    "denominations": [
+      {
+        "slug": "1-fenig",
+        "name": "1 фениг",
+        "source": "https://pl.ucoin.net/catalog/?country=poland&period=265"
+      },
+      {
+        "slug": "5-fenigow",
+        "name": "5 фенигов",
+        "source": "https://pl.ucoin.net/catalog/?country=poland&period=265"
+      },
+      {
+        "slug": "10-fenigow",
+        "name": "10 фенигов",
+        "source": "https://pl.ucoin.net/catalog/?country=poland&period=265"
+      },
+      {
+        "slug": "20-fenigow",
+        "name": "20 фенигов",
+        "source": "https://pl.ucoin.net/catalog/?country=poland&period=265"
+      }
+    ]
   }
 ]

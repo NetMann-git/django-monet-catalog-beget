@@ -960,3 +960,9 @@ KM# 74, KM# 75 и KM# 76 относятся к коллекционным мон
 В разделе /coins/poland/coin-163/ добавлены 25 регулярных и 5 юбилейных типов, 90 записей о выпусках и 60 фотографий.
 
 Данные в apps/products/data/poland-second-republic-1919-1939.json, фотографии в media/coins/poland/second-republic-1919-1939/.
+
+## Шаг 312 · Польша › Королевство Польское › 1917–1918
+
+В разделе /coins/poland/coin-265/ добавлены 4 регулярных типа, 8 выпусков и 8 фотографий. Юбилейных монет нет.
+
+Данные в apps/products/data/poland-kingdom-1917-1918.json, фотографии в media/coins/poland/kingdom-1917-1918/.

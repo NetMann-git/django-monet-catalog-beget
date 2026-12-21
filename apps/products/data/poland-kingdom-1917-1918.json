@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "poland",
+      "period": "ucoin-265",
+      "currency": "polish-marka",
+      "denomination": "1-fenig",
+      "catalog_number": "Y# 4",
+      "fields": {
+        "title": "1 фениг · 1917–1918",
+        "category": "1",
+        "source_url": "https://pl.ucoin.net/coin/poland-1-fenig-1917-1918/?tid=36194",
+        "issue_range": "1917–1918",
+        "metal": "Железо",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "1.97",
+        "diameter_mm": "15",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1917,
+          "mint": "Штутгарт",
+          "variety": "FF",
+          "fields": {
+            "title": "1 фениг · 1917",
+            "mintage_note": "Тиражи по uCoin. В обращение не поступал по данным Numista № 15220.",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Штутгарт",
+          "variety": "FF",
+          "fields": {
+            "title": "1 фениг · 1918",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 51484000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12315-polonia-1-fenig-sf.webp",
+          "path": "coins/poland/kingdom-1917-1918/y4-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12315-1-fenig",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12315-polonia-1-fenig-sf.webp",
+          "path": "coins/poland/kingdom-1917-1918/y4-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12315-1-fenig",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-265",
+      "currency": "polish-marka",
+      "denomination": "5-fenigow",
+      "catalog_number": "Y# 5",
+      "fields": {
+        "title": "5 фенигов · 1917–1918",
+        "category": "1",
+        "source_url": "https://de.ucoin.net/coin/poland-5-fenigow-1917-1918/?tid=36195",
+        "issue_range": "1917–1918",
+        "metal": "Железо",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "2.6",
+        "diameter_mm": "18",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1917,
+          "mint": "Штутгарт",
+          "variety": "FF",
+          "fields": {
+            "title": "5 фенигов · 1917",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18700000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Штутгарт",
+          "variety": "FF",
+          "fields": {
+            "title": "5 фенигов · 1918",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22690000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12308-polonia-5-fenigow-sf.webp",
+          "path": "coins/poland/kingdom-1917-1918/y5-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12308-5-fenigow",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12308-polonia-5-fenigow-sf.webp",
+          "path": "coins/poland/kingdom-1917-1918/y5-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12308-5-fenigow",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-265",
+      "currency": "polish-marka",
+      "denomination": "10-fenigow",
+      "catalog_number": "Y# 6",
+      "fields": {
+        "title": "10 фенигов · 1917–1918",
+        "category": "1",
+        "source_url": "https://pl.ucoin.net/coin/poland-10-fenigow-1917-1918/?tid=36197",
+        "issue_range": "1917–1918",
+        "metal": "Железо",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "3.56",
+        "diameter_mm": "21",
+        "thickness_mm": "1.65"
+      },
+      "issues": [
+        {
+          "year": 1917,
+          "mint": "Штутгарт",
+          "variety": "FF",
+          "fields": {
+            "title": "10 фенигов · 1917",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 33000000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Штутгарт",
+          "variety": "FF",
+          "fields": {
+            "title": "10 фенигов · 1918",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 14990000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7122-polonia-10-fenigow-sf.webp",
+          "path": "coins/poland/kingdom-1917-1918/y6-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7122-10-fenigow",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7122-polonia-10-fenigow-sf.webp",
+          "path": "coins/poland/kingdom-1917-1918/y6-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7122-10-fenigow",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-265",
+      "currency": "polish-marka",
+      "denomination": "20-fenigow",
+      "catalog_number": "Y# 7",
+      "fields": {
+        "title": "20 фенигов · 1917–1918",
+        "category": "1",
+        "source_url": "https://pl.ucoin.net/coin/poland-20-fenigow-1917-1918/?tid=36199",
+        "issue_range": "1917–1918",
+        "metal": "Железо",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "3.9",
+        "diameter_mm": "23",
+        "thickness_mm": "1.65"
+      },
+      "issues": [
+        {
+          "year": 1917,
+          "mint": "Штутгарт",
+          "variety": "FF",
+          "fields": {
+            "title": "20 фенигов · 1917",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1900000
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Штутгарт",
+          "variety": "FF",
+          "fields": {
+            "title": "20 фенигов · 1918",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19259800
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12316-polonia-20-fenigow-sf.webp",
+          "path": "coins/poland/kingdom-1917-1918/y7-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12316-20-fenigow",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12316-polonia-20-fenigow-sf.webp",
+          "path": "coins/poland/kingdom-1917-1918/y7-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12316-20-fenigow",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}
