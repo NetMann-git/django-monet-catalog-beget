@@ -1,0 +1,83 @@
+{% extends "coins/collection_base.html" %}
+{% load static l10n %}
+{% block title %}Помощники · Моя коллекция{% endblock %}
+{% block extra_head %}{{ block.super }}
+<link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=313">
+<script defer src="{% static 'products/js/coin-helpers.js' %}?v=313"></script>
+{% endblock %}
+{% block content %}
+<h1>Помощники</h1>
+{% include "coins/_collection_tabs.html" %}
+<div class="mh">
+{% if local %}<p class="mh-note">Локальная проверка. Для родственника создайте приглашение на mooneta.ru. Помощники не синхронизируются между ПК и сервером.</p>{% endif %}
+{% if not form %}
+<div class="mh-line"><div><h2>Гостевой доступ</h2><p>Покажите близким, какие выпуски ещё нужно найти.</p></div>
+<a class="mh-btn" href="?new=1">＋ Добавить помощника</a></div>
+<section class="mh-grid">
+{% for h in helpers %}
+<article class="mh-box">
+<div class="mh-line"><span class="mh-chip">{{ h.get_role_display }}</span><small>{{ h.status }}</small></div>
+<h2>{{ h.name }}</h2>
+<p>{{ h.countries|join:", " }}</p>
+<p>Номиналы · {{ h.denominations.all|length }} &nbsp; Отложено · {{ h.reserved.all|length }}</p>
+{% if h.expires %}<small>Срок до {{ h.expires|date:"d.m.Y H:i" }}</small>{% endif %}
+<p><a href="{% url 'coin_helper_edit' h.pk %}">Доступ и отметки →</a></p>
+</article>
+{% empty %}
+<article class="mh-box"><h3>Наблюдатель</h3><p>Видит недостающие выпуски в выбранных разделах каталога.</p></article>
+<article class="mh-box"><h3>Помощник</h3><p>Может также отметить, какие монеты уже отложил для вас.</p></article>
+{% endfor %}
+</section>
+{% else %}
+<p><a href="{% url 'coin_helpers' %}">← Все помощники</a></p>
+{% if editing %}
+<section class="mh-box">
+<div class="mh-line"><h2>{{ editing.name }}</h2><span class="mh-chip">{{ editing.get_role_display }}</span></div>
+{% if link %}
+<p>Скопируйте ссылку сейчас. Повторно она не показывается.</p>
+<div class="mh-line"><input readonly id="mh-url" aria-label="Ссылка приглашения" value="{{ link }}"><button type="button" class="mh-btn" id="mh-copy">Скопировать</button></div>
+{% endif %}
+<p>{% if editing.expires %}{% if editing.device_hash %}Браузер подключён{% else %}Приглашение{% endif %} · срок до {{ editing.expires|date:"d.m.Y H:i" }}{% else %}Доступ отключён{% endif %}</p>
+<p>Ссылка действует 7 дней до первого входа. Затем доступ сохранится в одном браузере на 90 дней. Перевыпуск сразу отключит старый браузер.</p>
+<form class="mh-line" method="post" action="{% url 'coin_helper_edit' editing.pk %}">{% csrf_token %}
+<button class="mh-btn" name="action" value="issue" {% if editing.expires %}data-confirm="Отключить старый доступ и создать новую ссылку?"{% endif %}>{% if editing.expires %}Перевыпустить ссылку{% else %}Создать ссылку{% endif %}</button>
+{% if editing.expires %}<button class="mh-btn mh-red" name="action" value="revoke" data-confirm="Сразу отключить доступ? Отметки сохранятся.">Отключить доступ</button>{% endif %}
+</form>
+{% if saved_issues %}<details><summary>Отложено · {{ saved_issues|length }}</summary>
+{% for issue in saved_issues %}<p>{{ issue.issuer }} · {{ issue.title }} · {{ issue.year|default:"—" }} {{ issue.mint }} {{ issue.variety }}</p>{% endfor %}</details>{% endif %}
+</section>
+{% endif %}
+<form method="post" class="mh-box">{% csrf_token %}
+<h2>{% if editing %}Настройки доступа{% else %}Новый гость{% endif %}</h2>
+<div class="mh-grid">
+<label>Имя или псевдоним{{ form.name }}{{ form.name.errors }}</label>
+<label>Роль{{ form.role }}{{ form.role.errors }}</label>
+</div>
+<p>Наблюдатель видит список недостающих выпусков. Помощник также может ставить и снимать свои отметки «Отложил».</p>
+<h3>Страны, периоды и номиналы</h3>
+<p>Раскройте страну для точного выбора или отметьте все её номиналы. Будут доступны только выбранные номиналы.</p>
+{{ form.denominations.errors }}
+<input type="search" id="mh-find" placeholder="Найти страну" aria-label="Найти страну">
+<div class="mh-tree">
+{% localize off %}
+{% for country, periods in countries %}
+<details class="mh-country" data-name="{{ country.name }}">
+<summary>{{ country.name }} <small></small></summary>
+<label><input type="checkbox" data-all> Все номиналы страны</label>
+{% for period, denoms in periods %}
+<details class="mh-period">
+<summary>{{ period.name }} {{ period.catalog_years }} <small></small></summary>
+<label><input type="checkbox" data-all> Весь период</label>
+<div class="mh-denoms">
+{% for d in denoms %}<label><input type="checkbox" name="denominations" value="{{ d.pk }}"{% if d.checked %} checked{% endif %}> {{ d.name }} <small>{{ d.currency_system.name }}</small></label>{% endfor %}
+</div></details>
+{% endfor %}
+</details>
+{% empty %}<p>В каталоге пока нет выпусков.</p>{% endfor %}
+{% endlocalize %}
+</div>
+<div class="mh-line"><strong id="mh-count" aria-live="polite"></strong><button class="mh-btn" name="action" value="save">{% if editing %}Сохранить изменения{% else %}Создать гостя{% endif %}</button></div>
+</form>
+{% endif %}
+</div>
+{% endblock %}

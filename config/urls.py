@@ -10,6 +10,7 @@ from .period_urls import PeriodConverter, legacy_period
 
 from apps.home.coin_home import coin_home
 from apps.products import coin_collection, coin_directory
+from apps.products import coin_helpers
 from apps.products.coin_sync_ui import synchronize
 from apps.products.coin_sync_api import endpoint as collection_sync_endpoint
 from .coin_admin import remove_legacy_admin_sections
@@ -31,6 +32,9 @@ urlpatterns = [
     path('coins/search/', coin_directory.search, name='coin_search'),
     path('coins/type/<int:pk>/details/', coin_directory.type_detail, name='coin_type'),
     path('coins/collection/', coin_collection.index, name='coin_collection'),
+    path('coins/collection/helpers/', coin_helpers.manage, name='coin_helpers'),
+    path('coins/collection/helpers/<int:pk>/', coin_helpers.manage, name='coin_helper_edit'),
+    path('coins/guest/<uuid:code>/', coin_helpers.guest, name='coin_guest'),
     path('coins/collection/sync/', synchronize, name='coin_collection_sync'),
     path('coins/collection/wishes/', coin_collection.wishes, name='coin_collection_wishes'),
     path('coins/collection/duplicates/', coin_collection.duplicates, name='coin_collection_duplicates'),

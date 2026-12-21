@@ -15,3 +15,5 @@ from .import_source import VehicleImportSource
 
 from .coin import CoinCollectionPreset, CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenExchange, CoinSpecimenPhoto, CoinType
 from .coin_hierarchy import Continent, Country, CurrencySystem, Denomination, Period
+
+from .coin_helper import CoinHelper

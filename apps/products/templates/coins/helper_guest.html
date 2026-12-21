@@ -1,0 +1,39 @@
+{% load static l10n %}<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="same-origin">
+<title>Гостевой доступ · MOONeta</title>
+<link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=313">
+<script defer src="{% static 'products/js/coin-helpers.js' %}?v=313"></script>
+</head>
+<body class="mh-guest"><main class="mh">
+<div class="mh-line"><b class="mh-brand">MOONeta</b><span class="mh-chip">{{ role|default:"Гостевой доступ" }}</span></div>
+{% if denied %}
+<section class="mh-box"><h1>Вход закрыт</h1><p>Откройте список в браузере первого входа или попросите владельца прислать новую ссылку.</p></section>
+{% elif join %}
+<section class="mh-box"><h1>Приглашение в коллекцию</h1>
+<p>Откройте ссылку в том браузере, которым будете пользоваться. После входа ссылка перестанет действовать.</p>
+<form method="post" id="mh-join">{% csrf_token %}
+<input type="hidden" name="invite">
+<button class="mh-btn" name="action" value="join" disabled>Открыть список</button>
+<noscript>Для первого входа включите JavaScript.</noscript></form></section>
+{% else %}
+<h1>{% if marked %}Я отложил{% else %}Нужно найти{% endif %} · {{ page.paginator.count }}</h1>
+{% if writer %}<nav class="mh-line"><a class="mh-btn{% if marked %} mh-pale{% endif %}" href="?q={{ q|urlencode }}">Нужно найти</a>
+<a class="mh-btn{% if not marked %} mh-pale{% endif %}" href="?list=saved&amp;q={{ q|urlencode }}">Отложил · {{ count }}</a></nav>{% endif %}
+<form class="mh-line" method="get">{% if marked %}<input type="hidden" name="list" value="saved">{% endif %}
+<input type="search" name="q" value="{{ q }}" maxlength="100" placeholder="Страна, год, номинал или двор" aria-label="Поиск"><button class="mh-btn" type="submit">Найти</button></form>
+{% for issue in page %}
+<article class="mh-box mh-line">
+<div><small>{{ issue.coin_type.denomination.currency_system.period.country.name }} · {{ issue.coin_type.denomination.currency_system.period.name }}</small>
+<h2>{{ issue.coin_type.denomination.name }} · {{ issue.year|default:"—" }} {{ issue.mint }}</h2>
+<div>{{ issue.title }} {{ issue.variety }} {{ issue.catalog_number }}</div></div>
+{% if writer %}<form method="post">{% csrf_token %}<input type="hidden" name="issue" value="{{ issue.pk|unlocalize }}">
+{% if marked %}<button class="mh-btn mh-pale" name="action" value="undo">Снять отметку</button>{% else %}<button class="mh-btn" name="action" value="reserve">＋ Отложил</button>{% endif %}</form>{% endif %}
+</article>
+{% empty %}<p class="mh-box">В этом списке пока нет выпусков.</p>{% endfor %}
+<nav class="mh-line">
+{% if page.has_previous %}<a href="?q={{ q|urlencode }}{% if marked %}&amp;list=saved{% endif %}&amp;page={{ page.previous_page_number }}">← Назад</a>{% endif %}
+{% if page.has_next %}<a href="?q={{ q|urlencode }}{% if marked %}&amp;list=saved{% endif %}&amp;page={{ page.next_page_number }}">Далее →</a>{% endif %}
+</nav>
+{% endif %}</main></body></html>
