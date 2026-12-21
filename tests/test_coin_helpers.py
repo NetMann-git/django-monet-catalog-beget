@@ -431,3 +431,47 @@ class HelperTests(TestCase):
         self.assertContains(page, 'data-face="Гурт"')
         self.assertNotContains(page, 'data-face="Аверс"')
         self.assertNotContains(Client().get(self.path), "coins/both.jpg")
+
+    def test_change_check_steps(self):
+        self.join()
+        query = {"mode": "check"}
+        page = self.guest.get(self.path, query)
+        self.assertEqual(page.context["country"], self.denom.currency_system.period.country)
+        self.assertContains(page, "Выберите номинал")
+        self.assertNotContains(page, "Польша")
+        query["denom"] = self.denom.pk
+        page = self.guest.get(self.path, query)
+        self.assertEqual(page.context["years"], [("2020", 2020, 0), ("2018", 2018, 2)])
+        query["year"] = 2020
+        page = self.guest.get(self.path, query)
+        self.assertContains(page, "Не требуется")
+        self.assertNotContains(page, "data-issue=")
+        self.assertNotContains(page, "личный сейф")
+        query["year"] = 2018
+        self.assertContains(self.guest.get(self.path, query), "Нужно ещё 1 шт.")
+        self.assertEqual(self.quantity(0, 1).status_code, 200)
+        self.assertContains(self.guest.get(self.path, query), "Уже отложено")
+        self.assertEqual(self.quantity(1, 0).status_code, 200)
+        self.helper.role = "observer"
+        self.helper.save()
+        self.assertNotContains(self.guest.get(self.path, query), "data-issue=")
+        self.assertEqual(self.quantity(0, 1).status_code, 403)
+
+    def test_change_check_scope(self):
+        self.join()
+        self.helper.denominations.add(self.other_denom)
+        page = self.guest.get(self.path, {"mode":"check"})
+        self.assertContains(page, "Выберите страну")
+        query = dict(mode="check", country=self.other_denom.currency_system.period.country_id,
+                     denom=self.denom.pk, year=2018)
+        self.assertNotContains(self.guest.get(self.path, query), "Выпуск de")
+        query["country"] = self.denom.currency_system.period.country_id
+        other = CoinIssue.objects.create(coin_type=self.issue.coin_type, year=2018,
+                                         title=self.issue.title, mint="A")
+        page = self.guest.get(self.path, query)
+        self.assertContains(page, "Не требуется")
+        self.assertContains(page, "data-issue=", count=1)
+        self.assertEqual(self.guest.post(self.path, dict(action="reserve", issue=other.pk)).status_code, 404)
+        self.helper.regular = False
+        self.helper.save()
+        self.assertNotContains(self.guest.get(self.path, query), "Выпуск de")

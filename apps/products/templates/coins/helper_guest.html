@@ -6,6 +6,8 @@
 <link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=313">
 <script defer src="{% static 'products/js/coin-helpers.js' %}?v=315"></script>
 {% if role %}
+<link rel="stylesheet" href="{% static 'products/css/helper-check.css' %}?v=320">
+{% if check_mode %}<script defer src="{% static 'products/js/helper-check.js' %}?v=320"></script>{% endif %}
 <link rel="stylesheet" href="{% static 'products/css/helper-gallery.css' %}?v=319">
 <script defer src="{% static 'products/js/helper-gallery.js' %}?v=319"></script>
 <link rel="stylesheet" href="{% static 'products/css/helper-years.css' %}?v=316">
@@ -24,7 +26,11 @@
 <button class="mh-btn" name="action" value="join" disabled>Открыть список</button>
 <noscript>Для первого входа включите JavaScript.</noscript></form></section>
 {% else %}
-{% include "coins/_helper_years.html" %}
+<nav class="hc-mode" aria-label="Режим просмотра">
+<a href="{{ request.path }}"{% if not check_mode %} aria-current="page"{% endif %}>Погодовка</a>
+<a href="?mode=check"{% if check_mode %} aria-current="page"{% endif %}>Проверить монету</a>
+</nav>
+{% if check_mode %}{% include "coins/_helper_check.html" %}{% else %}{% include "coins/_helper_years.html" %}{% endif %}
 {% endif %}</main>
 {% if active %}
 <dialog id="hg" aria-labelledby="hg-title" aria-describedby="hg-note">

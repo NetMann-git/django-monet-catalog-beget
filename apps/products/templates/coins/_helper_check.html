@@ -1,0 +1,70 @@
+{% load static l10n %}
+{% localize off %}
+<section id="hc">
+{% if country %}
+<nav class="hc-path">
+{% if countries|length > 1 %}<a href="?mode=check">{{ country.name }} ▾</a>{% else %}<b>{{ country.name }}</b>{% endif %}
+{% if active %}<a href="?mode=check&country={{ country.pk }}">{{ active.name }} ▾</a>
+{% if checked %}<a href="?mode=check&country={{ country.pk }}&denom={{ active.pk }}">{{ year|default_if_none:"Без года" }} ▾</a>{% endif %}
+{% endif %}
+</nav>
+{% endif %}
+{% if not country %}
+<h1>Выберите страну</h1>
+<div class="hc-grid">
+{% for c in countries %}<a href="?mode=check&country={{ c.pk }}">
+{% if c.flag_code %}{% with asset="products/flags/"|add:c.flag_code|add:".png" %}<img class="hc-flag" src="{% static asset %}" alt="">{% endwith %}{% endif %}
+{{ c.name }}</a>{% empty %}Нет доступных выпусков. Уточните настройки у владельца.{% endfor %}
+</div>
+{% elif not active %}
+<h1>Выберите номинал</h1>
+<p>Фото для примера. Рисунок и дата могут отличаться.</p>
+{% for period,denoms in periods %}
+<h2>{{ period.name }} · {{ period.catalog_years }}</h2>
+<div class="hc-grid">
+{% for d in denoms %}<a href="?mode=check&country={{ country.pk }}&denom={{ d.pk }}">
+{% if d.cover %}<img src="{{ d.cover.url }}" loading="lazy" alt="{{ d.cover.label }}">{% else %}<span class="hc-blank">Нет фото</span>{% endif %}
+{{ d.name }}{% if d.cover.credit %}<small>{{ d.cover.credit }}</small>{% endif %}</a>{% endfor %}
+</div>
+{% endfor %}
+{% elif not checked %}
+<h1>Какой год на монете?</h1>
+<p>{{ active.currency_system.period.name }} · {{ active.name }}</p>
+<div class="hc-legend"><span>● Нужна</span><span>✓ Уже отложена</span><span>– Не требуется</span></div>
+<div class="hc-years">
+{% for key,y,state in years %}
+<a class="hc-s{{ state }}" href="?mode=check&country={{ country.pk }}&denom={{ active.pk }}&year={{ key }}">{{ y|default_if_none:"Без года" }}
+<span>{% if state == 2 %}●{% elif state == 1 %}✓{% else %}–{% endif %}</span></a>
+{% endfor %}
+</div>
+<p>Если в году несколько выпусков, зелёный цвет означает, что нужен хотя бы один. Сверьте рисунок и знак двора.</p>
+{% else %}
+<div class="hy-year">
+<h2>{{ year|default_if_none:"Без года" }}</h2>
+<h1>{{ active.name }} · {{ active.currency_system.period.name }}</h1>
+<div id="hc-notice" role="status" hidden><span></span> <button type="button" hidden>Отменить</button></div>
+{% if writer %}<form id="hc-action" method="post">{% csrf_token %}</form>{% endif %}
+{% for group in groups %}
+<article class="hy-group mh-box">
+<div class="hy-title">{{ group.category }} · {{ group.title }}{% if group.variety %} · {{ group.variety }}{% endif %} {{ group.number }}</div>
+<div class="hy-faces">{% for photo in group.photos %}
+<a href="{{ photo.url }}" data-face="{{ photo.label }}" aria-haspopup="dialog"{% if photo.side == "edge" and not forloop.first %} class="hg-edge"{% endif %}>
+<img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit }}</small>{% endif %}</a>
+{% empty %}Фото периода пока нет{% endfor %}</div>
+{% if group.photos %}<small>Фото периода · дата на монете может отличаться</small>{% endif %}
+{% for slot in group.slots %}
+<div class="hc-row hc-s{{ slot.state }}">
+<div><b>{{ slot.mint|default:"Без знака" }}</b>
+<div class="hc-status">{% if not slot.state %}Не требуется{% elif slot.state == 1 %}Уже отложено{% elif not slot.goal %}Без ограничений{% else %}Нужно ещё {{ slot.remaining }} шт.{% endif %}</div>
+{% if writer and slot.state %}<small>У меня · <output>{{ slot.own }}</output> шт.</small>{% endif %}</div>
+{% if writer and slot.state %}<button type="button" class="mh-btn" data-issue="{{ slot.pk }}"{% if slot.state == 1 %} disabled{% endif %}>Отложил</button>{% endif %}
+</div>
+{% endfor %}
+</article>
+{% endfor %}
+</div>
+<nav class="hc-next"><a class="mh-btn" href="?mode=check&country={{ country.pk }}&denom={{ active.pk }}">Следующая монета</a>
+<a href="?mode=check&country={{ country.pk }}">Другой номинал</a></nav>
+{% endif %}
+</section>
+{% endlocalize %}

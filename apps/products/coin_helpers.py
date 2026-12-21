@@ -18,7 +18,7 @@ from django.views.decorators.cache import never_cache
 from django.views.decorators.debug import sensitive_post_parameters, sensitive_variables
 from django.views.decorators.http import require_http_methods
 
-from . import helper_years, helper_orders
+from . import helper_check, helper_years, helper_orders
 from .coin_denominations import denomination_name_order
 from .coin_periods import period_order
 from .models import CoinHelper, CoinIssue, Denomination
@@ -217,5 +217,6 @@ def guest(request, code):
             return HttpResponseBadRequest()
         issue = get_object_or_404(issues, pk=int(value))
         return private(helper_orders.change(request, helper, issue, action))
+    build = helper_check.build if request.GET.get("mode") == "check" else helper_years.build
     return guest_page(request, role=helper.get_role_display(),
-                      **helper_years.build(request, helper, issues, writer))
+                      **build(request, helper, issues, writer))
