@@ -59,3 +59,29 @@ class CoinPhotoGuide(models.Model):
 
     class Meta:
         unique_together = [("owner", "coin_type")]
+
+
+class CoinQuestion(models.Model):
+    class Status(models.TextChoices):
+        NEW = "new", "Ожидает ответа"
+        KEEP = "keep", "Отложите монету"
+        PASS = "pass", "Не нужна"
+        DETAIL = "detail", "Нужно другое фото"
+        ANSWER = "answer", "Есть ответ"
+
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    helper = models.ForeignKey(CoinHelper, null=True, on_delete=models.SET_NULL)
+    sender = models.CharField(max_length=80)
+    created = models.DateTimeField(auto_now_add=True)
+    note = models.CharField(max_length=500, blank=True)
+    status = models.CharField(max_length=10, choices=Status.choices, default=Status.NEW)
+    reply = models.CharField(max_length=1000, blank=True)
+    answered = models.DateTimeField(null=True)
+    obverse = models.BinaryField(null=True)
+    reverse = models.BinaryField(null=True)
+    edge = models.BinaryField(null=True)
+    sides = models.CharField(max_length=32)
+
+    class Meta:
+        ordering = ["-created", "id"]

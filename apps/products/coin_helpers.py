@@ -19,6 +19,7 @@ from django.views.decorators.debug import sensitive_post_parameters, sensitive_v
 from django.views.decorators.http import require_http_methods
 
 from . import helper_check, helper_years, helper_orders
+from . import coin_questions
 from .coin_denominations import denomination_name_order
 from .coin_periods import period_order
 from .models import CoinHelper, CoinIssue, Denomination
@@ -208,6 +209,10 @@ def guest(request, code):
         return guest_page(request, join=bool(helper.invite_hash), reusable=permanent(helper),
                           denied=not helper.invite_hash)
     writer = helper.role == CoinHelper.Role.HELPER
+    if action == "ask" or (request.method == "GET" and request.GET.get("mode") == "questions"):
+        if not writer:
+            return HttpResponseForbidden()
+        return private(coin_questions.guest(request, helper))
     issues = available(helper)
     if request.method == "POST":
         if not writer or action not in ("reserve", "undo", "quantity"):

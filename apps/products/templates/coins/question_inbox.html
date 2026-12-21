@@ -1,0 +1,18 @@
+{% extends "coins/collection_base.html" %}
+{% load static %}
+{% block title %}На определение · MOONeta{% endblock %}
+{% block extra_head %}{{ block.super }}
+<link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=313">
+<link rel="stylesheet" href="{% static 'products/css/coin-questions.css' %}?v=322">
+<script defer src="{% static 'products/js/coin-questions.js' %}?v=322"></script>
+{% endblock %}
+{% block content %}
+<h1>На определение</h1>
+{% include "coins/_collection_tabs.html" %}
+<div class="mh">
+{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
+<div class="mh-line"><a class="mh-btn" href="?new=1">Без ответа · {{ unanswered }}</a><a href="{% url 'coin_questions' %}">Все запросы</a></div>
+<p>Ответ увидит отправитель. Счётчики и коллекция не изменятся.</p>
+{% include "coins/_question_list.html" %}
+</div>
+{% endblock %}

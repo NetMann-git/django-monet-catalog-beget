@@ -1,0 +1,28 @@
+<h1>Не уверен</h1>
+{% if photo_error %}<p role="alert">{{ photo_error }} Выберите снимки заново.</p>
+{% elif request.GET.sent %}<p class="mh-chip" role="status">Фото отправлено владельцу. Ответ появится ниже.</p>{% endif %}
+<form id="cq-form" class="mh-box" method="post" enctype="multipart/form-data" action="?mode=questions">
+{% csrf_token %}<input type="hidden" name="action" value="ask">
+<input type="hidden" name="request_id" value="{{ request_id }}">
+<p>Снимите монету целиком при хорошем освещении. Достаточно одного фото. Если не знаете, где аверс, начните с любой стороны.</p>
+{% for key,label in sides %}
+<div class="cq-slot" data-side="{{ key }}">
+<strong>{{ label }}</strong>
+<div class="cq-tools">
+<button type="button" class="mh-btn cq-camera" hidden>Снять фото</button>
+<button type="button" class="cq-pick" hidden>Из галереи</button>
+<input type="file" name="{{ key }}" accept="image/jpeg,image/png,image/webp" aria-label="{{ label }}">
+<input type="file" accept="image/*" capture="environment" hidden aria-label="Снять · {{ label }}">
+</div>
+<img hidden alt="Предпросмотр · {{ label }}"><button type="button" class="cq-remove" hidden>Убрать</button>
+</div>
+{% endfor %}
+<label>Что удалось разобрать? <small>Необязательно</small>
+<textarea name="note" rows="2" maxlength="500" placeholder="Например, 2 евро, 2017 год, не вижу букву">{{ note }}</textarea></label>
+<small>JPEG, PNG или WebP · до 8 МБ и 25 Мп на снимок. До 30 запросов за сутки.</small>
+<p role="alert" id="cq-error"></p>
+<button type="submit" class="mh-btn">Отправить на определение</button>
+</form>
+<div class="mh-line"><h2>Мои запросы</h2><a href="?mode=questions">Обновить</a></div>
+<p>Ответ не меняет счётчик. Если монета нужна, отметьте её в погодовке.</p>
+{% include "coins/_question_list.html" %}

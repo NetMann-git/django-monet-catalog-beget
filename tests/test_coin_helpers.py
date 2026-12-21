@@ -505,3 +505,66 @@ class HelperTests(TestCase):
         self.client.force_login(self.owner)
         self.client.post(url, {"action":"reset"})
         self.assertContains(self.guest.get(self.path), 'data-year="50,81"')
+
+    def test_private_question(self):
+        from io import BytesIO
+        from uuid import uuid4
+        from PIL import Image
+        from django.core.files.uploadedfile import SimpleUploadedFile
+        from apps.products.models import CoinQuestion
+        self.join()
+        key = uuid4()
+        inbox = reverse("coin_questions")
+        self.assertContains(self.guest.get(self.path), "Не уверен")
+        self.assertContains(self.guest.get(self.path+"?mode=questions"), 'capture="environment"')
+        def picture():
+            stream = BytesIO()
+            image = Image.new("RGB", (2000, 800), "gold")
+            exif = Image.Exif()
+            exif[270] = "private data"
+            image.save(stream, "JPEG", exif=exif)
+            return SimpleUploadedFile("a.jpg", stream.getvalue())
+        for _ in range(2):
+            result = self.guest.post(self.path, dict(action="ask", request_id=key, note="Германия",
+                                                     obverse=picture(), edge=picture()))
+            self.assertEqual(result.status_code, 302)
+        item = CoinQuestion.objects.get()
+        self.assertEqual(item.owner, self.owner)
+        self.assertContains(self.client.get(inbox), "Германия")
+        self.assertContains(self.client.get(reverse("coin_collection")), "На определение · 1")
+        params = dict(photo=key, side="obverse", mode="questions")
+        answer = self.guest.get(self.path, params)
+        self.assertEqual(answer["Content-Type"], "image/jpeg")
+        self.assertIn("no-store", answer["Cache-Control"])
+        with Image.open(BytesIO(answer.content)) as im:
+            self.assertFalse(im.getexif())
+            self.assertEqual(im.width, 1800)
+        self.assertEqual(self.client.get(inbox, params).content, answer.content)
+        self.assertEqual(self.client.get(inbox, dict(photo=key, side="reverse")).status_code, 404)
+        self.client.force_login(self.other)
+        self.assertEqual(self.client.get(inbox, params).status_code, 404)
+        self.assertEqual(self.client.post(inbox, dict(action="answer", item=key, status="keep")).status_code, 404)
+        self.client.force_login(self.owner)
+        self.client.post(inbox, dict(item=key, action="answer", status="keep", reply="2017 F"))
+        self.assertContains(self.guest.get(self.path+"?mode=questions"), "2017 F")
+        self.assertFalse(self.helper.reserved.exists())
+        self.client.post(self.edit, dict(action="revoke"))
+        self.assertNotEqual(self.guest.get(self.path, params)["Content-Type"], "image/jpeg")
+        self.client.post(inbox, dict(action="delete", item=key, confirm="yes"))
+        self.assertFalse(CoinQuestion.objects.exists())
+
+    def test_question_invalid_and_observer(self):
+        from uuid import uuid4
+        from django.core.files.uploadedfile import SimpleUploadedFile
+        from apps.products.models import CoinQuestion
+        self.join()
+        data = dict(action="ask", request_id=uuid4())
+        self.assertContains(self.guest.post(self.path, data), "Добавьте хотя бы одно фото")
+        self.assertContains(self.guest.post(self.path, dict(data, reverse=SimpleUploadedFile(
+            "bad.jpg", b"wrong bytes"))), "исправную фотографию")
+        self.helper.role = "observer"
+        self.helper.save()
+        self.assertNotContains(self.guest.get(self.path), "Не уверен")
+        self.assertEqual(self.guest.post(self.path, data).status_code, 403)
+        self.assertEqual(self.guest.get(self.path+"?mode=questions").status_code, 403)
+        self.assertFalse(CoinQuestion.objects.exists())

@@ -6,6 +6,8 @@
 <link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=313">
 <script defer src="{% static 'products/js/coin-helpers.js' %}?v=315"></script>
 {% if role %}
+<link rel="stylesheet" href="{% static 'products/css/coin-questions.css' %}?v=322">
+{% if questions %}<script defer src="{% static 'products/js/coin-questions.js' %}?v=322"></script>{% endif %}
 <link rel="stylesheet" href="{% static 'products/css/coin-guide.css' %}?v=321">
 <script defer src="{% static 'products/js/coin-guide.js' %}?v=321"></script>
 <link rel="stylesheet" href="{% static 'products/css/helper-check.css' %}?v=320">
@@ -29,10 +31,12 @@
 <noscript>Для первого входа включите JavaScript.</noscript></form></section>
 {% else %}
 <nav class="hc-mode" aria-label="Режим просмотра">
-<a href="{{ request.path }}"{% if not check_mode %} aria-current="page"{% endif %}>Погодовка</a>
+<a href="{{ request.path }}"{% if not check_mode and not questions %} aria-current="page"{% endif %}>Погодовка</a>
 <a href="?mode=check"{% if check_mode %} aria-current="page"{% endif %}>Проверить монету</a>
 </nav>
-{% if check_mode %}{% include "coins/_helper_check.html" %}{% else %}{% include "coins/_helper_years.html" %}{% endif %}
+{% if writer and not questions %}<a class="cq-open" href="?mode=questions"><strong>Не уверен</strong><span>Фото и ответы →</span></a>{% endif %}
+{% if questions %}{% include "coins/_question_send.html" %}
+{% elif check_mode %}{% include "coins/_helper_check.html" %}{% else %}{% include "coins/_helper_years.html" %}{% endif %}
 {% endif %}</main>
 {% if active %}
 <dialog id="cg-dialog" class="cg" aria-labelledby="cg-title">

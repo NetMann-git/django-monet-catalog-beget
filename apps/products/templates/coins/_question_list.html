@@ -1,0 +1,35 @@
+{% load l10n %}
+{% for item in page %}
+<article class="mh-box cq-card">
+<div class="mh-line">
+{% if inbox_tab %}<strong>{{ item.helper.name|default:item.sender }}{% if not item.helper %} · помощник удалён{% endif %}</strong>{% endif %}
+<time>{{ item.created|date:"d.m.Y H:i" }}</time><b class="mh-chip">{{ item.get_status_display }}</b></div>
+<div class="cq-images">
+{% for side,label in item.photos %}
+<a href="?{% if not inbox_tab %}mode=questions&amp;{% endif %}photo={{ item.pk }}&amp;side={{ side }}"><img src="?{% if not inbox_tab %}mode=questions&amp;{% endif %}photo={{ item.pk }}&amp;side={{ side }}" alt="{{ label }}" loading="lazy">{{ label }}</a>
+{% endfor %}
+</div>
+{% if item.note %}<p>{{ item.note|linebreaksbr }}</p>{% endif %}
+{% if item.answered %}<p class="cq-answer"><strong>Ответ · {{ item.answered|date:"d.m.Y H:i" }}</strong><br>{{ item.reply|linebreaksbr }}</p>{% endif %}
+{% if inbox_tab %}
+{% if item.helper %}
+<form method="post">{% csrf_token %}<input type="hidden" name="item" value="{{ item.pk }}">
+<label>Решение<select name="status" required><option value="">Выберите ответ</option>
+{% for value,label in choices %}<option value="{{ value }}"{% if item.status == value %} selected{% endif %}>{{ label }}</option>{% endfor %}
+</select></label>
+<label>Комментарий<textarea name="reply" rows="2" maxlength="1000" placeholder="Какой выпуск, год и двор, что сделать с монетой">{{ item.reply }}</textarea></label>
+<button name="action" value="answer" class="mh-btn">{% if item.answered %}Обновить ответ{% else %}Ответить{% endif %}</button>
+</form>
+{% endif %}
+<details><summary>Удалить запрос</summary><form method="post">{% csrf_token %}
+<input type="hidden" name="item" value="{{ item.pk }}">
+<label><input required type="checkbox" name="confirm" value="yes"> Удалить фото и ответ у обеих сторон</label>
+<button class="mh-btn mh-red" name="action" value="delete">Подтвердить удаление</button>
+</form></details>
+{% endif %}
+</article>
+{% empty %}<p>Запросов пока нет.</p>{% endfor %}
+<nav class="mh-line">{% if page.has_previous %}<a href="?{% if not inbox_tab %}mode=questions&amp;{% elif request.GET.new %}new=1&amp;{% endif %}page={{ page.previous_page_number|unlocalize }}">← Назад</a>{% endif %}
+{% if page.has_next %}<a href="?{% if not inbox_tab %}mode=questions&amp;{% elif request.GET.new %}new=1&amp;{% endif %}page={{ page.next_page_number|unlocalize }}">Далее →</a>{% endif %}</nav>
+<dialog id="cq-view"><form method="dialog"><button class="mh-btn">Закрыть ×</button></form>
+<img alt=""><div class="cq-tools"></div></dialog>
