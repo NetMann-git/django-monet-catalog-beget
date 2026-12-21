@@ -942,3 +942,9 @@ KM# 74, KM# 75 и KM# 76 относятся к коллекционным мон
 В разделе /coins/poland/coin-109/ добавлены 2 регулярных и 12 юбилейных типов, 14 записей о выпусках и 28 фотографий.
 
 Данные в apps/products/data/poland-transition-1990-1994.json, фотографии в media/coins/poland/transition-1990-1994/.
+
+## Шаг 309 · Польша › Народная Республика › 1950–1990
+
+В разделе /coins/poland/coin-105/ добавлены 28 регулярных и 40 юбилейных типов, 239 записей о выпусках и 136 фотографий.
+
+Данные в apps/products/data/poland-peoples-republic-1950-1990.json, фотографии в media/coins/poland/peoples-republic-1950-1990/.

@@ -6428,5 +6428,75 @@
         "source": "https://en.ucoin.net/catalog/?country=poland&period=109"
       }
     ]
+  },
+  {
+    "country_slug": "poland",
+    "period_slug": "ucoin-105",
+    "currency": {
+      "slug": "old-polish-zloty",
+      "name": "Польский злотый (до деноминации)"
+    },
+    "denominations": [
+      {
+        "slug": "5-groszy",
+        "name": "5 грошей",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "10-groszy",
+        "name": "10 грошей",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "20-groszy",
+        "name": "20 грошей",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "50-groszy",
+        "name": "50 грошей",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "1-zloty",
+        "name": "1 злотый",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "2-zlote",
+        "name": "2 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "5-zlotych",
+        "name": "5 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "10-zlotych",
+        "name": "10 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "20-zlotych",
+        "name": "20 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "50-zlotych",
+        "name": "50 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "100-zlotych",
+        "name": "100 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      },
+      {
+        "slug": "500-zlotych",
+        "name": "500 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=105"
+      }
+    ]
   }
 ]

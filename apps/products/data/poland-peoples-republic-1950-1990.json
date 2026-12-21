@@ -1,0 +1,5179 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "5-groszy",
+      "catalog_number": "Y# A46",
+      "fields": {
+        "title": "5 грошей · Народная Республика · 1958–1972",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-5-groszy-1958-1972/?tid=13689",
+        "issue_range": "1958–1972",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "0.6",
+        "diameter_mm": "16",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1972",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1970",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20095000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1968",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10196000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1967",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10056000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1965",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5050000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1963",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20877779
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1962",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 90257005
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1961",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 29501882
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1960",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 12246000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1959",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 28653712
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 грошей · Народная Республика · 1958",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 53521000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum9270-polonia-5-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/ya46-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/9270-5-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum9270-polonia-5-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/ya46-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/9270-5-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-groszy",
+      "catalog_number": "Y# AA47",
+      "fields": {
+        "title": "10 грошей · Народная Республика · 1961–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-groszy-1961-1985/?tid=13702",
+        "issue_range": "1961–1985",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "0.7",
+        "diameter_mm": "17.6",
+        "thickness_mm": "1.27"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1985",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 9957000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1983",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 9600000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1981",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 70000000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1980",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 60623000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1979",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 73191000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 71204000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1977",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 100000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 100000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1974",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 80000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1972",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1970",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 38844000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1969",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 71566000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1968",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 62204000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1967",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 62059000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1966",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 70749000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1965",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50521000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1963",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 40433538
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1962",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 25362181
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "10 грошей · Народная Республика · 1961",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 73400000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum11626-polonia-10-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/yaa47-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/11626-10-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum11626-polonia-10-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/yaa47-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/11626-10-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-groszy",
+      "catalog_number": "Y# A47",
+      "fields": {
+        "title": "20 грошей · Народная Республика · 1957–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-20-groszy-1957-1985/?tid=13724",
+        "issue_range": "1957–1985",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "1",
+        "diameter_mm": "20",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1985",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 16227000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1983",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10041000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1981",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 60082000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1980",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 30020000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1979",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 45252000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50730000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1977",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 80730000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 100000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 65000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1972",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1970",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20028000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1969",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 40227000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1968",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 29191000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1967",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 29099000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1966",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 23860000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1965",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 32022000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1963",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 41217207
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1962",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 19140000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1961",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 53108417
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 грошей · Народная Республика · 1957",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3940243
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6243-polonia-20-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/ya47-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6243-20-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6243-polonia-20-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/ya47-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6243-20-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-groszy",
+      "catalog_number": "Y# 48.1",
+      "fields": {
+        "title": "50 грошей · Народная Республика · 1957–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-50-groszy-1957-1985/?tid=13748",
+        "issue_range": "1957–1985",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "1.6",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1985",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 49052000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1984",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 44217000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1983",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 39667000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1982",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 16067000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 18600000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50020000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1977",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1974",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 33000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 39000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1972",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1970",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3273000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1968",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2065000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1967",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2027000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1965",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 22090000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1957",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 91315589
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8812-polonia-50-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y48.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8812-50-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8812-polonia-50-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y48.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8812-50-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-groszy",
+      "catalog_number": "Y# 48.2",
+      "fields": {
+        "title": "50 грошей · Народная Республика · 1986–1987",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-50-groszy-1986-1987/?tid=13765",
+        "issue_range": "1986–1987",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "1.6",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1987,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1987",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 21257000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 грошей · Народная Республика · 1986",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 45796000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7428-polonia-50-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y48.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7428-50-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7428-polonia-50-groszy-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y48.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7428-50-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "1-zloty",
+      "catalog_number": "Y# 49.1",
+      "fields": {
+        "title": "1 злотый · Народная Республика · 1957–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-1-zloty-1957-1985/?tid=13838",
+        "issue_range": "1957–1985",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "2.12",
+        "diameter_mm": "25",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1985",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 167939100
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1984",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 61036000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1983",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 49636076
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1982",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 59643000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1981",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 4082000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1980",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 100002000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 16400000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 80000000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1977",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 65000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 22000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 22000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 33000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1974",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 42000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1972",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 6000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1970",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 6016000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1969",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3024000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1968",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1176000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1967",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1002000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1966",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 18185000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1965",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 15015000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1957",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 58631470
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6523-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y49.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6523-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6523-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y49.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6523-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "1-zloty",
+      "catalog_number": "Y# 49.2",
+      "fields": {
+        "title": "1 злотый · Народная Республика · 1986–1988",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-1-zloty-1986-1988/?tid=13859",
+        "issue_range": "1986–1988",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "2.12",
+        "diameter_mm": "25",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1988",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 96400000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1987",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 100081069,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1986",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 130697000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum9828-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y49.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/9828-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum9828-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y49.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/9828-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "1-zloty",
+      "catalog_number": "Y# 49.3",
+      "fields": {
+        "title": "1 злотый · Народная Республика · 1989–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-1-zloty-1989-1990/?tid=13862",
+        "issue_range": "1989–1990",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "0.57",
+        "diameter_mm": "16",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1990",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 30667000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "1 злотый · Народная Республика · 1989",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 49410000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12314-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y49.3-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12314-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12314-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y49.3-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12314-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "2-zlote",
+      "catalog_number": "Y# 46",
+      "fields": {
+        "title": "2 злотых · Народная Республика · 1958–1974",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-2-zlote-1958-1974/?tid=13864",
+        "issue_range": "1958–1974",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "2.7",
+        "diameter_mm": "27",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1974,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1974",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 46000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1972",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1970",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2014000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1960",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 36131000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1959",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 7170000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1958",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 83640000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7779-polonia-2-zlote-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y46-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7779-2-zlote",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7779-polonia-2-zlote-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y46-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7779-2-zlote",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "2-zlote",
+      "catalog_number": "Y# 80.1",
+      "fields": {
+        "title": "2 злотых · Народная Республика · 1975–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-2-zlote-1975-1985/?tid=13874",
+        "issue_range": "1975–1985",
+        "metal": "Латунь",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "3",
+        "diameter_mm": "21",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1985",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 100299500
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1984",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1983",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 35244000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1982",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 43317500,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1981",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 40306000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1980",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 66610000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1979",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 85751500,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Ленинград",
+          "variety": "Без знака",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2600000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2382000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Ленинград",
+          "variety": "Без знака",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1977",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Ленинград",
+          "variety": "Без знака",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Ленинград",
+          "variety": "Без знака",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 25000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7076-polonia-2-zlote-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y80.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7076-2-zlote",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7076-polonia-2-zlote-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y80.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7076-2-zlote",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "2-zlote",
+      "catalog_number": "Y# 80.2",
+      "fields": {
+        "title": "2 злотых · Народная Республика · 1986–1988",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-2-zlote-1986-1988/?tid=13885",
+        "issue_range": "1986–1988",
+        "metal": "Латунь",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "3",
+        "diameter_mm": "21",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1988",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 94651000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1987",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 44673457,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1986",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 60718000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8612-polonia-2-zlote-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y80.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8612-2-zlote",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8612-polonia-2-zlote-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y80.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8612-2-zlote",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "2-zlote",
+      "catalog_number": "Y# 80.3",
+      "fields": {
+        "title": "2 злотых · Народная Республика · 1989–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-2-zlote-1989-1990/?tid=13889",
+        "issue_range": "1989–1990",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "0.71",
+        "diameter_mm": "18",
+        "thickness_mm": "1.36"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1990",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 40723000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "2 злотых · Народная Республика · 1989",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 91494000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8775-polonia-2-zlote-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y80.3-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8775-2-zlote",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8775-polonia-2-zlote-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y80.3-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8775-2-zlote",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "5-zlotych",
+      "catalog_number": "Y# 47",
+      "fields": {
+        "title": "5 злотых · Народная Республика · 1958–1974",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-5-zlotych-1958-1974/?tid=13927",
+        "issue_range": "1958–1974",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "3.45",
+        "diameter_mm": "29",
+        "thickness_mm": "2.56"
+      },
+      "issues": [
+        {
+          "year": 1974,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1974",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 46000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1960",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 16300000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1959",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 56811000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1958",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1328000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10478-polonia-5-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y47-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10478-5-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10478-polonia-5-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y47-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10478-5-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "5-zlotych",
+      "catalog_number": "Y# 81.1",
+      "fields": {
+        "title": "5 злотых · Народная Республика · 1975–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-5-zlotych-1975-1985/?tid=13933",
+        "issue_range": "1975–1985",
+        "metal": "Латунь",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "5",
+        "diameter_mm": "24",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1985",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20501000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1984",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 85598000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1983",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 30531000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1982",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 25379000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1981",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 4008000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1980",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10100000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1979",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5098000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Ленинград",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1977",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 50000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Ленинград",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Ленинград",
+          "variety": "Без знака",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 25000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum3297-polonia-5-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y81.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/3297-5-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum3297-polonia-5-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y81.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/3297-5-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "5-zlotych",
+      "catalog_number": "Y# 81.2",
+      "fields": {
+        "title": "5 злотых · Народная Республика · 1986–1988",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-5-zlotych-1986-1988/?tid=13943",
+        "issue_range": "1986–1988",
+        "metal": "Латунь",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "5",
+        "diameter_mm": "24",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1988",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 18668000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1987",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 58843000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1986",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 57108000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8631-polonia-5-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y81.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8631-5-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8631-polonia-5-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y81.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8631-5-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "5-zlotych",
+      "catalog_number": "Y# 81.3",
+      "fields": {
+        "title": "5 злотых · Народная Республика · 1989–1990",
+        "category": "1",
+        "source_url": "https://en.numista.com/16499",
+        "issue_range": "1989–1990",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "0.88",
+        "diameter_mm": "20",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1989",
+            "mintage_note": "Тираж по Numista № 16499.",
+            "mintage_unc": 30253000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "5 злотых · Народная Республика · 1990",
+            "mintage_note": "Тираж по Numista № 16499.",
+            "mintage_unc": 38248000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8982-polonia-5-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y81.3-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8982-5-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8982-polonia-5-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y81.3-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8982-5-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 50",
+      "fields": {
+        "title": "10 злотых · Тадеуш Костюшко · 1959–1966",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1959-1966/?tid=13949",
+        "issue_range": "1959–1966",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "12.9",
+        "diameter_mm": "31",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Тадеуш Костюшко · 1966",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 4157000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "10 злотых · Тадеуш Костюшко · 1960",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 27551000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "10 злотых · Тадеуш Костюшко · 1959",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 13107000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7191-polonia-10-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y50-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7191-10-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum7191-polonia-10-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y50-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/7191-10-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 51",
+      "fields": {
+        "title": "10 злотых · Николай Коперник · 1959–1965",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1959-1965/?tid=13948",
+        "issue_range": "1959–1965",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "12.9",
+        "diameter_mm": "31",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1965,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Николай Коперник · 1965",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "10 злотых · Николай Коперник · 1959",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 12559000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12319-polonia-10-zlotych-mikolaj-kopernik-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y51-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12319-10-zlotych-mikolaj-kopernik",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12319-polonia-10-zlotych-mikolaj-kopernik-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y51-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12319-10-zlotych-mikolaj-kopernik",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 51a",
+      "fields": {
+        "title": "10 злотых · Николай Коперник · 1967–1969",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1967-1969/?tid=13986",
+        "issue_range": "1967–1969",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Николай Коперник · 1969",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 8612000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Николай Коперник · 1968",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 9389000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Николай Коперник · 1967",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2128000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8605-polonia-10-zlotych-mikolaj-kopernik-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y51a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8605-10-zlotych-mikolaj-kopernik",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8605-polonia-10-zlotych-mikolaj-kopernik-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y51a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8605-10-zlotych-mikolaj-kopernik",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 50a",
+      "fields": {
+        "title": "10 злотых · Тадеуш Костюшко · 1969–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1969-1973/?tid=13989",
+        "issue_range": "1969–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Тадеуш Костюшко · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3900000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Тадеуш Костюшко · 1972",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Тадеуш Костюшко · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 12000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Тадеуш Костюшко · 1970",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 13783000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Тадеуш Костюшко · 1969",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5428000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12317-polonia-10-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y50a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12317-10-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12317-polonia-10-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y50a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12317-10-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 73",
+      "fields": {
+        "title": "10 злотых · Болеслав Прус · 1975–1984",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1975-1984/?tid=13955",
+        "issue_range": "1975–1984",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "7.7",
+        "diameter_mm": "25",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Болеслав Прус · 1984",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 19064000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Болеслав Прус · 1983",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 14248000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Болеслав Прус · 1982",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 16341000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Болеслав Прус · 1981",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2655000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Болеслав Прус · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 4007000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Болеслав Прус · 1977",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Болеслав Прус · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Болеслав Прус · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 35000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum5741-polonia-10-zlotych-boleslaw-prus-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y73-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/5741-10-zlotych-boleslaw-prus",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum5741-polonia-10-zlotych-boleslaw-prus-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y73-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/5741-10-zlotych-boleslaw-prus",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 74",
+      "fields": {
+        "title": "10 злотых · Адам Мицкевич · 1975–1976",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1975-1976/?tid=13953",
+        "issue_range": "1975–1976",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "7.7",
+        "diameter_mm": "25",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1976,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Адам Мицкевич · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Адам Мицкевич · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 35000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6524-polonia-10-zlotych-adam-mickiewicz-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y74-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6524-10-zlotych-adam-mickiewicz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6524-polonia-10-zlotych-adam-mickiewicz-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y74-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6524-10-zlotych-adam-mickiewicz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 152.1",
+      "fields": {
+        "title": "10 злотых · Народная Республика · 1984–1988",
+        "category": "1",
+        "source_url": "https://en.numista.com/2062",
+        "issue_range": "1984–1988",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "7.7",
+        "diameter_mm": "25",
+        "thickness_mm": "2.04"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Народная Республика · 1984",
+            "mintage_note": "Тираж по Numista № 2062.",
+            "mintage_unc": 15755600
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Народная Республика · 1985",
+            "mintage_note": "Тираж по Numista № 2062.",
+            "mintage_unc": 5281800
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Народная Республика · 1986",
+            "mintage_note": "Тираж по Numista № 2062.",
+            "mintage_unc": 31043000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Народная Республика · 1987",
+            "mintage_note": "Тираж по Numista № 2062.",
+            "mintage_unc": 69635655,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Народная Республика · 1988",
+            "mintage_note": "Тираж по Numista № 2062.",
+            "mintage_unc": 102493200,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum5452-polonia-10-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y152.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/5452-10-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum5452-polonia-10-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y152.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/5452-10-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 152.2",
+      "fields": {
+        "title": "10 злотых · Народная Республика · 1989–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1989-1990/?tid=13966",
+        "issue_range": "1989–1990",
+        "metal": "Латунь",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "4.27",
+        "diameter_mm": "21.8",
+        "thickness_mm": "1.73"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Народная Республика · 1990",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 106892000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Народная Республика · 1989",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 80800000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6242-212616-polonia-10-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y152.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6242-10-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6242-212616-polonia-10-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y152.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6242-10-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 67",
+      "fields": {
+        "title": "20 злотых · Колосья · 1973–1976",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-20-zlotych-1973-1976/?tid=13968",
+        "issue_range": "1973–1976",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.15",
+        "diameter_mm": "29",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1976,
+          "mint": "Варшава",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 злотых · Колосья · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 злотых · Колосья · 1974",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 12000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 злотых · Колосья · 1973",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 25000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10134-polonia-20-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y67-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10134-20-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10134-polonia-20-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y67-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10134-20-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 69",
+      "fields": {
+        "title": "20 злотых · Марцели Новотко · 1974–1983",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-20-zlotych-1974-1983/?tid=13969",
+        "issue_range": "1974–1983",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10",
+        "diameter_mm": "29",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Марцели Новотко · 1983",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 152000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Марцели Новотко · 1977",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 16000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 злотых · Марцели Новотко · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Марцели Новотко · 1976",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Кремница",
+          "variety": "Без знака",
+          "fields": {
+            "title": "20 злотых · Марцели Новотко · 1975",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Марцели Новотко · 1974",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum5453-polonia-20-zlotych-marceli-nowotko-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y69-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/5453-20-zlotych-marceli-nowotko",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum5453-polonia-20-zlotych-marceli-nowotko-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y69-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/5453-20-zlotych-marceli-nowotko",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 153.1",
+      "fields": {
+        "title": "20 злотых · Народная Республика · 1984–1988",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-20-zlotych-1984-1988/?tid=13971",
+        "issue_range": "1984–1988",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "8.7",
+        "diameter_mm": "26.5",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Народная Республика · 1988",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 14994000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Народная Республика · 1987",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 22213000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Народная Республика · 1986",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 37959000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Народная Республика · 1985",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 15514000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Народная Республика · 1984",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 12703000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6025-514314-polonia-20-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y153.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6025-20-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6025-514314-polonia-20-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y153.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6025-20-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 153.2",
+      "fields": {
+        "title": "20 злотых · Народная Республика · 1989–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-20-zlotych-1989-1990/?tid=13976",
+        "issue_range": "1989–1990",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "5.65",
+        "diameter_mm": "24",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Народная Республика · 1990",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 104712000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Народная Республика · 1989",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 95974000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6024-395429-polonia-20-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y153.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6024-20-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6024-395429-polonia-20-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y153.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6024-20-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 52",
+      "fields": {
+        "title": "10 злотых · 600 лет Ягеллонскому университету · 1964",
+        "category": "2",
+        "source_url": "https://en.numista.com/6642",
+        "issue_range": "1964",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "13",
+        "diameter_mm": "31",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1964,
+          "mint": "Варшава",
+          "variety": "Выпуклая надпись",
+          "fields": {
+            "title": "10 злотых · 600 лет Ягеллонскому университету · 1964",
+            "mintage_note": "Тираж по Numista № 124886.",
+            "mintage_unc": 2610100
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Варшава",
+          "variety": "Углублённая надпись",
+          "fields": {
+            "title": "10 злотых · 600 лет Ягеллонскому университету · 1964",
+            "mintage_note": "Тираж по Numista № 6642.",
+            "mintage_unc": 2611539
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12320-polonia-10-zlotych-600-aniversario-de-la-universidad-jaguelonica-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y52-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12320-10-zlotych-600th-anniversary-of-the-jagiellonian-university",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12320-polonia-10-zlotych-600-aniversario-de-la-universidad-jaguelonica-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y52-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12320-10-zlotych-600th-anniversary-of-the-jagiellonian-university",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 54",
+      "fields": {
+        "title": "10 злотых · Варшава · Ника · 1965",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1965/?tid=14033",
+        "issue_range": "1965",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "13",
+        "diameter_mm": "31",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1965,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Варшава · Ника · 1965",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3492000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12322-polonia-10-zlotych-700-aniversario-de-varsovia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y54-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12322-10-zlotych-700th-anniversary-of-warsaw",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12322-polonia-10-zlotych-700-aniversario-de-varsovia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y54-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12322-10-zlotych-700th-anniversary-of-warsaw",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 55",
+      "fields": {
+        "title": "10 злотых · Варшава · колонна Сигизмунда · 1965",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1965/?tid=14413",
+        "issue_range": "1965",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "13",
+        "diameter_mm": "31",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1965,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Варшава · колонна Сигизмунда · 1965",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12323-polonia-10-zlotych-700-aniversario-de-varsovia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y55-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12323-10-zlotych-700th-anniversary-of-warsaw",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12323-polonia-10-zlotych-700-aniversario-de-varsovia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y55-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12323-10-zlotych-700th-anniversary-of-warsaw",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 56",
+      "fields": {
+        "title": "10 злотых · 200 лет Варшавскому монетному двору · 1966",
+        "category": "2",
+        "source_url": "https://en.numista.com/25693",
+        "issue_range": "1966",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий с надписью",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · 200 лет Варшавскому монетному двору · 1966",
+            "mintage_note": "Тираж по Numista № 25693.",
+            "mintage_unc": 102000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum19457-polonia-10-zlotych-200-aniversario-de-la-ceca-de-varsovia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y56-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/19457-10-zlotych-200th-anniversary-of-the-warsaw-mint",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum19457-polonia-10-zlotych-200-aniversario-de-la-ceca-de-varsovia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y56-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/19457-10-zlotych-200th-anniversary-of-the-warsaw-mint",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 58",
+      "fields": {
+        "title": "10 злотых · Кароль Сверчевский · 1967",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1967/?tid=14036",
+        "issue_range": "1967",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Кароль Сверчевский · 1967",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12324-polonia-10-zlotych-general-karol-swierczewski-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y58-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12324-10-zlotych-general-karol-swierczewski",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12324-polonia-10-zlotych-general-karol-swierczewski-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y58-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12324-10-zlotych-general-karol-swierczewski",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 59",
+      "fields": {
+        "title": "10 злотых · Мария Склодовская-Кюри · 1967",
+        "category": "2",
+        "source_url": "https://en.numista.com/8345",
+        "issue_range": "1967",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Мария Склодовская-Кюри · 1967",
+            "mintage_note": "Тираж по Numista № 8345.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12325-polonia-10-zlotych-maria-sklodowska-curie-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y59-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12325-10-zlotych-maria-sklodowska-curie",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12325-polonia-10-zlotych-maria-sklodowska-curie-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y59-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12325-10-zlotych-maria-sklodowska-curie",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 60",
+      "fields": {
+        "title": "10 злотых · 25 лет Войску Польскому · 1968",
+        "category": "2",
+        "source_url": "https://en.numista.com/9814",
+        "issue_range": "1968",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · 25 лет Войску Польскому · 1968",
+            "mintage_note": "Тираж по Numista № 9814.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12326-polonia-10-zlotych-25-aniversario-del-ejercito-polaco-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y60-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12326-10-zlotych-25th-anniversary-of-the-polish-army",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12326-polonia-10-zlotych-25-aniversario-del-ejercito-polaco-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y60-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12326-10-zlotych-25th-anniversary-of-the-polish-army",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 61",
+      "fields": {
+        "title": "10 злотых · 25 лет Польской Народной Республике · 1969",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1969/?tid=14039",
+        "issue_range": "1969",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · 25 лет Польской Народной Республике · 1969",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12327-polonia-10-zlotych-25-aniversario-de-la-repblica-popular-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y61-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12327-10-zlotych-25th-anniversary-of-the-peoples-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12327-polonia-10-zlotych-25-aniversario-de-la-repblica-popular-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y61-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12327-10-zlotych-25th-anniversary-of-the-peoples-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 62",
+      "fields": {
+        "title": "10 злотых · 25 лет возвращению западных и северных земель · 1970",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1970/?tid=14040",
+        "issue_range": "1970",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1970,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · 25 лет возвращению западных и северных земель · 1970",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12328-polonia-10-zlotych-25-aniversario-de-las-anexiones-provinciales-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y62-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12328-10-zlotych-25th-anniversary-of-the-provincial-annexes",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12328-polonia-10-zlotych-25-aniversario-de-las-anexiones-provinciales-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y62-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12328-10-zlotych-25th-anniversary-of-the-provincial-annexes",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 63",
+      "fields": {
+        "title": "10 злотых · ФАО · 1971",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1971/?tid=14388",
+        "issue_range": "1971",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · ФАО · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12329-polonia-10-zlotych-fao-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y63-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12329-10-zlotych-fao",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12329-polonia-10-zlotych-fao-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y63-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12329-10-zlotych-fao",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 64",
+      "fields": {
+        "title": "10 злотых · 50 лет восстанию в Верхней Силезии · 1971",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-10-zlotych-1971/?tid=14041",
+        "issue_range": "1971",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · 50 лет восстанию в Верхней Силезии · 1971",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12330-polonia-10-zlotych-50-aniversario-del-tercer-levantamiento-de-silesia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y64-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12330-10-zlotych-50th-anniversary-of-the-third-silesian-uprising",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12330-polonia-10-zlotych-50-aniversario-del-tercer-levantamiento-de-silesia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y64-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12330-10-zlotych-50th-anniversary-of-the-third-silesian-uprising",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "10-zlotych",
+      "catalog_number": "Y# 65",
+      "fields": {
+        "title": "10 злотых · Порт Гдыня · 1972",
+        "category": "2",
+        "source_url": "https://en.numista.com/8807",
+        "issue_range": "1972",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.5",
+        "diameter_mm": "28",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "10 злотых · Порт Гдыня · 1972",
+            "mintage_note": "Тираж по Numista № 8807.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16839-polonia-10-zlotych-50-aniversario-del-puerto-de-gdynia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y65-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16839-10-zlotych-50th-anniversary-of-the-port-of-gdynia",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16839-polonia-10-zlotych-50-aniversario-del-puerto-de-gdynia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y65-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16839-10-zlotych-50th-anniversary-of-the-port-of-gdynia",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 70",
+      "fields": {
+        "title": "20 злотых · 25 лет Совету экономической взаимопомощи · 1974",
+        "category": "2",
+        "source_url": "https://en.numista.com/8408",
+        "issue_range": "1974",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.15",
+        "diameter_mm": "28.8",
+        "thickness_mm": "2.11"
+      },
+      "issues": [
+        {
+          "year": 1974,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · 25 лет Совету экономической взаимопомощи · 1974",
+            "mintage_note": "Тираж по Numista № 8408.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8703-polonia-20-zlotych-25-aniversario-del-comecon-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y70-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8703-20-zlotych-25th-anniversary-of-comecon",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum8703-polonia-20-zlotych-25-aniversario-del-comecon-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y70-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/8703-20-zlotych-25th-anniversary-of-comecon",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 75",
+      "fields": {
+        "title": "20 злотых · Международный год женщин · 1975",
+        "category": "2",
+        "source_url": "https://en.numista.com/8409",
+        "issue_range": "1975",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.15",
+        "diameter_mm": "28.8",
+        "thickness_mm": "2.11"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Международный год женщин · 1975",
+            "mintage_note": "Тираж по Numista № 8409.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum11035-polonia-20-zlotych-dia-internacional-de-la-mujer-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y75-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/11035-20-zlotych-international-womens-day",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum11035-polonia-20-zlotych-dia-internacional-de-la-mujer-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y75-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/11035-20-zlotych-international-womens-day",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 95",
+      "fields": {
+        "title": "20 злотых · Мария Конопницкая · 1978",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-20-zlotych-1978/?tid=14057",
+        "issue_range": "1978",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.15",
+        "diameter_mm": "28.8",
+        "thickness_mm": "2.11"
+      },
+      "issues": [
+        {
+          "year": 1978,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Мария Конопницкая · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2010000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12331-polonia-20-zlotych-maria-konopnicka-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y95-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12331-20-zlotych-maria-konopnicka",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12331-polonia-20-zlotych-maria-konopnicka-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y95-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12331-20-zlotych-maria-konopnicka",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 97",
+      "fields": {
+        "title": "20 злотых · Первый польский космонавт · 1978",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-20-zlotych-1978/?tid=14058",
+        "issue_range": "1978",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.15",
+        "diameter_mm": "28.8",
+        "thickness_mm": "2.11"
+      },
+      "issues": [
+        {
+          "year": 1978,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Первый польский космонавт · 1978",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2008900
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12332-polonia-20-zlotych-primer-cosmonauta-polaco-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y97-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12332-20-zlotych-first-polish-cosmonaut",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12332-polonia-20-zlotych-primer-cosmonauta-polaco-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y97-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12332-20-zlotych-first-polish-cosmonaut",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 99",
+      "fields": {
+        "title": "20 злотых · Международный год ребёнка · 1979",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-20-zlotych-1979/?tid=14061",
+        "issue_range": "1979",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.15",
+        "diameter_mm": "28.8",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1979,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Международный год ребёнка · 1979",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2007000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16631-polonia-20-zlotych-ano-internacional-del-nino-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y99-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16631-20-zlotych-international-year-of-the-child",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16631-polonia-20-zlotych-ano-internacional-del-nino-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y99-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16631-20-zlotych-international-year-of-the-child",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 108",
+      "fields": {
+        "title": "20 злотых · Олимпиада в Москве · 1980",
+        "category": "2",
+        "source_url": "https://en.numista.com/8413",
+        "issue_range": "1980",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.15",
+        "diameter_mm": "28.8",
+        "thickness_mm": "2.05"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Олимпиада в Москве · 1980",
+            "mintage_note": "Тираж по Numista № 8413.",
+            "mintage_unc": 2011700,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16490-polonia-20-zlotych-xxii-juegos-olimpicos-de-verano-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y108-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16490-20-zlotych-xxii-summer-olympic-games",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16490-polonia-20-zlotych-xxii-juegos-olimpicos-de-verano-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y108-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16490-20-zlotych-xxii-summer-olympic-games",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "20-zlotych",
+      "catalog_number": "Y# 112",
+      "fields": {
+        "title": "20 злотых · Учебный парусник «Дар Поморья» · 1980",
+        "category": "2",
+        "source_url": "https://en.numista.com/8101",
+        "issue_range": "1980",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.15",
+        "diameter_mm": "28.8",
+        "thickness_mm": "2.05"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "20 злотых · Учебный парусник «Дар Поморья» · 1980",
+            "mintage_note": "Тираж по Numista № 8101.",
+            "mintage_unc": 2069200,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13236-polonia-20-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y112-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13236-20-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13236-polonia-20-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y112-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13236-20-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 100",
+      "fields": {
+        "title": "50 злотых · Мешко I · 1979",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-50-zlotych-1979/?tid=14064",
+        "issue_range": "1979",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1979,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · Мешко I · 1979",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2640000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum17211-polonia-50-zlotych-mieszko-i-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y100-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/17211-50-zlotych-mieszko-i",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum17211-polonia-50-zlotych-mieszko-i-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y100-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/17211-50-zlotych-mieszko-i",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 114",
+      "fields": {
+        "title": "50 злотых · Болеслав I Храбрый · 1980",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-50-zlotych-1980/?tid=14065",
+        "issue_range": "1980",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · Болеслав I Храбрый · 1980",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2564200,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13808-13187-polonia-50-zlotych-rey-boleslao-i-el-bravo-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y114-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13808-50-zlotych-king-boleslaus-i-the-brave",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13808-13187-polonia-50-zlotych-rey-boleslao-i-el-bravo-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y114-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13808-50-zlotych-king-boleslaus-i-the-brave",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 117",
+      "fields": {
+        "title": "50 злотых · Казимир I Восстановитель · 1980",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-50-zlotych-1980/?tid=14066",
+        "issue_range": "1980",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · Казимир I Восстановитель · 1980",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2504000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum14188-425119-polonia-50-zlotych-duque-casimiro-i-el-restaurador-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y117-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/14188-50-zlotych-duke-casimiro-i-the-restorer",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum14188-425119-polonia-50-zlotych-duque-casimiro-i-el-restaurador-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y117-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/14188-50-zlotych-duke-casimiro-i-the-restorer",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 122",
+      "fields": {
+        "title": "50 злотых · Владислав Сикорский · 1981",
+        "category": "2",
+        "source_url": "https://en.numista.com/10893",
+        "issue_range": "1981",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2.16"
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · Владислав Сикорский · 1981",
+            "mintage_note": "Тираж по Numista № 10893.",
+            "mintage_unc": 2504500,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16491-57920-polonia-50-zlotych-general-wladyslaw-sikorski-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y122-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16491-50-zlotych-general-wladyslaw-sikorski",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16491-57920-polonia-50-zlotych-general-wladyslaw-sikorski-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y122-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16491-50-zlotych-general-wladyslaw-sikorski",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 124",
+      "fields": {
+        "title": "50 злотых · Болеслав II Смелый · 1981",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-50-zlotych-1981/?tid=14068",
+        "issue_range": "1981",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · Болеслав II Смелый · 1981",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2538000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum14189-691984-polonia-50-zlotych-duque-boleslao-ii-el-temerario-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y124-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/14189-50-zlotych-duke-boleslaus-ii-the-bold",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum14189-691984-polonia-50-zlotych-duque-boleslao-ii-el-temerario-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y124-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/14189-50-zlotych-duke-boleslaus-ii-the-bold",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 127",
+      "fields": {
+        "title": "50 злотых · ФАО · 1981",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-50-zlotych-1981/?tid=14719",
+        "issue_range": "1981",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · ФАО · 1981",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2523800,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13736-443847-polonia-50-zlotych-fao-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y127-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13736-50-zlotych-fao",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13736-443847-polonia-50-zlotych-fao-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y127-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13736-50-zlotych-fao",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 128",
+      "fields": {
+        "title": "50 злотых · Владислав I Герман · 1981",
+        "category": "2",
+        "source_url": "https://en.numista.com/8811",
+        "issue_range": "1981",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · Владислав I Герман · 1981",
+            "mintage_note": "Тираж по Numista № 8811.",
+            "mintage_unc": 2500000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16646-584324-polonia-50-zlotych-duque-vladislao-i-herman-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y128-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16646-50-zlotych-duke-vladislav-i-herman",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum16646-584324-polonia-50-zlotych-duque-vladislao-i-herman-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y128-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/16646-50-zlotych-duke-vladislav-i-herman",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 133",
+      "fields": {
+        "title": "50 злотых · Болеслав III Кривоустый · 1982",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-50-zlotych-1982/?tid=14070",
+        "issue_range": "1982",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · Болеслав III Кривоустый · 1982",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2616000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum14190-655462-polonia-50-zlotych-duque-boleslao-iii-el-bocatorcida-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y133-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/14190-50-zlotych-duke-boleslaus-iii-the-bocatorcide",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum14190-655462-polonia-50-zlotych-duque-boleslao-iii-el-bocatorcida-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y133-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/14190-50-zlotych-duke-boleslaus-iii-the-bocatorcide",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 142",
+      "fields": {
+        "title": "50 злотых · 150 лет Большому театру в Варшаве · 1983",
+        "category": "2",
+        "source_url": "https://en.numista.com/9821",
+        "issue_range": "1983",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · 150 лет Большому театру в Варшаве · 1983",
+            "mintage_note": "Тираж по Numista № 9821.",
+            "mintage_unc": 615000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://static.coinstrail.com/coins/800/01318244ee66cfa23ad9e82dae33ee1c.jpeg",
+          "path": "coins/poland/peoples-republic-1950-1990/y142-obverse.jpg",
+          "terms_url": "https://static.coinstrail.com/coins/800/01318244ee66cfa23ad9e82dae33ee1c.jpeg",
+          "credit": "static.coinstrail.com",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://static.coinstrail.com/coins/800/dd109940101cdb7d796373fcebf95977.jpeg",
+          "path": "coins/poland/peoples-republic-1950-1990/y142-reverse.jpg",
+          "terms_url": "https://static.coinstrail.com/coins/800/dd109940101cdb7d796373fcebf95977.jpeg",
+          "credit": "static.coinstrail.com",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 145",
+      "fields": {
+        "title": "50 злотых · Ян III Собеский · 1983",
+        "category": "2",
+        "source_url": "https://en.numista.com/9820",
+        "issue_range": "1983",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · Ян III Собеский · 1983",
+            "mintage_note": "Тираж по Numista № 9820.",
+            "mintage_unc": 2576000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum18703-643400-polonia-50-zlotych-rey-juan-iii-sobieski-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y145-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/18703-50-zlotych-king-john-iii-sobieski",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum18703-643400-polonia-50-zlotych-rey-juan-iii-sobieski-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y145-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/18703-50-zlotych-king-john-iii-sobieski",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "50-zlotych",
+      "catalog_number": "Y# 146",
+      "fields": {
+        "title": "50 злотых · Игнацы Лукасевич · 1983",
+        "category": "2",
+        "source_url": "https://en.numista.com/20035",
+        "issue_range": "1983",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "11.7",
+        "diameter_mm": "30.3",
+        "thickness_mm": "2.15"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "50 злотых · Игнацы Лукасевич · 1983",
+            "mintage_note": "Тираж по Numista № 20035.",
+            "mintage_unc": 611700
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum21328-495018-polonia-50-zlotych-ignacy-lukasiewicz-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y146-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/21328-50-zlotych-ignacy-lukasiewicz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum21328-495018-polonia-50-zlotych-ignacy-lukasiewicz-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y146-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/21328-50-zlotych-ignacy-lukasiewicz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "100-zlotych",
+      "catalog_number": "Y# 148",
+      "fields": {
+        "title": "100 злотых · Винценты Витос · 1984",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-100-zlotych-1984/?tid=14402",
+        "issue_range": "1984",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.8",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "100 злотых · Винценты Витос · 1984",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1530100
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum18704-polonia-100-zlotych-wincenty-witos-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y148-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/18704-100-zlotych-wincenty-witos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum18704-polonia-100-zlotych-wincenty-witos-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y148-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/18704-100-zlotych-wincenty-witos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "100-zlotych",
+      "catalog_number": "Y# 151",
+      "fields": {
+        "title": "100 злотых · 40 лет Польской Народной Республике · 1984",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-100-zlotych-1984/?tid=14403",
+        "issue_range": "1984",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.8",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "100 злотых · 40 лет Польской Народной Республике · 1984",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2594500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13735-polonia-100-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y151-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13735-100-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13735-polonia-100-zlotych-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y151-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13735-100-zlotych",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "100-zlotych",
+      "catalog_number": "Y# 155",
+      "fields": {
+        "title": "100 злотых · Пшемысл II · 1985",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-100-zlotych-1985/?tid=14404",
+        "issue_range": "1985",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.8",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "100 злотых · Пшемысл II · 1985",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2924000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13732-polonia-100-zlotych-przemyslaw-ii-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y155-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13732-100-zlotych-przemyslaw-ii",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13732-polonia-100-zlotych-przemyslaw-ii-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y155-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13732-100-zlotych-przemyslaw-ii",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "100-zlotych",
+      "catalog_number": "Y# 157",
+      "fields": {
+        "title": "100 злотых · Медицинский центр «Мать-полька» · 1985",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-100-zlotych-1985/?tid=14405",
+        "issue_range": "1985",
+        "metal": "Сталь с никелевым покрытием",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "9.6",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "100 злотых · Медицинский центр «Мать-полька» · 1985",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1927000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum14187-polonia-100-zlotych-womens-hospital-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y157-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/14187-100-zlotych-womens-hospital",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum14187-polonia-100-zlotych-womens-hospital-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y157-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/14187-100-zlotych-womens-hospital",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "100-zlotych",
+      "catalog_number": "Y# 160",
+      "fields": {
+        "title": "100 злотых · Владислав I Локетек · 1986",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-100-zlotych-1986/?tid=14406",
+        "issue_range": "1986",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.8",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "100 злотых · Владислав I Локетек · 1986",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2540000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12111-polonia-100-zlotych-rey-wladyslaw-i-lokietek-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y160-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12111-100-zlotych-king-wladyslaw-i-lokietek",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12111-polonia-100-zlotych-rey-wladyslaw-i-lokietek-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y160-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12111-100-zlotych-king-wladyslaw-i-lokietek",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "100-zlotych",
+      "catalog_number": "Y# 167",
+      "fields": {
+        "title": "100 злотых · Казимир III Великий · 1987",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-100-zlotych-1987/?tid=14407",
+        "issue_range": "1987",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.8",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1987,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "100 злотых · Казимир III Великий · 1987",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2479200,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13733-polonia-100-zlotych-kazimierz-iii-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y167-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13733-100-zlotych-kazimierz-iii",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13733-polonia-100-zlotych-kazimierz-iii-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y167-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13733-100-zlotych-kazimierz-iii",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "100-zlotych",
+      "catalog_number": "Y# 182",
+      "fields": {
+        "title": "100 злотых · Великопольское восстание · 1988",
+        "category": "2",
+        "source_url": "https://en.numista.com/9824",
+        "issue_range": "1988",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.8",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "100 злотых · Великопольское восстание · 1988",
+            "mintage_note": "Тираж по Numista № 9824.",
+            "mintage_unc": 2513000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13734-881229-polonia-100-zlotych-70-aniversario-del-levantamiento-de-la-gran-polonia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y182-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13734-100-zlotych-70th-anniversary-of-the-uprising-of-greater-poland",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13734-881229-polonia-100-zlotych-70-aniversario-del-levantamiento-de-la-gran-polonia-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y182-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13734-100-zlotych-70th-anniversary-of-the-uprising-of-greater-poland",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "100-zlotych",
+      "catalog_number": "Y# 183",
+      "fields": {
+        "title": "100 злотых · Королева Ядвига · 1988",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-100-zlotych-1988/?tid=14408",
+        "issue_range": "1988",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.8",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "100 злотых · Королева Ядвига · 1988",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2469000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum18705-polonia-100-zlotich-reina-jadwiga-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y183-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/18705-100-zlotich-queen-jadwiga",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum18705-polonia-100-zlotich-reina-jadwiga-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y183-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/18705-100-zlotich-queen-jadwiga",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "500-zlotych",
+      "catalog_number": "Y# 185",
+      "fields": {
+        "title": "500 злотых · 50 лет начала Второй мировой войны · 1989",
+        "category": "2",
+        "source_url": "https://en.numista.com/7470",
+        "issue_range": "1989",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.8",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "500 злотых · 50 лет начала Второй мировой войны · 1989",
+            "mintage_note": "Тираж по Numista № 7470.",
+            "mintage_unc": 10135000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12334-870506-polonia-500-zlotych-inicio-de-la-segunda-guerra-mundial-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y185-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12334-500-zlotych-start-of-world-war-ii",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum12334-870506-polonia-500-zlotych-inicio-de-la-segunda-guerra-mundial-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y185-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/12334-500-zlotych-start-of-world-war-ii",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-105",
+      "currency": "old-polish-zloty",
+      "denomination": "500-zlotych",
+      "catalog_number": "Y# 194",
+      "fields": {
+        "title": "500 злотых · Владислав II Ягайло · 1989",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/poland-500-zlotych-1989/?tid=14410",
+        "issue_range": "1989",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "10.8",
+        "diameter_mm": "29.5",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "Варшава",
+          "variety": "MW",
+          "fields": {
+            "title": "500 злотых · Владислав II Ягайло · 1989",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2544000,
+            "mintage_proof": 5000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13730-polonia-500-zlotych-wladyslaw-ii-jagiello-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y194-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13730-500-zlotych-wladyslaw-ii-jagiello",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum13730-polonia-500-zlotych-wladyslaw-ii-jagiello-sf.webp",
+          "path": "coins/poland/peoples-republic-1950-1990/y194-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/13730-500-zlotych-wladyslaw-ii-jagiello",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Год и знак двора могут отличаться."
+        }
+      }
+    }
+  ]
+}
