@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "spain",
+      "period": "ucoin-194",
+      "currency": "spanish-peseta",
+      "denomination": "5-centimos",
+      "catalog_number": "KM# 752",
+      "fields": {
+        "title": "5 сентимо · Фригийский колпак · 1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-5-centimos-1937/?tid=27258",
+        "issue_range": "1937",
+        "metal": "Железо",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "weight_g": "4",
+        "diameter_mm": "20",
+        "thickness_mm": "1.76",
+        "obverse_description": "Голова влево во фригийском колпаке.",
+        "reverse_description": "Номинал и год в венке из колосьев и оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "Аспе",
+          "variety": "",
+          "fields": {
+            "title": "5 сентимо · Фригийский колпак · 1937",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum3876-espana-5-centimos-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-752-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/3876-5-centimos-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum3876-espana-5-centimos-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-752-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/3876-5-centimos-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-194",
+      "currency": "spanish-peseta",
+      "denomination": "25-centimos",
+      "catalog_number": "KM# 751",
+      "fields": {
+        "title": "25 сентимо · Оливковая ветвь · 1934",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-25-centimos-1934/?tid=27261",
+        "issue_range": "1934",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "weight_g": "7",
+        "diameter_mm": "25",
+        "thickness_mm": "2.2",
+        "obverse_description": "Аллегория Испании с оливковой ветвью.",
+        "reverse_description": "Номинал, колосья и оливковая ветвь."
+      },
+      "issues": [
+        {
+          "year": 1934,
+          "mint": "Мадрид",
+          "variety": "",
+          "fields": {
+            "title": "25 сентимо · Оливковая ветвь · 1934",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12272000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1827-espana-25-centimos-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-751-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1827-25-centimos-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1827-espana-25-centimos-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-751-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1827-25-centimos-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-194",
+      "currency": "spanish-peseta",
+      "denomination": "25-centimos",
+      "catalog_number": "KM# 753",
+      "fields": {
+        "title": "25 сентимо · Второй триумфальный год · 1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-25-centimos-1937/?tid=14381",
+        "issue_range": "1937",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "weight_g": "7.11",
+        "diameter_mm": "25",
+        "thickness_mm": "2",
+        "obverse_description": "Ярмо и стрелы на фоне восходящего солнца.",
+        "reverse_description": "Номинал, герб и оливковая ветвь.",
+        "description": "Выпуск националистов, отчеканенный в Вене. В каталоге uCoin отнесён к периоду Второй Республики."
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "25 сентимо · Второй триумфальный год · 1937",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 42000000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum982-espana-25-centimos-2-ano-triunfal-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-753-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/982-25-centimos-2nd-triumphal-year",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum982-espana-25-centimos-2-ano-triunfal-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-753-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/982-25-centimos-2nd-triumphal-year",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-194",
+      "currency": "spanish-peseta",
+      "denomination": "25-centimos",
+      "catalog_number": "KM# 757",
+      "fields": {
+        "title": "25 сентимо · Искусство и наука · 1938",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-25-centimos-1938/?tid=27255",
+        "issue_range": "1938",
+        "metal": "Медь",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "weight_g": "4.9",
+        "diameter_mm": "21.5",
+        "thickness_mm": "1.6",
+        "obverse_description": "Надписи ARTE и CIENCIA вокруг центрального отверстия.",
+        "reverse_description": "Номинал и растительный орнамент."
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Аспе",
+          "variety": "",
+          "fields": {
+            "title": "25 сентимо · Искусство и наука · 1938",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 45500000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum3877-espana-25-centimos-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-757-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/3877-25-centimos-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum3877-espana-25-centimos-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-757-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/3877-25-centimos-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-194",
+      "currency": "spanish-peseta",
+      "denomination": "50-centimos",
+      "catalog_number": "KM# 754",
+      "fields": {
+        "title": "50 сентимо · Аллегория Испании · 1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-50-centimos-1937/?tid=27256",
+        "issue_range": "1937",
+        "metal": "Медь",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "weight_g": "6",
+        "diameter_mm": "23",
+        "thickness_mm": "2",
+        "obverse_description": "Сидящая фигура Испании и дата 1937.",
+        "reverse_description": "Номинал 50 CENTIMOS.",
+        "description": "Цифры 34 и 36 в звёздах обозначают разновидности монеты с датой 1937. Место чеканки указано по uCoin. Numista также упоминает Кастельон."
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "Аспе",
+          "variety": "Без звёзд",
+          "fields": {
+            "title": "50 сентимо · Аллегория Испании · 1937",
+            "mintage_note": "Тиражи по uCoin, цифры в звёздах сверены по Numista № 14677.",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Аспе",
+          "variety": "Звёзды без цифр",
+          "fields": {
+            "title": "50 сентимо · Аллегория Испании · 1937",
+            "mintage_note": "Тиражи по uCoin, цифры в звёздах сверены по Numista № 14677.",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Аспе",
+          "variety": "★ 3–4",
+          "fields": {
+            "title": "50 сентимо · Аллегория Испании · 1937",
+            "mintage_note": "Тиражи по uCoin, цифры в звёздах сверены по Numista № 14677.",
+            "mintage_unc": 50000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Аспе",
+          "variety": "★ 3–6",
+          "fields": {
+            "title": "50 сентимо · Аллегория Испании · 1937",
+            "mintage_note": "Тиражи по uCoin, цифры в звёздах сверены по Numista № 14677.",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1825-espana-50-centimos-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-754-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1825-50-centimos-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum1825-espana-50-centimos-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-754-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/1825-50-centimos-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-194",
+      "currency": "spanish-peseta",
+      "denomination": "1-peseta",
+      "catalog_number": "KM# 750",
+      "fields": {
+        "title": "1 песета · Сидящая Испания · 1933",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-1-peseta-1933/?tid=27260",
+        "issue_range": "1933",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.55",
+        "obverse_description": "Аллегория Испании и дата 1933.",
+        "reverse_description": "Герб Испании и номинал."
+      },
+      "issues": [
+        {
+          "year": 1933,
+          "mint": "Мадрид",
+          "variety": "★ 19–34",
+          "fields": {
+            "title": "1 песета · Сидящая Испания · 1933",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum4842-espana-1-peseta-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-750-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/4842-1-peseta-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum4842-espana-1-peseta-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-750-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/4842-1-peseta-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    },
+    {
+      "country": "spain",
+      "period": "ucoin-194",
+      "currency": "spanish-peseta",
+      "denomination": "1-peseta",
+      "catalog_number": "KM# 755",
+      "fields": {
+        "title": "1 песета · Виноградная лоза · 1937",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/spain-1-peseta-1937/?tid=27247",
+        "issue_range": "1937",
+        "metal": "Латунь",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "2",
+        "obverse_description": "Женский профиль и название республики.",
+        "reverse_description": "Номинал и виноградная лоза."
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "Мадрид",
+          "variety": "",
+          "fields": {
+            "title": "1 песета · Виноградная лоза · 1937",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 50000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum868-332067-espana-1-peseta-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-755-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/868-1-peseta-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/espana/foronum868-332067-espana-1-peseta-ii-republica-sf.webp",
+          "path": "coins/spain/second-republic-1931-1939/km-755-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/spain/868-1-peseta-ii-republic",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение. Дата и разновидность могут отличаться."
+        }
+      }
+    }
+  ]
+}
