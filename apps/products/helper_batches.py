@@ -28,9 +28,11 @@ def hold_state(h):
 
 def wish_snapshot(owner, rows):
     ids = {row["issue"].pk: row["goal"] for row in rows}
-    return snapshot(owner, "goals", {
-        str(issue): [pk, ids[issue]] for issue, pk in CoinIssueWish.objects.filter(
-            owner=owner, issue_id__in=ids).values_list("issue_id", "pk")})
+    values = {issue: (pk, priority) for issue, pk, priority in CoinIssueWish.objects.filter(
+        owner=owner, issue_id__in=ids).values_list("issue_id", "pk", "priority")}
+    for row in rows:
+        row["priority"] = CoinIssueWish.Priority(values.get(row["issue"].pk, (None, 0))[1])
+    return snapshot(owner, "goals", {str(i): [pk, ids[i], rank] for i, (pk, rank) in values.items()})
 
 
 def read_count(value):
@@ -114,9 +116,17 @@ def apply(request, mode):
         owner=owner, issue_id__in=ids).order_by("pk").values_list("issue_id", "quantity"))
     if mode in ("receive", "trip"):
         return receive(request, chosen, states, token, wishes, goals, mode == "trip")
+    if request.POST.get("set_priority"):
+        value = read_count(request.POST.get("priority", ""))
+        if value not in CoinIssueWish.Priority.values:
+            raise InvalidBatch("Выберите приоритет.")
+        if any(i not in wishes or states[str(i)] != [wishes[i].pk, goals.get(i, 1), wishes[i].priority] for i in ids):
+            raise InvalidBatch(STALE)
+        CoinIssueWish.objects.filter(owner=owner, issue_id__in=ids).update(priority=value)
+        return f"Приоритет «{CoinIssueWish.Priority(value).label}» · выпусков {len(ids)}."
     count = 0 if request.POST.get("unlimited") == "1" else read_count(request.POST.get("quantity", ""))
     for issue in sorted(ids):
-        if issue not in wishes or states[str(issue)] != [wishes[issue].pk, goals.get(issue, 1)]:
+        if issue not in wishes or states[str(issue)] != [wishes[issue].pk, goals.get(issue, 1), wishes[issue].priority]:
             raise InvalidBatch(STALE)
         HelperGoal.objects.update_or_create(owner=owner, issue_id=issue, defaults={"quantity": count})
     label = f"{count} шт." if count else "без ограничений."

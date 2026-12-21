@@ -10,6 +10,7 @@
 <details class="hy-search"{% if q %} open{% endif %}>
   <summary>Поиск по доступным выпускам</summary>
   <form method="get" class="mh-line"><input type="hidden" name="kind" value="{{ kind }}">
+    <input type="hidden" name="priority" value="{{ priority }}">
     {% if marked %}<input type="hidden" name="list" value="saved">{% elif covered %}<input type="hidden" name="list" value="covered">{% endif %}
     <input type="search" name="q" value="{{ q }}" maxlength="100" placeholder="Страна, год, двор, номер" aria-label="Поиск">
     <button class="mh-btn">Найти</button>
@@ -17,6 +18,8 @@
   </form>
 </details>
 <form method="get" id="hy-period">
+<label>Приоритет поиска<select name="priority" onchange="this.form.submit()"><option value="">Сначала самые нужные</option>
+{% for value,label in priorities %}<option value="{{ value }}"{% if priority == value|stringformat:"s" %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
 <label>Вид чекана<select name="kind" onchange="this.form.submit()"><option value="">Все доступные</option>
 {% if regular %}<option value="1"{% if kind == "1" %} selected{% endif %}>Регулярный чекан</option>{% endif %}
 {% if commemorative %}<option value="2"{% if kind == "2" %} selected{% endif %}>Юбилейные монеты</option>{% endif %}</select></label>
@@ -63,6 +66,7 @@
 {% for item in group.coins %}
 <div class="hy-slot" data-mint="m{{ item.mint }}" data-id="{{ item.id }}" data-own="{{ item.own }}" data-total="{{ item.total }}" data-goal="{{ item.goal }}">
 <b>{{ item.short|default:"Без знака" }}</b> {% if item.city %}{{ item.city }}{% endif %}
+{% include "coins/_wish_rank.html" with rank=item.rank %}
 <small class="hy-rest">{% if item.full %}Уже отложено{% elif item.goal %}Осталось {{ item.remaining }}{% else %}Без ограничений{% endif %}</small>
 {% if writer and not covered %}<div class="hy-counter">
 <button type="button" data-step="-1" aria-label="Снять один экземпляр" {% if not item.own %}disabled{% endif %}>−</button>

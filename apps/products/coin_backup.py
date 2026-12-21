@@ -117,6 +117,9 @@ def write_archive(path, user):
 
 
 def validate(data, user):
+    for wish in data["wishes"]:
+        rank = wish.setdefault("priority", 0)  # Archives made before step 325.
+        require(type(rank) is int and rank in CoinIssueWish.Priority.values, "Некорректный приоритет поиска.")
     ids = {row["id"] for row in data["specimens"]}
     current = dict(scoped(CoinSpecimen, user).values_list("pk", "sync_uuid"))
     for row in data["specimens"]:

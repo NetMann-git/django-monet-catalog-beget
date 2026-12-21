@@ -604,6 +604,24 @@ class SyncApiTests(TestCase):
         remote.start()
         self.addCleanup(remote.stop)
 
+    def test_wish_priority_sync(self):
+        self.wish_setup()
+        wish = self.wish_model.objects.create(owner=self.user, issue=self.issue, priority=3)
+        self.unified(self.unified(self.unified(self.unified(), wish0="keep")))
+        self.assertEqual(self.remote_wishes[0]["priority"], 3)
+        self.remote_wishes[0]["priority"] = 1
+        wish.priority = 2
+        wish.save()
+        preview = self.unified()
+        self.assertContains(preview, "Выберите приоритет")
+        self.unified(self.unified(self.unified(preview, wish0="server")))
+        wish.refresh_from_db()
+        self.assertEqual(wish.priority, 1)
+        wish.priority = 0
+        wish.save()
+        self.unified(self.unified(self.unified(self.unified(), wish0="local")))
+        self.assertEqual(self.remote_wishes[0]["priority"], 0)
+
     def test_wishes_two_directions(self):
         self.wish_setup()
         other = CoinIssue.objects.create(issuer="Австрия", title="Евро", denomination="1 евро", year=2011)

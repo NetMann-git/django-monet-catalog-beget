@@ -37,6 +37,7 @@
                 <td>{{ issue.mint|default:"—" }}{% if issue.variety %} · {{ issue.variety }}{% endif %}</td>
                 <td>
                   {% if issue.owned_count %}Есть · {{ issue.owned_count }} экз.{% else %}Нет{% endif %}
+                  {% include "coins/_wish_rank.html" with rank=row.priority %}
                   <details>
                     <summary>Помощникам · {{ row.goal|default:"Без ограничений" }}{% if row.goal %} шт.{% endif %}</summary>
                     {% for h in row.holds %}<div>{{ h.helper.name }} · {{ h.quantity }} шт.</div>{% endfor %}

@@ -5,7 +5,7 @@ from .coin_denominations import denomination_name_order
 from .coin_guides import annotate, settings_for
 from .coin_flags import COUNTRY_FLAGS
 from .coin_periods import period_order
-from .helper_orders import goals, holds
+from .helper_orders import goals, holds, priorities
 from .helper_years import gallery
 from .models import CoinIssue, CoinType
 
@@ -50,6 +50,7 @@ def build(request, helper, wanted, writer):
 
     catalogue = CoinIssue.objects.filter(coin_type__denomination=active, coin_type__category__in=kinds)
     ids = set(wanted.filter(coin_type__denomination=active).values_list("pk", flat=True))
+    ranks = priorities(helper.owner_id, ids)
     found, limits = holds(helper.owner_id, ids), goals(helper.owner_id, ids)
     status = {}
     years = {}
@@ -58,7 +59,7 @@ def build(request, helper, wanted, writer):
         total = sum(h.quantity for h in found[pk])
         own = next((h.quantity for h in found[pk] if writer and h.helper_id == helper.pk), 0)
         state = 0 if pk not in ids else 1 if goal and total >= goal else 2
-        status[pk] = dict(state=state, own=own, remaining=max(0, goal-total), goal=goal)
+        status[pk] = dict(rank=ranks.get(pk), state=state, own=own, remaining=max(0, goal-total), goal=goal)
         years[year] = max(state, years.get(year, 0))
 
     def key(year):

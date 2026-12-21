@@ -18,6 +18,11 @@ def goals(owner, ids):
     return dict(HelperGoal.objects.filter(owner=owner, issue_id__in=ids).values_list("issue_id", "quantity"))
 
 
+def priorities(owner, ids):
+    return {pk: CoinIssueWish.Priority(value) for pk, value in CoinIssueWish.objects.filter(
+        owner=owner, issue_id__in=ids).values_list("issue_id", "priority")}
+
+
 def holds(owner, ids):
     result = defaultdict(list)
     for h in HelperHold.objects.filter(helper__owner=owner, issue_id__in=ids).select_related("helper"):

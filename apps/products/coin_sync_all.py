@@ -168,7 +168,11 @@ def combined(request, state, key, prefix, verified):
             for change in data["work"]["packages"][side]["changes"]:
                 code = wishes.identity(change["issue"])
                 require(all((code in wanted[s]) == change["wanted"] for s in SIDES), wishes.STALE)
+                if change["wanted"]:
+                    require(all(wanted[s][code].get("priority", 0) == change.get("priority", 0) for s in SIDES), wishes.STALE)
         wish_count = len(wanted["local"].keys() ^ wanted["server"].keys())
+        wish_count += sum(wanted["local"][k].get("priority", 0) != wanted["server"][k].get("priority", 0)
+                          for k in wanted["local"].keys() & wanted["server"].keys())
         wish_count += sum(any(len(wanted[s][k]["ids"]) != 1 for s in SIDES)
                           for k in wanted["local"].keys() & wanted["server"].keys())
         final = helpers.pair(user, remote)

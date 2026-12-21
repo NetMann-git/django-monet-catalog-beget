@@ -12,5 +12,7 @@
     <button class="coin-collection__button" type="submit">Задать выбранным</button>
     <button class="coin-collection__button" name="unlimited" value="1" formnovalidate>Без ограничений</button>
     <small>Количество задаётся отдельно каждому выбранному выпуску. Уже отложенные монеты сохранятся.</small>
+    <label>Приоритет поиска <select name="priority">{% for value,label in priorities %}<option value="{{ value }}">{{ label }}</option>{% endfor %}</select></label>
+    <button class="coin-collection__button" name="set_priority" value="1" formnovalidate>Назначить приоритет</button>
   {% endif %}
 </form>

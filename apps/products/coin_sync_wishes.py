@@ -31,6 +31,8 @@ def index(user, lock=False):
     for wish in wishes.select_related("issue__" + ISSUE_PERIOD + "__country"):
         issue = issue_snapshot(wish.issue)
         row = result.setdefault(identity(issue), dict(issue=issue, ids=[]))
+        if wish.priority:
+            row["priority"] = wish.priority
         row["ids"].append([wish.pk, wish.issue_id])
     return result
 
@@ -61,7 +63,13 @@ def check(user, package, lock=False):
     for item in changes:
         code = identity(item["issue"])
         require(found.get(code) == item["pk"] and code not in seen, STALE)
-        require(type(item["wanted"]) is bool and item["wanted"] != (code in current), STALE)
+        rank = item.get("priority", 0)
+        require(type(rank) is int and rank in CoinIssueWish.Priority.values, STALE)
+        require(type(item["wanted"]) is bool, STALE)
+        if item["wanted"]:
+            require(code not in current or current[code].get("priority", 0) != rank, STALE)
+        else:
+            require(code in current and not rank, STALE)
         if code in current:
             require(len(current[code]["ids"]) == 1 and current[code]["ids"][0][1] == item["pk"], STALE)
         seen.add(code)
@@ -83,7 +91,7 @@ def apply(user, home, package):
         code = identity(change["issue"])
         fields = dict(owner=user, issue_id=change["pk"])
         if change["wanted"]:
-            CoinIssueWish.objects.get_or_create(**fields)
+            CoinIssueWish.objects.update_or_create(**fields, defaults={"priority": change.get("priority", 0)})
             expected.add(code)
         else:
             CoinIssueWish.objects.filter(**fields).delete()
@@ -122,34 +130,66 @@ def previous(home, users):
     return set(data["common"])
 
 
+def priorities(home, users):
+    path = home / "wishes300.json"
+    if not path.exists():
+        return {}
+    data = sync.load(path)
+    require(data["users"] == users, STALE)
+    return data.get("priorities", {})
+
+
 def save_common(home, users, pair):
     left, right = pair["local"], pair["server"]
     # Preserve the last agreed membership of postponed rows only.
     old = previous(home, users)
     common = (left.keys() & right.keys()) | (old & (left.keys() ^ right.keys()))
-    sync.save(home / "wishes300.json", dict(users=users, common=sorted(common)))
+    ranks = priorities(home, users)
+    agreed = {}
+    for key in common:
+        value = ranks.get(key, 0)
+        if key in left and key in right and left[key].get("priority", 0) == right[key].get("priority", 0):
+            value = left[key].get("priority", 0)
+        if value:
+            agreed[key] = value
+    sync.save(home / "wishes300.json", dict(users=users, common=sorted(common), priorities=agreed))
 
 
 def plan(user, home, users, remote):
     pair = read_pair(user, remote)
     left, right = pair["local"], pair["server"]
     old = previous(home, users)
-    issues = [(left.get(k) or right[k])["issue"] for k in sorted(left.keys() ^ right.keys())]
+    ranks = priorities(home, users)
+    differing = {k for k in left.keys() & right.keys()
+                 if left[k].get("priority", 0) != right[k].get("priority", 0)}
+    issues = [(left.get(k) or right[k])["issue"] for k in sorted((left.keys() ^ right.keys()) | differing)]
     found = dict(local=matches(issues), server=remote("wish_match", issues=issues)["found"] if issues else {})
     rows = []
     counts = dict(local=0, server=0, choices=0, blocked=0)
     for i, issue in enumerate(issues):
         code = identity(issue)
+        if code in differing:
+            a, b = (pair[side][code].get("priority", 0) for side in ("local", "server"))
+            base = ranks.get(code, 0)
+            source = "server" if a == base else "local" if b == base else ""
+            blocked = any(code not in found[s] or len(pair[s][code]["ids"]) != 1 for s in SIDES)
+            counts["blocked" if blocked else "choices" if not source else
+                   "local" if source == "server" else "server"] += 1
+            rows.append(dict(code=code, issue=issue, field=f"wish{i}", source=source,
+                             priority_change=True, blocked=blocked,
+                             pc=CoinIssueWish.Priority(a).label, site=CoinIssueWish.Priority(b).label))
+            continue
         source = "local" if code in left else "server"
         target = "server" if source == "local" else "local"
         blocked = any(code not in found[s] for s in SIDES) or len(pair[source][code]["ids"]) != 1
         counts["blocked" if blocked else "choices" if code in old else target] += 1
         rows.append(dict(code=code, issue=issue, field=f"wish{i}", source=source,
+                         rank=CoinIssueWish.Priority(pair[source][code].get("priority", 0)).label,
                          target=target, removed=code in old, blocked=blocked))
     duplicates = sum(any(len(pair[s][k]["ids"]) != 1 for s in SIDES) for k in left.keys() & right.keys())
     counts["blocked"] += duplicates
     return dict(pair=pair, rows=rows, counts=counts, found=found, common=len(left.keys() & right.keys()),
-                duplicates=duplicates, base=sync.digest(sorted(old)),
+                duplicates=duplicates, base=sync.digest([sorted(old), ranks]),
                 before={s: sync.digest(pair[s]) for s in SIDES})
 
 
@@ -158,7 +198,7 @@ def changed(package):
 
 
 def prepare(request, home, users, remote, plan, helper_work=None):
-    require(plan["base"] == sync.digest(sorted(previous(home, users))), STALE)
+    require(plan["base"] == sync.digest([sorted(previous(home, users)), priorities(home, users)]), STALE)
     pair = read_pair(request.user, remote)
     require(all(sync.digest(pair[s]) == plan["before"][s] for s in SIDES), STALE)
     packages = {s: dict(before=plan["before"][s], changes=[]) for s in SIDES}
@@ -168,10 +208,18 @@ def prepare(request, home, users, remote, plan, helper_work=None):
         choice = request.POST.get(row["field"])
         if choice == "skip":
             continue
+        if row.get("priority_change"):
+            source = choice or row["source"]
+            require(source in SIDES, "Выберите приоритет на ПК или Beget.")
+            side = "local" if source == "server" else "server"
+            packages[side]["changes"].append(dict(issue=row["issue"], wanted=True,
+                priority=pair[source][row["code"]].get("priority", 0), pk=plan["found"][side][row["code"]]))
+            continue
         require(choice == "keep" or (row["removed"] and choice == "remove"),
                 "Выберите действие для каждого желания.")
         side = row["target"] if choice == "keep" else row["source"]
-        packages[side]["changes"].append(dict(issue=row["issue"], wanted=choice == "keep",
+        rank = pair[row["source"]][row["code"]].get("priority", 0) if choice == "keep" else 0
+        packages[side]["changes"].append(dict(issue=row["issue"], wanted=choice == "keep", priority=rank,
                                              pk=plan["found"][side][row["code"]]))
     if helper_work:
         for side in SIDES:

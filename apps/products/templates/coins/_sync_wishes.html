@@ -6,7 +6,15 @@
   <b>{{ row.issue.issuer }} · {{ row.issue.title }} · {{ row.issue.year|default:"—" }}</b>
   <div>{{ row.issue.denomination }}{% if row.issue.mint %} · {{ row.issue.mint }}{% endif %}{% if row.issue.variety %} · {{ row.issue.variety }}{% endif %}{% if row.issue.catalog_number %} · {{ row.issue.catalog_number }}{% endif %}</div>
   {% if row.blocked %}<span class="cs-conflict">Нет однозначного соответствия выпуска. Пропущено.</span>
+  {% elif row.priority_change %}
+    <label>Приоритет поиска<select required name="{{ row.field }}">
+      {% if not row.source %}<option value="">Выберите приоритет</option>{% endif %}
+      <option value="local"{% if row.source == "local" %} selected{% endif %}>ПК · {{ row.pc }}</option>
+      <option value="server"{% if row.source == "server" %} selected{% endif %}>Beget · {{ row.site }}</option>
+      <option value="skip">Отложить</option>
+    </select></label>
   {% else %}
+    <div>Приоритет · {{ row.rank }}</div>
     <label>{% if row.removed %}Ранее в обоих списках. Сейчас {% else %}Новая отметка {% endif %}{% if row.source == "local" %}только на ПК{% else %}только на Beget{% endif %}
     <select required name="{{ row.field }}">
       {% if row.removed %}

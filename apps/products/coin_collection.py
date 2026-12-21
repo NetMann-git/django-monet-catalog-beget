@@ -734,6 +734,7 @@ def wishes(request):
     params.pop("page", None)
     template = "coins/_collection_wishes.html" if fragment else "coins/collection_wishes.html"
     response = render(request, template, {
+        "priorities": CoinIssueWish.Priority.choices,
         "batch": helper_batches.wish_snapshot(request.user, rows),
         "filters": filters, "page": page, "rows": rows, "query": params.urlencode(), "wishes_tab": True,
         "tab_query": collection_tab_query(params),

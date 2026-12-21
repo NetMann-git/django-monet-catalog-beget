@@ -4,10 +4,10 @@ from urllib.parse import urlencode
 
 from django.db.models import Q
 
-from .helper_orders import goals, holds
+from .helper_orders import goals, holds, priorities
 from .coin_guides import annotate, settings_for
 from .coin_photos import COMBINED_PHOTO_SIDE, coin_photos
-from .models import CoinType
+from .models import CoinType, CoinIssueWish
 
 from .coin_denominations import denomination_name_order
 from .coin_periods import period_order
@@ -45,8 +45,15 @@ def build(request, helper, issues, writer):
                                Q(mint__icontains=query) | Q(year__icontains=query) |
                                Q(variety__icontains=query) | Q(catalog_number__icontains=query) |
                                Q(coin_type__denomination__currency_system__period__country__name__icontains=query))
-    params = dict(q=query, kind=kind, list="saved" if saved else "covered" if covered else "")
+    rank = request.GET.get("priority", "")
+    if rank not in {str(n) for n in CoinIssueWish.Priority.values}:
+        rank = ""
+    params = dict(priority=rank, q=query, kind=kind, list="saved" if saved else "covered" if covered else "")
     items = dict(issues.order_by().values_list("pk", DENOM))
+    ranks = priorities(helper.owner_id, items)
+    if rank:
+        items = {pk: d for pk, d in items.items() if ranks.get(pk) == int(rank)}
+    best = defaultdict(int)
     found, limits = holds(helper.owner_id, items), goals(helper.owner_id, items)
     details = {}
     totals = defaultdict(int)
@@ -61,20 +68,21 @@ def build(request, helper, issues, writer):
         done += int(full and not own)
         if (saved and own) or (covered and full and not own) or (not saved and not covered and not full):
             totals[denom] += 1
-            details[pk] = dict(own=own, total=total, goal=goal, full=full,
+            best[denom] = max(best[denom], ranks.get(pk, 0))
+            details[pk] = dict(rank=ranks.get(pk), own=own, total=total, goal=goal, full=full,
                                remaining=max(0, goal-total), others=total-own)
-    context = dict(covered=covered, covered_count=done, writer=writer, marked=saved, q=query, saved_count=marked, kind=kind,
+    context = dict(priority=rank, priorities=CoinIssueWish.Priority.choices, covered=covered, covered_count=done, writer=writer, marked=saved, q=query, saved_count=marked, kind=kind,
                    regular=helper.regular, commemorative=helper.commemorative, need_count=need)
     groups = defaultdict(list)
     for d in helper.denominations.select_related("currency_system__period__country"):
         d.amount = totals[d.pk]
         if d.amount:
             groups[d.currency_system.period].append(d)
-    periods = sorted(groups, key=lambda p: (p.country.name.casefold(), period_order(p)))
+    periods = sorted(groups, key=lambda p: (-max(best[d.pk] for d in groups[p]), p.country.name.casefold(), period_order(p)))
     current = next((p for p in periods if str(p.pk) == request.GET.get("period")), None)
     if not current and periods:
         current = periods[0]
-    denoms = sorted(groups.get(current, []), key=lambda d: (denomination_name_order(d.name), d.pk))
+    denoms = sorted(groups.get(current, []), key=lambda d: (-best[d.pk], denomination_name_order(d.name), d.pk))
     active = next((d for d in denoms if str(d.pk) == request.GET.get("denom")), None)
     if not active and denoms:
         active = denoms[0]
@@ -97,7 +105,7 @@ def build(request, helper, issues, writer):
         "denomination__currency_system").in_bulk()
     custom = settings_for(helper.owner_id, types)
     photos = {pk: annotate(coin, gallery(coin, current), custom) for pk, coin in types.items()}
-    for row in rows:
+    for row in sorted(rows, key=lambda r: -ranks.get(r["pk"], 0)):
         number = row["catalog_number"] or row["coin_type__catalog_number"]
         title = row["title"] or row["coin_type__title"]
         code = (row["coin_type_id"], title, row["variety"], number)

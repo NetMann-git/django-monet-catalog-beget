@@ -231,6 +231,13 @@ class CoinSpecimenExchange(models.Model):
 
 
 class CoinIssueWish(models.Model):
+    class Priority(models.IntegerChoices):
+        HIGH = 3, "Очень хочу"
+        MEDIUM = 2, "Желательно найти"
+        LOW = 1, "Если попадётся"
+        NONE = 0, "Без приоритета"
+
+    priority = models.PositiveSmallIntegerField(choices=Priority.choices, default=Priority.NONE)
     owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
     issue = models.ForeignKey(CoinIssue, on_delete=models.CASCADE, related_name="collection_wishes")
 

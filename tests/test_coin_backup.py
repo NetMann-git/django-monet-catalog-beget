@@ -37,6 +37,13 @@ class BackupTests(TestCase):
         self.untouched = snapshot(self.other)
         self.backup()
 
+    def test_pre_priority_archive(self):
+        from apps.products.coin_backup import validate
+        row = self.initial["wishes"][0]
+        del row["priority"]
+        validate(self.initial, self.user)
+        self.assertEqual(row["priority"], 0)
+
     def backup(self):
         call_command("backup_coin_collection", username="collector", output=self.archive)
 

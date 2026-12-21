@@ -58,6 +58,7 @@
 {% for slot in group.slots %}
 <div class="hc-row hc-s{{ slot.state }}">
 <div><b>{{ slot.mint|default:"Без знака" }}</b>
+{% include "coins/_wish_rank.html" with rank=slot.rank %}
 <div class="hc-status">{% if not slot.state %}Не требуется{% elif slot.state == 1 %}Уже отложено{% elif not slot.goal %}Без ограничений{% else %}Нужно ещё {{ slot.remaining }} шт.{% endif %}</div>
 {% if writer and slot.state %}<small>У меня · <output>{{ slot.own }}</output> шт.</small>{% endif %}</div>
 {% if writer and slot.state %}<button type="button" class="mh-btn" data-issue="{{ slot.pk }}"{% if slot.state == 1 %} disabled{% endif %}>Отложил</button>{% endif %}
