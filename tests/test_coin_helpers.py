@@ -332,6 +332,7 @@ class HelperTests(TestCase):
                 **{f"take_{row.pk}": n for row, n in entries}}
 
     def test_partial_receipt_and_replay(self):
+        self.join()
         item = HelperHold.objects.create(helper=self.helper, issue=self.issue, quantity=5)
         goal = HelperGoal.objects.create(owner=self.owner, issue=self.issue, quantity=5)
         data = self.receipt_data([(item, 2)])
@@ -340,6 +341,7 @@ class HelperTests(TestCase):
         item.refresh_from_db()
         goal.refresh_from_db()
         self.assertEqual((item.quantity, goal.quantity), (3, 3))
+        self.assertContains(self.guest.get(self.path+"?mode=collected"), "3,00")
         coins = CoinSpecimen.objects.filter(owner=self.owner, issue=self.issue)
         self.assertEqual(len(set(coins.values_list("sync_uuid", flat=True))), 2)
         self.assertEqual(coins.count(), 2)
@@ -568,3 +570,40 @@ class HelperTests(TestCase):
         self.assertEqual(self.guest.post(self.path, data).status_code, 403)
         self.assertEqual(self.guest.get(self.path+"?mode=questions").status_code, 403)
         self.assertFalse(CoinQuestion.objects.exists())
+
+    def test_collected_totals(self):
+        self.join()
+        url = self.path+"?mode=collected"
+        self.assertContains(self.guest.get(url), "Пока ничего")
+        cents, cent = self.catalog("Италия", "it", "20 евроцентов", 2019)
+        CoinIssueWish.objects.create(owner=self.owner, issue=cent)
+        self.helper.denominations.add(cents)
+        for issue, qty in [(self.issue, 2), (cent, 3), (self.hidden, 4), (self.held, 9)]:
+            HelperHold.objects.create(helper=self.helper, issue=issue, quantity=qty)
+        other = CoinHelper.objects.create(owner=self.owner, name="Другой", role="helper")
+        HelperHold.objects.create(helper=other, issue=self.issue, quantity=10)
+        page = self.guest.get(url)
+        self.assertContains(page, "2,60")
+        self.assertEqual(page.context["collected"]["count"], 5)
+        self.assertNotContains(page, "злотых")
+        self.helper.denominations.add(self.other_denom)
+        page = self.guest.get(url)
+        self.assertContains(page, "8,00")
+        self.assertEqual(page.context["collected"]["count"], 9)
+        self.assertEqual(len(page.context["collected"]["currencies"]), 2)
+        self.other_denom.name = "Без номинала"
+        self.other_denom.save()
+        self.assertContains(self.guest.get(url), "Без суммы · 4 шт.")
+        self.helper.role = "observer"
+        self.helper.save()
+        self.assertEqual(self.guest.get(url).status_code, 403)
+        self.assertNotContains(self.guest.get(self.path), "Что я собрал")
+
+    def test_face_values(self):
+        from apps.products.helper_totals import display, face
+        for label, amount in [("50 грошей", "0,50"), ("1 000 лир", "1000,00"),
+                              ("2½ шиллинга", "2,50"), ("10 копеек", "0,10"),
+                              ("1,5 евро", "1,50"), ("1 пенни", "0,01")]:
+            self.assertEqual(display(face(label, "example")), amount)
+        self.assertEqual(display(face("1 шиллинг", "pre-decimal-pound-sterling")), "0,05")
+        self.assertIsNone(face("10 жетонов", "unknown"))

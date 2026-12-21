@@ -31,11 +31,13 @@
 <noscript>Для первого входа включите JavaScript.</noscript></form></section>
 {% else %}
 <nav class="hc-mode" aria-label="Режим просмотра">
-<a href="{{ request.path }}"{% if not check_mode and not questions %} aria-current="page"{% endif %}>Погодовка</a>
+<a href="{{ request.path }}"{% if not check_mode and not questions and not collected %} aria-current="page"{% endif %}>Погодовка</a>
 <a href="?mode=check"{% if check_mode %} aria-current="page"{% endif %}>Проверить монету</a>
 </nav>
+{% if writer and not collected %}<a class="cq-open" href="?mode=collected"><strong>Что я собрал</strong><span>Итоги →</span></a>{% endif %}
 {% if writer and not questions %}<a class="cq-open" href="?mode=questions"><strong>Не уверен</strong><span>Фото и ответы →</span></a>{% endif %}
-{% if questions %}{% include "coins/_question_send.html" %}
+{% if collected %}{% include "coins/_helper_totals.html" %}
+{% elif questions %}{% include "coins/_question_send.html" %}
 {% elif check_mode %}{% include "coins/_helper_check.html" %}{% else %}{% include "coins/_helper_years.html" %}{% endif %}
 {% endif %}</main>
 {% if active %}

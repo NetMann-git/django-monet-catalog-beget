@@ -1,0 +1,22 @@
+<h1>Что я собрал</h1>
+<p>У меня отложено <strong>{{ collected.count }} шт.</strong></p>
+{% for currency in collected.currencies %}
+<section class="mh-box" style="overflow-wrap:anywhere">
+  <h2>{{ currency.title }}</h2>
+  {% if currency.scope %}<p>{{ currency.scope }}</p>{% endif %}
+  <div class="mh-line"><strong>{{ currency.count }} шт.</strong>
+    <strong>{{ currency.amount|default:"Без суммы" }}</strong></div>
+  {% if currency.missing %}<p>Без суммы · {{ currency.missing }} шт. Номинал не распознан.</p>{% endif %}
+  <details><summary style="padding:12px 0;cursor:pointer">По номиналам</summary>
+    {% for label, qty, subtotal in currency.lines %}
+    <div class="mh-line"><span>{{ label }} × {{ qty }}</span><b>{{ subtotal|default:"Без суммы" }}</b></div>
+    {% endfor %}
+  </details>
+</section>
+{% empty %}
+<p>Пока ничего не отложено. Выберите монету в погодовке и нажмите «Отложил».</p>
+{% endfor %}
+{% if collected.count %}
+<p>Учтены монеты из доступного списка, которые вы ещё не передали владельцу. Суммы указаны по номиналу.</p>
+<a class="mh-btn" href="?list=saved">Посмотреть отложенные</a>
+{% endif %}
