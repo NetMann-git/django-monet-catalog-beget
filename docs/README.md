@@ -948,3 +948,9 @@ KM# 74, KM# 75 и KM# 76 относятся к коллекционным мон
 В разделе /coins/poland/coin-105/ добавлены 28 регулярных и 40 юбилейных типов, 239 записей о выпусках и 136 фотографий.
 
 Данные в apps/products/data/poland-peoples-republic-1950-1990.json, фотографии в media/coins/poland/peoples-republic-1950-1990/.
+
+## Шаг 310 · Польша › Польская Республика › 1949
+
+В разделе /coins/poland/coin-110/ добавлены 12 регулярных типов, 14 записей о выпусках и 24 фотографии.
+
+Данные в apps/products/data/poland-republic-1949.json, фотографии в media/coins/poland/republic-1949/.

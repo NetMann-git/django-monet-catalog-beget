@@ -1,0 +1,625 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "1-grosz",
+      "catalog_number": "Y# 39",
+      "fields": {
+        "title": "1 грош · Алюминий · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-1-grosz-1949/?tid=14341",
+        "issue_range": "1949",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "0.5",
+        "diameter_mm": "14.7",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Будапешт",
+          "variety": "",
+          "fields": {
+            "title": "1 грош · Алюминий · 1949 · Будапешт",
+            "mintage_unc": 400000000,
+            "mintage_note": "Тираж по дворам по uCoin. Общий тираж по Numista № 2742."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Варшава",
+          "variety": "",
+          "fields": {
+            "title": "1 грош · Алюминий · 1949 · Варшава",
+            "mintage_unc": 116000,
+            "mintage_note": "Тираж по дворам по uCoin. Общий тираж по Numista № 2742."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6023-polonia-1-grosz-sf.webp",
+          "path": "coins/poland/republic-1949/y39-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6023-1-grosz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum6023-polonia-1-grosz-sf.webp",
+          "path": "coins/poland/republic-1949/y39-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/6023-1-grosz",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "2-grosze",
+      "catalog_number": "Y# 40",
+      "fields": {
+        "title": "2 гроша · Алюминий · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-2-grosze-1949/?tid=14342",
+        "issue_range": "1949",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "0.57",
+        "diameter_mm": "16",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Будапешт",
+          "variety": "",
+          "fields": {
+            "title": "2 гроша · Алюминий · 1949 · Будапешт",
+            "mintage_unc": 300000000,
+            "mintage_note": "Тираж по дворам по uCoin. Общий тираж по Numista № 6387."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Варшава",
+          "variety": "",
+          "fields": {
+            "title": "2 гроша · Алюминий · 1949 · Варшава",
+            "mintage_unc": 106000,
+            "mintage_note": "Тираж по дворам по uCoin. Общий тираж по Numista № 6387."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10477-polonia-2-grosze-sf.webp",
+          "path": "coins/poland/republic-1949/y40-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10477-2-grosze",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10477-polonia-2-grosze-sf.webp",
+          "path": "coins/poland/republic-1949/y40-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10477-2-grosze",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "5-groszy",
+      "catalog_number": "Y# 41",
+      "fields": {
+        "title": "5 грошей · Бронза · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-5-groszy-1949/?tid=27097",
+        "issue_range": "1949",
+        "metal": "Бронза",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "3",
+        "diameter_mm": "20",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Базель",
+          "variety": "",
+          "fields": {
+            "title": "5 грошей · Бронза · 1949 · Базель",
+            "mintage_unc": 300000000,
+            "mintage_note": "Тираж по Numista № 7336."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10125-polonia-5-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y41-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10125-5-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10125-polonia-5-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y41-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10125-5-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "5-groszy",
+      "catalog_number": "Y# 41a",
+      "fields": {
+        "title": "5 грошей · Алюминий · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-5-groszy-1949/?tid=14343",
+        "issue_range": "1949",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "1",
+        "diameter_mm": "20",
+        "thickness_mm": "1.35"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 грошей · Алюминий · 1949 · Кремница",
+            "mintage_unc": 200000000,
+            "mintage_note": "Тираж по Numista № 7836."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10124-polonia-5-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y41a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10124-5-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10124-polonia-5-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y41a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10124-5-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "10-groszy",
+      "catalog_number": "Y# 42",
+      "fields": {
+        "title": "10 грошей · Медно-никелевый сплав · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-groszy-1949/?tid=27098",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "2",
+        "diameter_mm": "17.6",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 грошей · Медно-никелевый сплав · 1949 · Кремница",
+            "mintage_unc": 200000000,
+            "mintage_note": "Тираж по Numista № 3306."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10126-polonia-10-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y42-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10126-10-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10126-polonia-10-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y42-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10126-10-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "10-groszy",
+      "catalog_number": "Y# 42a",
+      "fields": {
+        "title": "10 грошей · Алюминий · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-10-groszy-1949/?tid=14344",
+        "issue_range": "1949",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "0.7",
+        "diameter_mm": "17.6",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Варшава",
+          "variety": "",
+          "fields": {
+            "title": "10 грошей · Алюминий · 1949 · Варшава",
+            "mintage_unc": 31046685,
+            "mintage_note": "Тираж по Numista № 8713."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10127-polonia-10-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y42a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10127-10-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10127-polonia-10-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y42a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10127-10-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "20-groszy",
+      "catalog_number": "Y# 43",
+      "fields": {
+        "title": "20 грошей · Медно-никелевый сплав · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-20-groszy-1949/?tid=27099",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "3",
+        "diameter_mm": "20",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 грошей · Медно-никелевый сплав · 1949 · Кремница",
+            "mintage_unc": 133383000,
+            "mintage_note": "Тираж по Numista № 7119."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10128-polonia-20-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y43-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10128-20-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10128-polonia-20-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y43-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10128-20-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "20-groszy",
+      "catalog_number": "Y# 43a",
+      "fields": {
+        "title": "20 грошей · Алюминий · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-20-groszy-1949/?tid=14345",
+        "issue_range": "1949",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "weight_g": "1",
+        "diameter_mm": "20",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Варшава",
+          "variety": "",
+          "fields": {
+            "title": "20 грошей · Алюминий · 1949 · Варшава",
+            "mintage_unc": 197471950,
+            "mintage_note": "Тираж по Numista № 4698."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10129-polonia-20-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y43a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10129-20-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10129-polonia-20-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y43a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10129-20-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "50-groszy",
+      "catalog_number": "Y# 44",
+      "fields": {
+        "title": "50 грошей · Медно-никелевый сплав · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-50-groszy-1949/?tid=27100",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 грошей · Медно-никелевый сплав · 1949 · Кремница",
+            "mintage_unc": 109000000,
+            "mintage_note": "Тираж по Numista № 14955."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10130-polonia-50-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y44-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10130-50-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10130-polonia-50-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y44-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10130-50-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "50-groszy",
+      "catalog_number": "Y# 44a",
+      "fields": {
+        "title": "50 грошей · Алюминий · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-50-groszy-1949/?tid=14346",
+        "issue_range": "1949",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "1.6",
+        "diameter_mm": "23",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Варшава",
+          "variety": "",
+          "fields": {
+            "title": "50 грошей · Алюминий · 1949 · Варшава",
+            "mintage_unc": 59392950,
+            "mintage_note": "Тираж по Numista № 7594."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10131-polonia-50-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y44a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10131-50-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10131-polonia-50-groszy-sf.webp",
+          "path": "coins/poland/republic-1949/y44a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10131-50-groszy",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "1-zloty",
+      "catalog_number": "Y# 45",
+      "fields": {
+        "title": "1 злотый · Медно-никелевый сплав · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-1-zloty-1949/?tid=27101",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "7",
+        "diameter_mm": "25",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 злотый · Медно-никелевый сплав · 1949 · Кремница",
+            "mintage_unc": 87053000,
+            "mintage_note": "Тираж по Numista № 4741."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10132-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/republic-1949/y45-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10132-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10132-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/republic-1949/y45-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10132-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "poland",
+      "period": "ucoin-110",
+      "currency": "old-polish-zloty",
+      "denomination": "1-zloty",
+      "catalog_number": "Y# 45a",
+      "fields": {
+        "title": "1 злотый · Алюминий · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/poland-1-zloty-1949/?tid=14347",
+        "issue_range": "1949",
+        "metal": "Алюминий",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "weight_g": "2.12",
+        "diameter_mm": "25",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Варшава",
+          "variety": "",
+          "fields": {
+            "title": "1 злотый · Алюминий · 1949 · Варшава",
+            "mintage_unc": 43000000,
+            "mintage_note": "Тираж по Numista № 5574."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10133-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/republic-1949/y45a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10133-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/polonia/foronum10133-polonia-1-zloty-sf.webp",
+          "path": "coins/poland/republic-1949/y45a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/poland/10133-1-zloty",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}
