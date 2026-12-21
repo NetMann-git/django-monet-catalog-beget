@@ -607,3 +607,46 @@ class HelperTests(TestCase):
             self.assertEqual(display(face(label, "example")), amount)
         self.assertEqual(display(face("1 шиллинг", "pre-decimal-pound-sterling")), "0,05")
         self.assertIsNone(face("10 жетонов", "unknown"))
+
+    def test_trip_receive_and_replay(self):
+        self.helper.denominations.add(self.other_denom)
+        self.join()
+        a = HelperHold.objects.create(helper=self.helper, issue=self.issue, quantity=5)
+        b = HelperHold.objects.create(helper=self.helper, issue=self.hidden, quantity=3)
+        HelperGoal.objects.create(owner=self.owner, issue=self.issue, quantity=5)
+        url = self.path+"?mode=trip"
+        report = reverse("coin_helper_report")
+        data = dict(action="pack", version=self.guest.get(url).context["version"])
+        for h in [a, b]:
+            data.update({f"row_{h.pk}": "1", f"go_{h.pk}": "on", f"qty_{h.pk}": "2"})
+        data[f"bag_{a.pk}"] = "on"
+        self.assertContains(self.guest.post(url, data, follow=True), "Упаковано · 2")
+        self.assertContains(self.guest.post(url, data), "Список изменился")
+        page = self.client.get(report)
+        self.assertContains(page, "привезёт 4 шт.")
+        batch = dict(action="trip", batch=page.context["trips"][0]["batch"])
+        b.trip = 1
+        b.save(update_fields=["trip"])
+        self.assertContains(self.client.post(report, batch, follow=True), "Список изменился")
+        batch["batch"] = self.client.get(report).context["trips"][0]["batch"]
+        for _ in range(2):
+            self.client.post(report, batch)
+        a.refresh_from_db()
+        b.refresh_from_db()
+        self.assertEqual((a.quantity, a.trip, a.packed, b.quantity, b.trip), (3, 0, False, 3, 1))
+        self.assertEqual(CoinSpecimen.objects.filter(issue=self.issue).count(), 2)
+        self.assertEqual(HelperGoal.objects.get(issue=self.issue).quantity, 3)
+
+    def test_trip_permissions_and_bounds(self):
+        self.join()
+        h = HelperHold.objects.create(helper=self.helper, issue=self.issue, quantity=2)
+        url = self.path+"?mode=trip"
+        data = dict(action="pack", version=self.guest.get(url).context["version"])
+        data.update({f"row_{h.pk}": "1", f"go_{h.pk}": "on", f"qty_{h.pk}": "3"})
+        self.assertContains(self.guest.post(url, data), "Нельзя взять больше")
+        h.refresh_from_db()
+        self.assertFalse(h.trip)
+        self.helper.role = "observer"
+        self.helper.save()
+        self.assertEqual(self.guest.post(url, data).status_code, 403)
+        self.assertEqual(self.guest.get(url).status_code, 403)

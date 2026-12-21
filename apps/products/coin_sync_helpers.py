@@ -47,6 +47,8 @@ def index(user, lock=False):
             issues[code] = issue
             key = "g:" + code if prefix == "g" else f"h:{row.helper.public_id}:{code}"
             values[key] = row.quantity
+            if prefix == "h" and row.trip:
+                values[key] = [row.quantity, row.trip, row.packed]
     return dict(values=values, issues=issues)
 
 
@@ -77,6 +79,10 @@ def resolve(user, target):
             scopes.update(value["scope"])
             uids.add(uid)
         else:
+            if kind == "h" and isinstance(value, list):
+                require(len(value) == 3 and type(value[0]) is int and type(value[1]) is int and
+                        0 < value[1] <= value[0] and type(value[2]) is bool, STALE)
+                value = value[0]
             require(type(value) is int and (0 if kind == "g" else 1) <= value <= 999999999, STALE)
             if kind == "h":
                 require("p:" + parts[1] in values, STALE)
@@ -140,7 +146,11 @@ def write(user, home, package, before):
             continue
         model, query = (HelperGoal, dict(owner=user)) if parts[0] == "g" else (
             HelperHold, dict(helper=people[parts[1]]))
-        model.objects.update_or_create(**query, issue_id=ids[parts[-1]], defaults={"quantity": value})
+        defaults = dict(quantity=value)
+        if model is HelperHold:
+            qty, trip, packed = value if isinstance(value, list) else (value, 0, False)
+            defaults = dict(quantity=qty, trip=trip, packed=packed)
+        model.objects.update_or_create(**query, issue_id=ids[parts[-1]], defaults=defaults)
     require(index(user)["values"] == values, STALE)
     return backup.name
 
@@ -177,6 +187,8 @@ def count(snapshots):
 def describe(value, profile, names):
     if value is None:
         return "Нет записи"
+    if isinstance(value, list):
+        return f"{value[0]} шт. · в поездку {value[1]} · " + ("упаковано" if value[2] else "не упаковано")
     if not profile:
         return str(value) if value else "Без ограничений"
     role = CoinHelper.Role(value["role"]).label
@@ -217,7 +229,7 @@ def plan(user, home, users, remote):
                          issue=None if profile else issues[parts[-1]], removed=removed,
                          local=describe(left.get(key), profile, names),
                          server=describe(right.get(key), profile, names),
-                         holds=[(issues[k.split(":")[-1]], left.get(k, 0), right.get(k, 0)) for k in group[1:]]))
+                         holds=[(issues[k.split(":")[-1]], describe(left.get(k), False, names), describe(right.get(k), False, names)) for k in group[1:]]))
     return dict(rows=rows, counts=counts, base=sync.digest(old),
                 before={s: sync.digest(snapshots[s]) for s in SIDES}, snapshots=snapshots)
 

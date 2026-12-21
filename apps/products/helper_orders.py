@@ -10,7 +10,7 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_http_methods
 
-from . import helper_batches
+from . import helper_batches, helper_trip
 from .models import CoinHelper, CoinIssueWish, CoinSpecimen, HelperGoal, HelperHold
 
 
@@ -69,7 +69,10 @@ def change(request, helper, issue, action):
     if goal and count > old and total > goal:
         return HttpResponse("Уже отложено нужное количество. Обновите список.", status=409)
     if count:
-        HelperHold.objects.update_or_create(helper=helper, issue=issue, defaults={"quantity": count})
+        defaults = {"quantity": count}
+        if current and current.trip > count:
+            defaults.update(trip=count, packed=False)
+        HelperHold.objects.update_or_create(helper=helper, issue=issue, defaults=defaults)
     elif current:
         current.delete()
     if request.headers.get("X-Requested-With") == "XMLHttpRequest":
@@ -85,7 +88,7 @@ def change(request, helper, issue, action):
 @require_http_methods(["GET", "POST"])
 def report(request):
     if request.method == "POST":
-        return helper_batches.submit(request, "receive")
+        return helper_batches.submit(request, "trip" if request.POST.get("action") == "trip" else "receive")
     owner = request.user
     owned = CoinSpecimen.objects.filter(owner=owner, issue_id=OuterRef("issue_id"),
         sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False)
@@ -111,6 +114,7 @@ def report(request):
         h.total = totals[h.issue_id]
         h.shared = people[h.issue_id] > 1
         h.excess = bool(h.goal and h.total > h.goal)
+    trips = helper_trip.groups(owner, rows)
     filters = []
     for key, label, choice in [
         ("helper", "Помощник", lambda h: (h.helper_id, h.helper.name)),
@@ -133,5 +137,5 @@ def report(request):
     batch = helper_batches.snapshot(owner, "receive", {
         str(h.pk): helper_batches.hold_state(h) for h in page})
     return render(request, "coins/helper_report.html", dict(
-        report_tab=True, helpers=helpers, filters=filters, query=params.urlencode(),
+        report_tab=True, trips=trips, helpers=helpers, filters=filters, query=params.urlencode(),
         count=sum(h.quantity for h in rows), page=page, batch=batch))

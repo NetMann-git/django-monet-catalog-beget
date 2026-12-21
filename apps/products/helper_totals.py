@@ -56,13 +56,13 @@ def display(value):
     return str(value)
 
 
-def summary(helper, issues):
+def summary(helper, issues, field="quantity"):
     prefix = "issue__coin_type__denomination__"
     system = prefix + "currency_system__"
-    rows = (HelperHold.objects.filter(helper=helper, issue__in=issues, quantity__gt=0)
-            .order_by().values_list(system+"pk", system+"slug", system+"name",
+    rows = (HelperHold.objects.filter(helper=helper, issue__in=issues)
+            .filter(**{field + "__gt": 0}).order_by().values_list(system+"pk", system+"slug", system+"name",
                                     system+"period__country__name", system+"period__name",
-                                    prefix+"name").annotate(total=Sum("quantity")))
+                                    prefix+"name").annotate(total=Sum(field)))
     groups = {}
     count = 0
     for pk, slug, name, country, period, denom, qty in rows:

@@ -1,0 +1,21 @@
+{% if trips %}
+<h2>Собираются в гости</h2>
+<p>Планы целиком, независимо от фильтров. Сверьте упакованные монеты перед приёмом. Если привезли часть, используйте таблицу ниже.</p>
+{% for t in trips %}
+<section class="mh-box">
+<h3>{{ t.helper.name }} · привезёт {{ t.planned }} шт.</h3>
+{% for h in t.items %}
+<div class="mh-line">
+<span>{{ h.period.country.name }} · {{ h.denom.name }} · {{ h.issue.year|default:"—" }} {{ h.issue.mint }} · {{ h.issue.title }} {{ h.issue.variety }}{% if not h.wanted %} · Нет в «Хочу»{% endif %}</span>
+<b>{{ h.trip }} шт. · {% if h.packed %}Упаковано{% else %}В планах{% endif %}</b>
+</div>
+{% endfor %}
+{% if t.packed %}
+<form method="post">{% csrf_token %}
+<input type="hidden" name="batch" value="{{ t.batch }}">
+<button class="mh-btn" name="action" value="trip">Принять упакованные · {{ t.packed }} шт.</button>
+</form>
+{% endif %}
+</section>
+{% endfor %}
+{% endif %}

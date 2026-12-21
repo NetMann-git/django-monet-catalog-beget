@@ -10,6 +10,7 @@
 {% for message in messages %}<p role="status" class="hb-message {{ message.tags }}">{{ message }}</p>{% endfor %}
 {% localize off %}
 <div class="mh">
+{% include "coins/_helper_arrivals.html" %}
 <div class="mh-line">{% for h in helpers %}<a class="mh-chip" href="?helper={{ h.pk }}">{{ h.name }} · {{ h.amount }} шт.</a>{% endfor %}</div>
 <form class="mh-box" method="get">
 <div class="mh-grid">

@@ -23,7 +23,7 @@ def snapshot(owner, mode, rows):
 
 
 def hold_state(h):
-    return [h.helper_id, h.issue_id, h.quantity, h.wanted, h.goal]
+    return [h.helper_id, h.issue_id, h.quantity, h.wanted, h.goal, h.trip, h.packed]
 
 
 def wish_snapshot(owner, rows):
@@ -39,7 +39,7 @@ def read_count(value):
     return int(value)
 
 
-def receive(request, chosen, states, token, wishes, goals):
+def receive(request, chosen, states, token, wishes, goals, trip=False):
     owner = request.user
     if HelperReceipt.objects.filter(token=token).exists():
         raise InvalidBatch("Эта партия уже принята. Повторных экземпляров не создано.")
@@ -53,7 +53,7 @@ def receive(request, chosen, states, token, wishes, goals):
         hold.goal = goals.get(issue, 1)
         if states[str(hold.pk)] != hold_state(hold):
             raise InvalidBatch(STALE)
-        n = read_count(request.POST.get(f"take_{hold.pk}", ""))
+        n = hold.trip if trip else read_count(request.POST.get(f"take_{hold.pk}", ""))
         if not 1 <= n <= hold.quantity:
             raise InvalidBatch("Количество должно быть от 1 до остатка у помощника.")
         amounts[issue] += n
@@ -70,7 +70,9 @@ def receive(request, chosen, states, token, wishes, goals):
                                   source=f"Помощник · {hold.helper.name}") for _ in range(n))
         hold.quantity -= n
         if hold.quantity:
-            hold.save(update_fields=["quantity"])
+            hold.trip = max(0, hold.trip - n)
+            hold.packed = False
+            hold.save(update_fields=["quantity", "trip", "packed"])
         else:
             hold.delete()
     CoinSpecimen.objects.bulk_create(coins, batch_size=100)
@@ -91,18 +93,27 @@ def apply(request, mode):
     owner = request.user
     uid, token, states = signing.loads(request.POST.get("batch", ""), salt="helper.317." + mode)
     chosen = request.POST.getlist("chosen")
+    if mode == "trip":
+        chosen = [key for key, state in states.items() if state[6]]
     if uid != owner.pk or len(set(chosen)) != len(chosen) or not set(chosen) <= states.keys():
         raise InvalidBatch(STALE)
     if not chosen:
         raise InvalidBatch("Выберите хотя бы одну строку.")
-    ids = {states[k][1] for k in chosen} if mode == "receive" else {int(k) for k in chosen}
+    ids = {states[k][1] for k in chosen} if mode in ("receive", "trip") else {int(k) for k in chosen}
     get_user_model().objects.select_for_update().get(pk=owner.pk)
+    if mode == "trip":
+        from .models import CoinHelper
+        helper = CoinHelper.objects.select_for_update().filter(owner=owner, pk=states[chosen[0]][0]).first()
+        current = {str(h.pk): [h.quantity, h.trip, h.packed] for h in
+                   HelperHold.objects.select_for_update().filter(helper=helper, trip__gt=0)}
+        if not helper or current != {k: [v[2], v[5], v[6]] for k, v in states.items()}:
+            raise InvalidBatch(STALE)
     wishes = {w.issue_id: w for w in CoinIssueWish.objects.select_for_update().filter(
         owner=owner, issue_id__in=ids).order_by("pk")}
     goals = dict(HelperGoal.objects.select_for_update().filter(
         owner=owner, issue_id__in=ids).order_by("pk").values_list("issue_id", "quantity"))
-    if mode == "receive":
-        return receive(request, chosen, states, token, wishes, goals)
+    if mode in ("receive", "trip"):
+        return receive(request, chosen, states, token, wishes, goals, mode == "trip")
     count = 0 if request.POST.get("unlimited") == "1" else read_count(request.POST.get("quantity", ""))
     for issue in sorted(ids):
         if issue not in wishes or states[str(issue)] != [wishes[issue].pk, goals.get(issue, 1)]:

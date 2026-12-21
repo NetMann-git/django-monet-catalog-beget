@@ -769,6 +769,18 @@ class SyncApiTests(TestCase):
         self.assertEqual(progress.context["stage"], "wishes")
         return self.unified(self.unified(progress))
 
+    def test_trip_sync(self):
+        self.helpers_setup()
+        self.hold.trip = 2
+        self.hold.save()
+        self.sync_helpers(self.unified())
+        self.assertEqual(self.site[2][0]["trip"], 2)
+        self.site[2][0]["packed"] = True
+        self.sync_helpers(self.unified())
+        self.hold.refresh_from_db()
+        self.assertTrue(self.hold.packed)
+        self.assertEqual(self.hold.quantity, 3)
+
     def test_helpers_round_trip(self):
         self.helpers_setup()
         preview = self.unified()

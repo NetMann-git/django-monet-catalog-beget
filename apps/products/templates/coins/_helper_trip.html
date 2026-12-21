@@ -1,0 +1,37 @@
+{% load l10n static %}
+{% localize off %}
+<h1>Собираюсь в гости</h1>
+<section class="mh-box">
+<div class="mh-line"><strong>Беру · {{ planned.count }} шт.</strong><span class="mh-chip">Упаковано · {{ packed }}</span></div>
+{% if planned.count %}<progress style="width:100%;accent-color:#155b54" value="{{ packed }}" max="{{ planned.count }}" aria-label="Упаковано"></progress>{% endif %}
+{% for c in planned.currencies %}
+<div class="mh-line"><span>{{ c.title }} {{ c.scope }} · {{ c.count }} шт.</span><b>{{ c.amount|default:"Без суммы" }}</b></div>
+{% if c.missing %}<small>Без суммы · {{ c.missing }} шт.</small>{% endif %}
+{% endfor %}
+</section>
+{% if error %}<p role="alert">{{ error }}</p>{% elif request.GET.saved %}<p role="status">Список сохранён. Владелец видит изменения.</p>{% endif %}
+{% if page.object_list %}
+<p>Отметьте, что берёте, и сохраните список. Владелец сможет принять одной кнопкой только упакованные монеты.</p>
+<form method="post" id="trip324">{% csrf_token %}
+<input type="hidden" name="action" value="pack"><input type="hidden" name="version" value="{{ version }}">
+{% for h in page %}
+<section class="mh-box">
+<input type="hidden" name="row_{{ h.pk }}" value="1">
+<strong>{{ h.denom.currency_system.period.country.name }} · {{ h.denom.name }} · {{ h.issue.year|default:"—" }} {{ h.issue.mint }}</strong>
+<div>{{ h.issue.title }} {{ h.issue.variety }}</div>
+<div class="mh-line">
+<label><input type="checkbox" name="go_{{ h.pk }}"{% if h.trip %} checked{% endif %}> Беру</label>
+<label><input type="number" inputmode="numeric" name="qty_{{ h.pk }}" min="1" max="{{ h.quantity }}" value="{{ h.trip|default:h.quantity }}" style="width:6em" aria-label="Количество"> из {{ h.quantity }}</label>
+<label><input type="checkbox" name="bag_{{ h.pk }}"{% if h.packed %} checked{% endif %}> Упаковано</label>
+</div></section>
+{% endfor %}
+<div style="position:sticky;bottom:0;background:white;padding:10px 0"><button class="mh-btn" style="width:100%">Сохранить список</button></div>
+</form>
+{% if page.has_other_pages %}
+<nav class="mh-line">{% if page.has_previous %}<a href="?mode=trip&page={{ page.previous_page_number }}">← Назад</a>{% endif %}
+{{ page.number }} / {{ page.paginator.num_pages }}
+{% if page.has_next %}<a href="?mode=trip&page={{ page.next_page_number }}">Далее →</a>{% endif %}</nav>
+{% endif %}
+<script src="{% static 'products/js/helper-trip.js' %}?v=324" defer></script>
+{% else %}<p>Сначала отложите монеты в погодовке.</p>{% endif %}
+{% endlocalize %}

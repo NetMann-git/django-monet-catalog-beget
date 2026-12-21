@@ -26,6 +26,8 @@ class CoinHelper(models.Model):
 
 
 class HelperHold(models.Model):
+    trip = models.PositiveIntegerField(default=0)
+    packed = models.BooleanField(default=False)
     quantity = models.PositiveIntegerField(default=1)
     helper = models.ForeignKey(CoinHelper, on_delete=models.CASCADE, db_column="coinhelper_id")
     issue = models.ForeignKey("CoinIssue", on_delete=models.CASCADE, db_column="coinissue_id")
