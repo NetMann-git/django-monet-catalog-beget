@@ -6,6 +6,8 @@
 <link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=313">
 <script defer src="{% static 'products/js/coin-helpers.js' %}?v=315"></script>
 {% if role %}
+<link rel="stylesheet" href="{% static 'products/css/coin-guide.css' %}?v=321">
+<script defer src="{% static 'products/js/coin-guide.js' %}?v=321"></script>
 <link rel="stylesheet" href="{% static 'products/css/helper-check.css' %}?v=320">
 {% if check_mode %}<script defer src="{% static 'products/js/helper-check.js' %}?v=320"></script>{% endif %}
 <link rel="stylesheet" href="{% static 'products/css/helper-gallery.css' %}?v=319">
@@ -33,6 +35,10 @@
 {% if check_mode %}{% include "coins/_helper_check.html" %}{% else %}{% include "coins/_helper_years.html" %}{% endif %}
 {% endif %}</main>
 {% if active %}
+<dialog id="cg-dialog" class="cg" aria-labelledby="cg-title">
+<header><strong id="cg-title">Где смотреть?</strong><button type="button" id="cg-close" aria-label="Закрыть" autofocus>×</button></header>
+{% include "coins/_guide_view.html" %}
+</dialog>
 <dialog id="hg" aria-labelledby="hg-title" aria-describedby="hg-note">
   <header><strong id="hg-title"></strong><button type="button" id="hg-close" autofocus aria-label="Закрыть">×</button></header>
   <div id="hg-view"><img alt=""><span role="status" hidden>Не удалось загрузить фото</span></div>

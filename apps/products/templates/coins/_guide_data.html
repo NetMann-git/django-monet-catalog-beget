@@ -1,0 +1,3 @@
+{% load l10n %}
+{% for photo in photos %}<span hidden data-photo="{{ photo.url }}" data-key="{{ photo.key }}" data-side="{{ photo.label }}" data-credit="{{ photo.credit|default:'' }}"
+{% for field,xy in photo.guides.items %}data-{{ field }}="{{ xy.0|unlocalize }},{{ xy.1|unlocalize }}"{% endfor %}></span>{% endfor %}

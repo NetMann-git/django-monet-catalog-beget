@@ -55,7 +55,10 @@
 <img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit }}</small>{% endif %}</a>
 {% empty %}Фото периода пока нет{% endfor %}
 </div>
-{% if group.photos %}<small>Фото периода · дата на монете может отличаться</small>{% endif %}
+{% if group.photos %}
+<div class="cg-open">{% include "coins/_guide_data.html" with photos=group.photos %}
+<button type="button" aria-haspopup="dialog">Где смотреть?</button></div>
+<small>Фото периода · дата на монете может отличаться</small>{% endif %}
 <div class="hy-coins">
 {% for item in group.coins %}
 <div class="hy-slot" data-mint="m{{ item.mint }}" data-id="{{ item.id }}" data-own="{{ item.own }}" data-total="{{ item.total }}" data-goal="{{ item.goal }}">

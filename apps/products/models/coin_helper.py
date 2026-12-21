@@ -50,3 +50,12 @@ class HelperReceipt(models.Model):
     owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
     created_at = models.DateTimeField(auto_now_add=True)
     quantity = models.PositiveIntegerField()
+
+
+class CoinPhotoGuide(models.Model):
+    owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    coin_type = models.ForeignKey("CoinType", on_delete=models.CASCADE)
+    points = models.JSONField(default=dict)
+
+    class Meta:
+        unique_together = [("owner", "coin_type")]

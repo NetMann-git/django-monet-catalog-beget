@@ -5,6 +5,7 @@ from urllib.parse import urlencode
 from django.db.models import Q
 
 from .helper_orders import goals, holds
+from .coin_guides import annotate, settings_for
 from .coin_photos import COMBINED_PHOTO_SIDE, coin_photos
 from .models import CoinType
 
@@ -94,7 +95,8 @@ def build(request, helper, issues, writer):
     mints = set()
     types = CoinType.objects.filter(pk__in={r["coin_type_id"] for r in rows}).select_related(
         "denomination__currency_system").in_bulk()
-    photos = {pk: gallery(coin, current) for pk, coin in types.items()}
+    custom = settings_for(helper.owner_id, types)
+    photos = {pk: annotate(coin, gallery(coin, current), custom) for pk, coin in types.items()}
     for row in rows:
         number = row["catalog_number"] or row["coin_type__catalog_number"]
         title = row["title"] or row["coin_type__title"]

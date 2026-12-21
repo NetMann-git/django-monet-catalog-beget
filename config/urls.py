@@ -12,6 +12,7 @@ from apps.home.coin_home import coin_home
 from apps.products import coin_collection, coin_directory
 from apps.products import coin_helpers
 from apps.products import helper_orders
+from apps.products import coin_guides
 from apps.products.coin_sync_ui import synchronize
 from apps.products.coin_sync_api import endpoint as collection_sync_endpoint
 from .coin_admin import remove_legacy_admin_sections
@@ -39,6 +40,7 @@ urlpatterns = [
     path('coins/guest/<uuid:code>/', coin_helpers.guest, name='coin_guest'),
     path('coins/collection/sync/', synchronize, name='coin_collection_sync'),
     path('coins/collection/wishes/', coin_collection.wishes, name='coin_collection_wishes'),
+    path('coins/collection/wishes/<int:pk>/guide/', coin_guides.edit, name='coin_guide'),
     path('coins/collection/duplicates/', coin_collection.duplicates, name='coin_collection_duplicates'),
     path('coins/collection/presets/', coin_collection.presets, name='coin_collection_presets'),
     path('coins/collection/summary/', coin_collection.summary, name='coin_collection_summary'),

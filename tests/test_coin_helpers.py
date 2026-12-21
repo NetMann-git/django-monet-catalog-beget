@@ -475,3 +475,33 @@ class HelperTests(TestCase):
         self.helper.regular = False
         self.helper.save()
         self.assertNotContains(self.guest.get(self.path, query), "Выпуск de")
+
+    def test_photo_guide_owner_and_guest(self):
+        import json
+        self.join()
+        coin = self.issue.coin_type
+        coin.catalog_photos = {"obverse": {"path":"coins/germany/euro-2002-2026/km-257-obverse.jpg"}}
+        coin.reverse_image = "coins/back.jpg"
+        coin.save()
+        url = reverse("coin_guide", args=[coin.pk])
+        self.assertContains(self.client.get(reverse("coin_collection_wishes")), url)
+        self.assertContains(self.guest.get(self.path), 'data-year="50,81"')
+        self.assertContains(self.guest.get(self.path), 'data-mint="64,78"')
+        self.assertEqual(self.guest.post(url, {"points":"{}"}).status_code, 302)
+        page = self.client.get(url)
+        path = page.context["photos"][1]["key"]
+        for invalid in ([path, 120, 10], ["other", 50, 50], [path, None, 50]):
+            self.assertEqual(self.client.post(url, {"points":json.dumps({"year":invalid})}).status_code, 400)
+        self.client.post(url, {"points":json.dumps({"year":[path, 24.5, 65]})})
+        self.assertContains(self.guest.get(self.path), 'data-year="24.5,65"')
+        query = dict(mode="check", denom=self.denom.pk, year=2018)
+        self.assertContains(self.guest.get(self.path, query), 'data-year="24.5,65"')
+        self.client.force_login(self.other)
+        self.assertEqual(self.client.get(url).status_code, 404)
+        self.assertEqual(self.client.post(url, {"action":"reset"}).status_code, 404)
+        coin.reverse_image = "coins/new.jpg"
+        coin.save()
+        self.assertNotContains(self.guest.get(self.path), 'data-year="24.5,65"')
+        self.client.force_login(self.owner)
+        self.client.post(url, {"action":"reset"})
+        self.assertContains(self.guest.get(self.path), 'data-year="50,81"')

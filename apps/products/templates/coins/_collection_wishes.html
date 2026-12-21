@@ -30,6 +30,7 @@
                 <td><input class="hb-choice" type="checkbox" form="hb-form" name="chosen" value="{{ issue.pk|unlocalize }}" aria-label="Выбрать {{ issue.coin_type.title }} {{ issue.year }} {{ issue.mint }}"></td>
                 <th scope="row" class="coin-collection__type-cell">
                   {% include "coins/_collection_type_link.html" with photos=row.photos %}
+                  <a href="{% url 'coin_guide' issue.coin_type_id %}">Где смотреть?</a>
                 </th>
                 <td>{{ period.country.name }} · {{ period.name }}</td>
                 <td>{{ issue.year|default_if_none:"—"|unlocalize }}</td>

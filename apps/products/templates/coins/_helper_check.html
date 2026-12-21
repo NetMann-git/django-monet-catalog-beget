@@ -51,7 +51,10 @@
 <a href="{{ photo.url }}" data-face="{{ photo.label }}" aria-haspopup="dialog"{% if photo.side == "edge" and not forloop.first %} class="hg-edge"{% endif %}>
 <img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit }}</small>{% endif %}</a>
 {% empty %}Фото периода пока нет{% endfor %}</div>
-{% if group.photos %}<small>Фото периода · дата на монете может отличаться</small>{% endif %}
+{% if group.photos %}
+<div class="cg-open">{% include "coins/_guide_data.html" with photos=group.photos %}
+<button type="button" aria-haspopup="dialog">Где смотреть?</button></div>
+<small>Фото периода · дата на монете может отличаться</small>{% endif %}
 {% for slot in group.slots %}
 <div class="hc-row hc-s{{ slot.state }}">
 <div><b>{{ slot.mint|default:"Без знака" }}</b>

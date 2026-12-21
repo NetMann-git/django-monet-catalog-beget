@@ -2,6 +2,7 @@
 from collections import defaultdict
 
 from .coin_denominations import denomination_name_order
+from .coin_guides import annotate, settings_for
 from .coin_flags import COUNTRY_FLAGS
 from .coin_periods import period_order
 from .helper_orders import goals, holds
@@ -72,6 +73,7 @@ def build(request, helper, wanted, writer):
         return ctx
 
     groups = {}
+    custom = settings_for(helper.owner_id, catalogue.filter(year=year).values("coin_type_id"))
     for issue in catalogue.filter(year=year).select_related("coin_type__denomination__currency_system").order_by(
             "coin_type__category", "coin_type_id", "title", "variety", "catalog_number", "mint", "pk"):
         coin = issue.coin_type
@@ -79,7 +81,7 @@ def build(request, helper, wanted, writer):
         code = (coin.pk, issue.title, issue.variety, number)
         if code not in groups:
             groups[code] = dict(title=issue.title or coin.title, variety=issue.variety, number=number,
-                                category=coin.get_category_display(), photos=gallery(coin, active.currency_system.period),
+                                category=coin.get_category_display(), photos=annotate(coin, gallery(coin, active.currency_system.period), custom),
                                 slots=[])
         groups[code]["slots"].append(dict(pk=issue.pk, mint=issue.mint.strip(), **status[issue.pk]))
     ctx.update(checked=True, year=year, groups=list(groups.values()))

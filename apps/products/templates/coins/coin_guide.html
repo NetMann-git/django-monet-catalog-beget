@@ -1,0 +1,24 @@
+{% extends "coins/collection_base.html" %}
+{% load static %}
+{% block title %}Где смотреть? · MOONeta{% endblock %}
+{% block extra_head %}{{ block.super }}
+<link rel="stylesheet" href="{% static 'products/css/coin-guide.css' %}?v=321">
+<script defer src="{% static 'products/js/coin-guide.js' %}?v=321"></script>
+{% endblock %}
+{% block content %}
+<a href="{% url 'coin_collection_wishes' %}">← Хочу купить</a>
+<h1>Где смотреть?</h1>
+{% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
+<h2>{{ coin.title }} · {{ coin.catalog_number }}</h2>
+{% if photos %}
+<form class="cg" id="cg-editor" method="post">{% csrf_token %}
+<p>Выберите метку и сторону. Нажмите на центр года или знака двора на снимке. Повторный щелчок перемещает метку. Подсказка действует для всех выпусков этого типа на этом сайте.</p>
+{% include "coins/_guide_data.html" %}
+{% include "coins/_guide_view.html" %}
+<input name="points" type="hidden">
+<div class="cg-controls"><button type="button" id="cg-remove">Убрать метку</button>
+<button type="submit" name="action" value="reset">Вернуть исходные</button>
+<button type="submit" name="action" value="save" id="cg-save" disabled>Сохранить</button></div>
+</form>
+{% else %}<p>Для этого типа в каталоге пока нет снимков.</p>{% endif %}
+{% endblock %}
