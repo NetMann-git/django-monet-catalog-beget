@@ -674,3 +674,25 @@ class HelperTests(TestCase):
         self.assertContains(page, "● Желательно найти")
         self.helper.denominations.remove(self.other_denom)
         self.assertEqual(self.guest.get(self.path+"?priority=3").context["need_count"], 0)
+
+    def test_type_checklist_cell(self):
+        pk = self.issue.pk
+        url = reverse("coin_type", args=[self.issue.coin_type_id])
+        HelperHold.objects.create(helper=self.helper, issue=self.issue, quantity=2)
+        for path in [url, reverse("coin_collection")+"?mode=issues"]:
+            page = self.client.get(path)
+            self.assertTemplateUsed(page, "coins/_collection_cell.html")
+            self.assertContains(page, "У помощника · Андрей × 2")
+        def post(action, count=0):
+            return self.client.post(url, dict(issue=pk, action=action, expected_count=count,
+                                              response="collection_controls"))
+        self.assertContains(post("unwish"), 'aria-pressed="false"')
+        self.assertContains(post("wish"), 'aria-pressed="true"')
+        self.assertFalse(CoinSpecimen.objects.filter(issue=self.issue).exists())
+        self.assertContains(post("add"), "Добавить детали")
+        self.assertContains(post("add"), "Есть · 1 экз.")
+        response = post("add", 1)
+        for label in ["Дубли", "Есть · 2 экз.", "К выпуску", "У помощника", "Подтвердить удаление"]:
+            self.assertContains(response, label)
+        self.assertNotContains(Client().get(url), "У помощника")
+        self.assertEqual(post("unknown").status_code, 400)

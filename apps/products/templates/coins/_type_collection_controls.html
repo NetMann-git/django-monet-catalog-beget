@@ -2,26 +2,7 @@
 <div data-type-collection-controls>
   {% if user.is_authenticated %}
     {% url 'coin_type' issue.coin_type_id as action_url %}
-    {% if issue.owned_count %}
-      <a href="{% url 'coin_collection_issue' issue.pk %}">Есть · {{ issue.owned_count }} экз.</a>
-      <div class="coin-collection__quick-actions coin-collection__type-actions">
-        <form method="post" action="{{ action_url }}">
-          {% csrf_token %}
-          <input type="hidden" name="issue" value="{{ issue.pk|unlocalize }}">
-          <input type="hidden" name="expected_count" value="{{ issue.owned_count|unlocalize }}">
-          <button class="coin-collection__button coin-collection__stepper" type="submit"
-                  title="Добавить экземпляр" aria-label="Добавить экземпляр">+</button>
-        </form>
-        {% include "coins/_collection_remove_specimen.html" with removable_specimens=issue.removable_specimens remove_action_url=action_url remove_issue_id=issue.pk %}
-      </div>
-    {% else %}
-      <form method="post" action="{{ action_url }}">
-        {% csrf_token %}
-        <input type="hidden" name="issue" value="{{ issue.pk|unlocalize }}">
-        <button class="coin-collection__button" type="submit">Добавить</button>
-      </form>
-      <a href="{% url 'coin_collection_issue' issue.pk %}">{% if issue.wanted %}Хочу ✓{% else %}К выпуску{% endif %}</a>
-    {% endif %}
+    {% include "coins/_collection_cell.html" with group=issue.collection_group mode="issues" remove_action_url=action_url remove_issue_id=issue.pk %}
     {% if collection_notice %}<p role="status">{{ collection_notice }}</p>{% endif %}
   {% else %}
     <a href="{% url 'users:login' %}?next={{ request.path|urlencode }}%23issue-{{ issue.pk|unlocalize }}">Войти</a>

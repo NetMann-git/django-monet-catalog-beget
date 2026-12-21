@@ -55,46 +55,7 @@
                     <td>{{ issue.mint|default:"—" }}{% if issue.variety %} · {{ issue.variety }}{% endif %}</td>
                   {% endif %}
                   <td>
-                    {% if group.owned_count %}Есть · {{ group.owned_count }} экз.{% else %}Нет{% endif %}
-                    {% if group.wanted %} · Хочу{% endif %}
-                    {% for hold in group.holds %}<div style="color:#80551b">У помощника · {{ hold.helper.name }} × {{ hold.quantity }}</div>{% endfor %}
-                    {% if group.duplicates %} · Дубли{% endif %}
-                    {% if mode == "issues" %}
-                      <form method="post" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"
-                            class="coin-collection__quick-actions" data-collection-action>
-                        {% csrf_token %}
-                        <input type="hidden" name="issue" value="{{ issue.pk|unlocalize }}">
-                        <input type="hidden" name="expected_count" value="{{ group.owned_count|unlocalize }}">
-                        {% if group.owned_count %}
-                          <button class="coin-collection__button coin-collection__stepper" type="submit" name="action" value="add"
-                                  title="Добавить экземпляр" aria-label="Добавить экземпляр">+</button>
-                        {% else %}
-                          <button class="coin-collection__button" type="submit" name="action" value="add">Добавить</button>
-                        {% endif %}
-                        <button class="coin-collection__button coin-collection__wish" type="submit" name="action"
-                                value="{% if group.wanted %}unwish{% else %}wish{% endif %}"
-                                aria-pressed="{{ group.wanted|yesno:'true,false' }}">Хочу</button>
-                        {% if added_specimen.issue_id == issue.pk %}
-                          <a href="{% url 'coin_collection_specimen' added_specimen.pk %}">Добавить детали</a>
-                        {% endif %}
-                        <a href="{% url 'coin_collection_issue' issue.pk %}">К выпуску</a>
-                      </form>
-                    {% else %}
-                      <details>
-                        <summary>Выпуски ({{ group.issues|length }})</summary>
-                        <ul>
-                          {% for release in group.issues %}
-                            <li>
-                              <a href="{% url 'coin_collection_issue' release.pk %}">
-                                {{ release.year|default_if_none:"Год неизвестен"|unlocalize }}{% if release.mint %} · {{ release.mint }}{% endif %}{% if release.variety %} · {{ release.variety }}{% endif %}
-                              </a>
-                              {% if release.owned_count %} · {{ release.owned_count }} экз.{% endif %}{% if release.wanted %} · Хочу{% endif %}
-                            </li>
-                          {% endfor %}
-                        </ul>
-                      </details>
-                    {% endif %}
-                    {% include "coins/_collection_remove_specimen.html" with removable_specimens=group.removable_specimens checklist_remove=True %}
+                    {% include "coins/_collection_cell.html" %}
                   </td>
                 </tr>
               {% endwith %}

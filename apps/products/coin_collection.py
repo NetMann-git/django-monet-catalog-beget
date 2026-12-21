@@ -442,6 +442,16 @@ def with_specimen_controls(issues, owner):
     ))
 
 
+def attach_type_collection(issues, owner):
+    groups = collection_groups(issues, "issues")
+    helper_orders.attach(groups, owner)
+    attach_specimen_previews([entry for issue in issues for entry in issue.removable_specimens])
+    for group in groups:
+        issue = group["issue"]
+        group["removable_specimens"] = issue.removable_specimens
+        issue.collection_group = group
+
+
 def collection_groups(issues, mode):
     groups = {}
     for issue in issues:
@@ -1187,7 +1197,11 @@ def update_type_collection(request, issue):
         or request.headers.get("X-Collection-Fragment") == "type"
     )
     collection_notice = ""
-    if request.POST.get("action") == "remove_specimen":
+    added = None
+    action = request.POST.get("action", "add")
+    if action in ("wish", "unwish"):
+        set_issue_wish(issue, request.user, wanted=action == "wish")
+    elif action == "remove_specimen":
         form = RemoveSpecimenForm(request.POST)
         if not form.is_valid():
             return HttpResponseBadRequest()
@@ -1202,26 +1216,24 @@ def update_type_collection(request, issue):
             if not fragment:
                 return HttpResponseNotFound()
             collection_notice = "Выбранного экземпляра уже нет в этой строке. Счётчик обновлён."
-    elif "expected_count" in request.POST:
+    elif action == "add":
         try:
-            expected_count = forms.IntegerField(min_value=1, max_value=2**63 - 1).clean(
-                request.POST["expected_count"],
-            )
+            expected_count = ChecklistAction.base_fields["expected_count"].clean(request.POST.get("expected_count"))
         except forms.ValidationError:
             return HttpResponseBadRequest()
-        add_specimen_at_count(issue, request.user, expected_count)
+        added = add_specimen_at_count(issue, request.user, expected_count or 0)
     else:
-        add_first_specimen(issue, request.user)
+        return HttpResponseBadRequest()
     if fragment:
-        return type_collection_fragment(request, issue, collection_notice)
+        return type_collection_fragment(request, issue, collection_notice, added)
     return redirect(reverse("coin_type", args=[issue.coin_type_id]) + f"#issue-{issue.pk}")
 
 
-def type_collection_fragment(request, issue, notice=""):
+def type_collection_fragment(request, issue, notice="", added=None):
     updated_issue = with_specimen_controls(CoinIssue.objects.filter(pk=issue.pk), request.user).get()
-    attach_specimen_previews(updated_issue.removable_specimens)
+    attach_type_collection([updated_issue], request.user)
     response = render(request, "coins/_type_collection_controls.html", {
-        "issue": updated_issue, "collection_notice": notice,
+        "issue": updated_issue, "collection_notice": notice, "added_specimen": added,
     })
     response.headers["X-Collection-Fragment"] = "type"
     return response

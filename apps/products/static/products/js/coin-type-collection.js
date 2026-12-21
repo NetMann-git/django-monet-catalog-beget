@@ -9,11 +9,13 @@ document.addEventListener("submit", async (event) => {
     const table = row.closest(".coin-detail__table");
     const status = row.querySelector("[data-type-collection-status]");
     const data = new URLSearchParams(new FormData(form));
+    if (event.submitter?.name === "action") data.set("action", event.submitter.value);
+    const wishing = ["wish", "unwish"].includes(data.get("action"));
     data.set("response", "collection_controls");
     const removing = data.get("action") === "remove_specimen";
     const specimenField = removing ? form.querySelector('[name="specimen_id"]:checked, input[type="hidden"][name="specimen_id"]') : null;
     const specimenUrl = specimenField?.dataset.specimenUrl;
-    const actionUrl = specimenUrl || form.action;
+    const actionUrl = specimenUrl || form.getAttribute("action");
     if (specimenUrl) data.set("action", "remove");
     controls.setAttribute("aria-busy", "true");
     status.hidden = true;
@@ -54,7 +56,7 @@ document.addEventListener("submit", async (event) => {
         const restoreFocus = controls.contains(document.activeElement);
         controls.replaceWith(replacement);
         if (restoreFocus) {
-            const target = removing && replacement.querySelector("summary");
+            const target = wishing ? replacement.querySelector(".coin-collection__wish") : removing && replacement.querySelector("summary");
             (target || replacement.querySelector("button"))?.focus({preventScroll: true});
         }
         table.scrollTo({left: scrollLeft, top: scrollTop, behavior: "instant"});
