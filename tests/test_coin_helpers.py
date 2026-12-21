@@ -38,10 +38,11 @@ class HelperTests(TestCase):
                                           denomination=name, issuer=country, mint="F")
 
     def issue_link(self):
-        response = self.client.post(self.edit, {"action": "issue"})
+        response = self.client.post(self.edit, {"action": "issue"}, follow=True)
         link = urlsplit(response.context["link"])
         self.assertEqual(link.netloc, "mooneta.ru")
-        self.assertNotContains(self.client.get(self.edit), link.fragment)
+        self.assertContains(self.client.get(self.edit), link.fragment)
+        self.assertNotContains(self.client.get(self.url), link.fragment)
         self.helper.refresh_from_db()
         self.assertNotEqual(self.helper.invite_hash, link.fragment)
         return link
@@ -80,11 +81,13 @@ class HelperTests(TestCase):
         for action in ("issue", "revoke", "save"):
             self.assertEqual(self.client.post(self.edit, {"action": action}).status_code, 404)
 
-    def test_scope_and_one_use(self):
+    def test_scope_and_multiple_devices(self):
         link = self.join()
         stranger = Client()
         replay = stranger.post(link.path, {"action": "join", "invite": link.fragment})
-        self.assertContains(replay, "Вход закрыт")
+        self.assertEqual(replay.status_code, 302)
+        self.assertNotEqual(stranger.cookies["mooneta_guest"].value, self.guest.cookies["mooneta_guest"].value)
+        self.assertContains(stranger.get(self.path), "Выпуск de")
         page = self.guest.get(self.path)
         self.assertContains(page, "Выпуск de")
         self.assertIn("no-store", page["Cache-Control"])
@@ -166,6 +169,45 @@ class HelperTests(TestCase):
         self.join()
         self.assertContains(self.guest.get(self.path), "Выпуск de")
         self.assertNotContains(self.guest.get(self.path + "?list=saved"), "Выпуск de")
+
+    def test_shared_marks_and_revocation(self):
+        old = self.join()
+        phone = Client()
+        join = dict(action="join", invite=old.fragment)
+        self.assertEqual(phone.post(self.path, join).status_code, 302)
+        phone.post(self.path, dict(action="reserve", issue=self.issue.pk))
+        self.assertContains(self.guest.get(self.path+"?list=saved"), "Выпуск de")
+        self.helper.refresh_from_db()
+        self.assertIsNone(self.helper.expires)
+        self.assertEqual(self.issue_link().path, old.path)
+        for browser in (phone, self.guest):
+            self.assertNotContains(browser.get(self.path+"?list=saved"), "Выпуск de")
+            self.assertEqual(browser.post(self.path, dict(action="undo", issue=self.issue.pk)).status_code, 403)
+            self.assertContains(browser.post(self.path, join), "Вход закрыт")
+        link = urlsplit(self.client.get(self.edit).context["link"])
+        for browser in (phone, self.guest):
+            self.assertEqual(browser.post(self.path, dict(action="join", invite=link.fragment)).status_code, 302)
+            self.assertContains(browser.get(self.path+"?list=saved"), "Выпуск de")
+        self.client.post(self.edit, dict(action="revoke"))
+        for browser in (phone, self.guest):
+            self.assertContains(browser.get(self.path), "Вход закрыт")
+            self.assertContains(browser.post(self.path, dict(action="join", invite=link.fragment)), "Вход закрыт")
+        self.assertTrue(self.helper.reserved.filter(pk=self.issue.pk).exists())
+
+    def test_legacy_and_token_separation(self):
+        from apps.products.coin_helpers import digest
+        from secrets import token_urlsafe
+        old = token_urlsafe(32)
+        path = reverse("coin_guest", args=[self.helper.public_id])
+        CoinHelper.objects.update(invite_hash=digest(old), expires=timezone.now()+timedelta(days=1))
+        self.assertEqual(self.guest.post(path, dict(action="join", invite=old)).status_code, 302)
+        self.assertContains(Client().post(path, dict(action="join", invite=old)), "Вход закрыт")
+        self.assertContains(self.guest.get(path), "Выпуск de")
+        link = self.issue_link()
+        self.assertNotContains(self.guest.get(path), "Выпуск de")
+        self.guest.cookies["mooneta_guest"] = link.fragment
+        self.assertNotContains(self.guest.get(path), "Выпуск de")
+        self.assertContains(self.guest.post(path, dict(action="join", invite=self.helper.invite_hash)), "Вход закрыт")
 
     def test_mobile_years_and_mints(self):
         self.join()

@@ -7,8 +7,9 @@ from itertools import groupby
 from django import forms
 from django.conf import settings
 from django.contrib.auth.decorators import login_required
+from django.core import signing
 from django.db import transaction
-from django.db.models import Exists, OuterRef
+from django.db.models import Exists, OuterRef, Q
 from django.http import HttpResponseBadRequest, HttpResponseForbidden, JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
@@ -28,6 +29,32 @@ LIFETIME = timedelta(days=90)
 
 def digest(value):
     return hashlib.sha256(value.encode()).hexdigest()
+
+
+def permanent(helper):
+    # Step 313 grants always have a deadline. Empty fields mean revoked.
+    return helper.expires is None and bool(helper.invite_hash)
+
+
+def signer(helper):
+    # invite_hash is the random generation identifier, never the invitation.
+    return signing.Signer(salt=f"mooneta.helper.315.{helper.public_id}.{helper.invite_hash}",
+                          fallback_keys=[])
+
+
+def invitation(helper):
+    return signer(helper).signature("invite")
+
+
+def device_allowed(helper, cookie):
+    if not permanent(helper):
+        return bool(helper.device_hash and secrets.compare_digest(helper.device_hash, digest(cookie)))
+    if not cookie.isascii() or len(cookie) > 128:
+        return False
+    try:
+        return signer(helper).unsign(cookie).startswith("browser-")
+    except signing.BadSignature:
+        return False
 
 
 def catalogue():
@@ -92,17 +119,15 @@ def manage(request, pk=None):
             current.device_hash = current.invite_hash = ""
             current.expires = None
             if action == "issue":
-                secret = secrets.token_urlsafe(32)
-                current.invite_hash = digest(secret)
-                current.expires = timezone.now() + timedelta(days=7)
-                path = reverse("coin_guest", args=[current.public_id])
-                origin = request.build_absolute_uri("/").rstrip("/") if settings.DEBUG else settings.SITE_URL
-                link = origin.rstrip("/") + path + "#" + secret
+                current.invite_hash = secrets.token_hex(32)
             current.save(update_fields=["invite_hash", "device_hash", "expires"])
-            if not link:
-                return redirect("coin_helper_edit", pk=pk)
+            return redirect("coin_helper_edit", pk=pk)
         else:
             return HttpResponseBadRequest()
+    if current and permanent(current):
+        path = reverse("coin_guest", args=[current.public_id])
+        origin = request.build_absolute_uri("/").rstrip("/") if settings.DEBUG else settings.SITE_URL
+        link = origin.rstrip("/") + path + "#" + invitation(current)
     context = dict(helpers_tab=True, local=settings.DEBUG, link=link, editing=current)
     if editing:
         if form is None:
@@ -115,7 +140,9 @@ def manage(request, pk=None):
     for helper in helpers:
         helper.countries = sorted({d.currency_system.period.country.name for d in helper.denominations.all()})
         helper.status = "Доступ отключён"
-        if helper.expires:
+        if permanent(helper):
+            helper.status = "Постоянная ссылка"
+        elif helper.expires:
             helper.status = ("Срок истёк" if helper.expires <= timezone.now() else
                              "Подключён" if helper.device_hash else "Ожидает входа")
     context["helpers"] = helpers
@@ -138,31 +165,37 @@ def guest_page(request, **context):
 @sensitive_variables()
 @transaction.atomic
 def guest(request, code):
-    qs = CoinHelper.objects.filter(public_id=code, owner__is_active=True, expires__gt=timezone.now())
+    qs = CoinHelper.objects.filter(public_id=code, owner__is_active=True).filter(
+        Q(expires__gt=timezone.now()) | (Q(expires__isnull=True) & ~Q(invite_hash="")))
     helper = (qs.select_for_update() if request.method == "POST" else qs).first()
     action = request.POST.get("action")
     if not helper:
         return guest_page(request, denied=True)
     if request.method == "POST" and action == "join":
         secret = request.POST.get("invite", "")
-        if not helper.invite_hash or not secrets.compare_digest(helper.invite_hash, digest(secret)):
-            return guest_page(request, denied=True)
-        device = secrets.token_urlsafe(32)
-        expiry = timezone.now() + LIFETIME
-        changed = CoinHelper.objects.filter(pk=helper.pk, invite_hash=helper.invite_hash,
-                                             expires__gt=timezone.now()).update(
-            invite_hash="", device_hash=digest(device), expires=expiry)
-        if not changed:
-            return guest_page(request, denied=True)
+        if permanent(helper):
+            if not secret.isascii() or not secrets.compare_digest(secret, invitation(helper)):
+                return guest_page(request, denied=True)
+            device = signer(helper).sign("browser-" + secrets.token_urlsafe(32))
+        else:
+            # Previously issued one-time links keep their original restrictions.
+            if not helper.invite_hash or not secrets.compare_digest(helper.invite_hash, digest(secret)):
+                return guest_page(request, denied=True)
+            device = secrets.token_urlsafe(32)
+            changed = CoinHelper.objects.filter(pk=helper.pk, invite_hash=helper.invite_hash,
+                                                 expires__gt=timezone.now()).update(
+                invite_hash="", device_hash=digest(device), expires=timezone.now() + LIFETIME)
+            if not changed:
+                return guest_page(request, denied=True)
         response = redirect("coin_guest", code=code)
         response.set_cookie(COOKIE, device, max_age=int(LIFETIME.total_seconds()), path=request.path,
                             secure=not settings.DEBUG or request.is_secure(), httponly=True, samesite="Lax")
         return private(response)
-    if not helper.device_hash or not secrets.compare_digest(
-            helper.device_hash, digest(request.COOKIES.get(COOKIE, ""))):
+    if not device_allowed(helper, request.COOKIES.get(COOKIE, "")):
         if request.method == "POST":
             return HttpResponseForbidden()
-        return guest_page(request, join=bool(helper.invite_hash), denied=not helper.invite_hash)
+        return guest_page(request, join=bool(helper.invite_hash), reusable=permanent(helper),
+                          denied=not helper.invite_hash)
     writer = helper.role == CoinHelper.Role.HELPER
     issues = available(helper)
     if request.method == "POST":

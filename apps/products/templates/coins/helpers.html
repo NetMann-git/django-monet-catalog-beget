@@ -3,7 +3,7 @@
 {% block title %}Помощники · Моя коллекция{% endblock %}
 {% block extra_head %}{{ block.super }}
 <link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=313">
-<script defer src="{% static 'products/js/coin-helpers.js' %}?v=313"></script>
+<script defer src="{% static 'products/js/coin-helpers.js' %}?v=315"></script>
 {% endblock %}
 {% block content %}
 <h1>Помощники</h1>
@@ -34,14 +34,16 @@
 <section class="mh-box">
 <div class="mh-line"><h2>{{ editing.name }}</h2><span class="mh-chip">{{ editing.get_role_display }}</span></div>
 {% if link %}
-<p>Скопируйте ссылку сейчас. Повторно она не показывается.</p>
-<div class="mh-line"><input readonly id="mh-url" aria-label="Ссылка приглашения" value="{{ link }}"><button type="button" class="mh-btn" id="mh-copy">Скопировать</button></div>
+<p>Постоянная ссылка · без срока действия. Открывается на нескольких устройствах. Доступ получит каждый, кому передадут ссылку.</p>
+<div class="mh-line"><input readonly id="mh-url" aria-label="Ссылка приглашения" value="{{ link }}"><button type="button" class="mh-btn" id="mh-copy">Скопировать ссылку</button></div>
 {% endif %}
-<p>{% if editing.expires %}{% if editing.device_hash %}Браузер подключён{% else %}Приглашение{% endif %} · срок до {{ editing.expires|date:"d.m.Y H:i" }}{% else %}Доступ отключён{% endif %}</p>
-<p>Ссылка действует 7 дней до первого входа. Затем доступ сохранится в одном браузере на 90 дней. Перевыпуск сразу отключит старый браузер.</p>
+{% if editing.expires %}
+<p>Прежний доступ до {{ editing.expires|date:"d.m.Y H:i" }}. Для входа с нескольких устройств перевыпустите ссылку один раз.</p>
+{% elif not link %}<p>Доступ отключён</p>{% endif %}
+<p>Перевыпуск и отключение закрывают доступ на всех устройствах. Отметки сохраняются.</p>
 <form class="mh-line" method="post" action="{% url 'coin_helper_edit' editing.pk %}">{% csrf_token %}
-<button class="mh-btn" name="action" value="issue" {% if editing.expires %}data-confirm="Отключить старый доступ и создать новую ссылку?"{% endif %}>{% if editing.expires %}Перевыпустить ссылку{% else %}Создать ссылку{% endif %}</button>
-{% if editing.expires %}<button class="mh-btn mh-red" name="action" value="revoke" data-confirm="Сразу отключить доступ? Отметки сохранятся.">Отключить доступ</button>{% endif %}
+<button class="mh-btn" name="action" value="issue" {% if editing.expires or link %}data-confirm="Отключить старый доступ и создать новую ссылку?"{% endif %}>{% if editing.expires or link %}Перевыпустить ссылку{% else %}Создать ссылку{% endif %}</button>
+{% if editing.expires or link %}<button class="mh-btn mh-red" name="action" value="revoke" data-confirm="Сразу отключить доступ? Отметки сохранятся.">Отключить доступ</button>{% endif %}
 </form>
 {% if saved_issues %}<details><summary>Отложено · {{ saved_issues|length }}</summary>
 {% for issue in saved_issues %}<p>{{ issue.issuer }} · {{ issue.title }} · {{ issue.year|default:"—" }} {{ issue.mint }} {{ issue.variety }}</p>{% endfor %}</details>{% endif %}

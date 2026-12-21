@@ -1,4 +1,17 @@
 (() => {
+  if (document.body.classList.contains('mh-guest')) {
+    // A replacement invitation may differ only by its fragment. Force a GET
+    // even on the result page of an old POST, without sending the key in URLs.
+    window.addEventListener('hashchange', () => {
+      if (/^#[A-Za-z0-9_-]{43}$/.test(location.hash)) {
+        const query = location.search ? '' : '?open=1';
+        location.replace(location.pathname + query + location.hash);
+      }
+    });
+    if (!document.querySelector('#mh-join') && location.hash) {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+  }
   const join = document.querySelector('#mh-join');
   if (join) {
     const key = location.hash.slice(1);

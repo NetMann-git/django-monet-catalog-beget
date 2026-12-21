@@ -4,7 +4,7 @@
 <meta name="referrer" content="same-origin">
 <title>Гостевой доступ · MOONeta</title>
 <link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=313">
-<script defer src="{% static 'products/js/coin-helpers.js' %}?v=313"></script>
+<script defer src="{% static 'products/js/coin-helpers.js' %}?v=315"></script>
 {% if role %}
 <link rel="stylesheet" href="{% static 'products/css/helper-years.css' %}?v=314">
 <script defer src="{% static 'products/js/helper-years.js' %}?v=314"></script>
@@ -13,10 +13,10 @@
 <body class="mh-guest"><main class="mh">
 <div class="mh-line"><b class="mh-brand">MOONeta</b><span class="mh-chip">{{ role|default:"Гостевой доступ" }}</span></div>
 {% if denied %}
-<section class="mh-box"><h1>Вход закрыт</h1><p>Откройте список в браузере первого входа или попросите владельца прислать новую ссылку.</p></section>
+<section class="mh-box"><h1>Вход закрыт</h1><p>Откройте полную действующую ссылку от владельца. Если её заменили, попросите новую.</p></section>
 {% elif join %}
 <section class="mh-box"><h1>Приглашение в коллекцию</h1>
-<p>Откройте ссылку в том браузере, которым будете пользоваться. После входа ссылка перестанет действовать.</p>
+{% if reusable %}<p>Эта ссылка работает на разных устройствах. Сохраните исходное сообщение со ссылкой для повторного входа. Не пересылайте её другим людям.</p>{% else %}<p>Откройте ссылку в том браузере, которым будете пользоваться. После входа ссылка перестанет действовать.</p>{% endif %}
 <form method="post" id="mh-join">{% csrf_token %}
 <input type="hidden" name="invite">
 <button class="mh-btn" name="action" value="join" disabled>Открыть список</button>
