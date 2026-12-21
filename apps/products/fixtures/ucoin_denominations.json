@@ -6193,5 +6193,40 @@
         "source": "https://en.ucoin.net/catalog/?country=spain&period=194"
       }
     ]
+  },
+  {
+    "country_slug": "norway",
+    "period_slug": "ucoin-57",
+    "currency": {
+      "slug": "norwegian-krone",
+      "name": "Норвежская крона"
+    },
+    "denominations": [
+      {
+        "slug": "50-ore",
+        "name": "50 эре",
+        "source": "https://en.ucoin.net/catalog/?country=norway&period=57"
+      },
+      {
+        "slug": "1-krone",
+        "name": "1 крона",
+        "source": "https://en.ucoin.net/catalog/?country=norway&period=57"
+      },
+      {
+        "slug": "5-kroner",
+        "name": "5 крон",
+        "source": "https://en.ucoin.net/catalog/?country=norway&period=57"
+      },
+      {
+        "slug": "10-kroner",
+        "name": "10 крон",
+        "source": "https://en.ucoin.net/catalog/?country=norway&period=57"
+      },
+      {
+        "slug": "20-kroner",
+        "name": "20 крон",
+        "source": "https://en.ucoin.net/catalog/?country=norway&period=57"
+      }
+    ]
   }
 ]
