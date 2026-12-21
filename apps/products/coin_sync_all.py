@@ -5,6 +5,7 @@ from django.conf import settings
 from django.core.cache import cache
 from django.utils import timezone
 
+from . import coin_sync_helpers as helpers
 from . import coin_sync_photos as photos
 from . import coin_sync_wishes as wishes
 from .coin_backup import require
@@ -40,13 +41,13 @@ def summary(report, rows):
     return result
 
 
-def success(request, state, pair, count, messages, applied, wanted):
+def success(request, state, pair, count, messages, applied, wanted, helper_count):
     home = settings.MOONETA_SYNC_CLIENT_DIR
     sync.save(home / "baseline.json", dict(users=state["users"], pair=pair))
     when = timezone.localtime().strftime("%d.%m.%Y %H:%M")
     sync.save(home / "last-complete.json", dict(users=state["users"], time=when))
     response = panel(request, messages=messages, applied=applied,
-                     message=f"Коллекция актуальна. Экземпляров · {len(pair['local']['specimens'])}. Фото · {count}. Хочу купить · {wanted}.")
+                     message=f"Коллекция актуальна. Экземпляров · {len(pair['local']['specimens'])}. Фото · {count}. Хочу купить · {wanted}. Помощники · {helper_count}.")
     response["X-Last-Sync"] = when
     return response
 
@@ -79,10 +80,14 @@ def combined(request, state, key, prefix, verified):
             require(set(index) == {r["sync_uuid"] for r in pair[side]["specimens"]}, STALE)
         rows, equal, blocked = project(actual, report)
         wishlist = wishes.plan(user, home, users, remote)
-        if not rows and not blocked and sync.identical(pair) and not wishlist["rows"] and not wishlist["duplicates"]:
+        helper_plan = helpers.plan(user, home, users, remote)
+        if not helper_plan["rows"] and not rows and not blocked and sync.identical(pair) and not wishlist["rows"] and not wishlist["duplicates"]:
             wishes.save_common(home, users, wishlist["pair"])
-            return success(request, state, pair, equal, [], False, wishlist["common"])
+            helpers.checkpoint(home, users, helper_plan["snapshots"])
+            return success(request, state, pair, equal, [], False, wishlist["common"],
+                           helpers.count(helper_plan["snapshots"]))
         wishlist.pop("pair")
+        helper_plan.pop("snapshots")
         cards = []
         for i, row in enumerate(rows):
             card = dict(row, field=f"photo{i}")
@@ -90,8 +95,8 @@ def combined(request, state, key, prefix, verified):
                 card["pc_image"] = photos.encode(photos.source(user, spec(row, "local"), True))
                 card["site_image"] = remote("photo_get", item=spec(row, "server"), thumb=True)["image"]
             cards.append(card)
-        data = dict(snaps=snaps, report=report, rows=rows, wishlist=wishlist, fingerprint=sync.digest(actual))
-        return advance("confirm", data, unified=True, report=report, cards=cards, wishlist=wishlist,
+        data = dict(helper_plan=helper_plan, snaps=snaps, report=report, rows=rows, wishlist=wishlist, fingerprint=sync.digest(actual))
+        return advance("confirm", data, helper_plan=helper_plan, unified=True, report=report, cards=cards, wishlist=wishlist,
                        summary=summary(report, rows), equal=equal, blocked=blocked,
                        conflicts=sum(bool(r["local"] and r["server"]) for r in rows),
                        deferred=sum(bool(r.get("defer")) for r in report["rows"]))
@@ -110,8 +115,9 @@ def combined(request, state, key, prefix, verified):
                 continue
             require(choice in SIDES and row[choice], "Выберите источник для каждой фотографии.")
             selected.append((row, choice))
-        work = wishes.prepare(request, home, users, remote, data["wishlist"])
-        has_wishes = any(p["changes"] for p in work["packages"].values())
+        helper_work = helpers.prepare(request, home, users, remote, data["helper_plan"])
+        work = wishes.prepare(request, home, users, remote, data["wishlist"], helper_work)
+        has_wishes = any(wishes.changed(p) for p in work["packages"].values())
         changed = any(p["updates"] or p["incoming"] for p in packages.values())
         if changed:
             sync.execute(user, "local", packages["local"])
@@ -165,9 +171,17 @@ def combined(request, state, key, prefix, verified):
         wish_count = len(wanted["local"].keys() ^ wanted["server"].keys())
         wish_count += sum(any(len(wanted[s][k]["ids"]) != 1 for s in SIDES)
                           for k in wanted["local"].keys() & wanted["server"].keys())
+        final = helpers.pair(user, remote)
+        for side in SIDES:
+            planned = data["work"]["packages"][side]["helpers"]
+            if "target" in planned:
+                require(final[side]["values"] == planned["target"]["values"], helpers.STALE)
+            else:
+                require(sync.digest(final[side]) == planned["before"], helpers.STALE)
+        matched = helpers.checkpoint(home, users, final)
         wishes.save_common(home, users, wanted)
-        if not rows and not blocked and sync.identical(pair) and not wish_count:
-            return success(request, state, pair, equal, messages, applied, len(wanted["local"]))
+        if not rows and not blocked and sync.identical(pair) and not wish_count and matched:
+            return success(request, state, pair, equal, messages, applied, len(wanted["local"]), helpers.count(final))
         remaining = without_photos(dict(base_local=state["pair"]["local"],
                                         base_server=state["pair"]["server"], **pair))
         report = sync.reconcile(remaining)
@@ -175,7 +189,7 @@ def combined(request, state, key, prefix, verified):
                     for r in report["rows"])
         return panel(request, applied=applied, messages=messages,
                      message=f"Остались различия. Экземпляры · {count}. Фото · {len(rows)}. "
-                             f"Заблокировано фото · {blocked}. Повторите сверку.")
+                             f"Заблокировано фото · {blocked}. " + ("" if matched else "Есть различия у помощников. ") + "Повторите сверку.")
     else:
         require(False, STALE)
     total = len(data["selected"])

@@ -1,0 +1,18 @@
+<h3>Помощники и заявки</h3>
+<p>Ссылки остаются на сайте выдачи. Для нового помощника на Beget создайте ссылку в его карточке. Удаление помощника закроет доступ и удалит его отметки. Удаление количества или отметки не удаляет экземпляры.</p>
+{% for row in helper_plan.rows %}
+<article>
+<b>{{ row.label }}{% if row.issue %} · {{ row.issue.issuer }} · {{ row.issue.title }} · {{ row.issue.year }} {{ row.issue.mint }} {{ row.issue.variety }} {{ row.issue.catalog_number }}{% endif %}</b>
+<div style="overflow-wrap:anywhere">ПК · {{ row.local }}<br>Beget · {{ row.server }}</div>
+{% if row.holds %}<details><summary>Отложено по выпускам · {{ row.holds|length }}</summary>
+{% for issue,pc,site in row.holds %}<p>{{ issue.issuer }} · {{ issue.title }} · {{ issue.year }} {{ issue.mint }} {{ issue.variety }} · ПК {{ pc }} / Beget {{ site }}</p>{% endfor %}</details>{% endif %}
+{% if row.kind == "g" and row.removed %}<small>Снятие настройки вернёт количество по умолчанию. Отметка «Хочу» выбирается отдельно.</small>{% endif %}
+<label>{% if row.removed %}Подтвердите удаление или восстановление{% elif not row.source %}Различия на обеих сторонах{% else %}Направление{% endif %}
+<select name="{{ row.field }}" required>
+{% if not row.source %}<option value="">Выберите решение</option>{% endif %}
+{% if row.source != "server" %}<option value="local">{% if row.removed and row.local == "Нет записи" %}Удалить на Beget{% else %}С ПК на Beget{% endif %}</option>{% endif %}
+{% if row.source != "local" %}<option value="server">{% if row.removed and row.server == "Нет записи" %}Удалить на ПК{% else %}С Beget на ПК{% endif %}</option>{% endif %}
+<option value="skip">Отложить</option>
+</select></label>
+</article>
+{% endfor %}

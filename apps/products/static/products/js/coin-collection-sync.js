@@ -122,7 +122,7 @@
         const {done, total} = token.dataset;
         bar.max = Number(total) + 3;
         bar.value = next === 'wishes' ? 1 : Number(done) + 2;
-        status.textContent = next === 'wishes' ? 'Хочу купить…' : next === 'verify' ? 'Итоговая проверка…' : 'Фото · ' + done + ' из ' + total;
+        status.textContent = next === 'wishes' ? 'Желания и помощники…' : next === 'verify' ? 'Итоговая проверка…' : 'Фото · ' + done + ' из ' + total;
         data.set('token', token.value);
         action = next;
       }

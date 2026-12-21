@@ -729,3 +729,184 @@ class SyncApiTests(TestCase):
         self.assertTrue(CoinIssueWish.objects.filter(owner=self.user, issue=self.issue).exists())
         self.assertEqual(self.pc.get().image, self.picture("black"))
         self.assertEqual(self.read()["notes"], self.server["notes"])
+
+    def helpers_setup(self):
+        from django.db import transaction
+        from apps.products.models import (CoinHelper, HelperGoal, HelperHold, Country,
+                                          CurrencySystem, Period, Denomination)
+        self.web_setup()
+        country = Country.objects.create(name="Россия", slug="ru")
+        period = Period.objects.create(country=country, name="Период", slug="coin-1")
+        system = CurrencySystem.objects.create(period=period, name="Рубль", slug="rub")
+        self.denom = Denomination.objects.create(currency_system=system, name="Рубль", slug="one")
+        self.tables = (CoinHelper, CoinHelper.denominations.through, HelperHold, HelperGoal)
+        from apps.products.models import CoinIssueWish
+        self.tables += (CoinIssueWish,)
+        self.site = [[] for model in self.tables]
+
+        def transport(key, **data):
+            with transaction.atomic():
+                for model in reversed(self.tables):
+                    model.objects.all().delete()
+                for model, records in zip(self.tables, self.site):
+                    model.objects.bulk_create([model(**r) for r in records])
+                result = self.remote(key, **data)
+                self.site = [list(m.objects.values()) for m in self.tables]
+                transaction.set_rollback(True)
+                return result
+
+        hook = patch(CLI + ".remote", side_effect=transport)
+        hook.start()
+        self.addCleanup(hook.stop)
+        self.person = CoinHelper.objects.create(owner=self.user, name="Родственник", role="helper",
+                                               invite_hash="a"*64, regular=True, commemorative=False)
+        self.person.denominations.add(self.denom)
+        self.hold = HelperHold.objects.create(helper=self.person, issue=self.issue, quantity=3)
+        self.goal = HelperGoal.objects.create(owner=self.user, issue=self.issue, quantity=0)
+
+    def sync_helpers(self, preview, **kwargs):
+        progress = self.unified(preview, **kwargs)
+        self.assertEqual(progress.context["stage"], "wishes")
+        return self.unified(self.unified(progress))
+
+    def test_helpers_round_trip(self):
+        self.helpers_setup()
+        preview = self.unified()
+        self.assertContains(preview, "Родственник")
+        self.assertNotContains(preview, "a"*64)
+        self.assertContains(self.sync_helpers(preview), "Помощники · 1")
+        self.assertEqual(self.site[0][0]["public_id"], self.person.public_id)
+        self.assertEqual(self.site[0][0]["invite_hash"], "")
+        self.assertEqual(self.site[1][0]["denomination_id"], self.denom.pk)
+        self.assertEqual(self.site[3][0]["quantity"], 0)
+        self.site[0][0]["invite_hash"] = "b"*64
+        self.site[2][0]["quantity"] = 6
+        self.person.name = "Анна"
+        self.person.save()
+        self.goal.quantity = 9
+        self.goal.save()
+        self.assertContains(self.sync_helpers(self.unified()), "Коллекция актуальна")
+        self.hold.refresh_from_db()
+        self.assertEqual(self.hold.quantity, 6)
+        self.assertEqual(self.site[0][0]["name"], "Анна")
+        self.assertEqual(self.site[0][0]["invite_hash"], "b"*64)
+        self.assertEqual(self.site[3][0]["quantity"], 9)
+        self.assertTrue(list((self.home/"backups").glob("before-helpers-*.json")))
+        self.assertContains(self.unified(), "Коллекция актуальна")
+
+    def test_helper_conflict_skip_and_deletion(self):
+        self.helpers_setup()
+        self.sync_helpers(self.unified())
+        self.hold.quantity = 4
+        self.hold.save()
+        self.site[2][0]["quantity"] = 5
+        preview = self.unified()
+        self.assertEqual(preview.context["helper_plan"]["counts"]["choices"], 1)
+        self.assertContains(self.unified(self.unified(preview, helper0="skip")), "Остались различия")
+        self.assertContains(self.sync_helpers(self.unified(), helper0="server"), "Коллекция актуальна")
+        self.hold.refresh_from_db()
+        self.assertEqual(self.hold.quantity, 5)
+        self.person.delete()
+        preview = self.unified()
+        self.assertContains(preview, "Удалить на Beget")
+        self.assertContains(self.sync_helpers(preview, helper0="local"), "Помощники · 0")
+        self.assertFalse(self.site[0])
+        self.assertFalse(self.site[2])
+
+    def test_helper_stale_and_private(self):
+        self.helpers_setup()
+        preview = self.unified()
+        self.hold.quantity = 7
+        self.hold.save()
+        rejected = self.web.post(self.url, dict(device=self.key, mode="all", stage="confirm",
+                                                token=preview.context["token"]))
+        self.assertContains(rejected, "Помощники или заявки изменились")
+        self.assertFalse(self.site[0])
+        self.assertEqual(self.post(self.key, action="helper_index", username="other").status_code, 409)
+        snapshot = self.post(self.key, action="helper_index", username="admin")
+        self.assertNotContains(snapshot, "invite_hash")
+        self.assertNotContains(snapshot, "device_hash")
+        self.assertNotContains(snapshot, "a"*64)
+
+    def test_server_helper_new_and_stale_after_confirm(self):
+        self.helpers_setup()
+        self.site = [list(m.objects.values()) for m in self.tables]
+        self.person.delete()
+        self.goal.delete()
+        step = self.unified(self.unified())
+        self.site[2][0]["quantity"] = 8
+        rejected = self.web.post(self.url, dict(device=self.key, mode="all", stage="wishes",
+                                                token=step.context["token"]))
+        self.assertContains(rejected, "Помощники или заявки изменились")
+        self.assertFalse(self.tables[0].objects.exists())
+        self.assertContains(self.sync_helpers(self.unified()), "Коллекция актуальна")
+        self.assertEqual(self.tables[2].objects.get().quantity, 8)
+        self.assertEqual(self.tables[0].objects.get().invite_hash, "")
+
+    def test_helper_catalog_mismatch_ticket_and_owner(self):
+        from apps.products import coin_sync_helpers as helpers, coin_sync_wishes as wishes
+        from copy import deepcopy
+        self.helpers_setup()
+        original = helpers.index(self.user)
+        target = deepcopy(original)
+        uid = "p:" + str(self.person.public_id)
+        target["values"][uid]["scope"] = ["no/such/catalog/entry"]
+        package = dict(before=wishes.sync.digest(wishes.index(self.user)), changes=[],
+                       helpers=dict(before=wishes.sync.digest(original), target=target))
+        rejected = self.post(self.key, action="wish_check", username="admin", package=package)
+        self.assertEqual(rejected.status_code, 409)
+        target["values"][uid]["scope"] = original["values"][uid]["scope"]
+        target["values"][uid]["name"] = "Изменение"
+        answer = self.post(self.key, action="wish_check", username="admin", package=package)
+        ticket = answer.json()["ticket"]
+        target["values"][uid]["name"] = "Подмена"
+        self.assertEqual(self.post(self.key, action="wish_apply", username="admin",
+                                   package=package, ticket=ticket).status_code, 409)
+        self.person.refresh_from_db()
+        self.assertEqual(self.person.name, "Родственник")
+        other = get_user_model().objects.create_user(username="second")
+        with self.assertRaises(CommandError):
+            helpers.resolve(other, original)
+
+    def test_helper_deleted_on_server_versus_local_increase(self):
+        self.helpers_setup()
+        self.sync_helpers(self.unified())
+        self.hold.quantity = 9
+        self.hold.save()
+        self.site[:3] = [[], [], []]
+        preview = self.unified()
+        self.assertEqual(preview.context["helper_plan"]["counts"]["choices"], 1)
+        self.assertContains(self.sync_helpers(preview, helper0="local"), "Коллекция актуальна")
+        self.assertEqual(self.site[2][0]["quantity"], 9)
+
+    def test_helper_settings_conflict(self):
+        self.helpers_setup()
+        self.sync_helpers(self.unified())
+        self.person.role = "observer"
+        self.person.save()
+        self.site[0][0]["commemorative"] = True
+        preview = self.unified()
+        self.assertEqual(preview.context["helper_plan"]["counts"]["choices"], 1)
+        self.sync_helpers(preview, helper0="local")
+        self.assertEqual(self.site[0][0]["role"], "observer")
+        self.assertFalse(self.site[0][0]["commemorative"])
+
+    def test_helpers_with_wishes_and_specimen(self):
+        from apps.products.models import CoinIssueWish
+        self.helpers_setup()
+        CoinIssueWish.objects.create(owner=self.user, issue=self.issue)
+        self.server["notes"] = "Изменение с сайта"
+        preview = self.unified()
+        done = self.sync_helpers(preview, wish0="keep")
+        self.assertContains(done, "Коллекция актуальна")
+        self.assertEqual(self.read()["notes"], self.server["notes"])
+        self.assertEqual(self.site[4][0]["issue_id"], self.issue.pk)
+        self.assertEqual(self.site[3][0]["quantity"], 0)
+        self.site[4].clear()
+        self.site[2].clear()
+        self.site[3].clear()
+        done = self.sync_helpers(self.unified(), wish0="remove", helper0="server", helper1="server")
+        self.assertContains(done, "Коллекция актуальна")
+        self.assertFalse(CoinIssueWish.objects.filter(owner=self.user).exists())
+        self.assertFalse(self.person.reserved.exists())
+        self.assertTrue(CoinSpecimen.objects.filter(pk=self.coin.pk).exists())

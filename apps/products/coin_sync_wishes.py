@@ -6,6 +6,7 @@ from django.contrib.auth import get_user_model
 from django.core import signing
 from django.db import transaction
 
+from . import coin_sync_helpers as helpers
 from .coin_backup import require, write_archive
 from .coin_collection import ISSUE_PERIOD
 from .management.commands import sync_coin_collection as sync
@@ -49,6 +50,8 @@ def matches(issues):
 
 
 def check(user, package, lock=False):
+    if "helpers" in package:
+        helpers.check(user, package["helpers"], lock)
     current = index(user, lock)
     require(sync.digest(current) == package["before"], STALE)
     changes = package["changes"]
@@ -73,6 +76,9 @@ def apply(user, home, package):
     backups.mkdir(mode=0o700, parents=True, exist_ok=True)
     path = backups / f"before-wishes-{uuid4()}.zip"
     write_archive(path, user)
+    helper_backup = None
+    if "target" in package.get("helpers", {}):
+        helper_backup = helpers.write(user, home, package["helpers"], helpers.index(user))
     for change in package["changes"]:
         code = identity(change["issue"])
         fields = dict(owner=user, issue_id=change["pk"])
@@ -83,7 +89,7 @@ def apply(user, home, package):
             CoinIssueWish.objects.filter(**fields).delete()
             expected.remove(code)
     require(set(index(user)) == expected, STALE)
-    return dict(backup=path.name, count=len(package["changes"]))
+    return dict(backup=path.name, count=len(package["changes"]), helper_backup=helper_backup)
 
 
 def api(user, home, data, auth_hash):
@@ -147,7 +153,11 @@ def plan(user, home, users, remote):
                 before={s: sync.digest(pair[s]) for s in SIDES})
 
 
-def prepare(request, home, users, remote, plan):
+def changed(package):
+    return bool(package["changes"] or "target" in package.get("helpers", {}))
+
+
+def prepare(request, home, users, remote, plan, helper_work=None):
     require(plan["base"] == sync.digest(sorted(previous(home, users))), STALE)
     pair = read_pair(request.user, remote)
     require(all(sync.digest(pair[s]) == plan["before"][s] for s in SIDES), STALE)
@@ -163,10 +173,13 @@ def prepare(request, home, users, remote, plan):
         side = row["target"] if choice == "keep" else row["source"]
         packages[side]["changes"].append(dict(issue=row["issue"], wanted=choice == "keep",
                                              pk=plan["found"][side][row["code"]]))
+    if helper_work:
+        for side in SIDES:
+            packages[side]["helpers"] = helper_work[side]
     ticket = None
-    if packages["local"]["changes"]:
+    if changed(packages["local"]):
         check(request.user, packages["local"])
-    if packages["server"]["changes"]:
+    if changed(packages["server"]):
         ticket = remote("wish_check", package=packages["server"])["ticket"]
     return dict(packages=packages, ticket=ticket)
 
@@ -175,14 +188,19 @@ def execute(user, home, users, remote, work):
     packages = work["packages"]
     pair = read_pair(user, remote)
     require(all(sync.digest(pair[s]) == packages[s]["before"] for s in SIDES), STALE)
+    if "helpers" in packages["local"]:
+        fresh = helpers.pair(user, remote)
+        require(all(sync.digest(fresh[s]) == packages[s]["helpers"]["before"] for s in SIDES), helpers.STALE)
     messages = []
     for side, label in (("server", "Beget"), ("local", "ПК")):
         package = packages[side]
-        if not package["changes"]:
+        if not changed(package):
             continue
         if side == "server":
             result = remote("wish_apply", package=package, ticket=work["ticket"])
         else:
             result = apply(user, home, package)
+        if result.get("helper_backup"):
+            messages.append(f"Помощники · {label} · копия {result['helper_backup']}")
         messages.append(f"Хочу купить · {label} · изменений {result['count']}. Копия: {result['backup']}")
     return messages

@@ -92,6 +92,10 @@ def endpoint(request):
     try:
         data = json.loads(request.body, object_pairs_hook=unique_keys)
         action = data["action"]
+        if action == "helper_index":
+            from .coin_sync_helpers import index
+            require(data["username"] == user.get_username(), "Другой владелец помощников.")
+            return reply(helpers=index(user))
         if action.startswith("wish_"):
             from .coin_sync_wishes import api
             return reply(**api(user, private_dir(), data, auth["hash"]))
