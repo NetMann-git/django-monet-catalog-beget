@@ -936,3 +936,9 @@ KM# 74, KM# 75 и KM# 76 относятся к коллекционным мон
 В разделе /coins/poland/coin-63/ добавлены 23 регулярных и 285 юбилейных типов, 544 записей о выпусках и 616 изображений.
 
 Данные в apps/products/data/poland-third-republic-1990-2026.json, фотографии в media/coins/poland/third-republic-1990-2026/.
+
+## Шаг 308 · Польша › Третья Республика (Переход) › 1990–1994
+
+В разделе /coins/poland/coin-109/ добавлены 2 регулярных и 12 юбилейных типов, 14 записей о выпусках и 28 фотографий.
+
+Данные в apps/products/data/poland-transition-1990-1994.json, фотографии в media/coins/poland/transition-1990-1994/.

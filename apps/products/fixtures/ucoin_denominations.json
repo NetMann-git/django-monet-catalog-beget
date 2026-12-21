@@ -6398,5 +6398,35 @@
         "source": "https://en.ucoin.net/catalog/?country=poland&period=63"
       }
     ]
+  },
+  {
+    "country_slug": "poland",
+    "period_slug": "ucoin-109",
+    "currency": {
+      "slug": "old-polish-zloty",
+      "name": "Польский злотый (до деноминации)"
+    },
+    "denominations": [
+      {
+        "slug": "50-zlotych",
+        "name": "50 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=109"
+      },
+      {
+        "slug": "100-zlotych",
+        "name": "100 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=109"
+      },
+      {
+        "slug": "10000-zlotych",
+        "name": "10 000 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=109"
+      },
+      {
+        "slug": "20000-zlotych",
+        "name": "20 000 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=109"
+      }
+    ]
   }
 ]
