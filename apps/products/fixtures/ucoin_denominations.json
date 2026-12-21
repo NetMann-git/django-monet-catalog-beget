@@ -6543,5 +6543,65 @@
         "source": "https://en.ucoin.net/catalog/?country=poland&period=110"
       }
     ]
+  },
+  {
+    "country_slug": "poland",
+    "period_slug": "ucoin-163",
+    "currency": {
+      "slug": "interwar-polish-zloty",
+      "name": "Польский злотый (Вторая Республика)"
+    },
+    "denominations": [
+      {
+        "slug": "1-grosz",
+        "name": "1 грош",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      },
+      {
+        "slug": "2-grosze",
+        "name": "2 гроша",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      },
+      {
+        "slug": "5-groszy",
+        "name": "5 грошей",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      },
+      {
+        "slug": "10-groszy",
+        "name": "10 грошей",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      },
+      {
+        "slug": "20-groszy",
+        "name": "20 грошей",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      },
+      {
+        "slug": "50-groszy",
+        "name": "50 грошей",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      },
+      {
+        "slug": "1-zloty",
+        "name": "1 злотый",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      },
+      {
+        "slug": "2-zlote",
+        "name": "2 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      },
+      {
+        "slug": "5-zlotych",
+        "name": "5 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      },
+      {
+        "slug": "10-zlotych",
+        "name": "10 злотых",
+        "source": "https://en.ucoin.net/catalog/?country=poland&period=163"
+      }
+    ]
   }
 ]

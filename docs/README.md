@@ -954,3 +954,9 @@ KM# 74, KM# 75 и KM# 76 относятся к коллекционным мон
 В разделе /coins/poland/coin-110/ добавлены 12 регулярных типов, 14 записей о выпусках и 24 фотографии.
 
 Данные в apps/products/data/poland-republic-1949.json, фотографии в media/coins/poland/republic-1949/.
+
+## Шаг 311 · Польша › Вторая Республика › 1919–1939
+
+В разделе /coins/poland/coin-163/ добавлены 25 регулярных и 5 юбилейных типов, 90 записей о выпусках и 60 фотографий.
+
+Данные в apps/products/data/poland-second-republic-1919-1939.json, фотографии в media/coins/poland/second-republic-1919-1939/.
