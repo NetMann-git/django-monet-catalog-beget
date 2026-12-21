@@ -27,6 +27,7 @@ from .constants import AVAILABILITY_SOLD
 from .coin_denominations import denomination_name_order
 from .coin_periods import period_order
 from .coin_photos import coin_face_cover
+from . import helper_orders
 from .models import CoinCollectionPreset, CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenExchange, CoinSpecimenPhoto, CoinType, Country, Period, Product
 
 from .specimen_listing import can_list_specimen, create_specimen_listing
@@ -631,6 +632,7 @@ def index(request):
             "rows": rows, "entry_suggestion_query": suggestion_query,
         })
     page = Paginator(visible, 40).get_page(request.GET.get("page"))
+    helper_orders.attach(page, request.user)
     attach_collection_covers(page)
     specimens_by_issue = {}
     release_ids = {issue.pk for group in page for issue in group["issues"] if issue.owned_count}
@@ -680,6 +682,8 @@ def wishes(request):
     issues = CoinIssue.objects.filter(coin_type__isnull=False)
     invalid_purchase = None
     if request.method == "POST":
+        if request.POST.get("action") == "helper_goal":
+            return helper_orders.set_goal(request)
         form = WishCollectionAction(request.POST)
         if not form.is_valid():
             return HttpResponseBadRequest()
@@ -717,6 +721,7 @@ def wishes(request):
         return render(request, "coins/_collection_suggestions.html", {"rows": rows})
     page = Paginator(issues, 40).get_page(params.get("page"))
     rows = [{"issue": issue} for issue in page]
+    helper_orders.attach(rows, request.user)
     for row in rows:
         issue_pk = row["issue"].pk
         row["purchase_form"] = (

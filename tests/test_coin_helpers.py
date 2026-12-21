@@ -7,7 +7,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from apps.products.models import (
-    CoinHelper, CoinIssue, CoinSpecimen, CoinType, Country, CurrencySystem, Denomination, Period,
+    CoinHelper, CoinIssueWish, HelperGoal, HelperHold, CoinIssue, CoinSpecimen, CoinType, Country, CurrencySystem, Denomination, Period,
 )
 
 
@@ -20,6 +20,8 @@ class HelperTests(TestCase):
         self.url = reverse("coin_helpers")
         self.denom, self.issue = self.catalog("Германия", "de", "1 евро", 2018)
         self.other_denom, self.hidden = self.catalog("Польша", "pl", "2 злотых", 2021)
+        for issue in (self.issue, self.hidden):
+            CoinIssueWish.objects.create(owner=self.owner, issue=issue)
         self.held = CoinIssue.objects.create(coin_type=self.issue.coin_type, year=2020, title="Уже есть")
         self.coin = CoinSpecimen.objects.create(owner=self.owner, issue=self.held,
                                                notes="секрет", storage_location="личный сейф")
@@ -62,7 +64,7 @@ class HelperTests(TestCase):
         page = self.client.get(self.url+"?new=1")
         self.assertContains(page, "Германия")
         self.assertContains(page, "Польша")
-        values = dict(action="save", name="Мария", role="observer")
+        values = dict(action="save", name="Мария", role="observer", regular="on")
         self.assertContains(self.client.post(self.url, values), "хотя бы один номинал")
         self.assertEqual(CoinHelper.objects.count(), 1)
         values["denominations"] = [self.denom.pk, self.other_denom.pk]
@@ -112,7 +114,7 @@ class HelperTests(TestCase):
 
     def test_live_role_and_scope(self):
         self.join()
-        self.client.post(self.edit, dict(action="save", role="observer", name="Андрей",
+        self.client.post(self.edit, dict(action="save", role="observer", regular="on", name="Андрей",
                                          denominations=[self.other_denom.pk]))
         page = self.guest.get(self.path)
         self.assertContains(page, "Выпуск pl")
@@ -156,7 +158,7 @@ class HelperTests(TestCase):
         self.assertNotContains(page, "Недоступный выпуск")
         self.assertContains(page, "Выпуск de")
         CoinSpecimen.objects.create(owner=self.owner, issue=self.issue)
-        self.assertNotContains(self.guest.get(self.path), "Выпуск de")
+        self.assertContains(self.guest.get(self.path), "Выпуск de")
 
     def test_marks_are_independent(self):
         self.join()
@@ -167,7 +169,8 @@ class HelperTests(TestCase):
         self.edit = reverse("coin_helper_edit", args=[second.pk])
         self.guest = Client()
         self.join()
-        self.assertContains(self.guest.get(self.path), "Выпуск de")
+        self.assertNotContains(self.guest.get(self.path), "Выпуск de")
+        self.assertContains(self.guest.get(self.path + "?list=covered"), "Выпуск de")
         self.assertNotContains(self.guest.get(self.path + "?list=saved"), "Выпуск de")
 
     def test_shared_marks_and_revocation(self):
@@ -211,7 +214,8 @@ class HelperTests(TestCase):
 
     def test_mobile_years_and_mints(self):
         self.join()
-        create = CoinIssue.objects.create
+        def create(**kwargs):
+            CoinIssueWish.objects.create(owner=self.owner, issue=CoinIssue.objects.create(**kwargs))
         typ = self.issue.coin_type
         create(coin_type=typ, year=2018, title=self.issue.title, mint="A — Берлин")
         create(coin_type=typ, year=2018, title=self.issue.title, mint="F", variety="Вариант")
@@ -232,7 +236,7 @@ class HelperTests(TestCase):
                                             name=f"{value} евро", slug=str(value))
             self.helper.denominations.add(d)
             typ = CoinType.objects.create(denomination=d, title=d.name, category="1")
-            CoinIssue.objects.create(coin_type=typ, year=2019, title=d.name)
+            CoinIssueWish.objects.create(owner=self.owner, issue=CoinIssue.objects.create(coin_type=typ, year=2019, title=d.name))
         page = self.guest.get(self.path, {"denom": d.pk})
         self.assertEqual([i.name for i in page.context["denoms"]], ["1 евро", "2 евро", "10 евро"])
         self.assertEqual(page.context["active"], d)
@@ -258,3 +262,65 @@ class HelperTests(TestCase):
         self.assertNotContains(self.guest.get(self.path), 'id="hy-actions"')
         self.assertEqual(mark(self.issue).status_code, 403)
         self.assertFalse(self.helper.reserved.exists())
+
+    def quantity(self, expected, quantity):
+        return self.guest.post(self.path, dict(action="quantity", issue=self.issue.pk,
+                               expected=expected, quantity=quantity), HTTP_X_REQUESTED_WITH="XMLHttpRequest")
+
+    def test_goal_and_conflicts(self):
+        self.join()
+        url = reverse("coin_collection_wishes")
+        self.assertContains(self.client.get(url), "Помощникам")
+        def set_goal(n):
+            self.assertEqual(self.client.post(url, dict(action="helper_goal", quantity=n,
+                                                         issue=self.issue.pk)).status_code, 302)
+        set_goal(3)
+        second = CoinHelper.objects.create(owner=self.owner, name="Второй")
+        HelperHold.objects.create(helper=second, issue=self.issue, quantity=2)
+        self.assertContains(self.guest.get(self.path), "Осталось 1")
+        self.assertEqual(self.quantity(0, 1).json()["total"], 3)
+        self.assertEqual(self.quantity(1, 2).status_code, 409)
+        self.assertEqual(self.quantity(0, 1).status_code, 409)
+        set_goal(0)
+        self.assertEqual(self.quantity(1, 8).json()["quantity"], 8)
+        self.assertEqual(self.quantity(8, 7).json()["total"], 9)
+        set_goal(1)
+        self.assertEqual(self.quantity(7, 6).status_code, 200)
+        report = reverse("coin_helper_report")
+        page = self.client.get(report, {"helper": second.pk})
+        self.assertEqual(page.context["count"], 2)
+        self.assertContains(page, "Несколько помощников")
+        self.assertContains(page, "Сверх заявки")
+        self.assertContains(self.client.get(reverse("coin_collection")), "У помощника")
+        self.client.force_login(self.other)
+        self.assertNotContains(self.client.get(report), "Второй")
+        self.assertEqual(self.client.post(url, dict(action="helper_goal", quantity=42,
+                                                   issue=self.issue.pk)).status_code, 404)
+
+    def test_wish_scope_images_and_delete(self):
+        self.join()
+        typ = self.issue.coin_type
+        typ.obverse_image = "coins/a.jpg"
+        typ.reverse_image = "coins/b.jpg"
+        typ.save()
+        page = self.guest.get(self.path)
+        for label in ("coins/a.jpg", "coins/b.jpg", "Фото периода"):
+            self.assertContains(page, label)
+        typ.category = "2"
+        typ.save()
+        self.helper.commemorative = False
+        self.helper.save()
+        self.assertEqual(self.quantity(0, 1).status_code, 404)
+        self.helper.commemorative = True
+        self.helper.save()
+        self.assertNotContains(self.guest.get(self.path+"?kind=1"), "Выпуск de")
+        self.assertEqual(self.quantity(0, 1).status_code, 200)
+        CoinIssueWish.objects.filter(owner=self.owner).delete()
+        self.assertNotContains(self.guest.get(self.path+"?list=saved"), "Выпуск de")
+        self.assertEqual(self.quantity(1, 2).status_code, 404)
+        self.assertContains(self.client.get(reverse("coin_helper_report")), "Нет в «Хочу»")
+        self.assertEqual(self.client.post(self.edit, {"action":"delete"}).status_code, 400)
+        self.client.post(self.edit, dict(action="delete", confirm=self.helper.public_id))
+        self.assertContains(self.guest.get(self.path), "Вход закрыт")
+        self.assertFalse(HelperHold.objects.exists())
+        self.assertTrue(CoinSpecimen.objects.filter(pk=self.coin.pk).exists())

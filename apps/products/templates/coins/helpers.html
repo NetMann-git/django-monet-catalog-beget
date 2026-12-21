@@ -11,7 +11,7 @@
 <div class="mh">
 {% if local %}<p class="mh-note">Локальная проверка. Для родственника создайте приглашение на mooneta.ru. Помощники не синхронизируются между ПК и сервером.</p>{% endif %}
 {% if not form %}
-<div class="mh-line"><div><h2>Гостевой доступ</h2><p>Покажите близким, какие выпуски ещё нужно найти.</p></div>
+<div class="mh-line"><div><h2>Гостевой доступ</h2><p>Покажите близким, какие монеты из «Хочу» нужно найти.</p></div>
 <a class="mh-btn" href="?new=1">＋ Добавить помощника</a></div>
 <section class="mh-grid">
 {% for h in helpers %}
@@ -19,12 +19,12 @@
 <div class="mh-line"><span class="mh-chip">{{ h.get_role_display }}</span><small>{{ h.status }}</small></div>
 <h2>{{ h.name }}</h2>
 <p>{{ h.countries|join:", " }}</p>
-<p>Номиналы · {{ h.denominations.all|length }} &nbsp; Отложено · {{ h.reserved.all|length }}</p>
+<p>Номиналы · {{ h.denominations.all|length }} &nbsp; Отложено · {{ h.amount|default:0 }}</p>
 {% if h.expires %}<small>Срок до {{ h.expires|date:"d.m.Y H:i" }}</small>{% endif %}
 <p><a href="{% url 'coin_helper_edit' h.pk %}">Доступ и отметки →</a></p>
 </article>
 {% empty %}
-<article class="mh-box"><h3>Наблюдатель</h3><p>Видит недостающие выпуски в выбранных разделах каталога.</p></article>
+<article class="mh-box"><h3>Наблюдатель</h3><p>Видит выпуски из «Хочу» в выбранных разделах каталога.</p></article>
 <article class="mh-box"><h3>Помощник</h3><p>Может также отметить, какие монеты уже отложил для вас.</p></article>
 {% endfor %}
 </section>
@@ -45,8 +45,12 @@
 <button class="mh-btn" name="action" value="issue" {% if editing.expires or link %}data-confirm="Отключить старый доступ и создать новую ссылку?"{% endif %}>{% if editing.expires or link %}Перевыпустить ссылку{% else %}Создать ссылку{% endif %}</button>
 {% if editing.expires or link %}<button class="mh-btn mh-red" name="action" value="revoke" data-confirm="Сразу отключить доступ? Отметки сохранятся.">Отключить доступ</button>{% endif %}
 </form>
-{% if saved_issues %}<details><summary>Отложено · {{ saved_issues|length }}</summary>
-{% for issue in saved_issues %}<p>{{ issue.issuer }} · {{ issue.title }} · {{ issue.year|default:"—" }} {{ issue.mint }} {{ issue.variety }}</p>{% endfor %}</details>{% endif %}
+<details><summary style="color:#a12727">Удалить помощника</summary>
+<p>Доступ на всех устройствах и все отметки этого помощника будут удалены. Для сохранения отметок выберите «Отключить доступ».</p>
+<form method="post">{% csrf_token %}<input type="hidden" name="confirm" value="{{ editing.public_id }}">
+<button class="mh-btn mh-red" name="action" value="delete" data-confirm="Удалить помощника и его отметки без возможности отмены?">Подтвердить удаление</button></form></details>
+{% if saved_issues %}<details><summary>Отложено выпусков · {{ saved_issues|length }}</summary>
+{% for hold in saved_issues %}{% with issue=hold.issue %}<p>{{ hold.quantity }} шт. · {{ issue.issuer }} · {{ issue.title }} · {{ issue.year|default:"—" }} {{ issue.mint }} {{ issue.variety }}</p>{% endwith %}{% endfor %}</details>{% endif %}
 </section>
 {% endif %}
 <form method="post" class="mh-box">{% csrf_token %}
@@ -55,7 +59,13 @@
 <label>Имя или псевдоним{{ form.name }}{{ form.name.errors }}</label>
 <label>Роль{{ form.role }}{{ form.role.errors }}</label>
 </div>
-<p>Наблюдатель видит список недостающих выпусков. Помощник также может ставить и снимать свои отметки «Отложил».</p>
+<p>Наблюдатель видит выбранные выпуски из «Хочу». Помощник также может ставить и снимать свои отметки «Отложил».</p>
+{{ form.non_field_errors }}
+<fieldset><legend>Вид чекана</legend>
+<label>{{ form.regular }} Регулярный чекан</label>
+<label>{{ form.commemorative }} Юбилейные монеты</label>
+</fieldset>
+<p>Количество для всех помощников задаётся в <a href="{% url 'coin_collection_wishes' %}">«Хочу купить»</a>. По умолчанию нужен один экземпляр.</p>
 <h3>Страны, периоды и номиналы</h3>
 <p>Раскройте страну для точного выбора или отметьте все её номиналы. Будут доступны только выбранные номиналы.</p>
 {{ form.denominations.errors }}

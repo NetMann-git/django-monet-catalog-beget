@@ -57,6 +57,7 @@
                   <td>
                     {% if group.owned_count %}Есть · {{ group.owned_count }} экз.{% else %}Нет{% endif %}
                     {% if group.wanted %} · Хочу{% endif %}
+                    {% for hold in group.holds %}<div style="color:#80551b">У помощника · {{ hold.helper.name }} × {{ hold.quantity }}</div>{% endfor %}
                     {% if group.duplicates %} · Дубли{% endif %}
                     {% if mode == "issues" %}
                       <form method="post" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"

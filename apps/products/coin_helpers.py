@@ -9,8 +9,8 @@ from django.conf import settings
 from django.contrib.auth.decorators import login_required
 from django.core import signing
 from django.db import transaction
-from django.db.models import Exists, OuterRef, Q
-from django.http import HttpResponseBadRequest, HttpResponseForbidden, JsonResponse
+from django.db.models import Q, Sum
+from django.http import HttpResponseBadRequest, HttpResponseForbidden
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import timezone
@@ -18,10 +18,10 @@ from django.views.decorators.cache import never_cache
 from django.views.decorators.debug import sensitive_post_parameters, sensitive_variables
 from django.views.decorators.http import require_http_methods
 
-from . import helper_years
+from . import helper_years, helper_orders
 from .coin_denominations import denomination_name_order
 from .coin_periods import period_order
-from .models import CoinHelper, CoinIssue, CoinSpecimen, Denomination
+from .models import CoinHelper, CoinIssue, Denomination
 
 COOKIE = "mooneta_guest"
 LIFETIME = timedelta(days=90)
@@ -68,7 +68,13 @@ class AccessForm(forms.ModelForm):
 
     class Meta:
         model = CoinHelper
-        fields = ("name", "role", "denominations")
+        fields = ("name", "role", "regular", "commemorative", "denominations")
+
+    def clean(self):
+        data = super().clean()
+        if not (data.get("regular") or data.get("commemorative")):
+            raise forms.ValidationError("Выберите хотя бы один вид чекана.")
+        return data
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -115,6 +121,11 @@ def manage(request, pk=None):
                 helper = form.save()
                 return redirect("coin_helper_edit", pk=helper.pk)
             editing = True
+        elif current and action == "delete":
+            if request.POST.get("confirm") != str(current.public_id):
+                return HttpResponseBadRequest()
+            current.delete()
+            return redirect("coin_helpers")
         elif current and action in ("issue", "revoke"):
             current.device_hash = current.invite_hash = ""
             current.expires = None
@@ -135,8 +146,8 @@ def manage(request, pk=None):
         selected = {str(v) for v in form["denominations"].value() or []}
         context.update(form=form, countries=tree(selected))
         if current:
-            context["saved_issues"] = current.reserved.order_by("-year", "pk")
-    helpers = list(owned.prefetch_related("denominations__currency_system__period__country", "reserved"))
+            context["saved_issues"] = current.helperhold_set.select_related("issue").order_by("-issue__year", "pk")
+    helpers = list(owned.annotate(amount=Sum("helperhold__quantity")).prefetch_related("denominations__currency_system__period__country"))
     for helper in helpers:
         helper.countries = sorted({d.currency_system.period.country.name for d in helper.denominations.all()})
         helper.status = "Доступ отключён"
@@ -150,9 +161,9 @@ def manage(request, pk=None):
 
 
 def available(helper):
-    active = CoinSpecimen.objects.filter(owner_id=helper.owner_id, issue_id=OuterRef("pk"),
-                                        sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False)
-    return CoinIssue.objects.filter(coin_type__denomination__in=helper.denominations.all()).filter(~Exists(active))
+    kinds = [key for key, enabled in (("1", helper.regular), ("2", helper.commemorative)) if enabled]
+    return CoinIssue.objects.filter(coin_type__denomination__in=helper.denominations.all(),
+                                    coin_type__category__in=kinds, collection_wishes__owner_id=helper.owner_id)
 
 
 def guest_page(request, **context):
@@ -199,23 +210,12 @@ def guest(request, code):
     writer = helper.role == CoinHelper.Role.HELPER
     issues = available(helper)
     if request.method == "POST":
-        if not writer or action not in ("reserve", "undo"):
+        if not writer or action not in ("reserve", "undo", "quantity"):
             return HttpResponseForbidden()
         value = request.POST.get("issue", "")
         if not value.isascii() or not value.isdecimal() or len(value) > 18:
             return HttpResponseBadRequest()
         issue = get_object_or_404(issues, pk=int(value))
-        if action == "reserve":
-            helper.reserved.add(issue)
-        else:
-            helper.reserved.remove(issue)
-        if request.headers.get("X-Requested-With") == "XMLHttpRequest":
-            return private(JsonResponse({"id": issue.pk, "marked": action == "reserve"}))
-        return redirect(request.get_full_path())
-    if not writer:
-        reserved = CoinIssue.objects.none()
-    else:
-        reserved = helper.reserved.all()
-    issues = issues.annotate(marked=Exists(reserved.filter(pk=OuterRef("pk"))))
+        return private(helper_orders.change(request, helper, issue, action))
     return guest_page(request, role=helper.get_role_display(),
                       **helper_years.build(request, helper, issues, writer))

@@ -34,6 +34,18 @@
                 <td>{{ issue.mint|default:"—" }}{% if issue.variety %} · {{ issue.variety }}{% endif %}</td>
                 <td>
                   {% if issue.owned_count %}Есть · {{ issue.owned_count }} экз.{% else %}Нет{% endif %}
+                  <details>
+                    <summary>Помощникам · {{ row.goal|default:"Без ограничений" }}{% if row.goal %} шт.{% endif %}</summary>
+                    {% for h in row.holds %}<div>{{ h.helper.name }} · {{ h.quantity }} шт.</div>{% endfor %}
+                    <form method="post">{% csrf_token %}
+                      <input type="hidden" name="issue" value="{{ issue.pk|unlocalize }}">
+                      <label>Сколько собрать всем вместе <input type="number" min="0" max="999999999" required name="quantity" value="{{ row.goal|unlocalize }}" style="width:7em"></label>
+                      <p>0 — без ограничений. Уже имеющиеся экземпляры не вычитаются.</p>
+                      <input type="hidden" name="action" value="helper_goal">
+                      <button class="coin-collection__button" type="submit">Сохранить</button>
+                      <button class="coin-collection__button" type="submit" name="unlimited" value="1" formnovalidate>Без ограничений</button>
+                    </form>
+                  </details>
                   <form method="post" action="?{{ query }}&amp;page={{ page.number|unlocalize }}"
                         class="coin-collection__quick-actions" data-collection-action>
                     {% csrf_token %}

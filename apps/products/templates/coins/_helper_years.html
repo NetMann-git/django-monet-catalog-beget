@@ -3,30 +3,33 @@
 <div id="hy" data-saved="{{ marked|yesno:'1,0' }}">
 <h1>Погодовка</h1>
 <nav class="hy-tabs" aria-label="Списки выпусков">
-  <a href="{{ need_url }}"{% if not marked %} aria-current="page"{% endif %}>Нужно найти <b id="hy-need">{{ need_count }}</b></a>
+  <a href="{{ need_url }}"{% if not marked and not covered %} aria-current="page"{% endif %}>Нужно найти <b id="hy-need">{{ need_count }}</b></a>
   {% if writer %}<a href="{{ saved_url }}"{% if marked %} aria-current="page"{% endif %}>Отложил <b id="hy-saved">{{ saved_count }}</b></a>{% endif %}
+{% if covered_count or covered %}<a href="{{ covered_url }}"{% if covered %} aria-current="page"{% endif %}>Уже нашли <b>{{ covered_count }}</b></a>{% endif %}
 </nav>
 <details class="hy-search"{% if q %} open{% endif %}>
-  <summary>Поиск по всем доступным выпускам</summary>
-  <form method="get" class="mh-line">
-    {% if marked %}<input type="hidden" name="list" value="saved">{% endif %}
+  <summary>Поиск по доступным выпускам</summary>
+  <form method="get" class="mh-line"><input type="hidden" name="kind" value="{{ kind }}">
+    {% if marked %}<input type="hidden" name="list" value="saved">{% elif covered %}<input type="hidden" name="list" value="covered">{% endif %}
     <input type="search" name="q" value="{{ q }}" maxlength="100" placeholder="Страна, год, двор, номер" aria-label="Поиск">
     <button class="mh-btn">Найти</button>
     {% if q %}<a href="?{% if marked %}list=saved{% endif %}">Сбросить</a>{% endif %}
   </form>
 </details>
-{% if active %}
 <form method="get" id="hy-period">
-  {% if marked %}<input type="hidden" name="list" value="saved">{% endif %}
+<label>Вид чекана<select name="kind" onchange="this.form.submit()"><option value="">Все доступные</option>
+{% if regular %}<option value="1"{% if kind == "1" %} selected{% endif %}>Регулярный чекан</option>{% endif %}
+{% if commemorative %}<option value="2"{% if kind == "2" %} selected{% endif %}>Юбилейные монеты</option>{% endif %}</select></label>
+  {% if marked %}<input type="hidden" name="list" value="saved">{% elif covered %}<input type="hidden" name="list" value="covered">{% endif %}
   {% if q %}<input type="hidden" name="q" value="{{ q }}">{% endif %}
-  <label>Страна и период
+  {% if active %}<label>Страна и период
     <select name="period">
       {% for p in periods %}<option value="{{ p.pk }}"{% if p == current %} selected{% endif %}>{{ p.country.name }} · {{ p.name }} {{ p.catalog_years }}</option>{% endfor %}
     </select>
-  </label>
+  </label>{% endif %}
   <noscript><button>Выбрать</button></noscript>
 </form>
-<nav class="hy-denoms" aria-label="Номиналы">
+{% if active %}<nav class="hy-denoms" aria-label="Номиналы">
 {% for d in denoms %}
 <a href="{{ d.url }}"{% if d.pk == active.pk %} aria-current="true"{% endif %}>{{ d.name }}{% if systems %}<small>{{ d.currency_system.name }}</small>{% endif %}<b>{{ d.amount }}</b></a>
 {% endfor %}
@@ -36,7 +39,7 @@
 <label>Монетный двор<select id="hy-mint"><option value="">Все дворы</option>{% for mint in mints %}<option value="m{{ mint }}">{{ mint|default:"Без знака" }}</option>{% endfor %}</select></label>
 </div>
 <div class="hy-intro"><strong>{{ active.name }}</strong> · <span id="hy-visible">{{ active.amount }}</span> вып.
-{% if writer %}<p>{% if marked %}Нажмите на отметку, чтобы снять её.{% else %}Нажмите «＋» у нужного двора, чтобы отложить монету.{% endif %}</p>{% endif %}
+{% if covered %}<p>Нужное количество уже отложено другими помощниками.</p>{% elif writer %}<p>{% if marked %}Кнопка «−» снимает один экземпляр.{% else %}«＋» — отложить один экземпляр. Остаток общий для всех помощников.{% endif %}</p>{% endif %}
 </div>
 <p id="hy-empty" hidden>Для этого года и двора нет выпусков в выбранном списке. <button type="button">Сбросить фильтры</button></p>
 {% if writer %}<form method="post" id="hy-actions">{% csrf_token %}<input type="hidden" name="action" value="{% if marked %}undo{% else %}reserve{% endif %}">{% endif %}
@@ -45,15 +48,19 @@
 <h2>{{ year|default:"Без года" }}</h2>
 {% for group in groups %}
 <article class="hy-group">
-<div class="hy-title">{{ group.title }}{% if group.variety %} · <strong>{{ group.variety }}</strong>{% endif %}{% if group.number %} <small>{{ group.number }}</small>{% endif %}</div>
+<div class="hy-title">{{ group.category }} · {{ group.title }}{% if group.variety %} · <strong>{{ group.variety }}</strong>{% endif %}{% if group.number %} <small>{{ group.number }}</small>{% endif %}</div>
+<div class="hy-faces">{% for photo in group.photos %}<a href="{{ photo.url }}" target="_blank" rel="noopener"><img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit }}</small>{% endif %}</a>{% empty %}Фото периода пока нет{% endfor %}</div>
+{% if group.photos %}<small>Фото периода · дата на монете может отличаться</small>{% endif %}
 <div class="hy-coins">
 {% for item in group.coins %}
-<div class="hy-slot" data-mint="m{{ item.mint }}">
-{% if writer %}<button type="submit" name="issue" value="{{ item.id }}" aria-pressed="{{ marked|yesno:'true,false' }}" aria-label="{{ year|default:'Без года' }} · {{ group.title }} {{ group.variety }} · {{ item.mint|default:'Без знака' }}" title="{{ item.mint|default:'Без знака' }}">
-<span class="hy-symbol" aria-hidden="true">{% if marked %}✓{% else %}＋{% endif %}</span>{% endif %}
-<b>{{ item.short|default:"Без знака" }}</b>
-{% if writer %}</button>{% endif %}
-{% if item.city %}<small>{{ item.city }}</small>{% endif %}
+<div class="hy-slot" data-mint="m{{ item.mint }}" data-id="{{ item.id }}" data-own="{{ item.own }}" data-total="{{ item.total }}" data-goal="{{ item.goal }}">
+<b>{{ item.short|default:"Без знака" }}</b> {% if item.city %}{{ item.city }}{% endif %}
+<small class="hy-rest">{% if item.full %}Уже отложено{% elif item.goal %}Осталось {{ item.remaining }}{% else %}Без ограничений{% endif %}</small>
+{% if writer and not covered %}<div class="hy-counter">
+<button type="button" data-step="-1" aria-label="Снять один экземпляр" {% if not item.own %}disabled{% endif %}>−</button>
+<output aria-label="Отложил">{{ item.own }}</output>
+<button type="button" data-step="1" aria-label="Отложить один экземпляр" {% if item.full %}disabled{% endif %}>＋</button>
+</div>{% endif %}
 </div>
 {% endfor %}
 </div>
@@ -63,7 +70,7 @@
 {% endfor %}
 {% if writer %}</form><div id="hy-feedback" role="status" hidden><span></span><button type="button">Отменить</button></div>{% endif %}
 {% else %}
-<p class="mh-box">{% if q %}Совпадений нет. Попробуйте другой запрос.{% elif marked %}Вы пока ничего не отложили.{% else %}Сейчас в этом списке нет недостающих выпусков.{% endif %}</p>
+<p class="mh-box">{% if q %}Совпадений нет. Попробуйте другой запрос.{% elif covered %}Другие помощники пока не закрыли ни одной заявки.{% elif marked %}Вы пока ничего не отложили.{% elif saved_count or covered_count %}По выбранным условиям всё найдено.{% else %}Владелец пока не отметил подходящие выпуски «Хочу».{% endif %}</p>
 {% endif %}
 </div>
 {% endlocalize %}
