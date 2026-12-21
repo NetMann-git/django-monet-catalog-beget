@@ -1,10 +1,13 @@
 {% extends "coins/collection_base.html" %}
 {% load static l10n %}
 {% block title %}Отложено помощниками · MOONeta{% endblock %}
-{% block extra_head %}{{ block.super }}<link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=316">{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/helper-batch.css' %}?v=317">
+<script defer src="{% static 'products/js/helper-batch.js' %}?v=317"></script>
+{{ block.super }}<link rel="stylesheet" href="{% static 'products/css/coin-helpers.css' %}?v=316">{% endblock %}
 {% block content %}
 <h1>Отложено помощниками</h1>
 {% include "coins/_collection_tabs.html" %}
+{% for message in messages %}<p role="status" class="hb-message {{ message.tags }}">{{ message }}</p>{% endfor %}
 {% localize off %}
 <div class="mh">
 <div class="mh-line">{% for h in helpers %}<a class="mh-chip" href="?helper={{ h.pk }}">{{ h.name }} · {{ h.amount }} шт.</a>{% endfor %}</div>
@@ -18,15 +21,19 @@
 </form>
 <h2>В выборке · {{ count }} шт.</h2>
 <p>Итог по выпуску учитывает всех помощников. Отметки не влияют на прогресс коллекции.</p>
-<div class="coin-detail__table" style="overflow:auto"><table>
-<thead><tr><th>Помощник</th><th>Выпуск</th><th>Год и двор</th><th>Отложил</th><th>Всего / цель</th><th>Проверка</th></tr></thead>
+{% if page.object_list %}{% include "coins/_helper_batch.html" %}{% endif %}
+<div class="coin-detail__table" style="overflow:auto"><table class="hb-report">
+<thead><tr><th>Принять</th><th>Помощник</th><th>Выпуск</th><th>Год и двор</th><th>Отложил</th><th>Всего / цель</th><th>Проверка</th></tr></thead>
 <tbody>{% for h in page %}
-<tr><td><a href="{% url 'coin_helper_edit' h.helper_id %}">{{ h.helper.name }}</a></td>
-<td>{{ h.period.country.name }} · {{ h.period.name }}<br><a href="{% url 'coin_collection_issue' h.issue_id %}">{{ h.denom.name }} · {{ h.issue.title }}</a><br>{{ h.issue.coin_type.get_category_display }}</td>
+<tr><td class="hb-take">
+<input class="hb-choice" form="hb-form" type="checkbox" name="chosen" value="{{ h.pk }}" aria-label="Принять · {{ h.helper.name }} · {{ h.issue.title }} {{ h.issue.year }} {{ h.issue.mint }}">
+<input form="hb-form" type="number" name="take_{{ h.pk }}" min="1" max="{{ h.quantity }}" value="{{ h.quantity }}" required aria-label="Сколько привезли из {{ h.quantity }}"> шт.</td>
+<td><a href="{% url 'coin_helper_edit' h.helper_id %}">{{ h.helper.name }}</a></td>
+<td>{{ h.period.country.name }} · {{ h.period.name }}<br><a href="{% url 'coin_collection_issue' h.issue_id %}">{% if h.denom.name not in h.issue.title %}{{ h.denom.name }} · {% endif %}{{ h.issue.title }}</a><br>{{ h.issue.coin_type.get_category_display }}</td>
 <td>{{ h.issue.year|default:"—" }} {{ h.issue.mint }} {{ h.issue.variety }}</td><td>{{ h.quantity }}</td>
 <td>{{ h.total }} / {% if not h.wanted %}—{% else %}{{ h.goal|default:"∞" }}{% endif %}</td>
 <td>{% if h.owned %}<strong>Есть в коллекции</strong><br>{% endif %}{% if not h.wanted %}Нет в «Хочу»<br>{% elif h.excess %}<strong>Сверх заявки</strong><br>{% endif %}{% if h.shared %}Несколько помощников{% endif %}</td></tr>
-{% empty %}<tr><td colspan="6">Нет отложенных монет по выбранным условиям.</td></tr>{% endfor %}</tbody></table></div>
+{% empty %}<tr><td colspan="7">Нет отложенных монет по выбранным условиям.</td></tr>{% endfor %}</tbody></table></div>
 <div class="mh-line">{% if page.has_previous %}<a href="?{{ query }}&amp;page={{ page.previous_page_number }}">← Назад</a>{% endif %}
 <a href="{% url 'coin_collection_wishes' %}">Задать количество в «Хочу купить»</a>
 {% if page.has_next %}<a href="?{{ query }}&amp;page={{ page.next_page_number }}">Далее →</a>{% endif %}</div>

@@ -1,0 +1,16 @@
+<form method="post" id="hb-form" class="hb-bar"{% if not report_tab %} action="?{{ query }}&amp;page={{ page.number }}"{% endif %}>
+  {% csrf_token %}
+  <input type="hidden" name="batch" value="{{ batch }}">
+  <label class="hb-all" hidden><input type="checkbox" data-hb-all> Все на странице</label>
+  <span data-hb-total aria-live="polite"></span>
+  {% if report_tab %}
+    <button class="coin-collection__button" type="submit">Принять в коллекцию</button>
+    <small>Отметьте привезённые монеты и проверьте количество. По умолчанию выбран весь остаток каждой отмеченной строки.</small>
+  {% else %}
+    <input type="hidden" name="action" value="helper_goals">
+    <label>Сколько собрать всем вместе <input type="number" name="quantity" min="0" max="999999999" required placeholder="шт."></label>
+    <button class="coin-collection__button" type="submit">Задать выбранным</button>
+    <button class="coin-collection__button" name="unlimited" value="1" formnovalidate>Без ограничений</button>
+    <small>Количество задаётся отдельно каждому выбранному выпуску. Уже отложенные монеты сохранятся.</small>
+  {% endif %}
+</form>

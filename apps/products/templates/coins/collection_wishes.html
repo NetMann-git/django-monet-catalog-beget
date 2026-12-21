@@ -1,6 +1,8 @@
 {% extends "coins/collection_base.html" %}
 {% load static %}
-{% block extra_head %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'products/css/helper-batch.css' %}?v=317">
+<script defer src="{% static 'products/js/helper-batch.js' %}?v=317"></script>
+
 {{ block.super }}
 <script src="{% static 'products/js/coin-collection-filters.js' %}?v=182" defer></script>
 {% endblock %}
@@ -8,6 +10,7 @@
 {% block content %}
 <h1>Моя коллекция</h1>
 {% include "coins/_collection_tabs.html" %}
+{% for message in messages %}<p role="status" class="hb-message {{ message.tags }}">{{ message }}</p>{% endfor %}
 {% include "coins/_collection_save_preset.html" with target="coin_collection_wishes" preset_query=query %}
 <div class="coin-collection__notice" role="status" data-collection-notice></div>
 {% include "coins/_collection_wishes.html" %}

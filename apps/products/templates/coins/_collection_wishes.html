@@ -13,12 +13,13 @@
     <a href="{% url 'coin_collection_wishes' %}">Сбросить</a>
   </form>
   {% if rows %}
+    {% include "coins/_helper_batch.html" %}
     <p>Выпусков в выборке: {{ page.paginator.count }}</p>
     <div data-collection-table class="coin-detail__table" role="region" aria-label="Список желаемых выпусков" tabindex="0">
       <table>
         <thead>
           <tr>
-            <th scope="col">Тип монеты</th><th scope="col">Страна и период</th><th scope="col">Год</th>
+            <th scope="col">Выбор</th><th scope="col">Тип монеты</th><th scope="col">Страна и период</th><th scope="col">Год</th>
             <th scope="col">Двор и разновидность</th><th scope="col">Моя коллекция</th>
           </tr>
         </thead>
@@ -26,6 +27,7 @@
           {% for row in rows %}
             {% with issue=row.issue period=row.period %}
               <tr id="collection-issue-{{ issue.pk|unlocalize }}">
+                <td><input class="hb-choice" type="checkbox" form="hb-form" name="chosen" value="{{ issue.pk|unlocalize }}" aria-label="Выбрать {{ issue.coin_type.title }} {{ issue.year }} {{ issue.mint }}"></td>
                 <th scope="row" class="coin-collection__type-cell">
                   {% include "coins/_collection_type_link.html" with photos=row.photos %}
                 </th>

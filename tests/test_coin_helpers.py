@@ -324,3 +324,86 @@ class HelperTests(TestCase):
         self.assertContains(self.guest.get(self.path), "Вход закрыт")
         self.assertFalse(HelperHold.objects.exists())
         self.assertTrue(CoinSpecimen.objects.filter(pk=self.coin.pk).exists())
+
+    def receipt_data(self, entries):
+        self.report = reverse("coin_helper_report")
+        return {"batch": self.client.get(self.report).context["batch"],
+                "chosen": [row.pk for row, n in entries],
+                **{f"take_{row.pk}": n for row, n in entries}}
+
+    def test_partial_receipt_and_replay(self):
+        item = HelperHold.objects.create(helper=self.helper, issue=self.issue, quantity=5)
+        goal = HelperGoal.objects.create(owner=self.owner, issue=self.issue, quantity=5)
+        data = self.receipt_data([(item, 2)])
+        for _ in range(2):
+            self.assertEqual(self.client.post(self.report, data).status_code, 302)
+        item.refresh_from_db()
+        goal.refresh_from_db()
+        self.assertEqual((item.quantity, goal.quantity), (3, 3))
+        coins = CoinSpecimen.objects.filter(owner=self.owner, issue=self.issue)
+        self.assertEqual(len(set(coins.values_list("sync_uuid", flat=True))), 2)
+        self.assertEqual(coins.count(), 2)
+        self.assertIn(self.helper.name, coins.first().source)
+        self.assertTrue(CoinIssueWish.objects.filter(issue=self.issue).exists())
+        self.assertContains(self.client.get(reverse("coin_collection")), "Есть · 2 экз.")
+        self.client.post(self.report, self.receipt_data([(item, 3)]))
+        self.assertEqual(coins.count(), 5)
+        self.assertFalse(HelperHold.objects.exists())
+        self.assertFalse(HelperGoal.objects.exists())
+        self.assertFalse(CoinIssueWish.objects.filter(issue=self.issue).exists())
+
+    def test_receipt_all_or_nothing(self):
+        a = HelperHold.objects.create(helper=self.helper, issue=self.issue, quantity=2)
+        b = HelperHold.objects.create(helper=self.helper, issue=self.hidden, quantity=3)
+        data = self.receipt_data([(a, 1), (b, 4)])
+        self.client.post(self.report, data)
+        data[f"take_{b.pk}"] = 1
+        self.client.force_login(self.other)
+        self.client.post(self.report, data)
+        self.client.force_login(self.owner)
+        b.quantity = 2
+        b.save()
+        self.client.post(self.report, data)
+        self.assertEqual(CoinSpecimen.objects.count(), 1)
+        a.refresh_from_db()
+        self.assertEqual(a.quantity, 2)
+        data = self.receipt_data([(a, 1), (b, 2)])
+        data["chosen"].append(a.pk)
+        self.client.post(self.report, data)
+        self.assertEqual(CoinSpecimen.objects.count(), 1)
+
+    def test_receipt_same_issue_and_unlimited(self):
+        other = CoinHelper.objects.create(owner=self.owner, name="Второй")
+        a = HelperHold.objects.create(helper=self.helper, issue=self.issue, quantity=3)
+        b = HelperHold.objects.create(helper=other, issue=self.issue, quantity=2)
+        c = HelperHold.objects.create(helper=other, issue=self.hidden, quantity=2)
+        goal = HelperGoal.objects.create(owner=self.owner, issue=self.issue, quantity=6)
+        HelperGoal.objects.create(owner=self.owner, issue=self.hidden, quantity=0)
+        data = self.receipt_data([(a, 1), (b, 2), (c, 2)])
+        self.client.post(self.report, data)
+        goal.refresh_from_db()
+        self.assertEqual(goal.quantity, 3)
+        self.assertEqual(HelperHold.objects.get().quantity, 2)
+        self.assertEqual(CoinSpecimen.objects.filter(issue=self.issue).count(), 3)
+        self.assertEqual(CoinIssueWish.objects.filter(owner=self.owner).count(), 2)
+        self.assertEqual(HelperGoal.objects.get(issue=self.hidden).quantity, 0)
+
+    def test_bulk_goals_and_stale_wishes(self):
+        url = reverse("coin_collection_wishes")
+        page = self.client.get(url)
+        self.assertContains(page, 'class="hb-choice"', count=2)
+        data = dict(action="helper_goals", batch=page.context["batch"], quantity=7,
+                    chosen=[self.issue.pk, self.hidden.pk])
+        self.client.post(url, data)
+        self.assertEqual(HelperGoal.objects.filter(quantity=7).count(), 2)
+        data.update(unlimited="1")
+        self.client.post(url, data)
+        self.assertEqual(HelperGoal.objects.filter(quantity=7).count(), 2)
+        data.update(batch=self.client.get(url).context["batch"])
+        self.client.post(url, data)
+        self.assertEqual(HelperGoal.objects.filter(quantity=0).count(), 2)
+        data.update(batch=self.client.get(url).context["batch"])
+        data.pop("unlimited")
+        CoinIssueWish.objects.filter(issue=self.hidden).delete()
+        self.client.post(url, data)
+        self.assertEqual(HelperGoal.objects.filter(quantity=0).count(), 2)

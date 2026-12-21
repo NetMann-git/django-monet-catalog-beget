@@ -1,0 +1,27 @@
+.hb-bar {display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:14px 0;padding:14px 16px;border:1px solid #c8dcd4;border-radius:14px;background:#eff6f2;color:#163f38}
+.hb-bar small {flex-basis:100%;line-height:1.4}
+.hb-bar [data-hb-total] {font-weight:600}
+.hb-bar input[type=number],.hb-take input[type=number] {box-sizing:border-box;width:7em;padding:8px;min-height:42px;border:1px solid #a6c2b9;border-radius:8px;background:white;color:#163f38;font:16px system-ui}
+.hb-bar input[type=checkbox],input.hb-choice {width:20px;height:20px;vertical-align:middle;accent-color:#156358;cursor:pointer}
+.hb-take {white-space:nowrap}
+.hb-take input:disabled {opacity:.55}
+tr:has(.hb-choice:checked) {background:#fff5d8}
+.hb-bar button:disabled {opacity:.55;cursor:default}
+.hb-message {padding:12px;background:#e4f2e9;border-radius:10px}
+.hb-message.error {background:#fff0df;color:#8a3819}
+@media(max-width:720px) {
+  .mh .coin-detail__table .hb-report,.mh .hb-report tbody {display:block;width:100%;min-width:0}
+  .mh .hb-report thead {display:none}
+  .mh .hb-report tr {display:grid;grid-template-columns:1fr 1fr;border:1px solid #d5e0dc;border-radius:12px;margin:10px 0;padding:10px}
+  .mh .hb-report td {display:block;grid-column:1/-1;white-space:normal;min-width:0;text-align:left;padding:5px;border:0}
+  .mh .hb-report td:nth-child(2) {grid-row:1;font-weight:bold}
+  .mh .hb-report td:nth-child(3) {grid-row:2}
+  .mh .hb-report td:nth-child(4) {grid-row:3}
+  .mh .hb-report td:nth-child(5) {grid-column:1;grid-row:4}
+  .mh .hb-report td:nth-child(6) {grid-column:2;grid-row:4}
+  .mh .hb-report td:nth-child(5)::before {content:"Отложил · "}
+  .mh .hb-report td:nth-child(6)::before {content:"Всего / цель · "}
+  .mh .hb-report td.hb-take {grid-row:6}
+  .mh .hb-take::before {content:"Принять ";font-weight:bold}
+  .hb-bar label {max-width:100%}
+}

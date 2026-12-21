@@ -42,3 +42,11 @@ class HelperGoal(models.Model):
 
     class Meta:
         unique_together = [("owner", "issue")]
+
+
+class HelperReceipt(models.Model):
+    """Keep the request ID even when a hold is exhausted or recreated."""
+    token = models.UUIDField(primary_key=True, editable=False)
+    owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+    created_at = models.DateTimeField(auto_now_add=True)
+    quantity = models.PositiveIntegerField()

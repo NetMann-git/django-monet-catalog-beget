@@ -27,7 +27,7 @@ from .constants import AVAILABILITY_SOLD
 from .coin_denominations import denomination_name_order
 from .coin_periods import period_order
 from .coin_photos import coin_face_cover
-from . import helper_orders
+from . import helper_batches, helper_orders
 from .models import CoinCollectionPreset, CoinIssue, CoinIssueWish, CoinSpecimen, CoinSpecimenExchange, CoinSpecimenPhoto, CoinType, Country, Period, Product
 
 from .specimen_listing import can_list_specimen, create_specimen_listing
@@ -682,6 +682,8 @@ def wishes(request):
     issues = CoinIssue.objects.filter(coin_type__isnull=False)
     invalid_purchase = None
     if request.method == "POST":
+        if request.POST.get("action") == "helper_goals":
+            return helper_batches.submit(request, "goals")
         if request.POST.get("action") == "helper_goal":
             return helper_orders.set_goal(request)
         form = WishCollectionAction(request.POST)
@@ -732,6 +734,7 @@ def wishes(request):
     params.pop("page", None)
     template = "coins/_collection_wishes.html" if fragment else "coins/collection_wishes.html"
     response = render(request, template, {
+        "batch": helper_batches.wish_snapshot(request.user, rows),
         "filters": filters, "page": page, "rows": rows, "query": params.urlencode(), "wishes_tab": True,
         "tab_query": collection_tab_query(params),
     }, status=422 if invalid_purchase else 200)

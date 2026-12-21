@@ -8,8 +8,9 @@ from django.db.models import Exists, OuterRef, Sum
 from django.http import HttpResponseBadRequest, JsonResponse, HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.views.decorators.cache import never_cache
-from django.views.decorators.http import require_GET
+from django.views.decorators.http import require_http_methods
 
+from . import helper_batches
 from .models import CoinHelper, CoinIssueWish, CoinSpecimen, HelperGoal, HelperHold
 
 
@@ -81,8 +82,10 @@ def change(request, helper, issue, action):
 
 @login_required
 @never_cache
-@require_GET
+@require_http_methods(["GET", "POST"])
 def report(request):
+    if request.method == "POST":
+        return helper_batches.submit(request, "receive")
     owner = request.user
     owned = CoinSpecimen.objects.filter(owner=owner, issue_id=OuterRef("issue_id"),
         sold_on__isnull=True, exchanged_on__isnull=True, cancelled_receipt=False)
@@ -126,6 +129,9 @@ def report(request):
         rows = [h for h in rows if h.excess or h.shared or h.owned or not h.wanted]
     params = request.GET.copy()
     params.pop("page", None)
+    page = Paginator(rows, 50).get_page(request.GET.get("page"))
+    batch = helper_batches.snapshot(owner, "receive", {
+        str(h.pk): helper_batches.hold_state(h) for h in page})
     return render(request, "coins/helper_report.html", dict(
         report_tab=True, helpers=helpers, filters=filters, query=params.urlencode(),
-        count=sum(h.quantity for h in rows), page=Paginator(rows, 50).get_page(request.GET.get("page"))))
+        count=sum(h.quantity for h in rows), page=page, batch=batch))
