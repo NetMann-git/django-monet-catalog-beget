@@ -41,11 +41,13 @@ def summary(report, rows):
     return result
 
 
-def success(request, state, pair, count, messages, applied, wanted, helper_count):
+def success(request, state, pair, count, messages, applied, wanted, helper_count, local_wishes, local_helpers, images):
+    from .coin_rollback import capture
     home = settings.MOONETA_SYNC_CLIENT_DIR
+    archive = capture(request.user, home, state["users"], pair["local"], local_wishes, local_helpers, images)
     sync.save(home / "baseline.json", dict(users=state["users"], pair=pair))
     when = timezone.localtime().strftime("%d.%m.%Y %H:%M")
-    sync.save(home / "last-complete.json", dict(users=state["users"], time=when))
+    sync.save(home / "last-complete.json", dict(users=state["users"], time=when, snapshot=archive.name))
     response = panel(request, messages=messages, applied=applied,
                      message=f"Коллекция актуальна. Экземпляров · {len(pair['local']['specimens'])}. Фото · {count}. Хочу купить · {wanted}. Помощники · {helper_count}.")
     response["X-Last-Sync"] = when
@@ -93,7 +95,8 @@ def combined(request, state, key, prefix, verified, recovery=None):
             wishes.save_common(home, users, wishlist["pair"])
             helpers.checkpoint(home, users, helper_plan["snapshots"])
             return success(request, state, pair, equal, [], False, wishlist["common"],
-                           helpers.count(helper_plan["snapshots"]))
+                           helpers.count(helper_plan["snapshots"]), wishlist["pair"]["local"],
+                           helper_plan["snapshots"]["local"], actual[0])
         wishlist.pop("pair")
         helper_plan.pop("snapshots")
         cards = []
@@ -194,7 +197,8 @@ def combined(request, state, key, prefix, verified, recovery=None):
         matched = helpers.checkpoint(home, users, final)
         wishes.save_common(home, users, wanted)
         if not rows and not blocked and sync.identical(pair) and not wish_count and matched:
-            return success(request, state, pair, equal, messages, applied, len(wanted["local"]), helpers.count(final))
+            return success(request, state, pair, equal, messages, applied, len(wanted["local"]), helpers.count(final),
+                           wanted["local"], final["local"], actual[0])
         remaining = without_photos(dict(base_local=state["pair"]["local"],
                                         base_server=state["pair"]["server"], **pair))
         report = sync.reconcile(remaining)

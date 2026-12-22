@@ -88,6 +88,9 @@ def recovery_prompt(request, prefix, base, run, side):
 
 
 def process(request, state):
+    if request.POST.get("mode") == "rollback":
+        from .coin_rollback import view
+        return view(request, state)
     home = settings.MOONETA_SYNC_CLIENT_DIR
     pending = home / "pending.json"
     users = state["users"]

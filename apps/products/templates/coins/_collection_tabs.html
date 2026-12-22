@@ -16,7 +16,8 @@
 {% can_sync request as sync_enabled %}
 {% if sync_enabled %}
 <link rel="stylesheet" href="{% static 'products/css/coin-collection-sync.css' %}?v=300">
-<div class="cs-bar"><small id="cs-last">{% if sync_enabled.complete %}Последняя синхронизация · {{ sync_enabled.complete }}{% else %}Общая сверка ещё не выполнена{% endif %}</small><button type="button" id="cs-open"><span aria-hidden="true">↻</span> Синхронизировать</button></div>
+<div class="cs-bar"><small id="cs-last">{% if sync_enabled.complete %}Последняя синхронизация · {{ sync_enabled.complete }}{% else %}Общая сверка ещё не выполнена{% endif %}</small><button type="button" id="cs-open"><span aria-hidden="true">↻</span> Синхронизировать</button><button type="button" id="cr-open">↶ Откатить изменения</button></div>
+{% include "coins/_rollback_dialog.html" %}
 <dialog id="cs-dialog" aria-labelledby="cs-title">
   <form method="post" action="{% url 'coin_collection_sync' %}">
     {% csrf_token %}

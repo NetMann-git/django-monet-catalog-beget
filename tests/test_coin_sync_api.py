@@ -481,6 +481,77 @@ class SyncApiTests(TestCase):
             return self.step(mode="all")
         return self.step(previous.context["stage"], mode="all", token=previous.context["token"], **fields)
 
+    def rollback_ui(self, previous=None, sections=()):
+        post = dict(mode="rollback", stage="rollback_preview")
+        if previous:
+            post.update(stage="rollback_apply", token=previous.context["token"], confirm="yes", section=sections)
+        with patch(CLI+".remote", side_effect=AssertionError("network")) as remote:
+            response = self.web.post(self.url, post)
+            remote.assert_not_called()
+        return response
+
+    def test_rollback_reuse_and_both(self):
+        from apps.products.models import CoinIssueWish, HelperGoal
+        self.web_setup()
+        self.unified()
+        self.unified()
+        self.assertEqual(len(list(self.home.glob("snapshots329/complete-*"))), 1)
+        HelperGoal.objects.create(owner=self.user, issue=self.issue, quantity=0)
+        CoinIssueWish.objects.create(owner=self.user, issue=self.issue)
+        preview = self.rollback_ui()
+        self.assertContains(self.rollback_ui(preview, ["helpers", "wishes"]), "Восстановлено")
+        self.assertFalse(HelperGoal.objects.exists())
+        self.assertFalse(CoinIssueWish.objects.exists())
+        self.assertContains(self.rollback_ui(), "изменений нет")
+
+    def test_selective_rollback(self):
+        from apps.products.models import CoinIssueWish, HelperGoal
+        from apps.products.coin_rollback import read
+        self.web_setup()
+        self.assertContains(self.rollback_ui(), "Полного снимка пока нет")
+        wish = CoinIssueWish.objects.create(owner=self.user, issue=self.issue, priority=3)
+        goal = HelperGoal.objects.create(owner=self.user, issue=self.issue, quantity=8)
+        self.coin.photos.create(side="edge", image=self.picture("red"), content_type="image/png")
+        self.assertContains(self.unified(), "Коллекция актуальна")
+        point = (self.home/"last-complete.json").read_bytes()
+        goal.quantity = 1
+        goal.save()
+        wish.delete()
+        old = self.rollback_ui()
+        self.assertContains(old, "Очень хочу")
+        goal.quantity = 4
+        goal.save()
+        self.assertContains(self.rollback_ui(old, ["helpers"]), "изменились")
+        self.assertFalse(list(self.home.glob("snapshots329/before-*")))
+        result = self.rollback_ui(self.rollback_ui(), ["helpers"])
+        self.assertContains(result, "Восстановлено")
+        goal.refresh_from_db()
+        self.assertEqual(goal.quantity, 8)
+        self.assertFalse(CoinIssueWish.objects.exists())
+        backup = read(Path(result.context["backup"]), self.user, json.loads(point)["users"], "before")
+        self.assertEqual(len(backup["collection"]["photos"]), 1)
+        self.assertFalse(backup["wishes"])
+        goal.quantity = 7
+        goal.save()
+        self.assertContains(self.rollback_ui(self.rollback_ui(), ["wishes"]), "Восстановлено")
+        self.assertEqual(CoinIssueWish.objects.get().priority, 3)
+        goal.refresh_from_db()
+        self.assertEqual(goal.quantity, 7)
+        self.assertEqual((self.home/"last-complete.json").read_bytes(), point)
+        self.assertEqual(self.coin.photos.count(), 1)
+
+    def test_rollback_failed_backup_and_tamper(self):
+        from apps.products.models import CoinIssueWish
+        self.web_setup()
+        self.unified()
+        wish = CoinIssueWish.objects.create(owner=self.user, issue=self.issue, priority=1)
+        plan = self.rollback_ui()
+        with patch("apps.products.coin_rollback.snapshot", side_effect=OSError):
+            self.assertContains(self.rollback_ui(plan, ["wishes"]), "База не изменена")
+        next(self.home.glob("snapshots329/complete-*")).write_bytes(b"bad")
+        self.assertContains(self.rollback_ui(plan, ["wishes"]), "База не изменена")
+        self.assertTrue(CoinIssueWish.objects.filter(pk=wish.pk).exists())
+
     def test_unified_conflicts(self):
         self.photo_setup()
         self.coin.notes = "дома"
