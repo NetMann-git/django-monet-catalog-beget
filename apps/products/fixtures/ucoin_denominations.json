@@ -6633,5 +6633,65 @@
         "source": "https://pl.ucoin.net/catalog/?country=poland&period=265"
       }
     ]
+  },
+  {
+    "country_slug": "malta",
+    "period_slug": "ucoin-136",
+    "currency": {
+      "slug": "maltese-lira",
+      "name": "Мальтийская лира"
+    },
+    "denominations": [
+      {
+        "slug": "2-mils",
+        "name": "2 миля",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      },
+      {
+        "slug": "3-mils",
+        "name": "3 миля",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      },
+      {
+        "slug": "5-mils",
+        "name": "5 милей",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      },
+      {
+        "slug": "1-cent",
+        "name": "1 цент",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      },
+      {
+        "slug": "2-cents",
+        "name": "2 цента",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      },
+      {
+        "slug": "5-cents",
+        "name": "5 центов",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      },
+      {
+        "slug": "10-cents",
+        "name": "10 центов",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      },
+      {
+        "slug": "25-cents",
+        "name": "25 центов",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      },
+      {
+        "slug": "50-cents",
+        "name": "50 центов",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      },
+      {
+        "slug": "1-lira",
+        "name": "1 лира",
+        "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
+      }
+    ]
   }
 ]

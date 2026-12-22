@@ -1,0 +1,2965 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "2-mils",
+      "catalog_number": "KM# 5",
+      "fields": {
+        "title": "2 миля · 1972–2005",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-2-mils-1972-2005/?tid=17249",
+        "issue_range": "1972–2005",
+        "metal": "Алюминий",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "0.95",
+        "diameter_mm": "20.3",
+        "thickness_mm": "1.45"
+      },
+      "issues": [
+        {
+          "year": 2005,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 миля · 2005",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 миля · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 444,
+            "mintage_proof": 1453
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 миля · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 385,
+            "mintage_proof": 3451
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 миля · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 537,
+            "mintage_proof": 6577
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 миля · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 3244
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 миля · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 6884
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 миля · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5000,
+            "mintage_proof": 26000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 миля · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9153000,
+            "mintage_proof": 8000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2630-malta-2-mils-thumb.jpg",
+          "path": "coins/malta/republic-1972-2007/km5-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2630-2-mils",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2630-malta-2-mils-thumb.jpg",
+          "path": "coins/malta/republic-1972-2007/km5-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2630-2-mils",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "3-mils",
+      "catalog_number": "KM# 6",
+      "fields": {
+        "title": "3 миля · 1972–2006",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-3-mils-1972-2006/?tid=17259",
+        "issue_range": "1972–2006",
+        "metal": "Алюминий",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.45",
+        "diameter_mm": "23.25",
+        "thickness_mm": "1.61"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "3 миля · 2006",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 15000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "3 миля · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 449,
+            "mintage_proof": 1453
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "3 миля · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 385,
+            "mintage_proof": 3451
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "3 миля · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 537,
+            "mintage_proof": 6577
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "3 миля · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 3244
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "3 миля · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 6884
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "3 миля · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5000,
+            "mintage_proof": 26000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "3 миля · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 8000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2631-malta-3-mils-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km6-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2631-3-mils",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2631-malta-3-mils-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km6-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2631-3-mils",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "5-mils",
+      "catalog_number": "KM# 7",
+      "fields": {
+        "title": "5 милей · 1972–2007",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-5-mils-1972-2007/?tid=17267",
+        "issue_range": "1972–2007",
+        "metal": "Алюминий",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.1",
+        "diameter_mm": "26",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 милей · 2007",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 милей · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 449,
+            "mintage_proof": 1453
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 милей · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 385,
+            "mintage_proof": 3451
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 милей · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 537,
+            "mintage_proof": 6577
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 милей · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 3244
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 милей · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 6884
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 милей · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5000,
+            "mintage_proof": 26000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 милей · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4320000,
+            "mintage_proof": 13000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum661-malta-5-mils-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km7-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/661-5-mils",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum661-malta-5-mils-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km7-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/661-5-mils",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "1-cent",
+      "catalog_number": "KM# 8",
+      "fields": {
+        "title": "1 цент · 1972–1982",
+        "category": "1",
+        "source_url": "https://uk.ucoin.net/coin/malta-1-cent-1972-1982/?tid=17294",
+        "issue_range": "1972–1982",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.15",
+        "diameter_mm": "25.9",
+        "thickness_mm": "1.63"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1793000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "1 цент · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 449,
+            "mintage_proof": 1453
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "1 цент · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 385,
+            "mintage_proof": 3451
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "1 цент · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 537,
+            "mintage_proof": 6577
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "1 цент · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 3244
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2793000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "1 цент · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 6884
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "1 цент · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5000,
+            "mintage_proof": 26000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1500000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5650000,
+            "mintage_proof": 13000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2632-malta-1-cent-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km8-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2632-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2632-malta-1-cent-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km8-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2632-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "1-cent",
+      "catalog_number": "KM# 78",
+      "fields": {
+        "title": "1 цент · 1986",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-1-cent-1986/?tid=17303",
+        "issue_range": "1986",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.81",
+        "diameter_mm": "18",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21526000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4846-malta-1-cent-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km78-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4846-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4846-malta-1-cent-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km78-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4846-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "1-cent",
+      "catalog_number": "KM# 93",
+      "fields": {
+        "title": "1 цент · 1991–2007",
+        "category": "1",
+        "source_url": "https://de.ucoin.net/coin/malta-1-cent-1991-2007/?tid=17304",
+        "issue_range": "1991–2007",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.81",
+        "diameter_mm": "18",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 2007",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 2006",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 2005",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 2004",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 2002",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 2001",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1995",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum505-malta-1-cent-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km93-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/505-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum505-malta-1-cent-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km93-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/505-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "2-cents",
+      "catalog_number": "KM# 9",
+      "fields": {
+        "title": "2 цента · 1972–1982",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-2-cents-1972-1982/?tid=17313",
+        "issue_range": "1972–1982",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.2",
+        "diameter_mm": "17.7",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 цента · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 449,
+            "mintage_proof": 1453
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 цента · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 385,
+            "mintage_proof": 3451
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 цента · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 537,
+            "mintage_proof": 6577
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2752,
+            "mintage_proof": 3244
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6105000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 цента · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2752,
+            "mintage_proof": 6884
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "2 цента · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2500,
+            "mintage_proof": 26000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5640000,
+            "mintage_proof": 13000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2633-malta-2-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km9-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2633-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2633-malta-2-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km9-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2633-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "2-cents",
+      "catalog_number": "KM# 79",
+      "fields": {
+        "title": "2 цента · 1986",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-2-cents-1986/?tid=17388",
+        "issue_range": "1986",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.2",
+        "diameter_mm": "17.7",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 280000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum6040-malta-2-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km79-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/6040-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum6040-malta-2-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km79-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/6040-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "2-cents",
+      "catalog_number": "KM# 94",
+      "fields": {
+        "title": "2 цента · 1991–2007",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-2-cents-1991-2007/?tid=17389",
+        "issue_range": "1991–2007",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.26",
+        "diameter_mm": "18",
+        "thickness_mm": "1.28"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 2007",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 2006",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 2005",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 2004",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 2002",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1995",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1993",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum504-malta-2-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km94-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/504-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum504-malta-2-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km94-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/504-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "5-cents",
+      "catalog_number": "KM# 10",
+      "fields": {
+        "title": "5 центов · 1972–1981",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-5-cents-1972-1981/?tid=17399",
+        "issue_range": "1972–1981",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.65",
+        "diameter_mm": "23.6",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 центов · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 449,
+            "mintage_proof": 1453
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 центов · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 385,
+            "mintage_proof": 3451
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 центов · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 537,
+            "mintage_proof": 6577
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 центов · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2752,
+            "mintage_proof": 3244
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 центов · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2752,
+            "mintage_proof": 6884
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1009000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "5 центов · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2500,
+            "mintage_proof": 26000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5353000,
+            "mintage_proof": 13000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2634-malta-5-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km10-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2634-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2634-malta-5-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km10-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2634-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "5-cents",
+      "catalog_number": "KM# 77",
+      "fields": {
+        "title": "5 центов · 1986",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-5-cents-1986/?tid=17406",
+        "issue_range": "1986",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.51",
+        "diameter_mm": "20",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 150000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4845-malta-5-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km77-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4845-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4845-malta-5-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km77-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4845-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "5-cents",
+      "catalog_number": "KM# 95",
+      "fields": {
+        "title": "5 центов · 1991–2007",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-5-cents-1991-2007/?tid=17407",
+        "issue_range": "1991–2007",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.51",
+        "diameter_mm": "20",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 2007",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 2006",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 2005",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 2001",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1995",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum503-malta-5-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km95-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/503-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum503-malta-5-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km95-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/503-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "10-cents",
+      "catalog_number": "KM# 11",
+      "fields": {
+        "title": "10 центов · 1972–1981",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-10-cents-1972-1981/?tid=17422",
+        "issue_range": "1972–1981",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "11.3",
+        "diameter_mm": "28.5",
+        "thickness_mm": "2.5"
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "10 центов · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 449,
+            "mintage_proof": 1453
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "10 центов · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 385,
+            "mintage_proof": 3451
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "10 центов · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 537,
+            "mintage_proof": 6577
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "10 центов · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 3244
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "10 центов · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 6884
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "10 центов · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5000,
+            "mintage_proof": 26000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10680000,
+            "mintage_proof": 13000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2635-malta-10-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km11-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2635-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2635-malta-10-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km11-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2635-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "10-cents",
+      "catalog_number": "KM# 76",
+      "fields": {
+        "title": "10 центов · 1986",
+        "category": "1",
+        "source_url": "https://es.ucoin.net/coin/malta-10-cents-1986/?tid=17430",
+        "issue_range": "1986",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5",
+        "diameter_mm": "22",
+        "thickness_mm": "1.75"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4188000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4844-malta-10-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km76-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4844-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4844-malta-10-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km76-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4844-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "10-cents",
+      "catalog_number": "KM# 96",
+      "fields": {
+        "title": "10 центов · 1991–2007",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-10-cents-1991-2007/?tid=17431",
+        "issue_range": "1991–2007",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5",
+        "diameter_mm": "22",
+        "thickness_mm": "1.75"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 2007",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 2006",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 2005",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1995",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1992",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum502-malta-10-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km96-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/502-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum502-malta-10-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km96-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/502-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "25-cents",
+      "catalog_number": "KM# 29",
+      "fields": {
+        "title": "25 центов · 1975",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-25-cents-1975/?tid=17448",
+        "issue_range": "1975",
+        "metal": "Латунь",
+        "shape": "8-угольник",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "10.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4750000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2636-malta-25-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km29-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2636-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2636-malta-25-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km29-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2636-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "25-cents",
+      "catalog_number": "KM# 29b",
+      "fields": {
+        "title": "25 центов · 1976–1981",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-25-cents-1976-1981/?tid=17449",
+        "issue_range": "1976–1981",
+        "metal": "Медно-никелевый сплав",
+        "shape": "8-угольник",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "10.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "25 центов · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 449,
+            "mintage_proof": 1453
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "25 центов · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 385,
+            "mintage_proof": 3451
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "25 центов · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 537,
+            "mintage_proof": 6577
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "25 центов · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 3244
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "25 центов · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 6884
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "25 центов · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5000,
+            "mintage_proof": 26000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum12789-malta-25-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km29b-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/12789-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum12789-malta-25-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km29b-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/12789-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "25-cents",
+      "catalog_number": "KM# 80",
+      "fields": {
+        "title": "25 центов · 1986",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-25-cents-1986/?tid=17455",
+        "issue_range": "1986",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый с желобом внутри",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6.19",
+        "diameter_mm": "25",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3090000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum500-malta-25-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km80-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/500-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum500-malta-25-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km80-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/500-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "25-cents",
+      "catalog_number": "KM# 97",
+      "fields": {
+        "title": "25 центов · 1991–2007",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-25-cents-1991-2007/?tid=17456",
+        "issue_range": "1991–2007",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый с желобом внутри",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6.19",
+        "diameter_mm": "25",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 2007",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 2006",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 2005",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 2001",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 1995",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 1993",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum501-malta-25-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km97-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/501-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum501-malta-25-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km97-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/501-25-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "50-cents",
+      "catalog_number": "KM# 12",
+      "fields": {
+        "title": "50 центов · 1972–1981",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/malta-50-cents-1972-1981/?tid=17470",
+        "issue_range": "1972–1981",
+        "metal": "Медно-никелевый сплав",
+        "shape": "10-угольник",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "13.6",
+        "diameter_mm": "32.95",
+        "thickness_mm": "2.5"
+      },
+      "issues": [
+        {
+          "year": 1981,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "50 центов · 1981",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 449,
+            "mintage_proof": 1453
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "50 центов · 1980",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 385,
+            "mintage_proof": 3451
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "50 центов · 1979",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 537,
+            "mintage_proof": 6577
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "50 центов · 1978",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 3244
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "50 центов · 1977",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5252,
+            "mintage_proof": 6884
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Франклин Минт, США",
+          "variety": "FM",
+          "fields": {
+            "title": "50 центов · 1976",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 5000,
+            "mintage_proof": 26000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5500000,
+            "mintage_proof": 13000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2637-malta-50-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km12-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2637-50-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum2637-malta-50-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km12-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/2637-50-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "50-cents",
+      "catalog_number": "KM# 81",
+      "fields": {
+        "title": "50 центов · 1986",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-50-cents-1986/?tid=17477",
+        "issue_range": "1986",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Надпись",
+        "orientation": "Медальное (0°)",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "1.85"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2086000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum11573-218829-malta-50-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km81-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/11573-50-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum11573-218829-malta-50-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km81-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/11573-50-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "50-cents",
+      "catalog_number": "KM# 98",
+      "fields": {
+        "title": "50 центов · 1991–2007",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-50-cents-1991-2007/?tid=17478",
+        "issue_range": "1991–2007",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Надпись",
+        "orientation": "Медальное (0°)",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "1.85"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 2007",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 2006",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 2005",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 2001",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1995",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1992",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4744-malta-50-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km98-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4744-50-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4744-malta-50-cents-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km98-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4744-50-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "1-lira",
+      "catalog_number": "KM# 82",
+      "fields": {
+        "title": "1 лира · 1986",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/malta-1-lira-1986/?tid=17486",
+        "issue_range": "1986",
+        "metal": "Никель",
+        "shape": "Круг",
+        "edge": "Надпись",
+        "orientation": "Медальное (0°)",
+        "weight_g": "13",
+        "diameter_mm": "29.9",
+        "thickness_mm": "2.5"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2272000,
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4743-malta-1-lira-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km82-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4743-1-lira",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum4743-malta-1-lira-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km82-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/4743-1-lira",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "1-lira",
+      "catalog_number": "KM# 99",
+      "fields": {
+        "title": "1 лира · 1991–2007",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/malta-1-lira-1991-2007/?tid=17487",
+        "issue_range": "1991–2007",
+        "metal": "Никель",
+        "shape": "Круг",
+        "edge": "Надпись",
+        "orientation": "Медальное (0°)",
+        "weight_g": "13",
+        "diameter_mm": "29.9",
+        "thickness_mm": "2.5"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 2007",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 2006",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 2005",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 2000",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1995",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1994",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1992",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum6781-malta-1-lira-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km99-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/6781-1-lira",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum6781-malta-1-lira-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km99-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/6781-1-lira",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "2-mils",
+      "catalog_number": "KM# 54",
+      "fields": {
+        "title": "2 миля · 10 лет десятичной денежной системе · 1982",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-2-mils-1982/?tid=17658",
+        "issue_range": "1982",
+        "metal": "Алюминий",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "0.95",
+        "diameter_mm": "19",
+        "thickness_mm": "1.45"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Франклин Минт, США",
+          "variety": "",
+          "fields": {
+            "title": "2 миля · 10 лет десятичной денежной системе · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 850,
+            "mintage_proof": 1793
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18824-625379-malta-2-mills-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km54-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18824-2-mills-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18824-625379-malta-2-mills-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km54-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18824-2-mills-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "3-mils",
+      "catalog_number": "KM# 55",
+      "fields": {
+        "title": "3 миля · 10 лет десятичной денежной системе · 1982",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-3-mils-1982/?tid=17702",
+        "issue_range": "1982",
+        "metal": "Алюминий",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.45",
+        "diameter_mm": "23.25",
+        "thickness_mm": "1.61"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Франклин Минт, США",
+          "variety": "",
+          "fields": {
+            "title": "3 миля · 10 лет десятичной денежной системе · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 850,
+            "mintage_proof": 1793
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18825-908698-malta-3-mills-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km55-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18825-3-mills-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18825-908698-malta-3-mills-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km55-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18825-3-mills-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "5-mils",
+      "catalog_number": "KM# 56",
+      "fields": {
+        "title": "5 милей · 10 лет десятичной денежной системе · 1982",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-5-mils-1982/?tid=17703",
+        "issue_range": "1982",
+        "metal": "Алюминий",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.1",
+        "diameter_mm": "26",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "5 милей · 10 лет десятичной денежной системе · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 850,
+            "mintage_proof": 1793
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18826-913262-malta-5-mills-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km56-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18826-5-mills-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18826-913262-malta-5-mills-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km56-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18826-5-mills-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "1-cent",
+      "catalog_number": "KM# 57",
+      "fields": {
+        "title": "1 цент · 10 лет десятичной денежной системе · 1982",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-1-cent-1982/?tid=17704",
+        "issue_range": "1982",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.15",
+        "diameter_mm": "25.9",
+        "thickness_mm": "1.63"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 10 лет десятичной денежной системе · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 850,
+            "mintage_proof": 1793
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18827-418544-malta-1-cent-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km57-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18827-1-cent-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18827-418544-malta-1-cent-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km57-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18827-1-cent-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "2-cents",
+      "catalog_number": "KM# 58",
+      "fields": {
+        "title": "2 цента · 10 лет десятичной денежной системе · 1982",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-2-cents-1982/?tid=17705",
+        "issue_range": "1982",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.2",
+        "diameter_mm": "17.7",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 10 лет десятичной денежной системе · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 850,
+            "mintage_proof": 1793
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18828-200532-malta-2-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km58-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18828-2-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18828-200532-malta-2-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km58-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18828-2-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "5-cents",
+      "catalog_number": "KM# 59",
+      "fields": {
+        "title": "5 центов · 10 лет десятичной денежной системе · 1982",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-5-cents-1982/?tid=17706",
+        "issue_range": "1982",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.65",
+        "diameter_mm": "23.6",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 10 лет десятичной денежной системе · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 850,
+            "mintage_proof": 1793
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18834-333370-malta-5-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km59-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18834-5-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18834-333370-malta-5-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km59-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18834-5-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "10-cents",
+      "catalog_number": "KM# 60",
+      "fields": {
+        "title": "10 центов · 10 лет десятичной денежной системе · 1982",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-10-cents-1982/?tid=17707",
+        "issue_range": "1982",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "11.3",
+        "diameter_mm": "28.5",
+        "thickness_mm": "2.5"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 10 лет десятичной денежной системе · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 850,
+            "mintage_proof": 1793
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18835-754494-malta-10-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km60-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18835-10-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18835-754494-malta-10-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km60-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18835-10-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "25-cents",
+      "catalog_number": "KM# 29a",
+      "fields": {
+        "title": "25 центов · Годовщина провозглашения республики · 1975",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-25-cents-1975/?tid=110670",
+        "issue_range": "1975",
+        "metal": "Бронза",
+        "shape": "8-угольник",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "10.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1975,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · Годовщина провозглашения республики · 1975",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 6000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://files.ekmcdn.com/3a7537/images/1975-malta-proof-25-cent-%282%29-2994-p.jpg?h=9999&v=85C43F30-86D9-4993-84C3-8A941D0BF1C5&w=800",
+          "path": "coins/malta/republic-1972-2007/km29a-obverse.jpg",
+          "terms_url": "https://files.ekmcdn.com/3a7537/images/1975-malta-proof-25-cent-%282%29-2994-p.jpg?h=9999&v=85C43F30-86D9-4993-84C3-8A941D0BF1C5&w=800",
+          "credit": "EKM CDN / 3a7537",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://files.ekmcdn.com/3a7537/images/1975-malta-proof-25-cent-%283%29-2994-p.jpg?h=9999&v=375EF02F-4728-4EC3-897D-7D2D73406C2E&w=800",
+          "path": "coins/malta/republic-1972-2007/km29a-reverse.jpg",
+          "terms_url": "https://files.ekmcdn.com/3a7537/images/1975-malta-proof-25-cent-%283%29-2994-p.jpg?h=9999&v=375EF02F-4728-4EC3-897D-7D2D73406C2E&w=800",
+          "credit": "EKM CDN / 3a7537",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "25-cents",
+      "catalog_number": "KM# 61",
+      "fields": {
+        "title": "25 центов · 10 лет десятичной денежной системе · 1982",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-25-cents-1982/?tid=17708",
+        "issue_range": "1982",
+        "metal": "Медно-никелевый сплав",
+        "shape": "8-угольник",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "10.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "25 центов · 10 лет десятичной денежной системе · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 850,
+            "mintage_proof": 1793
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18836-437589-malta-25-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km61-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18836-25-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18836-437589-malta-25-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km61-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18836-25-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "50-cents",
+      "catalog_number": "KM# 62",
+      "fields": {
+        "title": "50 центов · 10 лет десятичной денежной системе · 1982",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-50-cents-1982/?tid=17709",
+        "issue_range": "1982",
+        "metal": "Медно-никелевый сплав",
+        "shape": "10-угольник",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "13.6",
+        "diameter_mm": "32.95",
+        "thickness_mm": "2.5"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 10 лет десятичной денежной системе · 1982",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 850,
+            "mintage_proof": 1793
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18837-347718-malta-50-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km62-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18837-50-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum18837-347718-malta-50-cents-10-aniversario-decimalizacion-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km62-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/18837-50-cents-10th-anniversary-decimalization",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "malta",
+      "period": "ucoin-136",
+      "currency": "maltese-lira",
+      "denomination": "1-lira",
+      "catalog_number": "KM# 63",
+      "fields": {
+        "title": "1 лира · ФАО · 1984",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/malta-1-lira-1984/?tid=75937",
+        "issue_range": "1984",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.81",
+        "diameter_mm": "38.61",
+        "thickness_mm": "2.8"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 лира · ФАО · 1984",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 120000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum11572-857985-malta-1-lira-conferencia-mundial-de-pesca-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km63-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/11572-1-lira-world-fisheries-conference",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/malta/foronum11572-857985-malta-1-lira-conferencia-mundial-de-pesca-sf.webp",
+          "path": "coins/malta/republic-1972-2007/km63-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/malta/11572-1-lira-world-fisheries-conference",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}
