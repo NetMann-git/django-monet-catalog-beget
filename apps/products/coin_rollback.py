@@ -15,6 +15,7 @@ from django.db import transaction
 from django.shortcuts import render
 from django.utils import timezone
 
+from . import coin_rollback_items as items
 from . import coin_backup, coin_sync_helpers as helpers, coin_sync_wishes as wishes
 from .coin_backup import require
 from .management.commands import rollback_coin_helpers as offline
@@ -136,21 +137,45 @@ def process(request, state):
     require(re.fullmatch(r"complete-[0-9a-f]{32}\.zip", name),
             "Полного снимка пока нет. Сначала завершите общую синхронизацию после установки шага 329.")
     require(last["users"] == users, STALE)
-    data = read(home / "snapshots329" / name, user, users, "complete")
-    apply = request.POST.get("stage") == "rollback_apply"
+    stage = request.POST.get("stage")
+    undo = stage in ("undo_preview", "undo_apply")
+    apply = stage in ("rollback_apply", "undo_apply")
     people = helpers.index(user, lock=apply)
     wanted = wishes.index(user, lock=apply)
+    now = coin_backup.snapshot(user)
+    receipt = home / "snapshots329" / f"undo-{user.pk}.json"
+    undo_info = None
+    if receipt.exists():
+        with suppress(signing.BadSignature, CommandError, KeyError, TypeError, ValueError):
+            info = signing.loads(sync.load(receipt)["signed"], salt=SALT+".undo")
+            if info["point"] == sync.digest([user.pk, last]):
+                undo_info = info
+    fingerprint = sync.digest([people, wanted, now])
+    can_undo = bool(undo_info and undo_info["after"] == fingerprint)
+    if undo:
+        require(can_undo, STALE)
+        name = undo_info["file"]
+        require(re.fullmatch(r"before-[0-9a-f]{32}\.zip", name), STALE)
+    path = home / "snapshots329" / name
+    data = read(path, user, users, "before" if undo else "complete")
+    cards, photos, linked = items.diff(now, data["collection"])
     target = data["helpers"]
     goal = data["wishes"]
     count, lines = offline.describe_changes(people, target)
     changes = wish_changes(wanted, goal)
     removed = [k[2:] for k in people["values"] if k.startswith("p:") and k not in target["values"]]
-    groups = [("helpers", "Помощники и заявки", count, lines),
+    groups = [("specimens", "Экземпляры и сделки", len(cards), cards),
+              ("photos", "Фотографии", len(photos), photos),
+              ("helpers", "Помощники и заявки", count, lines),
               ("wishes", "Хочу купить", len(changes), changes)]
-    version = sync.digest([user.pk, request.session.session_key, last, people, wanted])
+    if undo:
+        groups = [row for row in groups if row[0] in undo_info["sections"]]
+    available = {key for key, _, n, _ in groups if n}
+    version = sync.digest([user.pk, request.session.session_key, last, name, fingerprint, undo, undo_info])
     if not apply:
-        return dict(groups=groups, when=last["time"], changed=bool(count or changes),
-                    removed=removed, token=signing.dumps(version, salt=SALT+".preview"))
+        return dict(groups=groups, when=last["time"], changed=bool(available), linked=linked and bool(available & {"specimens", "photos"}),
+                    undo=undo, can_undo=can_undo and not undo, expired=undo_info and not can_undo,
+                    removed=removed if "helpers" in available else [], token=signing.dumps(version, salt=SALT+".preview"))
     try:
         token = signing.loads(request.POST.get("token", ""), salt=SALT+".preview", max_age=600)
     except signing.BadSignature:
@@ -159,6 +184,10 @@ def process(request, state):
     selected = set(request.POST.getlist("section"))
     require(request.POST.get("confirm") == "yes" and selected and
             selected <= {key for key, _, n, _ in groups if n}, "Подтвердите выбранные разделы.")
+    if undo:
+        require(selected == available == set(undo_info["sections"]), STALE)
+    if linked and selected & {"specimens", "photos"}:
+        require({"specimens", "photos"} <= selected, "Выберите и экземпляры, и фотографии.")
     if "helpers" in selected:
         require(not CoinQuestion.objects.filter(helper__public_id__in=removed).exists(),
                 "С удаляемым помощником связаны вопросы. Откат остановлен.")
@@ -169,12 +198,20 @@ def process(request, state):
         require(all(len(r["ids"]) == 1 and ids.get(k) == r["ids"][0][1]
                     for source in (goal, wanted) for k, r in source.items()), helpers.CATALOG)
     backup = snapshot(user, home, users, "before", people, wanted)
+    if selected & {"specimens", "photos"}:
+        items.restore(user, now, data["collection"], path, selected)
     if "helpers" in selected:
         helpers.write(user, home, dict(target=target), people)
     if "wishes" in selected:
         restore_wishes(user, wanted, goal)
     require(sync.load(marker) == last and not (home / "pending.json").exists(), STALE)
-    return dict(done=True, backup=str(backup), restored=[label for k, label, _, _ in groups if k in selected])
+    if undo:
+        receipt.unlink()
+    else:
+        info = dict(point=sync.digest([user.pk, last]), file=backup.name, sections=sorted(selected),
+                    after=sync.digest([helpers.index(user), wishes.index(user), coin_backup.snapshot(user)]))
+        sync.save(receipt, dict(signed=signing.dumps(info, salt=SALT+".undo")))
+    return dict(done=True, undone=undo, can_undo=not undo, backup=str(backup), restored=[label for k, label, _, _ in groups if k in selected])
 
 
 def view(request, state):

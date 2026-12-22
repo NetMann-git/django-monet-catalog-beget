@@ -504,6 +504,99 @@ class SyncApiTests(TestCase):
         self.assertFalse(CoinIssueWish.objects.exists())
         self.assertContains(self.rollback_ui(), "изменений нет")
 
+    def undo_ui(self, plan=None, sections=()):
+        post = dict(mode="rollback", stage="undo_preview")
+        if plan:
+            post.update(stage="undo_apply", token=plan.context["token"], confirm="yes", section=sections)
+        with patch(CLI+".remote") as remote:
+            result = self.web.post(self.url, post)
+            remote.assert_not_called()
+        return result
+
+    def test_selective_photo_undo(self):
+        self.web_setup()
+        original = self.picture("red")
+        pic = self.coin.photos.create(side="edge", image=original, content_type="image/png")
+        self.unified()
+        self.coin.notes = "между"
+        self.coin.save()
+        pic.image = self.picture("green")
+        pic.save()
+        plan = self.rollback_ui()
+        self.assertContains(plan, "Гурт")
+        self.assertContains(self.rollback_ui(plan, ["photos"]), "Восстановлено")
+        self.assertEqual(self.coin.photos.get().image, original)
+        self.assertEqual(self.read()["notes"], "между")
+        undo = self.undo_ui()
+        self.assertContains(self.undo_ui(undo, ["photos"]), "Откат отменён")
+        self.assertEqual(self.coin.photos.get().image, pic.image)
+        self.assertContains(self.undo_ui(), "изменились")
+
+    def test_items_and_photos_undo(self):
+        from apps.products.coin_backup import snapshot
+        self.web_setup()
+        self.coin.photos.create(side="obverse", image=self.picture("red"), content_type="image/png")
+        self.unified()
+        old = snapshot(self.user)
+        self.coin.delete()
+        other = CoinSpecimen.objects.create(owner=self.user, issue=self.issue, notes="новая")
+        other.photos.create(side="reverse", image=self.picture("green"), content_type="image/png")
+        changed = snapshot(self.user)
+        plan = self.rollback_ui()
+        self.assertContains(self.rollback_ui(plan, ["specimens"]), "Выберите и экземпляры")
+        self.assertEqual(snapshot(self.user), changed)
+        sections = ["specimens", "photos"]
+        self.assertContains(self.rollback_ui(plan, sections), "Восстановлено")
+        self.assertEqual(snapshot(self.user), old)
+        self.assertContains(self.undo_ui(self.undo_ui(), sections), "Откат отменён")
+        self.assertEqual(snapshot(self.user), changed)
+
+    def test_rollback_stale_after_edit(self):
+        self.web_setup()
+        self.unified()
+        self.coin.notes = "правка"
+        self.coin.save()
+        plan = self.rollback_ui()
+        self.coin.notes = "позже"
+        self.coin.save()
+        self.assertContains(self.rollback_ui(plan, ["specimens"]), "изменились")
+        self.assertContains(self.rollback_ui(self.rollback_ui(), ["specimens"]), "Восстановлено")
+        undo = self.undo_ui()
+        self.coin.notes = "сохранить"
+        self.coin.save()
+        self.assertContains(self.undo_ui(undo, ["specimens"]), "изменились")
+        self.assertEqual(self.read()["notes"], "сохранить")
+
+    def test_rollback_exchange_and_sale(self):
+        from datetime import date
+        from apps.products.coin_backup import snapshot
+        from apps.products.models import CoinSpecimenExchange
+        self.web_setup()
+        self.unified()
+        before = snapshot(self.user)
+        self.coin.exchanged_on = date(2026, 1, 1)
+        self.coin.save()
+        received = CoinSpecimen.objects.create(owner=self.user, issue=self.issue,
+            sold_on=date(2026, 1, 2), sale_price="12.50", sale_currency="EUR")
+        CoinSpecimenExchange.objects.create(owner=self.user, given=self.coin, received=received)
+        changed = snapshot(self.user)
+        plan = self.rollback_ui()
+        self.assertContains(plan, "Обмен №")
+        self.assertContains(self.rollback_ui(plan, ["specimens"]), "Восстановлено")
+        self.assertEqual(snapshot(self.user), before)
+        self.assertContains(self.undo_ui(self.undo_ui(), ["specimens"]), "Откат отменён")
+        self.assertEqual(snapshot(self.user), changed)
+
+    def test_rollback_undo_expires_after_sync(self):
+        self.web_setup()
+        self.unified()
+        self.coin.notes = "правка"
+        self.coin.save()
+        self.assertContains(self.rollback_ui(self.rollback_ui(), ["specimens"]), "Восстановлено")
+        self.assertContains(self.rollback_ui(), "Отменить последний откат")
+        self.assertContains(self.unified(), "Коллекция актуальна")
+        self.assertNotContains(self.rollback_ui(), "Отменить последний откат")
+
     def test_selective_rollback(self):
         from apps.products.models import CoinIssueWish, HelperGoal
         from apps.products.coin_rollback import read

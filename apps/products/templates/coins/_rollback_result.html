@@ -1,13 +1,15 @@
+{% if can_undo %}<button type="button" data-undo>Отменить последний откат</button>{% elif expired %}<p>После отката данные изменились. Отмена недоступна.</p>{% endif %}
 {% if error %}<p role="alert">{{ error }}</p>
 {% elif done %}
-<p data-done>Восстановлено на ПК · {{ restored|join:", " }}</p>
-<p>Резервная копия до отката</p><code>{{ backup }}</code>
+<p data-done>{% if undone %}Откат отменён{% else %}Восстановлено на ПК{% endif %} · {{ restored|join:", " }}</p>
+<p>Резервная копия до операции</p><code>{{ backup }}</code>
 {% else %}
 <p>Последняя успешная синхронизация · <b>{{ when }}</b></p>
-<p>Выберите, что вернуть на этом компьютере. Подключения к Beget нет.</p>
+{% if undo %}<p data-undo-plan>Проверьте возврат к состоянию перед последним откатом. Все его разделы будут возвращены вместе.</p>{% else %}<p>Выберите, что вернуть на этом компьютере. Подключения к Beget нет.</p>{% endif %}
+{% if linked %}<p role="alert" data-linked>У добавленных или удалённых экземпляров есть фото. Поэтому оба раздела выбираются вместе.</p>{% endif %}
 {% for key,label,count,lines in groups %}
 <div class="cr-row">
-<label><input data-label="{{ label }}" name="section" value="{{ key }}" type="checkbox"{% if not count %} disabled{% endif %}> {{ label }} <b>{{ count }}</b></label>
+<label><input data-label="{{ label }}" name="section" value="{{ key }}" type="checkbox"{% if undo %} checked disabled{% elif not count %} disabled{% endif %}> {{ label }} <b>{{ count }}</b></label>
 {% if count %}<details><summary>Посмотреть изменения</summary><small>Сейчас → после отката</small>
 {% for line in lines %}<p>{{ line }}</p>{% endfor %}
 </details>{% endif %}
@@ -16,7 +18,7 @@
 {% if changed %}
 <input type="hidden" name="token" value="{{ token }}">
 {% if removed %}<p role="alert">Откат помощников удалит локальные профили вне снимка и отключит их ссылки.</p>{% endif %}
-<p>Перед записью будет создана резервная копия. Экземпляры, фото и история приёма останутся без изменений.</p>
+<p>Перед записью будет создана резервная копия. Продажи и обмены относятся к экземплярам. История приёма помощников сохраняется.</p>
 <small>«Хочу купить» включает приоритеты. Количество для поиска, отложенные монеты и планы поездок относятся к помощникам.</small>
 {% else %}<p>В этих разделах изменений нет.</p>{% endif %}
 {% endif %}

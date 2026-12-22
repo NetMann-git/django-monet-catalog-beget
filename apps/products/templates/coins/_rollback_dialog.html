@@ -1,5 +1,5 @@
 {% load static %}
-<link rel="stylesheet" href="{% static 'products/css/coin-rollback.css' %}?v=329">
+<link rel="stylesheet" href="{% static 'products/css/coin-rollback.css' %}?v=330">
 <dialog id="cr-dialog" aria-labelledby="cr-title">
 <form action="{% url 'coin_collection_sync' %}" method="post">
   {% csrf_token %}
@@ -8,4 +8,4 @@
   <footer><button type="button" data-close>Отмена</button><button type="submit" hidden>Откатить выбранное</button></footer>
 </form>
 </dialog>
-<script defer src="{% static 'products/js/coin-rollback.js' %}?v=329"></script>
+<script defer src="{% static 'products/js/coin-rollback.js' %}?v=330"></script>

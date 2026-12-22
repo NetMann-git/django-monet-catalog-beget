@@ -47,7 +47,7 @@ def success(request, state, pair, count, messages, applied, wanted, helper_count
     archive = capture(request.user, home, state["users"], pair["local"], local_wishes, local_helpers, images)
     sync.save(home / "baseline.json", dict(users=state["users"], pair=pair))
     when = timezone.localtime().strftime("%d.%m.%Y %H:%M")
-    sync.save(home / "last-complete.json", dict(users=state["users"], time=when, snapshot=archive.name))
+    sync.save(home / "last-complete.json", dict(users=state["users"], time=when, snapshot=archive.name, generation=uuid4().hex))
     response = panel(request, messages=messages, applied=applied,
                      message=f"Коллекция актуальна. Экземпляров · {len(pair['local']['specimens'])}. Фото · {count}. Хочу купить · {wanted}. Помощники · {helper_count}.")
     response["X-Last-Sync"] = when
