@@ -1168,3 +1168,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/malta/coin-136/ добавлены 24 регулярных и 11 юбилейных типов, 148 записей о выпусках и 70 фотографий.
 
 Данные в apps/products/data/malta-republic-1972-2007.json, фотографии в media/coins/malta/republic-1972-2007/.
+
+## Шаг 332 · Кипр › Республика Кипр › 1983–2007
+
+В разделе /coins/cyprus/coin-118/ добавлены 18 регулярных и 19 юбилейных типов, 87 записей о выпусках и 74 фотографии.
+
+Данные в apps/products/data/cyprus-republic-1983-2007.json, фотографии в media/coins/cyprus/republic-1983-2007/.

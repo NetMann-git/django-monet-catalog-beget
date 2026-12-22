@@ -6693,5 +6693,55 @@
         "source": "https://ru.ucoin.net/catalog/?country=malta&period=136"
       }
     ]
+  },
+  {
+    "country_slug": "cyprus",
+    "period_slug": "ucoin-118",
+    "currency": {
+      "slug": "cypriot-pound",
+      "name": "Кипрский фунт"
+    },
+    "denominations": [
+      {
+        "slug": "half-cent",
+        "name": "½ цента",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=118"
+      },
+      {
+        "slug": "1-cent",
+        "name": "1 цент",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=118"
+      },
+      {
+        "slug": "2-cents",
+        "name": "2 цента",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=118"
+      },
+      {
+        "slug": "5-cents",
+        "name": "5 центов",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=118"
+      },
+      {
+        "slug": "10-cents",
+        "name": "10 центов",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=118"
+      },
+      {
+        "slug": "20-cents",
+        "name": "20 центов",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=118"
+      },
+      {
+        "slug": "50-cents",
+        "name": "50 центов",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=118"
+      },
+      {
+        "slug": "1-pound",
+        "name": "1 фунт",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=118"
+      }
+    ]
   }
 ]

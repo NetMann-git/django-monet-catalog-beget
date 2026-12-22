@@ -1,0 +1,2369 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "half-cent",
+      "catalog_number": "KM# 52",
+      "fields": {
+        "title": "½ цента · 1983",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-2-cent-1983/?tid=14807",
+        "issue_range": "1983",
+        "metal": "Алюминий",
+        "shape": "12-угольник",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.2",
+        "diameter_mm": "20",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "½ цента · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000,
+            "mintage_proof": 6250
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3723-chipre-12-cent-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km52-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3723-12-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3723-chipre-12-cent-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km52-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3723-12-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-cent",
+      "catalog_number": "KM# 53.1",
+      "fields": {
+        "title": "1 цент · 1983",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-cent-1983/?tid=14808",
+        "issue_range": "1983",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "16.5",
+        "thickness_mm": "1.1"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15000000,
+            "mintage_proof": 6250
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6034-chipre-1-cent-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km53.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6034-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6034-chipre-1-cent-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km53.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6034-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-cent",
+      "catalog_number": "KM# 53.2",
+      "fields": {
+        "title": "1 цент · 1985–1990",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-cent-1985-1990/?tid=14809",
+        "issue_range": "1985–1990",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "16.5",
+        "thickness_mm": "1.35"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1990",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1987",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3435-chipre-1-cent-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km53.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3435-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3435-chipre-1-cent-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km53.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3435-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-cent",
+      "catalog_number": "KM# 53.3",
+      "fields": {
+        "title": "1 цент · 1991–2004",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-cent-1991-2004/?tid=14813",
+        "issue_range": "1991–2004",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "16.5",
+        "thickness_mm": "1.35"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 2004",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 57000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 2003",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1996",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1994",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1993",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1992",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 цент · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3217-chipre-1-cent-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km53.3-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3217-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3217-chipre-1-cent-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km53.3-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3217-1-cent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "2-cents",
+      "catalog_number": "KM# 54.1",
+      "fields": {
+        "title": "2 цента · 1983",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-2-cents-1983/?tid=14822",
+        "issue_range": "1983",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.58",
+        "diameter_mm": "19",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12000000,
+            "mintage_proof": 6250
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6035-chipre-2-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km54.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6035-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6035-chipre-2-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km54.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6035-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "2-cents",
+      "catalog_number": "KM# 54.2",
+      "fields": {
+        "title": "2 цента · 1985–1990",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-2-cents-1985-1990/?tid=14823",
+        "issue_range": "1985–1990",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.58",
+        "diameter_mm": "19",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1990",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5150000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3724-chipre-2-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km54.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3724-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3724-chipre-2-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km54.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3724-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "2-cents",
+      "catalog_number": "KM# 54.3",
+      "fields": {
+        "title": "2 цента · 1991–2004",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-2-cents-1991-2004/?tid=14828",
+        "issue_range": "1991–2004",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.58",
+        "diameter_mm": "19",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 2004",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 13000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 2003",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1996",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1994",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1993",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1992",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "2 цента · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3436-chipre-2-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km54.3-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3436-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3436-chipre-2-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km54.3-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3436-2-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "5-cents",
+      "catalog_number": "KM# 55.1",
+      "fields": {
+        "title": "5 центов · 1983",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-5-cents-1983/?tid=14837",
+        "issue_range": "1983",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.8",
+        "diameter_mm": "22",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15000000,
+            "mintage_proof": 6250
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum4725-chipre-5-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km55.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/4725-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum4725-chipre-5-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km55.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/4725-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "5-cents",
+      "catalog_number": "KM# 55.2",
+      "fields": {
+        "title": "5 центов · 1985–1990",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-5-cents-1985-1990/?tid=14838",
+        "issue_range": "1985–1990",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.8",
+        "diameter_mm": "22",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1990",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5060000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1987",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6036-chipre-5-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km55.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6036-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6036-chipre-5-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km55.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6036-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "5-cents",
+      "catalog_number": "KM# 55.3",
+      "fields": {
+        "title": "5 центов · 1991–2004",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/cyprus-5-cents-1991-2004/?tid=14842",
+        "issue_range": "1991–2004",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.8",
+        "diameter_mm": "22",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 2004",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 2001",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1994",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1993",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1992",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 центов · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3437-chipre-5-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km55.3-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3437-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3437-chipre-5-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km55.3-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3437-5-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "10-cents",
+      "catalog_number": "KM# 56.1",
+      "fields": {
+        "title": "10 центов · 1983",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/cyprus-10-cents-1983/?tid=14849",
+        "issue_range": "1983",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.5",
+        "diameter_mm": "24.5",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000,
+            "mintage_proof": 6250
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6037-chipre-10-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km56.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6037-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6037-chipre-10-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km56.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6037-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "10-cents",
+      "catalog_number": "KM# 56.2",
+      "fields": {
+        "title": "10 центов · 1985–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/cyprus-10-cents-1985-1990/?tid=14851",
+        "issue_range": "1985–1990",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.5",
+        "diameter_mm": "24.5",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5035000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1990",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum4528-chipre-10-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km56.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/4528-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum4528-chipre-10-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km56.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/4528-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "10-cents",
+      "catalog_number": "KM# 56.3",
+      "fields": {
+        "title": "10 центов · 1991–2004",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/cyprus-10-cents-1991-2004/?tid=14854",
+        "issue_range": "1991–2004",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.5",
+        "diameter_mm": "24.5",
+        "thickness_mm": "1.75"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 2004",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 2002",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1994",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1993",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1992",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "10 центов · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3725-chipre-10-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km56.3-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3725-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum3725-chipre-10-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km56.3-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/3725-10-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "20-cents",
+      "catalog_number": "KM# 57.1",
+      "fields": {
+        "title": "20 центов · 1983",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-20-cents-1983/?tid=14861",
+        "issue_range": "1983",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.75",
+        "diameter_mm": "27",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1983,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1983",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000,
+            "mintage_proof": 6250
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6038-chipre-20-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km57.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6038-20-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6038-chipre-20-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km57.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6038-20-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "20-cents",
+      "catalog_number": "KM# 57.2",
+      "fields": {
+        "title": "20 центов · 1985–1988",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-20-cents-1985-1988/?tid=14862",
+        "issue_range": "1985–1988",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.75",
+        "diameter_mm": "27",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5040000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum4726-chipre-20-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km57.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/4726-20-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum4726-chipre-20-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km57.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/4726-20-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "20-cents",
+      "catalog_number": "KM# 62.1",
+      "fields": {
+        "title": "20 центов · 1989–1990",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-20-cents-1989-1990/?tid=14864",
+        "issue_range": "1989–1990",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.75",
+        "diameter_mm": "27.25",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1990",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1989",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2000000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6039-chipre-20-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km62.1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6039-20-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum6039-chipre-20-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km62.1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/6039-20-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "20-cents",
+      "catalog_number": "KM# 62.2",
+      "fields": {
+        "title": "20 центов · 1991–2004",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-20-cents-1991-2004/?tid=14866",
+        "issue_range": "1991–2004",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.75",
+        "diameter_mm": "27.25",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 2004",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 2001",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1994",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1993",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1992",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "20 центов · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum4727-chipre-20-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km62.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/4727-20-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum4727-chipre-20-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km62.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/4727-20-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "50-cents",
+      "catalog_number": "KM# 66",
+      "fields": {
+        "title": "50 центов · 1991–2004",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/cyprus-50-cents-1991-2004/?tid=14873",
+        "issue_range": "1991–2004",
+        "metal": "Медно-никелевый сплав",
+        "shape": "7-угольник",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7",
+        "diameter_mm": "26",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 2004",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 2002",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1998",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1996",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1994",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 500000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1993",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 300000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · 1991",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3005000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum5662-chipre-50-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km66-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/5662-50-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum5662-chipre-50-cents-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km66-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/5662-50-cents",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "50-cents",
+      "catalog_number": "KM# 58",
+      "fields": {
+        "title": "50 центов · Международный год лесов · 1985",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-50-cents-1985/?tid=34227",
+        "issue_range": "1985",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "14.14",
+        "diameter_mm": "32",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Париж",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · Международный год лесов · 1985",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 33000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/50-cents-international-year-of-forest-1985-cyprus-o-51346.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km58-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-50-cents-international-year-of-forest-km-58-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/50-cents-international-year-of-forest-1985-cyprus-r-51346.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km58-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-50-cents-international-year-of-forest-km-58-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "50-cents",
+      "catalog_number": "KM# 60",
+      "fields": {
+        "title": "50 центов · XXIV летние Олимпийские игры · 1988",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-50-cents-1988/?tid=33294",
+        "issue_range": "1988",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "14.14",
+        "diameter_mm": "32.31",
+        "thickness_mm": "2.3"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "50 центов · XXIV летние Олимпийские игры · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 14000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/50-cents-xxiv-summer-olympic-games-1988-seoul-1988-cyprus-o-51408.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km60-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-50-cents-xxiv-summer-olympic-games-1988-seoul-km-60-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/50-cents-xxiv-summer-olympic-games-1988-seoul-1988-cyprus-r-51408.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km60-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-50-cents-xxiv-summer-olympic-games-1988-seoul-km-60-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 59",
+      "fields": {
+        "title": "1 фунт · Всемирный фонд дикой природы · 1986",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-1986/?tid=33289",
+        "issue_range": "1986",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3.4"
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Париж",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Всемирный фонд дикой природы · 1986",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 39000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-world-wildlife-fund-1986-cyprus-o-51354.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km59-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-world-wildlife-fund-km-59-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-world-wildlife-fund-1986-cyprus-r-51354.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km59-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-world-wildlife-fund-km-59-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 61",
+      "fields": {
+        "title": "1 фунт · XXIV летние Олимпийские игры · 1988",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-1988/?tid=53585",
+        "issue_range": "1988",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "Париж",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · XXIV летние Олимпийские игры · 1988",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 14000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-xxiv-summer-olympic-games-1988-seoul-1988-cyprus-o-51352.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km61-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-xxiv-summer-olympic-games-1988-seoul-km-61-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-xxiv-summer-olympic-games-1988-seoul-1988-cyprus-r-51352.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km61-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-xxiv-summer-olympic-games-1988-seoul-km-61-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 63",
+      "fields": {
+        "title": "1 фунт · Игры малых государств Европы · 1989",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-1989/?tid=57505",
+        "issue_range": "1989",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Игры малых государств Европы · 1989",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 19000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-iii-games-of-small-states-of-europe-1989-cyprus-o-51350.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km63-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-iii-games-of-small-states-of-europe-km-63-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-iii-games-of-small-states-of-europe-1989-cyprus-r-51350.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km63-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-iii-games-of-small-states-of-europe-km-63-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 64",
+      "fields": {
+        "title": "1 фунт · Фонд спасения детей · 1989",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-1989/?tid=38436",
+        "issue_range": "1989",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Фонд спасения детей · 1989",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 19000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-70th-anniversary-of-the-save-the-children-fund-1989-cyprus-o-51348.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km64-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-70th-anniversary-of-the-save-the-children-fund-km-64-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-70th-anniversary-of-the-save-the-children-fund-1989-cyprus-r-51348.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km64-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-70th-anniversary-of-the-save-the-children-fund-km-64-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 67",
+      "fields": {
+        "title": "1 фунт · XXV летние Олимпийские игры · Барселона '92 · 1992",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-1992/?tid=71551",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · XXV летние Олимпийские игры · Барселона '92 · 1992",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 8000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-xxv-summer-olympic-games-1992-barcelona-1992-cyprus-o-51366.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km67-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-xxv-summer-olympic-games-1992-barcelona-km-67-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-xxv-summer-olympic-games-1992-barcelona-1992-cyprus-r-51366.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km67-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-xxv-summer-olympic-games-1992-barcelona-km-67-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 69",
+      "fields": {
+        "title": "1 фунт · ООН · 1995",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-1995/?tid=38094",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · ООН · 1995",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 4384
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum26747-740272-chipre-1-pound-50-aniversario-de-las-naciones-unidas-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km69-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/26747-1-pound-50th-anniversary-of-the-united-nations",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum26747-740272-chipre-1-pound-50-aniversario-de-las-naciones-unidas-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km69-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/26747-1-pound-50th-anniversary-of-the-united-nations",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 70",
+      "fields": {
+        "title": "1 фунт · ФАО · 1995",
+        "category": "2",
+        "source_url": "https://en.numista.com/17160",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61"
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · ФАО · 1995",
+            "mintage_note": "Общий тираж по Numista № 17160. Разбивка по качеству неизвестна.",
+            "mintage_unc": 15000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-50th-anniversary-of-f-a-o-1995-cyprus-o-51362.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km70-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-50th-anniversary-of-f-a-o-km-70-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-50th-anniversary-of-f-a-o-1995-cyprus-r-51362.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km70-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-50th-anniversary-of-f-a-o-km-70-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 71",
+      "fields": {
+        "title": "1 фунт · XXVI летние Олимпийские игры · 1996",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-1996/?tid=73483",
+        "issue_range": "1996",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1996,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · XXVI летние Олимпийские игры · 1996",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 3000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ebayimg.com/images/g/hDMAAOSwpf5jiHr9/s-l960.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km71-obverse.jpg",
+          "terms_url": "https://i.ebayimg.com/images/g/hDMAAOSwpf5jiHr9/s-l960.jpg",
+          "credit": "eBay",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://i.ebayimg.com/images/g/76oAAOSwwvhjiHr9/s-l1600.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km71-reverse.jpg",
+          "terms_url": "https://i.ebayimg.com/images/g/76oAAOSwwvhjiHr9/s-l1600.jpg",
+          "credit": "eBay",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 72",
+      "fields": {
+        "title": "1 фунт · Зелёная черепаха · 1997",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-1997/?tid=63977",
+        "issue_range": "1997",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1997,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Зелёная черепаха · 1997",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 3000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-cyprus-green-turtle-1997-cyprus-o-51358.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km72-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-cyprus-green-turtle-km-72-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-cyprus-green-turtle-1997-cyprus-r-51358.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km72-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-cyprus-green-turtle-km-72-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 90",
+      "fields": {
+        "title": "1 фунт · Орхидея · 1999",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-1999/?tid=73484",
+        "issue_range": "1999",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1999,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Орхидея · 1999",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-cyprus-orchid-1999-cyprus-o-51375.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km90-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-cyprus-orchid-km-90-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/pound-cyprus-orchid-1999-cyprus-r-51375.jpg",
+          "path": "coins/cyprus/republic-1983-2007/km90-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-pound-cyprus-orchid-km-90-reform-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 91",
+      "fields": {
+        "title": "1 фунт · Кипрская каменка · 2000",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-2000/?tid=73485",
+        "issue_range": "2000",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Кипрская каменка · 2000",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24783-282816-chipre-1-pound-aves-de-chipre-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km91-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24783-1-pound-birds-of-cyprus",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24783-282816-chipre-1-pound-aves-de-chipre-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km91-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24783-1-pound-birds-of-cyprus",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 92",
+      "fields": {
+        "title": "1 фунт · XXVII летние Олимпийские игры · 2000",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-2000/?tid=73486",
+        "issue_range": "2000",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · XXVII летние Олимпийские игры · 2000",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 2000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24785-209474-chipre-1-pound-juegos-olimpicos-de-sydney-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km92-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24785-1-pound-sydney-olympic-games",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24785-209474-chipre-1-pound-juegos-olimpicos-de-sydney-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km92-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24785-1-pound-sydney-olympic-games",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 96",
+      "fields": {
+        "title": "1 фунт · Бабочка · 2002",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-2002/?tid=34418",
+        "issue_range": "2002",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 2002,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Бабочка · 2002",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 4000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24781-974490-chipre-1-pound-mariposa-de-chipre-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km96-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24781-1-pound-cyprus-butterfly",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24781-974490-chipre-1-pound-mariposa-de-chipre-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km96-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24781-1-pound-cyprus-butterfly",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 75",
+      "fields": {
+        "title": "1 фунт · Вступление Кипра в ЕС · 2004",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-2004/?tid=73487",
+        "issue_range": "2004",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 2004,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Вступление Кипра в ЕС · 2004",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 3000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24778-789802-chipre-1-pound-adhesion-de-chipre-a-la-union-europea-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km75-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24778-1-pound-accession-of-cyprus-to-the-european-union",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24778-789802-chipre-1-pound-adhesion-de-chipre-a-la-union-europea-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km75-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24778-1-pound-accession-of-cyprus-to-the-european-union",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 76",
+      "fields": {
+        "title": "1 фунт · Тюлень-монах · 2005",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-2005/?tid=40976",
+        "issue_range": "2005",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.27",
+        "diameter_mm": "38.5",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 2005,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Тюлень-монах · 2005",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 4000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24776-460201-chipre-1-pound-foca-monje-del-mediterraneo-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km76-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24776-1-pound-mediterranean-monk-seal",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24776-460201-chipre-1-pound-foca-monje-del-mediterraneo-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km76-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24776-1-pound-mediterranean-monk-seal",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 77",
+      "fields": {
+        "title": "1 фунт · Centaurea Akamantis · 2006",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-2006/?tid=72993",
+        "issue_range": "2006",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.27",
+        "diameter_mm": "38.6",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Centaurea Akamantis · 2006",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 6000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24774-878762-chipre-1-pound-flores-de-centaurea-de-akamas-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km77-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24774-1-pound-akamas-centaurea-flowers",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24774-878762-chipre-1-pound-flores-de-centaurea-de-akamas-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km77-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24774-1-pound-akamas-centaurea-flowers",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-118",
+      "currency": "cypriot-pound",
+      "denomination": "1-pound",
+      "catalog_number": "KM# 86",
+      "fields": {
+        "title": "1 фунт · Римский договор · 2007",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-pound-2007/?tid=73488",
+        "issue_range": "2007",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.61",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 2007,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "1 фунт · Римский договор · 2007",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_proof": 10000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24125-219049-chipre-1-pound-50-aniversario-del-tratado-de-roma-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km86-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24125-1-pound-50th-anniversary-of-the-treaty-of-rome",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum24125-219049-chipre-1-pound-50-aniversario-del-tratado-de-roma-sf.webp",
+          "path": "coins/cyprus/republic-1983-2007/km86-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/24125-1-pound-50th-anniversary-of-the-treaty-of-rome",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}
