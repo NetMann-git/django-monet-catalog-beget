@@ -1180,3 +1180,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/cyprus/coin-206/ добавлены 8 регулярных и 6 юбилейных типов, 60 записей о выпусках и 28 фотографий.
 
 Данные в apps/products/data/cyprus-republic-1963-1982.json, фотографии в media/coins/cyprus/republic-1963-1982/.
+
+## Шаг 334 · Кипр › Королева Елизавета II › 1955–1957
+
+В разделе /coins/cyprus/coin-353/ добавлены 5 регулярных типов, 7 записей о выпусках и 10 фотографий.
+
+Данные в apps/products/data/cyprus-elizabeth-ii-1955-1957.json, фотографии в media/coins/cyprus/elizabeth-ii-1955-1957/.

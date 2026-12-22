@@ -6788,5 +6788,40 @@
         "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=206"
       }
     ]
+  },
+  {
+    "country_slug": "cyprus",
+    "period_slug": "ucoin-353",
+    "currency": {
+      "slug": "cypriot-pound-mils",
+      "name": "Кипрский фунт (1000 милей)"
+    },
+    "denominations": [
+      {
+        "slug": "3-mils",
+        "name": "3 миля",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=353"
+      },
+      {
+        "slug": "5-mils",
+        "name": "5 милей",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=353"
+      },
+      {
+        "slug": "25-mils",
+        "name": "25 милей",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=353"
+      },
+      {
+        "slug": "50-mils",
+        "name": "50 милей",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=353"
+      },
+      {
+        "slug": "100-mils",
+        "name": "100 милей",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=353"
+      }
+    ]
   }
 ]
