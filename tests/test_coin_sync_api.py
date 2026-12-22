@@ -185,6 +185,44 @@ class SyncApiTests(TestCase):
         self.assertEqual(self.read()["notes"], "позже")
         self.assertFalse((self.home/"pending.json").exists())
 
+    def test_ui_recheck_stale_pending(self):
+        self.web_setup()
+        self.coin.notes = "изменено"
+        self.coin.save()
+        token = self.step().context["token"]
+
+        def disconnect(key, **data):
+            result = self.remote(key, **data)
+            if data["action"] == "apply":
+                raise CommandError("Нет ответа")
+            return result
+
+        with patch(CLI+".remote", side_effect=disconnect):
+            self.web.post(self.url, dict(device=self.key, stage="apply", token=token))
+        pending = self.home / "pending.json"
+        saved = pending.read_bytes()
+        base = (self.home / "baseline.json").read_bytes()
+        self.coin.notes = "новая запись"
+        self.coin.save()
+        prompt = self.unified()
+        self.assertContains(prompt, 'data-next="recheck"')
+        self.assertContains(prompt, "ПК")
+        self.assertEqual(pending.read_bytes(), saved)
+        with patch(CLI+".remote", side_effect=CommandError("Нет ответа")):
+            failed = self.web.post(self.url, dict(device=self.key, stage="recheck", token=prompt.context["token"]))
+        self.assertContains(failed, "Нет ответа")
+        self.assertEqual(pending.read_bytes(), saved)
+        preview = self.unified(prompt)
+        self.assertContains(preview, 'data-next="confirm"')
+        self.assertContains(preview, "новая запись")
+        self.assertFalse(pending.exists())
+        self.assertEqual(next(self.home.glob("superseded-*.json")).read_bytes(), saved)
+        self.assertEqual((self.home / "baseline.json").read_bytes(), base)
+        self.assertEqual(self.server["notes"], "изменено")
+        self.assertEqual(self.read()["notes"], "новая запись")
+        self.assertEqual(CoinImportReceipt.objects.count(), 1)
+        self.assertContains(self.unified(), 'data-next="confirm"')
+
     def test_ui_resume(self):
         self.web_setup()
         self.coin.notes = "изменено"

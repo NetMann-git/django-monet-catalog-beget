@@ -52,12 +52,19 @@ def success(request, state, pair, count, messages, applied, wanted, helper_count
     return response
 
 
-def combined(request, state, key, prefix, verified):
+def combined(request, state, key, prefix, verified, recovery=None):
     home = settings.MOONETA_SYNC_CLIENT_DIR
-    require(not (home / "pending.json").exists(), STALE)
+    pending = home / "pending.json"
+    require(bool(recovery) == pending.exists(), STALE)
     user = request.user
     users = state["users"]
-    stage = request.POST["stage"]
+    stage = "preview" if recovery else request.POST["stage"]
+
+    def archive_stale():
+        if recovery:
+            require(sync.digest(sync.load(home / "baseline.json")) == sync.digest(state)
+                    and pending.exists() and sync.digest(sync.load(pending)) == recovery, STALE)
+            pending.rename(home / f"superseded-{uuid4()}.json")
 
     def remote(action, **kwargs):
         return sync.remote(key, action=action, username=users["server"], **kwargs)
@@ -82,6 +89,7 @@ def combined(request, state, key, prefix, verified):
         wishlist = wishes.plan(user, home, users, remote)
         helper_plan = helpers.plan(user, home, users, remote)
         if not helper_plan["rows"] and not rows and not blocked and sync.identical(pair) and not wishlist["rows"] and not wishlist["duplicates"]:
+            archive_stale()
             wishes.save_common(home, users, wishlist["pair"])
             helpers.checkpoint(home, users, helper_plan["snapshots"])
             return success(request, state, pair, equal, [], False, wishlist["common"],
@@ -96,7 +104,8 @@ def combined(request, state, key, prefix, verified):
                 card["site_image"] = remote("photo_get", item=spec(row, "server"), thumb=True)["image"]
             cards.append(card)
         data = dict(helper_plan=helper_plan, snaps=snaps, report=report, rows=rows, wishlist=wishlist, fingerprint=sync.digest(actual))
-        return advance("confirm", data, helper_plan=helper_plan, unified=True, report=report, cards=cards, wishlist=wishlist,
+        archive_stale()
+        return advance("confirm", data, recovered=bool(recovery), helper_plan=helper_plan, unified=True, report=report, cards=cards, wishlist=wishlist,
                        summary=summary(report, rows), equal=equal, blocked=blocked,
                        conflicts=sum(bool(r["local"] and r["server"]) for r in rows),
                        deferred=sum(bool(r.get("defer")) for r in report["rows"]))

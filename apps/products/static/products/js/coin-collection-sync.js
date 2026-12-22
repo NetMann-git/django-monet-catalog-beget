@@ -6,7 +6,7 @@
   const submit = form.querySelector('[type=submit]');
   const close = form.querySelector('header button');
   const status = form.querySelector('[role=status]');
-  const labels = {confirm: 'Синхронизировать всё', preview: 'Проверить изменения', resolve: 'Проверить решения',
+  const labels = {recheck: 'Начать новую сверку', confirm: 'Синхронизировать всё', preview: 'Проверить изменения', resolve: 'Проверить решения',
     apply: 'Подтвердить запись', refresh: 'Обновить коллекцию', '': 'Закрыть'};
   const vault = form.querySelector('#cs-vault');
   const change = form.querySelector('#cs-change');

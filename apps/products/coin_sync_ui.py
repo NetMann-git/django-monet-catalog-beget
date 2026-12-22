@@ -75,6 +75,18 @@ def build_packages(request, report, snaps, users):
     return packages, choices
 
 
+STALE_PACKAGES = {
+    "Коллекция изменилась. Повторите сверку.",
+    "Коллекция изменилась. Обновите выгрузки и план.",
+}
+
+
+def recovery_prompt(request, prefix, base, run, side):
+    token = uuid4().hex
+    cache.set(prefix + token, dict(stage="recheck", base=base, run_digest=sync.digest(run)), 600)
+    return panel(request, stage="recheck", token=token, stale_side=side)
+
+
 def process(request, state):
     home = settings.MOONETA_SYNC_CLIENT_DIR
     pending = home / "pending.json"
@@ -97,6 +109,19 @@ def process(request, state):
         vault.credential(name, "write", key)
         request.credential_status = "saved"
     prefix = f"coin-sync:{request.user.pk}:{request.session.session_key}:"
+    if stage == "recheck":
+        from .coin_sync_all import combined
+        token = prefix + request.POST.get("token", "")
+        entry = cache.get(token)
+        sync.require(entry and entry.get("stage") == "recheck" and pending.exists()
+                     and entry["base"] == sync.digest(state), "План устарел. Повторите сверку.")
+        run = sync.load(pending)
+        sync.require(run["users"] == users and sync.digest(run) == entry["run_digest"],
+                     "Незавершённая операция изменилась. Повторите сверку.")
+        pair = sync.fetch(request.user, users["server"], key)
+        response = combined(request, state, key, prefix + "all:", pair, recovery=entry["run_digest"])
+        cache.delete(token)
+        return response
     if request.POST.get("mode") == "all" and not (pending.exists() and stage in ("preview", "apply")):
         from .coin_sync_all import combined
         return combined(request, state, key, prefix + "all:", verified)
@@ -143,10 +168,19 @@ def process(request, state):
                 item["selected"] = {"local": "ПК", "server": "Beget", "skip": "Отложить",
                                     "restore": "Восстановить"}[choices[item["key"]]]
     run = data["run"]
+    if data.get("resume") and run["base"] != base and stage == "preview":
+        return recovery_prompt(request, prefix, base, run, "контрольная точка")
     sync.require(run["base"] == base, stale)
     packages = run["packages"]
-    local = sync.execute(request.user, "local", packages["local"])
-    reply = sync.remote(key, action="check", package=packages["server"])
+    side = "ПК"
+    try:
+        local = sync.execute(request.user, "local", packages["local"])
+        side = "Beget"
+        reply = sync.remote(key, action="check", package=packages["server"])
+    except CommandError as exc:
+        if data.get("resume") and str(exc) in STALE_PACKAGES:
+            return recovery_prompt(request, prefix, base, run, side)
+        raise
     if stage == "apply":
         cache.delete(token)
         messages = []
