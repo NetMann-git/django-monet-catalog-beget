@@ -1174,3 +1174,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/cyprus/coin-118/ добавлены 18 регулярных и 19 юбилейных типов, 87 записей о выпусках и 74 фотографии.
 
 Данные в apps/products/data/cyprus-republic-1983-2007.json, фотографии в media/coins/cyprus/republic-1983-2007/.
+
+## Шаг 333 · Кипр › Республика Кипр › 1963–1982
+
+В разделе /coins/cyprus/coin-206/ добавлены 8 регулярных и 6 юбилейных типов, 60 записей о выпусках и 28 фотографий.
+
+Данные в apps/products/data/cyprus-republic-1963-1982.json, фотографии в media/coins/cyprus/republic-1963-1982/.
