@@ -67,3 +67,24 @@ class TrainingTests(TestCase):
                 self.assertEqual(z.read(labels[0]["file"]), obj.jpeg)
             with self.assertRaises(CommandError):
                 call_command("export_euro_training", output=str(dest))
+
+
+class EdgeTests(TestCase):
+    def test_artificial_edge_removed(self):
+        from apps.products.euro_border import neutralize, border_warning
+        image = Image.new("RGB", (768, 768), "white")
+        draw = ImageDraw.Draw(image)
+        draw.ellipse((0, 0, 767, 767), fill=(90, 72, 50))
+        draw.ellipse((90, 100, 670, 655), fill="gold")
+        fixed = neutralize(image)
+        self.assertEqual(fixed.getpixel((0, 0)), (90, 72, 50))
+        self.assertEqual(fixed.getpixel((384, 384)), image.getpixel((384, 384)))
+        self.assertEqual(fixed.tobytes(), neutralize(fixed).tobytes())
+        draw.rectangle((0, 0, 383, 767), fill="black")
+        self.assertIn("Неоднородная", border_warning(image))
+
+    def test_outer_pixels_private(self):
+        from apps.products.euro_border import neutralize
+        photo = Image.new('RGB', (768, 768), 'gray')
+        photo.putpixel((1, 1), (255, 0, 0))
+        self.assertEqual(neutralize(photo).getpixel((1, 1)), (128, 128, 128))

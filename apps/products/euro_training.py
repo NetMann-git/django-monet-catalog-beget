@@ -9,7 +9,9 @@ from django.utils import timezone
 from django.views.decorators.cache import never_cache
 from django.views.decorators.csrf import csrf_protect
 from django.views.decorators.http import require_POST
-from PIL import Image, ImageDraw
+from PIL import Image
+
+from .euro_border import neutralize
 
 from .euro_finder import cents, VALUES
 from .models import CoinType, EuroTrainingPhoto
@@ -27,10 +29,7 @@ def clean_photo(data):
         if image.size != (768, 768):
             raise ValueError()
         rgb = image.convert("RGB")
-    mask = Image.new("L", rgb.size)
-    ImageDraw.Draw(mask).ellipse((0, 0, 767, 767), fill=255)
-    safe = Image.new("RGB", rgb.size, "white")
-    safe.paste(rgb, mask=mask)
+    safe = neutralize(rgb)
     if safe.crop((126,126,642,642)).convert("L").getextrema()[0] > 248:
         raise ValueError()
     output = BytesIO()

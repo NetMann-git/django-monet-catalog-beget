@@ -6,6 +6,7 @@ import io
 import json
 from pathlib import Path
 import re
+import sys
 from zipfile import ZipFile, BadZipFile
 
 import numpy as np
@@ -13,6 +14,9 @@ from PIL import Image
 from playwright.sync_api import sync_playwright, Error
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+from apps.products.euro_border import neutralize
+
 JS = HERE.parent / 'apps/products/static/products/js'
 WEIGHTS = JS / 'euro-network.js'
 SHAPES = dict(mean=(20,), std=(20,), w=(16, 20), b=(16,), v=(16,), c=(1,))
@@ -59,7 +63,7 @@ def read_member(z, name, limit):
     return z.read(name)
 
 
-def split(z, rows):
+def split(z, rows, check_only=False):
     labels = json.loads(read_member(z, 'labels.json', 16_000_000))
     if not isinstance(labels, list) or len(z.namelist()) != len(set(z.namelist())):
         raise ValueError('Некорректный архив')
@@ -103,6 +107,10 @@ def split(z, rows):
         group = digest(vectors[target]['signature'].encode())
         (test if int(group, 16) % 5 == 0 else train).append((name, target))
     counts = [len(set(i for _, i in part)) for part in (train, test)]
+    if check_only:
+        if not seen:
+            raise ValueError('Нет фотографий для проверки')
+        return vectors, [], train + test, len(labels) - len(seen)
     if counts[0] < 2 or counts[1] < 1:
         raise ValueError(f'Недостаточно разных эталонов. Обучение {counts[0]}/2, контроль {counts[1]}/1.'
                          ' Добавьте одобренные фото других типов.')
@@ -133,52 +141,73 @@ def run(args):
     model = validate(json.loads(original.decode().split('window.euroWeights = ', 1)[-1].strip().removesuffix(';')))
     index = args.index.read_bytes()
     with ZipFile(args.archive) as z, sync_playwright() as pw:
-        refs, train, test, duplicates = split(z, json.loads(index))
+        refs, train, test, duplicates = split(z, json.loads(index), args.check_only)
         print(f'Обучение {len(train)}, контроль {len(test)}, повторы {duplicates}', flush=True)
         browser = pw.chromium.launch(executable_path=args.browser)
         page = browser.new_page(offline=True)
         prepare(page, model, refs)
 
-        def measure(name, target, weights=None):
+        def measure(name, target, weights=None, raw=False):
             print(name, flush=True)
-            data = base64.b64encode(z.read(name)).decode()
+            blob = z.read(name)
+            if not raw:
+                with Image.open(io.BytesIO(blob)) as img:
+                    buf = io.BytesIO()
+                    neutralize(img.convert('RGB')).save(buf, 'PNG')
+                    blob = buf.getvalue()
+            data = base64.b64encode(blob).decode()
             return page.evaluate('args=>measure(args)', [data, target, weights])
 
-        candidate = fit(model, [measure(*pair) for pair in train])
+        candidate = fit(model, [measure(*pair) for pair in train]) if train else None
         details = []
         for name, target in test:
-            before, after = measure(name, target, [model, candidate])
-            details.append(dict(file=name, target=target, before=before, after=after))
+            raw, = measure(name, target, [model], raw=True)
+            ranks = measure(name, target, [model, candidate] if candidate else [model])
+            details.append(dict(file=name, target=target, raw=raw, before=ranks[0], after=ranks[-1]))
         browser.close()
-    scores = {}
+    scores, processing = {}, {}
     lines = [f'Обучение {len(train)} · контроль {len(test)} · повторы {duplicates}',
              'Все номиналы, без OCR. Правильный эталон среди первых вариантов.']
+    lines.append('Подготовка фото · одна модель · архив → исправленный фон')
+    n = len(test)
     for k in (1, 5):
+        a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('raw', 'before')]
+        processing[k] = dict(before=a, after=b, total=n)
+        lines.append(f'Топ-{k}   {a}/{n} ({a/n:.1%}) → {b}/{n} ({b/n:.1%})   {(b-a)*100/n:+.1f} п.п.')
+        if b < a:
+            lines.append('Обработка ухудшила результат. Проверьте кадры перед обучением.')
+    if candidate:
+        lines.append('Переобучение · исправленный фон · исходная модель → кандидат')
+    for k in ((1, 5) if candidate else ()):
         a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('before', 'after')]
         n = len(test)
         scores[k] = dict(before=a, after=b, total=n)
         lines.append(f'Топ-{k}   до {a}/{n} ({a/n:.1%}) → после {b}/{n} ({b/n:.1%})   {(b-a)*100/n:+.1f} п.п.')
     if len(test) < 30 or len(set(i for _, i in test)) < 5:
         lines.append('Мало контрольных снимков или типов. Только пробный результат.')
-    if any(v['after'] < v['before'] for v in scores.values()):
+    if not candidate:
+        lines.append('Только проверка. Веса не создавались.')
+    elif any(v['after'] < v['before'] for v in scores.values()):
         lines.append('Есть ухудшение. Оставьте прежние веса.')
     elif scores[1]['after'] == scores[1]['before']:
         lines.append('Роста точности первого ответа нет.')
     else:
         lines.append('Первый ответ улучшился на этой выборке. Проверьте на свежих фото.')
-    report = dict(scores=scores, training=train, control=details, duplicates=duplicates,
+    report = dict(processing=processing, scores=scores, training=train, control=details, duplicates=duplicates,
                   baseline_sha256=digest(original), index_sha256=digest(index),
                   references={i: [r['country'], r['title']] for i, r in enumerate(refs)})
     out.mkdir(parents=True)
-    (out / 'baseline.js').write_bytes(original)
     (out / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), 'utf8')
     (out / 'report.txt').write_text('\n'.join(lines), 'utf-8-sig')
-    (out / 'euro-network.js').write_text('// MOONeta 363\nwindow.euroWeights = ' + json.dumps(candidate) + ';\n', 'utf8')
+    if candidate:
+        (out / 'baseline.js').write_bytes(original)
+        (out / 'euro-network.js').write_text('// MOONeta 364\nwindow.euroWeights = ' + json.dumps(candidate) + ';\n', 'utf8')
     print(*lines, out, sep='\n')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check-only', action='store_true', help='Сравнить подготовку на всех фото без обучения')
     parser.add_argument('--archive', type=Path, required=True)
     parser.add_argument('--index', type=Path, default=HERE.parent / 'media/euro-faces-v1.json')
     parser.add_argument('--output', type=Path, required=True)

@@ -1,4 +1,5 @@
 (() => {
+  let edge;
   let image, pose, revision=0, busy=false, sent=false;
   const panel=()=>document.querySelector('#ef-view .et-share');
   function state(el) {
@@ -10,6 +11,22 @@
     const canvas=el.querySelector('canvas'), ctx=canvas.getContext('2d');
     ctx.fillStyle='white';ctx.fillRect(0,0,768,768);
     if(!image || !pose || !el.open) return;
+    const hint=el.querySelector('[data-et-hint]');
+    const auto=el.querySelector('[data-et-auto]').checked;
+    if(auto && edge) {
+      hint.textContent='Контур найден. Если обод обрезан, отключите автоматический поиск и настройте фото вручную.';
+      ctx.fillStyle='rgb('+edge.bg.join(',')+')';ctx.fillRect(0,0,768,768);
+      ctx.save();
+      ctx.beginPath();ctx.arc(384,384,350,0,2*Math.PI);ctx.clip();
+      const scale=332/edge.r;
+      ctx.translate(384,384);
+      ctx.rotate(pose.angle*Math.PI/180);
+      ctx.scale(scale,scale);
+      ctx.drawImage(image,-edge.x,-edge.y);
+      ctx.restore();
+      return;
+    }
+    hint.textContent=(auto?'Контур не найден. ':'')+'Подвиньте или увеличьте фото выше. Оставьте небольшой зазор вокруг монеты.';
     const {x,y,angle,zoom}=pose;
     const size=768*zoom/Math.max(image.naturalWidth,image.naturalHeight);
     const w=image.naturalWidth*size,h=image.naturalHeight*size;
@@ -22,7 +39,7 @@
   }
   function reset(el) {
     revision++;
-    el.querySelectorAll('input[type=checkbox]').forEach(cb=>cb.checked=false);
+    el.querySelectorAll('[data-et-agree],[data-et-confirm]').forEach(cb=>cb.checked=false);
     el.querySelector('[role=status]').textContent=sent?'Этот снимок уже отправлен.':'';
     draw(el);state(el);
   }
@@ -36,7 +53,7 @@
     if(choices.length!==1) select.add(new Option('Уточните вариант',''));
     choices.forEach(node=>select.add(new Option(node.textContent,node.dataset.trainingUrl)));
     el.ontoggle=()=>reset(el);
-    el.onchange=event=>event.target===select?reset(el):state(el);
+    el.onchange=event=>(event.target===select || event.target.matches('[data-et-auto]'))?reset(el):state(el);
     el.closest('dialog').onclose=()=>{el.open=false;reset(el);};
     el.querySelector('button').onclick=()=>send(el);
     reset(el);
@@ -68,7 +85,7 @@
       if(panel()) state(panel());
     }
   }
-  document.addEventListener('euro:photo',e=>{image=e.detail;sent=false;setup();});
+  document.addEventListener('euro:photo',e=>{image=e.detail;edge=image && window.euroOutline?.(image);sent=false;setup();});
   document.addEventListener('euro:position',e=>{
     pose=e.detail;
     if(panel()?.open) reset(panel());

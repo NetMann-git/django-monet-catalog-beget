@@ -21,14 +21,14 @@ class TrainingTests(unittest.TestCase):
             self.labels.append(dict(country='de', title=str(i), category='1', denomination='1 евро',
                                     file=f'photos/{i}.jpg', consent='mooneta-euro-362-v1'))
 
-    def load(self):
+    def load(self, check_only=False):
         with ZipFile(io.BytesIO(), 'w') as archive:
             archive.writestr('labels.json', json.dumps(self.labels))
             for i, name in enumerate(dict.fromkeys(l['file'] for l in self.labels)):
                 data = io.BytesIO()
                 Image.new('RGB', (768, 768), (i, i, i)).save(data, 'JPEG')
                 archive.writestr(name, data.getvalue())
-            return split(archive, self.rows)
+            return split(archive, self.rows, check_only)
 
     def test_group_and_duplicate(self):
         self.labels.append(self.labels[0])
@@ -57,6 +57,12 @@ class TrainingTests(unittest.TestCase):
         self.labels = self.labels[:1]
         with self.assertRaisesRegex(ValueError, 'Недостаточно'):
             self.load()
+
+    def test_check_only(self):
+        self.labels = self.labels[:1]
+        _, train, test, _ = self.load(check_only=True)
+        self.assertEqual(train, [])
+        self.assertEqual(len(test), 1)
 
     def test_fit(self):
         model = json.loads(WEIGHTS.read_text().split('window.euroWeights = ')[1].strip().rstrip(';'))

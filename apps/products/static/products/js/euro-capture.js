@@ -46,8 +46,20 @@
       else if(sharp/count<8) hint='Мало резких деталей. Наведите фокус.';
       else {hint='Можно фотографировать';ready=true;}
     }
-    return {x:x+.5,y:y+.5,a,b,angle,found,hint,ready};
+    return {bg,x:x+.5,y:y+.5,a,b,angle,found,hint,ready};
   }
+  // Measure on the original frame, before any circular privacy mask.
+  window.euroOutline=img=>{
+    const canvas=document.createElement('canvas');
+    const scale=300/Math.max(img.naturalWidth,img.naturalHeight);
+    canvas.width=Math.max(1,Math.round(img.naturalWidth*scale));
+    canvas.height=Math.max(1,Math.round(img.naturalHeight*scale));
+    canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);
+    const edge=inspect(canvas);
+    if(!edge.found || edge.a<35 ||
+       Math.min(edge.x,edge.y,canvas.width-edge.x,canvas.height-edge.y)<edge.a*.98) return null;
+    return {bg:edge.bg,x:edge.x/scale,y:edge.y/scale,r:edge.a/scale};
+  };
   window.euroPrepare=(img,out)=>{
     const work=document.createElement('canvas');
     const scale=300/Math.max(img.naturalWidth,img.naturalHeight);

@@ -7,7 +7,7 @@ window.loadFaces = signatures => {
 };
 window.measure = async ([jpeg, truth, models]) => {
   const img = new Image();
-  img.src = 'data:image/jpeg;base64,' + jpeg;
+  img.src = (jpeg.startsWith('iVBOR') ? 'data:image/png;base64,' : 'data:image/jpeg;base64,') + jpeg;
   await img.decode();
   const canvas = document.createElement('canvas');
   canvas.width = canvas.height = size;

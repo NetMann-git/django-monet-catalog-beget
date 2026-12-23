@@ -1,4 +1,7 @@
 import base64
+from io import BytesIO
+from PIL import Image
+from .euro_border import border_warning
 
 from django.contrib import admin
 from django.utils.html import format_html
@@ -39,5 +42,7 @@ class EuroTrainingPhotoAdmin(admin.ModelAdmin):
         faces = {p["side"]: p for p in coin_photos(obj.coin, obj.coin.denomination.currency_system.period)}
         face = faces.get("obverse") or faces.get(COMBINED_PHOTO_SIDE)
         reference = format_html('<img src="{}" width="320" alt="Каталог">', face["url"]) if face else "Нет эталона"
-        return format_html('<img width="320" alt="Получено" src="data:image/jpeg;base64,{}"> {}',
-                           base64.b64encode(obj.jpeg).decode("ascii"), reference)
+        with Image.open(BytesIO(obj.jpeg)) as img:
+            hint = border_warning(img.convert("RGB"))
+        return format_html('<p>{}</p><img width="320" alt="Получено" src="data:image/jpeg;base64,{}"> {}',
+                           hint, base64.b64encode(obj.jpeg).decode("ascii"), reference)
