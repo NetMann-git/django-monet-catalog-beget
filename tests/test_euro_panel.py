@@ -247,3 +247,49 @@ class PanelTests(TestCase):
         with patch.object(versions,'atomic',side_effect=OSError):
             self.client.post(self.url,form,**self.local)
         self.assertEqual(asset.read_bytes(),old)
+
+    def test_catalog_buttons(self):
+        from apps.products import euro_training_panel as panel
+        self.assertContains(self.client.get(self.url, **self.local), 'Создать варианты')
+        with patch.object(panel,'_lock'), patch.object(panel,'_jobs',{}), patch.object(panel.threading,'Thread') as thread:
+            self.client.post(self.url,dict(action='generate',amount='6',limit='12'),**self.local)
+            self.assertIs(thread.call_args.kwargs['target'],panel.catalog_worker)
+        self.assertEqual(self.client.get(self.url,dict(variant='1')).status_code,403)
+
+    def test_catalog_dataset(self):
+        from apps.products import euro_variants as variants
+        from PIL import Image, ImageDraw
+        from io import BytesIO
+        try:
+            import numpy
+        except ImportError:
+            self.skipTest('NumPy нужен на ПК')
+        media = self.root / 'media'
+        media.mkdir()
+        photo = media / 'test.jpg'
+        source = Image.new('RGB',(480,480),'white')
+        ImageDraw.Draw(source).ellipse((10,10,470,470), fill='gold',outline='black',width=30)
+        ImageDraw.Draw(source).rectangle((170,180,270,300),fill='red')
+        source.save(photo)
+        original = photo.read_bytes()
+        row = dict(id=1,country='de',title='test',jubilee=False,label='1 евро',
+                   signature=variants.sample(photo),url='/media/test.jpg')
+        index = media / 'index.json'
+        index.write_text(json.dumps([row,row,dict(row,url='/media/../bad',signature='invalid')]))
+        with self.settings(MEDIA_ROOT=media):
+            variants.create(self.user.pk,index,2,12,lambda message: None)
+            dest = variants.dataset(self.user.pk)
+            with ZipFile(dest) as z:
+                labels = json.loads(z.read('labels.json'))
+                self.assertEqual(len(labels),2)
+                self.assertEqual(labels[0]['signature_hash'],labels[1]['signature_hash'])
+                self.assertNotEqual(z.read(labels[0]['file']),z.read(labels[1]['file']))
+                self.assertEqual(Image.open(BytesIO(z.read(labels[0]['file']))).size,(768,768))
+                self.assertNotIn('consent',labels[0])
+            self.assertEqual(self.client.get(self.url,dict(variant=1),**self.local).status_code,200)
+            self.assertEqual(photo.read_bytes(),original)
+            saved=dest.read_bytes()
+            index.write_text('[]')
+            with self.assertRaises(CommandError):
+                variants.create(self.user.pk,index,2,12,print)
+            self.assertEqual(dest.read_bytes(),saved)

@@ -63,7 +63,7 @@ def read_member(z, name, limit):
     return z.read(name)
 
 
-def split(z, rows, check_only=False):
+def split(z, rows, check_only=False, catalog=False):
     labels = json.loads(read_member(z, 'labels.json', 16_000_000))
     if not isinstance(labels, list) or len(z.namelist()) != len(set(z.namelist())):
         raise ValueError('Некорректный архив')
@@ -83,7 +83,8 @@ def split(z, rows, check_only=False):
     for label in labels:
         name = label['file']
         if (not re.fullmatch(r'photos/[0-9]+\.jpg', name)
-                or label['consent'] != 'mooneta-euro-362-v1' or label.get('approved', True) is not True):
+                or (not catalog and (label.get('consent') != 'mooneta-euro-362-v1'
+                                     or label.get('approved', True) is not True))):
             raise ValueError('Проверьте согласие и формат выгрузки шага 362')
         matches = lookup.get((label['country'], label['title'], str(label['category'])), set())
         if len(matches) != 1:
@@ -105,6 +106,8 @@ def split(z, rows, check_only=False):
         seen[fingerprint] = target
         # A fixed bucket keeps an unchanged reference on the same side in later runs.
         group = digest(vectors[target]['signature'].encode())
+        if catalog and (label.get('origin') != 'catalog-369' or label.get('signature_hash') != group):
+            raise ValueError('Набор не соответствует каталогу. Создайте варианты заново.')
         (test if int(group, 16) % 5 == 0 else train).append((name, target))
     counts = [len(set(i for _, i in part)) for part in (train, test)]
     if check_only:
@@ -141,7 +144,7 @@ def run(args):
     model = validate(json.loads(original.decode().split('window.euroWeights = ', 1)[-1].strip().removesuffix(';')))
     index = args.index.read_bytes()
     with ZipFile(args.archive) as z, sync_playwright() as pw:
-        refs, train, test, duplicates = split(z, json.loads(index), args.check_only)
+        refs, train, test, duplicates = split(z, json.loads(index), args.check_only, args.catalog)
         print(f'Обучение {len(train)}, контроль {len(test)}, повторы {duplicates}', flush=True)
         browser = pw.chromium.launch(executable_path=args.browser)
         page = browser.new_page(offline=True)
@@ -207,6 +210,7 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--catalog', action='store_true', help='Только синтетическая выборка шага 369')
     parser.add_argument('--check-only', action='store_true', help='Сравнить подготовку на всех фото без обучения')
     parser.add_argument('--archive', type=Path, required=True)
     parser.add_argument('--index', type=Path, default=HERE.parent / 'media/euro-faces-v1.json')

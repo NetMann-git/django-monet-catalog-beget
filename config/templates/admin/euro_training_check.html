@@ -4,7 +4,7 @@
 {% block content %}
 <div style="max-width:1000px">
 <h2>Определитель евро · проверка и переобучение</h2>
-<p>Обе кнопки загружают свежие одобренные фото с Beget. Проверка оценивает коррекцию фона. Переобучение создаёт отдельную модель на этом ПК. Используем все номиналы без OCR. Веса модели останутся прежними.</p>
+<p>Кнопки проверки и переобучения на реальных фото загружают свежие одобренные фото с Beget. Проверка оценивает коррекцию фона. Переобучение создаёт отдельную модель на этом ПК. Используем все номиналы без OCR. Веса модели останутся прежними.</p>
 {% if busy %}
 <progress aria-label="Идёт проверка"></progress>
 <p role="status">{{ job.message|default:"Идёт другая проверка…" }}</p>
@@ -16,13 +16,15 @@
 <button type="submit" class="button" name="action" value="train" style="padding:12px 18px;font-size:15px;background:#126554;color:white">Переобучить нейросеть</button>
 </form>
 <p>Для обучения нужны фото разных типов монет. Минимум два эталона в обучающей группе и один в контрольной. Группы определяются автоматически.</p>
+{% include 'admin/euro_variants.html' %}
 {% if job.rows %}
 <h2>История проверок</h2>
 <form method="get"><select style="max-width:100%" name="run" aria-label="История проверок">
-{% for h in history %}<option value="{{ h.run }}" {% if job.run == h.run %}selected{% endif %}>{{ h.date }} · {% if h.trained %}Обучение{% else %}Проверка{% endif %} · фото {{ h.count }} · Топ-1 {{ h.rows.0.after }}</option>{% endfor %}</select>
+{% for h in history %}<option value="{{ h.run }}" {% if job.run == h.run %}selected{% endif %}>{{ h.date }} · {% if h.synthetic %}Каталог{% elif h.trained %}Обучение{% else %}Проверка{% endif %} · фото {{ h.count }} · Топ-1 {{ h.rows.0.after }}</option>{% endfor %}</select>
 <button class="button">Открыть</button></form>
-<h2>{% if job.trained %}Переобучение{% else %}Проверка фона{% endif %} · {{ job.date }}</h2>
-<p>Загружено фото — {{ job.count }} · Эталонов в контроле — {{ job.types }} · Исключено повторов — {{ job.repeats }}</p>
+<h2>{% if job.synthetic %}Обучение на каталоге{% elif job.trained %}Переобучение{% else %}Проверка фона{% endif %} · {{ job.date }}</h2>
+{% if job.synthetic %}<p class="errornote">Проверка на искусственных снимках. Результат не оценивает точность на фото с телефона. Базовая модель могла видеть исходные эталоны.</p>{% endif %}
+<p>Всего фото — {{ job.count }} · Эталонов в контроле — {{ job.types }} · Исключено повторов — {{ job.repeats }}</p>
 {% if job.trained %}
 <p><strong>Обучение — {{ job.train_count }} фото (эталонов — {{ job.train_types }}). Контроль — {{ job.control_count }} фото.</strong></p>
 <p>Обе модели проверены на одних и тех же контрольных снимках с исправленным фоном. Эти снимки не использовались для переобучения.</p>

@@ -1,0 +1,23 @@
+<section style="border:1px solid var(--hairline-color);padding:16px;border-radius:12px;margin:20px 0">
+<h2>Варианты из каталога · только на ПК</h2>
+<p>Создайте учебные снимки национальных сторон с поворотом, наклоном, разным освещением, фоном и качеством JPEG. Для первой пробы выберите 12 эталонов.</p>
+<form method="post" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">{% csrf_token %}
+<label>Эталонов <select name="limit"><option value="12">До 12</option><option value="50">До 50</option><option value="0">Весь каталог евро</option></select></label>
+<label>Вариантов на монету <select name="amount"><option>2</option><option selected>6</option><option>12</option></select></label>
+<button name="action" value="generate" class="button" style="padding:10px">Создать варианты</button>
+</form>
+<p>Новая выборка заменит предыдущую после успешной генерации. История обучения сохранится. Полный каталог может потребовать много места и времени.</p>
+{% if catalog %}
+<h3>Набор от {{ catalog.date }}</h3>
+<p>Эталонов — {{ catalog.sources }} · Вариантов — {{ catalog.count }} · Пропущено — {{ catalog.skipped }}</p>
+<p>Разных эталонов для обучения — {{ catalog.train }}, для контроля — {{ catalog.control }}.</p>
+<p>Примеры для первой монеты</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px">
+{% for n in previews %}<a href="?variant={{ n }}" target="_blank" rel="noopener"><img style="width:100%;max-width:185px;border-radius:10px" src="?variant={{ n }}&amp;v={{ catalog.token }}" alt="Вариант {{ n }}"></a>{% endfor %}
+</div>
+{% if catalog.ready %}
+<form method="post" style="margin-top:12px">{% csrf_token %}<input type="hidden" name="token" value="{{ catalog.token }}">
+<button name="action" value="catalog_train" class="button" style="padding:10px;background:#126554;color:white">Обучить на вариантах каталога</button></form>
+{% else %}<p>Для обучения нужны два учебных эталона и один контрольный. Проверьте индекс и наличие фотографий.</p>{% endif %}
+{% endif %}
+</section>

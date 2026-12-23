@@ -9,8 +9,10 @@ from tempfile import TemporaryDirectory
 from django.conf import settings
 from django.contrib import admin, messages
 from . import euro_model_versions as versions
+from . import euro_variants as variants
+from zipfile import ZipFile
 from django.core.management import CommandError
-from django.http import HttpResponseForbidden
+from django.http import HttpResponseForbidden, HttpResponse, Http404
 from django.shortcuts import redirect
 from django.template.response import TemplateResponse
 from . import euro_training_history as history
@@ -24,10 +26,10 @@ _lock = threading.Lock()
 _jobs = {}
 
 
-def verify(archive, output, index, train=False):
+def verify(archive, output, index, train=False, catalog=False):
     result = subprocess.run(
         [sys.executable, '-X', 'utf8', str(settings.BASE_DIR / 'tools/retrain_euro_network.py'),
-         '--archive', str(archive), '--index', str(index), '--output', str(output)] + ([] if train else ['--check-only']),
+         '--archive', str(archive), '--index', str(index), '--output', str(output)] + (['--catalog'] if catalog else [] if train else ['--check-only']),
         capture_output=True, encoding='utf8', errors='replace', timeout=7200, cwd=settings.BASE_DIR)
     if result.returncode:
         error = result.stderr
@@ -99,6 +101,41 @@ def worker(uid, name, username, train=False):
         _lock.release()
 
 
+def catalog_worker(uid, action, amount, limit, token):
+    def progress(text):
+        _jobs[uid] = dict(running=True, message=text)
+    try:
+        index = Path(settings.MEDIA_ROOT) / 'euro-faces-v1.json'
+        if not index.is_file():
+            raise CommandError('Пересоберите локальный индекс командой build_euro_index.')
+        if action == 'generate':
+            variants.create(uid, index, int(amount), int(limit), progress)
+        else:
+            archive = variants.dataset(uid)
+            with ZipFile(archive) as z:
+                meta = json.loads(z.read('catalog.json'))
+            if meta['token'] != token or meta['index'] != variants.checksum(index.read_bytes()):
+                raise CommandError('Набор или индекс изменился. Проверьте набор и повторите запуск.')
+            if not meta['ready']:
+                raise CommandError('Недостаточно разных эталонов для обучения и контроля.')
+            progress(f"Обучаем на вариантах каталога. Снимков — {meta['count']}.")
+            with TemporaryDirectory(prefix='mooneta369-') as tmp:
+                output = Path(tmp) / 'report'
+                result = verify(archive, output, index, True, True)
+                history.save(uid, archive, output, index, dict(count=meta['count'], synthetic=True, **result))
+        _jobs[uid] = {}
+    except CommandError as exc:
+        _jobs[uid] = dict(error=str(exc))
+    except ImportError:
+        _jobs[uid] = dict(error='Установите NumPy на ПК.')
+    except subprocess.TimeoutExpired:
+        _jobs[uid] = dict(error='Обучение превысило два часа. Создайте меньший набор.')
+    except Exception:
+        _jobs[uid] = dict(error='Проверьте параметры, локальные фото, индекс и свободное место.')
+    finally:
+        _lock.release()
+
+
 @never_cache
 @require_http_methods(['GET', 'POST'])
 def panel(request):
@@ -106,9 +143,29 @@ def panel(request):
     if not request.user.is_superuser or not state:
         return HttpResponseForbidden('Нужны локальный суперпользователь и настроенная синхронизация коллекции.')
     uid = request.user.pk
+    if request.method == 'GET' and 'variant' in request.GET:
+        try:
+            number = int(request.GET['variant'])
+            with ZipFile(variants.dataset(uid)) as z:
+                if not 1 <= number <= 12:
+                    raise Http404
+                return HttpResponse(z.read(f'photos/{number}.jpg'), content_type='image/jpeg')
+        except versions.FILE_ERRORS:
+            raise Http404
     if request.method == 'GET' and 'image' in request.GET:
         return history.image(uid, request.GET.get('run', ''), request.GET['image'])
     if request.method == 'POST':
+        action = request.POST.get('action')
+        if action in ('generate', 'catalog_train'):
+            if _lock.acquire(False):
+                _jobs[uid] = dict(running=True, message='Подготовка локальных фотографий…')
+                try:
+                    args = (uid, action, request.POST.get('amount'), request.POST.get('limit'), request.POST.get('token'))
+                    threading.Thread(target=catalog_worker, args=args, daemon=True).start()
+                except RuntimeError:
+                    _jobs[uid] = dict(error='Не удалось запустить фоновую задачу.')
+                    _lock.release()
+            return redirect(request.path)
         if request.POST.get('action') in ('apply_model', 'rollback_model'):
             run = request.POST.get('run', '')
             if not _lock.acquire(False):
@@ -147,6 +204,11 @@ def panel(request):
         try:
             context.update(history.gallery(uid, request.GET))
             context['versions'] = versions.status(uid, context.get('job') or {})
+            dataset = variants.dataset(uid)
+            if dataset.exists():
+                with ZipFile(dataset) as z:
+                    meta = json.loads(z.read('catalog.json'))
+                context.update(catalog=meta, previews=range(1,meta['variants']+1))
         except versions.FILE_ERRORS:
             context['error'] = 'Не удалось прочитать локальные версии моделей.'
         except CommandError as exc:
