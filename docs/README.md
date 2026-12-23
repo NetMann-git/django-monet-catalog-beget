@@ -1270,3 +1270,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/latvia/coin-139/ добавлено 12 типов регулярного чекана. Выпусков с учётом дворов — 27, фотографий — 24. Юбилейных типов нет.
 
 Данные в apps/products/data/latvia-first-republic-1922-1940.json, фотографии в media/coins/latvia/first-republic-1922-1940/.
+
+## Шаг 349 · Грузия › Государство Грузия › 1993–2026
+
+В разделе /coins/georgia/coin-159/ добавлено 9 регулярных и 2 юбилейных типа. Выпусков с учётом дворов — 14, фотографий — 22.
+
+Данные в apps/products/data/georgia-state-1993-2026.json, фотографии в media/coins/georgia/state-1993-2026/.

@@ -7488,5 +7488,60 @@
         "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
       }
     ]
+  },
+  {
+    "country_slug": "georgia",
+    "period_slug": "ucoin-159",
+    "currency": {
+      "slug": "georgian-lari",
+      "name": "Грузинский лари"
+    },
+    "denominations": [
+      {
+        "slug": "1-tetri",
+        "name": "1 тетри",
+        "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
+      },
+      {
+        "slug": "2-tetri",
+        "name": "2 тетри",
+        "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
+      },
+      {
+        "slug": "5-tetri",
+        "name": "5 тетри",
+        "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
+      },
+      {
+        "slug": "10-tetri",
+        "name": "10 тетри",
+        "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
+      },
+      {
+        "slug": "20-tetri",
+        "name": "20 тетри",
+        "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
+      },
+      {
+        "slug": "50-tetri",
+        "name": "50 тетри",
+        "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
+      },
+      {
+        "slug": "1-lari",
+        "name": "1 лари",
+        "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
+      },
+      {
+        "slug": "2-lari",
+        "name": "2 лари",
+        "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
+      },
+      {
+        "slug": "10-lari",
+        "name": "10 лари",
+        "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
+      }
+    ]
   }
 ]

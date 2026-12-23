@@ -1,0 +1,590 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "1-tetri",
+      "catalog_number": "KM# 76",
+      "fields": {
+        "title": "1 тетри · 1993",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/georgia-1-tetri-1993/?tid=21688",
+        "issue_range": "1993",
+        "metal": "Нержавеющая сталь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Монетное (180°)",
+        "weight_g": "1.38",
+        "diameter_mm": "15",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "Пессак",
+          "variety": "",
+          "fields": {
+            "title": "1 тетри · 1993",
+            "mintage_note": "Точный тираж не указан. Монетный двор Monnaie de Paris, производственная площадка в Пессаке.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Мадрид",
+          "variety": "Чеканка 2015 года",
+          "fields": {
+            "title": "1 тетри · 1993",
+            "mintage_note": "На монете сохранена дата 1993. Чеканка 2015 года, тираж неизвестен. Numista № 3768.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum3781-georgia-1-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km76-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/3781-1-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum3781-georgia-1-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km76-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/3781-1-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "2-tetri",
+      "catalog_number": "KM# 77",
+      "fields": {
+        "title": "2 тетри · 1993",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/georgia-2-tetri-1993/?tid=21689",
+        "issue_range": "1993",
+        "metal": "Нержавеющая сталь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Монетное (180°)",
+        "weight_g": "1.9",
+        "diameter_mm": "17.5",
+        "thickness_mm": "1.25"
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "Пессак",
+          "variety": "",
+          "fields": {
+            "title": "2 тетри · 1993",
+            "mintage_note": "Точный тираж не указан. Монетный двор Monnaie de Paris, производственная площадка в Пессаке.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Мадрид",
+          "variety": "Чеканка 2015 года",
+          "fields": {
+            "title": "2 тетри · 1993",
+            "mintage_note": "На монете сохранена дата 1993. Чеканка 2015 года, тираж неизвестен. Numista № 3786.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4738-georgia-2-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km77-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4738-2-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4738-georgia-2-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km77-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4738-2-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "5-tetri",
+      "catalog_number": "KM# 78",
+      "fields": {
+        "title": "5 тетри · 1993",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/georgia-5-tetri-1993/?tid=21690",
+        "issue_range": "1993",
+        "metal": "Нержавеющая сталь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "20",
+        "thickness_mm": "1.32"
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "Пессак",
+          "variety": "",
+          "fields": {
+            "title": "5 тетри · 1993",
+            "mintage_note": "Точный тираж не указан. Монетный двор Monnaie de Paris, производственная площадка в Пессаке.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Мадрид",
+          "variety": "Чеканка 2015 года",
+          "fields": {
+            "title": "5 тетри · 1993",
+            "mintage_note": "На монете сохранена дата 1993. Чеканка 2015 года, тираж неизвестен. Numista № 3769.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum3782-georgia-5-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km78-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/3782-5-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum3782-georgia-5-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km78-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/3782-5-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "10-tetri",
+      "catalog_number": "KM# 79",
+      "fields": {
+        "title": "10 тетри · 1993",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/georgia-10-tetri-1993/?tid=21691",
+        "issue_range": "1993",
+        "metal": "Нержавеющая сталь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Монетное (180°)",
+        "weight_g": "3",
+        "diameter_mm": "22",
+        "thickness_mm": "1.27"
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "Пессак",
+          "variety": "",
+          "fields": {
+            "title": "10 тетри · 1993",
+            "mintage_note": "Точный тираж не указан. Монетный двор Monnaie de Paris, производственная площадка в Пессаке.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum3783-georgia-10-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km79-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/3783-10-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum3783-georgia-10-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km79-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/3783-10-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "20-tetri",
+      "catalog_number": "KM# 80",
+      "fields": {
+        "title": "20 тетри · 1993",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/georgia-20-tetri-1993/?tid=21692",
+        "issue_range": "1993",
+        "metal": "Нержавеющая сталь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Монетное (180°)",
+        "weight_g": "5",
+        "diameter_mm": "25",
+        "thickness_mm": "1.62"
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "Пессак",
+          "variety": "",
+          "fields": {
+            "title": "20 тетри · 1993",
+            "mintage_note": "Тираж по uCoin. Монетный двор Monnaie de Paris, производственная площадка в Пессаке.",
+            "mintage_unc": 15000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4739-georgia-20-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km80-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4739-20-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4739-georgia-20-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km80-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4739-20-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "50-tetri",
+      "catalog_number": "KM# 81",
+      "fields": {
+        "title": "50 тетри · 1993",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/georgia-50-tetri-1993/?tid=21693",
+        "issue_range": "1993",
+        "metal": "Латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "19",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "Пессак",
+          "variety": "",
+          "fields": {
+            "title": "50 тетри · 1993",
+            "mintage_note": "Точный тираж не указан. Монетный двор Monnaie de Paris, производственная площадка в Пессаке.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4710-georgia-50-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km81-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4710-50-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4710-georgia-50-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km81-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4710-50-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "50-tetri",
+      "catalog_number": "KM# 89",
+      "fields": {
+        "title": "50 тетри · 2006",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/georgia-50-tetri-2006/?tid=21695",
+        "issue_range": "2006",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый с надписью",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6.5",
+        "diameter_mm": "24",
+        "thickness_mm": "1.9",
+        "description": "На гурте надпись საქართველო * GEORGIA * საქართველო * GEORGIA *."
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Вена",
+          "variety": "",
+          "fields": {
+            "title": "50 тетри · 2006",
+            "mintage_note": "Точный тираж не указан. Указан двор первого выпуска. При последующей чеканке сохранялась дата 2006.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4570-georgia-50-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km89-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4570-50-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4570-georgia-50-tetri-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km89-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4570-50-tetri",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "1-lari",
+      "catalog_number": "KM# 90",
+      "fields": {
+        "title": "1 лари · 2006",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/georgia-1-lari-2006/?tid=21696",
+        "issue_range": "2006",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый с надписью",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.8",
+        "diameter_mm": "26.2",
+        "thickness_mm": "1.95",
+        "description": "На гурте надпись საქართველო * GEORGIA * საქართველო * GEORGIA *."
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Утрехт",
+          "variety": "",
+          "fields": {
+            "title": "1 лари · 2006",
+            "mintage_note": "Точный тираж не указан. Указан двор первого выпуска. При последующей чеканке сохранялась дата 2006.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4571-georgia-1-lari-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km90-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4571-1-lari",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4571-georgia-1-lari-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km90-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4571-1-lari",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "2-lari",
+      "catalog_number": "KM# 94",
+      "fields": {
+        "title": "2 лари · 2006",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/georgia-2-lari-2006/?tid=21698",
+        "issue_range": "2006",
+        "metal": "Биметалл",
+        "shape": "Круг",
+        "edge": "Рубчатый с надписью",
+        "orientation": "Медальное (0°)",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "2.15",
+        "description": "Центр из сплава меди, алюминия и никеля, кольцо из медно-никелевого сплава. На гурте надпись საქართველო * GEORGIA * საქართველო * GEORGIA *."
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "2 лари · 2006",
+            "mintage_note": "Точный тираж не указан. Указан двор первого выпуска. При последующей чеканке сохранялась дата 2006.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4569-georgia-2-lari-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km94-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4569-2-lari",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum4569-georgia-2-lari-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km94-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/4569-2-lari",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "10-lari",
+      "catalog_number": "KM# 85",
+      "fields": {
+        "title": "10 лари · 3000 лет грузинской государственности · 2000",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/georgia-10-lari-2000/?tid=21759",
+        "issue_range": "2000",
+        "metal": "Биметалл",
+        "shape": "Круг",
+        "edge": "Рубчатый с надписью",
+        "orientation": "Монетное (180°)",
+        "weight_g": "10.6",
+        "diameter_mm": "26",
+        "thickness_mm": "2.6",
+        "description": "Центр из медно-никелевого сплава, кольцо из никелевой латуни. На гурте надпись GEORGIA * * TEN LARI."
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "10 лари · 3000 лет грузинской государственности · 2000",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_bu": 25000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum7675-347105-georgia-10-lari-sistema-estatal-3000-anos-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km85-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/7675-10-lari-state-system-3000-years",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum7675-347105-georgia-10-lari-sistema-estatal-3000-anos-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km85-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/7675-10-lari-state-system-3000-years",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "georgia",
+      "period": "ucoin-159",
+      "currency": "georgian-lari",
+      "denomination": "10-lari",
+      "catalog_number": "KM# 86",
+      "fields": {
+        "title": "10 лари · 2000 лет с Рождества Христова · 2000",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/georgia-10-lari-2000/?tid=21760",
+        "issue_range": "2000",
+        "metal": "Биметалл",
+        "shape": "Круг",
+        "edge": "Рубчатый с надписью",
+        "orientation": "Монетное (180°)",
+        "weight_g": "10.6",
+        "diameter_mm": "26",
+        "thickness_mm": "2.6",
+        "description": "Центр из медно-никелевого сплава, кольцо из никелевой латуни. На гурте надпись GEORGIA * * TEN LARI."
+      },
+      "issues": [
+        {
+          "year": 2000,
+          "mint": "Ллантрисант",
+          "variety": "",
+          "fields": {
+            "title": "10 лари · 2000 лет с Рождества Христова · 2000",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_bu": 25000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum7676-278756-georgia-10-lari-2000-anos-de-cristianismo-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km86-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/7676-10-lari-2000-years-of-christianity",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/georgia/foronum7676-278756-georgia-10-lari-2000-anos-de-cristianismo-sf.webp",
+          "path": "coins/georgia/state-1993-2026/km86-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/georgia/7676-10-lari-2000-years-of-christianity",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}
