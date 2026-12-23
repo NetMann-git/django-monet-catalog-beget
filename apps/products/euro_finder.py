@@ -1,4 +1,4 @@
-"""Public visual lookup. No collection or invitation data is queried here."""
+"""Euro lookup with optional authenticated guest context."""
 import re
 
 from django.db.models import Prefetch, Q
@@ -45,6 +45,38 @@ def ranges(years):
 
 @require_safe
 def finder(request):
+    return render_finder(request)
+
+
+def add_choices(cards, helper, wanted, year):
+    from .helper_orders import goals, holds
+
+    allowed = set(helper.denominations.values_list("pk", flat=True)) if helper.regular else set()
+    mapping = {}
+    for card in cards:
+        card["choices"] = []
+        for coin in card["types"]:
+            if coin.denomination_id in allowed:
+                mapping[coin.pk] = card
+                card["assigned"] = True
+    releases = CoinIssue.objects.filter(coin_type_id__in=mapping).order_by("-year", "mint", "pk")
+    if year:
+        releases = releases.filter(year=year)
+    ids = set(wanted.filter(pk__in=releases.values("pk")).values_list("pk", flat=True))
+    limits, entries = goals(helper.owner_id, ids), holds(helper.owner_id, ids)
+    for issue in releases:
+        card = mapping[issue.coin_type_id]
+        rows = entries[issue.pk]
+        card["choices"].append(dict(
+            id=issue.pk, year=str(issue.year or "Год не указан"),
+            mint=issue.mint.strip() or "Двор не указан",
+            detail=" · ".join(filter(None, [issue.title, issue.variety, issue.catalog_number])),
+            wanted=issue.pk in ids, goal=limits.get(issue.pk, 1),
+            total=sum(h.quantity for h in rows),
+            own=next((h.quantity for h in rows if h.helper_id == helper.pk), 0)))
+
+
+def render_finder(request, helper=None, wanted=None, writer=False):
     value = next((v for v in VALUES if str(v) == request.GET.get("value")), None)
     base = "denomination__currency_system"
     types = CoinType.objects.filter(
@@ -96,7 +128,10 @@ def finder(request):
         card["description"] = card["types"][0].obverse_description
     cards = sorted(grouped.values(), key=lambda c: (c["country"].name.casefold(),
                    -max(c["years"], default=0), c["types"][0].pk))
+    if helper and cards:
+        add_choices(cards, helper, wanted, year)
     return render(request, "coins/euro_finder.html", dict(
+        guest_mode=bool(helper), writer=writer,
         units=[(n, label, faces.get(n, (None, None))[1]) for n, label in VALUES.items()],
         value=value, label=VALUES.get(value), years=sorted(years, reverse=True), year=year,
         countries=sorted(countries.items(), key=lambda pair: pair[1]), selected=selected, cards=cards,

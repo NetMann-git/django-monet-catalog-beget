@@ -7,13 +7,21 @@
 {% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block coin_search %}{% endblock %}
 {% block extra_head %}
+{% if guest_mode %}
+<link rel="stylesheet" href="{% static 'products/css/helper-euro.css' %}?v=351">
+<script defer src="{% static 'products/js/helper-euro.js' %}?v=351"></script>
+{% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=350">
 <script defer src="{% static 'products/js/euro-finder.js' %}?v=350"></script>
 {% endblock %}
 {% block content %}
 {% localize off %}
-<a class="ef-back" href="{% if value %}{% url 'euro_finder' %}{% else %}{% url 'coin_directory' %}{% endif %}">← {% if value %}Все номиналы{% else %}Каталог монет{% endif %}</a>
+{% if guest_mode %}
+<a class="ef-back" href="{{ request.path }}">← К списку помощника</a>
+{% if value %} · <a href="?mode=euro">Все номиналы</a>{% endif %}
+{% if writer %}<div hidden id="ef-token">{% csrf_token %}</div>{% endif %}
+{% else %}<a class="ef-back" href="{% if value %}{% url 'euro_finder' %}{% else %}{% url 'coin_directory' %}{% endif %}">← {% if value %}Все номиналы{% else %}Каталог монет{% endif %}</a>{% endif %}
 <div class="ef-intro">
 <small>Регулярный чекан · Шаг {% if value %}2{% else %}1{% endif %} из 2</small>
 <h1>{% if value %}{{ label }} · Какая это страна?{% else %}Определитель монет евро{% endif %}</h1>
@@ -22,18 +30,18 @@
 {% if not value %}
 <div class="ef-grid ef-units">
 {% for n,title,photo in units %}
-<div class="ef-card"><a href="?value={{ n }}" class="ef-pick">
+<div class="ef-card"><a href="?{% if guest_mode %}mode=euro&amp;{% endif %}value={{ n }}" class="ef-pick">
 {% if photo %}<img src="{{ photo.url }}" alt="Общая сторона · {{ title }}">{% else %}<span class="ef-placeholder">Нет фото</span>{% endif %}
 <strong>{{ title }}</strong></a>
 {% if photo.credit %}<small>{% if photo.source %}<a href="{{ photo.source }}" target="_blank" rel="noreferrer">{{ photo.credit }}</a>{% else %}{{ photo.credit }}{% endif %}</small>{% endif %}</div>
 {% endfor %}
 </div>
 {% else %}
-<nav class="ef-nav" aria-label="Номиналы">{% for n,title,photo in units %}<a href="?value={{ n }}{% if year %}&amp;year={{ year }}{% endif %}{% if selected %}&amp;country={{ selected }}{% endif %}"{% if n == value %} aria-current="page"{% endif %}>{{ title }}</a>{% endfor %}</nav>
-<form method="get" class="ef-filters"><input type="hidden" name="value" value="{{ value }}">
+<nav class="ef-nav" aria-label="Номиналы">{% for n,title,photo in units %}<a href="?{% if guest_mode %}mode=euro&amp;{% endif %}value={{ n }}{% if year %}&amp;year={{ year }}{% endif %}{% if selected %}&amp;country={{ selected }}{% endif %}"{% if n == value %} aria-current="page"{% endif %}>{{ title }}</a>{% endfor %}</nav>
+<form method="get" class="ef-filters">{% if guest_mode %}<input type="hidden" name="mode" value="euro">{% endif %}<input type="hidden" name="value" value="{{ value }}">
 <label>Год на монете<select name="year"><option value="">Не знаю · все годы</option>{% for y in years %}<option value="{{ y }}"{% if year == y %} selected{% endif %}>{{ y }}</option>{% endfor %}</select></label>
 <label>Страна<select name="country"><option value="">Все страны</option>{% for slug,name in countries %}<option value="{{ slug }}"{% if slug == selected %} selected{% endif %}>{{ name }}</option>{% endfor %}</select></label>
-<button>Показать</button><a href="?value={{ value }}">Сбросить</a></form>
+<button>Показать</button><a href="?{% if guest_mode %}mode=euro&amp;{% endif %}value={{ value }}">Сбросить</a></form>
 <p>Стран и эмитентов · <b>{{ total }}</b> &nbsp; Карточек · <b>{{ cards|length }}</b></p>
 <p class="ef-note">Годы указаны по выпускам каталога. Дата на фото может отличаться. У одной страны бывает несколько типов монет, в том числе с похожим рисунком.{% if value == 200 %} Юбилейные 2 евро здесь не показаны.{% endif %}</p>
 <div class="ef-grid">
@@ -45,6 +53,19 @@
 <strong>{{ card.period }}</strong>
 {% if card.face.side == combined %}<small>Обе стороны на одном фото</small>{% endif %}
 {% if card.description %}<p>{{ card.description|truncatechars:105 }}</p>{% endif %}
+{% if guest_mode %}
+{% if card.choices %}
+<section class="eg" data-write="{{ writer|yesno:'1,0' }}">
+{{ card.choices|json_script }}
+<label>Год выпуска<select data-year></select></label>
+<label>Монетный двор<select data-mint></select></label>
+<label hidden>Выпуск<select data-issue></select></label>
+<div role="status"></div>
+<button type="button" hidden>Отложил</button>
+</section>
+{% elif card.assigned %}<p>Нет точных выпусков для проверки</p>
+{% else %}<p>Вне вашего задания</p>{% endif %}
+{% endif %}
 {% for coin in card.types %}<a class="ef-type" href="{% url 'coin_type' coin.pk %}">{{ coin.title }}{% if card.types|length > 1 %} · {{ coin.issue_range }}{% endif %} →</a>{% endfor %}
 {% if card.face.credit %}<small>{% if card.face.source %}<a href="{{ card.face.source }}" rel="noreferrer" target="_blank">{{ card.face.credit }}</a>{% else %}{{ card.face.credit }}{% endif %}{% if card.face.terms_url %} · <a href="{{ card.face.terms_url }}" rel="noreferrer" target="_blank">Условия</a>{% endif %}</small>{% endif %}
 </div></article>

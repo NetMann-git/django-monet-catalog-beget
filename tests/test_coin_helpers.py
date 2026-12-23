@@ -410,6 +410,42 @@ class HelperTests(TestCase):
         self.client.post(url, data)
         self.assertEqual(HelperGoal.objects.filter(quantity=0).count(), 2)
 
+    def euro_page(self):
+        system = self.denom.currency_system
+        system.slug = "euro"
+        system.save()
+        self.join()
+        return self.path + "?mode=euro&value=100"
+
+    def test_euro_guest_choices(self):
+        path = self.euro_page()
+        other = CoinIssue.objects.create(coin_type=self.issue.coin_type, year=2018, mint="A")
+        page = self.guest.get(path + "&year=2018")
+        rows = page.context["cards"][0]["choices"]
+        self.assertEqual([(r["mint"], r["wanted"]) for r in rows], [("A", False), ("F", True)])
+        self.assertNotContains(page, "личный сейф")
+        self.assertNotContains(Client().get(path), "data-mint")
+        self.assertNotContains(self.guest.get(reverse("euro_finder")+"?value=100"), "data-mint")
+        data = dict(action="quantity", issue=other.pk, quantity=1, expected=0)
+        self.assertEqual(self.guest.post(path, data).status_code, 404)
+        data["issue"] = self.issue.pk
+        self.assertEqual(self.guest.post(path, data, HTTP_X_REQUESTED_WITH="XMLHttpRequest").json()["total"], 1)
+        self.assertEqual(self.guest.post(path, data).status_code, 409)
+        data.update(quantity=2, expected=1)
+        self.assertEqual(self.guest.post(path, data).status_code, 409)
+        self.assertEqual(HelperHold.objects.get().quantity, 1)
+
+    def test_euro_observer_and_scope(self):
+        path = self.euro_page()
+        self.helper.role = "observer"
+        self.helper.save()
+        self.assertContains(self.guest.get(path), 'data-write="0"')
+        self.assertEqual(self.guest.post(path, dict(action="reserve", issue=self.issue.pk)).status_code, 403)
+        self.helper.denominations.clear()
+        page = self.guest.get(path)
+        self.assertContains(page, "Вне вашего задания")
+        self.assertNotContains(page, "data-mint")
+
     def test_guest_public_euro_finder(self):
         self.join()
         self.assertContains(self.guest.get(self.path), reverse("euro_finder"))

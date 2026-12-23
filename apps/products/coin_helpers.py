@@ -226,6 +226,9 @@ def guest(request, code):
             return HttpResponseBadRequest()
         issue = get_object_or_404(issues, pk=int(value))
         return private(helper_orders.change(request, helper, issue, action))
+    if request.GET.get("mode") == "euro":
+        from .euro_finder import render_finder
+        return private(render_finder(request, helper, issues, writer))
     if request.GET.get("mode") == "collected":
         if not writer:
             return HttpResponseForbidden()
