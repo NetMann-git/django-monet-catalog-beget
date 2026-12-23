@@ -7348,5 +7348,60 @@
         "source": "https://ru.ucoin.net/catalog/?country=estonia&period=56"
       }
     ]
+  },
+  {
+    "country_slug": "estonia",
+    "period_slug": "ucoin-99",
+    "currency": {
+      "slug": "estonian-kroon",
+      "name": "Эстонская крона"
+    },
+    "denominations": [
+      {
+        "slug": "1-sent",
+        "name": "1 сент",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
+      },
+      {
+        "slug": "2-senti",
+        "name": "2 сента",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
+      },
+      {
+        "slug": "5-senti",
+        "name": "5 сентов",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
+      },
+      {
+        "slug": "10-senti",
+        "name": "10 сентов",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
+      },
+      {
+        "slug": "20-senti",
+        "name": "20 сентов",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
+      },
+      {
+        "slug": "25-senti",
+        "name": "25 сентов",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
+      },
+      {
+        "slug": "50-senti",
+        "name": "50 сентов",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
+      },
+      {
+        "slug": "1-kroon",
+        "name": "1 крона",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
+      },
+      {
+        "slug": "2-krooni",
+        "name": "2 кроны",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
+      }
+    ]
   }
 ]

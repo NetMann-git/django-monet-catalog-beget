@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "1-sent",
+      "catalog_number": "KM# 10",
+      "fields": {
+        "title": "1 сент · 1929",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/estonia-1-sent-1929/?tid=12841",
+        "issue_range": "1929",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.9",
+        "diameter_mm": "16",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1929,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "1 сент · 1929",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 23548300
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10342-842187-estonia-1-sent-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km10-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10342-1-sent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10342-842187-estonia-1-sent-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km10-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10342-1-sent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "1-sent",
+      "catalog_number": "KM# 19",
+      "fields": {
+        "title": "1 сент · 1939",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/estonia-1-sent-1939/?tid=12842",
+        "issue_range": "1939",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "16",
+        "thickness_mm": "1"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "1 сент · 1939",
+            "mintage_note": "uCoin указывает 5 000 300 для KM# 19. Numista № 11975 указывает 4 299 000 для KM# 19.1 (1 мм), без отдельного тиража для KM# 19.2 (0,9 мм).",
+            "mintage_unc": 5000300
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10351-924109-estonia-1-sent-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km19-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10351-1-sent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10351-924109-estonia-1-sent-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km19-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10351-1-sent",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "2-senti",
+      "catalog_number": "KM# 15",
+      "fields": {
+        "title": "2 сента · 1934",
+        "category": "1",
+        "source_url": "https://uk.ucoin.net/coin/estonia-2-senti-1934/?tid=12843",
+        "issue_range": "1934",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.4",
+        "diameter_mm": "19.5",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1934,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "2 сента · 1934",
+            "mintage_note": "По uCoin 5 838 000, по Numista № 8508 — 9 578 500.",
+            "mintage_unc": 5838000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10347-615893-estonia-2-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km15-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10347-2-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10347-615893-estonia-2-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km15-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10347-2-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "5-senti",
+      "catalog_number": "KM# 11",
+      "fields": {
+        "title": "5 сентов · 1931",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/estonia-5-senti-1931/?tid=12844",
+        "issue_range": "1931",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5",
+        "diameter_mm": "23.25",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1931,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "5 сентов · 1931",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5500050
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10343-704818-estonia-5-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km11-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10343-5-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10343-704818-estonia-5-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km11-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10343-5-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "10-senti",
+      "catalog_number": "KM# 12",
+      "fields": {
+        "title": "10 сентов · 1931",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/estonia-10-senti-1931/?tid=12845",
+        "issue_range": "1931",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.5",
+        "diameter_mm": "17.75",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1931,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "10 сентов · 1931",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5721050
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10344-951257-estonia-10-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km12-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10344-10-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10344-951257-estonia-10-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km12-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10344-10-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "20-senti",
+      "catalog_number": "KM# 17",
+      "fields": {
+        "title": "20 сентов · 1935",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/estonia-20-senti-1935/?tid=12846",
+        "issue_range": "1935",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4",
+        "diameter_mm": "21.25",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1935,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "20 сентов · 1935",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10349-843741-estonia-20-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km17-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10349-20-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10349-843741-estonia-20-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km17-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10349-20-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "25-senti",
+      "catalog_number": "KM# 9",
+      "fields": {
+        "title": "25 сентов · 1928",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/estonia-25-senti-1928/?tid=12847",
+        "issue_range": "1928",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "8.5",
+        "diameter_mm": "27.5",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1928,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "25 сентов · 1928",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2025000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10341-126609-estonia-25-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km9-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10341-25-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10341-126609-estonia-25-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km9-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10341-25-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "50-senti",
+      "catalog_number": "KM# 18",
+      "fields": {
+        "title": "50 сентов · 1936",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/estonia-50-senti-1936/?tid=12848",
+        "issue_range": "1936",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.5",
+        "diameter_mm": "27.5",
+        "thickness_mm": "1.65"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "50 сентов · 1936",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1256000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10350-568635-estonia-50-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km18-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10350-50-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10350-568635-estonia-50-senti-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km18-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10350-50-senti",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "1-kroon",
+      "catalog_number": "KM# 16",
+      "fields": {
+        "title": "1 крона · 1934",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/estonia-1-kroon-1934/?tid=12849",
+        "issue_range": "1934",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6",
+        "diameter_mm": "25.25",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1934,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1934",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3406066
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10348-36343-estonia-1-kroon-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km16-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10348-1-kroon",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10348-36343-estonia-1-kroon-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km16-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10348-1-kroon",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "2-krooni",
+      "catalog_number": "KM# 20",
+      "fields": {
+        "title": "2 кроны · Замок Тоомпеа · 1930",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-krooni-1930/?tid=12851",
+        "issue_range": "1930",
+        "metal": "Серебро 500 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "12",
+        "diameter_mm": "30",
+        "thickness_mm": "2.05"
+      },
+      "issues": [
+        {
+          "year": 1930,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · Замок Тоомпеа · 1930",
+            "mintage_note": "По uCoin 1 276 455, по Numista № 11976 — 1 277 459. Разновидности с длинной цифрой 1 и высокой буквой E отдельно не подсчитаны.",
+            "mintage_unc": 1276455
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10353-277112-estonia-2-krooni-castillo-de-tallin-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km20-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10353-2-krooni-tallinn-castle",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10353-277112-estonia-2-krooni-castillo-de-tallin-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km20-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10353-2-krooni-tallinn-castle",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "1-kroon",
+      "catalog_number": "KM# 14",
+      "fields": {
+        "title": "1 крона · X Эстонский праздник песни · 1933",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/estonia-1-kroon-1933/?tid=12850",
+        "issue_range": "1933",
+        "metal": "Серебро 500 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6",
+        "diameter_mm": "26",
+        "thickness_mm": "1.65"
+      },
+      "issues": [
+        {
+          "year": 1933,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · X Эстонский праздник песни · 1933",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 350000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10346-949513-estonia-1-kroon-festival-musical-de-tallin-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km14-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10346-1-kroon-tallinn-music-festival",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10346-949513-estonia-1-kroon-festival-musical-de-tallin-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km14-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10346-1-kroon-tallinn-music-festival",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "estonia",
+      "period": "ucoin-99",
+      "currency": "estonian-kroon",
+      "denomination": "2-krooni",
+      "catalog_number": "KM# 13",
+      "fields": {
+        "title": "2 кроны · 300 лет Тартускому университету · 1932",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/estonia-2-krooni-1932/?tid=12852",
+        "issue_range": "1932",
+        "metal": "Серебро 500 пробы",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "12",
+        "diameter_mm": "30",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1932,
+          "mint": "Таллин",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 300 лет Тартускому университету · 1932",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 100000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10345-263539-estonia-2-krooni-tricentenario-de-la-universidad-de-tartu-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km13-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10345-2-krooni-tercentenary-of-the-university-of-tartu",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/estonia/foronum10345-263539-estonia-2-krooni-tricentenario-de-la-universidad-de-tartu-sf.webp",
+          "path": "coins/estonia/first-republic-kroon-1928-1940/km13-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/estonia/10345-2-krooni-tercentenary-of-the-university-of-tartu",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}

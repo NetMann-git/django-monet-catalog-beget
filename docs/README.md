@@ -1246,3 +1246,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/estonia/coin-56/ добавлено 7 регулярных и 4 юбилейных типа. Выпусков — 39, фотографий — 22.
 
 Данные в apps/products/data/estonia-second-republic-kroon-1991-2010.json, фотографии в media/coins/estonia/second-republic-kroon-1991-2010/.
+
+## Шаг 345 · Эстония › 1ая Республика (Крона) › 1928–1940
+
+В разделе /coins/estonia/coin-99/ добавлено 10 регулярных и 2 юбилейных типа. В сборке 12 выпусков с тиражами и 24 фотографии.
+
+Данные в apps/products/data/estonia-first-republic-kroon-1928-1940.json, фотографии в media/coins/estonia/first-republic-kroon-1928-1940/.
