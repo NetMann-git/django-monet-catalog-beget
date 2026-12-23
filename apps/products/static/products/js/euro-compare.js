@@ -50,12 +50,15 @@
     reset();
     render();
   }
-  document.addEventListener('change', async event => {
+  document.addEventListener('euro:snapshot', e => openPhoto(e.detail));
+  document.addEventListener('change', event => {
     const input = event.target;
     if (!input.matches('.ec-actions input[type=file]')) return;
     const file = input.files[0];
     input.value = '';
-    if (!file) return;
+    if (file) openPhoto(file);
+  });
+  async function openPhoto(file) {
     const ticket = ++serial;
     if (file.size > 25 * 1024 * 1024) return status('Выберите снимок до 25 МБ.');
     if (file.type === 'image/svg+xml' || (file.type && !file.type.startsWith('image/')))
@@ -79,12 +82,13 @@
     } finally {
       if (photo !== url) URL.revokeObjectURL(url);
     }
-  });
+  }
   document.addEventListener('click', event => {
     const button = event.target.closest('.ec-actions button,.ec-adjust button');
     if (!button || button.matches('[data-show-matches]')) return;
     if (button.matches('[data-remove]')) clear();
     else if (button.matches('[data-align]')) reset();
+    else if (button.matches('[data-camera]') && window.euroCamera) window.euroCamera(button.nextElementSibling);
     else button.nextElementSibling.click();
   });
   document.addEventListener('input', event => {

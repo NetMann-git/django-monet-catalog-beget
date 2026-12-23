@@ -1,0 +1,12 @@
+#ev-camera{width:min(94vw,64dvh,520px);box-sizing:border-box;padding:12px;border:0;border-radius:16px;text-align:center;color:#16443a}
+#ev-camera::backdrop{background:#0b211fca}
+.ev-live{position:relative;overflow:hidden;border-radius:12px;background:#142620}
+.ev-live video{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.ev-live:after{content:"";position:absolute;inset:10%;border-radius:50%;border:3px dashed #ffd675;box-shadow:0 0 0 80vmax #071a195e}
+.ev-live.good:after{border:3px solid #6affc3}
+#ev-camera button{margin:3px;font-size:14px}
+#ev-camera [data-shot]{width:95%;font-weight:700}
+#ev-camera button:disabled{opacity:.5}
+#ev-result:not([hidden]){display:flex;align-items:center;gap:12px;margin-bottom:12px}
+#ev-result canvas{width:min(35%,154px);border-radius:12px}
+#ev-result p{font-size:14px}

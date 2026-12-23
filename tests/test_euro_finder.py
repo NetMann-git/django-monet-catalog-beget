@@ -161,3 +161,12 @@ class EuroFinderTests(TestCase):
             call_command('build_euro_index', stdout=StringIO())
             self.assertTrue(json.loads(target.read_bytes())[0]['jubilee'])
             self.assertContains(self.client.get(self.url), '/media/euro-faces-v1.json')
+
+    def test_guided_capture(self):
+        for params in ({}, {"value":100}, {"kind":"jubilee"}):
+            page = self.client.get(self.url, params)
+            self.assertContains(page, 'id="ev-camera"', count=1)
+            self.assertContains(page, 'id="ev-result"', count=1)
+            self.assertContains(page, 'euro-capture.js')
+            self.assertContains(page, 'Обычная камера')
+            self.assertContains(page, 'playsinline')

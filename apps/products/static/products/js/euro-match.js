@@ -12,9 +12,10 @@
   // Estimate the outline using the intensity change across the circumference.
   function scan(img) {
     const canvas = document.createElement('canvas');
-    const ratio = size / Math.max(img.naturalWidth,img.naturalHeight);
-    const w = canvas.width = Math.round(img.naturalWidth*ratio);
-    const h = canvas.height = Math.round(img.naturalHeight*ratio);
+    const iw=img.naturalWidth||img.width, ih=img.naturalHeight||img.height;
+    const ratio = size / Math.max(iw,ih);
+    const w = canvas.width = Math.round(iw*ratio);
+    const h = canvas.height = Math.round(ih*ratio);
     const ctx = canvas.getContext('2d');
     ctx.fillStyle = '#fff';
     ctx.fillRect(0,0,w,h);
@@ -109,10 +110,26 @@
     current=img;
     list.replaceChildren();
     box.hidden=!img;
-    if(!img) return;
+    if(!img) {
+      const canvas=document.querySelector('#ev-result canvas');
+      canvas.getContext('2d').clearRect(0,0,canvas.width,canvas.height);
+      return;
+    }
     status.textContent='Ищем похожие рисунки…';
     try {
-      const queries=scan(img);
+      const queries=[];
+      const preview=document.querySelector('#ev-result');
+      preview.hidden=true;
+      try {
+        const prepared=window.euroPrepare(img, preview.querySelector('canvas'));
+        preview.querySelector('p').textContent=prepared.hint;
+        preview.hidden=false;
+        if(prepared.found) queries.push(...scan(prepared.image));
+      } catch { /* The unmodified photo remains available. */ }
+      try { queries.push(...scan(img)); }
+      catch (error) { if(!queries.length) throw error; }
+      await new Promise(resolve=>setTimeout(resolve,30));
+      if(ticket!==version) return;
       if(!index) {
         const response=await fetch(box.dataset.index,{cache:'no-cache'});
         if(!response.ok) throw Error('index');

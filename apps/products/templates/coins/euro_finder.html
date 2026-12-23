@@ -7,20 +7,29 @@
 {% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block coin_search %}{% endblock %}
 {% block extra_head %}
-<link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=357">
-<script defer src="{% static 'products/js/euro-match.js' %}?v=357"></script>
-<link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=357">
-<script defer src="{% static 'products/js/euro-compare.js' %}?v=357"></script>
+<link rel="stylesheet" href="{% static 'products/css/euro-capture.css' %}?v=358">
+<script defer src="{% static 'products/js/euro-capture.js' %}?v=358"></script>
+<link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=358">
+<script defer src="{% static 'products/js/euro-match.js' %}?v=358"></script>
+<link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=358">
+<script defer src="{% static 'products/js/euro-compare.js' %}?v=358"></script>
 {% if guest_mode %}
 <link rel="stylesheet" href="{% static 'products/css/helper-euro.css' %}?v=351">
 <script defer src="{% static 'products/js/helper-euro.js' %}?v=355"></script>
 {% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=355">
-<script defer src="{% static 'products/js/euro-finder.js' %}?v=357"></script>
+<script defer src="{% static 'products/js/euro-finder.js' %}?v=358"></script>
 {% endblock %}
 {% block content %}
 <div id="ef-message" role="status" style="position:sticky;top:6rem;z-index:2;background:white;text-align:center"></div>
+<dialog id="ev-camera" aria-label="Съёмка монеты">
+<div class="ev-live"><video muted playsinline autoplay></video></div>
+<p role="status">Разрешите доступ к камере</p>
+<button type="button" data-shot disabled>Снять</button>
+<button type="button" data-native>Обычная камера</button>
+<button type="button" data-exit>Закрыть</button>
+</dialog>
 <section class="ec-panel" hidden aria-label="Фото своей монеты">
 <img class="ec-preview" hidden alt="Ваш снимок">
 <div><strong>Определить монету по фото</strong>
@@ -29,6 +38,7 @@
 </section>
 {% get_media_prefix as media_root %}
 <section id="em" data-index="{{ media_root }}euro-faces-v1.json" hidden>
+<div id="ev-result" hidden><canvas width="240" height="240"></canvas><div><b>После обработки</b><p></p></div></div>
 <strong>Похожие монеты</strong>
 <button type="button" id="em-retry">Найти снова</button>
 <p role="status"></p><div class="em-list"></div>
