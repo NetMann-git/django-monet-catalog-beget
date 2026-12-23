@@ -52,12 +52,49 @@
   if (!content || !window.fetch || !window.AbortController) return;
   const message = document.querySelector('#ef-message');
   let pending, timer;
+  const panel = document.querySelector('#ef-sort');
+  const batch = panel.querySelector('#ef-batch');
+  const keep = panel.querySelector('#ef-keep');
+  panel.hidden = false;
+  try {
+    batch.checked = sessionStorage.getItem('ef.batch') === '1';
+    keep.checked = sessionStorage.getItem('ef.keep') !== '0';
+  } catch {}
+  function sorting() {
+    keep.parentElement.hidden = !batch.checked;
+    document.querySelectorAll('.ef-next').forEach(button => {
+      button.hidden = !batch.checked || !content.querySelector('.ef-filters');
+    });
+  }
+  panel.addEventListener('change', () => {
+    sorting();
+    try {
+      sessionStorage.setItem('ef.batch', batch.checked ? '1' : '0');
+      sessionStorage.setItem('ef.keep', keep.checked ? '1' : '0');
+    } catch {}
+  });
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.ef-next') || !batch.checked ||
+        document.querySelector('.eg button:disabled') || content.hasAttribute('aria-busy')) return;
+    const url = new URL(location.pathname, location.origin);
+    if (new URL(location.href).searchParams.get('mode') === 'euro') url.searchParams.set('mode','euro');
+    if (keep.checked) url.searchParams.set('value',content.querySelector('[name=value]').value);
+    load(url, false, false, true);
+  });
   function enhance() {
-    const submit = content.querySelector('.ef-filters button');
+    sorting();
+    const fast = content.querySelector('.ef-fast');
+    if (fast) {
+      fast.hidden = false;
+      content.querySelector('.ef-year-original').hidden = true;
+      const active = fast.querySelector('[aria-pressed=true]');
+      if (active) fast.querySelector('.ef-years').scrollLeft = active.offsetLeft - 84;
+    }
+    const submit = content.querySelector('.ef-filters button[type=submit]');
     if (submit) submit.hidden = true;
   }
   enhance();
-  async function load(url, back = false, typing = false) {
+  async function load(url, back = false, typing = false, advance = false) {
     clearTimeout(timer);
     pending?.abort();
     const controller = pending = new AbortController();
@@ -89,10 +126,16 @@
       document.dispatchEvent(new Event('euro:refresh'));
       if (focus) content.querySelector('.ef-filters select[name="'+focus+'"]')?.focus({preventScroll:true});
       message.textContent = '';
+      if (advance) {
+        window.scrollTo(0,0);
+        const first = content.querySelector('.ef-fast input,.ef-pick');
+        first?.focus({preventScroll:true});
+      }
     } catch (error) {
       if (pending !== controller) return;
       if (back) return location.reload();
       content.querySelector('.ef-filters')?.reset();
+      content.querySelector('dialog[open]')?.close();
       const retry = document.createElement('a');
       retry.href = url.href;
       retry.textContent = 'Повторить';
@@ -108,7 +151,29 @@
     for (const key of ['legend', 'motif']) if (!url.searchParams.get(key)) url.searchParams.delete(key);
     load(url, false, typing);
   }
+  function setYear(form, value) {
+    const year = form.elements.year;
+    if (value && !Array.from(year.options).some(o => o.value === value)) year.add(new Option(value,value));
+    year.value = value;
+    filter(form);
+  }
+  content.addEventListener('click', event => {
+    const button = event.target.closest('[data-quick]');
+    if (button) setYear(button.form, button.dataset.quick);
+  });
   content.addEventListener('input', event => {
+    if (event.target.matches('.ef-fast input')) {
+      const field = event.target;
+      field.value = field.value.replace(/[^0-9]/g, '');
+      field.setCustomValidity('');
+      if (!field.value) {
+        field.form.elements.year.value = '';
+        return;
+      }
+      if (/^[12][0-9]{3}$/.test(field.value)) setYear(field.form, field.value);
+      else field.setCustomValidity('Введите четыре цифры года');
+      return;
+    }
     if (!event.target.matches('.ef-legend input')) return;
     clearTimeout(timer);
     pending?.abort();
@@ -116,6 +181,7 @@
     if (!event.isComposing) timer = setTimeout(() => filter(event.target.form, true), 300);
   });
   content.addEventListener('change', event => {
+    if (event.target.matches('.ef-fast input') && !event.target.value) filter(event.target.form);
     if (event.target.matches('.ef-filters select,.ef-motifs input')) filter(event.target.form);
   });
   content.addEventListener('submit', event => {

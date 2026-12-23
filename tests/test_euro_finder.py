@@ -86,3 +86,14 @@ class EuroFinderTests(TestCase):
         for start, key in [(2014,"portrait"), (2017,"arms")]:
             coin.issue_range = str(start)
             self.assertIn(key, motifs("vatican", 1, coin))
+
+    def test_quick_year_controls(self):
+        page = self.client.get(self.url, dict(value=100, year=2015))
+        self.assertContains(page, 'data-quick="2015" aria-pressed="true"')
+        self.assertContains(page, 'data-quick="2001"')
+        self.assertNotContains(page, 'data-quick="2002"')
+        self.assertContains(page, 'inputmode="numeric"')
+        self.assertContains(page, 'Сохранить номинал')
+        self.assertContains(page, 'Следующая монета')
+        self.assertContains(page, 'select name="year"')
+        self.assertNotContains(self.client.get(self.url), 'data-quick=')
