@@ -7403,5 +7403,35 @@
         "source": "https://ru.ucoin.net/catalog/?country=estonia&period=99"
       }
     ]
+  },
+  {
+    "country_slug": "estonia",
+    "period_slug": "ucoin-100",
+    "currency": {
+      "slug": "estonian-mark",
+      "name": "Эстонская марка"
+    },
+    "denominations": [
+      {
+        "slug": "1-mark",
+        "name": "1 марка",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=100"
+      },
+      {
+        "slug": "3-marka",
+        "name": "3 марки",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=100"
+      },
+      {
+        "slug": "5-marka",
+        "name": "5 марок",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=100"
+      },
+      {
+        "slug": "10-marka",
+        "name": "10 марок",
+        "source": "https://ru.ucoin.net/catalog/?country=estonia&period=100"
+      }
+    ]
   }
 ]

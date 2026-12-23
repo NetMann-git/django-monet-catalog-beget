@@ -1252,3 +1252,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/estonia/coin-99/ добавлено 10 регулярных и 2 юбилейных типа. В сборке 12 выпусков с тиражами и 24 фотографии.
 
 Данные в apps/products/data/estonia-first-republic-kroon-1928-1940.json, фотографии в media/coins/estonia/first-republic-kroon-1928-1940/.
+
+## Шаг 346 · Эстония › 1ая Республика (Марка) › 1922–1927
+
+В разделе /coins/estonia/coin-100/ добавлено 11 типов регулярного чекана, 11 выпусков с тиражами и 22 фотографии. Юбилейных типов в каталоге периода нет.
+
+Данные в apps/products/data/estonia-first-republic-mark-1922-1927.json, фотографии в media/coins/estonia/first-republic-mark-1922-1927/.
