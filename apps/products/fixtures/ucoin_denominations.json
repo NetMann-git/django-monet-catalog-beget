@@ -7188,5 +7188,65 @@
         "source": "https://ru.ucoin.net/catalog/?country=sweden&period=40"
       }
     ]
+  },
+  {
+    "country_slug": "sweden",
+    "period_slug": "ucoin-89",
+    "currency": {
+      "slug": "swedish-krona",
+      "name": "Шведская крона"
+    },
+    "denominations": [
+      {
+        "slug": "1-ore",
+        "name": "1 эре",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      },
+      {
+        "slug": "2-ore",
+        "name": "2 эре",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      },
+      {
+        "slug": "5-ore",
+        "name": "5 эре",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      },
+      {
+        "slug": "10-ore",
+        "name": "10 эре",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      },
+      {
+        "slug": "25-ore",
+        "name": "25 эре",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      },
+      {
+        "slug": "50-ore",
+        "name": "50 эре",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      },
+      {
+        "slug": "1-krona",
+        "name": "1 крона",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      },
+      {
+        "slug": "2-kronor",
+        "name": "2 кроны",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      },
+      {
+        "slug": "5-kronor",
+        "name": "5 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      },
+      {
+        "slug": "10-kronor",
+        "name": "10 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=sweden&period=89"
+      }
+    ]
   }
 ]

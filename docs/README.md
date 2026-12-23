@@ -1228,3 +1228,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/sweden/coin-40/ добавлены 15 регулярных и 6 юбилейных типов, 167 выпусков и 42 фотографии.
 
 Данные в apps/products/data/sweden-carl-xvi-gustaf-1975-2020.json, фотографии в media/coins/sweden/carl-xvi-gustaf-1975-2020/.
+
+## Шаг 342 · Швеция › Король Густав VI Адольф › 1950–1973
+
+В разделе /coins/sweden/coin-89/ добавлены 16 регулярных и 5 юбилейных типов, 182 выпуска и 42 фотографии.
+
+Данные в apps/products/data/sweden-gustaf-vi-adolf-1950-1973.json, фотографии в media/coins/sweden/gustaf-vi-adolf-1950-1973/.

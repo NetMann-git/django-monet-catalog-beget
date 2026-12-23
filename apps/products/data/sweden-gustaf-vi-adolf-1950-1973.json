@@ -1,0 +1,2666 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "1-ore",
+      "catalog_number": "KM# 820",
+      "fields": {
+        "title": "1 эре · 1952–1971",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-1-ore-1952-1971/?tid=11409",
+        "issue_range": "1952–1971",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "16",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16490000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 44400000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20197500
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20760000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 30420000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24092500
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22335000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19290000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 26070000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19682500
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11457500
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4927500
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21840000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 14027500
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20220000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21018500
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20792000
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 24008000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15492000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22635800
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 эре · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3819000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum593-226727-suecia-1-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km820-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/593-1-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum593-226727-suecia-1-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km820-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/593-1-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "2-ore",
+      "catalog_number": "KM# 821",
+      "fields": {
+        "title": "2 эре · 1952–1971",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-2-ore-1952-1971/?tid=11429",
+        "issue_range": "1952–1971",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19179000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 31254000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16843000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 26238000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 23931000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18278000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 23356000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19346250
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 13337500
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9568750
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9672500
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1075000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11092500
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11571750
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10105500
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9991300
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 13890250
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12963400
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10086000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15619900
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 эре · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3011000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum5954-272570-suecia-2-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km821-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/5954-2-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum5954-272570-suecia-2-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km821-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/5954-2-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "5-ore",
+      "catalog_number": "KM# 822",
+      "fields": {
+        "title": "5 эре · 1952–1971",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-5-ore-1952-1971/?tid=11449",
+        "issue_range": "1952–1971",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "1.9"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15749000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 29419500
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 26886500
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 27093500
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20776000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18213000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22635000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10922500
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 17156500
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22305500
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3909000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2451500
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10542300
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8370500
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9498400
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6275600
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7997120
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8464620
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7232100
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12329320
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 эре · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3065400
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum595-358786-suecia-5-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km822-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/595-5-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum595-358786-suecia-5-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km822-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/595-5-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "5-ore",
+      "catalog_number": "KM# 845",
+      "fields": {
+        "title": "5 эре · 1972–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-5-ore-1972-1973/?tid=11469",
+        "issue_range": "1972–1973",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.68",
+        "diameter_mm": "18",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 193037580
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 эре · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 107894000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum596-277590-suecia-5-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km845-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/596-5-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum596-277590-suecia-5-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km845-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/596-5-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "10-ore",
+      "catalog_number": "KM# 823",
+      "fields": {
+        "title": "10 эре · 1952–1962",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-10-ore-1952-1962/?tid=11563",
+        "issue_range": "1952–1962",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.44",
+        "diameter_mm": "15",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1962,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8619000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8283000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7843000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16605000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18523000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19605000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21294400
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21985600
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 16687200
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15913250
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 28484040
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "10 эре · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4659700
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum598-565709-suecia-10-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km823-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/598-10-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum598-565709-suecia-10-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km823-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/598-10-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "10-ore",
+      "catalog_number": "KM# 835",
+      "fields": {
+        "title": "10 эре · 1962–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-10-ore-1962-1973/?tid=11573",
+        "issue_range": "1962–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.35",
+        "diameter_mm": "15",
+        "thickness_mm": "1"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 160740000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 36766500
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 27075000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 60910000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 55880000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 51490000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18245000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20435000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 29870000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 36895000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 28170000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 эре · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8814000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum599-470081-suecia-10-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km835-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/599-10-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum599-470081-suecia-10-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km835-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/599-10-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "25-ore",
+      "catalog_number": "KM# 824",
+      "fields": {
+        "title": "25 эре · 1952–1961",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/sweden-25-ore-1952-1961/?tid=11585",
+        "issue_range": "1952–1961",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.32",
+        "diameter_mm": "17",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8380800
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4374000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4772000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6883940
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12497200
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10930800
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7663100
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9491740
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18177420
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "25 эре · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2113890
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum603-245149-suecia-25-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km824-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/603-25-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum603-245149-suecia-25-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km824-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/603-25-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "25-ore",
+      "catalog_number": "KM# 836",
+      "fields": {
+        "title": "25 эре · 1962–1973",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/sweden-25-ore-1962-1973/?tid=11595",
+        "issue_range": "1962–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.24",
+        "diameter_mm": "17",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 76993000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1323200
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8606000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 23780000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 20214000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 14366000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 28038000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12932000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6884000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 17300000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 26710000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "25 эре · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4426000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum604-853708-suecia-25-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km836-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/604-25-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum604-853708-suecia-25-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km836-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/604-25-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "50-ore",
+      "catalog_number": "KM# 825",
+      "fields": {
+        "title": "50 эре · 1952–1961",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-50-ore-1952-1961/?tid=11607",
+        "issue_range": "1952–1961",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4.8",
+        "diameter_mm": "22",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "50 эре · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2775000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "50 эре · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1659800
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "50 эре · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2404700
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "50 эре · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7056670
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "50 эре · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2699700
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "50 эре · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5778850
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "50 эре · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4395620
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "50 эре · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1197760
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum6089-60509-suecia-50-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km825-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/6089-50-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum6089-60509-suecia-50-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km825-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/6089-50-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "50-ore",
+      "catalog_number": "KM# 837",
+      "fields": {
+        "title": "50 эре · 1962–1973",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-50-ore-1962-1973/?tid=11615",
+        "issue_range": "1962–1973",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4.8",
+        "diameter_mm": "22",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 52467000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7388000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7218000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9426000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7265000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9198000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7890000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6309000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6453000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5325000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5808000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "50 эре · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1400000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum3176-255923-suecia-50-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km837-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/3176-50-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum3176-255923-suecia-50-re-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km837-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/3176-50-re-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "1-krona",
+      "catalog_number": "KM# 826",
+      "fields": {
+        "title": "1 крона · 1952–1968",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-1-krona-1952-1968/?tid=11627",
+        "issue_range": "1952–1968",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7",
+        "diameter_mm": "25",
+        "thickness_mm": "1.78"
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12325500
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 17234500
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22396500
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18638500
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15972500
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 14227500
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6838550
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4283000
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2973275
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4085250
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1187000
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1438940
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3544268
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6226705
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4140904
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6460770
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3305843
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "1 крона · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1101625
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum6091-494973-suecia-1-krona-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km826-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/6091-1-krona-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum6091-494973-suecia-1-krona-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km826-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/6091-1-krona-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "1-krona",
+      "catalog_number": "KM# 826a",
+      "fields": {
+        "title": "1 крона · 1968–1973",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/sweden-1-krona-1968-1973/?tid=11643",
+        "issue_range": "1968–1973",
+        "metal": "Медь с медно-никелевым покрытием",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7",
+        "diameter_mm": "25",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 142000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21941000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18342000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 25314500
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 30855500
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "1 крона · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5177000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum5153-903012-suecia-1-krona-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km826a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/5153-1-krona-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum5153-903012-suecia-1-krona-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km826a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/5153-1-krona-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "2-kronor",
+      "catalog_number": "KM# 827",
+      "fields": {
+        "title": "2 кроны · 1952–1966",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/sweden-2-kronor-1952-1966/?tid=11651",
+        "issue_range": "1952–1966",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "14",
+        "diameter_mm": "31",
+        "thickness_mm": "2.4"
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 кроны · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 989250
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 кроны · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1189500
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 кроны · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1212750
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 кроны · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1468750
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 кроны · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 533220
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 кроны · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 581330
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 кроны · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1104555
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 кроны · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 688900
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 кроны · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1709468
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 кроны · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1137734
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 кроны · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2300835
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 кроны · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1009000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "2 кроны · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 315325
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum13282-suecia-2-kronor-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km827-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/13282-2-kronor-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum13282-suecia-2-kronor-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km827-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/13282-2-kronor-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "2-kronor",
+      "catalog_number": "KM# 827a",
+      "fields": {
+        "title": "2 кроны · 1968–1971",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/sweden-2-kronor-1968-1971/?tid=11664",
+        "issue_range": "1968–1971",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "13.3",
+        "diameter_mm": "31",
+        "thickness_mm": "2.17"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 кроны · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1213250
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 кроны · 1970",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1159000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 кроны · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1148250
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "2 кроны · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1170750
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum16336-suecia-2-kronor-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km827a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/16336-2-kronor-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum16336-suecia-2-kronor-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km827a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/16336-2-kronor-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "5-kronor",
+      "catalog_number": "KM# 829",
+      "fields": {
+        "title": "5 крон · 1954–1971",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/sweden-5-kronor-1954-1971/?tid=11668",
+        "issue_range": "1954–1971",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Надпись",
+        "orientation": "Медальное (0°)",
+        "weight_g": "18",
+        "diameter_mm": "34",
+        "thickness_mm": "2.5"
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 крон · 1971",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 712500
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 крон · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3568985
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 крон · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1510316
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum13283-691559-suecia-5-kronor-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km829-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/13283-5-kronor-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum13283-691559-suecia-5-kronor-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km829-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/13283-5-kronor-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "5-kronor",
+      "catalog_number": "KM# 846",
+      "fields": {
+        "title": "5 крон · 1972–1973",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/sweden-5-kronor-1972-1973/?tid=11674",
+        "issue_range": "1972–1973",
+        "metal": "Медно-никелевый сплав с никелевым покрытием",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "9.5",
+        "diameter_mm": "28.5",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1973,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 крон · 1973",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1139000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 крон · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 21736000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum10092-28476-suecia-5-kronor-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km846-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/10092-5-kronor-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum10092-28476-suecia-5-kronor-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km846-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/10092-5-kronor-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "5-kronor",
+      "catalog_number": "KM# 828",
+      "fields": {
+        "title": "5 крон · 70 лет Густаву VI Адольфу · 1952",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/sweden-5-kronor-1952/?tid=49501",
+        "issue_range": "1952",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "22.88",
+        "diameter_mm": "36",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1952,
+          "mint": "Стокгольм",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 70 лет Густаву VI Адольфу · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 242241,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum16337-158496-suecia-5-kronor-70-aniversario-de-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km828-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/16337-5-kronor-70th-anniversary-of-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum16337-158496-suecia-5-kronor-70-aniversario-de-gustaf-vi-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km828-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/16337-5-kronor-70th-anniversary-of-gustaf-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "5-kronor",
+      "catalog_number": "KM# 830",
+      "fields": {
+        "title": "5 крон · 150 лет Конституции · 1959",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/sweden-5-kronor-1959/?tid=11671",
+        "issue_range": "1959",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Узор",
+        "orientation": "Медальное (0°)",
+        "weight_g": "18",
+        "diameter_mm": "34",
+        "thickness_mm": "2.5"
+      },
+      "issues": [
+        {
+          "year": 1959,
+          "mint": "Стокгольм",
+          "variety": "TS",
+          "fields": {
+            "title": "5 крон · 150 лет Конституции · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 504150
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum13284-suecia-5-kronor-150-aniversario-de-la-constitucion-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km830-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/13284-5-kronor-150th-anniversary-of-the-constitution",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum13284-suecia-5-kronor-150-aniversario-de-la-constitucion-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km830-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/13284-5-kronor-150th-anniversary-of-the-constitution",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "5-kronor",
+      "catalog_number": "KM# 838",
+      "fields": {
+        "title": "5 крон · 80 лет Густаву VI Адольфу · 1962",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/sweden-5-kronor-1962/?tid=11672",
+        "issue_range": "1962",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Узор",
+        "orientation": "Медальное (0°)",
+        "weight_g": "18",
+        "diameter_mm": "34",
+        "thickness_mm": "2.45"
+      },
+      "issues": [
+        {
+          "year": 1962,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 крон · 80 лет Густаву VI Адольфу · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 159575
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.riksbank.se/globalassets/media/riksbanken/skrifter/sedel--och-myntksrifter/svenska/mynt_till_ara_och_minne.pdf#page=18",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km838-obverse.jpg",
+          "terms_url": "https://www.riksbank.se/globalassets/media/riksbanken/skrifter/sedel--och-myntksrifter/svenska/mynt_till_ara_och_minne.pdf#page=18",
+          "credit": "Sveriges Riksbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.riksbank.se/globalassets/media/riksbanken/skrifter/sedel--och-myntksrifter/svenska/mynt_till_ara_och_minne.pdf#page=18",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km838-reverse.jpg",
+          "terms_url": "https://www.riksbank.se/globalassets/media/riksbanken/skrifter/sedel--och-myntksrifter/svenska/mynt_till_ara_och_minne.pdf#page=18",
+          "credit": "Sveriges Riksbank",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "5-kronor",
+      "catalog_number": "KM# 839",
+      "fields": {
+        "title": "5 крон · 100 лет конституционной реформе · 1966",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/sweden-5-kronor-1966/?tid=11673",
+        "issue_range": "1966",
+        "metal": "Серебро 400 пробы",
+        "shape": "Круг",
+        "edge": "Узор",
+        "orientation": "Медальное (0°)",
+        "weight_g": "18",
+        "diameter_mm": "34",
+        "thickness_mm": "2.4"
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "5 крон · 100 лет конституционной реформе · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1024000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum13285-916191-suecia-5-kronor-100-aniversario-de-la-reforma-constitucional-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km839-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/13285-5-kronor-100th-anniversary-of-the-constitutional-reform",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum13285-916191-suecia-5-kronor-100-aniversario-de-la-reforma-constitucional-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km839-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/13285-5-kronor-100th-anniversary-of-the-constitutional-reform",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "sweden",
+      "period": "ucoin-89",
+      "currency": "swedish-krona",
+      "denomination": "10-kronor",
+      "catalog_number": "KM# 847",
+      "fields": {
+        "title": "10 крон · 90 лет Густаву VI Адольфу · 1972",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/sweden-10-kronor-1972/?tid=11676",
+        "issue_range": "1972",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "18",
+        "diameter_mm": "32",
+        "thickness_mm": "2.6"
+      },
+      "issues": [
+        {
+          "year": 1972,
+          "mint": "Стокгольм",
+          "variety": "U",
+          "fields": {
+            "title": "10 крон · 90 лет Густаву VI Адольфу · 1972",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum17815-suecia-10-kronor-90-aniversario-del-nacimiento-de-gustav-vi-adolf-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km847-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/17815-10-kronor-90th-anniversary-of-the-birth-of-gustav-vi-adolf",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/suecia/foronum17815-suecia-10-kronor-90-aniversario-del-nacimiento-de-gustav-vi-adolf-sf.webp",
+          "path": "coins/sweden/gustaf-vi-adolf-1950-1973/km847-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/sweden/17815-10-kronor-90th-anniversary-of-the-birth-of-gustav-vi-adolf",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}
