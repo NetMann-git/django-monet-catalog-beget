@@ -1,0 +1,30 @@
+{% extends "admin/base_site.html" %}
+{% block extrahead %}{{ block.super }}{% if busy %}<meta http-equiv="refresh" content="3">{% endif %}{% endblock %}
+{% block breadcrumbs %}<div class="breadcrumbs"><a href="{% url 'admin:index' %}">Администрирование</a> › {{ title }}</div>{% endblock %}
+{% block content %}
+<div style="max-width:760px">
+<h2>Определитель евро · проверка точности</h2>
+<p>Загрузим одобренные фото с Beget и сравним распознавание до и после коррекции фона. Используем все номиналы без OCR. Веса модели останутся прежними.</p>
+{% if busy %}
+<progress aria-label="Идёт проверка"></progress>
+<p role="status">{{ job.message|default:"Идёт другая проверка…" }}</p>
+<p>Страница обновится автоматически. Оставьте локальный сервер включённым.</p>
+{% else %}
+{% if job.error %}<p class="errornote">{{ job.error }}</p>{% endif %}
+<form method="post">{% csrf_token %}
+<button type="submit" class="button default" style="padding:12px 18px;font-size:15px">Получить фото и проверить точность</button>
+</form>
+{% if job.rows %}
+<h2>Результат · {{ job.finished|date:"d.m.Y H:i" }}</h2>
+<p>Загружено фото — {{ job.count }} · Разных эталонов — {{ job.types }} · Исключено повторов — {{ job.repeats }}</p>
+<div style="overflow:auto"><table style="width:100%">
+<thead><tr><th>Правильный ответ</th><th>До обработки</th><th>После обработки</th><th>Изменение</th></tr></thead>
+<tbody>{% for row in job.rows %}<tr><th>{% if row.k == '1' %}На первом месте{% else %}В первой пятёрке{% endif %}</th><td>{{ row.before }}</td><td>{{ row.after }}</td><td>{{ row.delta }}</td></tr>{% endfor %}</tbody>
+</table></div>
+{% if job.small %}<p><strong>Пробный результат.</strong> Слишком мало снимков или разных типов для общей оценки.</p>{% endif %}
+{% endif %}
+{% endif %}
+<p>Сравниваем сохранённый снимок с его копией. У новых фото фон уже мог быть исправлен при отправке.</p>
+<p>Временные файлы удаляются после проверки. Итог доступен до следующего запуска проверки или перезапуска локального сервера.</p>
+</div>
+{% endblock %}

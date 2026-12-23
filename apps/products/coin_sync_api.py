@@ -92,6 +92,9 @@ def endpoint(request):
     try:
         data = json.loads(request.body, object_pairs_hook=unique_keys)
         action = data["action"]
+        if action in ("training_index", "training_batch"):
+            from .euro_training_sync import api
+            return reply(**api(user, data))
         if action == "helper_index":
             from .coin_sync_helpers import index
             require(data["username"] == user.get_username(), "Другой владелец помощников.")

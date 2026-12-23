@@ -19,6 +19,15 @@ class EuroTrainingPhotoAdmin(admin.ModelAdmin):
     list_select_related = ("coin__denomination__currency_system__period__country",)
     actions = None
 
+    def get_urls(self):
+        from django.conf import settings
+        from django.urls import path
+        urls = super().get_urls()
+        if getattr(settings, 'MOONETA_SYNC_CLIENT_DIR', None):
+            from .euro_training_panel import panel
+            urls.insert(0, path('check/', self.admin_site.admin_view(panel), name='euro_training_check'))
+        return urls
+
     def has_add_permission(self, request):
         return False
 
