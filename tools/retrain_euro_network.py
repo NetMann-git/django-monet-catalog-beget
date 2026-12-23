@@ -1,0 +1,189 @@
+"""Offline fine-tuning of the MOONeta pair classifier from a trusted step 362 export."""
+import argparse
+import base64
+import hashlib
+import io
+import json
+from pathlib import Path
+import re
+from zipfile import ZipFile, BadZipFile
+
+import numpy as np
+from PIL import Image
+from playwright.sync_api import sync_playwright, Error
+
+HERE = Path(__file__).resolve().parent
+JS = HERE.parent / 'apps/products/static/products/js'
+WEIGHTS = JS / 'euro-network.js'
+SHAPES = dict(mean=(20,), std=(20,), w=(16, 20), b=(16,), v=(16,), c=(1,))
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def validate(model):
+    for key, shape in SHAPES.items():
+        a = np.asarray(model[key], dtype=float)
+        if a.shape != shape or not np.isfinite(a).all() or (key == 'std' and a.min() <= 0):
+            raise ValueError('Неверные веса ' + key)
+    if model['version'] != 1:
+        raise ValueError('Нужны веса версии 1')
+    return model
+
+
+def fit(model, samples):
+    # One positive and four hard negatives per query. Balance both classes.
+    x = (np.asarray(samples, dtype=float).reshape(-1, 20) - model['mean']) / model['std']
+    y = (np.arange(len(x)) % 5 == 0).astype(float)
+    if not np.isfinite(x).all():
+        raise ValueError('Повреждены признаки')
+    keys = 'wbvc'
+    initial = [np.array(model[k], dtype=float) for k in keys]
+    params = [p.copy() for p in initial]
+    for _ in range(40):
+        w, b, v, c = params
+        hidden = np.tanh(x @ w.T + b)
+        prob = 1 / (1 + np.exp(-np.clip(hidden @ v + c, -40, 40)))
+        delta = (prob - y) * np.where(y, .5, .125) / len(samples)
+        dz = delta[:, None] * v * (1 - hidden**2)
+        grads = (dz.T @ x, dz.sum(0), hidden.T @ delta, delta.sum())
+        for p, original, grad in zip(params, initial, grads):
+            p -= .025 * (grad + .1 * (p - original))
+    return validate({**model, **{k: p.tolist() for k, p in zip(keys, params)}})
+
+
+def read_member(z, name, limit):
+    if name not in z.namelist() or not 0 < z.getinfo(name).file_size <= limit:
+        raise ValueError('Проверьте размер и наличие ' + name)
+    return z.read(name)
+
+
+def split(z, rows):
+    labels = json.loads(read_member(z, 'labels.json', 16_000_000))
+    if not isinstance(labels, list) or len(z.namelist()) != len(set(z.namelist())):
+        raise ValueError('Некорректный архив')
+    lookup, vectors, ids = {}, [], {}
+    for r in rows:
+        sig = r['signature']
+        if len(base64.b64decode(sig, validate=True)) != 1440:
+            raise ValueError('Повреждён индекс')
+        if sig not in ids:
+            ids[sig] = len(vectors)
+            vectors.append(r)
+        key = (r['country'], r['title'], '2' if r['jubilee'] else '1')
+        lookup.setdefault(key, set()).add(ids[sig])
+    if len(vectors) < 6:
+        raise ValueError('Нужно не менее 6 разных эталонов')
+    train, test, seen = [], [], {}
+    for label in labels:
+        name = label['file']
+        if (not re.fullmatch(r'photos/[0-9]+\.jpg', name)
+                or label['consent'] != 'mooneta-euro-362-v1' or label.get('approved', True) is not True):
+            raise ValueError('Проверьте согласие и формат выгрузки шага 362')
+        matches = lookup.get((label['country'], label['title'], str(label['category'])), set())
+        if len(matches) != 1:
+            raise ValueError(f'{name}: нет однозначного соответствия в индексе. Проверьте каталог.')
+        target = next(iter(matches))
+        unit = re.fullmatch(r'(1|2|5|10|20|50)[\s-]*(евро|euro|(?:евро)?цент(?:а|ов)?|(?:euro)?cents?)',
+                            label['denomination'].strip().casefold())
+        if not unit or int(unit[1]) * (100 if unit[2] in ('евро', 'euro') else 1) != vectors[target]['unit']:
+            raise ValueError('Проверьте номинал ' + name)
+        blob = read_member(z, name, 2_000_000)
+        with Image.open(io.BytesIO(blob), formats=['JPEG']) as photo:
+            if photo.format != 'JPEG' or photo.size != (768, 768):
+                raise ValueError('Нужен JPEG 768×768 ' + name)
+            fingerprint = digest(photo.convert('RGB').tobytes())
+        if fingerprint in seen:
+            if seen[fingerprint] != target:
+                raise ValueError('Одно фото размечено по-разному ' + name)
+            continue
+        seen[fingerprint] = target
+        # A fixed bucket keeps an unchanged reference on the same side in later runs.
+        group = digest(vectors[target]['signature'].encode())
+        (test if int(group, 16) % 5 == 0 else train).append((name, target))
+    counts = [len(set(i for _, i in part)) for part in (train, test)]
+    if counts[0] < 2 or counts[1] < 1:
+        raise ValueError(f'Недостаточно разных эталонов. Обучение {counts[0]}/2, контроль {counts[1]}/1.'
+                         ' Добавьте одобренные фото других типов.')
+    return vectors, train, test, len(labels) - len(seen)
+
+
+def prepare(page, model, refs):
+    page.set_content('<div id="em"></div><select id="em-unit"></select><input id="em-network">')
+    page.evaluate('m => {window.euroWeights=m}', model)
+    page.add_script_tag(content=(JS / 'euro-capture.js').read_text('utf8'))
+    code = (JS / 'euro-match.js').read_text('utf8')
+    marker = '  function confidence(scores)'
+    normalization = 'for(let j=0;j<inputs.length;j++)'
+    for token in (marker, 'function neuralScore(item)', normalization):
+        if code.count(token) != 1:
+            raise ValueError('Изменился код определителя. Проверьте совместимость.')
+    code = code.split(marker)[0].replace('function neuralScore(item)', 'function neuralScore(item, raw=false)')
+    code = code.replace(normalization, 'if(raw) return Array.from(inputs);\n    ' + normalization)
+    page.add_script_tag(content=code + (HERE / 'euro_bench.js').read_text('utf8') + '\n})();')
+    page.evaluate('s=>loadFaces(s)', [r['signature'] for r in refs])
+
+
+def run(args):
+    out = args.output.resolve()
+    if out.exists() or out.is_relative_to(HERE.parent):
+        raise ValueError('Укажите новую папку вне проекта')
+    original = WEIGHTS.read_bytes()
+    model = validate(json.loads(original.decode().split('window.euroWeights = ', 1)[-1].strip().removesuffix(';')))
+    index = args.index.read_bytes()
+    with ZipFile(args.archive) as z, sync_playwright() as pw:
+        refs, train, test, duplicates = split(z, json.loads(index))
+        print(f'Обучение {len(train)}, контроль {len(test)}, повторы {duplicates}', flush=True)
+        browser = pw.chromium.launch(executable_path=args.browser)
+        page = browser.new_page(offline=True)
+        prepare(page, model, refs)
+
+        def measure(name, target, weights=None):
+            print(name, flush=True)
+            data = base64.b64encode(z.read(name)).decode()
+            return page.evaluate('args=>measure(args)', [data, target, weights])
+
+        candidate = fit(model, [measure(*pair) for pair in train])
+        details = []
+        for name, target in test:
+            before, after = measure(name, target, [model, candidate])
+            details.append(dict(file=name, target=target, before=before, after=after))
+        browser.close()
+    scores = {}
+    lines = [f'Обучение {len(train)} · контроль {len(test)} · повторы {duplicates}',
+             'Все номиналы, без OCR. Правильный эталон среди первых вариантов.']
+    for k in (1, 5):
+        a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('before', 'after')]
+        n = len(test)
+        scores[k] = dict(before=a, after=b, total=n)
+        lines.append(f'Топ-{k}   до {a}/{n} ({a/n:.1%}) → после {b}/{n} ({b/n:.1%})   {(b-a)*100/n:+.1f} п.п.')
+    if len(test) < 30 or len(set(i for _, i in test)) < 5:
+        lines.append('Мало контрольных снимков или типов. Только пробный результат.')
+    if any(v['after'] < v['before'] for v in scores.values()):
+        lines.append('Есть ухудшение. Оставьте прежние веса.')
+    elif scores[1]['after'] == scores[1]['before']:
+        lines.append('Роста точности первого ответа нет.')
+    else:
+        lines.append('Первый ответ улучшился на этой выборке. Проверьте на свежих фото.')
+    report = dict(scores=scores, training=train, control=details, duplicates=duplicates,
+                  baseline_sha256=digest(original), index_sha256=digest(index),
+                  references={i: [r['country'], r['title']] for i, r in enumerate(refs)})
+    out.mkdir(parents=True)
+    (out / 'baseline.js').write_bytes(original)
+    (out / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), 'utf8')
+    (out / 'report.txt').write_text('\n'.join(lines), 'utf-8-sig')
+    (out / 'euro-network.js').write_text('// MOONeta 363\nwindow.euroWeights = ' + json.dumps(candidate) + ';\n', 'utf8')
+    print(*lines, out, sep='\n')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--archive', type=Path, required=True)
+    parser.add_argument('--index', type=Path, default=HERE.parent / 'media/euro-faces-v1.json')
+    parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--browser', help='Путь к установленному Chromium или Edge')
+    try:
+        run(parser.parse_args())
+    except (Error, BadZipFile, ValueError, KeyError, TypeError, OSError, RuntimeError) as exc:
+        parser.error(str(exc))
