@@ -7,6 +7,8 @@
 {% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block coin_search %}{% endblock %}
 {% block extra_head %}
+<link rel="stylesheet" href="{% static 'products/css/euro-training.css' %}?v=362">
+<script defer src="{% static 'products/js/euro-training.js' %}?v=362"></script>
 <script defer src="{% static 'products/js/euro-network.js' %}?v=361"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-ocr.css' %}?v=360">
 <script defer src="{% static 'products/ocr360/tesseract.min.js' %}"></script>
@@ -16,14 +18,14 @@
 <link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=361">
 <script defer src="{% static 'products/js/euro-match.js' %}?v=361"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=358">
-<script defer src="{% static 'products/js/euro-compare.js' %}?v=358"></script>
+<script defer src="{% static 'products/js/euro-compare.js' %}?v=362"></script>
 {% if guest_mode %}
 <link rel="stylesheet" href="{% static 'products/css/helper-euro.css' %}?v=351">
 <script defer src="{% static 'products/js/helper-euro.js' %}?v=355"></script>
 {% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=355">
-<script defer src="{% static 'products/js/euro-finder.js' %}?v=360"></script>
+<script defer src="{% static 'products/js/euro-finder.js' %}?v=362"></script>
 {% endblock %}
 {% block content %}
 <div id="ef-message" role="status" style="position:sticky;top:6rem;z-index:2;background:white;text-align:center"></div>
@@ -59,7 +61,7 @@
 <button type="button" data-part="country">Страна</button>
 <button type="button" data-part="mint">Двор</button>
 </details>
-<div role="status">При первом чтении браузер загрузит модуль распознавания. Фото остаётся на устройстве.</div>
+<div role="status">При первом чтении браузер загрузит модуль распознавания. Чтение выполняется на устройстве.</div>
 <div class="eo-fields">
 <label>Год выпуска<input data-field="year" inputmode="numeric" maxlength="4" placeholder="2006"></label>
 <label>Обозначение страны<input data-field="country" maxlength="32" placeholder="RF, ESPAÑA"></label>
@@ -144,6 +146,7 @@
 <article class="ef-card" data-type="{{ card.types.0.pk }}">
 {% if card.face %}<a class="ef-photo" href="{{ card.face.url }}" aria-label="Увеличить · {{ card.country.name }} · {{ card.period }}"><img src="{{ card.face.url }}" alt="{{ card.country.name }} · {{ label }}"{% if forloop.counter > 8 %} loading="lazy"{% endif %}></a>{% else %}<div class="ef-placeholder">Нет фото в каталоге</div>{% endif %}
 <div class="ef-caption">
+{% for coin in card.types %}<span hidden data-training-url="{% url 'euro_training_submit' coin.pk %}">{{ card.country.name }} · {{ label }} · {{ coin.title }} · {{ coin.issue_range }} {{ coin.catalog_number }}</span>{% endfor %}
 <h2>{% if card.flag %}<img src="{% static 'products/flags/' %}{{ card.flag }}.png" alt="" width="22">{% endif %}{{ card.country.name }}</h2>
 <strong>{{ card.period }}</strong>
 {% if commemorative %}<p class="ef-theme">{{ card.types.0.title }}</p>{% endif %}
@@ -183,6 +186,7 @@
 </div>
 {% include 'coins/_euro_camera.html' %}
 <div class="ef-info"></div>
+{% include 'coins/_euro_training.html' %}
 </dialog>
 </div>
 {% endif %}

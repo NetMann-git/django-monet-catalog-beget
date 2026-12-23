@@ -11,6 +11,7 @@ from .period_urls import PeriodConverter, legacy_period
 from apps.home.coin_home import coin_home
 from apps.products import coin_collection, coin_directory
 from apps.products import coin_helpers
+from apps.products import euro_training
 from apps.products.euro_finder import finder as euro_finder
 from apps.products import helper_orders
 from apps.products import coin_guides
@@ -34,6 +35,7 @@ urlpatterns = [
     path('', coin_home, name='home'),
     path('coins/', coin_directory.index, name='coin_directory'),
     path('coins/euro-finder/', euro_finder, name='euro_finder'),
+    path('coins/euro-finder/training/<int:pk>/', euro_training.submit, name='euro_training_submit'),
     path('coins/search/', coin_directory.search, name='coin_search'),
     path('coins/type/<int:pk>/details/', coin_directory.type_detail, name='coin_type'),
     path('coins/collection/', coin_collection.index, name='coin_collection'),

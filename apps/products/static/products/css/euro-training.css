@@ -1,0 +1,9 @@
+.et-share{margin-top:16px;text-align:left;background:#f4f6ed;border:1px solid #d5dacb;border-radius:14px;padding:12px;font-size:15px}
+.et-share summary{font-weight:650;cursor:pointer;color:#155b54;padding:6px}
+.et-share canvas{display:block;width:min(100%,290px);height:auto;margin:auto}
+.et-share label{display:block;margin:12px 0}
+.et-share select{display:block;width:100%;margin-top:5px}
+.et-share input{width:18px;height:18px;vertical-align:middle;accent-color:#155b54}
+.et-share button{width:100%}
+.et-share button:disabled{opacity:.55;cursor:default}
+.et-share [role=status]{font-weight:600}

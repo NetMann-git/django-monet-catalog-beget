@@ -7,6 +7,7 @@
   function position() {
     const v = viewer();
     if (!v) return;
+    document.dispatchEvent(new CustomEvent('euro:position',{detail:{x,y,angle,zoom}}));
     v.querySelector('.ec-frame img').style.transform =
       `translate(${x}%,${y}%) rotate(${angle}deg) scale(${zoom})`;
     v.querySelector('[data-zoom]').value = zoom;
@@ -29,8 +30,8 @@
     });
     panel.querySelector('.ec-preview').hidden = !photo;
     panel.querySelector('.ec-hint').textContent = photo
-      ? 'Нажмите на фото выпуска в каталоге, чтобы сравнить. Снимок виден только в этой вкладке.'
-      : 'Снимите сторону с рисунком. Поиск начнётся автоматически. Фото не отправляется на сервер.';
+      ? 'Нажмите на фото выпуска в каталоге, чтобы сравнить. Отправка для обучения — только по вашему согласию.'
+      : 'Снимите сторону с рисунком. Поиск начнётся автоматически. Распознавание выполняется на устройстве.';
     document.querySelectorAll('.ec-preview,.ec-frame img').forEach(img => {
       if (photo) img.src = photo;
       else img.removeAttribute('src');

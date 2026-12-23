@@ -17,3 +17,4 @@ from .coin import CoinCollectionPreset, CoinIssue, CoinIssueWish, CoinSpecimen, 
 from .coin_hierarchy import Continent, Country, CurrencySystem, Denomination, Period
 
 from .coin_helper import CoinHelper, HelperHold, HelperGoal, HelperReceipt, CoinPhotoGuide, CoinQuestion
+from .euro_training import EuroTrainingPhoto

@@ -27,6 +27,7 @@
       viewer.querySelector('.ef-info').replaceChildren(active.nextElementSibling.cloneNode(true));
       if (!viewer.open) viewer.showModal();
       viewer.scrollTop = 0;
+      document.dispatchEvent(new Event('euro:reference'));
     }
     document.querySelectorAll('.ef-photo').forEach(link => link.onclick = event => {
       event.preventDefault();
