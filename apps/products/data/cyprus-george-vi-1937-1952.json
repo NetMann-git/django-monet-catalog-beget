@@ -1,0 +1,769 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "half-piastre",
+      "catalog_number": "KM# 22",
+      "fields": {
+        "title": "½ пиастра · 1938",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-2-piastres-1938/?tid=62377",
+        "issue_range": "1938",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.5",
+        "diameter_mm": "19.4",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1938",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1080000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/1-2-piastre-george-vi-1938-cyprus-o-51277.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km22-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-2-piastre-george-vi-km-22-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/1-2-piastre-george-vi-1938-cyprus-r-51277.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km22-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-2-piastre-george-vi-km-22-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "half-piastre",
+      "catalog_number": "KM# 22a",
+      "fields": {
+        "title": "½ пиастра · 1942–1945",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-2-piastres-1942-1945/?tid=62378",
+        "issue_range": "1942–1945",
+        "metal": "Бронза",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.5",
+        "diameter_mm": "19.4",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1945,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1945",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1080000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1944",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2160000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1943",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1620000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1942",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1080000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum20203-482931-chipre-12-piastre-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km22a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/20203-12-piastre-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum20203-482931-chipre-12-piastre-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km22a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/20203-12-piastre-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "half-piastre",
+      "catalog_number": "KM# 29",
+      "fields": {
+        "title": "½ пиастра · 1949",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-2-piastres-1949/?tid=62382",
+        "issue_range": "1949",
+        "metal": "Бронза",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.5",
+        "diameter_mm": "19.4",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1080000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum16897-412788-chipre-12-piastre-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km29-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/16897-12-piastre-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum16897-412788-chipre-12-piastre-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km29-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/16897-12-piastre-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "1-piastre",
+      "catalog_number": "KM# 23",
+      "fields": {
+        "title": "1 пиастр · 1938",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-piastre-1938/?tid=62383",
+        "issue_range": "1938",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.1",
+        "diameter_mm": "23",
+        "thickness_mm": "1.75"
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1938",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2700000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum10381-716717-chipre-1-piastre-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km23-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/10381-1-piastre-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum10381-716717-chipre-1-piastre-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km23-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/10381-1-piastre-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "1-piastre",
+      "catalog_number": "KM# 23a",
+      "fields": {
+        "title": "1 пиастр · 1942–1946",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-piastre-1942-1946/?tid=62384",
+        "issue_range": "1942–1946",
+        "metal": "Бронза",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.22",
+        "diameter_mm": "23",
+        "thickness_mm": "1.72"
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1946",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1080000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1945",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1080000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1944",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3240000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1943",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2520000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1942",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1260000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum10254-752065-chipre-1-piastre-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km23a-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/10254-1-piastre-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum10254-752065-chipre-1-piastre-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km23a-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/10254-1-piastre-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "1-piastre",
+      "catalog_number": "KM# 30",
+      "fields": {
+        "title": "1 пиастр · 1949",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-piastre-1949/?tid=62389",
+        "issue_range": "1949",
+        "metal": "Бронза",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.18",
+        "diameter_mm": "23",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1080000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/piastre-george-vi-1949-cyprus-o-51278.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km30-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-piastre-george-vi-km-30-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/piastre-george-vi-1949-cyprus-r-51278.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km30-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-piastre-george-vi-km-30-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "4-half-piastres",
+      "catalog_number": "KM# 24",
+      "fields": {
+        "title": "4½ пиастра · 1938",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-4-1-2-piastres-1938/?tid=62390",
+        "issue_range": "1938",
+        "metal": "Серебро 925 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.83",
+        "diameter_mm": "19.5",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "4½ пиастра · 1938",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 192000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/4-1-2-piastres-george-vi-1938-cyprus-o-51287.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km24-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-4-1-2-piastres-george-vi-km-24-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/4-1-2-piastres-george-vi-1938-cyprus-r-51287.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km24-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-4-1-2-piastres-george-vi-km-24-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "9-piastres",
+      "catalog_number": "KM# 25",
+      "fields": {
+        "title": "9 пиастров · 1938–1940",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-9-piastres-1938-1940/?tid=62391",
+        "issue_range": "1938–1940",
+        "metal": "Серебро 925 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.66",
+        "diameter_mm": "23.7",
+        "thickness_mm": "1.7"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "9 пиастров · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 800000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "9 пиастров · 1938",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 504000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/nine-piastres-george-vi-1938-cyprus-o-51283.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km25-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-nine-piastres-george-vi-km-25-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/nine-piastres-george-vi-1938-cyprus-r-51283.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km25-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-nine-piastres-george-vi-km-25-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 27",
+      "fields": {
+        "title": "1 шиллинг · 1947",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-shilling-1947/?tid=62393",
+        "issue_range": "1947",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.63",
+        "diameter_mm": "23.7",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1947,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 шиллинг · 1947",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1440000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum13016-504417-chipre-1-shilling-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km27-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/13016-1-shilling-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/chipre/foronum13016-504417-chipre-1-shilling-george-vi-sf.webp",
+          "path": "coins/cyprus/george-vi-1937-1952/km27-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/cyprus/13016-1-shilling-george-vi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "1-shilling",
+      "catalog_number": "KM# 31",
+      "fields": {
+        "title": "1 шиллинг · 1949",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-shilling-1949/?tid=62394",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.63",
+        "diameter_mm": "23.7",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 шиллинг · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1440000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/shilling-george-vi-1949-cyprus-o-51281.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km31-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-shilling-george-vi-km-31-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/shilling-george-vi-1949-cyprus-r-51281.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km31-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-shilling-george-vi-km-31-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "18-piastres",
+      "catalog_number": "KM# 26",
+      "fields": {
+        "title": "18 пиастров · 1938–1940",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-18-piastres-1938-1940/?tid=62395",
+        "issue_range": "1938–1940",
+        "metal": "Серебро 925 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "11.31",
+        "diameter_mm": "30.1",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "18 пиастров · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "18 пиастров · 1938",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 200000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/eighteen-piastres-george-vi-1938-cyprus-o-51297.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km26-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-3-oz-silver-eighteen-piastres-george-vi-km-26-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/eighteen-piastres-george-vi-1938-cyprus-r-51297.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km26-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-3-oz-silver-eighteen-piastres-george-vi-km-26-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "2-shillings",
+      "catalog_number": "KM# 28",
+      "fields": {
+        "title": "2 шиллинга · 1947",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-2-shillings-1947/?tid=62397",
+        "issue_range": "1947",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "11.31",
+        "diameter_mm": "28.3",
+        "thickness_mm": "2.3"
+      },
+      "issues": [
+        {
+          "year": 1947,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "2 шиллинга · 1947",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 720000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/two-shillings-george-vi-1947-cyprus-o-51296.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km28-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-two-shillings-george-vi-km-28-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/two-shillings-george-vi-1947-cyprus-r-51296.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km28-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-two-shillings-george-vi-km-28-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-541",
+      "currency": "cypriot-shilling",
+      "denomination": "2-shillings",
+      "catalog_number": "KM# 32",
+      "fields": {
+        "title": "2 шиллинга · 1949",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-2-shillings-1949/?tid=62398",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "11.31",
+        "diameter_mm": "28.3",
+        "thickness_mm": "2.3"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "2 шиллинга · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 720000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/two-shillings-george-vi-1949-cyprus-o-51295.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km32-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-two-shillings-george-vi-km-32-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/two-shillings-george-vi-1949-cyprus-r-51295.jpg",
+          "path": "coins/cyprus/george-vi-1937-1952/km32-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-two-shillings-george-vi-km-32-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}

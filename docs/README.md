@@ -1186,3 +1186,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/cyprus/coin-353/ добавлены 5 регулярных типов, 7 записей о выпусках и 10 фотографий.
 
 Данные в apps/products/data/cyprus-elizabeth-ii-1955-1957.json, фотографии в media/coins/cyprus/elizabeth-ii-1955-1957/.
+
+## Шаг 335 · Кипр › Король Георг VI › 1937–1952
+
+В разделе /coins/cyprus/coin-541/ добавлены 13 регулярных типов, 22 выпуска и 26 фотографий.
+
+Данные в apps/products/data/cyprus-george-vi-1937-1952.json, фотографии в media/coins/cyprus/george-vi-1937-1952/.
