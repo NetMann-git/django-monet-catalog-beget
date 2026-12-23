@@ -1222,3 +1222,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/portugal/coin-232/ добавлены 26 регулярных и 9 юбилейных типов, 201 выпуск и 70 фотографий.
 
 Данные в apps/products/data/portugal-republic-1910-1969.json, фотографии в media/coins/portugal/republic-1910-1969/.
+
+## Шаг 341 · Швеция › Король Карл XVI Густав › 1975–2020
+
+В разделе /coins/sweden/coin-40/ добавлены 15 регулярных и 6 юбилейных типов, 167 выпусков и 42 фотографии.
+
+Данные в apps/products/data/sweden-carl-xvi-gustaf-1975-2020.json, фотографии в media/coins/sweden/carl-xvi-gustaf-1975-2020/.
