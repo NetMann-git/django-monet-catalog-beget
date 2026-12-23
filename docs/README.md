@@ -1210,3 +1210,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/portugal/coin-126/ добавлены 7 регулярных и 64 юбилейных типа, 167 выпусков и 142 фотографии.
 
 Данные в apps/products/data/portugal-republic-1986-2001.json, фотографии в media/coins/portugal/republic-1986-2001/.
+
+## Шаг 339 · Португалия › Португальская Республика › 1969–1986
+
+В разделе /coins/portugal/coin-132/ добавлены 10 регулярных и 20 юбилейных типов, 115 выпусков и 60 фотографий.
+
+Данные в apps/products/data/portugal-republic-1969-1986.json, фотографии в media/coins/portugal/republic-1969-1986/.
