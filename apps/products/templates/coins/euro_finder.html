@@ -7,10 +7,13 @@
 {% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block coin_search %}{% endblock %}
 {% block extra_head %}
+<link rel="stylesheet" href="{% static 'products/css/euro-ocr.css' %}?v=360">
+<script defer src="{% static 'products/ocr360/tesseract.min.js' %}"></script>
+<script defer src="{% static 'products/js/euro-ocr.js' %}?v=360"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-capture.css' %}?v=358">
 <script defer src="{% static 'products/js/euro-capture.js' %}?v=358"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=359">
-<script defer src="{% static 'products/js/euro-match.js' %}?v=359"></script>
+<script defer src="{% static 'products/js/euro-match.js' %}?v=360"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=358">
 <script defer src="{% static 'products/js/euro-compare.js' %}?v=358"></script>
 {% if guest_mode %}
@@ -19,7 +22,7 @@
 {% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=355">
-<script defer src="{% static 'products/js/euro-finder.js' %}?v=358"></script>
+<script defer src="{% static 'products/js/euro-finder.js' %}?v=360"></script>
 {% endblock %}
 {% block content %}
 <div id="ef-message" role="status" style="position:sticky;top:6rem;z-index:2;background:white;text-align:center"></div>
@@ -43,6 +46,27 @@
 {% get_media_prefix as media_root %}
 <section id="em" data-index="{{ media_root }}euro-faces-v1.json" hidden>
 <div id="ev-result" hidden><canvas width="240" height="240"></canvas><div><b>После обработки</b><p></p></div></div>
+<section id="eo" data-base="{% static 'products/ocr360/worker.min.js' %}">
+<strong>Надписи на монете</strong>
+<button type="button" data-read>Прочитать надписи</button>
+<details><summary>Выделить год, страну или знак двора</summary>
+<small>Поверните фото. Проведите по снимку от одного угла надписи до другого, затем выберите, что прочитать.</small>
+<canvas width="600" height="600" aria-label="Область надписи"></canvas>
+<label>Поворот <input type="range" min="-180" max="180" value="0"></label>
+<button type="button" data-part="year">Год</button>
+<button type="button" data-part="country">Страна</button>
+<button type="button" data-part="mint">Двор</button>
+</details>
+<div role="status">При первом чтении браузер загрузит модуль распознавания. Фото остаётся на устройстве.</div>
+<div class="eo-fields">
+<label>Год выпуска<input data-field="year" inputmode="numeric" maxlength="4" placeholder="2006"></label>
+<label>Обозначение страны<input data-field="country" maxlength="32" placeholder="RF, ESPAÑA"></label>
+<label>Знак двора<input data-field="mint" maxlength="8" placeholder="A, D, F, G, J"></label>
+</div>
+<button type="button" data-apply>Учесть при поиске</button>
+<button type="button" data-clear>Только рисунок</button>
+<small>Сверьте подсказки с монетой. Читаются цифры и латиница. Символы без букв проверьте вручную.</small>
+</section>
 <strong>Похожие монеты</strong>
 <button type="button" id="em-retry">Найти снова</button>
 <div class="em-confidence" aria-live="polite"></div>

@@ -215,12 +215,14 @@
     if (new URL(location.href).searchParams.get('mode') === 'euro') url.searchParams.set('mode','euro');
     url.searchParams.set('value',row.unit);
     url.searchParams.set('country',row.country);
+    if (row.matchedYear) url.searchParams.set('year',row.matchedYear);
     if (row.jubilee) url.searchParams.set('kind','jubilee');
     const task = load(url);
     const request = pending;
     await task;
     if (request !== pending || message.textContent) return;
-    const link = content.querySelector('[data-type="'+Number(row.id)+'"] .ef-photo');
+    const link = content.querySelector('[data-type="'+Number(row.id)+'"] .ef-photo') ||
+      [...content.querySelectorAll('.ef-photo')].find(a=>a.getAttribute('href')===row.url);
     if (link) link.click();
     else message.textContent = 'Эталон изменился. Проверьте варианты ниже.';
   });

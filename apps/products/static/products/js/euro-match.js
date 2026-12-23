@@ -201,7 +201,31 @@
       return 'Высокая уверенность. Сверьте первый вариант.';
     return 'Средняя уверенность. Сравните первые варианты.';
   }
-  function show(row) {
+  let hints={};
+  const normalize=s=>s.toUpperCase().normalize('NFD').replace(/[^A-Z0-9]/g,'');
+  function evidence(row) {
+    const {year,country,mint}=hints;
+    const issues=row.issues||{}, years=Object.keys(issues);
+    const labels=[];
+    let bonus=0;
+    if(country) {
+      const codes=(row.marks||'').split('·').map(normalize);
+      const extras={germany:['D','DEUTSCHLAND'],italy:['ITALIA'],belgium:['BE'],finland:['FI']};
+      codes.push(...(extras[row.country]||[]));
+      if(codes.some(c=>c===country || (country.length>=4 && c.includes(country)))) {
+        bonus+=.12;labels.push('Страна · '+country);
+      }
+    }
+    const exact=year && Object.hasOwn(issues,year);
+    if(exact) {bonus+=.07;labels.push(year);}
+    else if(year && years.length) bonus-=.045;
+    const mints=(year?(issues[year]||[]):Object.values(issues).flat());
+    if(mint && mints.some(m=>normalize(m.split(/[ —–-]/)[0])===mint)) {
+      bonus+=.04;labels.push('Двор · '+mint);
+    }
+    return {bonus,labels,exact:exact?year:''};
+  }
+  function show(row,info) {
     const button=document.createElement('button');
     button.type='button';
     const img=new Image();
@@ -210,7 +234,13 @@
     const title=document.createElement('b');
     title.textContent=row.name+' · '+row.label;
     button.append(img,title,document.createTextNode([row.title,row.years].filter(Boolean).join(' · ')));
-    button.onclick=()=>document.dispatchEvent(new CustomEvent('euro:choose',{detail:row}));
+    if(info.labels.length) {
+      const note=document.createElement('span');
+      note.className='eo-note';
+      note.textContent=info.labels.join(' · ');
+      button.append(note);
+    }
+    button.onclick=()=>document.dispatchEvent(new CustomEvent('euro:choose',{detail:{...row,matchedYear:info.exact}}));
     list.append(button);
   }
   async function search(img) {
@@ -265,9 +295,9 @@
           if(ticket!==version) return;
           status.textContent='Сравниваем с каталогом · '+i+' из '+pool.length;
         }
-        aligned.push({row:pool[i],...align(pool[i].vector,queries)});
+        aligned.push({row:pool[i],info:evidence(pool[i]),...align(pool[i].vector,queries)});
       }
-      const scores=aligned.sort((a,b)=>b.base-a.base).slice(0,32);
+      const scores=aligned.sort((a,b)=>(b.base+b.info.bonus)-(a.base+a.info.bonus)).slice(0,32);
       for(let i=0;i<scores.length;i++) {
         if(i%6===0) {
           await new Promise(resolve=>setTimeout(resolve,0));
@@ -276,10 +306,16 @@
         }
         refine(scores[i]);
       }
-      scores.sort((a,b)=>b.score-a.score);
+      for(const item of scores) item.rank=item.score+item.info.bonus;
+      scores.sort((a,b)=>b.rank-a.rank);
       verdict.textContent=confidence(scores);
       status.textContent='Проверено эталонов: '+pool.length+'. Нажмите на вариант для сравнения.';
-      scores.slice(0,5).forEach(item=>show(item.row));
+      if(Object.values(hints).some(Boolean)) {
+        const any=scores.slice(0,5).some(item=>item.info.labels.length);
+        status.textContent+=any?' Совпадения подписаны на карточках.':' Подтверждённых совпадений по надписям нет.';
+        if(!pool.some(row=>row.issues)) status.textContent+=' Обновите индекс фотографий для сверки надписей.';
+      }
+      scores.slice(0,5).forEach(item=>show(item.row,item.info));
     } catch (err) {
       if(ticket!==version) return;
       status.textContent=['crop','contrast'].includes(err.message)
@@ -287,7 +323,8 @@
         : 'Индекс фотографий недоступен. Можно сравнить вручную.';
     }
   }
-  document.addEventListener('euro:photo',e=>search(e.detail));
+  document.addEventListener('euro:photo',e=>{hints={};search(e.detail);});
+  document.addEventListener('euro:marks',e=>{hints=e.detail;if(current) search(current);});
   document.querySelector('#em-retry').onclick=()=>{ index=null; search(current); };
   document.addEventListener('click', event => {
     if (!event.target.closest('[data-show-matches]')) return;

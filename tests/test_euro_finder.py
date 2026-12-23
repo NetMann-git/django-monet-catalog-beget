@@ -151,6 +151,8 @@ class EuroFinderTests(TestCase):
             rows = json.loads(original)
             self.assertEqual(len(rows), 1)
             self.assertEqual(rows[0]['url'], '/media/old.jpg')
+            self.assertEqual(rows[0]['marks'], 'ESPAÑA')
+            self.assertEqual(set(rows[0]['issues']), {'2001','2003'})
             self.assertEqual(len(base64.b64decode(rows[0]['signature'])), 1440)
             (root/'old.jpg').unlink()
             with self.assertRaises(CommandError):
@@ -180,3 +182,12 @@ class EuroFinderTests(TestCase):
             self.assertEqual(options.count('<option'), 9)
             for unit, name in VALUES.items():
                 self.assertIn(f'<option value="{unit}">{name}</option>', options)
+
+    def test_local_ocr_controls(self):
+        for params in ({}, {"kind":"jubilee"}):
+            page = self.client.get(self.url, params)
+            self.assertContains(page, 'ocr360/tesseract.min.js')
+            self.assertContains(page, 'data-read')
+            for key in ('year', 'country', 'mint'):
+                self.assertContains(page, f'data-field="{key}"')
+                self.assertContains(page, f'data-part="{key}"')

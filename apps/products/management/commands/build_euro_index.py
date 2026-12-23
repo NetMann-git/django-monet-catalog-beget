@@ -14,7 +14,8 @@ from PIL import Image, ImageOps
 
 from ...coin_photos import coin_photos
 from ...euro_finder import cents, VALUES
-from ...models import CoinType
+from ...models import CoinType, CoinIssue
+from ...euro_marks import MARKS
 
 
 def sample(image):
@@ -59,7 +60,12 @@ class Command(BaseCommand):
             category__in=["1","2"]
         ).exclude(denomination__currency_system__period__country__slug="eu").select_related(
             "denomination__currency_system__period__country").order_by("pk")
-        rows, seen, skipped = [], set(), 0
+        rows, seen, skipped = [], {}, 0
+        issues = {}
+        for pk, year, mint in CoinIssue.objects.filter(coin_type__in=coins.order_by()).values_list(
+                "coin_type_id", "year", "mint").order_by():
+            if year:
+                issues.setdefault(pk, {}).setdefault(str(year), set()).add(mint.strip())
         for coin in coins.iterator(chunk_size=100):
             unit = cents(coin.denomination)
             jubilee = coin.category == "2"
@@ -74,6 +80,8 @@ class Command(BaseCommand):
                 continue
             key = (unit, country.pk, coin.pk if jubilee else face["url"])
             if key in seen:
+                for year, mints in issues.get(coin.pk, {}).items():
+                    seen[key]["issues"].setdefault(year, set()).update(mints)
                 continue
             try:
                 if not face["url"].startswith(settings.MEDIA_URL):
@@ -85,10 +93,13 @@ class Command(BaseCommand):
             except (OSError, ValueError, Image.DecompressionBombError):
                 skipped += 1
                 continue
-            seen.add(key)
             rows.append(dict(id=coin.pk, country=country.slug, name=country.name, title=coin.title,
                              label=VALUES[unit], years=coin.issue_range, unit=unit, jubilee=jubilee,
-                             url=face["url"], signature=signature))
+                             url=face["url"], signature=signature, issues=issues.get(coin.pk, {}),
+                             marks=MARKS.get(country.slug, "")))
+            seen[key] = rows[-1]
+        for row in rows:
+            row["issues"] = {y: sorted(mints) for y, mints in sorted(row["issues"].items())}
         if not rows:
             raise CommandError("Нет пригодных фото. Проверьте каталог и MEDIA_ROOT. Индекс не изменён.")
         target = root / "euro-faces-v1.json"
