@@ -1264,3 +1264,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/latvia/coin-48/ добавлено 10 регулярных и 24 юбилейных типа. Выпусков — 55, фотографий — 68.
 
 Данные в apps/products/data/latvia-second-republic-1992-2013.json, фотографии в media/coins/latvia/second-republic-1992-2013/.
+
+## Шаг 348 · Латвия › Первая Республика › 1922–1940
+
+В разделе /coins/latvia/coin-139/ добавлено 12 типов регулярного чекана. Выпусков с учётом дворов — 27, фотографий — 24. Юбилейных типов нет.
+
+Данные в apps/products/data/latvia-first-republic-1922-1940.json, фотографии в media/coins/latvia/first-republic-1922-1940/.

@@ -1,0 +1,760 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "1-santims",
+      "catalog_number": "KM# 1",
+      "fields": {
+        "title": "1 сантим · 1922–1935",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/latvia-1-santims-1922-1935/?tid=18326",
+        "issue_range": "1922–1935",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.65",
+        "diameter_mm": "17",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1935,
+          "mint": "Бирмингем · King’s Norton",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1935",
+            "mintage_note": "Половина общего тиража 5 000 000 по Numista № 2397.",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Бирмингем · Heaton",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1935",
+            "mintage_note": "Половина общего тиража 5 000 000 по Numista № 2397.",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1932",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5000000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Бирмингем · King’s Norton",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1928",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Бирмингем · King’s Norton",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1926",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Ле-Локль",
+          "variety": "HUGUENIN",
+          "fields": {
+            "title": "1 сантим · 1924",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 4990000
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Ле-Локль",
+          "variety": "HUGUENIN",
+          "fields": {
+            "title": "1 сантим · 1922",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9064-861490-letonia-1-santims-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km1-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9064-1-santims",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9064-861490-letonia-1-santims-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km1-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9064-1-santims",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "1-santims",
+      "catalog_number": "KM# 10",
+      "fields": {
+        "title": "1 сантим · 1937–1939",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/latvia-1-santims-1937-1939/?tid=18332",
+        "issue_range": "1937–1939",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.8",
+        "diameter_mm": "17",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рига",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1939",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 3400000
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Рига",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1938",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1900000
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Рига",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1937",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2700000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://bidkit.ams3.digitaloceanspaces.com/272/imgBig/2/38_3.jpg",
+          "path": "coins/latvia/first-republic-1922-1940/km10-obverse.jpg",
+          "terms_url": "https://coinstore.bidinside.com/en/lot/650/latvia-1st-republic-karlis-ulmanis-1936-/",
+          "credit": "Coinstore SIA",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://bidkit.ams3.digitaloceanspaces.com/272/imgBig/2/38_2.jpg",
+          "path": "coins/latvia/first-republic-1922-1940/km10-reverse.jpg",
+          "terms_url": "https://coinstore.bidinside.com/en/lot/650/latvia-1st-republic-karlis-ulmanis-1936-/",
+          "credit": "Coinstore SIA",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "2-santimi",
+      "catalog_number": "KM# 2",
+      "fields": {
+        "title": "2 сантима · 1922–1932",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/latvia-2-santimi-1922-1932/?tid=18335",
+        "issue_range": "1922–1932",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "19.5",
+        "thickness_mm": "0.9"
+      },
+      "issues": [
+        {
+          "year": 1932,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1932",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5000000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Бирмингем · Heaton",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1928",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Бирмингем · Heaton",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1926",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Ле-Локль",
+          "variety": "HUGUENIN",
+          "fields": {
+            "title": "2 сантима · 1922",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9065-854112-letonia-2-santimi-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9065-2-santimi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9065-854112-letonia-2-santimi-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9065-2-santimi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "2-santimi",
+      "catalog_number": "KM# 11.1",
+      "fields": {
+        "title": "2 сантима · 1937",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/latvia-2-santimi-1937/?tid=18339",
+        "issue_range": "1937",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "19",
+        "thickness_mm": "1"
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "Рига",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1937",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_bu": 44600
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://monede.stfp.net/Colectie/MonedeT/Invers/OU08s72af2Y6kDiv8d0PJg.gif",
+          "path": "coins/latvia/first-republic-1922-1940/km11.1-obverse.jpg",
+          "terms_url": "https://monede.stfp.net/Colectie/MonedeT/Europa/latviaE-2-santimi.html",
+          "credit": "STFP",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://monede.stfp.net/Colectie/MonedeT/Imagini/OU08s72af2Y6kDiv8d0PJg.gif",
+          "path": "coins/latvia/first-republic-1922-1940/km11.1-reverse.jpg",
+          "terms_url": "https://monede.stfp.net/Colectie/MonedeT/Europa/latviaE-2-santimi.html",
+          "credit": "STFP",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "2-santimi",
+      "catalog_number": "KM# 11.2",
+      "fields": {
+        "title": "2 сантима · 1938–1939",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/latvia-2-santimi-1938-1939/?tid=18340",
+        "issue_range": "1938–1939",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "19.5",
+        "thickness_mm": "1"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Рига",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1939",
+            "mintage_note": "По uCoin 4 999 940. Numista № 4918 указывает 5 000 000 без отдельной строки за 1938 год.",
+            "mintage_unc": 4999940
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Рига",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1938",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum18674-962141-letonia-2-santimi-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km11.2-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/18674-2-santimi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum18674-962141-letonia-2-santimi-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km11.2-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/18674-2-santimi",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "5-santimi",
+      "catalog_number": "KM# 3",
+      "fields": {
+        "title": "5 сантимов · 1922",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/latvia-5-santimi-1922-1923/?tid=18341",
+        "issue_range": "1922",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3",
+        "diameter_mm": "22",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1922,
+          "mint": "Ле-Локль",
+          "variety": "HUGUENIN",
+          "fields": {
+            "title": "5 сантимов · 1922",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 15000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://katzauction.b-cdn.net/imgs/152/121p_molr12.jpg",
+          "path": "coins/latvia/first-republic-1922-1940/km3-obverse.jpg",
+          "terms_url": "https://katzauction.com/lot/885143",
+          "credit": "Katz Auction",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://katzauction.b-cdn.net/imgs/152/121p_molr12.jpg",
+          "path": "coins/latvia/first-republic-1922-1940/km3-reverse.jpg",
+          "terms_url": "https://katzauction.com/lot/885143",
+          "credit": "Katz Auction",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "10-santimu",
+      "catalog_number": "KM# 4",
+      "fields": {
+        "title": "10 сантимов · 1922",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/latvia-10-santimu-1922/?tid=18342",
+        "issue_range": "1922",
+        "metal": "Никель",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1922,
+          "mint": "Ле-Локль",
+          "variety": "HUGUENIN",
+          "fields": {
+            "title": "10 сантимов · 1922",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 15000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9067-309924-letonia-10-santimu-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km4-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9067-10-santimu",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9067-309924-letonia-10-santimu-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km4-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9067-10-santimu",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "20-santimu",
+      "catalog_number": "KM# 5",
+      "fields": {
+        "title": "20 сантимов · 1922",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/latvia-20-santimu-1922/?tid=18343",
+        "issue_range": "1922",
+        "metal": "Никель",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1922,
+          "mint": "Ле-Локль",
+          "variety": "HUGUENIN",
+          "fields": {
+            "title": "20 сантимов · 1922",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 15000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9068-854598-letonia-20-santimu-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km5-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9068-20-santimu",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9068-854598-letonia-20-santimu-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km5-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9068-20-santimu",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "50-santimu",
+      "catalog_number": "KM# 6",
+      "fields": {
+        "title": "50 сантимов · 1922",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/latvia-50-santimu-1922/?tid=18344",
+        "issue_range": "1922",
+        "metal": "Никель",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6.5",
+        "diameter_mm": "25",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1922,
+          "mint": "Ле-Локль",
+          "variety": "HUGUENIN",
+          "fields": {
+            "title": "50 сантимов · 1922",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 9000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9069-881817-letonia-50-santimu-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km6-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9069-50-santimu",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9069-881817-letonia-50-santimu-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km6-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9069-50-santimu",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "1-lats",
+      "catalog_number": "KM# 7",
+      "fields": {
+        "title": "1 лат · 1924",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/latvia-1-lats-1924/?tid=18345",
+        "issue_range": "1924",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.45"
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 лат · 1924",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 10000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9063-66246-letonia-1-lats-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km7-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9063-1-lats",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9063-66246-letonia-1-lats-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km7-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9063-1-lats",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "2-lati",
+      "catalog_number": "KM# 8",
+      "fields": {
+        "title": "2 лата · 1925–1926",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/latvia-2-lati-1925-1926/?tid=18346",
+        "issue_range": "1925–1926",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "2 лата · 1926",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1114469
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "2 лата · 1925",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 6385531
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9070-109210-letonia-2-lati-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km8-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9070-2-lati",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum9070-109210-letonia-2-lati-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km8-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/9070-2-lati",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "latvia",
+      "period": "ucoin-139",
+      "currency": "latvian-lats",
+      "denomination": "5-latu",
+      "catalog_number": "KM# 9",
+      "fields": {
+        "title": "5 латов · 1929–1932",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/latvia-5-lati-1929-1932/?tid=18348",
+        "issue_range": "1929–1932",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Надпись",
+        "orientation": "Медальное (0°)",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1932,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "5 латов · 1932",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 600000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "5 латов · 1931",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 2000000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "5 латов · 1929",
+            "mintage_note": "Тираж по uCoin.",
+            "mintage_unc": 1000000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum12611-872735-letonia-5-lati-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km9-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/12611-5-lati",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/letonia/foronum12611-872735-letonia-5-lati-sf.webp",
+          "path": "coins/latvia/first-republic-1922-1940/km9-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/latvia/12611-5-lati",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}

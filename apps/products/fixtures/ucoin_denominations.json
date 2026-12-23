@@ -7433,5 +7433,60 @@
         "source": "https://ru.ucoin.net/catalog/?country=estonia&period=100"
       }
     ]
+  },
+  {
+    "country_slug": "latvia",
+    "period_slug": "ucoin-139",
+    "currency": {
+      "slug": "latvian-lats",
+      "name": "Латвийский лат"
+    },
+    "denominations": [
+      {
+        "slug": "1-santims",
+        "name": "1 сантим",
+        "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
+      },
+      {
+        "slug": "2-santimi",
+        "name": "2 сантима",
+        "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
+      },
+      {
+        "slug": "5-santimi",
+        "name": "5 сантимов",
+        "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
+      },
+      {
+        "slug": "10-santimu",
+        "name": "10 сантимов",
+        "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
+      },
+      {
+        "slug": "20-santimu",
+        "name": "20 сантимов",
+        "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
+      },
+      {
+        "slug": "50-santimu",
+        "name": "50 сантимов",
+        "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
+      },
+      {
+        "slug": "1-lats",
+        "name": "1 лат",
+        "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
+      },
+      {
+        "slug": "2-lati",
+        "name": "2 лата",
+        "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
+      },
+      {
+        "slug": "5-latu",
+        "name": "5 латов",
+        "source": "https://ru.ucoin.net/catalog/?country=latvia&period=139"
+      }
+    ]
   }
 ]
