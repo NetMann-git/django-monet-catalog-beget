@@ -410,6 +410,11 @@ class HelperTests(TestCase):
         self.client.post(url, data)
         self.assertEqual(HelperGoal.objects.filter(quantity=0).count(), 2)
 
+    def test_guest_public_euro_finder(self):
+        self.join()
+        self.assertContains(self.guest.get(self.path), reverse("euro_finder"))
+        self.assertNotContains(self.guest.get(reverse("euro_finder")), str(self.helper.public_id))
+
     def test_guest_gallery_sides(self):
         self.join()
         coin = self.issue.coin_type

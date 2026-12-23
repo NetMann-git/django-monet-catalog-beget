@@ -1,0 +1,103 @@
+"""Public visual lookup. No collection or invitation data is queried here."""
+import re
+
+from django.db.models import Prefetch, Q
+from django.shortcuts import render
+from django.views.decorators.http import require_safe
+
+from .coin_flags import COUNTRY_FLAGS
+from .coin_photos import coin_photos, COMBINED_PHOTO_SIDE
+from .models import CoinType, CoinIssue
+
+VALUES = {1: "1 цент", 2: "2 цента", 5: "5 центов", 10: "10 центов",
+          20: "20 центов", 50: "50 центов", 100: "1 евро", 200: "2 евро"}
+
+
+def cents(denom):
+    for text in (denom.name, denom.slug):
+        match = re.fullmatch(r"(1|2|5|10|20|50)[\s-]*(евро|euro|(?:евро)?цент(?:а|ов)?|(?:euro)?cents?)",
+                             text.strip().casefold())
+        if match:
+            return int(match[1]) * (100 if match[2] in ("евро", "euro") else 1)
+    return None
+
+
+def dates(coin):
+    years = {i.year for i in coin.releases if i.year}
+    if not years:
+        span = re.fullmatch(r"\s*(\d{4})(?:\s*[-–—]\s*(\d{4}))?\s*", coin.issue_range)
+        if span:
+            start, end = int(span[1]), int(span[2] or span[1])
+            if 0 <= end - start <= 100:
+                years.update(range(start, end + 1))
+    return years
+
+
+def ranges(years):
+    spans = []
+    for year in sorted(years):
+        if spans and year == spans[-1][1] + 1:
+            spans[-1][1] = year
+        else:
+            spans.append([year, year])
+    return ", ".join(str(a) if a == b else f"{a}–{b}" for a, b in spans)
+
+
+@require_safe
+def finder(request):
+    value = next((v for v in VALUES if str(v) == request.GET.get("value")), None)
+    base = "denomination__currency_system"
+    types = CoinType.objects.filter(
+        Q(denomination__currency_system__slug="euro") |
+        Q(denomination__currency_system__period__name="Европейский союз (Евро)"),
+        category=CoinType.Category.REGULAR,
+    ).exclude(denomination__currency_system__period__country__slug="eu").select_related(
+        base + "__period__country").order_by("pk")
+    if value:
+        types = types.prefetch_related(Prefetch("issues", queryset=CoinIssue.objects.only(
+            "coin_type_id", "year").order_by(), to_attr="releases"))
+    faces, variants, years, countries = {}, [], set(), {}
+    for coin in types:
+        unit = cents(coin.denomination)
+        if unit not in VALUES or (value and unit != value):
+            continue
+        period = coin.denomination.currency_system.period
+        country = period.country
+        sides = {p["side"]: p for p in coin_photos(coin, period)}
+        if not value:
+            if sides.get("reverse"):
+                score = (country.slug == "germany", coin.issue_range[-4:], coin.pk)
+                if unit not in faces or faces[unit][0] < score:
+                    faces[unit] = score, sides["reverse"]
+            continue
+        years_here = dates(coin)
+        years.update(years_here)
+        countries[country.slug] = country.name
+        face = sides.get("obverse") or sides.get(COMBINED_PHOTO_SIDE)
+        variants.append((country, coin, years_here, face))
+    raw_year = request.GET.get("year", "")
+    year = int(raw_year) if re.fullmatch(r"[12][0-9]{3}", raw_year) else None
+    if year:
+        years.add(year)
+    selected = request.GET.get("country", "")
+    if selected not in countries:
+        selected = ""
+    grouped = {}
+    for country, coin, span, face in variants:
+        if (selected and selected != country.slug) or (year and year not in span):
+            continue
+        key = country.pk, face["url"] if face else coin.pk
+        card = grouped.setdefault(key, dict(country=country, flag=COUNTRY_FLAGS.get(country.slug),
+                                            face=face, types=[], years=set()))
+        card["types"].append(coin)
+        card["years"].update(span)
+    for card in grouped.values():
+        card["period"] = ranges(card["years"]) or card["types"][0].issue_range or "Годы не указаны"
+        card["description"] = card["types"][0].obverse_description
+    cards = sorted(grouped.values(), key=lambda c: (c["country"].name.casefold(),
+                   -max(c["years"], default=0), c["types"][0].pk))
+    return render(request, "coins/euro_finder.html", dict(
+        units=[(n, label, faces.get(n, (None, None))[1]) for n, label in VALUES.items()],
+        value=value, label=VALUES.get(value), years=sorted(years, reverse=True), year=year,
+        countries=sorted(countries.items(), key=lambda pair: pair[1]), selected=selected, cards=cards,
+        total=len({c["country"].pk for c in cards}), combined=COMBINED_PHOTO_SIDE))

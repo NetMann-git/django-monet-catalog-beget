@@ -34,6 +34,7 @@
 <a href="{{ request.path }}"{% if not check_mode and not questions and not collected and not trip %} aria-current="page"{% endif %}>Погодовка</a>
 <a href="?mode=check"{% if check_mode %} aria-current="page"{% endif %}>Проверить монету</a>
 </nav>
+<a class="cq-open" href="{% url 'euro_finder' %}" target="_blank" rel="noopener noreferrer"><strong>Какая это страна?</strong><span>Евро по фото ↗</span></a>
 {% if writer and not trip %}<a class="cq-open" href="?mode=trip"><strong>Собираюсь в гости</strong><span>Список →</span></a>{% endif %}
 {% if writer and not collected %}<a class="cq-open" href="?mode=collected"><strong>Что я собрал</strong><span>Итоги →</span></a>{% endif %}
 {% if writer and not questions %}<a class="cq-open" href="?mode=questions"><strong>Не уверен</strong><span>Фото и ответы →</span></a>{% endif %}

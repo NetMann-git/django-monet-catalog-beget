@@ -10,6 +10,7 @@
     <span class="coin-country-list__count">Монет: {{ coin_count }}</span>
   </summary>
   <div class="coin-country-list__body">
+    <p><a href="{% url 'euro_finder' %}">Определить страну по фото монеты →</a></p>
     <h3>Монеты евро по странам и эмитентам</h3>
     <ul class="coin-country-list__periods">
       {% for period in periods %}

@@ -1,0 +1,63 @@
+from django.test import TestCase
+from django.urls import reverse
+
+from apps.products.models import Country, Period, CurrencySystem, Denomination, CoinType, CoinIssue
+from apps.products.euro_finder import cents, VALUES
+
+
+class EuroFinderTests(TestCase):
+    def setUp(self):
+        self.url = reverse("euro_finder")
+        country = Country.objects.create(name="Испания", slug="spain")
+        period = Period.objects.create(country=country, name="Евро", slug="coin-5")
+        self.system = CurrencySystem.objects.create(period=period, name="Евро", slug="euro")
+        self.unit = Denomination.objects.create(currency_system=self.system, name="1 евро", slug="1-euro")
+        self.coin("Первый портрет", "old.jpg", [2001, 2003])
+        self.coin("Новый портрет", "new.jpg", [2015, 2016])
+        self.coin("Юбилейный", "jubilee.jpg", [2015], "2")
+
+    def coin(self, name, img, years, category="1"):
+        coin = CoinType.objects.create(title=name, denomination=self.unit, category=category,
+                                       obverse_image=img, reverse_image="common.jpg")
+        for year in years:
+            CoinIssue.objects.create(coin_type=coin, year=year, title=name)
+        return coin
+
+    def test_public_faces(self):
+        self.assertContains(self.client.get(reverse("coin_directory")), self.url)
+        page = self.client.get(self.url)
+        self.assertContains(page, 'class="ef-pick"', count=8)
+        self.assertContains(page, "common.jpg")
+        self.assertNotContains(page, "old.jpg")
+        for value, label in VALUES.items():
+            self.assertEqual(cents(Denomination(name=label)), value)
+        self.assertIsNone(cents(Denomination(name="1,5 евро", slug="1-5-euro")))
+
+    def test_types_and_filter(self):
+        page = self.client.get(self.url, {"value":100})
+        self.assertContains(page, "old.jpg")
+        self.assertContains(page, "new.jpg")
+        self.assertNotContains(page, "jubilee.jpg")
+        self.assertContains(page, "2001, 2003")
+        self.assertNotContains(self.client.get(self.url, {"value":100, "year":2002}), "old.jpg")
+        page = self.client.get(self.url, {"value":100, "year":2015, "country":"spain"})
+        self.assertNotContains(page, "old.jpg")
+        self.assertContains(page, "Новый портрет")
+        self.assertNotContains(page, "common.jpg")
+        self.assertNotContains(page, "Юбилейный")
+
+    def test_shared_image_combined_and_missing(self):
+        self.coin("Повтор", "old.jpg", [2004])
+        c = self.coin("Обе стороны", "", [])
+        c.catalog_photos = {"obverse_reverse":{"path":"both.jpg"}}
+        c.issue_range = "2007–2009"
+        c.save()
+        self.coin("Нет фото", "", [2017])
+        page = self.client.get(self.url, {"value":100})
+        self.assertContains(page, "old.jpg", count=2)
+        self.assertContains(page, "Нет фото в каталоге")
+        self.assertContains(page, "Обе стороны на одном фото")
+        self.assertContains(self.client.get(self.url, {"value":100,"year":2008}), "both.jpg")
+        self.system.slug = "other"
+        self.system.save()
+        self.assertNotContains(self.client.get(self.url, {"value":100}), "old.jpg")
