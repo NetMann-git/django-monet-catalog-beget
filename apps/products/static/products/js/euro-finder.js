@@ -37,6 +37,7 @@
     controls.querySelector('[data-prev]').onclick = () => show(-1);
     controls.querySelector('[data-next]').onclick = () => show(1);
     viewer.onkeydown = event => {
+      if (event.target.matches("input,select")) return;
       if (event.key === 'ArrowRight') show(1);
       if (event.key === 'ArrowLeft') show(-1);
     };
@@ -126,6 +127,7 @@
       }
       enhance();
       gallery();
+      if (advance) document.dispatchEvent(new Event('euro:next'));
       document.dispatchEvent(new Event('euro:refresh'));
       if (focus) content.querySelector('.ef-filters select[name="'+focus+'"]')?.focus({preventScroll:true});
       message.textContent = '';

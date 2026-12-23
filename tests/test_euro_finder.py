@@ -116,3 +116,15 @@ class EuroFinderTests(TestCase):
 
     def test_jubilee_excludes_other_values(self):
         self.assertFalse(self.client.get(self.url, dict(kind="jubilee")).context["cards"])
+
+    def test_compare_local_controls(self):
+        for params in ({}, {"value":100}, {"kind":"jubilee"}):
+            page = self.client.get(self.url, params)
+            count = 2 if params else 1
+            self.assertContains(page, 'capture="environment"', count=count)
+            self.assertContains(page, 'type="file"', count=count*2)
+            self.assertContains(page, 'euro-compare.js')
+            if params:
+                self.assertContains(page, 'data-zoom')
+                self.assertContains(page, 'data-angle')
+                self.assertContains(page, 'data-align')

@@ -7,16 +7,24 @@
 {% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block coin_search %}{% endblock %}
 {% block extra_head %}
+<link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=356">
+<script defer src="{% static 'products/js/euro-compare.js' %}?v=356"></script>
 {% if guest_mode %}
 <link rel="stylesheet" href="{% static 'products/css/helper-euro.css' %}?v=351">
 <script defer src="{% static 'products/js/helper-euro.js' %}?v=355"></script>
 {% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=355">
-<script defer src="{% static 'products/js/euro-finder.js' %}?v=355"></script>
+<script defer src="{% static 'products/js/euro-finder.js' %}?v=356"></script>
 {% endblock %}
 {% block content %}
 <div id="ef-message" role="status" style="position:sticky;top:6rem;z-index:2;background:white;text-align:center"></div>
+<section class="ec-panel" hidden aria-label="Фото своей монеты">
+<img class="ec-preview" hidden alt="Ваш снимок">
+<div><strong>Сравнить свою монету</strong>
+{% include 'coins/_euro_camera.html' %}
+<small class="ec-hint">Снимите сторону с рисунком. Фото останется в этой вкладке.</small></div>
+</section>
 <div id="ef-sort" hidden>
 <label><input type="checkbox" id="ef-batch"> Разбираю мелочь</label>
 <label hidden><input type="checkbox" id="ef-keep" checked> Сохранить номинал</label>
@@ -111,7 +119,18 @@
 </div>
 <dialog id="ef-view" aria-label="Сравнение монет">
 <div class="ef-controls"><button type="button" data-prev aria-label="Предыдущая">←</button><span aria-live="polite"></span><button type="button" data-next aria-label="Следующая">→</button><button type="button" data-close aria-label="Закрыть">×</button></div>
-<img class="ef-large" alt=""><div class="ef-info"></div>
+<div class="ec-pair">
+<div class="ec-local" hidden><b>Моя монета</b><div class="ec-frame"><img alt="Ваша монета" draggable="false"></div></div>
+<div><b class="ec-reference" hidden>Каталог</b><img class="ef-large" alt=""></div>
+</div>
+<div class="ec-adjust" hidden>
+<label>Масштаб <input type="range" min="1" max="8" step="0.05" value="1" data-zoom></label>
+<label>Поворот <input type="range" min="-180" max="180" value="0" data-angle></label>
+<small>Перетащите своё фото, чтобы совместить центры.</small>
+<button type="button" data-align>Сбросить положение</button>
+</div>
+{% include 'coins/_euro_camera.html' %}
+<div class="ef-info"></div>
 </dialog>
 </div>
 {% endif %}
