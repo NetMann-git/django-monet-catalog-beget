@@ -78,7 +78,10 @@
         document.querySelector('.eg button:disabled') || content.hasAttribute('aria-busy')) return;
     const url = new URL(location.pathname, location.origin);
     if (new URL(location.href).searchParams.get('mode') === 'euro') url.searchParams.set('mode','euro');
-    if (keep.checked) url.searchParams.set('value',content.querySelector('[name=value]').value);
+    if (keep.checked) {
+      url.searchParams.set('value',content.querySelector('[name=value]').value);
+      if (content.querySelector('[name=kind]')) url.searchParams.set('kind','jubilee');
+    }
     load(url, false, false, true);
   });
   function enhance() {
@@ -116,7 +119,7 @@
       if (typing && field && next.querySelector('#ef-results')) {
         // Keep the search input attached so the phone keyboard stays open.
         content.querySelector('#ef-results').replaceWith(next.querySelector('#ef-results'));
-        content.querySelector('.ef-nav').replaceWith(next.querySelector('.ef-nav'));
+        content.querySelector('.ef-nav')?.replaceWith(next.querySelector('.ef-nav'));
         field.defaultValue = field.value;
       } else {
         content.replaceChildren(...next.childNodes);
@@ -190,7 +193,7 @@
     filter(event.target);
   });
   content.addEventListener('click', event => {
-    const link = event.target.closest('.ef-nav a,.ef-filters a,.ef-pick,.ef-back');
+    const link = event.target.closest('.ef-kind a,.ef-nav a,.ef-filters a,.ef-pick,.ef-back');
     if (!link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey ||
         event.altKey || event.shiftKey) return;
     const url = new URL(link.href);

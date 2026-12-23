@@ -57,3 +57,7 @@
 .ef-years button{white-space:nowrap;min-height:44px}
 .ef .ef-years [aria-pressed=false]{background:white;color:#155b54}
 .ef #ef-sort [hidden],.ef .ef-filters [hidden],.ef .ef-next[hidden]{display:none}
+.ef-kind{display:flex;gap:4px;padding:4px;background:#ebe6da;border-radius:14px;max-width:510px;margin-top:14px}
+.ef .ef-kind a{display:flex;flex:1;align-items:center;justify-content:center;text-align:center;padding:10px 6px;border-radius:11px;text-decoration:none;font-weight:650;line-height:1.25}
+.ef .ef-kind a[aria-current]{background:#155b54;color:white}
+.ef .ef-theme{font-weight:650;color:#154a42;line-height:1.35}

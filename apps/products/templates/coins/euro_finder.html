@@ -1,6 +1,6 @@
 {% extends "coins/base.html" %}
 {% load static l10n %}
-{% block title %}Определитель монет евро{% if label %} · {{ label }}{% endif %}{% endblock %}
+{% block title %}{% if commemorative %}Юбилейные 2 евро · {% endif %}Определитель монет евро{% if label %} · {{ label }}{% endif %}{% endblock %}
 {% block body_attributes %} class="coin-home"{% endblock %}
 {% block main_attributes %} class="coin-home__frame ef"{% endblock %}
 {% block header %}{% include "home/_coin_header.html" %}{% endblock %}
@@ -9,11 +9,11 @@
 {% block extra_head %}
 {% if guest_mode %}
 <link rel="stylesheet" href="{% static 'products/css/helper-euro.css' %}?v=351">
-<script defer src="{% static 'products/js/helper-euro.js' %}?v=354"></script>
+<script defer src="{% static 'products/js/helper-euro.js' %}?v=355"></script>
 {% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
-<link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=354">
-<script defer src="{% static 'products/js/euro-finder.js' %}?v=354"></script>
+<link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=355">
+<script defer src="{% static 'products/js/euro-finder.js' %}?v=355"></script>
 {% endblock %}
 {% block content %}
 <div id="ef-message" role="status" style="position:sticky;top:6rem;z-index:2;background:white;text-align:center"></div>
@@ -29,10 +29,20 @@
 {% if value %} · <a class="ef-back" href="?mode=euro">Все номиналы</a>{% endif %}
 {% if writer %}<div hidden id="ef-token">{% csrf_token %}</div>{% endif %}
 {% else %}<a class="ef-back" href="{% if value %}{% url 'euro_finder' %}{% else %}{% url 'coin_directory' %}{% endif %}">← {% if value %}Все номиналы{% else %}Каталог монет{% endif %}</a>{% endif %}
+<nav class="ef-kind" aria-label="Вид чекана">
+<a href="{% if guest_mode %}?mode=euro{% else %}{% url 'euro_finder' %}{% endif %}"{% if not commemorative %} aria-current="page"{% endif %}>Регулярный чекан</a>
+<a href="?{% if guest_mode %}mode=euro&amp;{% endif %}kind=jubilee&amp;value=200"{% if commemorative %} aria-current="page"{% endif %}>Юбилейные 2 евро</a>
+</nav>
 <div class="ef-intro">
+{% if commemorative %}
+<small>Определитель евро</small>
+<h1>Юбилейные 2 евро</h1>
+<p>Выберите год на монете или страну. Сравните рисунок с фотографиями. Нажмите на фото, чтобы увеличить и листать выпуски.</p>
+{% else %}
 <small>Регулярный чекан · Шаг {% if value %}2{% else %}1{% endif %} из 2</small>
 <h1>{% if value %}{{ label }} · Какая это страна?{% else %}Определитель монет евро{% endif %}</h1>
 <p>{% if value %}Переверните монету и сравните рисунок с фотографиями. Нажмите на фото, чтобы рассмотреть детали.{% else %}Найдите сторону с крупной цифрой и выберите номинал. Карта на вашей монете может выглядеть иначе.{% endif %}</p>
+{% endif %}
 </div>
 {% if not value %}
 <div class="ef-grid ef-units">
@@ -44,14 +54,18 @@
 {% endfor %}
 </div>
 {% else %}
-<nav class="ef-nav" aria-label="Номиналы">{% for n,title,photo in units %}<a href="?{% if guest_mode %}mode=euro&amp;{% endif %}value={{ n }}{% if motif %}&amp;motif={{ motif }}{% endif %}{% if legend %}&amp;legend={{ legend|urlencode }}{% endif %}{% if year %}&amp;year={{ year }}{% endif %}{% if selected %}&amp;country={{ selected }}{% endif %}"{% if n == value %} aria-current="page"{% endif %}>{{ title }}</a>{% endfor %}</nav>
-<form method="get" class="ef-filters">{% if guest_mode %}<input type="hidden" name="mode" value="euro">{% endif %}<input type="hidden" name="value" value="{{ value }}">
+{% if not commemorative %}<nav class="ef-nav" aria-label="Номиналы">{% for n,title,photo in units %}<a href="?{% if guest_mode %}mode=euro&amp;{% endif %}value={{ n }}{% if motif %}&amp;motif={{ motif }}{% endif %}{% if legend %}&amp;legend={{ legend|urlencode }}{% endif %}{% if year %}&amp;year={{ year }}{% endif %}{% if selected %}&amp;country={{ selected }}{% endif %}"{% if n == value %} aria-current="page"{% endif %}>{{ title }}</a>{% endfor %}</nav>{% endif %}
+<form method="get" class="ef-filters">{% if commemorative %}<input type="hidden" name="kind" value="jubilee">{% endif %}{% if guest_mode %}<input type="hidden" name="mode" value="euro">{% endif %}<input type="hidden" name="value" value="{{ value }}">
 <div class="ef-fast" hidden>
 <label>Год на монете <input type="text" inputmode="numeric" maxlength="4" placeholder="ГГГГ" autocomplete="off" value="{{ year|default_if_none:'' }}"></label>
 <div class="ef-years" role="group" aria-label="Быстрый выбор года">
 <button type="button" data-quick="" aria-pressed="{{ year|yesno:'false,true,true' }}">Все годы</button>
 {% for y in years %}<button type="button" data-quick="{{ y }}" aria-pressed="{% if y == year %}true{% else %}false{% endif %}">{{ y }}</button>{% endfor %}
 </div></div>
+{% if commemorative %}
+<label class="ef-legend">Название, надпись или номер по каталогу
+<input name="legend" type="search" value="{{ legend }}" maxlength="64" autocomplete="off" placeholder="Например, Римский договор"></label>
+{% else %}
 <fieldset class="ef-motifs"><legend>Что изображено на монете?</legend>
 <label><input type="radio" name="motif" value=""{% if not motif %} checked{% endif %}><span>Все рисунки</span></label>
 {% for key,icon,title in motifs %}<label><input type="radio" name="motif" value="{{ key }}"{% if motif == key %} checked{% endif %}><span><i aria-hidden="true">{{ icon }}</i>{{ title }}</span></label>{% endfor %}
@@ -59,12 +73,13 @@
 <label class="ef-legend">Какие буквы видите на монете?
 <input name="legend" type="search" value="{{ legend }}" maxlength="64" autocomplete="off" placeholder="Например, ESPA, RF, EIRE или RI">
 <small>Часть надписи или обозначение страны. Можно без ударений. Надписи известны не для всех выпусков.</small></label>
+{% endif %}
 <label class="ef-year-original">Год на монете<select name="year"><option value="">Не знаю · все годы</option>{% for y in years %}<option value="{{ y }}"{% if year == y %} selected{% endif %}>{{ y }}</option>{% endfor %}</select></label>
 <label>Страна<select name="country"><option value="">Все страны</option>{% for slug,name in countries %}<option value="{{ slug }}"{% if slug == selected %} selected{% endif %}>{{ name }}</option>{% endfor %}</select></label>
-<button type="submit">Показать</button><a href="?{% if guest_mode %}mode=euro&amp;{% endif %}value={{ value }}">Сбросить</a></form>
+<button type="submit">Показать</button><a href="?{% if guest_mode %}mode=euro&amp;{% endif %}{% if commemorative %}kind=jubilee&amp;{% endif %}value={{ value }}">Сбросить</a></form>
 <div id="ef-results">
 <p aria-live="polite">Стран и эмитентов · <b>{{ total }}</b> &nbsp; Карточек · <b>{{ cards|length }}</b></p>
-<p class="ef-note">Годы указаны по выпускам каталога. Дата на фото может отличаться. У одной страны бывает несколько типов монет, в том числе с похожим рисунком.{% if value == 200 %} Юбилейные 2 евро здесь не показаны.{% endif %}</p>
+{% if commemorative %}<p class="ef-note">Сначала новые выпуски. Одинаковый сюжет может встречаться у разных стран. Сверьте надпись и дату.</p>{% else %}<p class="ef-note">Годы указаны по выпускам каталога. Дата на фото может отличаться. У одной страны бывает несколько типов монет, в том числе с похожим рисунком.{% if value == 200 %} Для памятных выпусков выберите «Юбилейные 2 евро».{% endif %}</p>{% endif %}
 <div class="ef-grid">
 {% for card in cards %}
 <article class="ef-card">
@@ -72,6 +87,7 @@
 <div class="ef-caption">
 <h2>{% if card.flag %}<img src="{% static 'products/flags/' %}{{ card.flag }}.png" alt="" width="22">{% endif %}{{ card.country.name }}</h2>
 <strong>{{ card.period }}</strong>
+{% if commemorative %}<p class="ef-theme">{{ card.types.0.title }}</p>{% endif %}
 {% if card.face.side == combined %}<small>Обе стороны на одном фото</small>{% endif %}
 {% if card.description %}<p>{{ card.description|truncatechars:105 }}</p>{% endif %}
 {% if guest_mode %}
@@ -88,7 +104,7 @@
 {% else %}<p>Вне вашего задания</p>{% endif %}
 {% endif %}
 <button type="button" class="ef-next" hidden>Следующая монета →</button>
-{% for coin in card.types %}<a class="ef-type" href="{% url 'coin_type' coin.pk %}">{{ coin.title }}{% if card.types|length > 1 %} · {{ coin.issue_range }}{% endif %} →</a>{% endfor %}
+{% for coin in card.types %}<a class="ef-type" href="{% url 'coin_type' coin.pk %}">{% if commemorative %}Подробнее{% else %}{{ coin.title }}{% endif %}{% if card.types|length > 1 %} · {{ coin.issue_range }}{% endif %} →</a>{% endfor %}
 {% if card.face.credit %}<small>{% if card.face.source %}<a href="{{ card.face.source }}" rel="noreferrer" target="_blank">{{ card.face.credit }}</a>{% else %}{{ card.face.credit }}{% endif %}{% if card.face.terms_url %} · <a href="{{ card.face.terms_url }}" rel="noreferrer" target="_blank">Условия</a>{% endif %}</small>{% endif %}
 </div></article>
 {% empty %}<p>Подходящих выпусков нет. Уточните надпись или сбросьте фильтры.</p>{% endfor %}

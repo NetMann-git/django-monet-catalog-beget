@@ -49,10 +49,11 @@ def finder(request):
     return render_finder(request)
 
 
-def add_choices(cards, helper, wanted, year):
+def add_choices(cards, helper, wanted, year, commemorative):
     from .helper_orders import goals, holds
 
-    allowed = set(helper.denominations.values_list("pk", flat=True)) if helper.regular else set()
+    enabled = helper.commemorative if commemorative else helper.regular
+    allowed = set(helper.denominations.values_list("pk", flat=True)) if enabled else set()
     mapping = {}
     for card in cards:
         card["choices"] = []
@@ -79,11 +80,14 @@ def add_choices(cards, helper, wanted, year):
 
 def render_finder(request, helper=None, wanted=None, writer=False):
     value = next((v for v in VALUES if str(v) == request.GET.get("value")), None)
+    commemorative = request.GET.get("kind") == "jubilee"
+    if commemorative:
+        value = 200
     base = "denomination__currency_system"
     types = CoinType.objects.filter(
         Q(denomination__currency_system__slug="euro") |
         Q(denomination__currency_system__period__name="Европейский союз (Евро)"),
-        category=CoinType.Category.REGULAR,
+        category=CoinType.Category.COMMEMORATIVE if commemorative else CoinType.Category.REGULAR,
     ).exclude(denomination__currency_system__period__country__slug="eu").select_related(
         base + "__period__country").order_by("pk")
     if value:
@@ -116,7 +120,7 @@ def render_finder(request, helper=None, wanted=None, writer=False):
     if selected not in countries:
         selected = ""
     motif = request.GET.get("motif", "")
-    if motif not in {m[0] for m in MOTIFS}:
+    if commemorative or motif not in {m[0] for m in MOTIFS}:
         motif = ""
     legend = request.GET.get("legend", "")[:64]
     needle = normalize(legend)
@@ -126,9 +130,13 @@ def render_finder(request, helper=None, wanted=None, writer=False):
             continue
         if motif and motif not in motifs(country.slug, value, coin):
             continue
-        if not matches(country.slug, coin, needle, year, span):
+        if commemorative:
+            if needle and not any(needle in normalize(field) for field in
+                                  (coin.title, coin.obverse_legend, coin.obverse_description, coin.catalog_number)):
+                continue
+        elif not matches(country.slug, coin, needle, year, span):
             continue
-        key = country.pk, face["url"] if face else coin.pk
+        key = country.pk, face["url"] if face and not commemorative else coin.pk
         card = grouped.setdefault(key, dict(country=country, flag=COUNTRY_FLAGS.get(country.slug),
                                             face=face, types=[], years=set()))
         card["types"].append(coin)
@@ -138,10 +146,12 @@ def render_finder(request, helper=None, wanted=None, writer=False):
         card["description"] = card["types"][0].obverse_description
     cards = sorted(grouped.values(), key=lambda c: (c["country"].name.casefold(),
                    -max(c["years"], default=0), c["types"][0].pk))
+    if commemorative:
+        cards.sort(key=lambda c: -max(c["years"], default=0))
     if helper and cards:
-        add_choices(cards, helper, wanted, year)
+        add_choices(cards, helper, wanted, year, commemorative)
     return render(request, "coins/euro_finder.html", dict(
-        motif=motif, motifs=MOTIFS, legend=legend,
+        commemorative=commemorative, motif=motif, motifs=MOTIFS, legend=legend,
         guest_mode=bool(helper), writer=writer,
         units=[(n, label, faces.get(n, (None, None))[1]) for n, label in VALUES.items()],
         value=value, label=VALUES.get(value), years=sorted(years, reverse=True), year=year,

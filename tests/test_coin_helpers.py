@@ -417,6 +417,25 @@ class HelperTests(TestCase):
         self.join()
         return self.path + "?mode=euro&value=100"
 
+    def test_jubilee_only_guest(self):
+        self.denom.name = "2 евро"
+        self.denom.save()
+        coin = self.issue.coin_type
+        coin.category = "2"
+        coin.save()
+        self.helper.regular = False
+        self.helper.commemorative = True
+        self.helper.save()
+        path = self.euro_page() + "&kind=jubilee&year=2018"
+        self.assertContains(self.guest.get(path), "data-mint")
+        data = dict(action="quantity", issue=self.issue.pk, quantity=1, expected=0)
+        self.assertEqual(self.guest.post(path, data, HTTP_X_REQUESTED_WITH="XMLHttpRequest").json()["total"], 1)
+        self.helper.commemorative = False
+        self.helper.regular = True
+        self.helper.save()
+        self.assertNotContains(self.guest.get(path), "data-mint")
+        self.assertEqual(self.guest.post(path, data).status_code, 404)
+
     def test_euro_guest_choices(self):
         path = self.euro_page()
         other = CoinIssue.objects.create(coin_type=self.issue.coin_type, year=2018, mint="A")

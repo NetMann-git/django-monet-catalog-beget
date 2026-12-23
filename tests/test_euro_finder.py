@@ -97,3 +97,22 @@ class EuroFinderTests(TestCase):
         self.assertContains(page, 'Следующая монета')
         self.assertContains(page, 'select name="year"')
         self.assertNotContains(self.client.get(self.url), 'data-quick=')
+
+    def test_jubilee_scope(self):
+        self.unit.name, self.unit.slug = "2 евро", "2-euro"
+        self.unit.save()
+        self.coin("Другой сюжет", "jubilee.jpg", [2015], "2")
+        self.coin("Коллекционная", "collector.jpg", [2015], "3")
+        params = dict(kind="jubilee", value=1, year=2015, country="spain")
+        page = self.client.get(self.url, params)
+        self.assertEqual(len(page.context["cards"]), 2)
+        self.assertNotContains(page, 'collector.jpg')
+        self.assertNotContains(page, 'new.jpg')
+        self.assertNotContains(page, 'ef-motifs')
+        self.assertContains(page, 'data-quick="2015"')
+        self.assertEqual(len(self.client.get(self.url, {**params, "legend":"СЮЖЕТ"}).context["cards"]), 1)
+        self.assertFalse(self.client.get(self.url, {**params, "year":2016}).context["cards"])
+        self.assertFalse(self.client.get(self.url, dict(kind="jubilee", country="spain", legend="нет такого")).context["cards"])
+
+    def test_jubilee_excludes_other_values(self):
+        self.assertFalse(self.client.get(self.url, dict(kind="jubilee")).context["cards"])
