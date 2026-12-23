@@ -1234,3 +1234,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/sweden/coin-89/ добавлены 16 регулярных и 5 юбилейных типов, 182 выпуска и 42 фотографии.
 
 Данные в apps/products/data/sweden-gustaf-vi-adolf-1950-1973.json, фотографии в media/coins/sweden/gustaf-vi-adolf-1950-1973/.
+
+## Шаг 343 · Швеция › Король Густав V › 1908–1950
+
+В разделе /coins/sweden/coin-165/ добавлено 25 регулярных и 4 юбилейных типа. Выпусков — 328, фотографий — 58.
+
+Данные в apps/products/data/sweden-gustaf-v-1908-1950.json, фотографии в media/coins/sweden/gustaf-v-1908-1950/.
