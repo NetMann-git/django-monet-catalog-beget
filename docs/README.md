@@ -1198,3 +1198,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/cyprus/coin-542/ добавлены 8 регулярных типов и 1 юбилейный, 19 выпусков и 18 фотографий.
 
 Данные в apps/products/data/cyprus-george-v-1910-1936.json, фотографии в media/coins/cyprus/george-v-1910-1936/.
+
+## Шаг 337 · Кипр › Король Эдуард VII › 1902–1910
+
+В разделе /coins/cyprus/coin-543/ добавлены 5 регулярных типов, 7 выпусков и 10 фотографий.
+
+Данные в apps/products/data/cyprus-edward-vii-1902-1910.json, фотографии в media/coins/cyprus/edward-vii-1902-1910/.
