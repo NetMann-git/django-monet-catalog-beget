@@ -10,3 +10,6 @@
 .em-unit{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:14px;margin-top:8px}
 .em-unit select{max-width:100%;min-height:44px}
 .em-confidence:not(:empty){padding:10px 12px;margin:10px 0;border-left:4px solid #986523;border-radius:6px;background:#fff2da;color:#463419;font-weight:600}
+.em-network{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:15px;min-height:42px}
+.em-network input{width:19px;height:19px;accent-color:#155b54}
+#em-network-status{color:#155b54;font-weight:600}

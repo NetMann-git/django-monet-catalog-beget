@@ -7,13 +7,14 @@
 {% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block coin_search %}{% endblock %}
 {% block extra_head %}
+<script defer src="{% static 'products/js/euro-network.js' %}?v=361"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-ocr.css' %}?v=360">
 <script defer src="{% static 'products/ocr360/tesseract.min.js' %}"></script>
 <script defer src="{% static 'products/js/euro-ocr.js' %}?v=360"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-capture.css' %}?v=358">
 <script defer src="{% static 'products/js/euro-capture.js' %}?v=358"></script>
-<link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=359">
-<script defer src="{% static 'products/js/euro-match.js' %}?v=360"></script>
+<link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=361">
+<script defer src="{% static 'products/js/euro-match.js' %}?v=361"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=358">
 <script defer src="{% static 'products/js/euro-compare.js' %}?v=358"></script>
 {% if guest_mode %}
@@ -40,6 +41,7 @@
 <select id="em-unit"><option value="">Все номиналы</option>
 {% for n,title,photo in units %}<option value="{{ n }}">{{ title }}</option>{% endfor %}
 </select></label>
+<label class="em-network"><input type="checkbox" id="em-network" disabled> Нейросетевое сравнение</label>
 {% include 'coins/_euro_camera.html' %}
 <small class="ec-hint">Снимите сторону с рисунком. Фото останется в этой вкладке.</small></div>
 </section>
@@ -69,6 +71,7 @@
 </section>
 <strong>Похожие монеты</strong>
 <button type="button" id="em-retry">Найти снова</button>
+<small id="em-network-status"></small>
 <div class="em-confidence" aria-live="polite"></div>
 <p role="status"></p><div class="em-list"></div>
 <small>Оценка относится к первому варианту среди выбранных эталонов. Снимайте одну монету со стороны рисунка целиком, на однотонном фоне. Сверьте год и двор самостоятельно.</small>

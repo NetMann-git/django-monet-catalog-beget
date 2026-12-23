@@ -190,10 +190,49 @@
     }
   }
 
+  // Pair classifier trained on aligned catalogue signatures; see tools/train_euro_network.py.
+  const network=window.euroWeights, toggle=document.querySelector('#em-network');
+  const label=document.querySelector('#em-network-status');
+  const available=network?.version===1 && network.mean?.length===20 &&
+    network.std?.every(s=>s>0) && network.std.length===20 &&
+    network.w?.length===16 && network.w.every(w=>w.length===20) &&
+    network.b?.length===16 && network.v?.length===16 && network.c?.length===1;
+  toggle.disabled=!available;
+  toggle.checked=!!available;
+  toggle.addEventListener('change',()=>{if(current) search(current);});
+
+  function neuralScore(item) {
+    const ref=item.row.vector, query=item.query, rotation=item.rotation;
+    const inputs=new Float64Array(20);
+    for(let zone=0;zone<5;zone++) {
+      let dot=0, abs=0, rr=0, qq=0, sign=0, grad=0, xx=0, yy=0;
+      for(let i=zone*4*N;i<(zone+1)*4*N;i++) {
+        const j=at(i,rotation), a=ref[i], b=query[j];
+        const dx=ref[at(i,-1)]-ref[at(i,1)];
+        const dy=query[at(j,-1)]-query[at(j,1)];
+        dot+=a*b; abs+=Math.abs(a*b); sign+=Math.sign(a*b);
+        rr+=a*a; qq+=b*b; grad+=dx*dy; xx+=dx*dx; yy+=dy*dy;
+      }
+      const norm=Math.sqrt(rr*qq+1e-14);
+      inputs[zone]=dot/norm;
+      inputs[5+zone]=abs/norm;
+      inputs[10+zone]=grad/Math.sqrt(xx*yy+1e-14);
+      inputs[15+zone]=sign/(4*N);
+    }
+    for(let j=0;j<inputs.length;j++) inputs[j]=(inputs[j]-network.mean[j])/network.std[j];
+    let logit=network.c[0];
+    for(let i=0;i<16;i++) {
+      let sum=network.b[i];
+      for(let j=0;j<20;j++) sum+=inputs[j]*network.w[i][j];
+      logit+=Math.tanh(sum)*network.v[i];
+    }
+    return Number.isFinite(logit)?1/(1+Math.exp(-logit)):.5;
+  }
+
   function confidence(scores) {
     const first=scores[0];
     if(scores.length===1) return 'Уверенность не оценена — только один эталон. Сверьте рисунок.';
-    const gap=first.score-scores[1].score;
+    const gap=first.visual-Math.max(...scores.slice(1).map(s=>s.visual));
     if(first.score<.23 || first.hits<2 || first.middle<.1)
       return 'Низкая уверенность. Попробуйте переснять монету без бликов.';
     if(gap<.04) return 'Низкая уверенность. Несколько похожих вариантов — сравните детали.';
@@ -254,6 +293,9 @@
       canvas.getContext('2d').clearRect(0,0,canvas.width,canvas.height);
       return;
     }
+    const enabled=available && toggle.checked;
+    label.textContent=enabled?'Нейросеть и сравнение рисунка · на устройстве':
+      available?'Сравнение рисунка без нейросети':'Модель не загружена. Работает сравнение рисунка.';
     status.textContent='Ищем похожие рисунки…';
     try {
       const queries=[];
@@ -295,9 +337,13 @@
           if(ticket!==version) return;
           status.textContent='Сравниваем с каталогом · '+i+' из '+pool.length;
         }
-        aligned.push({row:pool[i],info:evidence(pool[i]),...align(pool[i].vector,queries)});
+        const item={row:pool[i],info:evidence(pool[i]),...align(pool[i].vector,queries)};
+        // Bounded contribution: illustration detail and OCR still affect the final order.
+        item.adjustment=enabled ? .12*(neuralScore(item)-.5):0;
+        item.preliminary=item.base+item.adjustment+item.info.bonus;
+        aligned.push(item);
       }
-      const scores=aligned.sort((a,b)=>(b.base+b.info.bonus)-(a.base+a.info.bonus)).slice(0,32);
+      const scores=aligned.sort((a,b)=>b.preliminary-a.preliminary).slice(0,32);
       for(let i=0;i<scores.length;i++) {
         if(i%6===0) {
           await new Promise(resolve=>setTimeout(resolve,0));
@@ -306,7 +352,10 @@
         }
         refine(scores[i]);
       }
-      for(const item of scores) item.rank=item.score+item.info.bonus;
+      for(const item of scores) {
+        item.visual=item.score+item.adjustment;
+        item.rank=item.visual+item.info.bonus;
+      }
       scores.sort((a,b)=>b.rank-a.rank);
       verdict.textContent=confidence(scores);
       status.textContent='Проверено эталонов: '+pool.length+'. Нажмите на вариант для сравнения.';

@@ -191,3 +191,21 @@ class EuroFinderTests(TestCase):
             for key in ('year', 'country', 'mint'):
                 self.assertContains(page, f'data-field="{key}"')
                 self.assertContains(page, f'data-part="{key}"')
+
+    def test_browser_network(self):
+        import json
+        from django.contrib.staticfiles import finders
+        from pathlib import Path
+        model = Path(finders.find("products/js/euro-network.js")).read_text(encoding="utf-8")
+        weights = json.loads(model.split("window.euroWeights = ")[1].strip().rstrip(";"))
+        self.assertEqual(weights["version"], 1)
+        self.assertEqual(len(weights["mean"]), 20)
+        self.assertTrue(all(x > 0 for x in weights["std"]))
+        self.assertEqual(len(weights["w"]), 16)
+        self.assertTrue(all(len(row) == 20 for row in weights["w"]))
+        self.assertEqual(len(weights["v"]), 16)
+        for params in ({}, {"value":100}, {"kind":"jubilee"}):
+            page = self.client.get(self.url, params)
+            self.assertContains(page, 'id="em-network"', count=1)
+            html = page.content.decode()
+            self.assertLess(html.index("euro-network.js"), html.index("euro-match.js"))
