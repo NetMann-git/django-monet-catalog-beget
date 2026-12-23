@@ -141,3 +141,40 @@ class PanelTests(TestCase):
             self.client.post(self.url, dict(action='delete', run=run, confirmed='yes'), **self.local)
             self.assertEqual(len(history.gallery(uid, {})['history']), 1)
             self.assertEqual(self.client.get(self.url, dict(run=run, image='p0'), **self.local).status_code, 404)
+
+    def test_training_button(self):
+        from apps.products import euro_training_panel as panel
+        self.assertContains(self.client.get(self.url, **self.local), 'Переобучить нейросеть')
+        with patch.object(panel, '_jobs', {}), patch.object(panel, '_lock'), patch.object(panel.threading, 'Thread') as thread:
+            self.client.post(self.url, {'action':'train'}, **self.local)
+            self.assertIs(thread.call_args.kwargs['args'][-1], True)
+            self.client.post(self.url, **self.local)
+            self.assertIs(thread.call_args.kwargs['args'][-1], False)
+
+    def test_training_small(self):
+        from apps.products import euro_training_panel as panel
+        with self.settings(MEDIA_ROOT=self.root), patch.object(panel, '_jobs', {}), patch.object(panel, '_lock'), \
+                patch.object(panel.vault, 'credential', return_value='test'), patch.object(panel, 'download', return_value=1), \
+                patch.object(panel, 'verify') as verify:
+            (self.root / 'euro-faces-v1.json').touch()
+            panel.worker(self.user.pk, 'test', 'admin', True)
+            self.assertIn('других типов', panel._jobs[self.user.pk]['error'])
+            verify.assert_not_called()
+
+    def test_training_result(self):
+        from apps.products import euro_training_panel as panel
+        score = dict(before=1, after=2, total=2)
+        report = dict(training=[['a',1],['b',2]], control=[dict(target=0),dict(target=0)],
+                      duplicates=0, scores={'1':score,'5':score}, processing={})
+        with patch.object(panel.subprocess, 'run') as run:
+            run.return_value.returncode = 0
+            dest = self.root / 'report.json'
+            dest.write_text(json.dumps(report))
+            result = panel.verify('archive', self.root, 'index', True)
+            self.assertNotIn('--check-only', run.call_args.args[0])
+            self.assertEqual(result['rows'][0]['delta'], '+50.0 п.п.')
+            self.assertTrue(result['small'])
+            report['control'][0]['target'] = 1
+            dest.write_text(json.dumps(report))
+            with self.assertRaises(CommandError):
+                panel.verify('archive', self.root, 'index', True)

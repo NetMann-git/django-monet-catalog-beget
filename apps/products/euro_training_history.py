@@ -80,10 +80,23 @@ def save(uid, archive, output, index, summary):
         pending = Path(tmp.name)
     try:
         with ZipFile(archive) as source, ZipFile(pending, 'w') as out:
+            if summary.get('trained'):
+                baseline = (output / 'baseline.js').read_bytes()
+                candidate = (output / 'euro-network.js').read_bytes()
+                if not candidate or hashlib.sha256(baseline).hexdigest() != data['baseline_sha256']:
+                    raise CommandError('Не удалось проверить сохранённые веса.')
+                summary['candidate'] = hashlib.sha256(candidate).hexdigest()
+                out.writestr('baseline.js', baseline)
+                out.writestr('euro-network.js', candidate)
+                out.writestr('report.json', json.dumps(data, ensure_ascii=False), compress_type=8)
             labels = {row['file']: row for row in json.loads(source.read('labels.json'))}
             photos, faces = [], {}
             for i, row in enumerate(data['control']):
-                target, before, after = row['target'], row['raw'], row['before']
+                target = row['target']
+                if summary.get('trained'):
+                    before, after = row['before'], row['after']
+                else:
+                    before, after = row['raw'], row['before']
                 label = labels[row['file']]
                 expected = catalog[label['country'], label['title'], str(label['category']) == '2']
                 for item in (expected, refs[before[0]], refs[after[0]]):

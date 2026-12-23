@@ -23,10 +23,10 @@ _lock = threading.Lock()
 _jobs = {}
 
 
-def verify(archive, output, index):
+def verify(archive, output, index, train=False):
     result = subprocess.run(
         [sys.executable, '-X', 'utf8', str(settings.BASE_DIR / 'tools/retrain_euro_network.py'),
-         '--archive', str(archive), '--index', str(index), '--output', str(output), '--check-only'],
+         '--archive', str(archive), '--index', str(index), '--output', str(output)] + ([] if train else ['--check-only']),
         capture_output=True, encoding='utf8', errors='replace', timeout=7200, cwd=settings.BASE_DIR)
     if result.returncode:
         error = result.stderr
@@ -38,19 +38,35 @@ def verify(archive, output, index):
             raise CommandError(error.split('error: ', 1)[1].splitlines()[0][:300])
         raise CommandError('Ошибка проверки. Проверьте зависимости шага 364 и индекс каталога.')
     report = json.loads((output / 'report.json').read_text('utf8'))
+    metrics = report['scores' if train else 'processing']
+    training = report.get('training', [])
+    types = {r['target'] for r in report['control']}
+    if train:
+        learned = {pair[1] for pair in training}
+        if len(learned) < 2 or not types or learned & types:
+            raise CommandError('Проверьте разделение обучающих и контрольных эталонов.')
     rows = []
     for k in ('1', '5'):
-        counts = report['processing'][k]
+        counts = metrics[k]
         total = counts['total']
         before, after = counts['before'], counts['after']
         rows.append(dict(k=k, before=f'{before}/{total} · {before/total:.1%}',
                          after=f'{after}/{total} · {after/total:.1%}',
                          delta=f'{(after-before)*100/total:+.1f} п.п.'))
-    types = len({r['target'] for r in report['control']})
-    return dict(rows=rows, types=types, repeats=report['duplicates'], small=total < 30 or types < 5)
+    verdict = ''
+    if train:
+        if any(m['after'] < m['before'] for m in metrics.values()):
+            verdict = 'Есть ухудшение. Оставьте рабочую модель.'
+        elif metrics['1']['after'] == metrics['1']['before']:
+            verdict = 'Точность первого ответа не выросла.'
+        else:
+            verdict = 'Первый ответ улучшился на этой выборке. Проверьте на новых снимках.'
+    return dict(rows=rows, types=len(types), repeats=report['duplicates'], small=total < 30 or len(types) < 5,
+                trained=train, train_count=len(training), train_types=len(learned) if train else 0,
+                control_count=total, verdict=verdict)
 
 
-def worker(uid, name, username):
+def worker(uid, name, username, train=False):
     def progress(text):
         _jobs[uid] = dict(running=True, message=text)
 
@@ -64,8 +80,12 @@ def worker(uid, name, username):
         with TemporaryDirectory(prefix='mooneta365-') as tmp:
             archive = Path(tmp) / 'approved.zip'
             count = download(sync.remote, key, username, archive, progress)
-            progress(f'Получено фото — {count}. Сравниваем результаты в локальном Chromium…')
-            result = verify(archive, Path(tmp) / 'report', index)
+            if train and count < 3:
+                raise CommandError(f'Загружено фото — {count}. Для переобучения нужны минимум два разных '
+                                   'учебных эталона и один контрольный. Добавьте фото других типов монет.')
+            progress(f'Получено фото — {count}. ' + ('Обучаем модель и сравниваем ответы на контрольных снимках…'
+                                                      if train else 'Проверяем точность в локальном Chromium…'))
+            result = verify(archive, Path(tmp) / 'report', index, train)
             history.save(uid, archive, Path(tmp) / 'report', index, dict(count=count, **result))
         _jobs[uid] = {}
     except CommandError as exc:
@@ -95,7 +115,8 @@ def panel(request):
             return redirect(request.path)
         users = state['users']
         name = vault.target(request.user, users)
-        thread = threading.Thread(target=worker, args=(uid, name, users['server']), daemon=True)
+        train = request.POST.get('action') == 'train'
+        thread = threading.Thread(target=worker, args=(uid, name, users['server'], train), daemon=True)
         if _lock.acquire(False):
             _jobs[uid] = dict(running=True, message='Запрашиваем одобренные фотографии с Beget…')
             try:
