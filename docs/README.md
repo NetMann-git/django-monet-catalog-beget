@@ -1258,3 +1258,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/estonia/coin-100/ добавлено 11 типов регулярного чекана, 11 выпусков с тиражами и 22 фотографии. Юбилейных типов в каталоге периода нет.
 
 Данные в apps/products/data/estonia-first-republic-mark-1922-1927.json, фотографии в media/coins/estonia/first-republic-mark-1922-1927/.
+
+## Шаг 347 · Латвия › 2ая Республика (Latvija) › 1992–2013
+
+В разделе /coins/latvia/coin-48/ добавлено 10 регулярных и 24 юбилейных типа. Выпусков — 55, фотографий — 68.
+
+Данные в apps/products/data/latvia-second-republic-1992-2013.json, фотографии в media/coins/latvia/second-republic-1992-2013/.
