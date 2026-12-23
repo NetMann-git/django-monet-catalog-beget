@@ -1204,3 +1204,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/cyprus/coin-543/ добавлены 5 регулярных типов, 7 выпусков и 10 фотографий.
 
 Данные в apps/products/data/cyprus-edward-vii-1902-1910.json, фотографии в media/coins/cyprus/edward-vii-1902-1910/.
+
+## Шаг 338 · Португалия › Португальская Республика › 1986–2001
+
+В разделе /coins/portugal/coin-126/ добавлены 7 регулярных и 64 юбилейных типа, 167 выпусков и 142 фотографии.
+
+Данные в apps/products/data/portugal-republic-1986-2001.json, фотографии в media/coins/portugal/republic-1986-2001/.
