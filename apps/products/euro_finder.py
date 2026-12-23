@@ -5,6 +5,7 @@ from django.db.models import Prefetch, Q
 from django.shortcuts import render
 from django.views.decorators.http import require_safe
 
+from .euro_marks import MOTIFS, motifs, matches, normalize
 from .coin_flags import COUNTRY_FLAGS
 from .coin_photos import coin_photos, COMBINED_PHOTO_SIDE
 from .models import CoinType, CoinIssue
@@ -114,9 +115,18 @@ def render_finder(request, helper=None, wanted=None, writer=False):
     selected = request.GET.get("country", "")
     if selected not in countries:
         selected = ""
+    motif = request.GET.get("motif", "")
+    if motif not in {m[0] for m in MOTIFS}:
+        motif = ""
+    legend = request.GET.get("legend", "")[:64]
+    needle = normalize(legend)
     grouped = {}
     for country, coin, span, face in variants:
         if (selected and selected != country.slug) or (year and year not in span):
+            continue
+        if motif and motif not in motifs(country.slug, value, coin):
+            continue
+        if not matches(country.slug, coin, needle, year, span):
             continue
         key = country.pk, face["url"] if face else coin.pk
         card = grouped.setdefault(key, dict(country=country, flag=COUNTRY_FLAGS.get(country.slug),
@@ -131,6 +141,7 @@ def render_finder(request, helper=None, wanted=None, writer=False):
     if helper and cards:
         add_choices(cards, helper, wanted, year)
     return render(request, "coins/euro_finder.html", dict(
+        motif=motif, motifs=MOTIFS, legend=legend,
         guest_mode=bool(helper), writer=writer,
         units=[(n, label, faces.get(n, (None, None))[1]) for n, label in VALUES.items()],
         value=value, label=VALUES.get(value), years=sorted(years, reverse=True), year=year,

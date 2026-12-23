@@ -63,3 +63,26 @@ class EuroFinderTests(TestCase):
         self.system.slug = "other"
         self.system.save()
         self.assertNotContains(self.client.get(self.url, {"value":100}), "old.jpg")
+
+    def test_combined_marks(self):
+        params = dict(value=100, year=2015, country="spain", motif="portrait", legend="es paÑ")
+        page = self.client.get(self.url, params)
+        self.assertContains(page, 'new.jpg')
+        self.assertNotContains(page, 'old.jpg')
+        self.assertNotContains(page, 'jubilee.jpg')
+        for change in [dict(motif="bird"), dict(legend="EIRE"), dict(year=2002)]:
+            self.assertNotContains(self.client.get(self.url, {**params, **change}), 'new.jpg')
+
+    def test_legend_and_design_changes(self):
+        from apps.products.euro_marks import matches, normalize, motifs
+        coin = self.coin("Франциск", "face.jpg", [2017])
+        coin.obverse_legend = "ÉCOLE · R F"
+        for text in ("ecole", "rf"):
+            self.assertTrue(matches("example", coin, text, None, set()))
+        self.assertTrue(matches("ireland", coin, normalize("EIRE"), None, set()))
+        self.assertFalse(matches("finland", coin, "fi", 2006, {2006, 2007}))
+        self.assertIn("bird", motifs("andorra", 1, coin))
+        self.assertIn("animal", motifs("andorra", 1, coin))
+        for start, key in [(2014,"portrait"), (2017,"arms")]:
+            coin.issue_range = str(start)
+            self.assertIn(key, motifs("vatican", 1, coin))

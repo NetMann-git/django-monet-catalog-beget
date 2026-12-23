@@ -51,13 +51,14 @@
   const content = document.querySelector('#ef-content');
   if (!content || !window.fetch || !window.AbortController) return;
   const message = document.querySelector('#ef-message');
-  let pending;
+  let pending, timer;
   function enhance() {
     const submit = content.querySelector('.ef-filters button');
     if (submit) submit.hidden = true;
   }
   enhance();
-  async function load(url, back = false) {
+  async function load(url, back = false, typing = false) {
+    clearTimeout(timer);
     pending?.abort();
     const controller = pending = new AbortController();
     content.setAttribute('aria-busy', 'true');
@@ -74,7 +75,15 @@
       const focus = document.activeElement.closest('.ef-filters select')?.name;
       if (!back && url.href !== location.href) history.pushState(null, '', url);
       document.title = page.title;
-      content.replaceChildren(...next.childNodes);
+      const field = content.querySelector('[name=legend]');
+      if (typing && field && next.querySelector('#ef-results')) {
+        // Keep the search input attached so the phone keyboard stays open.
+        content.querySelector('#ef-results').replaceWith(next.querySelector('#ef-results'));
+        content.querySelector('.ef-nav').replaceWith(next.querySelector('.ef-nav'));
+        field.defaultValue = field.value;
+      } else {
+        content.replaceChildren(...next.childNodes);
+      }
       enhance();
       gallery();
       document.dispatchEvent(new Event('euro:refresh'));
@@ -93,13 +102,21 @@
       if (pending === controller) content.removeAttribute('aria-busy');
     }
   }
-  function filter(form) {
+  function filter(form, typing = false) {
     const url = new URL(location.href);
     url.search = new URLSearchParams(new FormData(form));
-    load(url);
+    for (const key of ['legend', 'motif']) if (!url.searchParams.get(key)) url.searchParams.delete(key);
+    load(url, false, typing);
   }
+  content.addEventListener('input', event => {
+    if (!event.target.matches('.ef-legend input')) return;
+    clearTimeout(timer);
+    pending?.abort();
+    pending = null;
+    if (!event.isComposing) timer = setTimeout(() => filter(event.target.form, true), 300);
+  });
   content.addEventListener('change', event => {
-    if (event.target.matches('.ef-filters select')) filter(event.target.form);
+    if (event.target.matches('.ef-filters select,.ef-motifs input')) filter(event.target.form);
   });
   content.addEventListener('submit', event => {
     if (!event.target.matches('.ef-filters')) return;
@@ -114,6 +131,11 @@
     if (url.pathname !== location.pathname || url.searchParams.get('mode') !==
         new URL(location.href).searchParams.get('mode')) return;
     event.preventDefault();
+    if (link.matches('.ef-nav a')) {
+      const term = content.querySelector('[name=legend]').value;
+      if (term) url.searchParams.set('legend', term);
+      else url.searchParams.delete('legend');
+    }
     load(url);
   });
   window.addEventListener('popstate', () => load(new URL(location.href), true));

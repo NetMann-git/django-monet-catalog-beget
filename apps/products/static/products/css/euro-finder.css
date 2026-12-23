@@ -32,3 +32,15 @@
 .ef-controls span{flex:1}
 .ef-large{width:100%;height:min(53dvh,460px);object-fit:contain;margin-top:8px}
 @media(max-width:680px){.ef-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.ef-card{padding:9px}.ef h2{font-size:16px;flex-wrap:wrap}.ef-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.ef-nav a{padding:10px 1px;text-align:center;font-size:13px}.ef-filters label{flex-basis:100%}.ef-pick strong{font-size:17px}}
+.ef .ef-motifs{display:flex;flex-wrap:wrap;gap:6px;border:0;margin:0;padding:0;min-width:0;flex:1 1 100%}
+.ef-motifs legend{font-weight:700;margin-bottom:8px}
+.ef .ef-motifs label{position:relative;flex:0 1 auto;cursor:pointer}
+.ef-motifs input{position:absolute;opacity:0;width:1px;height:1px}
+.ef-motifs span{display:flex;align-items:center;gap:5px;border:1px solid #becfc6;border-radius:12px;padding:5px 9px;min-height:42px;box-sizing:border-box;font-size:14px;background:white}
+.ef-motifs i{font:normal 18px sans-serif}
+.ef-motifs input:checked+span{background:#155b54;color:white;border-color:#155b54}
+.ef-motifs input:focus-visible+span{outline:3px solid #bb8429}
+.ef .ef-filters .ef-legend{flex:1 1 100%}
+.ef-legend input{display:block;width:100%;box-sizing:border-box;border:1px solid #becfc6;border-radius:10px;font-size:16px;padding:11px;margin:5px 0}
+.ef-legend small{font-weight:400}
+@media(max-width:600px){.ef .ef-motifs label{flex:1 0 auto}.ef-motifs span{justify-content:center;padding-inline:6px;font-size:13px}}
