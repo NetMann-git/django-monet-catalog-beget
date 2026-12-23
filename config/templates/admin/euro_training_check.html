@@ -31,8 +31,11 @@
 <thead><tr><th>Правильный ответ</th>{% if job.trained %}<th>До обучения</th><th>После обучения</th>{% else %}<th>До обработки</th><th>После обработки</th>{% endif %}<th>Изменение</th></tr></thead>
 <tbody>{% for row in job.rows %}<tr><th>{% if row.k == '1' %}На первом месте{% else %}В первой пятёрке{% endif %}</th><td>{{ row.before }}</td><td>{{ row.after }}</td><td>{{ row.delta }}</td></tr>{% endfor %}</tbody>
 </table></div>
-{% if job.trained %}<p><strong>{{ job.verdict }}</strong> Новые и исходные веса сохранены в архиве этой записи. На сайте остаётся прежняя модель.</p>{% endif %}
+{% if job.trained %}<p><strong>{{ job.verdict }}</strong> Новые и исходные веса сохранены в архиве этой записи. Применение выполняется отдельно.</p>{% endif %}
 {% if job.small %}<p><strong>Пробный результат.</strong> Слишком мало снимков или разных типов для общей оценки.</p>{% endif %}
+{% endif %}
+{% if versions %}{% include 'admin/euro_versions.html' %}{% endif %}
+{% if job.rows %}
 {% include 'admin/euro_gallery.html' %}
 {% endif %}
 {% endif %}

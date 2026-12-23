@@ -1,0 +1,31 @@
+<section style="border:1px solid var(--hairline-color);padding:16px;margin:20px 0;border-radius:12px">
+<h2>Версии модели на компьютере</h2>
+<p>Сейчас работает <code title="{{ versions.active }}">{{ versions.active|slice:":12" }}</code></p>
+{% if job.trained %}
+<p>Сравнение за {{ job.date }} · контрольных снимков {{ job.control_count }}</p>
+<p><strong>Первый ответ</strong> · исправлено ошибок — {{ job.corrected }} · новых ошибок — {{ job.lost }} · результат не изменился — {{ job.unchanged }}</p>
+<p>Исходная <code title="{{ job.model }}">{{ job.model|slice:":12" }}</code> → обученная <code title="{{ job.candidate }}">{{ job.candidate|slice:":12" }}</code></p>
+{% if versions.notice %}<p><strong>{{ versions.notice }}</strong></p>{% endif %}
+{% if versions.ready %}
+<form method="post">{% csrf_token %}
+<input type="hidden" name="run" value="{{ job.run }}"><input type="hidden" name="active" value="{{ versions.active }}"><input type="hidden" name="candidate" value="{{ job.candidate }}">
+<p>Перед заменой сохраним и проверим резервную копию. Изменится отслеживаемый Git файл euro-network.js. Публикации на Beget не будет.</p>
+<p><label><input type="checkbox" name="confirmed" value="yes" required> Я проверил результаты и хочу заменить рабочую модель на ПК.</label></p>
+<button class="button" style="background:#126554;color:white;padding:10px 16px" name="action" value="apply_model">Применить новую модель</button>
+</form>
+{% endif %}
+{% else %}<p>Для сравнения выберите запись «Обучение» в истории или запустите переобучение.</p>{% endif %}
+{% if versions.backup %}
+<hr>
+<p>Последняя резервная копия · {{ versions.backup.date }} · <code>{{ versions.backup.before|slice:":12" }}</code></p>
+{% if versions.undo %}
+<form method="post">{% csrf_token %}
+<input type="hidden" name="active" value="{{ versions.active }}"><input type="hidden" name="backup" value="{{ versions.backup.id }}"><input type="hidden" name="run" value="{{ job.run }}">
+<p><label><input type="checkbox" name="confirmed" value="yes" required> Вернуть модель, которая работала перед последней заменой на ПК.</label></p>
+<button class="button" style="background:#a53422;color:white;padding:10px 16px" name="action" value="rollback_model">Вернуть предыдущую модель</button>
+</form>
+{% elif versions.active == versions.backup.before %}<p>На ПК уже работает версия из резервной копии.</p>
+{% else %}<p>После замены рабочие веса изменились. Автоматический откат недоступен.</p>{% endif %}
+{% endif %}
+<p>После замены или отката заново откройте <a href="/coins/euro-finder/">Определитель евро</a>.</p>
+</section>

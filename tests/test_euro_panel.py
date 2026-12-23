@@ -178,3 +178,72 @@ class PanelTests(TestCase):
             dest.write_text(json.dumps(report))
             with self.assertRaises(CommandError):
                 panel.verify('archive', self.root, 'index', True)
+
+    def model_case(self):
+        from django.conf import settings
+        from apps.products import euro_model_versions as versions
+        from apps.products import euro_training_history as history
+        old = (settings.BASE_DIR / versions.ASSET).read_bytes()
+        new = b'// MOONeta 364\n' + old.split(b'\n',1)[1]
+        cfg = self.settings(BASE_DIR=self.root / 'project', MEDIA_ROOT=self.root / 'media')
+        cfg.enable()
+        self.addCleanup(cfg.disable)
+        asset = settings.BASE_DIR / versions.ASSET
+        asset.parent.mkdir(parents=True)
+        asset.write_bytes(old)
+        settings.MEDIA_ROOT.mkdir()
+        (settings.MEDIA_ROOT / 'euro-faces-v1.json').write_bytes(b'[]')
+        run = '0'*20 + '-' + 'a'*32
+        folder = history.directory(self.user.pk)
+        folder.mkdir(parents=True)
+        path = folder / (run + '.zip')
+        record = dict(trained=True, run=run, model=versions.digest(old), candidate=versions.digest(new),
+                      index=versions.index_hash())
+        with ZipFile(path,'w') as z:
+            z.writestr('summary',json.dumps(record))
+            z.writestr('baseline.js',old)
+            z.writestr('euro-network.js',new)
+        form = dict(action='apply_model',run=run,active=record['model'],candidate=record['candidate'],confirmed='yes')
+        return versions, asset, path, form, old, new
+
+    def test_apply_and_restore(self):
+        versions, asset, path, form, old, new = self.model_case()
+        self.client.post(self.url, dict(form, confirmed=''), **self.local)
+        self.assertEqual(asset.read_bytes(),old)
+        self.assertEqual(self.client.post(self.url, form, **self.local).status_code,302)
+        self.assertEqual(asset.read_bytes(),new)
+        saved = versions.last(self.user.pk)
+        self.client.post(self.url, form, **self.local)
+        self.assertEqual(versions.last(self.user.pk),saved)
+        path.unlink()
+        undo = dict(action='rollback_model',confirmed='yes',active=saved['after'],backup=saved['id'])
+        self.client.post(self.url,undo,**self.local)
+        self.assertEqual(asset.read_bytes(),old)
+        self.assertFalse(versions.status(self.user.pk,{})['undo'])
+
+    def test_reject_stale_and_corrupted(self):
+        versions, asset, path, form, old, new = self.model_case()
+        from django.conf import settings
+        index = settings.MEDIA_ROOT / 'euro-faces-v1.json'
+        index.write_bytes(b'{}')
+        self.client.post(self.url,form,**self.local)
+        self.assertEqual(asset.read_bytes(),old)
+        index.write_bytes(b'[]')
+        self.client.post(self.url,form,**self.local)
+        saved = versions.last(self.user.pk)
+        undo = dict(action='rollback_model',confirmed='yes',active=saved['after'],backup=saved['id'])
+        asset.write_bytes(b'external change')
+        self.client.post(self.url,undo,**self.local)
+        self.assertEqual(asset.read_bytes(),b'external change')
+        asset.write_bytes(new)
+        (versions.folder(self.user.pk)/(saved['id']+'.js')).write_bytes(b'broken')
+        self.client.post(self.url,undo,**self.local)
+        self.assertEqual(asset.read_bytes(),new)
+        with self.assertRaises(CommandError):
+            versions.validate(new+b'alert(1)')
+
+    def test_backup_failure(self):
+        versions, asset, path, form, old, new = self.model_case()
+        with patch.object(versions,'atomic',side_effect=OSError):
+            self.client.post(self.url,form,**self.local)
+        self.assertEqual(asset.read_bytes(),old)

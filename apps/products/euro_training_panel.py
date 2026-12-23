@@ -7,7 +7,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from django.conf import settings
-from django.contrib import admin
+from django.contrib import admin, messages
+from . import euro_model_versions as versions
 from django.core.management import CommandError
 from django.http import HttpResponseForbidden
 from django.shortcuts import redirect
@@ -108,6 +109,20 @@ def panel(request):
     if request.method == 'GET' and 'image' in request.GET:
         return history.image(uid, request.GET.get('run', ''), request.GET['image'])
     if request.method == 'POST':
+        if request.POST.get('action') in ('apply_model', 'rollback_model'):
+            run = request.POST.get('run', '')
+            if not _lock.acquire(False):
+                messages.error(request, 'Дождитесь завершения текущей операции.')
+            else:
+                try:
+                    messages.success(request, versions.change(uid, request.POST))
+                except CommandError as exc:
+                    messages.error(request, str(exc))
+                except versions.FILE_ERRORS:
+                    messages.error(request, 'Проверьте модель, архив, резервную копию и права записи на ПК.')
+                finally:
+                    _lock.release()
+            return redirect(request.path + ('?run=' + run if history.RUN.fullmatch(run) else ''))
         if request.POST.get('action') == 'delete':
             if request.POST.get('confirmed') != 'yes':
                 return HttpResponseForbidden()
@@ -131,6 +146,9 @@ def panel(request):
     if not context['busy']:
         try:
             context.update(history.gallery(uid, request.GET))
+            context['versions'] = versions.status(uid, context.get('job') or {})
+        except versions.FILE_ERRORS:
+            context['error'] = 'Не удалось прочитать локальные версии моделей.'
         except CommandError as exc:
             context['error'] = str(exc)
     return TemplateResponse(request, 'admin/euro_training_check.html', context)

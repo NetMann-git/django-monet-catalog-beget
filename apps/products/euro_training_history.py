@@ -152,6 +152,10 @@ def gallery(uid, params):
     with ZipFile(selected_file(uid, run)) as z:
         current = json.loads(z.read('summary'))
         items = json.loads(z.read('gallery'))
+    if current.get('trained'):
+        current['corrected'] = sum(r['a'] != 1 and r['b'] == 1 for r in items['photos'])
+        current['lost'] = sum(r['a'] == 1 and r['b'] != 1 for r in items['photos'])
+        current['unchanged'] = len(items['photos']) - current['corrected'] - current['lost']
     matches, countries, units = [], set(), {}
     for row in items['photos']:
         for key in ('expected', 'first', 'previous'):

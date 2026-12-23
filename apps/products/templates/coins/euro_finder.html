@@ -1,5 +1,5 @@
 {% extends "coins/base.html" %}
-{% load static l10n %}
+{% load static l10n euro_local %}
 {% block title %}{% if commemorative %}Юбилейные 2 евро · {% endif %}Определитель монет евро{% if label %} · {{ label }}{% endif %}{% endblock %}
 {% block body_attributes %} class="coin-home"{% endblock %}
 {% block main_attributes %} class="coin-home__frame ef"{% endblock %}
@@ -9,7 +9,7 @@
 {% block extra_head %}
 <link rel="stylesheet" href="{% static 'products/css/euro-training.css' %}?v=362">
 <script defer src="{% static 'products/js/euro-training.js' %}?v=364"></script>
-<script defer src="{% static 'products/js/euro-network.js' %}?v=361"></script>
+<script defer src="{% static 'products/js/euro-network.js' %}?v={% euro_weights_version %}"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-ocr.css' %}?v=360">
 <script defer src="{% static 'products/ocr360/tesseract.min.js' %}"></script>
 <script defer src="{% static 'products/js/euro-ocr.js' %}?v=360"></script>
