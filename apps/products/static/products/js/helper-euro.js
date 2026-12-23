@@ -44,17 +44,22 @@
     button.hidden = !need || box.dataset.write !== '1';
     button.textContent = r.own ? 'Отложил ещё одну' : 'Отложил';
   }
-  document.querySelectorAll('.eg').forEach(setup);
-  // The photo viewer clones the caption. Restore live selections and totals.
-  const info = document.querySelector('.ef-info');
-  if (info) new MutationObserver(() => {
-    const box = info.querySelector('.eg');
-    if (!box) return;
-    const source = [...document.querySelectorAll('.ef-card .eg')].find(el =>
-      el.querySelector('script').textContent === box.querySelector('script').textContent);
-    if (source) box.querySelectorAll('select').forEach((el,i) => el.value = source.querySelectorAll('select')[i].value);
-    update(box);
-  }).observe(info, {childList:true});
+  function init() {
+    records.clear();
+    document.querySelectorAll('.eg').forEach(setup);
+    // The photo viewer clones the caption. Restore live selections and totals.
+    const info = document.querySelector('.ef-info');
+    if (info) new MutationObserver(() => {
+      const box = info.querySelector('.eg');
+      if (!box) return;
+      const source = [...document.querySelectorAll('.ef-card .eg')].find(el =>
+        el.querySelector('script').textContent === box.querySelector('script').textContent);
+      if (source) box.querySelectorAll('select').forEach((el,i) => el.value = source.querySelectorAll('select')[i].value);
+      update(box);
+    }).observe(info, {childList:true});
+  }
+  init();
+  document.addEventListener('euro:refresh', init);
   document.addEventListener('change', e => {
     const box = e.target.closest('.eg');
     if (box) update(box, e.target.matches('[data-year]') ? 'year' : e.target.matches('[data-mint]') ? 'mint' : '');

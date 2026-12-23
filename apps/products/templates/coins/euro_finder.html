@@ -9,17 +9,19 @@
 {% block extra_head %}
 {% if guest_mode %}
 <link rel="stylesheet" href="{% static 'products/css/helper-euro.css' %}?v=351">
-<script defer src="{% static 'products/js/helper-euro.js' %}?v=351"></script>
+<script defer src="{% static 'products/js/helper-euro.js' %}?v=352"></script>
 {% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=350">
-<script defer src="{% static 'products/js/euro-finder.js' %}?v=350"></script>
+<script defer src="{% static 'products/js/euro-finder.js' %}?v=352"></script>
 {% endblock %}
 {% block content %}
+<div id="ef-message" role="status" style="position:sticky;top:6rem;z-index:2;background:white;text-align:center"></div>
+<div id="ef-content">
 {% localize off %}
 {% if guest_mode %}
 <a class="ef-back" href="{{ request.path }}">← К списку помощника</a>
-{% if value %} · <a href="?mode=euro">Все номиналы</a>{% endif %}
+{% if value %} · <a class="ef-back" href="?mode=euro">Все номиналы</a>{% endif %}
 {% if writer %}<div hidden id="ef-token">{% csrf_token %}</div>{% endif %}
 {% else %}<a class="ef-back" href="{% if value %}{% url 'euro_finder' %}{% else %}{% url 'coin_directory' %}{% endif %}">← {% if value %}Все номиналы{% else %}Каталог монет{% endif %}</a>{% endif %}
 <div class="ef-intro">
@@ -41,8 +43,8 @@
 <form method="get" class="ef-filters">{% if guest_mode %}<input type="hidden" name="mode" value="euro">{% endif %}<input type="hidden" name="value" value="{{ value }}">
 <label>Год на монете<select name="year"><option value="">Не знаю · все годы</option>{% for y in years %}<option value="{{ y }}"{% if year == y %} selected{% endif %}>{{ y }}</option>{% endfor %}</select></label>
 <label>Страна<select name="country"><option value="">Все страны</option>{% for slug,name in countries %}<option value="{{ slug }}"{% if slug == selected %} selected{% endif %}>{{ name }}</option>{% endfor %}</select></label>
-<button>Показать</button><a href="?{% if guest_mode %}mode=euro&amp;{% endif %}value={{ value }}">Сбросить</a></form>
-<p>Стран и эмитентов · <b>{{ total }}</b> &nbsp; Карточек · <b>{{ cards|length }}</b></p>
+<button type="submit">Показать</button><a href="?{% if guest_mode %}mode=euro&amp;{% endif %}value={{ value }}">Сбросить</a></form>
+<p aria-live="polite">Стран и эмитентов · <b>{{ total }}</b> &nbsp; Карточек · <b>{{ cards|length }}</b></p>
 <p class="ef-note">Годы указаны по выпускам каталога. Дата на фото может отличаться. У одной страны бывает несколько типов монет, в том числе с похожим рисунком.{% if value == 200 %} Юбилейные 2 евро здесь не показаны.{% endif %}</p>
 <div class="ef-grid">
 {% for card in cards %}
@@ -77,4 +79,5 @@
 </dialog>
 {% endif %}
 {% endlocalize %}
+</div>
 {% endblock %}

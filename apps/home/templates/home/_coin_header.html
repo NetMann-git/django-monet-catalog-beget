@@ -1,9 +1,10 @@
   <header class="coin-home__header">
-    <div class="coin-home__bar coin-home__frame">
+    <div class="coin-home__bar coin-home__frame" style="flex-wrap:wrap;row-gap:.5rem;padding-block:.45rem">
       <a class="coin-museum-brand" href="{% url 'home' %}">
         <span class="coin-museum-brand__mark" aria-hidden="true"></span>MOONeta.ru
       </a>
       <a class="coin-home__nav-link" href="{% url 'coin_directory' %}">Каталог монет <span aria-hidden="true">⌄</span></a>
+      <a class="coin-home__nav-link" href="{% url 'euro_finder' %}">Определитель евро</a>
       {% if not hide_header_search %}
       <form class="coin-home__quick-search" method="get" action="{% url 'coin_search' %}" role="search" aria-label="Быстрый поиск">
         <label class="coin-home__sr" for="coin-home-quick-query">Название или каталожный номер</label>

@@ -26,6 +26,8 @@ class EuroFinderTests(TestCase):
     def test_public_faces(self):
         self.assertContains(self.client.get(reverse("coin_directory")), self.url)
         page = self.client.get(self.url)
+        self.assertContains(page, f'class="coin-home__nav-link" href="{self.url}">Определитель евро</a>')
+        self.assertContains(page, 'id="ef-content"')
         self.assertContains(page, 'class="ef-pick"', count=8)
         self.assertContains(page, "common.jpg")
         self.assertNotContains(page, "old.jpg")
