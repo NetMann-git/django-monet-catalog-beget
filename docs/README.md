@@ -1240,3 +1240,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/sweden/coin-165/ добавлено 25 регулярных и 4 юбилейных типа. Выпусков — 328, фотографий — 58.
 
 Данные в apps/products/data/sweden-gustaf-v-1908-1950.json, фотографии в media/coins/sweden/gustaf-v-1908-1950/.
+
+## Шаг 344 · Эстония › 2ая Республика (Крона) › 1991–2010
+
+В разделе /coins/estonia/coin-56/ добавлено 7 регулярных и 4 юбилейных типа. Выпусков — 39, фотографий — 22.
+
+Данные в apps/products/data/estonia-second-republic-kroon-1991-2010.json, фотографии в media/coins/estonia/second-republic-kroon-1991-2010/.
