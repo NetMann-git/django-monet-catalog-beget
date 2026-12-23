@@ -1,0 +1,164 @@
+"""Private, immutable snapshots of completed local checks."""
+import hashlib
+import io
+import json
+import re
+from pathlib import Path
+from tempfile import NamedTemporaryFile
+from urllib.parse import unquote, urlencode
+from uuid import uuid4
+from zipfile import ZipFile, BadZipFile
+
+from PIL import Image, ImageOps
+from django.conf import settings
+from django.core.management import CommandError
+from django.core.paginator import Paginator
+from django.http import Http404, HttpResponse
+from django.utils import timezone
+
+RUN = re.compile(r'[0-9]{20}-[0-9a-f]{32}')
+STATES = [('hit', 'Первое место'), ('near', 'Места 2–5'), ('miss', 'Вне пятёрки'),
+          ('errors', 'Все ошибки первого места')]
+CHANGES = [('up', 'Улучшилось'), ('down', 'Ухудшилось'), ('same', 'Без изменений')]
+
+
+def directory(uid):
+    path = (Path(settings.MOONETA_SYNC_CLIENT_DIR) / 'euro-history' / str(int(uid))).resolve()
+    for root in (settings.BASE_DIR, settings.MEDIA_ROOT, settings.STATIC_ROOT):
+        if root and path.is_relative_to(Path(root).resolve()):
+            raise CommandError('Для истории укажите папку синхронизации вне проекта и публичных папок.')
+    if 'public_html' in (part.lower() for part in path.parts):
+        raise CommandError('Историю нужно хранить вне public_html.')
+    return path
+
+
+def rank(order, target):
+    return order.index(target) + 1 if target in order else 6
+
+
+def reference(out, item, number):
+    entry = dict(title=item['title'], country=item['name'], unit=item['unit'], label=item['label'])
+    url = item.get('url', '')
+    if not url.startswith(settings.MEDIA_URL):
+        return entry
+    root = Path(settings.MEDIA_ROOT).resolve()
+    path = (root / unquote(url[len(settings.MEDIA_URL):])).resolve()
+    if not path.is_relative_to(root):
+        return entry
+    try:
+        with Image.open(path) as img:
+            face = ImageOps.exif_transpose(img).convert('RGB')
+            face.thumbnail((768, 768))
+            buf = io.BytesIO()
+            face.save(buf, 'JPEG', quality=92)
+    except (OSError, ValueError, Image.DecompressionBombError):
+        return entry
+    entry['image'] = f'r{number}'
+    out.writestr(entry['image'], buf.getvalue())
+    return entry
+
+
+def save(uid, archive, output, index, summary):
+    data = json.loads((output / 'report.json').read_text('utf8'))
+    raw = index.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != data['index_sha256']:
+        raise CommandError('Индекс изменился во время проверки. Повторите запуск.')
+    # Same first occurrence per signature as split() in retrain_euro_network.
+    unique = {}
+    catalog = {}
+    for item in json.loads(raw):
+        unique.setdefault(item['signature'], item)
+        catalog[item['country'], item['title'], item['jubilee']] = item
+    refs = list(unique.values())
+    folder = directory(uid)
+    folder.mkdir(mode=0o700, parents=True, exist_ok=True)
+    now = timezone.now()
+    run = now.strftime('%Y%m%d%H%M%S%f') + '-' + uuid4().hex
+    summary = dict(summary, run=run, date=timezone.localtime(now).strftime('%d.%m.%Y %H:%M:%S'),
+                   model=data['baseline_sha256'], index=data['index_sha256'])
+    with NamedTemporaryFile(dir=folder, delete=False) as tmp:
+        pending = Path(tmp.name)
+    try:
+        with ZipFile(archive) as source, ZipFile(pending, 'w') as out:
+            labels = {row['file']: row for row in json.loads(source.read('labels.json'))}
+            photos, faces = [], {}
+            for i, row in enumerate(data['control']):
+                target, before, after = row['target'], row['raw'], row['before']
+                label = labels[row['file']]
+                expected = catalog[label['country'], label['title'], str(label['category']) == '2']
+                for item in (expected, refs[before[0]], refs[after[0]]):
+                    if item['id'] not in faces:
+                        faces[item['id']] = reference(out, item, len(faces))
+                a, b = rank(before, target), rank(after, target)
+                image = f'p{i}'
+                out.writestr(image, source.read(row['file']))
+                photos.append(dict(image=image, number=label['id'], expected=expected['id'],
+                                   first=expected['id'] if b == 1 else refs[after[0]]['id'],
+                                   previous=expected['id'] if a == 1 else refs[before[0]]['id'],
+                                   a=a, b=b, status='hit' if b == 1 else 'miss' if b == 6 else 'near',
+                                   change='up' if b < a else 'down' if b > a else 'same'))
+            out.writestr('summary', json.dumps(summary))
+            out.writestr('gallery', json.dumps(dict(photos=photos, faces=faces)), compress_type=8)
+        pending.replace(folder / (run + '.zip'))
+    finally:
+        pending.unlink(missing_ok=True)
+
+
+def selected_file(uid, run):
+    if not RUN.fullmatch(run):
+        raise Http404
+    path = directory(uid) / (run + '.zip')
+    if not path.is_file() or path.is_symlink():
+        raise Http404
+    return path
+
+
+def image(uid, run, name):
+    if not re.fullmatch('[rp][0-9]{1,6}', name):
+        raise Http404
+    try:
+        with ZipFile(selected_file(uid, run)) as z:
+            return HttpResponse(z.read(name), content_type='image/jpeg', headers={'X-Content-Type-Options': 'nosniff'})
+    except (KeyError, OSError, BadZipFile):
+        raise Http404
+
+
+def gallery(uid, params):
+    history = []
+    for path in sorted(directory(uid).glob('*.zip'), reverse=True):
+        if path.is_symlink() or not RUN.fullmatch(path.stem):
+            continue
+        try:
+            with ZipFile(path) as z:
+                history.append(json.loads(z.read('summary')))
+        except (OSError, ValueError, KeyError, BadZipFile):
+            continue
+    if not history:
+        return {}
+    run = params.get('run') or history[0]['run']
+    with ZipFile(selected_file(uid, run)) as z:
+        current = json.loads(z.read('summary'))
+        items = json.loads(z.read('gallery'))
+    matches, countries, units = [], set(), {}
+    for row in items['photos']:
+        for key in ('expected', 'first', 'previous'):
+            row[key] = items['faces'][str(row[key])]
+        face = row['expected']
+        countries.add(face['country'])
+        units[face['unit']] = face['label']
+        status = params.get('status')
+        if status and not (row['status'] == status or (status == 'errors' and row['b'] > 1)):
+            continue
+        if params.get('change') and params['change'] != row['change']:
+            continue
+        if params.get('country') and params['country'] != face['country']:
+            continue
+        if params.get('unit') and params['unit'] != str(face['unit']):
+            continue
+        matches.append(row)
+    query = params.copy()
+    query.pop('page', None)
+    query['run'] = run
+    return dict(history=history, job=current, filters=params, states=STATES, changes=CHANGES,
+                countries=sorted(countries), units=[(str(k), units[k]) for k in sorted(units)],
+                page=Paginator(matches, 12).get_page(params.get('page')), query=urlencode(query))

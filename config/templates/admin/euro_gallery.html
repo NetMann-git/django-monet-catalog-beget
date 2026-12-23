@@ -1,0 +1,55 @@
+<style>
+.eg{margin:22px 0}.eg form,.eg header,.eg nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.eg label{display:grid;gap:5px;font-weight:600}.eg select{max-width:100%;height:auto;padding:8px}
+.eg form{align-items:flex-end}.eg article{border:1px solid var(--hairline-color);border-radius:14px;padding:16px;margin:16px 0}
+.eg header{justify-content:space-between}.eg header strong{padding:5px 10px;border-radius:20px}
+.eg .hit{background:#d6f4e3;color:#075538}.eg .miss{background:#ffe0db;color:#902c25}.eg .near{background:#fff0c1;color:#75500b}
+.eg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.eg figure{margin:0;text-align:center;overflow-wrap:anywhere}.eg img{display:block;width:100%;height:auto;max-width:182px;aspect-ratio:1;object-fit:contain;margin:10px auto;cursor:zoom-in;border-radius:10px}
+.eg dialog{background:var(--body-bg);color:var(--body-fg);border:none;border-radius:14px;max-width:88vw}
+.eg dialog::backdrop{background:#000b}.eg dialog img{width:min(74vh,80vw);max-width:none;cursor:zoom-out}
+.eg .button{padding:10px 15px;cursor:pointer}.eg details{margin-top:24px}.eg summary{cursor:pointer;color:var(--delete-button-bg)}
+@media(max-width:600px){.eg-grid{grid-template-columns:1fr 1fr}.eg figure:first-child{grid-column:span 2}.eg article{padding:10px}.eg label{max-width:100%}}
+</style>
+<section class="eg">
+<h2>Галерея результатов</h2>
+<form method="get">
+<input type="hidden" name="run" value="{{ job.run }}">
+<label>После обработки<select name="status"><option value="">Все ответы</option>{% for k,v in states %}<option value="{{ k }}" {% if filters.status == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
+<label>Место в пятёрке<select name="change"><option value="">Все изменения</option>{% for k,v in changes %}<option value="{{ k }}" {% if filters.change == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
+<label>Страна<select name="country"><option value="">Все страны</option>{% for c in countries %}<option {% if filters.country == c %}selected{% endif %}>{{ c }}</option>{% endfor %}</select></label>
+<label>Номинал<select name="unit"><option value="">Все номиналы</option>{% for k,v in units %}<option value="{{ k }}" {% if filters.unit == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
+<button class="button">Показать</button><a href="?run={{ job.run }}">Сбросить</a>
+</form>
+<p>Найдено снимков — {{ page.paginator.count }}. Нажмите на фото для увеличения.</p>
+{% for row in page %}
+<article>
+<header><b>Фото №{{ row.number }} · {{ row.expected.country }} · {{ row.expected.label }}</b>
+<strong class="{{ row.status }}">{% if row.b == 1 %}Верно с первого места{% elif row.b == 6 %}Вне пятёрки{% else %}В пятёрке · место {{ row.b }}{% endif %}</strong></header>
+<p>Место эталона до и после коррекции фона &nbsp; <b>{% if row.a == 6 %}вне пятёрки{% else %}{{ row.a }}{% endif %} → {% if row.b == 6 %}вне пятёрки{% else %}{{ row.b }}{% endif %}</b>
+{% if row.change == 'up' %} · Улучшилось{% elif row.change == 'down' %} · Ухудшилось{% endif %}</p>
+<div class="eg-grid">
+<figure><b>Снимок</b>{% include 'admin/euro_image.html' with img=row.image alt='Снимок монеты' %}</figure>
+<figure><b>Первый ответ после обработки</b>{% include 'admin/euro_image.html' with img=row.first.image alt=row.first.title %}{{ row.first.country }} · {{ row.first.title }}</figure>
+<figure><b>Правильный эталон</b>{% include 'admin/euro_image.html' with img=row.expected.image alt=row.expected.title %}{{ row.expected.country }} · {{ row.expected.title }}</figure>
+</div>
+{% if row.first != row.previous %}<details><summary>Первый ответ до обработки · {{ row.previous.country }} · {{ row.previous.title }}</summary>{% include 'admin/euro_image.html' with img=row.previous.image alt=row.previous.title %}</details>{% endif %}
+</article>
+{% empty %}<p>Подходящих снимков нет. Измените фильтры.</p>{% endfor %}
+{% if page.has_other_pages %}<nav>{% if page.has_previous %}<a href="?{{ query }}&amp;page={{ page.previous_page_number }}">← Назад</a>{% endif %} {{ page.number }} из {{ page.paginator.num_pages }} {% if page.has_next %}<a href="?{{ query }}&amp;page={{ page.next_page_number }}">Далее →</a>{% endif %}</nav>{% endif %}
+<details><summary>Удалить эту проверку с компьютера</summary>
+<form method="post">{% csrf_token %}<input type="hidden" name="run" value="{{ job.run }}"><input type="hidden" name="action" value="delete">
+<label><span><input type="checkbox" required name="confirmed" value="yes"> Удалить отчёт и снимки за {{ job.date }}. Данные на Beget сохранятся.</span></label>
+<button class="button" style="background:var(--delete-button-bg)">Подтвердить удаление</button></form></details>
+<dialog id="eg-zoom"><form method="dialog"><button class="button">Закрыть</button></form><img alt=""></dialog>
+<script>
+(() => {
+ const dialog=document.getElementById('eg-zoom'), large=dialog.querySelector('img');
+ if(!dialog.showModal)return;
+ document.querySelectorAll('.eg a[data-zoom]').forEach(a=>a.onclick=e=>{
+   e.preventDefault();large.src=a.href;large.alt=a.querySelector('img').alt;dialog.showModal();
+ });
+ dialog.onclick=e=>{if(e.target===large || e.target===dialog)dialog.close()};
+})();
+</script>
+</section>

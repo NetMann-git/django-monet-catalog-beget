@@ -102,3 +102,42 @@ class PanelTests(TestCase):
                 self.assertEqual(self.client.post(self.url, **self.local).status_code, 302)
             thread.return_value.start.assert_called_once()
             self.assertContains(self.client.get(self.url, **self.local), 'Запрашиваем')
+
+    def test_gallery(self):
+        from apps.products import euro_training_history as history
+        from django.http import Http404
+        from PIL import Image
+        media = self.root / 'media'
+        media.mkdir()
+        Image.new('RGB', (40, 40), 'gray').save(media / 'ref.jpg')
+        index = media / 'index.json'
+        index.write_text(json.dumps([dict(signature=str(i), id=i, country='de', name='Germany',
+                                         title=str(i), unit=1, label='Cent', jubilee=False,
+                                         url='/media/ref.jpg') for i in range(6)]))
+        report = dict(index_sha256=hashlib.sha256(index.read_bytes()).hexdigest(), baseline_sha256='test',
+                      control=[dict(file='photos/1.jpg', target=0, raw=[0,1,2,3,4], before=[1,0,2,3,4])])
+        (self.root / 'report.json').write_text(json.dumps(report))
+        path = self.root / 'test.zip'
+        with ZipFile(path, 'w') as archive:
+            archive.writestr('labels.json', json.dumps([dict(file='photos/1.jpg', id=1, country='de',
+                                                             title='0', category='1')]))
+            archive.writestr('photos/1.jpg', (media / 'ref.jpg').read_bytes())
+        uid = self.user.pk
+        with self.settings(MEDIA_ROOT=media):
+            for _ in range(2):
+                history.save(uid, path, self.root, index, dict(count=1, rows=[dict(k='1', after='0%')]))
+            (media / 'ref.jpg').unlink()
+            response = self.client.get(self.url, {'change':'down','unit':'1','status':'errors'}, **self.local)
+            self.assertContains(response, 'Ухудшилось')
+            self.assertContains(response, 'Фото №1')
+            self.assertEqual(len(response.context['history']), 2)
+            run = response.context['job']['run']
+            for img in ('p0','r0'):
+                self.assertEqual(self.client.get(self.url, dict(run=run, image=img), **self.local).status_code, 200)
+            with self.assertRaises(Http404):
+                history.image(uid + 1, run, 'p0')
+            self.assertNotContains(self.client.get(self.url, dict(change='up'), **self.local), 'Фото №1')
+            self.assertEqual(self.client.post(self.url, dict(action='delete', run=run), **self.local).status_code, 403)
+            self.client.post(self.url, dict(action='delete', run=run, confirmed='yes'), **self.local)
+            self.assertEqual(len(history.gallery(uid, {})['history']), 1)
+            self.assertEqual(self.client.get(self.url, dict(run=run, image='p0'), **self.local).status_code, 404)

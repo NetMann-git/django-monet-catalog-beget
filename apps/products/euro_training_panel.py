@@ -12,7 +12,7 @@ from django.core.management import CommandError
 from django.http import HttpResponseForbidden
 from django.shortcuts import redirect
 from django.template.response import TemplateResponse
-from django.utils import timezone
+from . import euro_training_history as history
 from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_http_methods
 
@@ -66,7 +66,8 @@ def worker(uid, name, username):
             count = download(sync.remote, key, username, archive, progress)
             progress(f'Получено фото — {count}. Сравниваем результаты в локальном Chromium…')
             result = verify(archive, Path(tmp) / 'report', index)
-        _jobs[uid] = dict(count=count, finished=timezone.now(), **result)
+            history.save(uid, archive, Path(tmp) / 'report', index, dict(count=count, **result))
+        _jobs[uid] = {}
     except CommandError as exc:
         _jobs[uid] = dict(error=str(exc))
     except subprocess.TimeoutExpired:
@@ -84,7 +85,14 @@ def panel(request):
     if not request.user.is_superuser or not state:
         return HttpResponseForbidden('Нужны локальный суперпользователь и настроенная синхронизация коллекции.')
     uid = request.user.pk
+    if request.method == 'GET' and 'image' in request.GET:
+        return history.image(uid, request.GET.get('run', ''), request.GET['image'])
     if request.method == 'POST':
+        if request.POST.get('action') == 'delete':
+            if request.POST.get('confirmed') != 'yes':
+                return HttpResponseForbidden()
+            history.selected_file(uid, request.POST.get('run', '')).unlink()
+            return redirect(request.path)
         users = state['users']
         name = vault.target(request.user, users)
         thread = threading.Thread(target=worker, args=(uid, name, users['server']), daemon=True)
@@ -98,4 +106,10 @@ def panel(request):
         return redirect(request.path)
     context = dict(admin.site.each_context(request), title='Обучение нейросети',
                    job=_jobs.get(uid, {}), busy=_lock.locked())
+    context['error'] = context['job'].get('error')
+    if not context['busy']:
+        try:
+            context.update(history.gallery(uid, request.GET))
+        except CommandError as exc:
+            context['error'] = str(exc)
     return TemplateResponse(request, 'admin/euro_training_check.html', context)
