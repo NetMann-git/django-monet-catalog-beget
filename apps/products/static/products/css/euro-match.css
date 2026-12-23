@@ -7,3 +7,6 @@
 #em img{width:100%;max-width:145px;aspect-ratio:1;object-fit:contain}
 #em small{display:block;margin-top:8px}
 @media(max-width:700px){#em .em-list{display:flex;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x proximity}#em .em-list button{flex:0 0 44%;scroll-snap-align:start}#em-retry{margin:6px 0}}
+.em-unit{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:14px;margin-top:8px}
+.em-unit select{max-width:100%;min-height:44px}
+.em-confidence:not(:empty){padding:10px 12px;margin:10px 0;border-left:4px solid #986523;border-radius:6px;background:#fff2da;color:#463419;font-weight:600}

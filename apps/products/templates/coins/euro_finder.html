@@ -9,8 +9,8 @@
 {% block extra_head %}
 <link rel="stylesheet" href="{% static 'products/css/euro-capture.css' %}?v=358">
 <script defer src="{% static 'products/js/euro-capture.js' %}?v=358"></script>
-<link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=358">
-<script defer src="{% static 'products/js/euro-match.js' %}?v=358"></script>
+<link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=359">
+<script defer src="{% static 'products/js/euro-match.js' %}?v=359"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=358">
 <script defer src="{% static 'products/js/euro-compare.js' %}?v=358"></script>
 {% if guest_mode %}
@@ -33,6 +33,10 @@
 <section class="ec-panel" hidden aria-label="Фото своей монеты">
 <img class="ec-preview" hidden alt="Ваш снимок">
 <div><strong>Определить монету по фото</strong>
+<label class="em-unit">Номинал для распознавания
+<select id="em-unit"><option value="">Все номиналы</option>
+{% for n,title,photo in units %}<option value="{{ n }}">{{ title }}</option>{% endfor %}
+</select></label>
 {% include 'coins/_euro_camera.html' %}
 <small class="ec-hint">Снимите сторону с рисунком. Фото останется в этой вкладке.</small></div>
 </section>
@@ -41,8 +45,9 @@
 <div id="ev-result" hidden><canvas width="240" height="240"></canvas><div><b>После обработки</b><p></p></div></div>
 <strong>Похожие монеты</strong>
 <button type="button" id="em-retry">Найти снова</button>
+<div class="em-confidence" aria-live="polite"></div>
 <p role="status"></p><div class="em-list"></div>
-<small>Снимайте одну монету со стороны рисунка целиком, на однотонном фоне. Сверьте год и двор самостоятельно.</small>
+<small>Оценка относится к первому варианту среди выбранных эталонов. Снимайте одну монету со стороны рисунка целиком, на однотонном фоне. Сверьте год и двор самостоятельно.</small>
 </section>
 <div id="ef-sort" hidden>
 <label><input type="checkbox" id="ef-batch"> Разбираю мелочь</label>

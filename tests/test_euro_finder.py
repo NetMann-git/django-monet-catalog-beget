@@ -170,3 +170,13 @@ class EuroFinderTests(TestCase):
             self.assertContains(page, 'euro-capture.js')
             self.assertContains(page, 'Обычная камера')
             self.assertContains(page, 'playsinline')
+
+    def test_recognition_unit_and_confidence(self):
+        for params in ({}, {"value":100}, {"kind":"jubilee"}):
+            page = self.client.get(self.url, params)
+            self.assertContains(page, 'id="em-unit"', count=1)
+            self.assertContains(page, 'class="em-confidence"', count=1)
+            options = page.content.decode().split('id="em-unit">', 1)[1].split('</select>', 1)[0]
+            self.assertEqual(options.count('<option'), 9)
+            for unit, name in VALUES.items():
+                self.assertIn(f'<option value="{unit}">{name}</option>', options)

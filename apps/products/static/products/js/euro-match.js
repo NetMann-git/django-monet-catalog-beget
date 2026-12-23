@@ -1,7 +1,13 @@
 (() => {
   const box = document.querySelector('#em');
   if (!box) return;
-  const list = box.querySelector('.em-list'), status = box.querySelector('p');
+  const list = box.querySelector('.em-list'), status = box.querySelector('p[role=status]');
+  const unit=document.querySelector('#em-unit');
+  const verdict=box.querySelector('.em-confidence');
+  unit.addEventListener('change',()=>{ if(current) search(current); });
+  document.addEventListener('euro:next',()=>{
+    if(!document.querySelector('#ef-keep')?.checked) unit.value='';
+  });
   let current, version = 0, index;
   const N = 72, size = 240;
   const cos = [], sin = [];
@@ -78,8 +84,9 @@
     for(let i=0;i<f.length;i++) f[i]/=norm;
     return f;
   }
-  function similarity(ref, queries) {
-    let high=0;
+  // Shortlist by rotational correlation, then inspect the aligned relief.
+  function align(ref, queries) {
+    let high=-Infinity, query, rotation;
     for(const q of queries) for(let shift=0;shift<N;shift++) {
       let sum=0;
       for(let start=0;start<ref.length;start+=N) {
@@ -89,9 +96,110 @@
           if(k===start+N) k=start;
         }
       }
-      high=Math.max(high,sum);
+      if(sum>high) { high=sum; query=q; rotation=shift; }
     }
-    return high;
+    return {base:high,query,rotation};
+  }
+
+  // Wrap angular coordinates inside the same ring.
+  const at=(i,offset)=>i-i%N+(i%N+offset+N)%N;
+  function describe(v) {
+    const dx=new Float32Array(v.length),dy=new Float32Array(v.length);
+    for(let i=N;i<v.length-N;i++) {
+      dx[i]=v[at(i,1)]-v[at(i,-1)];
+      dy[i]=v[i+N]-v[i-N];
+    }
+    // Minimum eigenvalue of the gradient matrix in a 3x3 neighbourhood.
+    const corners=[];
+    for(let i=3*N;i<v.length-3*N;i++){
+      let a=0,b=0,c=0;
+      for(let r=-1;r<=1;r++) for(let t=-1;t<=1;t++) {
+        const j=at(i+r*N,t);
+        a+=dx[j]*dx[j]; b+=dx[j]*dy[j]; c+=dy[j]*dy[j];
+      }
+      const strength=a+c-Math.hypot(a-c,2*b);
+      if(strength>1e-5) corners.push({i,strength});
+    }
+    corners.sort((a,b)=>b.strength-a.strength);
+    const points=[];
+    for(const {i} of corners) {
+      if(points.every(j=>{
+        const angle=Math.abs(i%N-j%N);
+        return Math.abs(Math.floor(i/N)-Math.floor(j/N))>2 || Math.min(angle,N-angle)>3;
+      })) points.push(i);
+      if(points.length===32) break;
+    }
+    return {v,dx,dy,points};
+  }
+
+  function detailScore(a,i,b,j) {
+    let aa=0,bb=0,ab=0;
+    for(let r=-1;r<=1;r++) for(let t=-2;t<=2;t++){
+      const u=a[at(i+r*N,t)],v=b[at(j+r*N,t)];
+      aa+=u*u;bb+=v*v;ab+=u*v;
+    }
+    return ab/Math.sqrt(aa*bb+1e-14);
+  }
+
+  function refine(item) {
+    const ref=describe(item.row.vector);
+    let best=-Infinity;
+    for(const half of [-.5,0,.5]) {
+      const aligned=item.query.map((_,i)=>{
+        const t=item.rotation+half, k=Math.floor(t);
+        return item.query[at(i,k)]*(1-t+k)+item.query[at(i,k+1)]*(t-k);
+      });
+      const q=describe(aligned);
+      let aa=0,bb=0,ab=0,center=0,x=0,y=0;
+      for(let i=N;i<aligned.length-N;i++) {
+        // Outer stars and rim are shared by many unrelated designs.
+        const weight=i<14*N?1:.32;
+        aa+=weight*(ref.dx[i]**2+ref.dy[i]**2);
+        bb+=weight*(q.dx[i]**2+q.dy[i]**2);
+        ab+=weight*(ref.dx[i]*q.dx[i]+ref.dy[i]*q.dy[i]);
+        if(i<14*N) {
+          center+=ref.v[i]*q.v[i];
+          x+=ref.v[i]**2; y+=q.v[i]**2;
+        }
+      }
+      const contours=ab/Math.sqrt(aa*bb+1e-14);
+      const middle=center/Math.sqrt(x*y+1e-14);
+      let texture=0,hits=0;
+      const used=new Set();
+      for(const i of ref.points) {
+        let peak=0, candidate;
+        for(let r=-1;r<=1;r++) for(let t=-1;t<=1;t++) {
+          const j=at(i+r*N,t);
+          peak=Math.max(peak,detailScore(ref.v,i,q.v,j));
+        }
+        texture+=peak;
+        for(const j of q.points) {
+          const d=Math.abs(i%N-j%N);
+          if(used.has(j) || Math.min(d,N-d)>2 ||
+             Math.abs(Math.floor(i/N)-Math.floor(j/N))>1) continue;
+          if(detailScore(ref.v,i,q.v,j)>.54) { candidate=j; break; }
+        }
+        if(candidate!==undefined) { used.add(candidate); hits++; }
+      }
+      const count=Math.max(1,ref.points.length);
+      const score=.38*item.base+.21*contours+.18*middle+.14*(texture/count)+.09*(hits/count);
+      if(score>best) {
+        best=score;
+        Object.assign(item,{score,hits,contours,middle});
+      }
+    }
+  }
+
+  function confidence(scores) {
+    const first=scores[0];
+    if(scores.length===1) return 'Уверенность не оценена — только один эталон. Сверьте рисунок.';
+    const gap=first.score-scores[1].score;
+    if(first.score<.23 || first.hits<2 || first.middle<.1)
+      return 'Низкая уверенность. Попробуйте переснять монету без бликов.';
+    if(gap<.04) return 'Низкая уверенность. Несколько похожих вариантов — сравните детали.';
+    if(first.score>=.46 && gap>=.09 && first.hits>=7 && first.contours>.3)
+      return 'Высокая уверенность. Сверьте первый вариант.';
+    return 'Средняя уверенность. Сравните первые варианты.';
   }
   function show(row) {
     const button=document.createElement('button');
@@ -109,6 +217,7 @@
     const ticket=++version;
     current=img;
     list.replaceChildren();
+    verdict.textContent='';
     box.hidden=!img;
     if(!img) {
       const canvas=document.querySelector('#ev-result canvas');
@@ -144,19 +253,32 @@
         }
         if (!index.length) { index=null; throw Error('index'); }
       }
-      const scores=[];
-      for(let i=0;i<index.length;i++) {
-        if(i%30===0) {
+      const pool=index.filter(row=>!unit.value || String(row.unit)===unit.value);
+      if(!pool.length) {
+        status.textContent='Для этого номинала нет эталонов. Выберите «Все номиналы».';
+        return;
+      }
+      const aligned=[];
+      for(let i=0;i<pool.length;i++) {
+        if(i%20===0) {
           await new Promise(resolve=>setTimeout(resolve,0));
           if(ticket!==version) return;
-          status.textContent='Сравниваем с каталогом · '+i+' из '+index.length;
+          status.textContent='Сравниваем с каталогом · '+i+' из '+pool.length;
         }
-        scores.push({row:index[i],score:similarity(index[i].vector,queries)});
+        aligned.push({row:pool[i],...align(pool[i].vector,queries)});
+      }
+      const scores=aligned.sort((a,b)=>b.base-a.base).slice(0,32);
+      for(let i=0;i<scores.length;i++) {
+        if(i%6===0) {
+          await new Promise(resolve=>setTimeout(resolve,0));
+          if(ticket!==version) return;
+          status.textContent='Сверяем контуры и детали…';
+        }
+        refine(scores[i]);
       }
       scores.sort((a,b)=>b.score-a.score);
-      if(!scores.length) throw Error('index');
-      status.textContent=(scores[0].score<.22?'Сходство слабое. Попробуйте переснять монету. ':'')+
-        'Проверено эталонов: '+scores.length+'. Нажмите на вариант для сравнения.';
+      verdict.textContent=confidence(scores);
+      status.textContent='Проверено эталонов: '+pool.length+'. Нажмите на вариант для сравнения.';
       scores.slice(0,5).forEach(item=>show(item.row));
     } catch (err) {
       if(ticket!==version) return;
