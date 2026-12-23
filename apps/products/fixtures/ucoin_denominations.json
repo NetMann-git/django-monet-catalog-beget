@@ -6868,5 +6868,50 @@
         "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=541"
       }
     ]
+  },
+  {
+    "country_slug": "cyprus",
+    "period_slug": "ucoin-542",
+    "currency": {
+      "slug": "cypriot-shilling",
+      "name": "Кипрский шиллинг (9 пиастров)"
+    },
+    "denominations": [
+      {
+        "slug": "quarter-piastre",
+        "name": "¼ пиастра",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=542"
+      },
+      {
+        "slug": "half-piastre",
+        "name": "½ пиастра",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=542"
+      },
+      {
+        "slug": "1-piastre",
+        "name": "1 пиастр",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=542"
+      },
+      {
+        "slug": "4-half-piastres",
+        "name": "4½ пиастра",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=542"
+      },
+      {
+        "slug": "9-piastres",
+        "name": "9 пиастров",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=542"
+      },
+      {
+        "slug": "18-piastres",
+        "name": "18 пиастров",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=542"
+      },
+      {
+        "slug": "45-piastres",
+        "name": "45 пиастров",
+        "source": "https://ru.ucoin.net/catalog/?country=cyprus&period=542"
+      }
+    ]
   }
 ]

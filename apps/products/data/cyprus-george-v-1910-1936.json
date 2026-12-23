@@ -1,0 +1,569 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "cyprus",
+      "period": "ucoin-542",
+      "currency": "cypriot-shilling",
+      "denomination": "quarter-piastre",
+      "catalog_number": "KM# 16",
+      "fields": {
+        "title": "¼ пиастра · 1922–1926",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-4-piastres-1922-1926/?tid=62404",
+        "issue_range": "1922–1926",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.91",
+        "diameter_mm": "21",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "¼ пиастра · 1926",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 360000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "¼ пиастра · 1922",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 72000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/1-4-piastre-george-v-1926-cyprus-o-51261.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km16-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-4-piastre-george-v-km-16-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/1-4-piastre-george-v-1926-cyprus-r-51261.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km16-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-4-piastre-george-v-km-16-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-542",
+      "currency": "cypriot-shilling",
+      "denomination": "half-piastre",
+      "catalog_number": "KM# 17",
+      "fields": {
+        "title": "½ пиастра · 1922–1931",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-2-piastre-1922-1931/?tid=62399",
+        "issue_range": "1922–1931",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.83",
+        "diameter_mm": "27.5",
+        "thickness_mm": "1"
+      },
+      "issues": [
+        {
+          "year": 1931,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1931",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 90000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1930",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 180000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1927",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 108000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1922",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 36000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/1-2-piastre-george-v-1927-cyprus-o-123643.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km17-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-2-piastre-george-v-km-17-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/1-2-piastre-george-v-1927-cyprus-r-123643.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km17-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-2-piastre-george-v-km-17-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-542",
+      "currency": "cypriot-shilling",
+      "denomination": "half-piastre",
+      "catalog_number": "KM# 20",
+      "fields": {
+        "title": "½ пиастра · 1934",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-2-piastre-1934/?tid=62403",
+        "issue_range": "1934",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.5",
+        "diameter_mm": "19.4",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1934,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "½ пиастра · 1934",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1440000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/1-2-piastre-george-v-1934-cyprus-o-51258.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km20-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-2-piastre-george-v-km-20-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/1-2-piastre-george-v-1934-cyprus-r-51258.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km20-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-2-piastre-george-v-km-20-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-542",
+      "currency": "cypriot-shilling",
+      "denomination": "1-piastre",
+      "catalog_number": "KM# 18",
+      "fields": {
+        "title": "1 пиастр · 1922–1931",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-piastre-1922-1931/?tid=62406",
+        "issue_range": "1922–1931",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "11.6",
+        "diameter_mm": "32"
+      },
+      "issues": [
+        {
+          "year": 1931,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1931",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 45000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1930",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 96000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1927",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 127000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1922",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 54000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/piastre-george-v-1930-cyprus-o-51273.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km18-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-piastre-george-v-km-18-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/piastre-george-v-1930-cyprus-r-51273.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km18-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-piastre-george-v-km-18-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-542",
+      "currency": "cypriot-shilling",
+      "denomination": "1-piastre",
+      "catalog_number": "KM# 21",
+      "fields": {
+        "title": "1 пиастр · 1934",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-1-piastre-1934/?tid=62410",
+        "issue_range": "1934",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг с волнообразным краем",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.18",
+        "diameter_mm": "23",
+        "thickness_mm": "1.75"
+      },
+      "issues": [
+        {
+          "year": 1934,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "1 пиастр · 1934",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1440000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/piastre-george-v-1934-cyprus-o-51272.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km21-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-piastre-george-v-km-21-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/piastre-george-v-1934-cyprus-r-51272.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km21-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-piastre-george-v-km-21-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-542",
+      "currency": "cypriot-shilling",
+      "denomination": "4-half-piastres",
+      "catalog_number": "KM# 15",
+      "fields": {
+        "title": "4½ пиастра · 1921",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-4-1-2-piastres-1921/?tid=62411",
+        "issue_range": "1921",
+        "metal": "Серебро 925 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.83",
+        "diameter_mm": "19.3",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1921,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "4½ пиастра · 1921",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 600000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/4-1-2-piastres-george-v-1921-cyprus-o-51288.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km15-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-4-1-2-piastres-george-v-km-15-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/4-1-2-piastres-george-v-1921-cyprus-r-51288.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km15-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-4-1-2-piastres-george-v-km-15-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-542",
+      "currency": "cypriot-shilling",
+      "denomination": "9-piastres",
+      "catalog_number": "KM# 13",
+      "fields": {
+        "title": "9 пиастров · 1913–1921",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-9-piastres-1913-1921/?tid=62412",
+        "issue_range": "1913–1921",
+        "metal": "Серебро 925 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.6",
+        "diameter_mm": "23.6",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1921,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "9 пиастров · 1921",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 490000
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "9 пиастров · 1919",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "9 пиастров · 1913",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 50000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/nine-piastres-george-v-1921-cyprus-o-51284.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km13-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-nine-piastres-george-v-km-13-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/nine-piastres-george-v-1921-cyprus-r-51284.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km13-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-nine-piastres-george-v-km-13-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-542",
+      "currency": "cypriot-shilling",
+      "denomination": "18-piastres",
+      "catalog_number": "KM# 14",
+      "fields": {
+        "title": "18 пиастров · 1913–1921",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-18-piastres-1913-1921/?tid=62415",
+        "issue_range": "1913–1921",
+        "metal": "Серебро 925 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "11.31",
+        "diameter_mm": "29.8",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1921,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "18 пиастров · 1921",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 155000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "18 пиастров · 1913",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 25000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/eighteen-piastres-george-v-1921-cyprus-o-51298.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km14-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-3-oz-silver-eighteen-piastres-george-v-km-14-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/eighteen-piastres-george-v-1921-cyprus-r-51298.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km14-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-1-3-oz-silver-eighteen-piastres-george-v-km-14-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "cyprus",
+      "period": "ucoin-542",
+      "currency": "cypriot-shilling",
+      "denomination": "45-piastres",
+      "catalog_number": "KM# 19",
+      "fields": {
+        "title": "45 пиастров · 50 лет британского управления Кипром · 1928",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/cyprus-45-piastres-1928/?tid=62823",
+        "issue_range": "1928",
+        "metal": "Серебро 925 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "28.28",
+        "diameter_mm": "38.7",
+        "thickness_mm": "2.9"
+      },
+      "issues": [
+        {
+          "year": 1928,
+          "mint": "Лондон",
+          "variety": "",
+          "fields": {
+            "title": "45 пиастров · 50 лет британского управления Кипром · 1928",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 80000,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/forty-five-piastres-50th-anniversary-of-british-rule-1928-cyprus-o-51294.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km19-obverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-forty-five-piastres-50th-anniversary-of-british-rule-km-19-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://coinscatalog.net/images/big-4x/31/forty-five-piastres-50th-anniversary-of-british-rule-1928-cyprus-r-51294.jpg",
+          "path": "coins/cyprus/george-v-1910-1936/km19-reverse.jpg",
+          "terms_url": "https://coinscatalog.net/cyprus/coin-silver-forty-five-piastres-50th-anniversary-of-british-rule-km-19-piastre-coinage",
+          "credit": "CoinsCatalog.NET",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}

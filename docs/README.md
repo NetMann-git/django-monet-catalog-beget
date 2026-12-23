@@ -1192,3 +1192,9 @@ python manage.py rollback_coin_helpers --username admin --settings=config.settin
 В разделе /coins/cyprus/coin-541/ добавлены 13 регулярных типов, 22 выпуска и 26 фотографий.
 
 Данные в apps/products/data/cyprus-george-vi-1937-1952.json, фотографии в media/coins/cyprus/george-vi-1937-1952/.
+
+## Шаг 336 · Кипр › Король Георг V › 1910–1936
+
+В разделе /coins/cyprus/coin-542/ добавлены 8 регулярных типов и 1 юбилейный, 19 выпусков и 18 фотографий.
+
+Данные в apps/products/data/cyprus-george-v-1910-1936.json, фотографии в media/coins/cyprus/george-v-1910-1936/.
