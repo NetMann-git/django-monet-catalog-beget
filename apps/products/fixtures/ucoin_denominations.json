@@ -7058,5 +7058,80 @@
         "source": "https://ru.ucoin.net/catalog/?country=portugal&period=132"
       }
     ]
+  },
+  {
+    "country_slug": "portugal",
+    "period_slug": "ucoin-232",
+    "currency": {
+      "slug": "portuguese-escudo",
+      "name": "Португальское эскудо"
+    },
+    "denominations": [
+      {
+        "slug": "1-centavo",
+        "name": "1 сентаво",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "2-centavos",
+        "name": "2 сентаво",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "4-centavos",
+        "name": "4 сентаво",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "5-centavos",
+        "name": "5 сентаво",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "10-centavos",
+        "name": "10 сентаво",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "20-centavos",
+        "name": "20 сентаво",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "50-centavos",
+        "name": "50 сентаво",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "1-escudo",
+        "name": "1 эскудо",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "2-5-escudos",
+        "name": "2.5 эскудо",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "5-escudos",
+        "name": "5 эскудо",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "10-escudos",
+        "name": "10 эскудо",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "20-escudos",
+        "name": "20 эскудо",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      },
+      {
+        "slug": "50-escudos",
+        "name": "50 эскудо",
+        "source": "https://ru.ucoin.net/catalog/?country=portugal&period=232"
+      }
+    ]
   }
 ]

@@ -1,0 +1,3505 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "1-centavo",
+      "catalog_number": "KM# 565",
+      "fields": {
+        "title": "1 сентаво · 1917–1922",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-1-centavo-1917-1922/?tid=31580",
+        "issue_range": "1917–1922",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1922,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 сентаво · 1922",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 сентаво · 1921",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4492000
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 сентаво · 1920",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12535000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 сентаво · 1918",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22996000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 сентаво · 1917",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2250000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum524-portugal-1-centavo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km565-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/524-1-centavo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum524-portugal-1-centavo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km565-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/524-1-centavo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "2-centavos",
+      "catalog_number": "KM# 567",
+      "fields": {
+        "title": "2 сентаво · 1918",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-2-centavos-1918/?tid=31585",
+        "issue_range": "1918",
+        "metal": "Железо",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4.6",
+        "diameter_mm": "23",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1918,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2 сентаво · 1918",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 170000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4187-portugal-2-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km567-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4187-2-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4187-portugal-2-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km567-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4187-2-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "2-centavos",
+      "catalog_number": "KM# 568",
+      "fields": {
+        "title": "2 сентаво · 1918–1921",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-2-centavos-1918-1921/?tid=31586",
+        "issue_range": "1918–1921",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1921,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2 сентаво · 1921",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 679000
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2 сентаво · 1920",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10109000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2 сентаво · 1918",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4295000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4188-portugal-2-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km568-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4188-2-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4188-portugal-2-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km568-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4188-2-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "4-centavos",
+      "catalog_number": "KM# 566",
+      "fields": {
+        "title": "4 сентаво · 1917–1919",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-4-centavos-1917-1919/?tid=31589",
+        "issue_range": "1917–1919",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6.9",
+        "diameter_mm": "25",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "4 сентаво · 1919",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10067000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "4 сентаво · 1917",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4961000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4189-portugal-4-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km566-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4189-4-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4189-portugal-4-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km566-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4189-4-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "5-centavos",
+      "catalog_number": "KM# 569",
+      "fields": {
+        "title": "5 сентаво · 1920–1922",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-5-centavos-1920-1922/?tid=31591",
+        "issue_range": "1920–1922",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "weight_g": "8",
+        "diameter_mm": "25",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1922,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 сентаво · 1922",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1930000
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 сентаво · 1921",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3986000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 сентаво · 1920",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 114000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4190-portugal-5-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km569-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4190-5-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4190-portugal-5-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km569-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4190-5-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "5-centavos",
+      "catalog_number": "KM# 572",
+      "fields": {
+        "title": "5 сентаво · 1924–1927",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-5-centavos-1924-1927/?tid=31594",
+        "issue_range": "1924–1927",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.1",
+        "diameter_mm": "19.2",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 сентаво · 1927",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 26320000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 сентаво · 1925",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7260000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 сентаво · 1924",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6480000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum525-portugal-5-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km572-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/525-5-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum525-portugal-5-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km572-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/525-5-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "10-centavos",
+      "catalog_number": "KM# 563",
+      "fields": {
+        "title": "10 сентаво · 1915",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-10-centavos-1915/?tid=31579",
+        "issue_range": "1915",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.5",
+        "diameter_mm": "20",
+        "thickness_mm": "1.2"
+      },
+      "issues": [
+        {
+          "year": 1915,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1915",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3418000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4191-portugal-10-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km563-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4191-10-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4191-portugal-10-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km563-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4191-10-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "10-centavos",
+      "catalog_number": "KM# 570",
+      "fields": {
+        "title": "10 сентаво · 1920–1921",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-10-centavos-1920-1921/?tid=31597",
+        "issue_range": "1920–1921",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Монетное (180°)",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1.3"
+      },
+      "issues": [
+        {
+          "year": 1921,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1921",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1285000
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1920",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1120000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4192-portugal-10-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km570-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4192-10-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4192-portugal-10-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km570-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4192-10-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "10-centavos",
+      "catalog_number": "KM# 573",
+      "fields": {
+        "title": "10 сентаво · 1924–1940",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-10-centavos-1924-1940/?tid=31599",
+        "issue_range": "1924–1940",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4",
+        "diameter_mm": "22",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1940,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3384000
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1938",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1930",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1730000
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1926",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 26250000
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1925",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9090000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1924",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1210000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4193-portugal-10-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km573-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4193-10-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4193-portugal-10-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km573-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4193-10-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "10-centavos",
+      "catalog_number": "KM# 583",
+      "fields": {
+        "title": "10 сентаво · 1942–1969",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-10-centavos-1942-1969/?tid=31399",
+        "issue_range": "1942–1969",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Монетное (180°)",
+        "weight_g": "2",
+        "diameter_mm": "17.5",
+        "thickness_mm": "1.12"
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3871000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 22515000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18592000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10200000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15550000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10257000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5393000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 14980000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5020000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15055000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7140000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7320000
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6654000
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3336000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2452000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7548000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4960000
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1951",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5040000
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1950",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8860000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 15240000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1948",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5900000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1947",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9283000
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1946",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7740000
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1945",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6090000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1944",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5090000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1943",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 18765000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 сентаво · 1942",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1035000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4194-portugal-10-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km583-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4194-10-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4194-portugal-10-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km583-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4194-10-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "20-centavos",
+      "catalog_number": "KM# 562",
+      "fields": {
+        "title": "20 сентаво · 1913–1916",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-20-centavos-1913-1916/?tid=31605",
+        "issue_range": "1913–1916",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5",
+        "diameter_mm": "24",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1916,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1916",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 706000
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1913",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 540000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4196-portugal-20-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km562-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4196-20-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4196-portugal-20-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km562-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4196-20-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "20-centavos",
+      "catalog_number": "KM# 571",
+      "fields": {
+        "title": "20 сентаво · 1920–1922",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-20-centavos-1920-1922/?tid=31607",
+        "issue_range": "1920–1922",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6",
+        "diameter_mm": "23",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1922,
+          "mint": "Лиссабон",
+          "variety": "Gomes R 13.05",
+          "fields": {
+            "title": "20 сентаво · 1922",
+            "mintage_note": "Разновидности и тиражи по Numista № 11154.",
+            "mintage_unc": 580000
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Лиссабон",
+          "variety": "Gomes R 13.04 · открытая P",
+          "fields": {
+            "title": "20 сентаво · 1921",
+            "mintage_note": "Разновидности и тиражи по Numista № 11154.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Лиссабон",
+          "variety": "Gomes R 13.03",
+          "fields": {
+            "title": "20 сентаво · 1921",
+            "mintage_note": "Разновидности и тиражи по Numista № 11154.",
+            "mintage_unc": 3030000
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Лиссабон",
+          "variety": "Gomes R 13.02 · открытая P",
+          "fields": {
+            "title": "20 сентаво · 1920",
+            "mintage_note": "Разновидности и тиражи по Numista № 11154.",
+            "mintage_unc": 1567500
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Лиссабон",
+          "variety": "Gomes R 13.01",
+          "fields": {
+            "title": "20 сентаво · 1920",
+            "mintage_note": "Разновидности и тиражи по Numista № 11154.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4197-portugal-20-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km571-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4197-20-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4197-portugal-20-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km571-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4197-20-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "20-centavos",
+      "catalog_number": "KM# 574",
+      "fields": {
+        "title": "20 сентаво · 1924–1925",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-20-centavos-1924-1925/?tid=31610",
+        "issue_range": "1924–1925",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "5.04",
+        "diameter_mm": "24",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1925,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1925",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10580000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1924",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6220000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4198-portugal-20-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km574-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4198-20-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4198-portugal-20-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km574-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4198-20-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "20-centavos",
+      "catalog_number": "KM# 584",
+      "fields": {
+        "title": "20 сентаво · 1942–1969",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-20-centavos-1942-1969/?tid=31430",
+        "issue_range": "1942–1969",
+        "metal": "Бронза",
+        "shape": "Круг",
+        "edge": "Гладкий",
+        "orientation": "Монетное (180°)",
+        "weight_g": "3.2",
+        "diameter_mm": "21",
+        "thickness_mm": "1.17"
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8657000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10372000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9220000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8074999
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7365000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7010000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7990000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2500000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5180000
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4790000
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4780000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7470000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6450000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5574000
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9426000
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1815000
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1951",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3185000
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1949",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12250000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1948",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2750000
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1945",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7552000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1944",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7290000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1943",
+            "mintage_note": "Тираж по Numista № 1237.",
+            "mintage_unc": 5670000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 сентаво · 1942",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 10170000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4199-portugal-20-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km584-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4199-20-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4199-portugal-20-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km584-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4199-20-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "50-centavos",
+      "catalog_number": "KM# 561",
+      "fields": {
+        "title": "50 сентаво · 1912–1916",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-50-centavos-1912-1916/?tid=31612",
+        "issue_range": "1912–1916",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1916,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1916",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5080000
+          }
+        },
+        {
+          "year": 1914,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1914",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4992000
+          }
+        },
+        {
+          "year": 1913,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1913",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4443000
+          }
+        },
+        {
+          "year": 1912,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1912",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1695000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4201-portugal-50-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km561-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4201-50-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4201-portugal-50-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km561-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4201-50-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "50-centavos",
+      "catalog_number": "KM# 575",
+      "fields": {
+        "title": "50 сентаво · 1924–1926",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-50-centavos-1924-1926/?tid=31616",
+        "issue_range": "1924–1926",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4",
+        "diameter_mm": "22.8",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1926",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4340000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1925",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1924",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 810000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4202-portugal-50-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km575-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4202-50-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4202-portugal-50-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km575-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4202-50-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "50-centavos",
+      "catalog_number": "KM# 577",
+      "fields": {
+        "title": "50 сентаво · 1927–1968",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-50-centavos-1927-1968/?tid=31453",
+        "issue_range": "1927–1968",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4",
+        "diameter_mm": "23",
+        "thickness_mm": "1.53"
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 11448000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19391000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6085000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3366000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7654000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2346000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6678000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3324000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2592000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4027000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2687000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3940000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1956",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3003000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3057000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2369000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2421000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1951",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4610000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1947",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6998000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1946",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4334000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1945",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5700000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1944",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2974000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1938",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 923000
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1935",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 902000
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1931",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7127000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1930",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1116000
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1929",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9779000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1928",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6823000
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 сентаво · 1927",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2330000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum526-portugal-50-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km577-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/526-50-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum526-portugal-50-centavos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km577-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/526-50-centavos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "1-escudo",
+      "catalog_number": "KM# 564",
+      "fields": {
+        "title": "1 эскудо · 1915–1916",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/portugal-1-escudo-1915-1916/?tid=31628",
+        "issue_range": "1915–1916",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "2.5"
+      },
+      "issues": [
+        {
+          "year": 1916,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1916",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1405000
+          }
+        },
+        {
+          "year": 1915,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1915",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1818000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4218-portugal-1-escudo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km564-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4218-1-escudo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4218-portugal-1-escudo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km564-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4218-1-escudo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "1-escudo",
+      "catalog_number": "KM# 576",
+      "fields": {
+        "title": "1 эскудо · 1924–1926",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-1-escudo-1924-1926/?tid=31651",
+        "issue_range": "1924–1926",
+        "metal": "Алюминиевая бронза",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "8",
+        "diameter_mm": "26.8",
+        "thickness_mm": "1.6"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1926",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2346000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1924",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2709000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4219-portugal-1-escudo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km576-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4219-1-escudo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4219-portugal-1-escudo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km576-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4219-1-escudo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "1-escudo",
+      "catalog_number": "KM# 578",
+      "fields": {
+        "title": "1 эскудо · 1927–1968",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-1-escudo-1927-1968/?tid=31474",
+        "issue_range": "1927–1968",
+        "metal": "Никелевая латунь",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "8",
+        "diameter_mm": "26.8",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4099000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2607000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1683000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1611000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1962",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2757000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1961",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2505000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1959",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1908000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1958",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1447000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1957",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1656000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1952",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1951",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2500000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1946",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2507000
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1945",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1944",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 993000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1259000
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1939",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 304000
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1935",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1931",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2039000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1930",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1911000
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1929",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1617000
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1928",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7462000
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · 1927",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1917000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4220-portugal-1-escudo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km578-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4220-1-escudo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4220-portugal-1-escudo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km578-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4220-1-escudo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "2-5-escudos",
+      "catalog_number": "KM# 580",
+      "fields": {
+        "title": "2.5 эскудо · 1932–1951",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-2%2C5-escudos-1932-1951/?tid=31488",
+        "issue_range": "1932–1951",
+        "metal": "Серебро 650 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.5",
+        "diameter_mm": "20.41",
+        "thickness_mm": "1.4"
+      },
+      "issues": [
+        {
+          "year": 1951,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1951",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1948",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1814000
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1947",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2610000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1946",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3208000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1945",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6316000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1944",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 9134000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1943",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8302000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1942",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3847000
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2763000
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1937",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1933",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2457000
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1932",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2592000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4221-portugal-250-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km580-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4221-250-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4221-portugal-250-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km580-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4221-250-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "2-5-escudos",
+      "catalog_number": "KM# 590",
+      "fields": {
+        "title": "2.5 эскудо · 1963–1968",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-2%2C5-escudos-1963-1985/?tid=16229",
+        "issue_range": "1963–1968",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Монетное (180°)",
+        "weight_g": "3.5",
+        "diameter_mm": "20",
+        "thickness_mm": "1.5",
+        "description": "Выпуски до 1968 года включительно. Продолжение с 1969 года в следующем периоде."
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6087000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5545000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3828000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 19512000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 17948000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "2.5 эскудо · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 12711000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum519-portugal-250-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km590-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/519-250-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum519-portugal-250-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km590-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/519-250-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "5-escudos",
+      "catalog_number": "KM# 581",
+      "fields": {
+        "title": "5 эскудо · 1932–1951",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-5-escudos-1932-1951/?tid=31672",
+        "issue_range": "1932–1951",
+        "metal": "Серебро 650 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7",
+        "diameter_mm": "25",
+        "thickness_mm": "1.5"
+      },
+      "issues": [
+        {
+          "year": 1951,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1951",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 966000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1948",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2017999,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1947",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2420000
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1946",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 404000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1943",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1354000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1942",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2051000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1500000
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1937",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1500000
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1934",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1012000
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1933",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 6717000
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1932",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 800000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4222-portugal-5-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km581-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4222-5-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4222-portugal-5-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km581-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4222-5-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "5-escudos",
+      "catalog_number": "KM# 591",
+      "fields": {
+        "title": "5 эскудо · 1963–1968",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-5-escudos-1963-1986/?tid=16246",
+        "issue_range": "1963–1968",
+        "metal": "Медно-никелевый сплав",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Монетное (180°)",
+        "weight_g": "7",
+        "diameter_mm": "24.5",
+        "thickness_mm": "2",
+        "description": "Выпуски до 1968 года включительно. Продолжение с 1969 года в следующем периоде."
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5023000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1967",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8128000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 8119999,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1965",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 7294000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1964",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4268000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 1963",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2200000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum520-portugal-5-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km591-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/520-5-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum520-portugal-5-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km591-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/520-5-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "10-escudos",
+      "catalog_number": "KM# 582",
+      "fields": {
+        "title": "10 эскудо · 1932–1948",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/portugal-10-escudos-1932-1948/?tid=31691",
+        "issue_range": "1932–1948",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "1.92"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 1948",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 507000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 1942",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 186000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 1940",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1200000
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 1937",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 500000
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 1934",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 1933",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1780000
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 1932",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 3220000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum1590-portugal-10-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km582-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/1590-10-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum1590-portugal-10-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km582-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/1590-10-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "10-escudos",
+      "catalog_number": "KM# 586",
+      "fields": {
+        "title": "10 эскудо · 1954–1955",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/portugal-10-escudos-1954-1955/?tid=31698",
+        "issue_range": "1954–1955",
+        "metal": "Серебро 680 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Монетное (180°)",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1955,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 1955",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 4056000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 1954",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 5764000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4224-portugal-10-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km586-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4224-10-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4224-portugal-10-escudos-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km586-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4224-10-escudos",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "1-escudo",
+      "catalog_number": "KM# 560",
+      "fields": {
+        "title": "1 эскудо · Провозглашение республики · 1910",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/portugal-1-escudo-1910/?tid=31627",
+        "issue_range": "1910",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "2.6"
+      },
+      "issues": [
+        {
+          "year": 1910,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "1 эскудо · Провозглашение республики · 1910",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4217-portugal-1-escudo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km560-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4217-1-escudo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4217-portugal-1-escudo-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km560-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4217-1-escudo",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "5-escudos",
+      "catalog_number": "KM# 587",
+      "fields": {
+        "title": "5 эскудо · 500 лет со дня смерти Генриха Мореплавателя · 1960",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/portugal-5-escudos-1960/?tid=31683",
+        "issue_range": "1960",
+        "metal": "Серебро 650 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Монетное (180°)",
+        "weight_g": "7",
+        "diameter_mm": "25",
+        "thickness_mm": "1.9"
+      },
+      "issues": [
+        {
+          "year": 1960,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "5 эскудо · 500 лет со дня смерти Генриха Мореплавателя · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 800000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4228-portugal-5-escudos-5-centenario-de-la-muerte-del-infante-don-enrique-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km587-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4228-5-escudos-5th-centenary-of-the-death-of-infante-don-enrique",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4228-portugal-5-escudos-5-centenario-de-la-muerte-del-infante-don-enrique-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km587-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4228-5-escudos-5th-centenary-of-the-death-of-infante-don-enrique",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "10-escudos",
+      "catalog_number": "KM# 579",
+      "fields": {
+        "title": "10 эскудо · Битва при Оурике · 1928",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/portugal-10-escudos-1928/?tid=31690",
+        "issue_range": "1928",
+        "metal": "Серебро 835 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1928,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · Битва при Оурике · 1928",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 200000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4223-portugal-10-escudos-batalla-de-ourique-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km579-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4223-10-escudos-battle-of-ourique",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4223-portugal-10-escudos-batalla-de-ourique-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km579-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4223-10-escudos-battle-of-ourique",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "10-escudos",
+      "catalog_number": "KM# 588",
+      "fields": {
+        "title": "10 эскудо · 500 лет со дня смерти Генриха Мореплавателя · 1960",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/portugal-10-escudos-1960/?tid=31700",
+        "issue_range": "1960",
+        "metal": "Серебро 680 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Монетное (180°)",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1960,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "10 эскудо · 500 лет со дня смерти Генриха Мореплавателя · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 200000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4232-portugal-10-escudos-5-centenario-de-la-muerte-del-infante-don-enrique-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km588-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4232-10-escudos-5th-centenary-of-the-death-of-infante-don-enrique",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4232-portugal-10-escudos-5-centenario-de-la-muerte-del-infante-don-enrique-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km588-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4232-10-escudos-5th-centenary-of-the-death-of-infante-don-enrique",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "20-escudos",
+      "catalog_number": "KM# 585",
+      "fields": {
+        "title": "20 эскудо · Финансовая реформа · 1953",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/portugal-20-escudos-1953/?tid=39577",
+        "issue_range": "1953",
+        "metal": "Серебро 800 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Монетное (180°)",
+        "weight_g": "21",
+        "diameter_mm": "34",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1953,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 эскудо · Финансовая реформа · 1953",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4234-portugal-20-escudos-25-aniversario-de-la-reforma-financiera-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km585-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4234-20-escudos-25th-anniversary-of-the-financial-reform",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4234-portugal-20-escudos-25-aniversario-de-la-reforma-financiera-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km585-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4234-20-escudos-25th-anniversary-of-the-financial-reform",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "20-escudos",
+      "catalog_number": "KM# 589",
+      "fields": {
+        "title": "20 эскудо · 500 лет со дня смерти Генриха Мореплавателя · 1960",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/portugal-20-escudos-1960/?tid=54433",
+        "issue_range": "1960",
+        "metal": "Серебро 800 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Монетное (180°)",
+        "weight_g": "21",
+        "diameter_mm": "34",
+        "thickness_mm": "2.85"
+      },
+      "issues": [
+        {
+          "year": 1960,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 эскудо · 500 лет со дня смерти Генриха Мореплавателя · 1960",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_bu": 200000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4235-portugal-20-escudos-5-centenario-de-la-muerte-del-infante-don-enrique-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km589-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4235-20-escudos-5th-centenary-of-the-death-of-infante-don-enrique",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4235-portugal-20-escudos-5-centenario-de-la-muerte-del-infante-don-enrique-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km589-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4235-20-escudos-5th-centenary-of-the-death-of-infante-don-enrique",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "20-escudos",
+      "catalog_number": "KM# 592",
+      "fields": {
+        "title": "20 эскудо · Мост Антониу Салазара · 1966",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/portugal-20-escudos-1966/?tid=39578",
+        "issue_range": "1966",
+        "metal": "Серебро 650 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Монетное (180°)",
+        "weight_g": "10",
+        "diameter_mm": "30",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1966,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "20 эскудо · Мост Антониу Салазара · 1966",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 2000000,
+            "mintage_bu_unknown": true,
+            "mintage_proof": 200
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4236-portugal-20-escudos-puente-salazar-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km592-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4236-20-escudos-salazar-bridge",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4236-portugal-20-escudos-puente-salazar-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km592-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4236-20-escudos-salazar-bridge",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "50-escudos",
+      "catalog_number": "KM# 593",
+      "fields": {
+        "title": "50 эскудо · Педру Алвариш Кабрал · 1968",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/portugal-50-escudos-1968/?tid=54434",
+        "issue_range": "1968",
+        "metal": "Серебро 650 пробы",
+        "shape": "Круг",
+        "edge": "Рубчатый",
+        "orientation": "Монетное (180°)",
+        "weight_g": "18",
+        "diameter_mm": "34",
+        "thickness_mm": "2.4"
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 эскудо · Педру Алвариш Кабрал · 1968",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4270-portugal-50-escudos-5-centenario-del-nacimiento-de-pedro-lvares-cabral-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km593-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4270-50-escudos-5th-centenary-of-the-birth-of-pedro-lvares-cabral",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4270-portugal-50-escudos-5-centenario-del-nacimiento-de-pedro-lvares-cabral-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km593-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4270-50-escudos-5th-centenary-of-the-birth-of-pedro-lvares-cabral",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "portugal",
+      "period": "ucoin-232",
+      "currency": "portuguese-escudo",
+      "denomination": "50-escudos",
+      "catalog_number": "KM# 599",
+      "fields": {
+        "title": "50 эскудо · Ошкар Кармона · 1969",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/portugal-50-escudos-1969/?tid=54435",
+        "issue_range": "1969",
+        "metal": "Серебро 650 пробы",
+        "shape": "Круг",
+        "edge": "Надпись",
+        "orientation": "Монетное (180°)",
+        "weight_g": "18",
+        "diameter_mm": "34",
+        "thickness_mm": "2.4",
+        "description": "Монета без даты. Год выпуска — 1969."
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "Лиссабон",
+          "variety": "",
+          "fields": {
+            "title": "50 эскудо · Ошкар Кармона · 1969",
+            "mintage_note": "Тиражи по uCoin.",
+            "mintage_unc": 500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4272-portugal-50-escudos-centenario-del-nacimiento-del-mariscal-carmona-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km599-obverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4272-50-escudos-centennial-of-the-birth-of-marshal-carmona",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "source": "https://www.foronum.com/img/monedas/portugal/foronum4272-portugal-50-escudos-centenario-del-nacimiento-del-mariscal-carmona-sf.webp",
+          "path": "coins/portugal/republic-1910-1969/km599-reverse.jpg",
+          "terms_url": "https://www.worldcoinscatalog.com/portugal/4272-50-escudos-centennial-of-the-birth-of-marshal-carmona",
+          "credit": "World Coins Catalog / Foronum",
+          "terms": "Условия использования указаны у источника.",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}
