@@ -7,23 +7,32 @@
 {% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block coin_search %}{% endblock %}
 {% block extra_head %}
-<link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=356">
-<script defer src="{% static 'products/js/euro-compare.js' %}?v=356"></script>
+<link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=357">
+<script defer src="{% static 'products/js/euro-match.js' %}?v=357"></script>
+<link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=357">
+<script defer src="{% static 'products/js/euro-compare.js' %}?v=357"></script>
 {% if guest_mode %}
 <link rel="stylesheet" href="{% static 'products/css/helper-euro.css' %}?v=351">
 <script defer src="{% static 'products/js/helper-euro.js' %}?v=355"></script>
 {% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=355">
-<script defer src="{% static 'products/js/euro-finder.js' %}?v=356"></script>
+<script defer src="{% static 'products/js/euro-finder.js' %}?v=357"></script>
 {% endblock %}
 {% block content %}
 <div id="ef-message" role="status" style="position:sticky;top:6rem;z-index:2;background:white;text-align:center"></div>
 <section class="ec-panel" hidden aria-label="Фото своей монеты">
 <img class="ec-preview" hidden alt="Ваш снимок">
-<div><strong>Сравнить свою монету</strong>
+<div><strong>Определить монету по фото</strong>
 {% include 'coins/_euro_camera.html' %}
 <small class="ec-hint">Снимите сторону с рисунком. Фото останется в этой вкладке.</small></div>
+</section>
+{% get_media_prefix as media_root %}
+<section id="em" data-index="{{ media_root }}euro-faces-v1.json" hidden>
+<strong>Похожие монеты</strong>
+<button type="button" id="em-retry">Найти снова</button>
+<p role="status"></p><div class="em-list"></div>
+<small>Снимайте одну монету со стороны рисунка целиком, на однотонном фоне. Сверьте год и двор самостоятельно.</small>
 </section>
 <div id="ef-sort" hidden>
 <label><input type="checkbox" id="ef-batch"> Разбираю мелочь</label>
@@ -90,7 +99,7 @@
 {% if commemorative %}<p class="ef-note">Сначала новые выпуски. Одинаковый сюжет может встречаться у разных стран. Сверьте надпись и дату.</p>{% else %}<p class="ef-note">Годы указаны по выпускам каталога. Дата на фото может отличаться. У одной страны бывает несколько типов монет, в том числе с похожим рисунком.{% if value == 200 %} Для памятных выпусков выберите «Юбилейные 2 евро».{% endif %}</p>{% endif %}
 <div class="ef-grid">
 {% for card in cards %}
-<article class="ef-card">
+<article class="ef-card" data-type="{{ card.types.0.pk }}">
 {% if card.face %}<a class="ef-photo" href="{{ card.face.url }}" aria-label="Увеличить · {{ card.country.name }} · {{ card.period }}"><img src="{{ card.face.url }}" alt="{{ card.country.name }} · {{ label }}"{% if forloop.counter > 8 %} loading="lazy"{% endif %}></a>{% else %}<div class="ef-placeholder">Нет фото в каталоге</div>{% endif %}
 <div class="ef-caption">
 <h2>{% if card.flag %}<img src="{% static 'products/flags/' %}{{ card.flag }}.png" alt="" width="22">{% endif %}{{ card.country.name }}</h2>
@@ -124,6 +133,7 @@
 <div><b class="ec-reference" hidden>Каталог</b><img class="ef-large" alt=""></div>
 </div>
 <div class="ec-adjust" hidden>
+<button type="button" data-show-matches>Похожие монеты</button>
 <label>Масштаб <input type="range" min="1" max="8" step="0.05" value="1" data-zoom></label>
 <label>Поворот <input type="range" min="-180" max="180" value="0" data-angle></label>
 <small>Перетащите своё фото, чтобы совместить центры.</small>

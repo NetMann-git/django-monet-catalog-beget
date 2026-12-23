@@ -128,3 +128,36 @@ class EuroFinderTests(TestCase):
                 self.assertContains(page, 'data-zoom')
                 self.assertContains(page, 'data-angle')
                 self.assertContains(page, 'data-align')
+
+    def test_photo_index(self):
+        import base64
+        import json
+        import tempfile
+        from io import StringIO
+        from pathlib import Path
+        from django.core.management import call_command, CommandError
+        from PIL import Image, ImageDraw
+
+        with tempfile.TemporaryDirectory() as folder, self.settings(MEDIA_ROOT=folder, MEDIA_URL='/media/'):
+            root = Path(folder)
+            im = Image.new('RGB', (260,260), 'white')
+            ImageDraw.Draw(im).rectangle((95,35,135,210), fill='black')
+            im.save(root/'old.jpg')
+            im.save(root/'jubilee.jpg')
+            (root/'new.jpg').write_bytes(b'bad')
+            call_command('build_euro_index', stdout=StringIO())
+            target = root/'euro-faces-v1.json'
+            original = target.read_bytes()
+            rows = json.loads(original)
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]['url'], '/media/old.jpg')
+            self.assertEqual(len(base64.b64decode(rows[0]['signature'])), 1440)
+            (root/'old.jpg').unlink()
+            with self.assertRaises(CommandError):
+                call_command('build_euro_index', stdout=StringIO())
+            self.assertEqual(target.read_bytes(), original)
+            self.unit.name = '2 евро'
+            self.unit.save()
+            call_command('build_euro_index', stdout=StringIO())
+            self.assertTrue(json.loads(target.read_bytes())[0]['jubilee'])
+            self.assertContains(self.client.get(self.url), '/media/euro-faces-v1.json')

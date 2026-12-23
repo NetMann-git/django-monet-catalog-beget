@@ -30,7 +30,7 @@
     panel.querySelector('.ec-preview').hidden = !photo;
     panel.querySelector('.ec-hint').textContent = photo
       ? 'Нажмите на фото выпуска в каталоге, чтобы сравнить. Снимок виден только в этой вкладке.'
-      : 'Снимите сторону с рисунком. Фото не отправляется на сервер.';
+      : 'Снимите сторону с рисунком. Поиск начнётся автоматически. Фото не отправляется на сервер.';
     document.querySelectorAll('.ec-preview,.ec-frame img').forEach(img => {
       if (photo) img.src = photo;
       else img.removeAttribute('src');
@@ -45,6 +45,7 @@
     serial++;
     if (photo) URL.revokeObjectURL(photo);
     photo = '';
+    document.dispatchEvent(new CustomEvent('euro:photo'));
     status('');
     reset();
     render();
@@ -68,6 +69,7 @@
       if (ticket !== serial) return;
       if (photo) URL.revokeObjectURL(photo);
       photo = url;
+      document.dispatchEvent(new CustomEvent('euro:photo', {detail:img}));
       reset();
       render();
       status('');
@@ -80,7 +82,7 @@
   });
   document.addEventListener('click', event => {
     const button = event.target.closest('.ec-actions button,.ec-adjust button');
-    if (!button) return;
+    if (!button || button.matches('[data-show-matches]')) return;
     if (button.matches('[data-remove]')) clear();
     else if (button.matches('[data-align]')) reset();
     else button.nextElementSibling.click();

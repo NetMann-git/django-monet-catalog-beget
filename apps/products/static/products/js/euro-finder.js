@@ -209,5 +209,20 @@
     }
     load(url);
   });
+  document.addEventListener('euro:choose', async event => {
+    const row = event.detail;
+    const url = new URL(location.pathname, location.origin);
+    if (new URL(location.href).searchParams.get('mode') === 'euro') url.searchParams.set('mode','euro');
+    url.searchParams.set('value',row.unit);
+    url.searchParams.set('country',row.country);
+    if (row.jubilee) url.searchParams.set('kind','jubilee');
+    const task = load(url);
+    const request = pending;
+    await task;
+    if (request !== pending || message.textContent) return;
+    const link = content.querySelector('[data-type="'+Number(row.id)+'"] .ef-photo');
+    if (link) link.click();
+    else message.textContent = 'Эталон изменился. Проверьте варианты ниже.';
+  });
   window.addEventListener('popstate', () => load(new URL(location.href), true));
 })();

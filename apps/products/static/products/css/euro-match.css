@@ -1,0 +1,9 @@
+#em{margin:0 0 14px;padding:14px;border:1px solid #cbd9ce;border-radius:16px;background:#f6faf7}
+#em p{margin:8px 0}
+#em-retry{margin-left:8px;font-size:13px}
+#em .em-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+#em .em-list button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px;background:white;color:#17453e;font-size:14px;overflow-wrap:anywhere}
+#em .em-list button:first-child{border:2px solid #237868}
+#em img{width:100%;max-width:145px;aspect-ratio:1;object-fit:contain}
+#em small{display:block;margin-top:8px}
+@media(max-width:700px){#em .em-list{display:flex;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x proximity}#em .em-list button{flex:0 0 44%;scroll-snap-align:start}#em-retry{margin:6px 0}}
