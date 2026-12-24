@@ -105,7 +105,7 @@ def save(uid, archive, output, index, summary):
                 a, b = rank(before, target), rank(after, target)
                 image = f'p{i}'
                 out.writestr(image, source.read(row['file']))
-                photos.append(dict(image=image, metal=row.get("metal",""), number=label['id'], expected=expected['id'],
+                photos.append(dict(image=image, positions=row.get("positions"), metal=row.get("metal",""), number=label['id'], expected=expected['id'],
                                    first=expected['id'] if b == 1 else refs[after[0]]['id'],
                                    previous=expected['id'] if a == 1 else refs[before[0]]['id'],
                                    a=a, b=b, status='hit' if b == 1 else 'miss' if b == 6 else 'near',
@@ -126,11 +126,19 @@ def selected_file(uid, run):
     return path
 
 
-def image(uid, run, name):
+def image(uid, run, name, prepared=False):
     if not re.fullmatch('[rp][0-9]{1,6}', name):
         raise Http404
     try:
         with ZipFile(selected_file(uid, run)) as z:
+            if prepared:
+                from .euro_border import neutralize
+                if not name.startswith('p'):
+                    raise Http404
+                buf = io.BytesIO()
+                with Image.open(io.BytesIO(z.read(name))) as src:
+                    neutralize(src.convert('RGB')).save(buf, 'PNG')
+                return HttpResponse(buf.getvalue(), content_type='image/png')
             return HttpResponse(z.read(name), content_type='image/jpeg', headers={'X-Content-Type-Options': 'nosniff'})
     except (KeyError, OSError, BadZipFile):
         raise Http404

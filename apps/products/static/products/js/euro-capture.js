@@ -124,7 +124,7 @@
       p[i]=p[i+1]=p[i+2]=135+1.35*(p[i]-mean)+.25*(mean-135);
     }
     target.putImageData(data,0,0);
-    return {image:out,found:true,hint:info.ready?'Контур найден. Проверьте варианты ниже.':info.hint};
+    return {image:out,found:true,ellipse:{x:info.x/scale,y:info.y/scale,r:info.a/scale,minor:info.b/scale,angle:info.angle},hint:info.ready?'Контур найден. Проверьте варианты ниже.':info.hint};
   };
 
   const modal=document.querySelector('#ev-camera');

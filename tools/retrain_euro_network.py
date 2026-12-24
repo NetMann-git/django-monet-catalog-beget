@@ -169,8 +169,8 @@ def run(args):
         details = []
         for name, target in test:
             if args.compare_metal:
-                (old, new), hint = measure(name, target, [model, model])
-                details.append(dict(file=name, target=target, raw=old, before=new, after=new, metal=hint))
+                (old, new), hint, positions = measure(name, target, [model, model])
+                details.append(dict(file=name, target=target, raw=old, before=new, after=new, metal=hint, positions=positions))
                 continue
             raw, = measure(name, target, [model], raw=True)
             ranks = measure(name, target, [model, candidate] if candidate else [model])

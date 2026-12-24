@@ -154,7 +154,7 @@ def panel(request):
         except versions.FILE_ERRORS:
             raise Http404
     if request.method == 'GET' and 'image' in request.GET:
-        return history.image(uid, request.GET.get('run', ''), request.GET['image'])
+        return history.image(uid, request.GET.get('run', ''), request.GET['image'], request.GET.get('prepared') == '1')
     if request.method == 'POST':
         action = request.POST.get('action')
         if action in ('generate', 'catalog_train', 'catalog_metal'):

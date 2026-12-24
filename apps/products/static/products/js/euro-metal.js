@@ -5,7 +5,8 @@
   function result(text, units, weight) {
     return {text, bonus:unit=>units.includes(Number(unit)) ? weight : 0};
   }
-  function scallops(edge) {
+  function scallops(edge, trace) {
+    if(trace) trace.samples=edge.filter(Boolean).length;
     // Seven equally spaced dips in the ellipse-normalized outline, any phase.
     if(edge.filter(Boolean).length<185) return false;
     const profile=edge.map((r,i)=>{
@@ -13,26 +14,29 @@
       for(let j=-10;j<=10;j++) if(edge[(i+j+210)%210]) local.push(edge[(i+j+210)%210]);
       return r ? Math.min(.09,Math.max(0,median(local)-r)) : 0;
     });
-    let best=0;
+    let best=0, peaks=[];
     for(let phase=0;phase<30;phase++){
-      let count=0;
+      const hits=[];
       for(let j=0;j<7;j++){
         const i=phase+30*j;
         const peak=Math.max(...[-2,-1,0,1,2].map(d=>profile[(i+d+210)%210]));
         const side=(profile[(i+9)%210]+profile[(i+201)%210])/2;
-        if(peak-side>.021) count++;
+        if(peak-side>.021) hits.push([-2,-1,0,1,2].map(d=>(i+d+210)%210).find(k=>profile[k]===peak));
       }
-      best=Math.max(best,count);
+      if(hits.length>best){best=hits.length;peaks=hits;}
     }
     const total=profile.reduce((a,b)=>a+b,0);
     let x=0,y=0;
     profile.forEach((v,i)=>{x+=v*Math.cos(i*Math.PI/15);y+=v*Math.sin(i*Math.PI/15);});
+    if(trace) Object.assign(trace,{peaks,edge,periodicity:total ? Math.hypot(x,y)/total : 0});
     return best>=6 && total>.38 && Math.hypot(x,y)>.43*total;
   }
 
-  window.euroMetal=img=>{
+  window.euroMetal=(img,trace)=>{
     try {
-      const o=window.euroOutline(img) || window.euroOutline(img,true);
+      const initial=window.euroOutline(img);
+      const o=initial || window.euroOutline(img,true);
+      if(trace) Object.assign(trace,{o,corrected:!initial && !!o});
       if(!o || !o.minor || o.minor/o.r<.66) return empty;
       const canvas=document.createElement('canvas');
       const scale=480/Math.max(img.naturalWidth,img.naturalHeight);
@@ -41,6 +45,7 @@
       ctx.drawImage(img,0,0,w,h);
       const px=ctx.getImageData(0,0,w,h).data;
       const c=Math.cos(o.angle), s=Math.sin(o.angle), edge=[], center=[], ring=[], difference=[];
+      const coreRGB=[], rimRGB=[];
       for(let i=0;i<210;i++){
         const a=i*Math.PI/105, u=o.r*Math.cos(a), v=o.minor*Math.sin(a);
         const point=t=>{
@@ -58,28 +63,34 @@
           }
         }
         edge.push(radius);
-        const color=radii=>{
+        const color=(radii,zone)=>{
           const yellow=[],red=[];
           for(const t of radii){
             const j=point(t);
             if(j<0)continue;
             const r=px[j],g=px[j+1],b=px[j+2], light=(r+g+b)/3;
             if(light<45 || light>235 || Math.max(r,g,b)>250)continue;
+            if(trace) zone.push([r,g,b]);
             yellow.push(((r+g)/2-b)/light);
             red.push((r-g)/light);
           }
           return yellow.length>=3 ? [median(yellow),median(red)] : null;
         };
-        const core=color([.22,.31,.4,.49,.56,.61]), rim=color([.785,.807,.83,.85,.87,.89]);
+        const core=color([.22,.31,.4,.49,.56,.61],coreRGB), rim=color([.785,.807,.83,.85,.87,.89],rimRGB);
         if(core && rim){
           center.push(core); ring.push(rim); difference.push(core[0]-rim[0]);
         }
       }
-      const cuts=scallops(edge);
+      const cuts=scallops(edge,trace);
+      if(trace){
+        const rgb=values=>values.length ? [0,1,2].map(k=>median(values.map(v=>v[k]))) : null;
+        Object.assign(trace,{cuts,valid:center.length,core:rgb(coreRGB),rim:rgb(rimRGB)});
+      }
       if(center.length<95) return cuts ? result('Семь выемок по краю · вероятно, 20 центов',[20],.105) : empty;
       const inner=median(center.map(x=>x[0])), outer=median(ring.map(x=>x[0]));
       const gap=median(difference);
       const agreement=difference.filter(d=>Math.sign(gap)*d>.042).length/center.length;
+      if(trace)Object.assign(trace,{gap,agreement,inner,outer,bimetal:Math.abs(gap)>.068 && agreement>.68 && Math.max(inner,outer)>.075});
       if(Math.abs(gap)>.068 && agreement>.68 && Math.max(inner,outer)>.075){
         if(cuts) return empty;
         return gap>0 ? result('Биметалл · золотистый центр и светлое кольцо · вероятно, 2 евро',[200],.105)
@@ -92,6 +103,6 @@
         if(red<.14 && red<.55*inner) return result('Золотистый оттенок · возможны 10, 20 или 50 центов',[10,20,50],.042);
       }
       return empty;
-    } catch {return empty;}
+    } catch {if(trace)trace.failed=true;return empty;}
   };
 })();

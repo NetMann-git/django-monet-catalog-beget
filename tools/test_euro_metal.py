@@ -32,11 +32,14 @@ def main():
                 disk(243*Math.cos(a),243*Math.sin(a),30,'#252525');
               }
               const img=new Image();img.src=canvas.toDataURL();await img.decode();
-              const m=euroMetal(img);
-              return [m.text,[1,2,5,10,20,50,100,200].filter(n=>m.bonus(n)>0)];
+              const trace={};const m=euroMetal(img,trace);
+              return [m.text,[1,2,5,10,20,50,100,200].filter(n=>m.bonus(n)>0),Boolean(trace.cuts),trace.peaks?.length];
             }""", [color, center, cuts])
             print(result)
             assert result[1] == expected, expected
+            assert result[2] == (cuts == 7)
+            if cuts == 7:
+                assert result[3] >= 5
         browser.close()
 
 

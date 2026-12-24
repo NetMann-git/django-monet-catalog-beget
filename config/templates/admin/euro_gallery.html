@@ -1,3 +1,7 @@
+{% load static %}
+<script defer src="{% static 'products/js/euro-capture.js' %}?v=371"></script>
+<script defer src="{% static 'products/js/euro-metal.js' %}?v=371"></script>
+<script defer src="{% static 'products/js/euro-diagnostics.js' %}?v=371"></script>
 <style>
 .eg{margin:22px 0}.eg form,.eg header,.eg nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .eg label{display:grid;gap:5px;font-weight:600}.eg select{max-width:100%;height:auto;padding:8px}
@@ -10,6 +14,13 @@
 .eg dialog::backdrop{background:#000b}.eg dialog img{width:min(74vh,80vw);max-width:none;cursor:zoom-out}
 .eg .button{padding:10px 15px;cursor:pointer}.eg details{margin-top:24px}.eg summary{cursor:pointer;color:var(--delete-button-bg)}
 @media(max-width:600px){.eg-grid{grid-template-columns:1fr 1fr}.eg figure:first-child{grid-column:span 2}.eg article{padding:10px}.eg label{max-width:100%}}
+.eg .eg-diag{border:1px solid var(--hairline-color);padding:12px;border-radius:10px;overflow:auto}
+.eg .eg-diag summary{color:var(--link-fg);font-weight:600}
+.eg .eg-diag [hidden]{display:none}
+.eg .eg-diag dl{display:grid;grid-template-columns:minmax(90px,1fr) 3fr;gap:8px 12px}
+.eg .eg-diag dd,.eg .eg-diag dt{margin:0;padding:0;overflow-wrap:anywhere}
+.eg .eg-diag i{display:inline-block;width:16px;height:16px;border:1px solid #888;border-radius:50%;vertical-align:middle;margin-right:6px}
+.eg .eg-diag figcaption{font-size:13px}
 </style>
 <section class="eg">
 <h2>Галерея результатов</h2>
@@ -35,6 +46,7 @@
 <figure><b>Правильный эталон</b>{% include 'admin/euro_image.html' with img=row.expected.image alt=row.expected.title %}{{ row.expected.country }} · {{ row.expected.title }}</figure>
 </div>
 {% if row.first != row.previous %}<details><summary>Первый ответ до {% if job.metal %}анализа металла{% elif job.trained %}обучения{% else %}обработки{% endif %} · {{ row.previous.country }} · {{ row.previous.title }}</summary>{% include 'admin/euro_image.html' with img=row.previous.image alt=row.previous.title %}</details>{% endif %}
+{% include 'admin/euro_diagnostics.html' %}
 </article>
 {% empty %}<p>Подходящих снимков нет. Измените фильтры.</p>{% endfor %}
 {% if page.has_other_pages %}<nav>{% if page.has_previous %}<a href="?{{ query }}&amp;page={{ page.previous_page_number }}">← Назад</a>{% endif %} {{ page.number }} из {{ page.paginator.num_pages }} {% if page.has_next %}<a href="?{{ query }}&amp;page={{ page.next_page_number }}">Далее →</a>{% endif %}</nav>{% endif %}

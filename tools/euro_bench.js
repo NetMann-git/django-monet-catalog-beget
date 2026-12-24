@@ -22,19 +22,24 @@ window.measure = async ([jpeg, truth, models, compare]) => {
     return [pairs[truth], ...negatives].map(item => neuralScore(item, true));
   }
   const metal = window.euroMetal(img);
+  const positions=[];
   const ranked = models.map((weights,pass) => {
     Object.assign(network, weights);
-    const scores = pairs.map(item => {
+    const all = pairs.map(item => {
       const adjustment = .12 * (neuralScore(item) - .5);
       const material = compare && pass===0 ? 0 : metal.bonus(item.row.unit);
       return {...item, adjustment, material, preliminary: item.base + adjustment + material};
-    }).sort((a,b) => b.preliminary - a.preliminary).slice(0,32);
+    }).sort((a,b) => b.preliminary - a.preliminary);
+    const scores=all.slice(0,32);
     for (const item of scores) {
       refine(item);
       item.rank = item.score + item.adjustment + item.material;
       if (!Number.isFinite(item.rank)) throw Error('Ошибка сравнения');
     }
-    return scores.sort((a,b) => b.rank - a.rank).slice(0,5).map(p => p.row.id);
+    scores.sort((a,b) => b.rank - a.rank);
+    if(compare) positions.push({initial:all.findIndex(p=>p.row.id===truth)+1,
+      final:scores.findIndex(p=>p.row.id===truth)+1, total:all.length});
+    return scores.slice(0,5).map(p => p.row.id);
   });
-  return compare ? [ranked,metal.text] : ranked;
+  return compare ? [ranked,metal.text,positions] : ranked;
 };
