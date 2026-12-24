@@ -147,6 +147,10 @@ def run(args):
     index = args.index.read_bytes()
     with ZipFile(args.archive) as z, sync_playwright() as pw:
         refs, train, test, duplicates = split(z, json.loads(index), args.check_only, args.catalog)
+        geometry = []
+        if args.compare_contour:
+            args.compare_metal = True
+            extra = train
         if args.compare_metal:
             train = []
         print(f'Обучение {len(train)}, контроль {len(test)}, повторы {duplicates}', flush=True)
@@ -154,7 +158,7 @@ def run(args):
         page = browser.new_page(offline=True)
         prepare(page, model, refs)
 
-        def measure(name, target, weights=None, raw=False):
+        def measure(name, target, weights=None, raw=False, mode=None):
             print(name, flush=True)
             blob = z.read(name)
             if not raw:
@@ -163,11 +167,22 @@ def run(args):
                     neutralize(img.convert('RGB')).save(buf, 'PNG')
                     blob = buf.getvalue()
             data = base64.b64encode(blob).decode()
-            return page.evaluate('args=>measure(args)', [data, target, weights, args.compare_metal])
+            return page.evaluate('args=>measure(args)', [data, target, weights, args.compare_metal, mode])
 
         candidate = fit(model, [measure(*pair) for pair in train]) if train else None
         details = []
+        if args.compare_contour:
+            for name, target in extra:
+                geometry.append(dict(file=name, control=False, unit=refs[target]['unit'],
+                    old=measure(name,target,mode='old'), new=measure(name,target,raw=True,mode='new')))
         for name, target in test:
+            if args.compare_contour:
+                a,old,pos_a = measure(name,target,[model],mode='old')
+                b,new,pos_b = measure(name,target,[model],raw=True,mode='new')
+                geometry.append(dict(file=name,control=True,unit=refs[target]['unit'],old=a,new=b))
+                details.append(dict(file=name,target=target,raw=old,before=new,after=new,
+                                    metal=b['hint'],positions=[pos_a,pos_b]))
+                continue
             if args.compare_metal:
                 (old, new), hint, positions = measure(name, target, [model, model])
                 details.append(dict(file=name, target=target, raw=old, before=new, after=new, metal=hint, positions=positions))
@@ -180,6 +195,8 @@ def run(args):
     lines = [f'Обучение {len(train)} · контроль {len(test)} · повторы {duplicates}',
              'Все номиналы, без OCR. Правильный эталон среди первых вариантов.']
     lines.append('Металл и край · выключено → включено' if args.compare_metal else 'Подготовка фото · одна модель · архив → исправленный фон')
+    if args.compare_contour:
+        lines[-1] = f'Контур 371 → 372 · геометрия {len(geometry)} фото · точность только на контроле'
     n = len(test)
     for k in (1, 5):
         a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('raw', 'before')]
@@ -209,7 +226,7 @@ def run(args):
         lines.append('Роста точности первого ответа нет.')
     else:
         lines.append('Первый ответ улучшился на этой выборке. Проверьте на свежих фото.')
-    report = dict(processing=processing, scores=scores, training=train, control=details, duplicates=duplicates,
+    report = dict(geometry=geometry, processing=processing, scores=scores, training=train, control=details, duplicates=duplicates,
                   baseline_sha256=digest(original), index_sha256=digest(index),
                   references={i: [r['country'], r['title']] for i, r in enumerate(refs)})
     out.mkdir(parents=True)
@@ -223,6 +240,7 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compare-contour', action='store_true')
     parser.add_argument('--compare-metal', action='store_true', help='Сравнение без переобучения на контрольных фото')
     parser.add_argument('--catalog', action='store_true', help='Только синтетическая выборка шага 369')
     parser.add_argument('--check-only', action='store_true', help='Сравнить подготовку на всех фото без обучения')
@@ -231,6 +249,9 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--browser', help='Путь к установленному Chromium или Edge')
     try:
-        run(parser.parse_args())
+        args = parser.parse_args()
+        if args.compare_contour and (not args.catalog or args.check_only or args.compare_metal):
+            parser.error('Для сравнения контуров используйте --catalog --compare-contour')
+        run(args)
     except (Error, BadZipFile, ValueError, KeyError, TypeError, OSError, RuntimeError) as exc:
         parser.error(str(exc))

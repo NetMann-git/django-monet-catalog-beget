@@ -1,5 +1,8 @@
-<details class="eg-diag" data-source="?run={{ job.run }}&amp;image={{ row.image }}&amp;prepared=1" data-unit="{{ row.expected.unit }}">
+<details class="eg-diag">
 <summary>Диагностика распознавания · фото №{{ row.number }}</summary>
+{% if job.contour %}
+<h4>371 · после коррекции фона</h4>
+<div data-legacy="1" data-source="?run={{ job.run }}&amp;image={{ row.image }}&amp;prepared=1" data-unit="{{ row.expected.unit }}">
 <p role="status">Откройте блок для расчёта.</p>
 <div class="eg-grid" hidden>
 <figure><b>Контур и центр</b><a data-zoom><img alt="Контур монеты"></a><figcaption></figcaption></figure>
@@ -7,12 +10,24 @@
 <figure><b>Край и выемки</b><a data-zoom><img alt="Измеренные точки края"></a><figcaption></figcaption></figure>
 </div>
 <dl></dl>
+</div>
+<h4>372 · исходный снимок</h4>
+{% endif %}
+<div data-current data-source="?run={{ job.run }}&amp;image={{ row.image }}{% if not job.contour %}&amp;prepared=1{% endif %}" data-unit="{{ row.expected.unit }}">
+<p role="status">Откройте блок для расчёта.</p>
+<div class="eg-grid" hidden>
+<figure><b>Контур и центр</b><a data-zoom><img alt="Контур монеты"></a><figcaption></figcaption></figure>
+<figure><b>Исправление наклона</b><a data-zoom><img alt="Подготовленный снимок"></a><figcaption></figcaption></figure>
+<figure><b>Край и выемки</b><a data-zoom><img alt="Измеренные точки края"></a><figcaption></figcaption></figure>
+</div>
+<dl></dl>
+</div>
 {% if row.positions %}
 <h4>Место правильного эталона · сохранённый результат</h4>
-<table><thead><tr><th>Отбор</th><th>Без анализа</th><th>С анализом</th></tr></thead>
+<table><thead><tr><th>Отбор</th>{% if job.contour %}<th>371</th><th>372</th>{% else %}<th>Без анализа</th><th>С анализом</th>{% endif %}</tr></thead>
 <tbody><tr><th>Из {{ row.positions.0.total }} эталонов</th>{% for pos in row.positions %}<td>{{ pos.initial }}</td>{% endfor %}</tr>
 <tr><th>После сравнения деталей</th>{% for pos in row.positions %}<td>{{ pos.final|default:"Не прошёл отбор" }}</td>{% endfor %}</tr></tbody></table>
 <p>Детально сравниваются до 32 первых кандидатов.</p>
 {% elif job.metal %}<p>В этой записи сохранена только пятёрка. Для подробных мест повторите сравнение металла на прежнем наборе.</p>{% endif %}
-<small>Текущий алгоритм повторно анализирует архивный снимок после коррекции фона. Сохранённые ответы не меняются.</small>
+<small>Схемы построены заново по архивному снимку. Сохранённые ответы не меняются.</small>
 </details>

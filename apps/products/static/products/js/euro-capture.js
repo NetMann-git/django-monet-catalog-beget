@@ -82,7 +82,92 @@
        Math.min(edge.x,edge.y,canvas.width-edge.x,canvas.height-edge.y)<edge.a*.98) return null;
     return {bg:edge.bg,x:edge.x/scale,y:edge.y/scale,r:edge.a/scale,minor:edge.b/scale,angle:edge.angle};
   };
-  window.euroPrepare=(img,out)=>{
+  // Fit a translated, rotated quadratic to outer colour transitions. Coordinates
+  // are relative to the seed, which must be inside the candidate ellipse.
+  function fit(points) {
+    const m=Array.from({length:5},()=>new Float64Array(6));
+    for(const [x,y] of points){
+      const v=[x*x,2*x*y,y*y,x,y,1];
+      for(let i=0;i<5;i++)for(let j=0;j<6;j++)m[i][j]+=v[i]*v[j];
+    }
+    for(let i=0;i<5;i++){
+      for(let j=i+1;j<5;j++)if(Math.abs(m[j][i])>Math.abs(m[i][i]))[m[i],m[j]]=[m[j],m[i]];
+      const p=m[i][i];
+      if(Math.abs(p)<1e-7)return null;
+      for(let k=i;k<6;k++)m[i][k]/=p;
+      for(let j=0;j<5;j++)if(j!==i){
+        const q=m[j][i];
+        for(let k=i;k<6;k++)m[j][k]-=q*m[i][k];
+      }
+    }
+    const [a,b,d,f,g]=m.map(row=>row[5]),det=a*d-b*b;
+    if(det<=0 || a<=0)return null;
+    const x=(b*g-d*f)/(2*det),y=(b*f-a*g)/(2*det);
+    const delta=Math.hypot(a-d,2*b),k=2-f*x-g*y;
+    const r=Math.sqrt(k/(a+d-delta)),minor=Math.sqrt(k/(a+d+delta));
+    if(r>160 || r<34 || minor<r*.56)return null;
+    return {x,y,r,minor,angle:.5*Math.atan2(-2*b,d-a)};
+  }
+  function detect(canvas) {
+    const w=canvas.width,h=canvas.height;
+    const px=canvas.getContext('2d').getImageData(0,0,w,h).data;
+    const points=[];
+    for(let i=0;i<180;i++){
+      const t=i*Math.PI/90,c=Math.cos(t),s=Math.sin(t);
+      const at=r=>4*(Math.floor(w/2+r*c)+w*Math.floor(h/2+r*s));
+      let best=20,radius=0;
+      const limit=Math.min(w/2/Math.abs(c),h/2/Math.abs(s))-4;
+      for(let j=limit;j>=12;j--){
+        const l=at(j-1.3),u=at(j+1.3),v=at(j+3.3);
+        let edge=0,noise=0;
+        for(let k=0;k<3;k++){
+          edge=Math.max(edge,Math.abs(px[l+k]-px[u+k]));
+          noise=Math.max(noise,Math.abs(px[v+k]-px[u+k]));
+        }
+        // Prefer the outer boundary against smooth background over relief.
+        const score=Math.min(100,edge)-.75*noise+.38*j;
+        if(edge>18 && score>best){best=score;radius=j;}
+      }
+      if(radius)points.push([radius*c,radius*s,i]);
+    }
+    if(points.length<84)return null;
+    let seed=372,best=null,score=0;
+    const n=points.length;
+    for(let trial=0;trial<180;trial++){
+      let e=fit(trial===0?points:Array.from({length:5},(_,i)=>{
+        seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+        return points[Math.floor(n*(i+seed/4294967296)/5)];
+      }));
+      for(let step=0;e && step<4;step++){
+        const {x,y,r,minor,angle}=e,c=Math.cos(angle),s=Math.sin(angle);
+        const band=[.085,.055,.036,.032][step];
+        const good=points.filter(([u,v])=>Math.abs(Math.hypot(((u-x)*c+(v-y)*s)/r,
+          ((v-y)*c-(u-x)*s)/minor)-1)<band);
+        if(good.length<64)break;
+        if(step<3){e=fit(good);continue;}
+        if(Math.abs(x)+Math.hypot(r*c,minor*s)>w/2+1 ||
+           Math.abs(y)+Math.hypot(r*s,minor*c)>h/2+1)break;
+        if(new Set(good.map(p=>Math.floor(p[2]/15))).size<10)break;
+        if(good.length>score){score=good.length;best={...e,x:x+w/2,y:y+h/2};}
+      }
+    }
+    return score>=80?best:null;
+  }
+  const outlines=new WeakMap();
+  function refined(img){
+    const key=img.currentSrc || img.src;
+    if(outlines.get(img)?.key===key && outlines.has(img))return outlines.get(img).value;
+    const work=document.createElement('canvas'),scale=300/Math.max(img.naturalWidth,img.naturalHeight);
+    work.width=Math.max(1,Math.round(img.naturalWidth*scale));
+    work.height=Math.max(1,Math.round(img.naturalHeight*scale));
+    work.getContext('2d').drawImage(img,0,0,work.width,work.height);
+    const e=detect(work);
+    const value=e && {...e,x:e.x/scale,y:e.y/scale,r:e.r/scale,minor:e.minor/scale};
+    outlines.set(img,{key,value});
+    return value;
+  }
+  window.euroRefined=refined;
+  window.euroPrepare=(img,out,legacy=false)=>{
     const work=document.createElement('canvas');
     const scale=300/Math.max(img.naturalWidth,img.naturalHeight);
     work.width=Math.round(img.naturalWidth*scale);
@@ -90,7 +175,8 @@
     const ctx=work.getContext('2d');
     ctx.fillStyle='white';ctx.fillRect(0,0,work.width,work.height);
     ctx.drawImage(img,0,0,work.width,work.height);
-    const info=inspect(work);
+    const e=!legacy && (refined(img) || window.euroOutline(img) || window.euroOutline(img,true));
+    const info=e ? {found:true,ready:true,x:e.x*scale,y:e.y*scale,a:e.r*scale,b:e.minor*scale,angle:e.angle} : inspect(work);
     const target=out.getContext('2d',{willReadFrequently:true});
     target.fillStyle='#eee';target.fillRect(0,0,240,240);
     if(!info.found) {

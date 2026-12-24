@@ -35,10 +35,11 @@
     const img=new Image();
     img.src=box.dataset.source;
     await img.decode();
-    const trace={}, metal=window.euroMetal(img,trace);
+    const legacy=!!box.dataset.legacy;
+    const trace={}, metal=window.euroMetal(img,trace,legacy);
     const fixed=document.createElement('canvas');
     fixed.width=fixed.height=240;
-    const prepared=window.euroPrepare(img,fixed);
+    const prepared=window.euroPrepare(img,fixed,legacy);
     const {o,samples,valid,peaks,cuts}=trace;
     const e=prepared.ellipse;
     const figures=box.querySelectorAll('figure');
@@ -67,8 +68,9 @@
     field('Наклон',e ? 'Оценка по эллипсу ≈ '+Math.round(Math.acos(Math.min(1,e.minor/e.r))*180/Math.PI)+'°. Сравниваются оба ракурса.' : prepared.hint);
     field('Контур металла',o ? coords(o)+(trace.corrected?' · после поправки на освещение':'') : 'Не обнаружен');
     if(samples!=null){
+      if(trace.innerLip)field('Источник выемок','Внутренний ободок. Число направлений ниже относится к внешнему краю.');
       field('Край',samples+' из 210 направлений измерено');
-      field('Выемки',peaks ? peaks.length+' из 7 позиций совпали. '+(cuts?'Признак 20 центов подтверждён.':'Регулярный рисунок не подтверждён.') : 'Недостаточно точек края. Нужно не менее 185.');
+      field('Выемки',peaks ? peaks.length+' из 7 позиций совпали. '+(cuts?'Признак 20 центов подтверждён.':'Регулярный рисунок не подтверждён.') : 'Недостаточно точек края. Нужно не менее '+(trace.improved?150:185)+'.');
       field('Цвет',valid+' из 210 направлений пригодны для сравнения центра и кольца');
       for(const [key,rgb] of [['Центр',trace.core],['Кольцо',trace.rim]]){
         field(key,rgb?'RGB '+rgb.join(' · '):'Нет данных',rgb);
@@ -80,7 +82,7 @@
     const guess=units.length ? metal.text : 'Номинал не определён';
     box.querySelector('[role=status]').textContent=guess;
     if(!units.length){
-      const reason=trace.failed?'Ошибка анализа':!o?'Не найден надёжный контур':o.minor/o.r<.66?'Слишком сильный наклон':
+      const reason=trace.failed?'Ошибка анализа':!o?'Не найден надёжный контур':o.minor/o.r<(trace.improved ? .56 : .66)?'Слишком сильный наклон':
         valid<95?'Для оценки металла нужно не менее 95 пар цветовых измерений':
         cuts && trace.bimetal?'Признаки биметалла и семи выемок противоречат друг другу':'Оттенки и форма края не позволяют выбрать номинал';
       field('Причина',reason);
@@ -93,14 +95,20 @@
     box.addEventListener('toggle',async()=>{
       if(!box.open || box.dataset.started)return;
       box.dataset.started='1';
+      for(const section of box.querySelectorAll('[data-legacy],[data-current]')){
+        await show(section);
+      }
+    });
+    async function show(box){
       const status=box.querySelector('[role=status]');
       status.textContent='Измеряем контур и цвет…';
+      box.querySelector('dl').replaceChildren();
       try{await diagnose(box);}
       catch{
-        delete box.dataset.started;
+        delete box.closest('details').dataset.started;
         box.querySelector('dl').replaceChildren();
         status.textContent='Не удалось разобрать фото. Проверьте доступ к архиву и обновите страницу.';
       }
-    });
+    }
   });
 })();

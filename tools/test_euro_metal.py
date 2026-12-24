@@ -13,7 +13,7 @@ def main():
         for expected, color, center, cuts in [
             ([200], '#bbbbbb', '#dabb69', 0), ([100], '#dabb69', '#bbbbbb', 0),
             ([1, 2, 5], '#c57441', None, 0), ([10, 20, 50], '#dbc465', None, 0),
-            ([20], '#dbc465', None, 7), ([], '#bbbbbb', None, 0),
+            ([20], '#dbc465', None, 7), ([20], '#dbc465', None, -7), ([], '#bbbbbb', None, 0),
             ([10, 20, 50], '#dbc465', None, 6)
         ]:
             result = page.evaluate("""async ([color,center,cuts])=>{
@@ -31,14 +31,27 @@ def main():
                 const a=i*2*Math.PI/cuts;
                 disk(243*Math.cos(a),243*Math.sin(a),30,'#252525');
               }
+              if(cuts===-7){
+                ctx.beginPath();
+                for(let i=0;i<=720;i++){
+                  const t=i*Math.PI/360;
+                  const radius=216-8*Math.max(0,Math.cos(7*t))**2;
+                  ctx.lineTo(radius*Math.cos(t),radius*Math.sin(t));
+                }
+                ctx.strokeStyle='#352715';ctx.lineWidth=4;ctx.stroke();
+              }
               const img=new Image();img.src=canvas.toDataURL();await img.decode();
+              const fit=euroRefined(img);
+              if(!fit || Math.abs(fit.minor/fit.r-.86)>.025 || Math.abs(fit.r-225)>6)throw Error("Ellipse");
               const trace={};const m=euroMetal(img,trace);
-              return [m.text,[1,2,5,10,20,50,100,200].filter(n=>m.bonus(n)>0),Boolean(trace.cuts),trace.peaks?.length];
+              return [m.text,[1,2,5,10,20,50,100,200].filter(n=>m.bonus(n)>0),Boolean(trace.cuts),trace.peaks?.length,Boolean(trace.innerLip)];
             }""", [color, center, cuts])
             print(result)
             assert result[1] == expected, expected
-            assert result[2] == (cuts == 7)
-            if cuts == 7:
+            assert result[2] == (abs(cuts) == 7)
+            if cuts == -7:
+                assert result[4]
+            if abs(cuts) == 7:
                 assert result[3] >= 5
         browser.close()
 

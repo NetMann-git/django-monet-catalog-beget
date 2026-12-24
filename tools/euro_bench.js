@@ -5,13 +5,20 @@ window.loadFaces = signatures => {
     id, unit, signature:s, vector: features(Uint8Array.from(atob(s), c => c.charCodeAt(0)))
   }));
 };
-window.measure = async ([jpeg, truth, models, compare]) => {
+window.measure = async ([jpeg, truth, models, compare, mode]) => {
   const img = new Image();
   img.src = (jpeg.startsWith('iVBOR') ? 'data:image/png;base64,' : 'data:image/jpeg;base64,') + jpeg;
   await img.decode();
   const canvas = document.createElement('canvas');
   canvas.width = canvas.height = size;
-  const prepared = window.euroPrepare(img, canvas);
+  const legacy=mode==='old';
+  const prepared = window.euroPrepare(img, canvas, legacy);
+  const trace={};
+  const metal = window.euroMetal(img,trace,legacy);
+  const geometry={found:!!prepared.found, metal:!!trace.o, samples:trace.samples||0,
+    cuts:!!trace.cuts, peaks:trace.peaks?.length??null, hint:metal.text,
+    stretch:prepared.ellipse?(prepared.ellipse.r/prepared.ellipse.minor).toFixed(2):null};
+  if(mode && !models)return geometry;
   const queries = prepared.found ? scan(prepared.image) : [];
   try { queries.push(...scan(img)); }
   catch (error) { if (!queries.length) throw error; }
@@ -21,13 +28,13 @@ window.measure = async ([jpeg, truth, models, compare]) => {
       .sort((a,b) => b.base - a.base).slice(0,4);
     return [pairs[truth], ...negatives].map(item => neuralScore(item, true));
   }
-  const metal = window.euroMetal(img);
+
   const positions=[];
   const ranked = models.map((weights,pass) => {
     Object.assign(network, weights);
     const all = pairs.map(item => {
       const adjustment = .12 * (neuralScore(item) - .5);
-      const material = compare && pass===0 ? 0 : metal.bonus(item.row.unit);
+      const material = compare && !mode && pass===0 ? 0 : metal.bonus(item.row.unit);
       return {...item, adjustment, material, preliminary: item.base + adjustment + material};
     }).sort((a,b) => b.preliminary - a.preliminary);
     const scores=all.slice(0,32);
@@ -41,5 +48,6 @@ window.measure = async ([jpeg, truth, models, compare]) => {
       final:scores.findIndex(p=>p.row.id===truth)+1, total:all.length});
     return scores.slice(0,5).map(p => p.row.id);
   });
+  if(mode)return [geometry,ranked[0],positions[0]];
   return compare ? [ranked,metal.text,positions] : ranked;
 };

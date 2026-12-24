@@ -90,6 +90,27 @@ def save(uid, archive, output, index, summary):
                 out.writestr('euro-network.js', candidate)
                 out.writestr('report.json', json.dumps(data, ensure_ascii=False), compress_type=8)
             labels = {row['file']: row for row in json.loads(source.read('labels.json'))}
+            geometry = data.get('geometry', [])
+            if summary.get('contour'):
+                if not geometry or len(geometry) + summary['repeats'] != summary['count']:
+                    raise CommandError('Несовпадение числа проверенных контуров.')
+                for entry in geometry:
+                    entry['number'] = labels[entry['file']]['id']
+                geometry.sort(key=lambda e: int(e['number']))
+                stats = []
+                for key, title in [('found','Эллипс найден'), ('metal','Контур для металла'),
+                                   ('samples','Измерено ≥ 185 из 210 направлений'),
+                                   ('cuts','Признак семи выемок на 20 центах'),
+                                   ('false','Признак семи выемок на других номиналах')]:
+                    group = [e for e in geometry if key not in ('cuts','false') or
+                             (int(e['unit']) == 20) == (key == 'cuts')]
+                    if group:
+                        def hits(side):
+                            return sum(e[side]['samples'] >= 185 if key == 'samples' else
+                                       bool(e[side]['cuts' if key == 'false' else key]) for e in group)
+                        stats.append(dict(title=title, old=hits('old'), new=hits('new'), n=len(group)))
+                summary['stats'] = stats
+                summary['measured'] = len(geometry)
             photos, faces = [], {}
             for i, row in enumerate(data['control']):
                 target = row['target']
@@ -111,7 +132,7 @@ def save(uid, archive, output, index, summary):
                                    a=a, b=b, status='hit' if b == 1 else 'miss' if b == 6 else 'near',
                                    change='up' if b < a else 'down' if b > a else 'same'))
             out.writestr('summary', json.dumps(summary))
-            out.writestr('gallery', json.dumps(dict(photos=photos, faces=faces)), compress_type=8)
+            out.writestr('gallery', json.dumps(dict(photos=photos, faces=faces, geometry=geometry)), compress_type=8)
         pending.replace(folder / (run + '.zip'))
     finally:
         pending.unlink(missing_ok=True)
@@ -184,6 +205,6 @@ def gallery(uid, params):
     query = params.copy()
     query.pop('page', None)
     query['run'] = run
-    return dict(history=history, job=current, filters=params, states=STATES, changes=CHANGES,
+    return dict(history=history, geometry=items.get('geometry',[]), job=current, filters=params, states=STATES, changes=CHANGES,
                 countries=sorted(countries), units=[(str(k), units[k]) for k in sorted(units)],
                 page=Paginator(matches, 12).get_page(params.get('page')), query=urlencode(query))

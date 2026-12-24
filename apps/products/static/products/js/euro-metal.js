@@ -5,10 +5,10 @@
   function result(text, units, weight) {
     return {text, bonus:unit=>units.includes(Number(unit)) ? weight : 0};
   }
-  function scallops(edge, trace) {
+  function scallops(edge, trace, modern, lip=false) {
     if(trace) trace.samples=edge.filter(Boolean).length;
     // Seven equally spaced dips in the ellipse-normalized outline, any phase.
-    if(edge.filter(Boolean).length<185) return false;
+    if(edge.filter(Boolean).length<(lip ? 90 : modern?150:185)) return false;
     const profile=edge.map((r,i)=>{
       const local=[];
       for(let j=-10;j<=10;j++) if(edge[(i+j+210)%210]) local.push(edge[(i+j+210)%210]);
@@ -21,7 +21,7 @@
         const i=phase+30*j;
         const peak=Math.max(...[-2,-1,0,1,2].map(d=>profile[(i+d+210)%210]));
         const side=(profile[(i+9)%210]+profile[(i+201)%210])/2;
-        if(peak-side>.021) hits.push([-2,-1,0,1,2].map(d=>(i+d+210)%210).find(k=>profile[k]===peak));
+        if(peak-side>(modern ? .015 : .021)) hits.push([-2,-1,0,1,2].map(d=>(i+d+210)%210).find(k=>profile[k]===peak));
       }
       if(hits.length>best){best=hits.length;peaks=hits;}
     }
@@ -29,22 +29,24 @@
     let x=0,y=0;
     profile.forEach((v,i)=>{x+=v*Math.cos(i*Math.PI/15);y+=v*Math.sin(i*Math.PI/15);});
     if(trace) Object.assign(trace,{peaks,edge,periodicity:total ? Math.hypot(x,y)/total : 0});
+    if(modern)return best>=5 && total>.18 && Math.hypot(x,y)>.46*total;
     return best>=6 && total>.38 && Math.hypot(x,y)>.43*total;
   }
 
-  window.euroMetal=(img,trace)=>{
+  window.euroMetal=(img,trace,legacy=false)=>{
     try {
-      const initial=window.euroOutline(img);
+      const improved=!legacy && window.euroRefined(img);
+      const initial=improved || window.euroOutline(img);
       const o=initial || window.euroOutline(img,true);
-      if(trace) Object.assign(trace,{o,corrected:!initial && !!o});
-      if(!o || !o.minor || o.minor/o.r<.66) return empty;
+      if(trace) Object.assign(trace,{o,improved:!!improved,corrected:!initial && !!o});
+      if(!o || !o.minor || o.minor/o.r<(improved ? .56 : .66)) return empty;
       const canvas=document.createElement('canvas');
       const scale=480/Math.max(img.naturalWidth,img.naturalHeight);
       const w=canvas.width=Math.round(img.naturalWidth*scale), h=canvas.height=Math.round(img.naturalHeight*scale);
       const ctx=canvas.getContext('2d');
       ctx.drawImage(img,0,0,w,h);
       const px=ctx.getImageData(0,0,w,h).data;
-      const c=Math.cos(o.angle), s=Math.sin(o.angle), edge=[], center=[], ring=[], difference=[];
+      const c=Math.cos(o.angle), s=Math.sin(o.angle), edge=[], lips=[], center=[], ring=[], difference=[];
       const coreRGB=[], rimRGB=[];
       for(let i=0;i<210;i++){
         const a=i*Math.PI/105, u=o.r*Math.cos(a), v=o.minor*Math.sin(a);
@@ -61,6 +63,32 @@
               radius=k/100;break;
             }
           }
+        }
+        if(improved){
+          // Local gradient near the fitted rim avoids counting a soft shadow.
+          let best=0;
+          radius=0;
+          for(let k=207;k>=181;k--){
+            const j=point((k-2)/200),l=point((k+2)/200);
+            if(j<0 || l<0)continue;
+            const contrast=Math.max(...[0,1,2].map(n=>Math.abs(px[j+n]-px[l+n])));
+            const score=Math.min(95,contrast)-1.4*Math.abs(k-200)+.65*(k-200);
+            if(contrast>=16 && score>best){radius=k/200;best=score;}
+          }
+        }
+        if(improved){
+          // A circular catalogue cutout can hide the silhouette. Track the
+          // dark inner lip independently, with both neighbours in the frame.
+          let lip=0,strength=10;
+          const light=k=>{
+            const j=point(k/200);
+            return j<0?NaN:(px[j]+2*px[j+1]+px[j+2])/4;
+          };
+          for(let k=199;k>=179;k--){
+            const l=light(k),contrast=Math.min(light(k-4)-l,light(k+4)-l);
+            if(contrast>strength){strength=contrast;lip=k/200;}
+          }
+          lips.push(lip);
         }
         edge.push(radius);
         const color=(radii,zone)=>{
@@ -81,7 +109,15 @@
           center.push(core); ring.push(rim); difference.push(core[0]-rim[0]);
         }
       }
-      const cuts=scallops(edge,trace);
+      let cuts=scallops(edge,trace,!!improved);
+      if(improved && !cuts){
+        const lip={};
+        const ok=scallops(lips,lip,true,true);
+        if(ok){
+          cuts=true;
+          if(trace)Object.assign(trace,lip,{samples:trace.samples,innerLip:true});
+        }
+      }
       if(trace){
         const rgb=values=>values.length ? [0,1,2].map(k=>median(values.map(v=>v[k]))) : null;
         Object.assign(trace,{cuts,valid:center.length,core:rgb(coreRGB),rim:rgb(rimRGB)});
