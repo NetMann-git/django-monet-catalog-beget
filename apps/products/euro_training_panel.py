@@ -26,10 +26,10 @@ _lock = threading.Lock()
 _jobs = {}
 
 
-def verify(archive, output, index, train=False, catalog=False, metal=False, contour=False, edge=False):
+def verify(archive, output, index, train=False, catalog=False, metal=False, contour=False, edge=False, joint=False):
     result = subprocess.run(
         [sys.executable, '-X', 'utf8', str(settings.BASE_DIR / 'tools/retrain_euro_network.py'),
-         '--archive', str(archive), '--index', str(index), '--output', str(output)] + (['--catalog','--compare-edge'] if edge else ['--catalog','--compare-contour'] if contour else ['--catalog','--compare-metal'] if metal else ['--catalog'] if catalog else [] if train else ['--check-only']),
+         '--archive', str(archive), '--index', str(index), '--output', str(output)] + (['--catalog','--compare-joint'] if joint else ['--catalog','--compare-edge'] if edge else ['--catalog','--compare-contour'] if contour else ['--catalog','--compare-metal'] if metal else ['--catalog'] if catalog else [] if train else ['--check-only']),
         capture_output=True, encoding='utf8', errors='replace', timeout=7200, cwd=settings.BASE_DIR)
     if result.returncode:
         error = result.stderr
@@ -56,6 +56,9 @@ def verify(archive, output, index, train=False, catalog=False, metal=False, cont
         rows.append(dict(k=k, before=f'{before}/{total} · {before/total:.1%}',
                          after=f'{after}/{total} · {after/total:.1%}',
                          delta=f'{(after-before)*100/total:+.1f} п.п.'))
+        if joint:
+            middle = counts['middle']
+            rows[-1]['middle'] = f'{middle}/{total} · {middle/total:.1%}'
     verdict = ''
     if train:
         if any(m['after'] < m['before'] for m in metrics.values()):
@@ -118,14 +121,15 @@ def catalog_worker(uid, action, amount, limit, token):
                 raise CommandError('Набор или индекс изменился. Проверьте набор и повторите запуск.')
             if not meta['ready']:
                 raise CommandError('Недостаточно разных эталонов для обучения и контроля.')
-            edge = action == 'catalog_edge'
+            joint = action == 'catalog_joint'
+            edge = joint or action == 'catalog_edge'
             contour = edge or action == 'catalog_contour'
             metal = action == 'catalog_metal'
-            progress("Сравниваем форму края 372 и 373…" if edge else "Сравниваем контуры на всём наборе и ответы на контроле…" if contour else "Сравниваем с анализом металла и без него…" if metal else f"Обучаем на вариантах каталога. Снимков — {meta['count']}.")
+            progress("Сравниваем версии 372, 373 и 374…" if joint else "Сравниваем форму края 372 и 373…" if edge else "Сравниваем контуры на всём наборе и ответы на контроле…" if contour else "Сравниваем с анализом металла и без него…" if metal else f"Обучаем на вариантах каталога. Снимков — {meta['count']}.")
             with TemporaryDirectory(prefix='mooneta369-') as tmp:
                 output = Path(tmp) / 'report'
-                result = verify(archive, output, index, not (metal or contour), True, metal, contour, edge)
-                history.save(uid, archive, output, index, dict(count=meta['count'], synthetic=True, edge=edge, contour=contour, metal=metal, **result))
+                result = verify(archive, output, index, not (metal or contour), True, metal, contour, edge, joint)
+                history.save(uid, archive, output, index, dict(count=meta['count'], synthetic=True, joint=joint, edge=edge, contour=contour, metal=metal, **result))
         _jobs[uid] = {}
     except CommandError as exc:
         _jobs[uid] = dict(error=str(exc))
@@ -159,7 +163,7 @@ def panel(request):
         return history.image(uid, request.GET.get('run', ''), request.GET['image'], request.GET.get('prepared') == '1')
     if request.method == 'POST':
         action = request.POST.get('action')
-        if action in ('generate', 'catalog_train', 'catalog_metal', 'catalog_contour', 'catalog_edge'):
+        if action in ('generate', 'catalog_train', 'catalog_metal', 'catalog_contour', 'catalog_edge', 'catalog_joint'):
             if _lock.acquire(False):
                 _jobs[uid] = dict(running=True, message='Подготовка локальных фотографий…')
                 try:

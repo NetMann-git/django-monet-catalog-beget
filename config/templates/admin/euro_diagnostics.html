@@ -1,5 +1,29 @@
 <details class="eg-diag">
 <summary>Диагностика распознавания · фото №{{ row.number }}</summary>
+{% if job.joint %}
+<p>Сохранённый расчёт. Повторный анализ не выполняется.</p>
+{{ row.saved|json_script }}
+{% for v in row.versions %}
+<h4>{{ v.version }} · {{ v.hint }}</h4>
+{% if v.version != 374 %}
+<div data-current="{{ v.version }}" data-source="?run={{ job.run }}&amp;image={{ row.image }}" data-unit="{{ row.expected.unit }}">
+<p role="status">Загрузка измерений…</p>
+<div class="eg-grid" hidden>
+<figure><b>Контур и центр</b><a data-zoom><img alt="Контур монеты"></a><figcaption></figcaption></figure>
+<figure><b>Исправление наклона</b><a data-zoom><img alt="Подготовленный снимок"></a><figcaption></figcaption></figure>
+<figure><b>Край и выемки</b><a data-zoom><img alt="Измеренные точки края"></a><figcaption></figcaption></figure>
+</div>
+<dl></dl></div>
+{% else %}
+<p>{{ v.reason }} · вес признака {{ v.strength|floatformat:2 }} из 1. Это вес в расчёте, а не вероятность.</p>
+{% endif %}
+<p>Место эталона из {{ v.position.total }} до отбора — {{ v.position.initial }}. После сравнения деталей — {{ v.position.final|default:"не прошёл отбор" }}.</p>
+{% if v.expected %}<p>Эталон · рисунок {{ v.expected.visual|floatformat:4 }} + металл {{ v.expected.color|floatformat:4 }} + край {{ v.expected.shape|floatformat:4 }} + уточнение {{ v.expected.family|floatformat:4 }} = <b>{{ v.expected.total|floatformat:4 }}</b></p>{% endif %}
+<div style="overflow:auto"><table><thead><tr><th>Первые пять · {{ v.version }}</th><th>Рисунок</th><th>Металл</th><th>Край</th><th>Уточнение</th><th>Итого</th></tr></thead>
+<tbody>{% for c in v.top %}<tr {% if c.correct %}style="font-weight:bold"{% endif %}><td>{{ forloop.counter }}. {{ c.name }} · {{ c.title }}</td><td>{{ c.visual|floatformat:4 }}</td><td>{{ c.color|floatformat:4 }}</td><td>{{ c.shape|floatformat:4 }}</td><td>{{ c.family|floatformat:4 }}</td><td>{{ c.total|floatformat:4 }}</td></tr>{% endfor %}</tbody></table></div>
+{% endfor %}
+<small>Баллы округлены. Уточнение учитывает похожие рисунки разных номиналов одной страны и серии.</small>
+{% else %}
 {% if job.contour %}
 <h4>{% if job.edge %}372 · исходный снимок{% else %}371 · после коррекции фона{% endif %}</h4>
 <div data-legacy="{% if job.edge %}372{% else %}371{% endif %}" data-source="?run={{ job.run }}&amp;image={{ row.image }}{% if not job.edge %}&amp;prepared=1{% endif %}" data-unit="{{ row.expected.unit }}">
@@ -36,4 +60,5 @@
 <tbody>{% for c in row.candidates %}<tr {% if c.correct %}style="font-weight:bold"{% endif %}><td>{{ forloop.counter }}. {{ c.name }} · {{ c.title }}</td><td>{{ c.visual|floatformat:4 }}</td><td>{{ c.color|floatformat:4 }}</td><td>{{ c.shape|floatformat:4 }}</td><td>{{ c.total|floatformat:4 }}</td></tr>{% endfor %}</tbody></table></div>
 {% endif %}
 <small>Схемы построены заново по архивному снимку. Сохранённые ответы не меняются.</small>
+{% endif %}
 </details>

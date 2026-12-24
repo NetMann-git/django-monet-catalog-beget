@@ -43,6 +43,9 @@ def main():
               const img=new Image();img.src=canvas.toDataURL();await img.decode();
               const fit=euroRefined(img);
               if(!fit || Math.abs(fit.minor/fit.r-.86)>.025 || Math.abs(fit.r-225)>6)throw Error("Ellipse");
+              const joint=euroJoint(img);
+              if(joint.cuts!==(Math.abs(cuts)===7))throw Error("Combined profile");
+              if(joint.cuts && !(joint.bonus(20)>joint.bonus(10)))throw Error("No joint bonus");
               const trace={};const m=euroMetal(img,trace);
               if(trace.dense?.profile.length!==1440)throw Error("Missing edge profile");
               if(Math.abs(cuts)===7 && !(m.bonus(20)>m.bonus(10) && m.bonus(20)>m.bonus(50)))throw Error("Denomination");
@@ -55,6 +58,18 @@ def main():
                 assert result[4]
             if abs(cuts) == 7:
                 assert result[3] >= 5
+        matcher = (js / 'euro-match.js').read_text('utf8')
+        page.add_script_tag(content=matcher[matcher.index('  function rankDenominations'):matcher.index('  function confidence')])
+        checks = page.evaluate("""()=>{
+          function item(unit,country,title,score){
+            return {row:{country,title:unit+' центов · '+title,unit},score,adjustment:0,material:0};
+          }
+          const items=[item(10,'A','Портрет',.47),item(20,'A','Портрет',.27),
+                       item(20,'B','Портрет',.27),item(20,'A','Герб',.27)];
+          rankDenominations(items,{strength:.88});
+          return items.map(x=>x.family);
+        }""")
+        assert checks[1]>0 and checks[0]==checks[2]==checks[3]==0
         browser.close()
 
 

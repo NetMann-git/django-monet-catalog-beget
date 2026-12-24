@@ -36,10 +36,19 @@
     img.src=box.dataset.source;
     await img.decode();
     const legacy=box.dataset.legacy==='371';
-    const trace={}, metal=window.euroMetal(img,trace,legacy,box.dataset.current==="373");
+    const record=box.closest('details').querySelector('script[type="application/json"]');
+    const saved=record && JSON.parse(record.textContent);
+    const trace=saved ? (box.dataset.current==='372'?saved.coarse:saved.fine) : {};
+    const metal=saved ? null : window.euroMetal(img,trace,legacy,box.dataset.current==="373");
     const fixed=document.createElement('canvas');
     fixed.width=fixed.height=240;
-    const prepared=window.euroPrepare(img,fixed,legacy);
+    const prepared=saved || window.euroPrepare(img,fixed,legacy);
+    if(saved){
+      const adjusted=new Image();
+      adjusted.src=saved.fixed;
+      await adjusted.decode();
+      fixed.getContext('2d').drawImage(adjusted,0,0);
+    }
     const {o,samples,valid,peaks,cuts}=trace;
     const e=prepared.ellipse;
     const figures=box.querySelectorAll('figure');
@@ -101,6 +110,10 @@
       caption.textContent='Глубина выемок от 0° до 360° · деление 45°. Оранжевые точки — совпадения с шагом 360° / 7.';
       dl.after(plot,caption);
     }
+    if(saved){
+      box.querySelector('[role=status]').textContent='Измерения из истории проверки';
+      return;
+    }
     const units=[1,2,5,10,20,50,100,200].filter(n=>metal.bonus(n)>0);
     const guess=units.length ? metal.text : 'Номинал не определён';
     box.querySelector('[role=status]').textContent=guess;
@@ -124,7 +137,7 @@
     });
     async function show(box){
       const status=box.querySelector('[role=status]');
-      status.textContent='Измеряем контур и цвет…';
+      status.textContent='Загружаем диагностику…';
       box.querySelector('dl').replaceChildren();
       try{await diagnose(box);}
       catch{

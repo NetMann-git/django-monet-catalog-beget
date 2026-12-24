@@ -231,6 +231,33 @@
     return Number.isFinite(logit)?1/(1+Math.exp(-logit)):.5;
   }
 
+  // Only compare denominations within one named motif and country. Retain
+  // separate candidates, including when a unit has several dated designs.
+  function rankDenominations(scores,geo){
+    const motif=row=>{
+      const parts=(row.title||'').split('·').slice(1).map(s=>s.trim().toLowerCase())
+        .filter(s=>s && !/^[0-9 –—-]+$/.test(s));
+      return row.country && parts.length ? row.country+'|'+parts.join('|') : '';
+    };
+    for(const item of scores){
+      item.visual=item.score+item.adjustment;
+      item.family=0;
+      const group=motif(item.row);
+      if(geo?.strength && group && Number(item.row.unit)===20){
+        const others=scores.filter(p=>[10,50].includes(Number(p.row.unit)) && motif(p.row)===group);
+        if(others.length){
+          const gap=Math.max(...others.map(p=>p.score+p.adjustment))-item.visual;
+          // Bound the boost. Weak shape evidence alone cannot rescue a poor match.
+          if(gap>0 && gap<=.23){
+            item.family=Math.min(.103, gap*.52)*geo.strength;
+            item.related=true;
+          }
+        }
+      }
+      item.rank=item.visual+(item.info?.bonus||0)+item.material+item.family;
+    }
+  }
+
   function confidence(scores) {
     const first=scores[0];
     if(scores.length===1) return 'Уверенность не оценена — только один эталон. Сверьте рисунок.';
@@ -333,7 +360,7 @@
         status.textContent='Для этого номинала нет эталонов. Выберите «Все номиналы».';
         return;
       }
-      const geo=metal?.checked && !unit.value && window.euroMetal?.(img);
+      const geo=metal?.checked && !unit.value && window.euroJoint?.(img);
       if(hintMetal) hintMetal.textContent=geo ? geo.text : unit.value ? 'Приоритет у выбранного номинала.' : '';
       const aligned=[];
       for(let i=0;i<pool.length;i++) {
@@ -358,10 +385,7 @@
         }
         refine(scores[i]);
       }
-      for(const item of scores) {
-        item.visual=item.score+item.adjustment;
-        item.rank=item.visual+item.info.bonus+item.material;
-      }
+      rankDenominations(scores,geo);
       scores.sort((a,b)=>b.rank-a.rank);
       verdict.textContent=confidence(scores);
       status.textContent='Проверено эталонов: '+pool.length+'. Нажмите на вариант для сравнения.';

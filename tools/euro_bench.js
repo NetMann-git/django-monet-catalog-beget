@@ -1,8 +1,8 @@
 // Loaded inside the matcher's closure in an offline Playwright page only.
 window.loadFaces = signatures => {
   if (!available) throw Error('Несовместимая версия весов');
-  index = signatures.map(([s,unit], id) => ({
-    id, unit, signature:s, vector: features(Uint8Array.from(atob(s), c => c.charCodeAt(0)))
+  index = signatures.map(([s,unit,country,title], id) => ({
+    id, unit, country, title, signature:s, vector: features(Uint8Array.from(atob(s), c => c.charCodeAt(0)))
   }));
 };
 window.measure = async ([jpeg, truth, models, compare, mode]) => {
@@ -13,12 +13,22 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
   canvas.width = canvas.height = size;
   const legacy=mode==='old';
   const prepared = window.euroPrepare(img, canvas, legacy);
-  const trace={};
-  const metal = window.euroMetal(img,trace,legacy,!mode || mode==="373");
+  const joint=mode==='joint' || !mode ? window.euroJoint(img) : null;
+  const trace=joint?.fine||{};
+  const metal = joint || window.euroMetal(img,trace,legacy,!mode || mode==="373");
   const geometry={directions:trace.dense?.count, power:trace.dense?.power, found:!!prepared.found, metal:!!trace.o, samples:trace.samples||0,
     cuts:!!trace.cuts, peaks:trace.peaks?.length??null, hint:metal.text,
     stretch:prepared.ellipse?(prepared.ellipse.r/prepared.ellipse.minor).toFixed(2):null};
-  if(mode && !models)return geometry;
+  const triple=mode==='joint';
+  const traces=triple?[joint.coarse,joint.fine,joint.fine]:[trace];
+  const methods=triple?[joint.a,joint.b,joint]:[metal];
+  const measurements=methods.map((m,i)=>{
+    const t=traces[i];
+    return {...geometry, samples:t.samples||0, peaks:t.peaks?.length??null,
+      directions:t.dense?.count, power:t.dense?.power, cuts:m.cuts??!!t.cuts, hint:m.text,
+      reason:m.reason,strength:m.strength};
+  });
+  if(mode && !models)return triple?measurements:geometry;
   const queries = prepared.found ? scan(prepared.image) : [];
   try { queries.push(...scan(img)); }
   catch (error) { if (!queries.length) throw error; }
@@ -31,10 +41,11 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
 
   const positions=[];
   const ranked = models.map((weights,pass) => {
+    const method=triple?methods[pass]:metal;
     Object.assign(network, weights);
     const all = pairs.map(item => {
       const adjustment = .12 * (neuralScore(item) - .5);
-      const material = compare && !mode && pass===0 ? 0 : metal.bonus(item.row.unit);
+      const material = compare && !mode && pass===0 ? 0 : method.bonus(item.row.unit);
       return {...item, adjustment, material, preliminary: item.base + adjustment + material};
     }).sort((a,b) => b.preliminary - a.preliminary);
     const scores=all.slice(0,32);
@@ -43,9 +54,22 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
       item.rank = item.score + item.adjustment + item.material;
       if (!Number.isFinite(item.rank)) throw Error('Ошибка сравнения');
     }
+    if(method===joint && !(compare && !mode && pass===0))rankDenominations(scores,joint);
     scores.sort((a,b) => b.rank - a.rank);
     if(compare) positions.push({initial:all.findIndex(p=>p.row.id===truth)+1,
       final:scores.findIndex(p=>p.row.id===truth)+1, total:all.length});
+    if(triple){
+      const t=traces[pass];
+      const parts=p=>{
+        const shape=method.shape?.(p.row.unit)??(t.cuts && !t.bimetal ? p.material : 0);
+        return {id:p.row.id,unit:p.row.unit,visual:p.score+p.adjustment,color:p.material-shape,
+          shape,family:p.family||0,total:p.rank};
+      };
+      const ref=scores.find(p=>p.row.id===truth);
+      measurements[pass].top=scores.slice(0,5).map(parts);
+      measurements[pass].expected=ref?parts(ref):null;
+      measurements[pass].bonus=method.bonus(index[truth].unit);
+    }
     if(mode==='373')geometry.top=scores.slice(0,5).map(p=>{
       const shape=metal.shape?.(p.row.unit)??(trace.cuts && !trace.bimetal ? p.material : 0);
       return {id:p.row.id,unit:p.row.unit,visual:p.score+p.adjustment,
@@ -53,6 +77,8 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
     });
     return scores.slice(0,5).map(p => p.row.id);
   });
+  if(triple)return [measurements,ranked,positions,{coarse:joint.coarse,fine:joint.fine,
+    ellipse:prepared.ellipse,hint:prepared.hint,fixed:canvas.toDataURL('image/png')}];
   if(mode)return [geometry,ranked[0],positions[0]];
   return compare ? [ranked,metal.text,positions] : ranked;
 };

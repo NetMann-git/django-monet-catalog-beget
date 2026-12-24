@@ -232,3 +232,38 @@
     } catch {if(trace)trace.failed=true;return empty;}
   };
 })();
+
+// Both comparisons and the public finder consume the same two measurements.
+// Never pass labels, expected identifiers or the expected unit to this function.
+window.euroJoint = img => {
+  const coarse={},fine={};
+  const a=window.euroMetal(img,coarse,false,false);
+  const b=window.euroMetal(img,fine,false,true);
+  const d=fine.dense;
+  const gold=b.bonus(10)>0 || a.bonus(10)>0 ||
+    (fine.inner>.08 && fine.outer>.08 && Math.abs(fine.gap)<.075 && !b.bonus(1));
+  const lowColor=fine.valid<95;
+  const agreed=coarse.cuts && d?.confirmed;
+  const blocked=fine.bimetal || coarse.bimetal || fine.failed || coarse.failed ||
+    (lowColor ? !agreed : !gold);
+  const count=coarse.peaks?.length||0;
+  let strength=0,reason='Нет согласованного признака семи выемок';
+  if(blocked)reason='Цвет, биметалл или качество измерений не позволяют уточнить номинал';
+  else if(lowColor){strength=.75;reason='Оба профиля согласны, цвет недостаточно надёжен';}
+  else if(agreed){strength=1;reason='Оба профиля подтверждают семь выемок';}
+  else if(d?.confirmed){strength=.88;reason='Плотный профиль подтверждает семь выемок';}
+  else if(coarse.cuts && (!d || (d.peaks.length>=4 && d.power>d.rival))){
+    strength=d && d.power>.25 ? .68 : .47;
+    reason='Выемки лучше видны на исходном профиле';
+  } else if(d && d.count>=1008 && d.peaks.length>=4 && count>=3 && d.power>=.18){
+    strength=d.power>d.rival ? .44 : .22;
+    reason='Частичное совпадение обоих профилей';
+  }
+  const cuts=strength>=.47;
+  const shape=unit=>Number(unit)===20 ? .14*strength : 0;
+  const bonus=unit=>blocked ? (fine.cuts && !fine.bimetal ? 0 : b.bonus(unit)) :
+    (!lowColor && [10,20,50].includes(Number(unit)) ? .042 : 0)+shape(unit);
+  const text=blocked ? (fine.cuts && !fine.bimetal ? reason : b.text) : cuts ? 'Форма края указывает на 20 центов' :
+    'Золотистый оттенок · возможны 10, 20 или 50 центов';
+  return {coarse,fine,a,b,bonus,shape,cuts,text,strength,reason};
+};

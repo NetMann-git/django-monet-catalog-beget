@@ -135,7 +135,7 @@ def prepare(page, model, refs):
     code = code.split(marker)[0].replace('function neuralScore(item)', 'function neuralScore(item, raw=false)')
     code = code.replace(normalization, 'if(raw) return Array.from(inputs);\n    ' + normalization)
     page.add_script_tag(content=code + (HERE / 'euro_bench.js').read_text('utf8') + '\n})();')
-    page.evaluate('s=>loadFaces(s)', [[r['signature'], r['unit']] for r in refs])
+    page.evaluate('s=>loadFaces(s)', [[r['signature'], r['unit'], r['country'], r['title']] for r in refs])
 
 
 def run(args):
@@ -175,9 +175,33 @@ def run(args):
         details = []
         if args.compare_contour:
             for name, target in extra:
+                if args.compare_joint:
+                    a,m,b = measure(name,target,raw=True,mode='joint')
+                    geometry.append(dict(file=name,control=False,unit=refs[target]['unit'],old=a,mid=m,new=b))
+                    continue
                 geometry.append(dict(file=name, control=False, unit=refs[target]['unit'],
                     old=measure(name,target,raw=edge,mode=before_mode), new=measure(name,target,raw=True,mode=after_mode)))
         for name, target in test:
+            if args.compare_joint:
+                versions,orders,positions,saved = measure(name,target,[model]*3,raw=True,mode='joint')
+                for i, entry in enumerate(versions):
+                    entry['version'] = 372+i
+                    entry['position'] = positions[i]
+                    if [item['id'] for item in entry['top']] != orders[i]:
+                        raise ValueError('Порядок ответов не соответствует диагностике')
+                    expected = entry['expected']
+                    if expected and abs(expected['color'] + expected['shape'] - entry['bonus']) > 1e-8:
+                        raise ValueError('Бонус эталона не совпал с баллами за металл и край')
+                    for item in entry['top']:
+                        ref = refs[item['id']]
+                        item.update(name=ref['name'],title=ref['title'],correct=item['id']==target)
+                        if abs(sum(item[k] for k in ('visual','color','shape','family'))-item['total'])>1e-8:
+                            raise ValueError('Баллы не соответствуют ответу')
+                a,m,b = [{k:v for k,v in entry.items() if k not in ('top','expected')} for entry in versions]
+                geometry.append(dict(file=name,control=True,unit=refs[target]['unit'],old=a,mid=m,new=b))
+                details.append(dict(file=name,target=target,raw=orders[0],middle=orders[1],before=orders[2],
+                                    after=orders[2],versions=versions,saved=saved,metal=b['hint'],positions=positions))
+                continue
             if args.compare_contour:
                 a,old,pos_a = measure(name,target,[model],raw=edge,mode=before_mode)
                 b,new,pos_b = measure(name,target,[model],raw=True,mode=after_mode)
@@ -203,6 +227,8 @@ def run(args):
     lines.append('Металл и край · выключено → включено' if args.compare_metal else 'Подготовка фото · одна модель · архив → исправленный фон')
     if args.compare_contour:
         lines[-1] = ('Край 372 → 373' if edge else 'Контур 371 → 372') + f' · геометрия {len(geometry)} фото · точность только на контроле'
+    if args.compare_joint:
+        lines[-1] = 'Совместная оценка 372 → 373 → 374. Итоговые изменения относительно 372.'
     n = len(test)
     for k in (1, 5):
         a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('raw', 'before')]
@@ -215,6 +241,10 @@ def run(args):
             return sum(refs[d[field][0]]['unit'] == refs[d['target']]['unit'] for d in details)
         processing['unit'] = dict(before=unit_hits('raw'), after=unit_hits('before'), total=n)
         lines.append(f"Номинал первого ответа {unit_hits('raw')}/{n} → {unit_hits('before')}/{n}")
+    if args.compare_joint:
+        for k in (1,5):
+            processing[k]['middle'] = sum(d['target'] in d['middle'][:k] for d in details)
+        processing['unit']['middle'] = unit_hits('middle')
     if candidate:
         lines.append('Переобучение · исправленный фон · исходная модель → кандидат')
     for k in ((1, 5) if candidate else ()):
@@ -246,6 +276,7 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compare-joint', action='store_true')
     parser.add_argument('--compare-edge', action='store_true')
     parser.add_argument('--compare-contour', action='store_true')
     parser.add_argument('--compare-metal', action='store_true', help='Сравнение без переобучения на контрольных фото')
@@ -257,6 +288,10 @@ if __name__ == '__main__':
     parser.add_argument('--browser', help='Путь к установленному Chromium или Edge')
     try:
         args = parser.parse_args()
+        if args.compare_joint:
+            if args.compare_edge:
+                parser.error('Выберите одно сравнение')
+            args.compare_edge = True
         if args.compare_edge:
             if args.compare_contour:
                 parser.error('Выберите одно сравнение')
