@@ -190,6 +190,23 @@ def image(uid, run, name, prepared=False):
         raise Http404
 
 
+def ranking_stats(geometry):
+    tables = []
+    for title, group in [('Все снимки', geometry), ('Только контроль', [g for g in geometry if g['control']])]:
+        rows = []
+        for key, label in [('original', '375'), ('uncapped', 'Без ограничения'),
+                           ('adaptive', 'По сходству'), ('margin', '376 · с учётом отрыва')]:
+            values = [g['metrics'][key] for g in group]
+            totals = [sum(v[field] for v in values) for field in ('hit', 'near', 'unit')]
+            cells = [f'{n}/{len(group)} · {100*n/len(group):.1f}%' if group else '—' for n in totals]
+            base = [g['metrics']['original'] for g in group]
+            rows.append(dict(title=label, cells=cells, selected=key == 'margin',
+                             fixed=sum(v['hit'] and not b['hit'] for v,b in zip(values,base)),
+                             lost=sum(b['hit'] and not v['hit'] for v,b in zip(values,base))))
+        tables.append(dict(title=title, size=len(group), rows=rows))
+    return tables
+
+
 def gallery(uid, params):
     history = []
     for path in sorted(directory(uid).glob('*.zip'), reverse=True):
@@ -206,6 +223,9 @@ def gallery(uid, params):
     with ZipFile(selected_file(uid, run)) as z:
         current = json.loads(z.read('summary'))
         items = json.loads(z.read('gallery'))
+    if current.get('ranking'):
+        current['tables'] = ranking_stats(items['geometry'])
+        current['reused'] = sum(g['reused'] for g in items['geometry'])
     if current.get('trained') or current.get('registration'):
         current['corrected'] = sum(r['a'] != 1 and r['b'] == 1 for r in items['photos'])
         current['lost'] = sum(r['a'] == 1 and r['b'] != 1 for r in items['photos'])

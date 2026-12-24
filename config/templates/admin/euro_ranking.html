@@ -1,0 +1,18 @@
+<p>Сравнили все формулы на одних кандидатах без обучения. Полное совмещение — {{ job.complete }}/{{ job.measured }}. Из истории 375 взяты измерения для {{ job.reused }} снимков. Первый ответ изменился на {{ job.changed }} снимках.</p>
+<details><summary>Как выбирается первый ответ</summary>
+<p>База — оценка 374. Для 375 добавляем 0,88 × максимум из нуля и (сходство − 0,26), но не более 0,48. Во второй формуле снимаем это ограничение.</p>
+<p>Две другие формулы используют (1 − вес) × база + вес × сходство. По лучшему сходству выбираем общий вес для всех кандидатов. До 0,4 он равен 0,10, от 0,4 до 0,6 — 0,30, от 0,6 до 0,75 — 0,50, от 0,75 до 0,90 включительно — 0,70, выше — 0,85.</p>
+<p>В определителе действует 376. Когда отрыв двух лучших по сходству меньше 0,15, умножаем вес на отрыв / 0,15. При неполном совмещении оставляем порядок 374.</p></details>
+{% for t in job.tables %}
+<h3>{{ t.title }} · {{ t.size }}</h3>
+{% if forloop.first %}<p>Включает контроль и снимки, отведённые для обучения. Для независимой оценки эта сводка не подходит.</p>{% endif %}
+<div style="overflow:auto"><table style="width:100%"><thead><tr><th>Формула</th><th>Топ-1</th><th>Топ-5</th><th>Номинал первого</th><th>Исправлено</th><th>Новых ошибок</th></tr></thead>
+<tbody>{% for f in t.rows %}<tr {% if f.selected %}style="background:var(--selected-bg);font-weight:bold"{% endif %}><th>{{ f.title }}</th>
+{% for cell in f.cells %}<td>{{ cell }}</td>{% endfor %}<td>{{ f.fixed }}</td><td>{{ f.lost }}</td></tr>{% endfor %}</tbody></table></div>
+{% endfor %}
+<p>Исправления и новые ошибки первого ответа считаются относительно 375. Галерея ниже показывает контрольные снимки.</p>
+<details><summary>Все снимки и кандидаты · {{ job.measured }}</summary>
+<p>Раскройте строку для сравнения кандидатов. Прочерк означает, что эталон вне отбора.</p>
+<div style="max-height:520px;overflow:auto">
+{% for g in geometry %}<details style="padding:6px"><summary>№{{ g.number }} · {% if g.control %}Контроль{% else %}Вне контроля{% endif %} · место 375 → 376 · {{ g.metrics.original.position|default:"—" }} → {{ g.metrics.margin.position|default:"—" }}{% if g.changed %} · {% if g.metrics.margin.hit %}Исправлено{% elif g.metrics.original.hit %}Новая ошибка{% else %}Другой неверный ответ{% endif %}{% endif %}</summary>
+{% include "admin/euro_ranks_table.html" with matches=g.candidates %}</details>{% endfor %}</div></details>

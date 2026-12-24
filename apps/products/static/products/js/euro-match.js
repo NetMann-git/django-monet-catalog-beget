@@ -391,10 +391,20 @@
       scores.sort((a,b)=>b.rank-a.rank);
       if(ellipse && window.euroRegister){
         status.textContent='Совмещаем фото с эталонами…';
-        await window.euroRegister(img,ellipse,scores,undefined,false,()=>ticket===version);
+        const shortlist=scores.slice(0,8);
+        const compared=await window.euroRegister(img,ellipse,scores,undefined,false,()=>ticket===version);
         if(ticket!==version)return;
+        const ranking=window.euroRank376(compared);
+        if(ranking.valid){
+          const ordered=ranking.rows.sort((a,b)=>a.ranks.margin-b.ranks.margin)
+            .map(r=>shortlist[r.place-1]);
+          scores.splice(0,ordered.length,...ordered);
+          if(ranking.effective>=.5){
+            verdict.textContent='Совмещение выделило один вариант. Проверьте номинал и год.';
+          }
+        }
       }
-      verdict.textContent=confidence(scores);
+      if(!verdict.textContent)verdict.textContent=confidence(scores);
       status.textContent='Проверено эталонов: '+pool.length+'. Нажмите на вариант для сравнения.';
       if(Object.values(hints).some(Boolean)) {
         const any=scores.slice(0,5).some(item=>item.info.labels.length);

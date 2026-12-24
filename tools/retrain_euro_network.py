@@ -140,6 +140,58 @@ def prepare(page, model, refs):
     page.evaluate('s=>loadFaces(s)', [[r['signature'], r['unit'], r['country'], r['title']] for r in refs])
 
 
+def saved_registrations(path, model, index, refs):
+    """Reuse only complete 375 snapshots from the same model and ordered index."""
+    try:
+        with ZipFile(path) as old:
+            meta = json.loads(old.read('summary'))
+            if (not meta.get('registration') or meta.get('ranking') or
+                    meta['model'] != model or meta['index'] != index):
+                return {}
+            cache = {}
+            for row in json.loads(old.read('gallery'))['photos']:
+                result = row['registration']
+                matches = result['matches']
+                if len(matches) != min(8,len(refs)) or any(m.get('unavailable') for m in matches):
+                    continue
+                if sorted(m['place'] for m in matches) != list(range(1,len(matches)+1)):
+                    continue
+                for m in matches:
+                    if m['title'] != refs[m['id']]['title']:
+                        return {}
+                    for key in ('aligned','reference','map'):
+                        m[key] = base64.b64encode(old.read(m[key])).decode()
+                cache[digest(old.read(row['image']))] = result
+            return cache
+    except (OSError,BadZipFile,ValueError,TypeError,KeyError,IndexError):
+        return {}
+
+
+def compare_ranks(page,result,info,refs,target):
+    matches = result['matches']
+    clean = [{k:m.get(k) for k in ('id','place','base','similarity','unavailable')} for m in matches]
+    scoring = page.evaluate('rows=>window.euroRank376(rows)',clean)
+    baseline = result['after']
+    metrics = {}
+    for key,order in scoring['orders'].items():
+        ids = order[:5] or baseline
+        if key=='original' and ids != baseline:
+            raise ValueError('Не совпал исходный порядок 375')
+        metrics[key] = dict(hit=ids[0]==target,near=target in ids,
+                            unit=refs[ids[0]]['unit']==refs[target]['unit'],
+                            first=ids[0],position=order.index(target)+1 if target in order else None)
+    info.update(metrics=metrics, best=scoring['best'], gap=scoring['gap'],
+                effective=scoring['effective'], valid=scoring['valid'])
+    for match,points in zip(matches,scoring['rows']):
+        match.update(points=points['points'],ranks=points['ranks'])
+    result.update(before=baseline,after=scoring['orders']['margin'][:5] or baseline,
+                  old=result['place'],place=metrics['margin']['position'] or result['place'],
+                  weights={k:scoring[k] for k in ('valid','best','gap','weight','effective')})
+    matches.sort(key=lambda m:m['ranks']['margin'])
+    info['candidates']=[{k:m.get(k) for k in ('title','country','unit','place','similarity','base',
+                                              'points','ranks','correct')} for m in matches]
+
+
 def run(args):
     out = args.output.resolve()
     if out.exists() or out.is_relative_to(HERE.parent):
@@ -201,24 +253,28 @@ def run(args):
                 geometry.append(dict(file=name, control=False, unit=refs[target]['unit'],
                     old=measure(name,target,raw=edge,mode=before_mode), new=measure(name,target,raw=True,mode=after_mode)))
         if args.compare_register:
-            for name,target in extra:
-                result = measure(name,target,[model],raw=True,mode='audit')
-                matches = result.pop('matches')
-                geometry.append(dict(file=name,control=False,attempted=len(matches),
-                    success=sum('similarity' in m for m in matches), changed=result['before'][0]!=result['after'][0]))
-        for name, target in test:
-            if args.compare_register:
-                result = measure(name,target,[model],raw=True,mode='register')
-                matches = result['matches']
-                for match in matches:
-                    ref = refs[match['id']]
-                    match.update(title=ref['title'],country=ref['name'],correct=match['id']==target,
-                                 total=match['base']+match['bonus'])
-                geometry.append(dict(file=name,control=True,attempted=len(matches),
-                    success=sum('similarity' in m for m in matches),changed=result['before'][0]!=result['after'][0]))
-                details.append(dict(file=name,target=target,raw=result['before'],before=result['after'],
-                    after=result['after'],registration=result))
-                continue
+            cache = {}
+            if args.compare_ranks and args.reuse:
+                cache = saved_registrations(args.reuse, digest(original), digest(index), refs)
+            for control, group in ((False,extra),(True,test)):
+                for name,target in group:
+                    cached = cache.get(digest(z.read(name))) if control else None
+                    result = cached or measure(name,target,[model],raw=True,mode='register' if control else 'audit')
+                    matches = result['matches']
+                    for match in matches:
+                        ref = refs[match['id']]
+                        match.update(title=ref['title'],country=ref['name'],unit=ref['unit'],
+                                     correct=match['id']==target,total=match['base']+match['bonus'])
+                    info = dict(file=name,control=control,attempted=len(matches),
+                                success=sum('similarity' in m for m in matches),reused=bool(cached))
+                    if args.compare_ranks:
+                        compare_ranks(page,result,info,refs,target)
+                    info['changed'] = result['before'][0]!=result['after'][0]
+                    geometry.append(info)
+                    if control:
+                        details.append(dict(file=name,target=target,raw=result['before'],before=result['after'],
+                                            after=result['after'],registration=result))
+        for name, target in ([] if args.compare_register else test):
             if args.compare_joint:
                 versions,orders,positions,saved = measure(name,target,[model]*3,raw=True,mode='joint')
                 for i, entry in enumerate(versions):
@@ -268,6 +324,8 @@ def run(args):
         lines[-1] = 'Совместная оценка 372 → 373 → 374. Итоговые изменения относительно 372.'
     if args.compare_register:
         lines[-1] = 'Совмещение 374 → 375 · весь набор, точность только на контроле'
+    if args.compare_ranks:
+        lines[-1] = 'Ранжирование 375 → 376 · точность ниже только на контроле'
     n = len(test)
     for k in (1, 5):
         a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('raw', 'before')]
@@ -315,6 +373,8 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compare-ranks', action='store_true')
+    parser.add_argument('--reuse', type=Path)
     parser.add_argument('--compare-register', action='store_true')
     parser.add_argument('--compare-joint', action='store_true')
     parser.add_argument('--compare-edge', action='store_true')
@@ -328,6 +388,8 @@ if __name__ == '__main__':
     parser.add_argument('--browser', help='Путь к установленному Chromium или Edge')
     try:
         args = parser.parse_args()
+        if args.compare_ranks:
+            args.compare_register = True
         if args.compare_register and (not args.catalog or args.check_only or args.compare_metal or
                                       args.compare_joint or args.compare_edge or args.compare_contour):
             parser.error('Используйте --catalog --compare-register')

@@ -1,0 +1,14 @@
+{% if g.valid %}
+<p>Лучшее сходство <b>{{ g.best|floatformat:4 }}</b> · отрыв {{ g.gap|floatformat:4 }} · вес совмещения в 376 <b>{{ g.effective|floatformat:3 }}</b></p>
+{% else %}<p>Недостаточно данных для сравнения. Сохранён исходный порядок 374.</p>{% endif %}
+<div style="overflow:auto"><table style="width:100%;font-variant-numeric:tabular-nums">
+<thead><tr><th>Кандидат</th><th>База 374</th><th>Сходство</th><th>375</th><th>Без ограничения</th><th>По сходству</th><th>376 · с отрывом</th></tr></thead>
+<tbody>{% for m in matches %}<tr {% if m.correct %}style="background:var(--selected-bg);font-weight:bold"{% endif %}>
+<td>{% if m.correct %}✓ {% endif %}{{ m.country }} · {{ m.title }}</td>
+<td>{{ m.base|floatformat:4 }}</td><td>{{ m.similarity|floatformat:4|default:"—" }}</td>
+<td>№{{ m.ranks.original }} · {{ m.points.original|floatformat:4 }}</td>
+<td>№{{ m.ranks.uncapped }} · {{ m.points.uncapped|floatformat:4 }}</td>
+<td>№{{ m.ranks.adaptive }} · {{ m.points.adaptive|floatformat:4 }}</td>
+<td><b>№{{ m.ranks.margin }} · {{ m.points.margin|floatformat:4 }}</b></td></tr>{% endfor %}</tbody>
+</table></div>
+<p class="help">№ — место по каждой формуле. ✓ — правильный эталон, если он попал в отбор. Баллы разных формул имеют разные шкалы.</p>

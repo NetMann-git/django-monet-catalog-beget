@@ -35,6 +35,21 @@ def main():
         print(result)
         assert result[0] == 1 and abs(result[1]-286.75)<=.5 and result[2]>.75
         assert result[3:] == [.47,.26,True]
+        # Two leading correlations from the Vatican example, six weaker alternatives.
+        group = [dict(id=1,place=1,base=.5134,similarity=.6987),
+                 dict(id=2,place=4,base=.3643,similarity=.9678)]
+        group.extend(dict(id=i+10,place=i,base=.2,similarity=.3) for i in (2,3,5,6,7,8))
+        def compare():
+            return page.evaluate('matches=>window.euroRank376(matches)', group)
+        ranking = compare()
+        assert ranking['orders']['original'][0] == 1
+        assert all(ranking['orders'][key][0] == 2 for key in ('uncapped','adaptive','margin'))
+        assert abs(ranking['rows'][1]['points']['margin']-.877275) < 1e-8
+        group[0]['similarity'] = .9678
+        assert compare()['effective'] == 0
+        group[-1]['unavailable'] = True
+        fallback = compare()
+        assert not fallback['valid'] and all(ids[0] == 1 for ids in fallback['orders'].values())
         browser.close()
 
 

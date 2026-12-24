@@ -32,7 +32,7 @@
 <h2>Галерея результатов</h2>
 <form method="get">
 <input type="hidden" name="run" value="{{ job.run }}">
-<label>{% if job.registration %}Алгоритм 375{% elif job.joint %}Алгоритм 374{% elif job.edge %}Алгоритм 373{% elif job.contour %}Алгоритм 372{% elif job.metal %}С анализом{% elif job.trained %}После обучения{% else %}После обработки{% endif %}<select name="status"><option value="">Все ответы</option>{% for k,v in states %}<option value="{{ k }}" {% if filters.status == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
+<label>{% if job.ranking %}Алгоритм 376{% elif job.registration %}Алгоритм 375{% elif job.joint %}Алгоритм 374{% elif job.edge %}Алгоритм 373{% elif job.contour %}Алгоритм 372{% elif job.metal %}С анализом{% elif job.trained %}После обучения{% else %}После обработки{% endif %}<select name="status"><option value="">Все ответы</option>{% for k,v in states %}<option value="{{ k }}" {% if filters.status == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
 <label>Место в пятёрке<select name="change"><option value="">Все изменения</option>{% for k,v in changes %}<option value="{{ k }}" {% if filters.change == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
 <label>Страна<select name="country"><option value="">Все страны</option>{% for c in countries %}<option {% if filters.country == c %}selected{% endif %}>{{ c }}</option>{% endfor %}</select></label>
 <label>Номинал<select name="unit"><option value="">Все номиналы</option>{% for k,v in units %}<option value="{{ k }}" {% if filters.unit == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
@@ -43,15 +43,15 @@
 <article>
 <header><b>Фото №{{ row.number }} · {{ row.expected.country }} · {{ row.expected.label }}</b>
 <strong class="{{ row.status }}">{% if row.b == 1 %}Верно с первого места{% elif row.b == 6 %}Вне пятёрки{% else %}В пятёрке · место {{ row.b }}{% endif %}</strong></header>
-<p>Место эталона до и после {% if job.registration %}совмещения (374 → 375){% elif job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}коррекции фона{% endif %} &nbsp; <b>{% if row.a == 6 %}вне пятёрки{% else %}{{ row.a }}{% endif %} → {% if row.b == 6 %}вне пятёрки{% else %}{{ row.b }}{% endif %}</b>
+<p>Место эталона до и после {% if job.ranking %}ранжирования (375 → 376){% elif job.registration %}совмещения (374 → 375){% elif job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}коррекции фона{% endif %} &nbsp; <b>{% if row.a == 6 %}вне пятёрки{% else %}{{ row.a }}{% endif %} → {% if row.b == 6 %}вне пятёрки{% else %}{{ row.b }}{% endif %}</b>
 {% if row.change == 'up' %} · Улучшилось{% elif row.change == 'down' %} · Ухудшилось{% endif %}</p>
 {% if row.metal %}<p>{{ row.metal }}</p>{% endif %}
 <div class="eg-grid">
 <figure><b>Снимок</b>{% include 'admin/euro_image.html' with img=row.image alt='Снимок монеты' %}</figure>
-<figure><b>Первый ответ после {% if job.registration %}совмещения (374 → 375){% elif job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}обработки{% endif %}</b>{% include 'admin/euro_image.html' with img=row.first.image alt=row.first.title %}{{ row.first.country }} · {{ row.first.title }}</figure>
+<figure><b>Первый ответ после {% if job.ranking %}ранжирования (375 → 376){% elif job.registration %}совмещения (374 → 375){% elif job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}обработки{% endif %}</b>{% include 'admin/euro_image.html' with img=row.first.image alt=row.first.title %}{{ row.first.country }} · {{ row.first.title }}</figure>
 <figure><b>Правильный эталон</b>{% include 'admin/euro_image.html' with img=row.expected.image alt=row.expected.title %}{{ row.expected.country }} · {{ row.expected.title }}</figure>
 </div>
-{% if row.first != row.previous %}<details><summary>Первый ответ до {% if job.registration %}совмещения (374 → 375){% elif job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}обработки{% endif %} · {{ row.previous.country }} · {{ row.previous.title }}</summary>{% include 'admin/euro_image.html' with img=row.previous.image alt=row.previous.title %}</details>{% endif %}
+{% if row.first != row.previous %}<details><summary>Первый ответ до {% if job.ranking %}ранжирования (375 → 376){% elif job.registration %}совмещения (374 → 375){% elif job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}обработки{% endif %} · {{ row.previous.country }} · {{ row.previous.title }}</summary>{% include 'admin/euro_image.html' with img=row.previous.image alt=row.previous.title %}</details>{% endif %}
 {% if job.registration %}{% include 'admin/euro_registration.html' %}{% else %}{% include 'admin/euro_diagnostics.html' %}{% endif %}
 </article>
 {% empty %}<p>Подходящих снимков нет. Измените фильтры.</p>{% endfor %}

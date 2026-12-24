@@ -200,3 +200,27 @@
     return results.sort((a,b)=>a.final-b.final);
   };
 })();
+
+// Re-rank only the registered shortlist. Labels and the answer key are never inputs.
+window.euroRank376 = matches => {
+  const valid=matches.length>=2 && matches.every(m=>!m.unavailable &&
+    Number.isFinite(m.similarity) && Number.isFinite(m.base));
+  const ordered=valid?matches.map(m=>m.similarity).sort((a,b)=>b-a):[];
+  const best=ordered[0]??0, gap=valid?best-ordered[1]:0;
+  const weight=!valid?0:best<.4 ? .10 : best<.6 ? .30 : best<.75 ? .50 : best<=.9 ? .70 : .85;
+  // Close correlations are weaker evidence, even if both are high.
+  const effective=weight*Math.min(1,Math.max(0,gap/.15));
+  const rows=matches.map(m=>{
+    const sim=valid?m.similarity:0;
+    const bonus=valid ? .88*Math.max(0,sim-.26):0;
+    const mix=w=>(1-w)*m.base+w*sim;
+    return {id:m.id,place:m.place,points:{original:m.base+Math.min(.48,bonus),
+      uncapped:m.base+bonus,adaptive:mix(weight),margin:mix(effective)},ranks:{}};
+  });
+  const orders={};
+  for(const key of ['original','uncapped','adaptive','margin']){
+    const sorted=rows.slice().sort((a,b)=>b.points[key]-a.points[key]||a.place-b.place);
+    orders[key]=sorted.map((r,i)=>{r.ranks[key]=i+1;return r.id;});
+  }
+  return {rows,orders,best,gap,weight,effective,valid};
+};

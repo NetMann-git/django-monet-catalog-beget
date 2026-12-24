@@ -248,6 +248,17 @@ class PanelTests(TestCase):
             self.client.post(self.url,form,**self.local)
         self.assertEqual(asset.read_bytes(),old)
 
+    def test_rank_tables_separate_control(self):
+        from apps.products.euro_training_history import ranking_stats
+        def photo(control):
+            metrics = {k:dict(hit=control == (k == 'margin'), near=True, unit=True)
+                       for k in ('original','adaptive','uncapped','margin')}
+            return dict(control=control, metrics=metrics)
+        both, control = ranking_stats([photo(True),photo(False)])
+        self.assertEqual((both['size'],control['size']), (2,1))
+        self.assertEqual([t['rows'][-1]['lost'] for t in (both,control)], [1,0])
+        self.assertEqual(control['rows'][-1]['fixed'],1)
+
     def test_catalog_buttons(self):
         from apps.products import euro_training_panel as panel
         self.assertContains(self.client.get(self.url, **self.local), 'Создать варианты')
@@ -260,6 +271,8 @@ class PanelTests(TestCase):
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_edge',None,None,'saved'))
             self.client.post(self.url,dict(action='catalog_joint',token='saved'),**self.local)
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_joint',None,None,'saved'))
+            self.client.post(self.url,dict(action='catalog_ranks',token='saved'),**self.local)
+            self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_ranks',None,None,'saved'))
             self.client.post(self.url,dict(action='catalog_register',token='saved'),**self.local)
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_register',None,None,'saved'))
         self.assertEqual(self.client.get(self.url,dict(variant='1')).status_code,403)
