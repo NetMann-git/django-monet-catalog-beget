@@ -307,6 +307,70 @@ class PanelTests(TestCase):
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_register',None,None,'saved'))
         self.assertEqual(self.client.get(self.url,dict(variant='1')).status_code,403)
 
+    def test_scale_600_resume(self):
+        from apps.products import euro_scale as scale, euro_scale_report as reports
+        from contextlib import contextmanager
+        uid=self.user.pk
+        old=scale.variants.dataset(uid)
+        old.parent.mkdir(parents=True,exist_ok=True)
+        old.write_bytes(b'original-72')
+        refs=[dict(signature=str(i),unit=unit,country='xx',name='Страна',title=str(i),
+                   label=str(unit),jubilee=False)
+              for i,unit in enumerate(scale.UNITS*15)]
+        cfg=dict(kind='all',units=list(scale.UNITS),amount=6,limit=100)
+        plan=scale.choose(refs,cfg)
+        self.assertEqual(len(set(plan)),100)
+        counts=[sum(refs[i]['unit']==u for i in plan) for u in scale.UNITS]
+        self.assertLessEqual(max(counts)-min(counts),1)
+        key=scale.start(uid,cfg)
+        calls=[]
+        @contextmanager
+        def fake_engine(*args):
+            def predict(blob):
+                calls.append(blob)
+                return dict(order=[0,1,2],limit=8,valid=True,ms=10)
+            yield predict
+        def progress(n,total,eta):
+            if n==17:
+                scale.pause(uid,key)
+        with patch.object(scale,'catalog',return_value=(refs,list(range(len(refs))),'a')) as cat, \
+                patch.object(scale,'engine',fake_engine),patch.object(scale,'thumbnail',return_value=b'jpg'), \
+                patch.object(scale.variants,'sample',side_effect=str),patch.object(scale.variants,'face',return_value=1), \
+                patch.object(scale.variants,'render',side_effect=lambda coin,seed,n:(f'{seed}-{n}'.encode(),
+                    dict(tilt=.9,quality=95,background=n))):
+            scale.run(uid,key,progress)
+            self.assertEqual(reports.summary(uid,key)['done'],17)
+            scale.pause(uid,key,False)
+            cat.return_value=(refs,[],'b')
+            with self.assertLogs(scale.logger,level='ERROR'):
+                scale.run(uid,key,progress)
+            self.assertEqual(len(calls),17)
+            cat.return_value=(refs,list(range(len(refs))),'a')
+            scale.run(uid,key,progress)
+        self.assertEqual(len(calls),600)
+        self.assertEqual(len(set(calls)),600)
+        self.assertTrue(reports.summary(uid,key)['finished'])
+        self.assertEqual(old.read_bytes(),b'original-72')
+        self.assertEqual(reports.report(uid,key,{'status':'all'})['gallery'].paginator.count,600)
+        self.assertContains(self.client.get(self.url,dict(scale=key),**self.local),'600 / 600')
+        self.assertEqual(self.client.get(self.url,dict(scale=key,asset='photo',num='600'),**self.local).content,calls[-1])
+        self.assertEqual(self.client.get(self.url,dict(scale=key,asset='photo',num='../1'),**self.local).status_code,404)
+        self.assertEqual(self.client.get(self.url,dict(scale=key)).status_code,403)
+        with self.assertRaises(scale.Http404):
+            scale.path_for(uid+1,key)
+
+    def test_scale_controls(self):
+        from apps.products import euro_training_panel as panel, euro_scale_report as reports
+        self.assertContains(self.client.get(self.url,**self.local),'Масштабная проверка')
+        with patch.object(panel,'_jobs',{}), patch.object(panel,'_lock'), patch.object(panel.threading,'Thread') as thread:
+            response=self.client.post(self.url,dict(action='scale_start',limit=100,amount=6,kind='all'),**self.local)
+            key=response.url.split('scale=')[1]
+            self.assertEqual(thread.call_args.kwargs['args'],(self.user.pk,key))
+            self.client.post(self.url,dict(action='scale_pause',scale=key),**self.local)
+            self.assertTrue(reports.summary(self.user.pk,key)['pause'])
+            self.client.post(self.url,dict(action='scale_resume',scale=key),**self.local)
+            self.assertFalse(reports.summary(self.user.pk,key)['pause'])
+
     def test_catalog_dataset(self):
         from apps.products import euro_variants as variants
         from PIL import Image, ImageDraw

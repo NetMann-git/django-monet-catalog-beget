@@ -14,7 +14,7 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
   canvas.width = canvas.height = size;
   const legacy=mode==='old';
   const prepared = window.euroPrepare(img, canvas, legacy);
-  const registration=mode==='multi' || mode==='wide' || mode==='register' || mode==='audit';
+  const registration=mode==='scale' || mode==='multi' || mode==='wide' || mode==='register' || mode==='audit';
   const joint=registration || mode==='joint' || !mode ? window.euroJoint(img) : null;
   const trace=joint?.fine||{};
   const metal = joint || window.euroMetal(img,trace,legacy,!mode || mode==="373");
@@ -58,6 +58,18 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
     }
     if(method===joint && !(compare && !mode && pass===0))rankDenominations(scores,joint);
     scores.sort((a,b) => b.rank - a.rank);
+    if(mode==='scale'){
+      // No labels or expected IDs are supplied in the large benchmark.
+      const {merged}=await multi378(img,prepared.ellipse,all);
+      const initial=merged.slice(0,32);
+      for(const item of initial)refine(item);
+      rankDenominations(initial,joint);
+      initial.sort((a,b)=>b.rank-a.rank);
+      const {selected}=await expand377(img,prepared.ellipse,initial,merged,joint,
+        row=>window.referenceData(row.id),false);
+      return {order:selected.items.map(p=>p.row.id),limit:selected.limit,
+        valid:selected.valid,ms:Math.round(performance.now()-started)};
+    }
     if(mode==='multi'){
       const common=performance.now()-started;
       const fetch=row=>window.referenceData(row.id);

@@ -1,0 +1,24 @@
+<section style="border:1px solid var(--hairline-color);padding:16px;border-radius:12px;margin:20px 0">
+<h2>Масштабная проверка · алгоритм 378</h2>
+<p>Создаёт отдельный набор и проверяет его на ПК. {% if catalog %}Текущий набор из {{ catalog.count }} фото сохранится.{% endif %} Обучение и синхронизация не запускаются.</p>
+<form method="post" id="es-start">{% csrf_token %}
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+<label>Эталонов <select name="limit">{% for n in scale_limits %}<option value="{{ n }}" {% if n == 100 %}selected{% endif %}>{% if n %}{{ n }}{% else %}Весь каталог{% endif %}</option>{% endfor %}</select></label>
+<label>Снимков на эталон <select name="amount">{% for n in scale_amounts %}<option {% if n == 6 %}selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+<label>Вид чекана <select name="kind">{% for key,name in scale_kinds.items %}<option value="{{ key }}">{{ name }}</option>{% endfor %}</select></label></div>
+<fieldset style="border:0;margin:16px 0;padding:0"><legend>Номиналы · без отметок участвуют все</legend>
+<div style="display:flex;gap:12px;flex-wrap:wrap">{% for n in scale_units %}<label><input type="checkbox" name="units" value="{{ n }}"> {% if n == 100 %}1 €{% elif n == 200 %}2 €{% else %}{{ n }} ц.{% endif %}</label>{% endfor %}</div></fieldset>
+<button class="button" style="padding:10px 14px;background:#126554;color:white" name="action" value="scale_start">Начать проверку</button>
+<strong id="es-count" style="margin-left:10px" aria-live="polite">До 600 фото</strong>
+<p class="help">Эталоны выбираются по очереди из доступных номиналов и стран. Если подходящих монет меньше, проверка охватит все доступные. Для юбилейных монет выберите 2 € или оставьте номиналы пустыми.</p>
+</form>
+<script>
+(()=>{const form=document.querySelector('#es-start');
+form.onchange=()=>{const n=Number(form.elements.limit.value);
+document.querySelector('#es-count').textContent=n?'До '+n*Number(form.elements.amount.value)+' фото':'Все подходящие эталоны';};})();
+</script>
+{% if scale_history %}
+<h3>История масштабных проверок</h3>
+{% for s in scale_history %}<p><a href="?scale={{ s.key }}">{{ s.date }} · {{ s.kind }} · {{ s.done }} / {{ s.total|default:"…" }} фото</a> · {% if s.finished %}Завершено{% elif s.message %}Требует внимания{% else %}Можно продолжить{% endif %}</p>{% endfor %}
+{% endif %}
+</section>

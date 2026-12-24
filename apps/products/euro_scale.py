@@ -1,0 +1,260 @@
+"""Private local benchmarks. One SQLite transaction per completed frame."""
+import base64
+import hashlib
+import io
+import json
+import logging
+import math
+import re
+import sqlite3
+import time
+import uuid
+from collections import defaultdict, deque
+from contextlib import closing, contextmanager
+from functools import lru_cache
+from pathlib import Path
+from urllib.parse import unquote, urlencode
+
+from django.conf import settings
+from django.core.files import locks
+from django.core.management import CommandError
+from django.core.paginator import Paginator
+from django.http import Http404, HttpResponse
+from django.utils import timezone
+from PIL import Image, ImageOps
+
+from . import euro_variants as variants
+from .euro_training_history import directory
+
+UNITS = (1, 2, 5, 10, 20, 50, 100, 200)
+KINDS = {'all': 'Оба вида', 'regular': 'Регулярный чекан', 'jubilee': 'Юбилейные монеты'}
+LIMITS = (12, 50, 100, 200, 0)
+AMOUNTS = (2, 6, 12)
+logger = logging.getLogger(__name__)
+
+
+def folder(uid):
+    return directory(uid) / 'scale379'
+
+
+def path_for(uid, key):
+    if not re.fullmatch('[a-f0-9]{32}', key):
+        raise Http404
+    path = folder(uid) / (key + '.sqlite3')
+    if not path.is_file() or path.is_symlink():
+        raise Http404
+    return path
+
+
+@contextmanager
+def database(path):
+    with closing(sqlite3.connect(path, timeout=10)) as db:
+        db.row_factory = sqlite3.Row
+        yield db
+
+
+def options(post):
+    try:
+        limit, amount = int(post['limit']), int(post['amount'])
+        kind = post['kind']
+        units = sorted(set(map(int, post.getlist('units'))))
+        if limit not in LIMITS or amount not in AMOUNTS or kind not in KINDS or not set(units)<=set(UNITS):
+            raise ValueError
+        return dict(limit=limit, amount=amount, kind=kind, units=units or list(UNITS))
+    except (ValueError, KeyError, TypeError):
+        raise CommandError('Проверьте параметры масштабной проверки.') from None
+
+
+def start(uid, config):
+    root = folder(uid)
+    root.mkdir(mode=0o700, parents=True, exist_ok=True)
+    key = uuid.uuid4().hex
+    with database(root / (key+'.sqlite3')) as db, db:
+        db.executescript("""
+          CREATE TABLE job (created TEXT, config TEXT, plan TEXT, fingerprint TEXT,
+                            pause INTEGER DEFAULT 0, message TEXT DEFAULT '');
+          CREATE TABLE frames (num INTEGER PRIMARY KEY, result TEXT, photo BLOB);
+          CREATE TABLE thumbs (idx INTEGER PRIMARY KEY, picture BLOB);
+        """)
+        db.execute('INSERT INTO job(created,config) VALUES(?,?)',
+                   (timezone.localtime().strftime('%d.%m.%Y %H:%M:%S'),json.dumps(config)))
+    return key
+
+
+def pause(uid,key,value=True):
+    with database(path_for(uid,key)) as db, db:
+        db.execute('UPDATE job SET pause=?',(int(value),))
+
+
+def catalog():
+    root = Path(settings.MEDIA_ROOT).resolve()
+    index = root / 'euro-faces-v1.json'
+    if not index.is_file():
+        raise CommandError('Нет локального индекса. Выполните build_euro_index.')
+    raw = index.read_bytes()
+    signature = hashlib.sha256(raw)
+    js = Path(__file__).parent / 'static/products/js'
+    for name in ('network','match','metal','register','capture'):
+        signature.update((js / f'euro-{name}.js').read_bytes())
+    for path in (Path(settings.BASE_DIR)/'tools/euro_bench.js', Path(variants.__file__), Path(__file__)):
+        signature.update(path.read_bytes())
+    seen, refs, files = set(), [], []
+    for r in json.loads(raw):
+        identity = (r['signature'],r['unit'])
+        if identity in seen:
+            continue
+        seen.add(identity)
+        prefix = settings.MEDIA_URL
+        path = (root / unquote(r['url'][len(prefix):])).resolve()
+        if (not r['url'].startswith(prefix) or not path.is_relative_to(root) or
+                not path.is_file() or path.suffix.lower() not in ('.jpg','.jpeg','.png','.webp')
+                or path.stat().st_size>16000000):
+            raise CommandError(f"Недоступно фото каталога для {r['name']} · {r['title']}. Проверьте media.")
+        signature.update(hashlib.sha256(path.read_bytes()).digest())
+        files.append(path)
+        refs.append(r)
+    if len(refs)<2:
+        raise CommandError('В индексе недостаточно эталонов.')
+    return refs,files,signature.hexdigest()
+
+
+def choose(refs,config):
+    # Cycle denominations, then countries within each denomination.
+    groups = defaultdict(lambda: defaultdict(list))
+    for i,r in enumerate(refs):
+        kind = 'jubilee' if r['jubilee'] else 'regular'
+        if int(r['unit']) in config['units'] and config['kind'] in ('all',kind):
+            groups[int(r['unit'])][r['country']].append(i)
+    queues = []
+    for unit in sorted(groups):
+        countries = groups[unit]
+        queue = deque()
+        for ids in countries.values():
+            ids.sort(key=lambda i:variants.checksum(refs[i]['signature'].encode()))
+        while any(countries.values()):
+            for name in sorted(countries):
+                if countries[name]:
+                    queue.append(countries[name].pop())
+        queues.append(queue)
+    plan = []
+    while any(queues):
+        for queue in queues:
+            if queue:
+                plan.append(queue.popleft())
+                if len(plan)==config['limit']:
+                    return plan
+    if not plan:
+        raise CommandError('По выбранным номиналам и виду чекана нет эталонов.')
+    return plan
+
+
+@contextmanager
+def engine(refs, files):
+    from tools import retrain_euro_network as bench
+    model = bench.validate(json.loads(bench.WEIGHTS.read_text('utf8').split('window.euroWeights = ',1)[-1].strip().removesuffix(';')))
+    with bench.sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        page = browser.new_page(offline=True)
+        bench.prepare(page,model,refs)
+
+        @lru_cache(maxsize=48)
+        def photo(i):
+            path = files[i]
+            fmt = {'.png':'png','.webp':'webp'}.get(path.suffix.lower(),'jpeg')
+            return 'data:image/'+fmt+';base64,'+base64.b64encode(path.read_bytes()).decode()
+
+        page.expose_function('referenceData',photo)
+        def recognize(blob):
+            return page.evaluate('a=>measure(a)',[base64.b64encode(blob).decode(),None,[model],True,'scale'])
+        yield recognize
+        browser.close()
+
+
+def thumbnail(path):
+    with Image.open(path) as src:
+        im = ImageOps.exif_transpose(src).convert('RGB')
+    im.thumbnail((330,330))
+    buf = io.BytesIO()
+    im.save(buf,'JPEG',quality=90)
+    return buf.getvalue()
+
+
+def evaluate(db, config, plan, refs, files, recognize, progress):
+    amount = config['amount']
+    total = len(plan)*amount
+    done = db.execute('SELECT count(*) FROM frames').fetchone()[0]
+    last = None
+    clock = time.monotonic()
+    for pos in range(done,total):
+        if db.execute('SELECT pause FROM job').fetchone()[0]:
+            return
+        target,n = plan[pos//amount],pos%amount
+        r = refs[target]
+        sig = variants.checksum(r['signature'].encode())
+        begin = time.monotonic()
+        if target != last:
+            if variants.sample(files[target]) != r['signature']:
+                raise CommandError('Фото не соответствует индексу. Проверьте локальный каталог.')
+            coin = variants.face(files[target],int(r['unit'])==20)
+            last = target
+        blob,params = variants.render(coin,int(sig[:16],16),n)
+        result = recognize(blob)
+        order = result.pop('order')
+        first = order[0]
+        angle = math.degrees(math.acos(params['tilt']))
+        row = dict(result, target=target, first=first, title=r['name']+' · '+r['title'],
+                   answer=refs[first]['name']+' · '+refs[first]['title'],country=r['name'],
+                   unit=r['label'], kind=KINDS['jubilee' if r['jubilee'] else 'regular'],
+                   tilt='До 15°' if angle<15 else '15–29°' if angle<30 else 'От 30°',
+                   lighting='С бликом' if params['background'] in (2,4,5) else 'Без блика',
+                   quality='JPEG '+str(params['quality']),control=int(sig,16)%5==0,
+                   position=order.index(target)+1 if target in order else None,
+                   hit=target==first,near=target in order[:5],denom=refs[first]['unit']==r['unit'],
+                   params=params,seconds=time.monotonic()-begin)
+        with db:
+            for i in {target,first}:
+                if not db.execute('SELECT 1 FROM thumbs WHERE idx=?',(i,)).fetchone():
+                    db.execute('INSERT INTO thumbs VALUES(?,?)',(i,thumbnail(files[i])))
+            db.execute('INSERT INTO frames VALUES(?,?,?)',(pos+1,json.dumps(row,ensure_ascii=False),blob))
+        remaining = round((time.monotonic()-clock)/(pos+1-done)*(total-pos-1))
+        progress(pos+1,total,remaining)
+
+
+def run(uid,key,progress):
+    path = path_for(uid,key)
+    with path.with_suffix('.lock').open('a+b') as handle, database(path) as db:
+        if not locks.lock(handle,locks.LOCK_EX|locks.LOCK_NB):
+            return
+        try:
+            job = db.execute('SELECT * FROM job').fetchone()
+            config = json.loads(job['config'])
+            refs,files,fingerprint = catalog()
+            if job['plan']:
+                if job['fingerprint']!=fingerprint:
+                    raise CommandError('Изменились каталог, фото, модель или алгоритм. Верните прежнюю версию либо начните новую проверку.')
+                plan = json.loads(job['plan'])
+            else:
+                plan = choose(refs,config)
+            with db:
+                db.execute("UPDATE job SET plan=?,fingerprint=?,message=''",(json.dumps(plan),fingerprint))
+            if not db.execute('SELECT pause FROM job').fetchone()[0]:
+                with engine(refs,files) as recognize:
+                    evaluate(db,config,plan,refs,files,recognize,progress)
+        except Exception as exc:
+            logger.exception('Ошибка локальной проверки 379')
+            error = str(exc) if isinstance(exc,CommandError) else 'Проверьте Chromium, numpy, локальные файлы и свободное место. Подробности в консоли Django.'
+            with db:
+                db.execute('UPDATE job SET message=?',(error,))
+        finally:
+            locks.unlock(handle)
+
+
+def image(uid,key,kind,num):
+    sql = {'photo':'SELECT photo FROM frames WHERE num=?','ref':'SELECT picture FROM thumbs WHERE idx=?'}
+    if kind not in sql or not re.fullmatch('[0-9]{1,8}',num):
+        raise Http404
+    with database(path_for(uid,key)) as db:
+        row = db.execute(sql[kind],(int(num),)).fetchone()
+        if not row:
+            raise Http404
+        return HttpResponse(row[0],content_type='image/jpeg',headers={'X-Content-Type-Options':'nosniff'})

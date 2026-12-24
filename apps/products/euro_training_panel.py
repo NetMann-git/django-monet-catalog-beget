@@ -10,6 +10,7 @@ from django.conf import settings
 from django.contrib import admin, messages
 from . import euro_model_versions as versions
 from . import euro_variants as variants
+from . import euro_scale as scale, euro_scale_report as reports
 from zipfile import ZipFile
 from django.core.management import CommandError
 from django.http import HttpResponseForbidden, HttpResponse, Http404
@@ -160,6 +161,45 @@ def catalog_worker(uid, action, amount, limit, token):
         _lock.release()
 
 
+def scale_worker(uid,key):
+    def progress(done,total,eta):
+        _jobs[uid] = dict(running=True,scale=key,eta=f'{eta//60} мин {eta%60} с')
+    try:
+        scale.run(uid,key,progress)
+    finally:
+        _jobs[uid] = {}
+        _lock.release()
+
+
+def scale_action(request,uid,action):
+    key = request.POST.get('scale','')
+    if action=='scale_pause':
+        scale.pause(uid,key)
+    elif action in ('scale_start','scale_resume'):
+        if not _lock.acquire(False):
+            messages.error(request,'Дождитесь остановки текущей операции.')
+            return redirect(request.path)
+        launched = False
+        try:
+            if action=='scale_start':
+                key = scale.start(uid,scale.options(request.POST))
+            else:
+                scale.pause(uid,key,False)
+            _jobs[uid] = dict(running=True,scale=key)
+            threading.Thread(target=scale_worker,args=(uid,key),daemon=True).start()
+            launched = True
+        except (CommandError, OSError, RuntimeError, scale.sqlite3.Error) as exc:
+            messages.error(request,str(exc))
+            return redirect(request.path)
+        finally:
+            if not launched:
+                _jobs[uid] = {}
+                _lock.release()
+    else:
+        return HttpResponseForbidden()
+    return redirect(request.path+'?scale='+key)
+
+
 @never_cache
 @require_http_methods(['GET', 'POST'])
 def panel(request):
@@ -167,6 +207,18 @@ def panel(request):
     if not request.user.is_superuser or not state:
         return HttpResponseForbidden('Нужны локальный суперпользователь и настроенная синхронизация коллекции.')
     uid = request.user.pk
+    if request.method=='POST' and request.POST.get('action','').startswith('scale_'):
+        return scale_action(request,uid,request.POST['action'])
+    if request.method=='GET' and 'scale' in request.GET:
+        key = request.GET['scale']
+        if 'asset' in request.GET:
+            return scale.image(uid,key,request.GET['asset'],request.GET.get('num',''))
+        state = _jobs.get(uid,{})
+        active = state.get('scale')==key
+        context = dict(admin.site.each_context(request),title='Проверка распознавания · 378',
+                       active=active,eta=state.get('eta'),busy=_lock.locked())
+        context.update(reports.report(uid,key,request.GET))
+        return TemplateResponse(request,'admin/euro_scale.html',context)
     if request.method == 'GET' and 'variant' in request.GET:
         try:
             number = int(request.GET['variant'])
@@ -226,6 +278,8 @@ def panel(request):
     context['error'] = context['job'].get('error')
     if not context['busy']:
         try:
+            context.update(scale_history=reports.listing(uid),scale_units=scale.UNITS,
+                           scale_kinds=scale.KINDS,scale_amounts=scale.AMOUNTS,scale_limits=scale.LIMITS)
             context.update(history.gallery(uid, request.GET))
             context['versions'] = versions.status(uid, context.get('job') or {})
             dataset = variants.dataset(uid)
