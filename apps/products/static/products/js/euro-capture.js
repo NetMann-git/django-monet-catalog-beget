@@ -49,16 +49,38 @@
     return {bg,x:x+.5,y:y+.5,a,b,angle,found,hint,ready};
   }
   // Measure on the original frame, before any circular privacy mask.
-  window.euroOutline=img=>{
+  window.euroOutline=(img,correctLight=false)=>{
     const canvas=document.createElement('canvas');
     const scale=300/Math.max(img.naturalWidth,img.naturalHeight);
     canvas.width=Math.max(1,Math.round(img.naturalWidth*scale));
     canvas.height=Math.max(1,Math.round(img.naturalHeight*scale));
     canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);
+    if(correctLight){
+      // Remove a smooth illumination gradient for silhouette detection only.
+      const ctx=canvas.getContext('2d'), w=canvas.width, h=canvas.height;
+      const frame=ctx.getImageData(0,0,w,h), d=frame.data;
+      if(w<32 || h<32)return null;
+      const corner=(x,y,k)=>{
+        const values=[];
+        for(let j=0;j<10;j++)for(let i=0;i<10;i++) values.push(d[4*((y+j)*w+x+i)+k]);
+        return values.sort((a,b)=>a-b)[50];
+      };
+      for(let k=0;k<3;k++){
+        const a=corner(0,0,k),b=corner(w-10,0,k),c=corner(0,h-10,k),e=corner(w-10,h-10,k);
+        for(let y=0;y<h;y++){
+          const v=y/h,left=a*(1-v)+c*v,right=b*(1-v)+e*v;
+          for(let x=0;x<w;x++){
+            const offset=4*(y*w+x)+k;
+            d[offset]=128+d[offset]-left-(right-left)*x/w;
+          }
+        }
+      }
+      ctx.putImageData(frame,0,0);
+    }
     const edge=inspect(canvas);
     if(!edge.found || edge.a<35 ||
        Math.min(edge.x,edge.y,canvas.width-edge.x,canvas.height-edge.y)<edge.a*.98) return null;
-    return {bg:edge.bg,x:edge.x/scale,y:edge.y/scale,r:edge.a/scale};
+    return {bg:edge.bg,x:edge.x/scale,y:edge.y/scale,r:edge.a/scale,minor:edge.b/scale,angle:edge.angle};
   };
   window.euroPrepare=(img,out)=>{
     const work=document.createElement('canvas');

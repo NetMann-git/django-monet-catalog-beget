@@ -63,11 +63,11 @@ def save(uid, archive, output, index, summary):
     raw = index.read_bytes()
     if hashlib.sha256(raw).hexdigest() != data['index_sha256']:
         raise CommandError('Индекс изменился во время проверки. Повторите запуск.')
-    # Same first occurrence per signature as split() in retrain_euro_network.
+    # Same first occurrence per signature and denomination as split() in retrain_euro_network.
     unique = {}
     catalog = {}
     for item in json.loads(raw):
-        unique.setdefault(item['signature'], item)
+        unique.setdefault((item['signature'], item['unit']), item)
         catalog[item['country'], item['title'], item['jubilee']] = item
     refs = list(unique.values())
     folder = directory(uid)
@@ -105,7 +105,7 @@ def save(uid, archive, output, index, summary):
                 a, b = rank(before, target), rank(after, target)
                 image = f'p{i}'
                 out.writestr(image, source.read(row['file']))
-                photos.append(dict(image=image, number=label['id'], expected=expected['id'],
+                photos.append(dict(image=image, metal=row.get("metal",""), number=label['id'], expected=expected['id'],
                                    first=expected['id'] if b == 1 else refs[after[0]]['id'],
                                    previous=expected['id'] if a == 1 else refs[before[0]]['id'],
                                    a=a, b=b, status='hit' if b == 1 else 'miss' if b == 6 else 'near',

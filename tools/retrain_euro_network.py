@@ -72,12 +72,13 @@ def split(z, rows, check_only=False, catalog=False):
         sig = r['signature']
         if len(base64.b64decode(sig, validate=True)) != 1440:
             raise ValueError('Повреждён индекс')
-        if sig not in ids:
-            ids[sig] = len(vectors)
+        identity = (sig, r['unit'])
+        if identity not in ids:
+            ids[identity] = len(vectors)
             vectors.append(r)
         key = (r['country'], r['title'], '2' if r['jubilee'] else '1')
-        lookup.setdefault(key, set()).add(ids[sig])
-    if len(vectors) < 6:
+        lookup.setdefault(key, set()).add(ids[identity])
+    if len({r['signature'] for r in vectors}) < 6:
         raise ValueError('Нужно не менее 6 разных эталонов')
     train, test, seen = [], [], {}
     for label in labels:
@@ -109,7 +110,7 @@ def split(z, rows, check_only=False, catalog=False):
         if catalog and (label.get('origin') != 'catalog-369' or label.get('signature_hash') != group):
             raise ValueError('Набор не соответствует каталогу. Создайте варианты заново.')
         (test if int(group, 16) % 5 == 0 else train).append((name, target))
-    counts = [len(set(i for _, i in part)) for part in (train, test)]
+    counts = [len({vectors[i]['signature'] for _, i in part}) for part in (train, test)]
     if check_only:
         if not seen:
             raise ValueError('Нет фотографий для проверки')
@@ -124,6 +125,7 @@ def prepare(page, model, refs):
     page.set_content('<div id="em"></div><select id="em-unit"></select><input id="em-network">')
     page.evaluate('m => {window.euroWeights=m}', model)
     page.add_script_tag(content=(JS / 'euro-capture.js').read_text('utf8'))
+    page.add_script_tag(content=(JS / 'euro-metal.js').read_text('utf8'))
     code = (JS / 'euro-match.js').read_text('utf8')
     marker = '  function confidence(scores)'
     normalization = 'for(let j=0;j<inputs.length;j++)'
@@ -133,7 +135,7 @@ def prepare(page, model, refs):
     code = code.split(marker)[0].replace('function neuralScore(item)', 'function neuralScore(item, raw=false)')
     code = code.replace(normalization, 'if(raw) return Array.from(inputs);\n    ' + normalization)
     page.add_script_tag(content=code + (HERE / 'euro_bench.js').read_text('utf8') + '\n})();')
-    page.evaluate('s=>loadFaces(s)', [r['signature'] for r in refs])
+    page.evaluate('s=>loadFaces(s)', [[r['signature'], r['unit']] for r in refs])
 
 
 def run(args):
@@ -145,6 +147,8 @@ def run(args):
     index = args.index.read_bytes()
     with ZipFile(args.archive) as z, sync_playwright() as pw:
         refs, train, test, duplicates = split(z, json.loads(index), args.check_only, args.catalog)
+        if args.compare_metal:
+            train = []
         print(f'Обучение {len(train)}, контроль {len(test)}, повторы {duplicates}', flush=True)
         browser = pw.chromium.launch(executable_path=args.browser)
         page = browser.new_page(offline=True)
@@ -159,11 +163,15 @@ def run(args):
                     neutralize(img.convert('RGB')).save(buf, 'PNG')
                     blob = buf.getvalue()
             data = base64.b64encode(blob).decode()
-            return page.evaluate('args=>measure(args)', [data, target, weights])
+            return page.evaluate('args=>measure(args)', [data, target, weights, args.compare_metal])
 
         candidate = fit(model, [measure(*pair) for pair in train]) if train else None
         details = []
         for name, target in test:
+            if args.compare_metal:
+                (old, new), hint = measure(name, target, [model, model])
+                details.append(dict(file=name, target=target, raw=old, before=new, after=new, metal=hint))
+                continue
             raw, = measure(name, target, [model], raw=True)
             ranks = measure(name, target, [model, candidate] if candidate else [model])
             details.append(dict(file=name, target=target, raw=raw, before=ranks[0], after=ranks[-1]))
@@ -171,7 +179,7 @@ def run(args):
     scores, processing = {}, {}
     lines = [f'Обучение {len(train)} · контроль {len(test)} · повторы {duplicates}',
              'Все номиналы, без OCR. Правильный эталон среди первых вариантов.']
-    lines.append('Подготовка фото · одна модель · архив → исправленный фон')
+    lines.append('Металл и край · выключено → включено' if args.compare_metal else 'Подготовка фото · одна модель · архив → исправленный фон')
     n = len(test)
     for k in (1, 5):
         a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('raw', 'before')]
@@ -179,6 +187,11 @@ def run(args):
         lines.append(f'Топ-{k}   {a}/{n} ({a/n:.1%}) → {b}/{n} ({b/n:.1%})   {(b-a)*100/n:+.1f} п.п.')
         if b < a:
             lines.append('Обработка ухудшила результат. Проверьте кадры перед обучением.')
+    if args.compare_metal:
+        def unit_hits(field):
+            return sum(refs[d[field][0]]['unit'] == refs[d['target']]['unit'] for d in details)
+        processing['unit'] = dict(before=unit_hits('raw'), after=unit_hits('before'), total=n)
+        lines.append(f"Номинал первого ответа {unit_hits('raw')}/{n} → {unit_hits('before')}/{n}")
     if candidate:
         lines.append('Переобучение · исправленный фон · исходная модель → кандидат')
     for k in ((1, 5) if candidate else ()):
@@ -210,6 +223,7 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compare-metal', action='store_true', help='Сравнение без переобучения на контрольных фото')
     parser.add_argument('--catalog', action='store_true', help='Только синтетическая выборка шага 369')
     parser.add_argument('--check-only', action='store_true', help='Сравнить подготовку на всех фото без обучения')
     parser.add_argument('--archive', type=Path, required=True)

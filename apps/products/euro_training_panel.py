@@ -26,10 +26,10 @@ _lock = threading.Lock()
 _jobs = {}
 
 
-def verify(archive, output, index, train=False, catalog=False):
+def verify(archive, output, index, train=False, catalog=False, metal=False):
     result = subprocess.run(
         [sys.executable, '-X', 'utf8', str(settings.BASE_DIR / 'tools/retrain_euro_network.py'),
-         '--archive', str(archive), '--index', str(index), '--output', str(output)] + (['--catalog'] if catalog else [] if train else ['--check-only']),
+         '--archive', str(archive), '--index', str(index), '--output', str(output)] + (['--catalog','--compare-metal'] if metal else ['--catalog'] if catalog else [] if train else ['--check-only']),
         capture_output=True, encoding='utf8', errors='replace', timeout=7200, cwd=settings.BASE_DIR)
     if result.returncode:
         error = result.stderr
@@ -49,7 +49,7 @@ def verify(archive, output, index, train=False, catalog=False):
         if len(learned) < 2 or not types or learned & types:
             raise CommandError('Проверьте разделение обучающих и контрольных эталонов.')
     rows = []
-    for k in ('1', '5'):
+    for k in (('1', '5', 'unit') if metal else ('1', '5')):
         counts = metrics[k]
         total = counts['total']
         before, after = counts['before'], counts['after']
@@ -118,11 +118,12 @@ def catalog_worker(uid, action, amount, limit, token):
                 raise CommandError('Набор или индекс изменился. Проверьте набор и повторите запуск.')
             if not meta['ready']:
                 raise CommandError('Недостаточно разных эталонов для обучения и контроля.')
-            progress(f"Обучаем на вариантах каталога. Снимков — {meta['count']}.")
+            metal = action == 'catalog_metal'
+            progress("Сравниваем с анализом металла и без него…" if metal else f"Обучаем на вариантах каталога. Снимков — {meta['count']}.")
             with TemporaryDirectory(prefix='mooneta369-') as tmp:
                 output = Path(tmp) / 'report'
-                result = verify(archive, output, index, True, True)
-                history.save(uid, archive, output, index, dict(count=meta['count'], synthetic=True, **result))
+                result = verify(archive, output, index, not metal, True, metal)
+                history.save(uid, archive, output, index, dict(count=meta['count'], synthetic=True, metal=metal, **result))
         _jobs[uid] = {}
     except CommandError as exc:
         _jobs[uid] = dict(error=str(exc))
@@ -156,7 +157,7 @@ def panel(request):
         return history.image(uid, request.GET.get('run', ''), request.GET['image'])
     if request.method == 'POST':
         action = request.POST.get('action')
-        if action in ('generate', 'catalog_train'):
+        if action in ('generate', 'catalog_train', 'catalog_metal'):
             if _lock.acquire(False):
                 _jobs[uid] = dict(running=True, message='Подготовка локальных фотографий…')
                 try:

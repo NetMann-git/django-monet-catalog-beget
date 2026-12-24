@@ -8,6 +8,8 @@
   document.addEventListener('euro:next',()=>{
     if(!document.querySelector('#ef-keep')?.checked) unit.value='';
   });
+  const metal=document.querySelector('#em-metal'), hintMetal=document.querySelector('#em-metal-hint');
+  metal?.addEventListener('change',()=>{if(current)search(current);});
   let current, version = 0, index;
   const N = 72, size = 240;
   const cos = [], sin = [];
@@ -287,6 +289,7 @@
     current=img;
     list.replaceChildren();
     verdict.textContent='';
+    if(hintMetal) hintMetal.textContent='';
     box.hidden=!img;
     if(!img) {
       const canvas=document.querySelector('#ev-result canvas');
@@ -330,6 +333,8 @@
         status.textContent='Для этого номинала нет эталонов. Выберите «Все номиналы».';
         return;
       }
+      const geo=metal?.checked && !unit.value && window.euroMetal?.(img);
+      if(hintMetal) hintMetal.textContent=geo ? geo.text : unit.value ? 'Приоритет у выбранного номинала.' : '';
       const aligned=[];
       for(let i=0;i<pool.length;i++) {
         if(i%20===0) {
@@ -340,7 +345,8 @@
         const item={row:pool[i],info:evidence(pool[i]),...align(pool[i].vector,queries)};
         // Bounded contribution: illustration detail and OCR still affect the final order.
         item.adjustment=enabled ? .12*(neuralScore(item)-.5):0;
-        item.preliminary=item.base+item.adjustment+item.info.bonus;
+        item.material=geo ? geo.bonus(item.row.unit) : 0;
+        item.preliminary=item.base+item.adjustment+item.info.bonus+item.material;
         aligned.push(item);
       }
       const scores=aligned.sort((a,b)=>b.preliminary-a.preliminary).slice(0,32);
@@ -354,7 +360,7 @@
       }
       for(const item of scores) {
         item.visual=item.score+item.adjustment;
-        item.rank=item.visual+item.info.bonus;
+        item.rank=item.visual+item.info.bonus+item.material;
       }
       scores.sort((a,b)=>b.rank-a.rank);
       verdict.textContent=confidence(scores);

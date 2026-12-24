@@ -38,6 +38,14 @@ class TrainingTests(unittest.TestCase):
         self.assertEqual(len(train) + len(test), 25)
         self.assertFalse(set(i for _, i in train) & set(i for _, i in test))
 
+    def test_same_design_distinct_units(self):
+        self.rows[1].update(signature=self.rows[0]['signature'], unit=2)
+        self.labels[1]['denomination'] = '2 цента'
+        refs, train, test, _ = self.load()
+        self.assertEqual(refs[1]['unit'], 2)
+        self.assertFalse({refs[i]['signature'] for _, i in train} &
+                         {refs[i]['signature'] for _, i in test})
+
     def test_conflicting_labels(self):
         self.labels.append(dict(self.labels[1], file=self.labels[0]['file']))
         with self.assertRaisesRegex(ValueError, 'размечено'):
