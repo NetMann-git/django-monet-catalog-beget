@@ -258,8 +258,69 @@
     }
   }
 
+  // Preserve the original feature vectors for the classifier and the detail pass.
+  function contrast378(v,edge=false){
+    const f=Float32Array.from(v,x=>edge?Math.abs(x):Math.tanh(34*x));
+    const mean=edge?f.reduce((s,x)=>s+x,0)/f.length:0;
+    let norm=0;
+    for(let i=0;i<f.length;i++){f[i]-=mean;norm+=f[i]*f[i];}
+    norm=Math.sqrt(norm)||1;
+    return f.map(x=>x/norm);
+  }
+
+  async function multi378(img,ellipse,all,active=()=>true){
+    const lists=[{name:'377 · исходный порядок',items:all}];
+    if(!ellipse)return {lists,merged:all};
+    const frame=window.euroFrame378(img,ellipse);
+    const raw=[],light=[],glare=[],relief=[];
+    for(let i=0;i<20;i++)for(let a=0;a<N;a++){
+      const radius=148*(.10+.042*i);
+      const k=Math.round(160+radius*cos[a])+320*Math.round(160+radius*sin[a]);
+      const gray=frame.gray[k];
+      raw.push(gray);
+      light.push(128+95*frame.smooth[k]);
+      // Downweight saturated highlights and crushed shadows locally.
+      glare.push(128+100*frame.detail[k]*Math.max(.15,Math.min(1,gray/40,(255-gray)/40)));
+      relief.push(128+100*frame.detail[k]);
+    }
+    const variants=[
+      ['Исправление наклона',raw],['Выравнивание освещения',light],
+      ['Подавление бликов и теней',glare],['Рельеф',relief],
+      ['Контуры',raw,true],['Нормализация контраста',raw,false,true]
+    ];
+    for(const [name,values,edge,clip] of variants){
+      let query;
+      try{query=features(values);}catch{continue;}
+      if(edge||clip)query=contrast378(query,edge);
+      const ranked=[];
+      for(let i=0;i<all.length;i++){
+        if(i%100===0){
+          if(!active())return null;
+          await new Promise(resolve=>setTimeout(resolve,0));
+        }
+        const item=all[i],ref=item.row.vector;
+        const value=align(edge||clip?contrast378(ref,edge):ref,[query]).base;
+        ranked.push({item,value:value+(item.info?.bonus||0)+item.material});
+      }
+      lists.push({name,items:ranked.sort((a,b)=>b.value-a.value).map(r=>r.item)});
+    }
+    // Reserve slots for the original search and allow each representation a vote.
+    const merged=[],seen=new Set(),offsets=lists.map(()=>0);
+    const order=[0,0,0,...lists.slice(1).map((_,i)=>i+1)];
+    while(merged.length<all.length){
+      for(const i of order){
+        const list=lists[i].items;
+        while(offsets[i]<list.length && seen.has(list[offsets[i]].row))offsets[i]++;
+        if(offsets[i]===list.length)continue;
+        const item=list[offsets[i]++];
+        seen.add(item.row);merged.push(item);
+      }
+    }
+    return {lists,merged};
+  }
+
   // Keep the 376 shortlist unchanged. Only the last pass needs additional refinement.
-  async function expand377(img,ellipse,initial,all,geo,fetchRef,audit,active=()=>true,progress=()=>{}){
+  async function expand377(img,ellipse,initial,all,geo,fetchRef,audit,active=()=>true,progress=()=>{},stopEarly=false){
     const stages=[], cache=new Map();
     let selected, pool=initial, elapsed=0;
     for(const limit of [8,16,32,64]){
@@ -293,7 +354,7 @@
         best:ranking.best,gap:ranking.gap};
       stages.push(stage);
       if(!selected || (!selected.strong && !selected.locked && ranking.valid))selected=stage;
-      if(!audit && (strong || !ellipse || group.length===all.length || !ranking.valid))break;
+      if((!audit||stopEarly) && (strong || !ellipse || group.length===all.length || !ranking.valid))break;
       if(!ranking.valid && !selected.strong)selected.locked=true;
       if(selected.locked && !audit)break;
     }
@@ -420,7 +481,11 @@
         item.preliminary=item.base+item.adjustment+item.info.bonus+item.material;
         aligned.push(item);
       }
-      const scores=aligned.sort((a,b)=>b.preliminary-a.preliminary).slice(0,32);
+      aligned.sort((a,b)=>b.preliminary-a.preliminary);
+      status.textContent='Сравниваем освещение, контуры и рельеф…';
+      const multi=await multi378(img,ellipse,aligned,()=>ticket===version);
+      if(!multi || ticket!==version)return;
+      const scores=multi.merged.slice(0,32);
       for(let i=0;i<scores.length;i++) {
         if(i%6===0) {
           await new Promise(resolve=>setTimeout(resolve,0));
@@ -433,7 +498,7 @@
       scores.sort((a,b)=>b.rank-a.rank);
       if(ellipse && window.euroRegister){
         status.textContent='Совмещаем фото с эталонами…';
-        const search=await expand377(img,ellipse,scores,aligned,geo,undefined,false,
+        const search=await expand377(img,ellipse,scores,multi.merged,geo,undefined,false,
           ()=>ticket===version,n=>{status.textContent='Совмещаем фото · до '+n+' кандидатов…';});
         if(ticket!==version || !search)return;
         scores.splice(0,scores.length,...search.selected.items);

@@ -4,7 +4,7 @@
 {% if job.ranking %}
 {% include "admin/euro_ranks_table.html" with matches=row.registration.matches g=row.registration.weights %}
 {% endif %}
-{% if job.wide %}<p>Первые кандидаты автопоиска · глубина {{ row.registration.chosen }}</p>{% else %}<p>Место эталона среди 32 после сравнения деталей · {{ row.registration.old|default:"вне отбора" }} → {{ row.registration.place|default:"вне отбора" }}</p>{% endif %}
+{% if job.wide %}<p>Первые кандидаты автопоиска · глубина {% if job.multi %}{{ row.registration.selected.depth }}{% else %}{{ row.registration.chosen }}{% endif %}</p>{% else %}<p>Место эталона среди 32 после сравнения деталей · {{ row.registration.old|default:"вне отбора" }} → {{ row.registration.place|default:"вне отбора" }}</p>{% endif %}
 <label>Выберите кандидата
 <select class="eg-choice">
 {% for m in row.registration.matches %}<option value="{{ forloop.counter0 }}">{% if job.ranking %}{{ m.ranks.margin }}{% else %}{{ m.final }}{% endif %}. {{ m.country }} · {{ m.title }}{% if m.correct %} ✓ Эталон{% endif %}</option>{% endfor %}
@@ -15,25 +15,7 @@
 {% if job.wide %}<p>Место {{ m.place }} → {{ m.final }} · итог {{ m.total|floatformat:4 }}</p>{% elif job.ranking %}<p>375 → 376 · место {{ m.ranks.original }} → {{ m.ranks.margin }} · итог <b>{{ m.points.margin|floatformat:4 }}</b></p>
 {% else %}<p>Место {{ m.place }} → {{ m.final }} · баллы 374 {{ m.base|floatformat:4 }} + совмещение {{ m.bonus|floatformat:4 }} = <b>{{ m.total|floatformat:4 }}</b></p>{% endif %}
 {% if m.unavailable %}<p>Эталон недоступен. Сохранён порядок 374.</p>{% else %}
-<div class="eg-grid eg-four">
-<figure>Снимок{% include 'admin/euro_image.html' with img=row.image alt='Исходное фото' %}</figure>
-<figure>Совмещено{% include 'admin/euro_image.html' with img=m.aligned alt='Фото после совмещения' %}</figure>
-<figure>Эталон{% include 'admin/euro_image.html' with img=m.reference alt='Эталон каталога' %}</figure>
-<figure>Различия{% include 'admin/euro_image.html' with img=m.map alt='Карта различий рельефа' %}</figure>
-</div>
-<p>Тёмно-синий — близкий рельеф, оранжевый — сильные различия. Серое поле вне сравнения. Нажмите миниатюру для увеличения.</p>
-<div class="eg-blend">
-<div class="eg-stack"><img loading="lazy" src="?run={{ job.run }}&amp;image={{ m.reference }}" alt="Эталон"><img loading="lazy" src="?run={{ job.run }}&amp;image={{ m.aligned }}" alt="Наложение снимка" style="opacity:.5"></div>
-<div>
-<label>Видимость снимка <output>50%</output>
-<input type="range" min="0" max="100" value="50" aria-label="Видимость совмещённого снимка"></label>
-<p>0% — эталон · 100% — снимок</p>
-<dl><dt>Сходство</dt><dd>{{ m.similarity|floatformat:4 }}</dd>
-<dt>Поворот</dt><dd>{{ m.angle|floatformat:2 }}°</dd>
-<dt>Масштаб</dt><dd>×{{ m.scale|floatformat:3 }}</dd>
-<dt>Центр Δx / Δy</dt><dd>{{ m.x|floatformat:2 }} / {{ m.y|floatformat:2 }} пикс.</dd>
-<dt>Деформация</dt><dd>{{ m.tilt|floatformat:3 }} / {{ m.shear|floatformat:3 }}</dd></dl>
-</div></div>
+{% include "admin/euro_overlay.html" %}
 {% endif %}
 </div>
 {% endfor %}

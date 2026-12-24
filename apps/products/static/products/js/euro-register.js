@@ -67,7 +67,7 @@
       smooth[i]=Math.tanh((mean(k,3)-local)/17);
       detail[i]=Math.tanh((mean(k,1)-mean(k,7))/15);
     }
-    return {c,detail,smooth};
+    return {c,detail,smooth,gray};
   }
   // Map a reference pixel back onto the normalised query. Symmetric
   // stretch and shear account for residual foreshortening.
@@ -154,6 +154,7 @@
     if(url.origin!==location.origin)throw Error('origin');
     return url.href;
   }
+  window.euroFrame378=(img,e)=>frame(img,recenter(img,e),true);
   window.euroRegister=async(img,ellipse,scores,fetchRef=load,archive=false,active=()=>true,defer=false)=>{
     if(!ellipse)return [];
     const refined=recenter(img,ellipse);

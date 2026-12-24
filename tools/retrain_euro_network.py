@@ -256,7 +256,7 @@ def run(args):
         if args.compare_wide:
             for control, group in ((True,test),(False,extra)):
                 for name,target in group:
-                    result = measure(name,target,[model],raw=True,mode='wide')
+                    result = measure(name,target,[model],raw=True,mode='multi' if args.compare_multi else 'wide')
                     passes = result['passes']
                     for stage in passes:
                         ids = stage.pop('ids')
@@ -351,7 +351,7 @@ def run(args):
     if args.compare_ranks:
         lines[-1] = 'Ранжирование 375 → 376 · точность ниже только на контроле'
     if args.compare_wide:
-        lines[-1] = 'Поиск 8 → авто · контроль'
+        lines[-1] = 'Поиск 377 → 378 · контроль' if args.compare_multi else 'Поиск 8 → авто · контроль'
     n = len(test)
     for k in (1, 5):
         a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('raw', 'before')]
@@ -401,6 +401,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--compare-ranks', action='store_true')
     parser.add_argument('--reuse', type=Path)
+    parser.add_argument('--compare-multi',action='store_true')
     parser.add_argument('--compare-wide',action='store_true')
     parser.add_argument('--compare-register', action='store_true')
     parser.add_argument('--compare-joint', action='store_true')
@@ -415,6 +416,8 @@ if __name__ == '__main__':
     parser.add_argument('--browser', help='Путь к установленному Chromium или Edge')
     try:
         args = parser.parse_args()
+        if args.compare_multi:
+            args.compare_wide = True
         if args.compare_wide:
             if args.compare_ranks or args.reuse:
                 parser.error('Для расширенного поиска нужны новые измерения.')

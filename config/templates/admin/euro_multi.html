@@ -1,0 +1,22 @@
+<div class="eg-diag">
+<b>Предварительный отбор из {{ reg.total }} эталонов · {{ reg.methods.0.position }} → {{ reg.initial }}</b>
+<p>{% if reg.initial > 64 %}Эталон за пределами 64 кандидатов.
+{% elif not reg.selected.position %}Эталон не попал в выбранный проход после отбора по деталям или ранней остановки.
+{% elif reg.selected.hit %}Эталон занял первое место.
+{% else %}Эталон попал в отбор, но уступил при ранжировании.{% endif %}</p>
+<table style="width:100%"><thead><tr><th>Версия</th><th>Совмещено</th><th>Место до → после совмещения</th><th>Первый ответ</th><th>Лучшее сходство в группе</th><th>мс</th></tr></thead>
+<tbody>{% for s in reg.passes %}<tr><th>{{ s.limit }}</th><td>{{ s.available }}/{{ s.count }}</td><td>{{ s.detail|default:"—" }} → {{ s.position|default:"—" }}</td><td>{% if s.hit %}✓ {% endif %}{{ s.title }}</td><td>{% if s.valid %}{{ s.best|floatformat:4 }}{% else %}—{% endif %}</td><td>{{ s.time }}</td></tr>{% endfor %}</tbody></table>
+<details {% if not reg.selected.hit %}open{% endif %}><summary>Место эталона по каждому способу обработки</summary>
+<table style="width:100%"><thead><tr><th>Способ</th><th>Место до сравнения деталей</th></tr></thead>
+<tbody>{% for method in reg.methods %}<tr><td>{{ method.name }}</td><td>{{ method.position }}</td></tr>{% endfor %}</tbody></table>
+<p>Объединённый список чередует кандидатов разных методов, удаляя повторы. Лучшее сходство в группе может принадлежать другому кандидату, поскольку итог учитывает и базовые баллы.</p></details>
+</div>
+<details class="eg-diag eg-reg eg-forced">
+<summary>Принудительное совмещение с правильным эталоном · {% if reg.forced.unavailable %}недоступно{% else %}сходство {{ reg.forced.similarity|floatformat:4 }}{% endif %}</summary>
+<p>Проверка по известному ответу выполнена отдельно. Она не меняет список кандидатов и не засчитывается в точность.</p>
+{% if reg.forced.unavailable %}<p>Проверьте контур и доступность файла эталона.</p>{% else %}
+<p><b>{{ row.expected.country }} · {{ row.expected.title }}</b></p>
+<p>Сходство эталона {{ reg.forced.similarity|floatformat:4 }} · сходство первого ответа 378 {{ reg.matches.0.similarity|floatformat:4|default:"—" }}. Это корреляция рельефа. По ней одной нельзя установить итоговое место.</p>
+<div class="eg-pair">{% include "admin/euro_overlay.html" with m=reg.forced %}</div>
+{% endif %}
+</details>

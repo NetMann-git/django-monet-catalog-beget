@@ -73,6 +73,23 @@ def main():
         }""")
         assert checks == [[8,7,8,1],[16,12,16,2],[32,24,32,3],[64,62,64,4],
                           [8,7,64,4],[8,0,64,4],[64,0,64,4]], checks
+        # Exercise list fusion without giving it any labels. Simulate a reference
+        # at the bottom of the original order that leads the alternative methods.
+        fusion = source[source.index('  function contrast378'):source.index('  async function expand377')]
+        page.add_script_tag(content=fusion)
+        check = page.evaluate("""async ()=>{
+          window.N=72;
+          window.cos=window.sin=new Array(72).fill(0);
+          window.euroFrame378=()=>({gray:[],detail:[],smooth:[]});
+          window.features=()=>[1,2];
+          window.align=()=>({base:0});
+          const all=Array.from({length:906},(_,id)=>({row:{id,vector:[1,2]},material:id}));
+          const plain=await multi378(null,null,all);
+          const mixed=await multi378(null,{},all);
+          const ids=mixed.merged.map(p=>p.row.id);
+          return [plain.merged===all,mixed.lists.length,ids.indexOf(905),new Set(ids).size,ids.length];
+        }""")
+        assert check == [True,7,3,906,906], check
         browser.close()
 
 

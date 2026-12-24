@@ -248,6 +248,19 @@ class PanelTests(TestCase):
             self.client.post(self.url,form,**self.local)
         self.assertEqual(asset.read_bytes(),old)
 
+    def test_multi_diagnostic_excluded(self):
+        from apps.products.euro_training_history import wide_stats
+        def stage(version, hit):
+            return dict(limit=version, position=1 if hit else None, hit=hit, near=hit,
+                        unit=True, valid=True, time=10)
+        group = [dict(control=True, passes=[stage(377,False),stage(378,False)],
+                      forced=dict(similarity=1,hit=True)),
+                 dict(control=False, passes=[stage(377,False),stage(378,True)])]
+        both, control = wide_stats(group, multi=True)
+        self.assertEqual(both['rows'][1]['fixed'],1)
+        self.assertEqual(control['rows'][1]['cells'][1],'0/1 · 0.0%')
+        self.assertEqual([r['limit'] for r in both['rows']], [377,378])
+
     def test_wide_stats(self):
         from apps.products.euro_training_history import wide_stats
         def photo(control):
@@ -284,6 +297,8 @@ class PanelTests(TestCase):
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_edge',None,None,'saved'))
             self.client.post(self.url,dict(action='catalog_joint',token='saved'),**self.local)
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_joint',None,None,'saved'))
+            self.client.post(self.url,dict(action='catalog_multi',token='saved'),**self.local)
+            self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_multi',None,None,'saved'))
             self.client.post(self.url,dict(action='catalog_wide',token='saved'),**self.local)
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_wide',None,None,'saved'))
             self.client.post(self.url,dict(action='catalog_ranks',token='saved'),**self.local)

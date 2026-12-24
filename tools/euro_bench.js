@@ -14,7 +14,7 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
   canvas.width = canvas.height = size;
   const legacy=mode==='old';
   const prepared = window.euroPrepare(img, canvas, legacy);
-  const registration=mode==='wide' || mode==='register' || mode==='audit';
+  const registration=mode==='multi' || mode==='wide' || mode==='register' || mode==='audit';
   const joint=registration || mode==='joint' || !mode ? window.euroJoint(img) : null;
   const trace=joint?.fine||{};
   const metal = joint || window.euroMetal(img,trace,legacy,!mode || mode==="373");
@@ -58,6 +58,42 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
     }
     if(method===joint && !(compare && !mode && pass===0))rankDenominations(scores,joint);
     scores.sort((a,b) => b.rank - a.rank);
+    if(mode==='multi'){
+      const common=performance.now()-started;
+      const fetch=row=>window.referenceData(row.id);
+      const run=async(pool,initial)=>{
+        const search=await expand377(img,prepared.ellipse,initial,pool,joint,fetch,true,
+          ()=>true,()=>{},true);
+        return search.selected;
+      };
+      const prior=await run(all,scores);
+      const start=performance.now();
+      const {lists,merged}=await multi378(img,prepared.ellipse,all);
+      const initial=merged.slice(0,32).map(p=>({...p}));
+      initial.forEach(refine);
+      rankDenominations(initial,joint);
+      initial.sort((a,b)=>b.rank-a.rank);
+      const extra=performance.now()-start;
+      const selected=await run(merged,initial);
+      // Freeze both answers before looking up the known reference.
+      const passes=[prior,selected].map((s,i)=>({
+        limit:377+i,depth:s.limit,count:s.items.length,valid:s.valid,best:s.best,gap:s.gap,
+        time:Math.round(common+s.elapsed+(i?extra:0)),ids:s.items.map(p=>p.row.id),
+        detail:s.matches.find(m=>m.id===truth)?.place||null,
+        available:s.matches.filter(m=>!m.unavailable).length
+      }));
+      const matches=selected.ordered.slice(0,8).map((r,i)=>{
+        const {preview,...fit}=selected.matches[r.place-1];
+        return {...fit,...(preview?preview():{}),final:i+1,total:r.points.margin};
+      });
+      const position=items=>items.findIndex(p=>p.row.id===truth)+1;
+      const methods=lists.map(l=>({name:l.name,position:position(l.items)}));
+      methods.push({name:'378 · объединение',position:position(merged)});
+      const [forced]=await window.euroRegister(img,prepared.ellipse,
+        [{row:index[truth],rank:0}],fetch,true);
+      return {initial:position(merged),total:all.length,methods,forced:forced||{unavailable:true},
+        refined:position(initial),passes,chosen:378,matches};
+    }
     if(mode==='wide'){
       const common=performance.now()-started;
       const {stages,selected}=await expand377(img,prepared.ellipse,scores,all,joint,

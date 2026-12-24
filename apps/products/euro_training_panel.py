@@ -26,10 +26,10 @@ _lock = threading.Lock()
 _jobs = {}
 
 
-def verify(archive, output, index, train=False, catalog=False, metal=False, contour=False, edge=False, joint=False, registration=False, ranking=False, reuse=None, wide=False):
+def verify(archive, output, index, train=False, catalog=False, metal=False, contour=False, edge=False, joint=False, registration=False, ranking=False, reuse=None, wide=False, multi=False):
     result = subprocess.run(
         [sys.executable, '-X', 'utf8', str(settings.BASE_DIR / 'tools/retrain_euro_network.py'),
-         '--archive', str(archive), '--index', str(index), '--output', str(output)] + (['--catalog','--compare-wide'] if wide else ['--catalog','--compare-ranks'] + (['--reuse',str(reuse)] if reuse else []) if ranking else ['--catalog','--compare-register'] if registration else ['--catalog','--compare-joint'] if joint else ['--catalog','--compare-edge'] if edge else ['--catalog','--compare-contour'] if contour else ['--catalog','--compare-metal'] if metal else ['--catalog'] if catalog else [] if train else ['--check-only']),
+         '--archive', str(archive), '--index', str(index), '--output', str(output)] + (['--catalog','--compare-multi'] if multi else ['--catalog','--compare-wide'] if wide else ['--catalog','--compare-ranks'] + (['--reuse',str(reuse)] if reuse else []) if ranking else ['--catalog','--compare-register'] if registration else ['--catalog','--compare-joint'] if joint else ['--catalog','--compare-edge'] if edge else ['--catalog','--compare-contour'] if contour else ['--catalog','--compare-metal'] if metal else ['--catalog'] if catalog else [] if train else ['--check-only']),
         capture_output=True, encoding='utf8', errors='replace', timeout=7200, cwd=settings.BASE_DIR)
     if result.returncode:
         error = result.stderr
@@ -122,7 +122,8 @@ def catalog_worker(uid, action, amount, limit, token):
             if not meta['ready']:
                 raise CommandError('Недостаточно разных эталонов для обучения и контроля.')
             ranking = action == 'catalog_ranks'
-            wide = action == 'catalog_wide'
+            multi = action == 'catalog_multi'
+            wide = multi or action == 'catalog_wide'
             registration = wide or ranking or action == 'catalog_register'
             reuse = None
             if ranking:
@@ -141,11 +142,11 @@ def catalog_worker(uid, action, amount, limit, token):
             edge = joint or action == 'catalog_edge'
             contour = edge or action == 'catalog_contour'
             metal = action == 'catalog_metal'
-            progress("Сравниваем 8, 16, 32 и 64 кандидата на всех снимках…" if wide else "Сравниваем четыре формулы ранжирования…" if ranking else "Совмещаем снимки с эталонами и сравниваем 374 и 375…" if registration else "Сравниваем версии 372, 373 и 374…" if joint else "Сравниваем форму края 372 и 373…" if edge else "Сравниваем контуры на всём наборе и ответы на контроле…" if contour else "Сравниваем с анализом металла и без него…" if metal else f"Обучаем на вариантах каталога. Снимков — {meta['count']}.")
+            progress("Поиск 377 и 378, затем проверка по эталону…" if multi else "Сравниваем 8, 16, 32 и 64 кандидата на всех снимках…" if wide else "Сравниваем четыре формулы ранжирования…" if ranking else "Совмещаем снимки с эталонами и сравниваем 374 и 375…" if registration else "Сравниваем версии 372, 373 и 374…" if joint else "Сравниваем форму края 372 и 373…" if edge else "Сравниваем контуры на всём наборе и ответы на контроле…" if contour else "Сравниваем с анализом металла и без него…" if metal else f"Обучаем на вариантах каталога. Снимков — {meta['count']}.")
             with TemporaryDirectory(prefix='mooneta369-') as tmp:
                 output = Path(tmp) / 'report'
-                result = verify(archive, output, index, not (metal or contour or registration), True, metal, contour, edge, joint, registration, ranking, reuse, wide)
-                history.save(uid, archive, output, index, dict(count=meta['count'], synthetic=True, wide=wide, ranking=ranking, registration=registration, joint=joint, edge=edge, contour=contour, metal=metal, **result))
+                result = verify(archive, output, index, not (metal or contour or registration), True, metal, contour, edge, joint, registration, ranking, reuse, wide, multi)
+                history.save(uid, archive, output, index, dict(count=meta['count'], synthetic=True, multi=multi, wide=wide, ranking=ranking, registration=registration, joint=joint, edge=edge, contour=contour, metal=metal, **result))
         _jobs[uid] = {}
     except CommandError as exc:
         _jobs[uid] = dict(error=str(exc))
@@ -179,7 +180,7 @@ def panel(request):
         return history.image(uid, request.GET.get('run', ''), request.GET['image'], request.GET.get('prepared') == '1')
     if request.method == 'POST':
         action = request.POST.get('action')
-        if action in ('generate', 'catalog_train', 'catalog_metal', 'catalog_contour', 'catalog_edge', 'catalog_joint', 'catalog_register', 'catalog_ranks', 'catalog_wide'):
+        if action in ('generate', 'catalog_train', 'catalog_metal', 'catalog_contour', 'catalog_edge', 'catalog_joint', 'catalog_register', 'catalog_ranks', 'catalog_wide', 'catalog_multi'):
             if _lock.acquire(False):
                 _jobs[uid] = dict(running=True, message='Подготовка локальных фотографий…')
                 try:

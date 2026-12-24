@@ -150,10 +150,13 @@ def save(uid, archive, output, index, summary):
                 out.writestr(image, source.read(row['file']))
                 registration = row.get('registration')
                 if registration:
-                    for j,match in enumerate(registration['matches']):
+                    images = list(registration['matches'])
+                    if summary.get('multi'):
+                        images.append(registration['forced'])
+                    for j,match in enumerate(images):
                         for k,field in enumerate(('aligned','reference','map')):
                             if field in match:
-                                key=f'a{i*24+j*3+k}'
+                                key=f'a{i*27+j*3+k}'
                                 out.writestr(key,base64.b64decode(match[field],validate=True))
                                 match[field]=key
                 photos.append(dict(image=image, registration=registration, versions=row.get("versions"), saved=row.get("saved"), candidates=row.get("candidates"), positions=row.get("positions"), metal=row.get("metal",""), number=label['id'], expected=expected['id'],
@@ -195,13 +198,13 @@ def image(uid, run, name, prepared=False):
         raise Http404
 
 
-def wide_stats(geometry):
+def wide_stats(geometry, multi=False):
     tables = []
     for title, group in [('Все снимки', geometry), ('Только контроль', [g for g in geometry if g['control']])]:
         if not group:
             continue
         rows = []
-        for limit in (8, 16, 32, 64, None):
+        for limit in ((377,378) if multi else (8, 16, 32, 64, None)):
             stages = [next(p for p in g['passes'] if p['limit'] == (limit or g['chosen'])) for g in group]
             totals = [sum(bool(p[field]) for p in stages) for field in ('position', 'hit', 'near', 'unit')]
             cells = [f'{n}/{len(group)} · {100*n/len(group):.1f}%' for n in totals]
@@ -249,8 +252,20 @@ def gallery(uid, params):
         current = json.loads(z.read('summary'))
         items = json.loads(z.read('gallery'))
     if current.get('wide'):
-        current['wide_tables'] = wide_stats(items['geometry'])
-        current['limits'] = ['8','16','32','64']
+        current['wide_tables'] = wide_stats(items['geometry'], current.get('multi'))
+        current['limits'] = ['377','378'] if current.get('multi') else ['8','16','32','64']
+    if current.get('multi'):
+        measurements = {}
+        complete = 0
+        for photo in items['photos']:
+            record = photo['registration']
+            complete += int('similarity' in record['forced'])
+            for method in record['methods']:
+                measurements.setdefault(method['name'], []).append(method['position'])
+        current['forced_count'] = complete
+        current['methods'] = [
+            dict(name=name, count=len(values), hits=[sum(v<=n for v in values) for n in (8,16,32,64)])
+            for name,values in measurements.items()]
     if current.get('ranking'):
         current['tables'] = ranking_stats(items['geometry'])
         current['reused'] = sum(g['reused'] for g in items['geometry'])
