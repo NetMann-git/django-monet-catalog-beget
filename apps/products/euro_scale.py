@@ -149,7 +149,7 @@ def choose(refs,config):
 
 
 @contextmanager
-def engine(refs, files):
+def engine(refs, files, mode='scale'):
     from tools import retrain_euro_network as bench
     model = bench.validate(json.loads(bench.WEIGHTS.read_text('utf8').split('window.euroWeights = ',1)[-1].strip().removesuffix(';')))
     with bench.sync_playwright() as pw:
@@ -165,7 +165,7 @@ def engine(refs, files):
 
         page.expose_function('referenceData',photo)
         def recognize(blob):
-            return page.evaluate('a=>measure(a)',[base64.b64encode(blob).decode(),None,[model],True,'scale'])
+            return page.evaluate('a=>measure(a)',[base64.b64encode(blob).decode(),None,[model],True,mode])
         yield recognize
         browser.close()
 
@@ -220,6 +220,81 @@ def evaluate(db, config, plan, refs, files, recognize, progress):
         progress(pos+1,total,remaining)
 
 
+def compare_start(uid,source):
+    with database(path_for(uid,source)) as db:
+        job = db.execute('SELECT * FROM job').fetchone()
+        cfg = json.loads(job['config'])
+        plan = json.loads(job['plan'] or '[]')
+        count = db.execute('SELECT COUNT(*) FROM frames').fetchone()[0]
+        if cfg.get('source') or not plan or count!=len(plan)*cfg['amount']:
+            raise CommandError('Выберите завершённую исходную проверку шага 379.')
+    return start(uid,dict(cfg,source=source))
+
+
+def check_source(source,refs):
+    job = source.execute('SELECT * FROM job').fetchone()
+    plan = json.loads(job['plan'])
+    amount = json.loads(job['config'])['amount']
+    digest = hashlib.sha256()
+    count = 0
+    for n,raw,blob in source.execute('SELECT num,result,photo FROM frames ORDER BY num'):
+        row = json.loads(raw)
+        i = row['target']
+        count += 1
+        if (n!=count or not 0<=i<len(refs) or i!=plan[(n-1)//amount] or
+                row['title']!=refs[i]['name']+' · '+refs[i]['title'] or row['unit']!=refs[i]['label']):
+            raise CommandError('Изменился порядок или состав каталога. Верните индекс исходной проверки.')
+        digest.update(hashlib.sha256(blob).digest())
+        digest.update(raw.encode())
+    if not count or count!=len(plan)*amount:
+        raise CommandError('Неполная исходная проверка.')
+    return plan,digest.hexdigest()
+
+
+def paired(db,source,refs,files,recognize,progress):
+    done = db.execute('SELECT COUNT(*) FROM frames').fetchone()[0]
+    total = source.execute('SELECT COUNT(*) FROM frames').fetchone()[0]
+    clock = time.monotonic()
+    for num,raw,blob in source.execute('SELECT num,result,photo FROM frames WHERE num>? ORDER BY num',(done,)):
+        if db.execute('SELECT pause FROM job').fetchone()[0]:
+            return
+        result = recognize(blob)
+        saved = json.loads(raw)
+        target = saved['target']
+        def describe(ids,ms):
+            i = ids[0]
+            return dict(first=i,answer=refs[i]['name']+' · '+refs[i]['title'],
+                        predicted=int(refs[i]['unit']),position=ids.index(target)+1 if target in ids else None,
+                        hit=target==i,near=target in ids[:5],denom=refs[i]['unit']==refs[target]['unit'],
+                        same_country=refs[i]['country']==refs[target]['country'],ms=ms)
+        old = describe(result['previous'],result['old_ms'])
+        new = describe(result['order'],result['ms'])
+        row = saved.copy()
+        row.update(new)
+        row.update(previous=old,actual=int(refs[target]['unit']),valid=result['valid'],limit=result['limit'],
+                   baseline_match=old['answer']==saved['answer'],candidates=result['candidates'],
+                   reason=result['reason'],photo_hash=variants.checksum(blob))
+        with db:
+            for i in {target,new['first'],old['first']}:
+                if not db.execute('SELECT 1 FROM thumbs WHERE idx=?',(i,)).fetchone():
+                    db.execute('INSERT INTO thumbs VALUES(?,?)',(i,thumbnail(files[i])))
+            db.execute('INSERT INTO frames VALUES(?,?,?)',(num,json.dumps(row,ensure_ascii=False),blob))
+        progress(num,total,round((time.monotonic()-clock)/(num-done)*(total-num)))
+
+
+def compare_run(uid,db,job,config,refs,files,fingerprint,progress):
+    with database(path_for(uid,config['source'])) as source:
+        source.execute('PRAGMA query_only=ON')
+        plan,digest = check_source(source,refs)
+        fingerprint += digest
+        if job['plan'] and job['fingerprint']!=fingerprint:
+            raise CommandError('Изменились исходные кадры, индекс, алгоритм или веса. Начните новое сравнение.')
+        with db:
+            db.execute("UPDATE job SET plan=?,fingerprint=?,message=''",(json.dumps(plan),fingerprint))
+        with engine(refs,files,'paired') as recognize:
+            paired(db,source,refs,files,recognize,progress)
+
+
 def run(uid,key,progress):
     path = path_for(uid,key)
     with path.with_suffix('.lock').open('a+b') as handle, database(path) as db:
@@ -229,6 +304,8 @@ def run(uid,key,progress):
             job = db.execute('SELECT * FROM job').fetchone()
             config = json.loads(job['config'])
             refs,files,fingerprint = catalog()
+            if config.get('source'):
+                return compare_run(uid,db,job,config,refs,files,fingerprint,progress)
             if job['plan']:
                 if job['fingerprint']!=fingerprint:
                     raise CommandError('Изменились каталог, фото, модель или алгоритм. Верните прежнюю версию либо начните новую проверку.')

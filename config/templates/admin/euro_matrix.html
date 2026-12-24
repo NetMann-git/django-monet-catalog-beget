@@ -1,0 +1,25 @@
+{% if comparison %}
+<section><h2>Сравнение 378 → 380 · {% if filters.group == "control" %}контроль{% else %}все снимки{% endif %}</h2>
+{% include "admin/euro_scale_table.html" with caption="Версия" rows=comparison.scores %}
+<p>Первый ответ · исправлено <b>{{ comparison.fixed }}</b> · новых ошибок <b>{{ comparison.lost }}</b>. Номинал · исправлено <b>{{ comparison.denom_fixed }}</b> · новых ошибок <b>{{ comparison.denom_lost }}</b>.</p>
+<p>Один поиск на сохранённых JPEG. Версия 380 меняет порядок только внутри пятёрки. Время 380 включает общий поиск и уточнение. Топ-5 сохраняется.</p>
+{% if comparison.mismatch %}<p class="errornote">Первые ответы 378 отличаются от архивных на {{ comparison.mismatch }} снимках. Сравнение использует повторный расчёт 378.</p>{% endif %}
+<p><a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=fixed#gallery">Исправлено</a> · <a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=lost#gallery">Новые ошибки</a> · <a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=changed#gallery">Все изменения</a></p></section>
+{% endif %}
+{% if matrices %}
+<section><h2>Матрица номиналов · {% if filters.group == "control" %}контроль{% else %}все снимки{% endif %}</h2>
+<p>Строки — настоящий номинал. Столбцы — первый ответ. Нажмите на число для просмотра фотографий. Диагональ показывает верный номинал независимо от рисунка.</p>
+{% for m in matrices %}
+<h3>Алгоритм {{ m.name }}</h3>
+<div style="overflow:auto"><table style="width:100%;text-align:center;white-space:nowrap">
+<thead><tr><th>Монета ↓ / Ответ →</th>{% for l in labels %}<th>{{ l }}</th>{% endfor %}</tr></thead>
+<tbody>{% for line in m.lines %}<tr><th>{{ line.label }}</th>{% for c in line.cells %}
+<td style="text-align:center;padding:0">{% if c.n %}<a style="display:block;padding:9px;font-weight:600;{% if c.correct %}background:#dcf4e7;color:#095635{% else %}background:#ffe5da;color:#942709{% endif %}" href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;matrix={{ m.key }}&amp;a={{ c.a }}&amp;b={{ c.b }}&amp;status=all#gallery">{{ c.n }}</a>{% else %}·{% endif %}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
+{% if m.missing %}<p>Не удалось прочитать номинал для {{ m.missing }} кадров старого отчёта. Они исключены из матрицы.</p>{% endif %}
+{% endfor %}
+{% if duplicates %}
+<p>Уникальных JPEG — {{ duplicates.unique }}. Групп одинаковых кадров с разными номиналами — {{ duplicates.groups }}.</p>
+{% if duplicates.groups %}<p><a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=duplicate#gallery">Показать {{ duplicates.examples }} спорных снимков</a>. Для одинакового ответа на одинаковые JPEG неизбежно минимум {{ duplicates.unavoidable }} ошибок номинала. Все кадры оставлены в статистике.</p>{% endif %}
+{% endif %}
+</section>
+{% endif %}

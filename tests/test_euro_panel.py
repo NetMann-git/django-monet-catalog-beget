@@ -359,6 +359,47 @@ class PanelTests(TestCase):
         with self.assertRaises(scale.Http404):
             scale.path_for(uid+1,key)
 
+        source_hash=hashlib.sha256(scale.path_for(uid,key).read_bytes()).digest()
+        paired_key=scale.compare_start(uid,key)
+        observed=[]
+        @contextmanager
+        def replay(refs,files,mode):
+            self.assertEqual(mode,'paired')
+            def predict(blob):
+                observed.append(blob)
+                return dict(previous=[0,1,2],order=[1,0,2],limit=8,valid=True,old_ms=10,ms=11,
+                            candidates=[],reason='test')
+            yield predict
+        with patch.object(scale,'catalog',return_value=(refs,list(range(len(refs))),'a')), \
+                patch.object(scale,'engine',replay),patch.object(scale,'thumbnail',return_value=b'jpg'), \
+                patch.object(scale.variants,'render',side_effect=AssertionError('regenerated')):
+            def stop(n,total,eta):
+                if n==17:
+                    scale.pause(uid,paired_key)
+            scale.run(uid,paired_key,stop)
+            self.assertEqual(len(observed),17)
+            scale.pause(uid,paired_key,False)
+            scale.run(uid,paired_key,stop)
+        self.assertEqual(calls,observed)
+        self.assertEqual(source_hash,hashlib.sha256(scale.path_for(uid,key).read_bytes()).digest())
+        result=reports.report(uid,paired_key,{'status':'all'})
+        self.assertEqual(result['comparison']['mismatch'],0)
+        for matrix in result['matrices']:
+            self.assertEqual(sum(c['n'] for line in matrix['lines'] for c in line['cells']),600)
+        cell=reports.report(uid,paired_key,dict(status='all',a='1',b='2',matrix='after'))
+        self.assertEqual(cell['gallery'].paginator.count,counts[0]*6)
+        self.assertContains(self.client.get(self.url,dict(scale=paired_key),**self.local),'Матрица номиналов')
+
+    def test_scale_matrix_legacy(self):
+        from apps.products import euro_scale_report as reports
+        rows=[dict(num=i,unit=u,answer='Германия · 2 евроцента · Дубовая ветвь',country='Германия')
+              for i,u in enumerate(('1 цент','2 цента','5 центов'))]
+        reports.annotated(rows)
+        self.assertEqual(reports.matrix(rows)['missing'],0)
+        self.assertEqual(reports.collisions(rows,{i:b'same' for i in range(3)})['unavoidable'],2)
+        self.assertEqual(reports.cents('2 евро'),200)
+        self.assertEqual(reports.cents('20 евроцентов'),20)
+
     def test_scale_controls(self):
         from apps.products import euro_training_panel as panel, euro_scale_report as reports
         self.assertContains(self.client.get(self.url,**self.local),'Масштабная проверка')

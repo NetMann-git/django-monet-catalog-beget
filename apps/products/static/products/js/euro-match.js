@@ -320,7 +320,7 @@
   }
 
   // Keep the 376 shortlist unchanged. Only the last pass needs additional refinement.
-  async function expand377(img,ellipse,initial,all,geo,fetchRef,audit,active=()=>true,progress=()=>{},stopEarly=false){
+  async function expand377(img,ellipse,initial,all,geo,fetchRef,audit,active=()=>true,progress=()=>{},stopEarly=false,zones=false){
     const stages=[], cache=new Map();
     let selected, pool=initial, elapsed=0;
     for(const limit of [8,16,32,64]){
@@ -337,7 +337,7 @@
       for(let i=0;ellipse && i<needed.length;i+=8){
         if(!active())return null;
         const batch=needed.slice(i,i+8);
-        const fits=await window.euroRegister(img,ellipse,batch.map(p=>({...p})),fetchRef,false,active,audit);
+        const fits=await window.euroRegister(img,ellipse,batch.map(p=>({...p})),fetchRef,false,active,audit,zones);
         if(!active())return null;
         for(const fit of fits)cache.set(batch[fit.place-1].row,fit);
       }
@@ -359,6 +359,44 @@
       if(selected.locked && !audit)break;
     }
     return {selected,stages};
+  }
+
+  // Reorder only the first five. Never inspect a label from the test set.
+  function denomination380(stage,geo){
+    const items=stage.items.slice(), candidates=[];
+    const first=items[0].row;
+    const motif=r=>(r.title||'').split('·').slice(1).map(s=>s.trim().toLowerCase())
+      .filter(s=>s&&!/^[0-9 –—-]+$/.test(s)).join('|');
+    const decision={items,candidates,reason:'Нет похожих монет разных номиналов'};
+    if(!stage.valid){decision.reason='Неполное совмещение';return decision;}
+    for(const [i,p] of items.slice(0,5).entries()){
+      const match=stage.matches[stage.ordered[i].place-1];
+      if(p.row.country!==first.country || !match.zones380)continue;
+      const same=!!motif(first)&&motif(first)===motif(p.row);
+      if(i && !same && match.similarity<.66)continue;
+      const {center,outer,rim}=match.zones380();
+      if(center===null||outer===null)continue;
+      const metal=geo?.bonus(p.row.unit)||0;
+      const shape=geo?.shape?.(p.row.unit)||0;
+      const original=stage.ordered[i].points.margin;
+      const visual=.38*match.similarity+.24*center+.28*outer+.10*(rim??outer);
+      const total=.90*visual+.10*original+.22*metal;
+      candidates.push({i,unit:p.row.unit,title:p.row.title,center,outer,rim,metal,shape,
+        similarity:match.similarity,original,visual,total});
+    }
+    if(!candidates.length||candidates[0].i!==0||
+        !candidates.some(c=>c.unit!==first.unit))return decision;
+    const sorted=candidates.slice().sort((a,b)=>b.total-a.total);
+    const best=sorted[0],leader=candidates[0];
+    if(best.i===0||best.unit===first.unit)decision.reason='Сохранён лидер 378';
+    else if(best.similarity<.54||best.total-sorted[1].total<.018||
+            best.visual-leader.visual<.015||best.outer<leader.outer-.035)
+      decision.reason='Недостаточный перевес по деталям';
+    else{
+      items.unshift(...items.splice(best.i,1));
+      decision.reason='Изменён номинал по совмещённому рельефу и ободку';
+    }
+    return decision;
   }
 
   function confidence(scores) {
@@ -499,10 +537,15 @@
       if(ellipse && window.euroRegister){
         status.textContent='Совмещаем фото с эталонами…';
         const search=await expand377(img,ellipse,scores,multi.merged,geo,undefined,false,
-          ()=>ticket===version,n=>{status.textContent='Совмещаем фото · до '+n+' кандидатов…';});
+          ()=>ticket===version,n=>{status.textContent='Совмещаем фото · до '+n+' кандидатов…';},false,true);
         if(ticket!==version || !search)return;
-        scores.splice(0,scores.length,...search.selected.items);
-        if(search.selected.strong)verdict.textContent='Совмещение выделило один вариант. Проверьте номинал и год.';
+        const final=denomination380(search.selected,geo);
+        scores.splice(0,scores.length,...final.items);
+        const tied=final.candidates.some((a,i)=>final.candidates.some((b,j)=>
+          j>i && a.unit!==b.unit && a.similarity>.75 && Math.abs(a.visual-b.visual)<.001 &&
+          Math.max(a.similarity,b.similarity)>=search.selected.best-.01));
+        if(tied)verdict.textContent='У нескольких номиналов совпадает рисунок. Выберите номинал с оборотной стороны.';
+        else if(search.selected.strong)verdict.textContent='Совмещение выделило один вариант. Проверьте номинал и год.';
       }
       if(!verdict.textContent)verdict.textContent=confidence(scores);
       status.textContent='Проверено эталонов: '+pool.length+'. Нажмите на вариант для сравнения.';

@@ -1,5 +1,7 @@
 """Read-only views of current and previous large recognition checks."""
 import json
+import hashlib
+from functools import lru_cache
 from urllib.parse import urlencode
 
 from django.core.paginator import Paginator
@@ -15,7 +17,7 @@ def summary(uid,key):
     amount = cfg['amount']
     count = len(json.loads(job['plan'] or '[]'))
     total = count*amount
-    return dict(key=key,date=job['created'],done=done,total=total,amount=amount,sources=count,
+    return dict(key=key,source=cfg.get('source'),date=job['created'],done=done,total=total,amount=amount,sources=count,
                 finished=bool(total and done==total),message=job['message'],pause=job['pause'],
                 limit=cfg['limit'],kind=scale.KINDS[cfg['kind']],units=cfg['units'])
 
@@ -34,6 +36,74 @@ def metrics(name, rows):
                 ms=round(sum(r['ms'] for r in rows)/count) if count else '—')
 
 
+LABELS = {1:'1 ц.',2:'2 ц.',5:'5 ц.',10:'10 ц.',20:'20 ц.',50:'50 ц.',100:'1 €',200:'2 €'}
+
+
+def cents(title):
+    # Legacy reports retain denomination in the first component of the title.
+    import re
+    match = re.match(r'^\s*(\d+)\s*(евроцент\w*|цент\w*|евро|€|ц\.)',title.strip().lower())
+    if not match:
+        return 0
+    return int(match[1])*(100 if match[2] in ('евро','€') else 1)
+
+
+def annotated(rows):
+    for row in rows:
+        row['actual'] = row.get('actual') or cents(row['unit'])
+        title = row['answer'].split('·')
+        row['predicted'] = row.get('predicted') or (cents(title[1]) if len(title)>1 else 0)
+        row.setdefault('same_country',title[0].strip()==row['country'])
+        if row.get('previous'):
+            row['fixed'] = row['hit'] and not row['previous']['hit']
+            row['lost'] = not row['hit'] and row['previous']['hit']
+            row['changed'] = row['first']!=row['previous']['first']
+
+
+def matrix(rows,old=False):
+    from collections import Counter
+    counts = Counter((r['actual'],(r['previous'] if old else r)['predicted']) for r in rows)
+    return dict(name='378' if old else '380',key='before' if old else 'after',
+                missing=sum(n for (a,b),n in counts.items() if a not in LABELS or b not in LABELS),
+                lines=[dict(label=name,cells=[dict(a=a,b=b,n=counts[a,b],correct=a==b)
+                       for b in LABELS]) for a,name in LABELS.items()])
+
+
+@lru_cache(maxsize=12)
+def fingerprints(path,version):
+    with scale.database(path) as db:
+        return {n:hashlib.sha256(blob).digest() for n,blob in db.execute('SELECT num,photo FROM frames')}
+
+
+def collisions(rows,hashes):
+    from collections import Counter, defaultdict
+    groups = defaultdict(list)
+    for r in rows:
+        groups[hashes[r['num']]].append(r)
+    conflicts = 0
+    examples = 0
+    unavoidable = 0
+    for group in groups.values():
+        counts = Counter(r['actual'] for r in group)
+        if len(counts)>1:
+            conflicts += 1
+            examples += len(group)
+            unavoidable += len(group)-max(counts.values())
+            numbers = ', '.join(str(r['num']) for r in group)
+            for r in group:
+                r['duplicate'] = numbers
+    return dict(groups=conflicts,examples=examples,unique=len(groups),unavoidable=unavoidable)
+
+
+def comparison(rows):
+    old = [r['previous'] for r in rows]
+    return dict(scores=[metrics('378',old),metrics('380',rows)],
+                fixed=sum(r['fixed'] for r in rows),lost=sum(r['lost'] for r in rows),
+                denom_fixed=sum(r['denom'] and not r['previous']['denom'] for r in rows),
+                denom_lost=sum(not r['denom'] and r['previous']['denom'] for r in rows),
+                mismatch=sum(not r['baseline_match'] for r in rows))
+
+
 def report(uid,key,params):
     job = summary(uid,key)
     with scale.database(scale.path_for(uid,key)) as db:
@@ -41,6 +111,7 @@ def report(uid,key,params):
                 db.execute('SELECT num,result FROM frames ORDER BY num')]
     job['done'] = len(rows)
     job['finished'] = bool(rows and len(rows)==job['total'])
+    annotated(rows)
     overall = [metrics('Все снимки', rows),metrics('Контроль', [r for r in rows if r['control']])]
     fields = [('country','Страна'),('unit','Номинал'),('kind','Вид чекана'),
               ('tilt','Наклон'),('lighting','Освещение'),('quality','Качество JPEG')]
@@ -48,6 +119,18 @@ def report(uid,key,params):
     visible = rows
     if params.get('group')=='control':
         visible = [r for r in rows if r['control']]
+    extra = {}
+    if visible:
+        table = matrix(visible)
+        if not job['source']:
+            table['name']='378'
+        extra.update(labels=LABELS.values(), matrices=[table])
+        if job['source']:
+            extra['matrices'].insert(0,matrix(visible,True))
+            extra['comparison']=comparison(visible)
+        if job['finished']:
+            path = scale.path_for(uid,key)
+            extra['duplicates']=collisions(visible,fingerprints(path,path.stat().st_mtime_ns))
     for field,label in fields:
         groups = {}
         for r in visible:
@@ -55,12 +138,26 @@ def report(uid,key,params):
         tables.append(dict(label=label,field=field,value=params.get(field),rows=[metrics(k,v) for k,v in sorted(groups.items())]))
     statuses = {'errors':'Ошибки первого места','miss':'Вне пятёрки','unit':'Ошибки номинала',
                 'incomplete':'Неполное совмещение','all':'Все снимки'}
+    statuses.update(country='Другая страна',wrong_unit='Та же страна, другой номинал',
+                    design='Тот же номинал, другой эталон',outside='Вне отбора',duplicate='Одинаковые JPEG разных номиналов')
+    if job['source']:
+        statuses.update(fixed='Исправлено',lost='Новые ошибки',changed='Смена ответа',before='Ошибки 378')
     status = params.get('status','errors')
     if status not in statuses:
         status = 'errors'
     filtered = []
     for r in visible:
-        if status!='all' and r[dict(errors='hit',miss='near',unit='denom',incomplete='valid')[status]]:
+        flags = dict(all=True,errors=not r['hit'],miss=not r['near'],unit=not r['denom'],
+                     incomplete=not r['valid'],country=not r['same_country'],
+                     wrong_unit=r['same_country'] and not r['denom'],design=r['denom'] and not r['hit'],
+                     outside=not r['position'],duplicate=r.get('duplicate'),fixed=r.get('fixed'),
+                     lost=r.get('lost'),changed=r.get('changed'),before=not r.get('previous',{}).get('hit'))
+        if not flags[status]:
+            continue
+        prediction = r['previous'] if job['source'] and params.get('matrix')=='before' else r
+        if params.get('a') and str(r['actual'])!=params['a']:
+            continue
+        if params.get('b') and str(prediction['predicted'])!=params['b']:
             continue
         if any(params.get(f) and params[f]!=r[f] for f,_ in fields):
             continue
@@ -69,6 +166,6 @@ def report(uid,key,params):
         filtered.append(r)
     query = params.copy()
     query.pop('page',None)
-    return dict(scale_job=job,overall=overall,tables=tables,filters=params,statuses=statuses,status=status,
+    return dict(**extra,scale_job=job,overall=overall,tables=tables,filters=params,statuses=statuses,status=status,
                 gallery=Paginator(filtered,12).get_page(params.get('page')),query=urlencode(query),
                 incomplete=sum(not r['valid'] for r in rows))

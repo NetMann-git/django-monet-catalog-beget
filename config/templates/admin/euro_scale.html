@@ -12,39 +12,54 @@
 {% block content %}
 <div class="es">{% with j=scale_job %}
 <p><a href="{{ request.path }}">← Все проверки и выбор эталонов</a></p>
-<section><h2>{{ j.date }} · {{ j.kind }}</h2>
+<section><h2>{% if j.source %}378 → 380 · {% endif %}{{ j.date }} · {{ j.kind }}</h2>
 <p>Запрошено эталонов — {{ j.limit|default:"все" }} · снимков на эталон — {{ j.amount }}. Номиналы в центах — {{ j.units|join:", " }}.</p>
 <h3>{% if j.finished %}Завершено{% elif active %}{% if j.pause %}Останавливаем после текущего кадра{% elif not j.total %}Проверяем индекс и фотографии{% else %}Идёт проверка{% endif %}{% else %}Проверка остановлена{% endif %}</h3>
 <progress aria-label="Обработано фотографий" {% if j.total %}value="{{ j.done }}" max="{{ j.total }}"{% endif %}></progress>
 <p aria-live="polite"><b>{{ j.done }} / {{ j.total|default:"…" }} фото</b>{% if j.total %} · {% widthratio j.done j.total 100 %}% · {{ j.sources }} эталонов{% endif %}{% if active and eta and not j.pause %} · осталось примерно {{ eta }}{% endif %}</p>
 {% if j.message %}<p class="errornote">{{ j.message }}</p>{% endif %}
+{% if j.source %}<p><a href="?scale={{ j.source }}">Исходная проверка 379</a> · сохранённые фотографии без генерации.</p>
+{% elif j.finished %}<form method="post">{% csrf_token %}<input type="hidden" name="scale" value="{{ j.key }}">
+<button type="submit" class="button" style="background:#126554;color:white" name="action" value="scale_compare">Сравнить 378 и 380 на этих {{ j.done }} фото</button>
+<p>Создаётся отдельная запись. Старый отчёт и снимки сохраняются.</p></form>{% endif %}
 {% if not j.finished %}<form method="post">{% csrf_token %}<input type="hidden" name="scale" value="{{ j.key }}">
 {% if active %}{% if not j.pause %}<button class="button" style="background:#a63424;color:white" name="action" value="scale_pause">Остановить и сохранить</button>{% endif %}
 <p>Страница обновляется каждые 5 секунд. Готовые кадры сохраняются по одному. Оставьте Django запущенным.</p>
 {% elif not busy %}<button class="button" name="action" value="scale_resume">Продолжить проверку</button>{% else %}Дождитесь окончания другой проверки.{% endif %}</form>{% endif %}
 </section>
 {% if j.done %}
-<h2>Точность · {% if j.finished %}итог{% else %}промежуточный результат{% endif %}</h2>
+<h2>Точность {% if j.source %}380{% else %}378{% endif %} · {% if j.finished %}итог{% else %}промежуточный результат{% endif %}</h2>
 {% include "admin/euro_scale_table.html" with rows=overall caption="Набор" %}
 <p>Искусственные снимки. Контроль выделен по тем же эталонам, что при разбиении каталога для обучения. Исходные изображения могли быть известны модели. Результат на фото с телефона может отличаться.</p>
 <p>Неполных совмещений — {{ incomplete }}. Они включены в статистику. Время учитывает распознавание в браузере без создания и сохранения фото.</p>
 <p><a href="?scale={{ j.key }}">Все группы</a> · <a href="?scale={{ j.key }}&amp;group=control">Только контроль</a></p>
+{% include "admin/euro_matrix.html" %}
 <h3>Подробная статистика · {% if filters.group == "control" %}только контроль{% else %}все снимки{% endif %}</h3>
 {% for t in tables %}<details><summary>{{ t.label }}</summary>{% include "admin/euro_scale_table.html" with rows=t.rows caption=t.label %}</details>{% endfor %}
 <p class="help">Наклон оценён по сжатию при генерации. Освещение учитывает добавленный блик. Качество JPEG задано при сохранении снимка.</p>
 <section id="gallery"><h2>Галерея · {{ gallery.paginator.count }} фото</h2>
+{% if filters.a %}<p>Матрица {% if filters.matrix == "before" or not j.source %}378{% else %}380{% endif %} · настоящий номинал {{ filters.a }} ц. → ответ {{ filters.b }} ц. <a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=all#gallery">Убрать отбор ячейки</a></p>{% endif %}
 <form method="get" class="filters" action="#gallery"><input type="hidden" name="scale" value="{{ j.key }}"><input type="hidden" name="group" value="{{ filters.group }}">
+{% if filters.a %}<input type="hidden" name="a" value="{{ filters.a }}"><input type="hidden" name="b" value="{{ filters.b }}"><input type="hidden" name="matrix" value="{{ filters.matrix }}">{% endif %}
 <label>Результат<select name="status">{% for k,v in statuses.items %}<option value="{{ k }}" {% if status == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
 {% for t in tables %}<label>{{ t.label }}<select name="{{ t.field }}"><option value="">Все</option>{% for s in t.rows %}<option {% if t.value == s.name %}selected{% endif %}>{{ s.name }}</option>{% endfor %}</select></label>{% endfor %}
 <label>№ фото<input type="number" min="1" name="num" value="{{ filters.num }}" style="width:80px"></label>
 <button class="button">Показать</button><a href="?scale={{ j.key }}#gallery">Сбросить</a></form></section>
 {% for r in gallery %}<article><h3>№{{ r.num }} · {{ r.country }} · {{ r.unit }}{% if r.control %} · контроль{% endif %} · {% if r.hit %}верно{% elif r.position %}место {{ r.position }}{% else %}вне отбора{% endif %}</h3>
 <p>{{ r.tilt }} · {{ r.lighting }} · {{ r.quality }} · лимит {{ r.limit }} · {{ r.ms }} мс{% if not r.valid %} · неполное совмещение{% endif %}</p>
-<div class="pictures">
+{% if r.duplicate %}<p>Одинаковые JPEG с разными номиналами · № {{ r.duplicate }}</p>{% endif %}
+{% if r.previous %}<p>378 → 380 · место {{ r.previous.position|default:"—" }} → {{ r.position|default:"—" }} · {{ r.reason }}{% if r.fixed %} · Исправлено{% elif r.lost %} · Новая ошибка{% endif %}</p>{% endif %}
+<div class="pictures" {% if r.previous %}style="grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr))"{% endif %}>
 <figure>Снимок<a href="?scale={{ j.key }}&amp;asset=photo&amp;num={{ r.num }}" target="_blank" rel="noopener"><img loading="lazy" alt="Фото {{ r.num }}" src="?scale={{ j.key }}&amp;asset=photo&amp;num={{ r.num }}"></a></figure>
-<figure>Первый ответ<img loading="lazy" alt="Первый ответ" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.first }}">{{ r.answer }}</figure>
+{% if r.previous %}<figure>Ответ 378<img loading="lazy" alt="Ответ 378" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.previous.first }}">{{ r.previous.answer }}</figure>{% endif %}
+<figure>{% if r.previous %}Ответ 380{% else %}Первый ответ{% endif %}<img loading="lazy" alt="Первый ответ" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.first }}">{{ r.answer }}</figure>
 <figure>Правильный эталон<img loading="lazy" alt="Эталон" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.target }}">{{ r.title }}</figure>
-</div></article>{% empty %}<p>Снимков по этим условиям нет.</p>{% endfor %}
+</div>
+{% if r.candidates %}<details><summary>Как уточнялся номинал</summary>
+<div style="overflow:auto"><table><thead><tr><th>Кандидат</th><th>Балл 378</th><th>Сходство</th><th>Центр</th><th>Звёзды и надписи</th><th>Ободок</th><th>Металл и форма</th><th>Уточнение</th></tr></thead>
+<tbody>{% for c in r.candidates %}<tr><td>{{ c.title }}</td><td>{{ c.original|floatformat:4 }}</td><td>{{ c.similarity|floatformat:4 }}</td><td>{{ c.center|floatformat:4 }}</td><td>{{ c.outer|floatformat:4 }}</td><td>{{ c.rim|floatformat:4|default:"—" }}</td><td>{{ c.metal|floatformat:4 }}</td><td>{{ c.total|floatformat:4 }}</td></tr>{% endfor %}</tbody></table></div>
+<p>Числа отражают сходство зон рельефа и вклад признаков. При слабом перевесе сохраняется исходный порядок.</p></details>{% endif %}
+</article>{% empty %}<p>Снимков по этим условиям нет.</p>{% endfor %}
 <nav>{% if gallery.has_previous %}<a href="?{{ query }}&amp;page={{ gallery.previous_page_number }}#gallery">← Назад</a>{% endif %}{{ gallery.number }} из {{ gallery.paginator.num_pages }}{% if gallery.has_next %}<a href="?{{ query }}&amp;page={{ gallery.next_page_number }}#gallery">Далее →</a>{% endif %}</nav>
 {% endif %}{% endwith %}</div>
 {% endblock %}

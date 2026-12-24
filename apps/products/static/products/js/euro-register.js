@@ -131,6 +131,30 @@
     }
     return {pose,similarity:best};
   }
+  // Compare fixed annuli after alignment. Trim local extremes from glare and shadows.
+  function zones380(query,ref,pose){
+    const [a,b,c,d,tx,ty]=matrix(pose);
+    const blocks=Array.from({length:36},()=>[0,0,0,0]);
+    for(let y=-146;y<=146;y++)for(let x=-146;x<=146;x++){
+      const r=x*x+y*y;
+      if(r>146*146)continue;
+      const X=H+tx+a*x+c*y,Y=H+ty+b*x+d*y;
+      if(X<12||Y<12||X>=N-13||Y>=N-13)continue;
+      const zone=r<98*98?0:r<134*134?1:2;
+      const section=Math.floor((Math.atan2(y,x)+Math.PI)*6/Math.PI)%12;
+      const bucket=blocks[12*zone+section];
+      const u=interpolate(query.detail,X,Y),v=ref.detail[(y+H)*N+x+H];
+      bucket[0]+=u*v;bucket[1]+=u*u;bucket[2]+=v*v;bucket[3]++;
+    }
+    function band(start){
+      const samples=blocks.slice(start,start+12).filter(p=>p[3]>160 && p[1]*p[2]>.01)
+        .map(p=>p[0]/Math.sqrt(p[1]*p[2])).sort((x,y)=>x-y);
+      if(samples.length<7)return null;
+      const mid=samples.slice(1,-1);
+      return mid.reduce((x,y)=>x+y,0)/mid.length;
+    }
+    return {center:band(0),outer:band(12),rim:band(24)};
+  }
   function render(query,reference,pose){
     const aligned=surface(),map=surface(),ctx=aligned.getContext('2d'),heat=map.getContext('2d');
     const [a,b,c,d,x,y]=matrix(pose),det=a*d-b*c;
@@ -155,7 +179,7 @@
     return url.href;
   }
   window.euroFrame378=(img,e)=>frame(img,recenter(img,e),true);
-  window.euroRegister=async(img,ellipse,scores,fetchRef=load,archive=false,active=()=>true,defer=false)=>{
+  window.euroRegister=async(img,ellipse,scores,fetchRef=load,archive=false,active=()=>true,defer=false,zones=false)=>{
     if(!ellipse)return [];
     const refined=recenter(img,ellipse);
     const query=frame(img,refined,true),items=scores.slice(0,8),results=[];
@@ -185,6 +209,7 @@
         const fit=optimise(query,target);
         const [angle,scale,x,y,tilt,shear]=fit.pose;
         Object.assign(rec,{angle:(360-angle%360)%360,scale:1/scale,x,y,tilt,shear,similarity:fit.similarity});
+        if(zones)rec.zones380=()=>zones380(query,target,fit.pose);
         if(defer)rec.preview=()=>render(query,target,fit.pose);
         else if(archive)Object.assign(rec,render(query,target,fit.pose));
       }catch{rec.unavailable=true;}
