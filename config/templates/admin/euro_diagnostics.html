@@ -1,8 +1,8 @@
 <details class="eg-diag">
 <summary>Диагностика распознавания · фото №{{ row.number }}</summary>
 {% if job.contour %}
-<h4>371 · после коррекции фона</h4>
-<div data-legacy="1" data-source="?run={{ job.run }}&amp;image={{ row.image }}&amp;prepared=1" data-unit="{{ row.expected.unit }}">
+<h4>{% if job.edge %}372 · исходный снимок{% else %}371 · после коррекции фона{% endif %}</h4>
+<div data-legacy="{% if job.edge %}372{% else %}371{% endif %}" data-source="?run={{ job.run }}&amp;image={{ row.image }}{% if not job.edge %}&amp;prepared=1{% endif %}" data-unit="{{ row.expected.unit }}">
 <p role="status">Откройте блок для расчёта.</p>
 <div class="eg-grid" hidden>
 <figure><b>Контур и центр</b><a data-zoom><img alt="Контур монеты"></a><figcaption></figcaption></figure>
@@ -11,9 +11,9 @@
 </div>
 <dl></dl>
 </div>
-<h4>372 · исходный снимок</h4>
+<h4>{% if job.edge %}373{% else %}372{% endif %} · исходный снимок</h4>
 {% endif %}
-<div data-current data-source="?run={{ job.run }}&amp;image={{ row.image }}{% if not job.contour %}&amp;prepared=1{% endif %}" data-unit="{{ row.expected.unit }}">
+<div data-current="{% if job.edge or not job.contour %}373{% else %}372{% endif %}" data-source="?run={{ job.run }}&amp;image={{ row.image }}{% if not job.contour %}&amp;prepared=1{% endif %}" data-unit="{{ row.expected.unit }}">
 <p role="status">Откройте блок для расчёта.</p>
 <div class="eg-grid" hidden>
 <figure><b>Контур и центр</b><a data-zoom><img alt="Контур монеты"></a><figcaption></figcaption></figure>
@@ -24,10 +24,16 @@
 </div>
 {% if row.positions %}
 <h4>Место правильного эталона · сохранённый результат</h4>
-<table><thead><tr><th>Отбор</th>{% if job.contour %}<th>371</th><th>372</th>{% else %}<th>Без анализа</th><th>С анализом</th>{% endif %}</tr></thead>
+<table><thead><tr><th>Отбор</th>{% if job.contour %}{% if job.edge %}<th>372</th><th>373</th>{% else %}<th>371</th><th>372</th>{% endif %}{% else %}<th>Без анализа</th><th>С анализом</th>{% endif %}</tr></thead>
 <tbody><tr><th>Из {{ row.positions.0.total }} эталонов</th>{% for pos in row.positions %}<td>{{ pos.initial }}</td>{% endfor %}</tr>
 <tr><th>После сравнения деталей</th>{% for pos in row.positions %}<td>{{ pos.final|default:"Не прошёл отбор" }}</td>{% endfor %}</tr></tbody></table>
 <p>Детально сравниваются до 32 первых кандидатов.</p>
 {% elif job.metal %}<p>В этой записи сохранена только пятёрка. Для подробных мест повторите сравнение металла на прежнем наборе.</p>{% endif %}
+{% if row.candidates %}
+<h4>Первые пять · 373</h4>
+<p>Рисунок включает оценку нейросети. Баллы округлены. Жирным отмечен правильный эталон.</p>
+<div style="overflow:auto"><table><thead><tr><th>Монета</th><th>Рисунок</th><th>Металл</th><th>Край</th><th>Итого</th></tr></thead>
+<tbody>{% for c in row.candidates %}<tr {% if c.correct %}style="font-weight:bold"{% endif %}><td>{{ forloop.counter }}. {{ c.name }} · {{ c.title }}</td><td>{{ c.visual|floatformat:4 }}</td><td>{{ c.color|floatformat:4 }}</td><td>{{ c.shape|floatformat:4 }}</td><td>{{ c.total|floatformat:4 }}</td></tr>{% endfor %}</tbody></table></div>
+{% endif %}
 <small>Схемы построены заново по архивному снимку. Сохранённые ответы не меняются.</small>
 </details>

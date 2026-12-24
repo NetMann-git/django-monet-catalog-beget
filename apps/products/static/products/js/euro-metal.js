@@ -33,7 +33,83 @@
     return best>=6 && total>.38 && Math.hypot(x,y)>.43*total;
   }
 
-  window.euroMetal=(img,trace,legacy=false)=>{
+  // Resample the two rims in ellipse coordinates, retaining subpixel positions.
+  function rimProfile(img,o){
+    const n=1440,tau=2*Math.PI;
+    const canvas=document.createElement('canvas'),s=Math.min(1,1024/Math.max(img.naturalWidth,img.naturalHeight));
+    const w=canvas.width=Math.round(img.naturalWidth*s),h=canvas.height=Math.round(img.naturalHeight*s);
+    if(o.minor*s<70)return null;
+    const ctx=canvas.getContext('2d');
+    ctx.drawImage(img,0,0,w,h);
+    const px=ctx.getImageData(0,0,w,h).data;
+    const light=i=>(px[i]+2*px[i+1]+px[i+2])/4;
+    function sample(x,y){
+      if(x<0||y<0||x>=w-1||y>=h-1)return NaN;
+      const i=4*(Math.floor(x)+w*Math.floor(y)),j=i+4*w;
+      x%=1;y%=1;
+      return (1-y)*((1-x)*light(i)+x*light(i+4))+y*((1-x)*light(j)+x*light(j+4));
+    }
+    const a=Math.cos(o.angle),b=Math.sin(o.angle),outer=[],inner=[];
+    const row=new Float32Array(81);
+    for(let i=0;i<n;i++){
+      const u=o.r*Math.cos(tau*i/n),v=o.minor*Math.sin(tau*i/n);
+      const dx=u*a-v*b,dy=u*b+v*a;
+      for(let j=0;j<=80;j++){
+        const r=.87+j/400;
+        row[j]=sample((o.x+r*dx)*s-.5,(o.y+r*dy)*s-.5);
+      }
+      let g=12,l=9,p=0,q=0;
+      for(let j=8;j<=71;j++){
+        const edge=Math.min(100,Math.abs(row[j-4]-row[j+4]))-.85*Math.abs(j-52)+.25*(j-52);
+        if(edge>g){g=edge;p=.87+j/400;}
+        const lip=Math.min(row[j-8],row[j+8])-row[j]-.3*Math.abs(j-37);
+        if(j<=52 && lip>l){l=lip;q=.87+j/400;}
+      }
+      outer.push(p);inner.push(q);
+    }
+    function evaluate(edge,inside){
+      const at=i=>edge[(i+n)%n];
+      const profile=edge.map((_,i)=>{
+        let mid=0,left=0,right=0,m=0,k=0,j=0;
+        for(let d=-5;d<=5;d++)if(at(i+d)){mid+=at(i+d);m++;}
+        for(let d=45;d<=79;d+=2){
+          if(at(i-d)){left+=at(i-d);k++;}
+          if(at(i+d)){right+=at(i+d);j++;}
+        }
+        return m>=6 && k>=7 && j>=7 ? Math.max(0,Math.min(.055,(left/k+right/j)/2-mid/m-.002)) : 0;
+      });
+      const total=profile.reduce((a,b)=>a+b,0);
+      function harmonic(f){
+        let x=0,y=0;
+        for(let i=0;i<n;i++){x+=profile[i]*Math.cos(tau*f*i/n);y+=profile[i]*Math.sin(tau*f*i/n);}
+        return Math.hypot(x,y)/(total||1);
+      }
+      const power=harmonic(7),rival=Math.max(...[4,5,6,8,9,10,12].map(harmonic));
+      let peaks=[],quality=0;
+      for(let phase=0;phase<n/7;phase+=2){
+        const hits=[];
+        let sum=0;
+        for(let j=0;j<7;j++){
+          const i=Math.round(phase+j*n/7);
+          let best=0,pos=0;
+          for(let d=-13;d<=13;d++){
+            const t=(i+d+n)%n;
+            const score=(profile[(t+n-6)%n]+2*profile[t]+profile[(t+6)%n])/4;
+            if(score>best){best=score;pos=t;}
+          }
+          if(best>.011){hits.push(pos);sum+=Math.min(.028,best);}
+        }
+        if(sum>quality){quality=sum;peaks=hits;}
+      }
+      const count=edge.filter(Boolean).length;
+      const confirmed=count>n*.60 && (peaks.length>=6 || (peaks.length===5 && power>.54)) && power>.32 && power>rival*1.17 && quality>.077;
+      return {edge,inside,profile,peaks,power,rival,count,confirmed,
+        score:Number(confirmed)+power-rival+quality};
+    }
+    const first=evaluate(outer,false),second=evaluate(inner,true);
+    return second.score>first.score && second.count>n*.6 ? second : first;
+  }
+  window.euroMetal=(img,trace,legacy=false,dense=!legacy)=>{
     try {
       const improved=!legacy && window.euroRefined(img);
       const initial=improved || window.euroOutline(img);
@@ -118,6 +194,11 @@
           if(trace)Object.assign(trace,lip,{samples:trace.samples,innerLip:true});
         }
       }
+      const rim=dense && rimProfile(img,o);
+      if(rim){
+        cuts=rim.confirmed;
+        if(trace)Object.assign(trace,{dense:rim,edge:rim.edge,peaks:rim.peaks,innerLip:rim.inside});
+      }
       if(trace){
         const rgb=values=>values.length ? [0,1,2].map(k=>median(values.map(v=>v[k]))) : null;
         Object.assign(trace,{cuts,valid:center.length,core:rgb(coreRGB),rim:rgb(rimRGB)});
@@ -128,9 +209,18 @@
       const agreement=difference.filter(d=>Math.sign(gap)*d>.042).length/center.length;
       if(trace)Object.assign(trace,{gap,agreement,inner,outer,bimetal:Math.abs(gap)>.068 && agreement>.68 && Math.max(inner,outer)>.075});
       if(Math.abs(gap)>.068 && agreement>.68 && Math.max(inner,outer)>.075){
-        if(cuts) return empty;
+        if(cuts && !rim) return empty;
+        if(cuts && trace)trace.conflict=true;
         return gap>0 ? result('Биметалл · золотистый центр и светлое кольцо · вероятно, 2 евро',[200],.105)
                      : result('Биметалл · светлый центр и золотистое кольцо · вероятно, 1 евро',[100],.105);
+      }
+      if(rim && cuts){
+        const gold=Math.min(inner,outer)>.075 && Math.abs(gap)<.085;
+        const color=gold ? .042:0;
+        const form=gold ? .126:.075;
+        return {text:'Семь выемок по краю · вероятно, 20 центов',
+          shape:unit=>Number(unit)===20?form:0,
+          bonus:unit=>([10,20,50].includes(Number(unit))?color:0)+(Number(unit)===20?form:0)};
       }
       if(cuts) return result('Семь выемок по краю · вероятно, 20 центов',[20],.11);
       const red=median(center.concat(ring).map(x=>x[1]));

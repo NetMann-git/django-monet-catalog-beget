@@ -109,6 +109,13 @@ def save(uid, archive, output, index, summary):
                             return sum(e[side]['samples'] >= 185 if key == 'samples' else
                                        bool(e[side]['cuts' if key == 'false' else key]) for e in group)
                         stats.append(dict(title=title, old=hits('old'), new=hits('new'), n=len(group)))
+                if summary.get('edge'):
+                    for unit in (10,20,50):
+                        group = [e for e in geometry if int(e['unit']) == unit]
+                        if group:
+                            stats.append(dict(title=f'Семь выемок · {unit} ц.',
+                                old=sum(e['old']['cuts'] for e in group),
+                                new=sum(e['new']['cuts'] for e in group),n=len(group)))
                 summary['stats'] = stats
                 summary['measured'] = len(geometry)
             photos, faces = [], {}
@@ -126,7 +133,7 @@ def save(uid, archive, output, index, summary):
                 a, b = rank(before, target), rank(after, target)
                 image = f'p{i}'
                 out.writestr(image, source.read(row['file']))
-                photos.append(dict(image=image, positions=row.get("positions"), metal=row.get("metal",""), number=label['id'], expected=expected['id'],
+                photos.append(dict(image=image, candidates=row.get("candidates"), positions=row.get("positions"), metal=row.get("metal",""), number=label['id'], expected=expected['id'],
                                    first=expected['id'] if b == 1 else refs[after[0]]['id'],
                                    previous=expected['id'] if a == 1 else refs[before[0]]['id'],
                                    a=a, b=b, status='hit' if b == 1 else 'miss' if b == 6 else 'near',

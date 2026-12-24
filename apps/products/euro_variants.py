@@ -30,7 +30,7 @@ def checksum(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def face(path):
+def face(path, preserve=False):
     with Image.open(path) as src:
         rgba = ImageOps.exif_transpose(src).convert('RGBA')
     base = Image.new('RGB', rgba.size, 'white')
@@ -50,6 +50,21 @@ def face(path):
     coin = square.crop((320-radius, 320-radius, 320+radius, 320+radius))
     mask = Image.new('L', coin.size)
     ImageDraw.Draw(mask).ellipse((1,1,coin.width-2,coin.height-2), fill=255)
+    if preserve:
+        # Keep shallow notches open. Remove only white background reached
+        # from the outside, never flecks of reflected light on the portrait.
+        import math
+        points = []
+        for i in range(1440):
+            a = math.tau*i/1440
+            c, s = math.cos(a), math.sin(a)
+            for r in range(radius-1, int(radius*.925), -1):
+                x, y = int(radius+r*c), int(radius+r*s)
+                if min(coin.getpixel((x,y))) < 231:
+                    break
+            points.append((x,y))
+        mask = Image.new('L', coin.size)
+        ImageDraw.Draw(mask).polygon(points, fill=255)
     coin.putalpha(mask.filter(ImageFilter.GaussianBlur(1.2)))
     return coin
 
@@ -126,7 +141,7 @@ def create(uid, index, variants, limit, progress):
                 try:
                     if sample(path) != row['signature']:
                         raise ValueError
-                    coin = face(path)
+                    coin = face(path, str(row.get("unit")) == "20")
                 except (ValueError,OSError,Image.DecompressionBombError):
                     skipped += 1
                     continue

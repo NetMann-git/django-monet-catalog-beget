@@ -14,8 +14,8 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
   const legacy=mode==='old';
   const prepared = window.euroPrepare(img, canvas, legacy);
   const trace={};
-  const metal = window.euroMetal(img,trace,legacy);
-  const geometry={found:!!prepared.found, metal:!!trace.o, samples:trace.samples||0,
+  const metal = window.euroMetal(img,trace,legacy,!mode || mode==="373");
+  const geometry={directions:trace.dense?.count, power:trace.dense?.power, found:!!prepared.found, metal:!!trace.o, samples:trace.samples||0,
     cuts:!!trace.cuts, peaks:trace.peaks?.length??null, hint:metal.text,
     stretch:prepared.ellipse?(prepared.ellipse.r/prepared.ellipse.minor).toFixed(2):null};
   if(mode && !models)return geometry;
@@ -46,6 +46,11 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
     scores.sort((a,b) => b.rank - a.rank);
     if(compare) positions.push({initial:all.findIndex(p=>p.row.id===truth)+1,
       final:scores.findIndex(p=>p.row.id===truth)+1, total:all.length});
+    if(mode==='373')geometry.top=scores.slice(0,5).map(p=>{
+      const shape=metal.shape?.(p.row.unit)??(trace.cuts && !trace.bimetal ? p.material : 0);
+      return {id:p.row.id,unit:p.row.unit,visual:p.score+p.adjustment,
+        color:p.material-shape,shape,total:p.rank};
+    });
     return scores.slice(0,5).map(p => p.row.id);
   });
   if(mode)return [geometry,ranked[0],positions[0]];

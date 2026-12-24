@@ -44,7 +44,9 @@ def main():
               const fit=euroRefined(img);
               if(!fit || Math.abs(fit.minor/fit.r-.86)>.025 || Math.abs(fit.r-225)>6)throw Error("Ellipse");
               const trace={};const m=euroMetal(img,trace);
-              return [m.text,[1,2,5,10,20,50,100,200].filter(n=>m.bonus(n)>0),Boolean(trace.cuts),trace.peaks?.length,Boolean(trace.innerLip)];
+              if(trace.dense?.profile.length!==1440)throw Error("Missing edge profile");
+              if(Math.abs(cuts)===7 && !(m.bonus(20)>m.bonus(10) && m.bonus(20)>m.bonus(50)))throw Error("Denomination");
+              return [m.text,[1,2,5,10,20,50,100,200].filter(n=>m.bonus(n)>0 && m.bonus(n)===Math.max(...[1,2,5,10,20,50,100,200].map(k=>m.bonus(k)))),Boolean(trace.cuts),trace.peaks?.length,Boolean(trace.innerLip)];
             }""", [color, center, cuts])
             print(result)
             assert result[1] == expected, expected

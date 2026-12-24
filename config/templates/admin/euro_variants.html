@@ -19,7 +19,8 @@
 <form method="post" style="margin-top:12px">{% csrf_token %}<input type="hidden" name="token" value="{{ catalog.token }}">
 <button name="action" value="catalog_train" class="button" style="padding:10px;background:#126554;color:white">Обучить на вариантах каталога</button>
 <button name="action" value="catalog_metal" class="button" style="padding:10px;margin-top:8px">Сравнить с анализом металла и без него</button>
-<button name="action" value="catalog_contour" class="button" style="padding:10px;margin-top:8px">Сравнить старое и новое определение контура</button></form>
+<button name="action" value="catalog_contour" class="button" style="padding:10px;margin-top:8px">Сравнить старое и новое определение контура</button>
+<button name="action" value="catalog_edge" class="button" style="padding:10px;margin-top:8px">Сравнить край и выемки · 372 → 373</button></form>
 <p>Сравнение на контрольной части сохранённого набора. Одна модель, без обучения и без подсказки номинала.</p>
 {% else %}<p>Для обучения нужны два учебных эталона и один контрольный. Проверьте индекс и наличие фотографий.</p>{% endif %}
 {% endif %}

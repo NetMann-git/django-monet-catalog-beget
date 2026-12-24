@@ -17,7 +17,7 @@
     if(trace?.edge){
       trace.edge.forEach((v,i)=>{
         if(!v)return;
-        const t=i*Math.PI/105, u=r*v*Math.cos(t), w=minor*v*Math.sin(t);
+        const t=i*2*Math.PI/trace.edge.length, u=r*v*Math.cos(t), w=minor*v*Math.sin(t);
         if(trace.peaks.includes(i)){
           circle(u,w,13,'#451529');circle(u,w,9,'#ffb039');
         } else circle(u,w,3,'#0834c7');
@@ -35,8 +35,8 @@
     const img=new Image();
     img.src=box.dataset.source;
     await img.decode();
-    const legacy=!!box.dataset.legacy;
-    const trace={}, metal=window.euroMetal(img,trace,legacy);
+    const legacy=box.dataset.legacy==='371';
+    const trace={}, metal=window.euroMetal(img,trace,legacy,box.dataset.current==="373");
     const fixed=document.createElement('canvas');
     fixed.width=fixed.height=240;
     const prepared=window.euroPrepare(img,fixed,legacy);
@@ -77,6 +77,29 @@
       }
       field('Биметалл',trace.bimetal==null ? 'Недостаточно цветовых измерений' :
         (trace.bimetal?'Есть признаки':'Не подтверждён')+' · разница желтизны '+trace.gap.toFixed(3)+' · согласие '+Math.round(100*trace.agreement)+'%');
+    }
+    if(trace.dense){
+      const d=trace.dense;
+      if(trace.conflict)field('Противоречие','Приоритет отдан биметаллу. Бонус за выемки отключён.');
+      field('Профиль',d.count+' из 1440 направлений · '+(d.inside?'внутренний ободок':'внешняя граница'));
+      field('Периодичность','Семь повторов '+d.power.toFixed(3)+' · сильнейшая другая частота '+d.rival.toFixed(3));
+      const plot=document.createElement('canvas');
+      plot.width=960;plot.height=160;
+      plot.style.cssText='width:100%;display:block;background:#edf5fa;border-radius:8px';
+      plot.setAttribute('role','img');
+      plot.setAttribute('aria-label','Профиль углублений по окружности. Совпадений '+d.peaks.length+' из семи');
+      const ctx=plot.getContext('2d');
+      ctx.strokeStyle='#aac1d2';
+      for(let x=0;x<=960;x+=120)ctx.strokeRect(x,0,1,160);
+      ctx.beginPath();
+      d.profile.forEach((v,i)=>ctx.lineTo(i/1.5,150-v*2450));
+      ctx.lineWidth=2;ctx.strokeStyle='#006886';ctx.stroke();
+      for(const i of d.peaks){
+        ctx.beginPath();ctx.fillStyle='#bd4c00';ctx.arc(i/1.5,150-d.profile[i]*2450,6,0,2*Math.PI);ctx.fill();
+      }
+      const caption=document.createElement('p');
+      caption.textContent='Глубина выемок от 0° до 360° · деление 45°. Оранжевые точки — совпадения с шагом 360° / 7.';
+      dl.after(plot,caption);
     }
     const units=[1,2,5,10,20,50,100,200].filter(n=>metal.bonus(n)>0);
     const guess=units.length ? metal.text : 'Номинал не определён';

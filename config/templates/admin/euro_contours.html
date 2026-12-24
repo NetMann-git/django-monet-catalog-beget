@@ -1,16 +1,16 @@
 <h3>Контур на всём наборе · {{ job.measured }} фото</h3>
-<p>371 — после коррекции фона. 372 — исходное фото. Обнаружение эллипса не гарантирует точность границы. Проверьте наложение в галерее.</p>
+<p>{% if job.edge %}Обе версии используют один исходный снимок. В 373 дополнительно проверяем 1440 направлений по внешнему краю и внутреннему ободку. Для 10 и 50 центов отметка семи выемок означает ошибку.{% else %}371 — после коррекции фона. 372 — исходное фото.{% endif %} Обнаружение эллипса не гарантирует точность границы. Проверьте наложение в галерее.</p>
 <div style="overflow:auto"><table style="width:100%">
-<thead><tr><th>Измерение</th><th>371</th><th>372</th></tr></thead>
+<thead><tr><th>Измерение</th>{% if job.edge %}<th>372</th><th>373</th>{% else %}<th>371</th><th>372</th>{% endif %}</tr></thead>
 <tbody>{% for s in job.stats %}<tr><th>{{ s.title }}</th><td>{{ s.old }} / {{ s.n }}</td><td>{{ s.new }} / {{ s.n }}</td></tr>{% endfor %}</tbody>
 </table></div>
 <details style="margin:15px 0"><summary style="cursor:pointer">Все измерения · {{ job.measured }} фото</summary>
 <p>Для каждой версии указаны растяжение малой оси, число измеренных направлений из 210, совпадения выемок из 7 и вывод по металлу. Прочерк означает отсутствие оценки.</p>
 <div style="overflow:auto;max-height:420px"><table>
-<thead><tr><th>Фото</th><th>371</th><th>372</th></tr></thead><tbody>
+<thead><tr><th>Фото</th>{% if job.edge %}<th>372</th><th>373</th>{% else %}<th>371</th><th>372</th>{% endif %}</tr></thead><tbody>
 {% for g in geometry %}<tr><th>№{{ g.number }} · {{ g.unit }} ц.<br>{% if g.control %}Контроль{% else %}Геометрия{% endif %}</th>
 <td>×{{ g.old.stretch|default:"—" }} · {{ g.old.samples }}/210 · {{ g.old.peaks|default_if_none:"—" }}/7<br>{{ g.old.hint }}</td>
-<td>×{{ g.new.stretch|default:"—" }} · {{ g.new.samples }}/210 · {{ g.new.peaks|default_if_none:"—" }}/7<br>{{ g.new.hint }}</td></tr>{% endfor %}
+<td>×{{ g.new.stretch|default:"—" }} · {{ g.new.samples }}/210 · {{ g.new.peaks|default_if_none:"—" }}/7<br>{{ g.new.hint }}{% if job.edge %}<br>{% if g.new.directions != None %}Профиль {{ g.new.directions }}/1440 · гармоника 7 {{ g.new.power|floatformat:3 }}{% else %}Нет уточнения{% endif %}{% endif %}</td></tr>{% endfor %}
 </tbody></table></div></details>
 <h3>Точность на контроле · {{ job.control_count }} фото</h3>
 <p>Одна модель, анализ металла включён в обеих версиях. Обучение не запускалось.</p>

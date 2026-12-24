@@ -148,6 +148,8 @@ def run(args):
     with ZipFile(args.archive) as z, sync_playwright() as pw:
         refs, train, test, duplicates = split(z, json.loads(index), args.check_only, args.catalog)
         geometry = []
+        edge = args.compare_edge
+        before_mode, after_mode = ('372','373') if edge else ('old','new')
         if args.compare_contour:
             args.compare_metal = True
             extra = train
@@ -174,13 +176,17 @@ def run(args):
         if args.compare_contour:
             for name, target in extra:
                 geometry.append(dict(file=name, control=False, unit=refs[target]['unit'],
-                    old=measure(name,target,mode='old'), new=measure(name,target,raw=True,mode='new')))
+                    old=measure(name,target,raw=edge,mode=before_mode), new=measure(name,target,raw=True,mode=after_mode)))
         for name, target in test:
             if args.compare_contour:
-                a,old,pos_a = measure(name,target,[model],mode='old')
-                b,new,pos_b = measure(name,target,[model],raw=True,mode='new')
+                a,old,pos_a = measure(name,target,[model],raw=edge,mode=before_mode)
+                b,new,pos_b = measure(name,target,[model],raw=True,mode=after_mode)
+                candidates = b.pop('top', [])
+                for item in candidates:
+                    ref = refs[item['id']]
+                    item.update(name=ref['name'],title=ref['title'],correct=item['id']==target)
                 geometry.append(dict(file=name,control=True,unit=refs[target]['unit'],old=a,new=b))
-                details.append(dict(file=name,target=target,raw=old,before=new,after=new,
+                details.append(dict(file=name,target=target,raw=old,before=new,after=new,candidates=candidates,
                                     metal=b['hint'],positions=[pos_a,pos_b]))
                 continue
             if args.compare_metal:
@@ -196,7 +202,7 @@ def run(args):
              'Все номиналы, без OCR. Правильный эталон среди первых вариантов.']
     lines.append('Металл и край · выключено → включено' if args.compare_metal else 'Подготовка фото · одна модель · архив → исправленный фон')
     if args.compare_contour:
-        lines[-1] = f'Контур 371 → 372 · геометрия {len(geometry)} фото · точность только на контроле'
+        lines[-1] = ('Край 372 → 373' if edge else 'Контур 371 → 372') + f' · геометрия {len(geometry)} фото · точность только на контроле'
     n = len(test)
     for k in (1, 5):
         a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('raw', 'before')]
@@ -240,6 +246,7 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compare-edge', action='store_true')
     parser.add_argument('--compare-contour', action='store_true')
     parser.add_argument('--compare-metal', action='store_true', help='Сравнение без переобучения на контрольных фото')
     parser.add_argument('--catalog', action='store_true', help='Только синтетическая выборка шага 369')
@@ -250,6 +257,10 @@ if __name__ == '__main__':
     parser.add_argument('--browser', help='Путь к установленному Chromium или Edge')
     try:
         args = parser.parse_args()
+        if args.compare_edge:
+            if args.compare_contour:
+                parser.error('Выберите одно сравнение')
+            args.compare_contour = True
         if args.compare_contour and (not args.catalog or args.check_only or args.compare_metal):
             parser.error('Для сравнения контуров используйте --catalog --compare-contour')
         run(args)
