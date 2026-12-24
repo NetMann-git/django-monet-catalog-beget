@@ -328,11 +328,13 @@
       available?'Сравнение рисунка без нейросети':'Модель не загружена. Работает сравнение рисунка.';
     status.textContent='Ищем похожие рисунки…';
     try {
+      let ellipse;
       const queries=[];
       const preview=document.querySelector('#ev-result');
       preview.hidden=true;
       try {
         const prepared=window.euroPrepare(img, preview.querySelector('canvas'));
+        ellipse=prepared.ellipse;
         preview.querySelector('p').textContent=prepared.hint;
         preview.hidden=false;
         if(prepared.found) queries.push(...scan(prepared.image));
@@ -387,6 +389,11 @@
       }
       rankDenominations(scores,geo);
       scores.sort((a,b)=>b.rank-a.rank);
+      if(ellipse && window.euroRegister){
+        status.textContent='Совмещаем фото с эталонами…';
+        await window.euroRegister(img,ellipse,scores,undefined,false,()=>ticket===version);
+        if(ticket!==version)return;
+      }
       verdict.textContent=confidence(scores);
       status.textContent='Проверено эталонов: '+pool.length+'. Нажмите на вариант для сравнения.';
       if(Object.values(hints).some(Boolean)) {

@@ -13,7 +13,8 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
   canvas.width = canvas.height = size;
   const legacy=mode==='old';
   const prepared = window.euroPrepare(img, canvas, legacy);
-  const joint=mode==='joint' || !mode ? window.euroJoint(img) : null;
+  const registration=mode==='register' || mode==='audit';
+  const joint=registration || mode==='joint' || !mode ? window.euroJoint(img) : null;
   const trace=joint?.fine||{};
   const metal = joint || window.euroMetal(img,trace,legacy,!mode || mode==="373");
   const geometry={directions:trace.dense?.count, power:trace.dense?.power, found:!!prepared.found, metal:!!trace.o, samples:trace.samples||0,
@@ -40,7 +41,7 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
   }
 
   const positions=[];
-  const ranked = models.map((weights,pass) => {
+  const ranked = await Promise.all(models.map(async (weights,pass) => {
     const method=triple?methods[pass]:metal;
     Object.assign(network, weights);
     const all = pairs.map(item => {
@@ -56,6 +57,14 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
     }
     if(method===joint && !(compare && !mode && pass===0))rankDenominations(scores,joint);
     scores.sort((a,b) => b.rank - a.rank);
+    if(registration){
+      const ids=()=>scores.slice(0,5).map(p=>p.row.id);
+      const position=()=>scores.findIndex(p=>p.row.id===truth)+1;
+      const before=ids(),old=position();
+      const matches=await window.euroRegister(img,prepared.ellipse,scores,
+        row=>window.referenceData(row.id),mode==='register');
+      return {before,after:ids(),old,place:position(),matches};
+    }
     if(compare) positions.push({initial:all.findIndex(p=>p.row.id===truth)+1,
       final:scores.findIndex(p=>p.row.id===truth)+1, total:all.length});
     if(triple){
@@ -76,7 +85,8 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
         color:p.material-shape,shape,total:p.rank};
     });
     return scores.slice(0,5).map(p => p.row.id);
-  });
+  }));
+  if(registration)return ranked[0];
   if(triple)return [measurements,ranked,positions,{coarse:joint.coarse,fine:joint.fine,
     ellipse:prepared.ellipse,hint:prepared.hint,fixed:canvas.toDataURL('image/png')}];
   if(mode)return [geometry,ranked[0],positions[0]];

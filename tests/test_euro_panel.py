@@ -260,6 +260,8 @@ class PanelTests(TestCase):
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_edge',None,None,'saved'))
             self.client.post(self.url,dict(action='catalog_joint',token='saved'),**self.local)
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_joint',None,None,'saved'))
+            self.client.post(self.url,dict(action='catalog_register',token='saved'),**self.local)
+            self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_register',None,None,'saved'))
         self.assertEqual(self.client.get(self.url,dict(variant='1')).status_code,403)
 
     def test_catalog_dataset(self):

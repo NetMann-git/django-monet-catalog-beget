@@ -1,4 +1,5 @@
 """Private, immutable snapshots of completed local checks."""
+import base64
 import hashlib
 import io
 import json
@@ -91,6 +92,14 @@ def save(uid, archive, output, index, summary):
                 out.writestr('report.json', json.dumps(data, ensure_ascii=False), compress_type=8)
             labels = {row['file']: row for row in json.loads(source.read('labels.json'))}
             geometry = data.get('geometry', [])
+            if summary.get('registration'):
+                if not geometry or len(geometry)+summary['repeats'] != summary['count']:
+                    raise CommandError('Проверены не все снимки.')
+                summary.update(measured=len(geometry),complete=sum(g['success']==g['attempted'] and
+                    g['attempted']>=2 for g in geometry),changed=sum(g['changed'] for g in geometry))
+                for g in geometry:
+                    g['number']=labels[g['file']]['id']
+                geometry.sort(key=lambda g:int(g['number']))
             if summary.get('contour'):
                 if not geometry or len(geometry) + summary['repeats'] != summary['count']:
                     raise CommandError('Несовпадение числа проверенных контуров.')
@@ -134,7 +143,15 @@ def save(uid, archive, output, index, summary):
                 a, b = rank(before, target), rank(after, target)
                 image = f'p{i}'
                 out.writestr(image, source.read(row['file']))
-                photos.append(dict(image=image, versions=row.get("versions"), saved=row.get("saved"), candidates=row.get("candidates"), positions=row.get("positions"), metal=row.get("metal",""), number=label['id'], expected=expected['id'],
+                registration = row.get('registration')
+                if registration:
+                    for j,match in enumerate(registration['matches']):
+                        for k,field in enumerate(('aligned','reference','map')):
+                            if field in match:
+                                key=f'a{i*24+j*3+k}'
+                                out.writestr(key,base64.b64decode(match[field],validate=True))
+                                match[field]=key
+                photos.append(dict(image=image, registration=registration, versions=row.get("versions"), saved=row.get("saved"), candidates=row.get("candidates"), positions=row.get("positions"), metal=row.get("metal",""), number=label['id'], expected=expected['id'],
                                    first=expected['id'] if b == 1 else refs[after[0]]['id'],
                                    previous=expected['id'] if a == 1 else refs[before[0]]['id'],
                                    a=a, b=b, status='hit' if b == 1 else 'miss' if b == 6 else 'near',
@@ -156,7 +173,7 @@ def selected_file(uid, run):
 
 
 def image(uid, run, name, prepared=False):
-    if not re.fullmatch('[rp][0-9]{1,6}', name):
+    if not re.fullmatch('[rpa][0-9]{1,6}', name):
         raise Http404
     try:
         with ZipFile(selected_file(uid, run)) as z:
@@ -189,7 +206,7 @@ def gallery(uid, params):
     with ZipFile(selected_file(uid, run)) as z:
         current = json.loads(z.read('summary'))
         items = json.loads(z.read('gallery'))
-    if current.get('trained'):
+    if current.get('trained') or current.get('registration'):
         current['corrected'] = sum(r['a'] != 1 and r['b'] == 1 for r in items['photos'])
         current['lost'] = sum(r['a'] == 1 and r['b'] != 1 for r in items['photos'])
         current['unchanged'] = len(items['photos']) - current['corrected'] - current['lost']

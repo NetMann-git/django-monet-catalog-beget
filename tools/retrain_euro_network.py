@@ -1,5 +1,6 @@
 """Offline fine-tuning of the MOONeta pair classifier from a trusted step 362 export."""
 import argparse
+from urllib.parse import unquote
 import base64
 import hashlib
 import io
@@ -126,6 +127,7 @@ def prepare(page, model, refs):
     page.evaluate('m => {window.euroWeights=m}', model)
     page.add_script_tag(content=(JS / 'euro-capture.js').read_text('utf8'))
     page.add_script_tag(content=(JS / 'euro-metal.js').read_text('utf8'))
+    page.add_script_tag(content=(JS / 'euro-register.js').read_text('utf8'))
     code = (JS / 'euro-match.js').read_text('utf8')
     marker = '  function confidence(scores)'
     normalization = 'for(let j=0;j<inputs.length;j++)'
@@ -150,7 +152,7 @@ def run(args):
         geometry = []
         edge = args.compare_edge
         before_mode, after_mode = ('372','373') if edge else ('old','new')
-        if args.compare_contour:
+        if args.compare_contour or args.compare_register:
             args.compare_metal = True
             extra = train
         if args.compare_metal:
@@ -159,6 +161,23 @@ def run(args):
         browser = pw.chromium.launch(executable_path=args.browser)
         page = browser.new_page(offline=True)
         prepare(page, model, refs)
+        if args.compare_register:
+            root = args.index.resolve().parent
+            def reference_data(number):
+                url = refs[number]['url']
+                if not url.startswith('/media/'):
+                    return ''
+                path = (root / unquote(url[7:])).resolve()
+                if not path.is_relative_to(root) or path.suffix.lower() not in ('.png','.jpg','.jpeg','.webp'):
+                    return ''
+                try:
+                    if path.stat().st_size > 16000000:
+                        return ''
+                    fmt = {'.png':'png','.webp':'webp'}.get(path.suffix.lower(),'jpeg')
+                    return 'data:image/'+fmt+';base64,'+base64.b64encode(path.read_bytes()).decode()
+                except OSError:
+                    return ''
+            page.expose_function('referenceData',reference_data)
 
         def measure(name, target, weights=None, raw=False, mode=None):
             print(name, flush=True)
@@ -181,7 +200,25 @@ def run(args):
                     continue
                 geometry.append(dict(file=name, control=False, unit=refs[target]['unit'],
                     old=measure(name,target,raw=edge,mode=before_mode), new=measure(name,target,raw=True,mode=after_mode)))
+        if args.compare_register:
+            for name,target in extra:
+                result = measure(name,target,[model],raw=True,mode='audit')
+                matches = result.pop('matches')
+                geometry.append(dict(file=name,control=False,attempted=len(matches),
+                    success=sum('similarity' in m for m in matches), changed=result['before'][0]!=result['after'][0]))
         for name, target in test:
+            if args.compare_register:
+                result = measure(name,target,[model],raw=True,mode='register')
+                matches = result['matches']
+                for match in matches:
+                    ref = refs[match['id']]
+                    match.update(title=ref['title'],country=ref['name'],correct=match['id']==target,
+                                 total=match['base']+match['bonus'])
+                geometry.append(dict(file=name,control=True,attempted=len(matches),
+                    success=sum('similarity' in m for m in matches),changed=result['before'][0]!=result['after'][0]))
+                details.append(dict(file=name,target=target,raw=result['before'],before=result['after'],
+                    after=result['after'],registration=result))
+                continue
             if args.compare_joint:
                 versions,orders,positions,saved = measure(name,target,[model]*3,raw=True,mode='joint')
                 for i, entry in enumerate(versions):
@@ -229,6 +266,8 @@ def run(args):
         lines[-1] = ('Край 372 → 373' if edge else 'Контур 371 → 372') + f' · геометрия {len(geometry)} фото · точность только на контроле'
     if args.compare_joint:
         lines[-1] = 'Совместная оценка 372 → 373 → 374. Итоговые изменения относительно 372.'
+    if args.compare_register:
+        lines[-1] = 'Совмещение 374 → 375 · весь набор, точность только на контроле'
     n = len(test)
     for k in (1, 5):
         a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('raw', 'before')]
@@ -276,6 +315,7 @@ def run(args):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compare-register', action='store_true')
     parser.add_argument('--compare-joint', action='store_true')
     parser.add_argument('--compare-edge', action='store_true')
     parser.add_argument('--compare-contour', action='store_true')
@@ -288,6 +328,9 @@ if __name__ == '__main__':
     parser.add_argument('--browser', help='Путь к установленному Chromium или Edge')
     try:
         args = parser.parse_args()
+        if args.compare_register and (not args.catalog or args.check_only or args.compare_metal or
+                                      args.compare_joint or args.compare_edge or args.compare_contour):
+            parser.error('Используйте --catalog --compare-register')
         if args.compare_joint:
             if args.compare_edge:
                 parser.error('Выберите одно сравнение')

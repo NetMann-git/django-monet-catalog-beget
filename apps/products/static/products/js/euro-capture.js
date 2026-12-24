@@ -108,6 +108,7 @@
     if(r>160 || r<34 || minor<r*.56)return null;
     return {x,y,r,minor,angle:.5*Math.atan2(-2*b,d-a)};
   }
+  window.euroFitRim=fit;
   function detect(canvas) {
     const w=canvas.width,h=canvas.height;
     const px=canvas.getContext('2d').getImageData(0,0,w,h).data;

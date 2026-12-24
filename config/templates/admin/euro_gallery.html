@@ -21,12 +21,18 @@
 .eg .eg-diag dd,.eg .eg-diag dt{margin:0;padding:0;overflow-wrap:anywhere}
 .eg .eg-diag i{display:inline-block;width:16px;height:16px;border:1px solid #888;border-radius:50%;vertical-align:middle;margin-right:6px}
 .eg .eg-diag figcaption{font-size:13px}
+.eg-reg .eg-choice{width:100%;min-width:0}.eg-reg label{min-width:0;grid-template-columns:minmax(0,1fr)}
+.eg-reg .eg-four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.eg-blend{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);align-items:center;gap:18px}
+.eg-stack{display:grid}.eg .eg-stack img{grid-area:1/1;max-width:320px;cursor:default;margin:0}
+.eg-blend input{width:100%;accent-color:#147e73}
+@media(max-width:650px){.eg-reg .eg-four{grid-template-columns:repeat(2,minmax(0,1fr))}.eg-reg .eg-four figure:first-child{grid-column:auto}.eg-blend{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="eg">
 <h2>Галерея результатов</h2>
 <form method="get">
 <input type="hidden" name="run" value="{{ job.run }}">
-<label>{% if job.joint %}Алгоритм 374{% elif job.edge %}Алгоритм 373{% elif job.contour %}Алгоритм 372{% elif job.metal %}С анализом{% elif job.trained %}После обучения{% else %}После обработки{% endif %}<select name="status"><option value="">Все ответы</option>{% for k,v in states %}<option value="{{ k }}" {% if filters.status == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
+<label>{% if job.registration %}Алгоритм 375{% elif job.joint %}Алгоритм 374{% elif job.edge %}Алгоритм 373{% elif job.contour %}Алгоритм 372{% elif job.metal %}С анализом{% elif job.trained %}После обучения{% else %}После обработки{% endif %}<select name="status"><option value="">Все ответы</option>{% for k,v in states %}<option value="{{ k }}" {% if filters.status == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
 <label>Место в пятёрке<select name="change"><option value="">Все изменения</option>{% for k,v in changes %}<option value="{{ k }}" {% if filters.change == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
 <label>Страна<select name="country"><option value="">Все страны</option>{% for c in countries %}<option {% if filters.country == c %}selected{% endif %}>{{ c }}</option>{% endfor %}</select></label>
 <label>Номинал<select name="unit"><option value="">Все номиналы</option>{% for k,v in units %}<option value="{{ k }}" {% if filters.unit == k %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
@@ -37,16 +43,16 @@
 <article>
 <header><b>Фото №{{ row.number }} · {{ row.expected.country }} · {{ row.expected.label }}</b>
 <strong class="{{ row.status }}">{% if row.b == 1 %}Верно с первого места{% elif row.b == 6 %}Вне пятёрки{% else %}В пятёрке · место {{ row.b }}{% endif %}</strong></header>
-<p>Место эталона до и после {% if job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}коррекции фона{% endif %} &nbsp; <b>{% if row.a == 6 %}вне пятёрки{% else %}{{ row.a }}{% endif %} → {% if row.b == 6 %}вне пятёрки{% else %}{{ row.b }}{% endif %}</b>
+<p>Место эталона до и после {% if job.registration %}совмещения (374 → 375){% elif job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}коррекции фона{% endif %} &nbsp; <b>{% if row.a == 6 %}вне пятёрки{% else %}{{ row.a }}{% endif %} → {% if row.b == 6 %}вне пятёрки{% else %}{{ row.b }}{% endif %}</b>
 {% if row.change == 'up' %} · Улучшилось{% elif row.change == 'down' %} · Ухудшилось{% endif %}</p>
 {% if row.metal %}<p>{{ row.metal }}</p>{% endif %}
 <div class="eg-grid">
 <figure><b>Снимок</b>{% include 'admin/euro_image.html' with img=row.image alt='Снимок монеты' %}</figure>
-<figure><b>Первый ответ после {% if job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}обработки{% endif %}</b>{% include 'admin/euro_image.html' with img=row.first.image alt=row.first.title %}{{ row.first.country }} · {{ row.first.title }}</figure>
+<figure><b>Первый ответ после {% if job.registration %}совмещения (374 → 375){% elif job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}обработки{% endif %}</b>{% include 'admin/euro_image.html' with img=row.first.image alt=row.first.title %}{{ row.first.country }} · {{ row.first.title }}</figure>
 <figure><b>Правильный эталон</b>{% include 'admin/euro_image.html' with img=row.expected.image alt=row.expected.title %}{{ row.expected.country }} · {{ row.expected.title }}</figure>
 </div>
-{% if row.first != row.previous %}<details><summary>Первый ответ до {% if job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}обработки{% endif %} · {{ row.previous.country }} · {{ row.previous.title }}</summary>{% include 'admin/euro_image.html' with img=row.previous.image alt=row.previous.title %}</details>{% endif %}
-{% include 'admin/euro_diagnostics.html' %}
+{% if row.first != row.previous %}<details><summary>Первый ответ до {% if job.registration %}совмещения (374 → 375){% elif job.joint %}уточнения номинала (372 → 374){% elif job.edge %}уточнения края{% elif job.contour %}изменения контура{% elif job.metal %}анализа металла{% elif job.trained %}обучения{% else %}обработки{% endif %} · {{ row.previous.country }} · {{ row.previous.title }}</summary>{% include 'admin/euro_image.html' with img=row.previous.image alt=row.previous.title %}</details>{% endif %}
+{% if job.registration %}{% include 'admin/euro_registration.html' %}{% else %}{% include 'admin/euro_diagnostics.html' %}{% endif %}
 </article>
 {% empty %}<p>Подходящих снимков нет. Измените фильтры.</p>{% endfor %}
 {% if page.has_other_pages %}<nav>{% if page.has_previous %}<a href="?{{ query }}&amp;page={{ page.previous_page_number }}">← Назад</a>{% endif %} {{ page.number }} из {{ page.paginator.num_pages }} {% if page.has_next %}<a href="?{{ query }}&amp;page={{ page.next_page_number }}">Далее →</a>{% endif %}</nav>{% endif %}
@@ -57,6 +63,18 @@
 <dialog id="eg-zoom"><form method="dialog"><button class="button">Закрыть</button></form><img alt=""></dialog>
 <script>
 (() => {
+ for(const block of document.querySelectorAll('.eg-reg')){
+   const select=block.querySelector('.eg-choice');
+   const pairs=block.querySelectorAll('.eg-pair');
+   if(select)select.onchange=()=>pairs.forEach((pair,i)=>pair.hidden=i!==select.selectedIndex);
+   for(const pair of pairs){
+     const input=pair.querySelector('input[type=range]');
+     if(input)input.oninput=()=>{
+       pair.querySelector('.eg-stack img:last-child').style.opacity=input.value/100;
+       pair.querySelector('output').textContent=input.value+'%';
+     };
+   }
+ }
  const dialog=document.getElementById('eg-zoom'), large=dialog.querySelector('img');
  if(!dialog.showModal)return;
  document.querySelectorAll('.eg a[data-zoom]').forEach(a=>a.onclick=e=>{

@@ -20,18 +20,26 @@
 {% if job.rows %}
 <h2>История проверок</h2>
 <form method="get"><select style="max-width:100%" name="run" aria-label="История проверок">
-{% for h in history %}<option value="{{ h.run }}" {% if job.run == h.run %}selected{% endif %}>{{ h.date }} · {% if h.joint %}Номинал · 372 / 373 / 374{% elif h.edge %}Край 372 → 373{% elif h.contour %}Контур 371 → 372{% elif h.metal %}Металл и край{% elif h.synthetic %}Каталог{% elif h.trained %}Обучение{% else %}Проверка{% endif %} · фото {{ h.count }} · Топ-1 {{ h.rows.0.after }}</option>{% endfor %}</select>
+{% for h in history %}<option value="{{ h.run }}" {% if job.run == h.run %}selected{% endif %}>{{ h.date }} · {% if h.registration %}Совмещение · 374 → 375{% elif h.joint %}Номинал · 372 / 373 / 374{% elif h.edge %}Край 372 → 373{% elif h.contour %}Контур 371 → 372{% elif h.metal %}Металл и край{% elif h.synthetic %}Каталог{% elif h.trained %}Обучение{% else %}Проверка{% endif %} · фото {{ h.count }} · Топ-1 {{ h.rows.0.after }}</option>{% endfor %}</select>
 <button class="button">Открыть</button></form>
-<h2>{% if job.joint %}Номинал · 372 / 373 / 374{% elif job.edge %}Край 372 → 373{% elif job.contour %}Контур 371 → 372{% elif job.metal %}Металл и край{% elif job.synthetic %}Обучение на каталоге{% elif job.trained %}Переобучение{% else %}Проверка фона{% endif %} · {{ job.date }}</h2>
+<h2>{% if job.registration %}Совмещение · 374 → 375{% elif job.joint %}Номинал · 372 / 373 / 374{% elif job.edge %}Край 372 → 373{% elif job.contour %}Контур 371 → 372{% elif job.metal %}Металл и край{% elif job.synthetic %}Обучение на каталоге{% elif job.trained %}Переобучение{% else %}Проверка фона{% endif %} · {{ job.date }}</h2>
 {% if job.synthetic %}<p class="errornote">Проверка на искусственных снимках. Результат не оценивает точность на фото с телефона. Базовая модель могла видеть исходные эталоны.</p>{% endif %}
-{% if job.contour %}{% include 'admin/euro_contours.html' %}{% elif job.metal %}<p>Сравниваем только контрольные снимки. Первые две строки оценивают совпадение эталона, третья — номинал независимо от страны и рисунка.</p>{% endif %}
+{% if job.registration %}
+<h3>Сравнение с эталонами · {{ job.measured }} снимков</h3>
+<p>Полный комплект кандидатов обработан для {{ job.complete }} из {{ job.measured }} снимков. Первый ответ изменился на {{ job.changed }} снимках.</p>
+<details><summary>Все снимки · доступность эталонов</summary><div style="overflow:auto;max-height:300px">
+<table><tr><th>Фото</th><th>Группа</th><th>Совмещено</th><th>Первый ответ</th></tr>
+{% for g in geometry %}<tr><td>№{{ g.number }}</td><td>{% if g.control %}Контроль{% else %}Вне контроля{% endif %}</td><td>{{ g.success }} / {{ g.attempted }}</td><td>{% if g.changed %}Изменился{% else %}Прежний{% endif %}</td></tr>{% endfor %}</table></div></details>
+<h3>Точность только на контроле · {{ job.control_count }} снимков</h3>
+<p>Исправлено — {{ job.corrected }} · новых ошибок — {{ job.lost }} · без изменения правильности первого ответа — {{ job.unchanged }}.</p>
+{% elif job.contour %}{% include 'admin/euro_contours.html' %}{% elif job.metal %}<p>Сравниваем только контрольные снимки. Первые две строки оценивают совпадение эталона, третья — номинал независимо от страны и рисунка.</p>{% endif %}
 <p>Всего фото — {{ job.count }} · Эталонов в контроле — {{ job.types }} · Исключено повторов — {{ job.repeats }}</p>
 {% if job.trained %}
 <p><strong>Обучение — {{ job.train_count }} фото (эталонов — {{ job.train_types }}). Контроль — {{ job.control_count }} фото.</strong></p>
 <p>Обе модели проверены на одних и тех же контрольных снимках с исправленным фоном. Эти снимки не использовались для переобучения.</p>
 {% endif %}
 <div style="overflow:auto"><table style="width:100%">
-<thead><tr><th>Правильный ответ</th>{% if job.contour %}{% if job.edge %}<th>372</th><th>373</th>{% if job.joint %}<th>374</th>{% endif %}{% else %}<th>371</th><th>372</th>{% endif %}{% elif job.metal %}<th>Без анализа</th><th>С анализом</th>{% elif job.trained %}<th>До обучения</th><th>После обучения</th>{% else %}<th>До обработки</th><th>После обработки</th>{% endif %}<th>Изменение{% if job.joint %} к 372{% endif %}</th></tr></thead>
+<thead><tr><th>Правильный ответ</th>{% if job.registration %}<th>374</th><th>375</th>{% elif job.contour %}{% if job.edge %}<th>372</th><th>373</th>{% if job.joint %}<th>374</th>{% endif %}{% else %}<th>371</th><th>372</th>{% endif %}{% elif job.metal %}<th>Без анализа</th><th>С анализом</th>{% elif job.trained %}<th>До обучения</th><th>После обучения</th>{% else %}<th>До обработки</th><th>После обработки</th>{% endif %}<th>Изменение{% if job.joint %} к 372{% endif %}</th></tr></thead>
 <tbody>{% for row in job.rows %}<tr><th>{% if row.k == 'unit' %}Верный номинал первого ответа{% elif row.k == '1' %}На первом месте{% else %}В первой пятёрке{% endif %}</th><td>{{ row.before }}</td>{% if job.joint %}<td>{{ row.middle }}</td>{% endif %}<td>{{ row.after }}</td><td>{{ row.delta }}</td></tr>{% endfor %}</tbody>
 </table></div>
 {% if job.trained %}<p><strong>{{ job.verdict }}</strong> Новые и исходные веса сохранены в архиве этой записи. Применение выполняется отдельно.</p>{% endif %}
@@ -42,7 +50,7 @@
 {% include 'admin/euro_gallery.html' %}
 {% endif %}
 {% endif %}
-{% if not job.trained and not job.metal and not job.contour %}<p>Сравниваем сохранённый снимок с его копией. У новых фото фон уже мог быть исправлен при отправке.</p>{% endif %}
+{% if not job.trained and not job.metal and not job.contour and not job.registration %}<p>Сравниваем сохранённый снимок с его копией. У новых фото фон уже мог быть исправлен при отправке.</p>{% endif %}
 <p>История со снимками хранится на этом ПК до удаления. Старые проверки не обновляются при изменениях на Beget.</p>
 </div>
 {% endblock %}
