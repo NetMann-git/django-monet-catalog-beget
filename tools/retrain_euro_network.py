@@ -145,7 +145,7 @@ def saved_registrations(path, model, index, refs):
     try:
         with ZipFile(path) as old:
             meta = json.loads(old.read('summary'))
-            if (not meta.get('registration') or meta.get('ranking') or
+            if (not meta.get('registration') or meta.get('ranking') or meta.get('wide') or
                     meta['model'] != model or meta['index'] != index):
                 return {}
             cache = {}
@@ -252,7 +252,31 @@ def run(args):
                     continue
                 geometry.append(dict(file=name, control=False, unit=refs[target]['unit'],
                     old=measure(name,target,raw=edge,mode=before_mode), new=measure(name,target,raw=True,mode=after_mode)))
-        if args.compare_register:
+        outside = []
+        if args.compare_wide:
+            for control, group in ((True,test),(False,extra)):
+                for name,target in group:
+                    result = measure(name,target,[model],raw=True,mode='wide')
+                    passes = result['passes']
+                    for stage in passes:
+                        ids = stage.pop('ids')
+                        first = refs[ids[0]]
+                        stage.update(position=ids.index(target)+1 if target in ids else None,
+                                     hit=ids[0]==target, near=target in ids[:5],
+                                     unit=first['unit']==refs[target]['unit'],
+                                     title=first['name']+' · '+first['title'], top=ids[:5])
+                    chosen = next(s for s in passes if s['limit']==result['chosen'])
+                    baseline = passes[0]['top']
+                    for match in result['matches']:
+                        ref = refs[match['id']]
+                        match.update(country=ref['name'],title=ref['title'],correct=match['id']==target)
+                    geometry.append(dict(file=name,control=control,attempted=passes[-1]['count'],
+                                         success=passes[-1]['available'],changed=baseline[0]!=chosen['top'][0],
+                                         passes=passes,chosen=result['chosen']))
+                    result['control'] = control
+                    (details if control else outside).append(dict(file=name,target=target,raw=baseline,
+                        before=chosen['top'],after=chosen['top'],registration=result))
+        elif args.compare_register:
             cache = {}
             if args.compare_ranks and args.reuse:
                 cache = saved_registrations(args.reuse, digest(original), digest(index), refs)
@@ -326,6 +350,8 @@ def run(args):
         lines[-1] = 'Совмещение 374 → 375 · весь набор, точность только на контроле'
     if args.compare_ranks:
         lines[-1] = 'Ранжирование 375 → 376 · точность ниже только на контроле'
+    if args.compare_wide:
+        lines[-1] = 'Поиск 8 → авто · контроль'
     n = len(test)
     for k in (1, 5):
         a, b = [sum(d['target'] in d[key][:k] for d in details) for key in ('raw', 'before')]
@@ -359,7 +385,7 @@ def run(args):
         lines.append('Роста точности первого ответа нет.')
     else:
         lines.append('Первый ответ улучшился на этой выборке. Проверьте на свежих фото.')
-    report = dict(geometry=geometry, processing=processing, scores=scores, training=train, control=details, duplicates=duplicates,
+    report = dict(outside=outside,geometry=geometry, processing=processing, scores=scores, training=train, control=details, duplicates=duplicates,
                   baseline_sha256=digest(original), index_sha256=digest(index),
                   references={i: [r['country'], r['title']] for i, r in enumerate(refs)})
     out.mkdir(parents=True)
@@ -375,6 +401,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--compare-ranks', action='store_true')
     parser.add_argument('--reuse', type=Path)
+    parser.add_argument('--compare-wide',action='store_true')
     parser.add_argument('--compare-register', action='store_true')
     parser.add_argument('--compare-joint', action='store_true')
     parser.add_argument('--compare-edge', action='store_true')
@@ -388,6 +415,10 @@ if __name__ == '__main__':
     parser.add_argument('--browser', help='Путь к установленному Chromium или Edge')
     try:
         args = parser.parse_args()
+        if args.compare_wide:
+            if args.compare_ranks or args.reuse:
+                parser.error('Для расширенного поиска нужны новые измерения.')
+            args.compare_register = True
         if args.compare_ranks:
             args.compare_register = True
         if args.compare_register and (not args.catalog or args.check_only or args.compare_metal or

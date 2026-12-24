@@ -129,7 +129,12 @@ def save(uid, archive, output, index, summary):
                 summary['stats'] = stats
                 summary['measured'] = len(geometry)
             photos, faces = [], {}
-            for i, row in enumerate(data['control']):
+            records = data['control']
+            if summary.get('wide'):
+                records = sorted(records + data['outside'], key=lambda r:int(labels[r['file']]['id']))
+                if len(records) != len(geometry):
+                    raise CommandError('Галерея не соответствует набору.')
+            for i, row in enumerate(records):
                 target = row['target']
                 if summary.get('trained'):
                     before, after = row['before'], row['after']
@@ -190,6 +195,26 @@ def image(uid, run, name, prepared=False):
         raise Http404
 
 
+def wide_stats(geometry):
+    tables = []
+    for title, group in [('Все снимки', geometry), ('Только контроль', [g for g in geometry if g['control']])]:
+        if not group:
+            continue
+        rows = []
+        for limit in (8, 16, 32, 64, None):
+            stages = [next(p for p in g['passes'] if p['limit'] == (limit or g['chosen'])) for g in group]
+            totals = [sum(bool(p[field]) for p in stages) for field in ('position', 'hit', 'near', 'unit')]
+            cells = [f'{n}/{len(group)} · {100*n/len(group):.1f}%' for n in totals]
+            baseline = [g['passes'][0]['hit'] for g in group]
+            rows.append(dict(limit=limit or 'Авто', cells=cells,
+                fixed=sum(p['hit'] and not b for p,b in zip(stages,baseline)),
+                lost=sum(b and not p['hit'] for p,b in zip(stages,baseline)),
+                complete=sum(p['valid'] for p in stages),
+                ms=round(sum(p['time'] for p in stages)/len(group))))
+        tables.append(dict(title=title, size=len(group), rows=rows))
+    return tables
+
+
 def ranking_stats(geometry):
     tables = []
     for title, group in [('Все снимки', geometry), ('Только контроль', [g for g in geometry if g['control']])]:
@@ -223,6 +248,9 @@ def gallery(uid, params):
     with ZipFile(selected_file(uid, run)) as z:
         current = json.loads(z.read('summary'))
         items = json.loads(z.read('gallery'))
+    if current.get('wide'):
+        current['wide_tables'] = wide_stats(items['geometry'])
+        current['limits'] = ['8','16','32','64']
     if current.get('ranking'):
         current['tables'] = ranking_stats(items['geometry'])
         current['reused'] = sum(g['reused'] for g in items['geometry'])
@@ -237,6 +265,16 @@ def gallery(uid, params):
         face = row['expected']
         countries.add(face['country'])
         units[face['unit']] = face['label']
+        if current.get('wide'):
+            reg = row['registration']
+            if params.get('group') in ('control','other') and reg['control'] != (params['group']=='control'):
+                continue
+            if params.get('photo') and str(row['number']) != params['photo'].strip():
+                continue
+            reg['selected'] = next(p for p in reg['passes'] if p['limit']==reg['chosen'])
+            missing = {str(p['limit']) for p in reg['passes'] if not p['position']}
+            if params.get('cut') and params['cut'] not in missing:
+                continue
         status = params.get('status')
         if status and not (row['status'] == status or (status == 'errors' and row['b'] > 1)):
             continue

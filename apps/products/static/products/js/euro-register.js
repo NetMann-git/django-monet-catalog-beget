@@ -154,7 +154,7 @@
     if(url.origin!==location.origin)throw Error('origin');
     return url.href;
   }
-  window.euroRegister=async(img,ellipse,scores,fetchRef=load,archive=false,active=()=>true)=>{
+  window.euroRegister=async(img,ellipse,scores,fetchRef=load,archive=false,active=()=>true,defer=false)=>{
     if(!ellipse)return [];
     const refined=recenter(img,ellipse);
     const query=frame(img,refined,true),items=scores.slice(0,8),results=[];
@@ -184,7 +184,8 @@
         const fit=optimise(query,target);
         const [angle,scale,x,y,tilt,shear]=fit.pose;
         Object.assign(rec,{angle:(360-angle%360)%360,scale:1/scale,x,y,tilt,shear,similarity:fit.similarity});
-        if(archive)Object.assign(rec,render(query,target,fit.pose));
+        if(defer)rec.preview=()=>render(query,target,fit.pose);
+        else if(archive)Object.assign(rec,render(query,target,fit.pose));
       }catch{rec.unavailable=true;}
       await new Promise(resolve=>setTimeout(resolve,0));
     }

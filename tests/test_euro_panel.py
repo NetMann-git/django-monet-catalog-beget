@@ -248,6 +248,19 @@ class PanelTests(TestCase):
             self.client.post(self.url,form,**self.local)
         self.assertEqual(asset.read_bytes(),old)
 
+    def test_wide_stats(self):
+        from apps.products.euro_training_history import wide_stats
+        def photo(control):
+            passes = [dict(limit=k, position=1 if (k>8)==control else None, hit=(k>8)==control,
+                           near=(k>8)==control, unit=True, valid=True, time=k*10) for k in (8,16,32,64)]
+            return dict(control=control, chosen=16 if control else 8, passes=passes)
+        all_rows, control = wide_stats([photo(True),photo(False)])
+        self.assertEqual((all_rows['size'],control['size']), (2,1))
+        self.assertEqual([r['lost'] for r in all_rows['rows']], [0,1,1,1,0])
+        self.assertEqual([r['fixed'] for r in control['rows']], [0,1,1,1,1])
+        self.assertEqual(all_rows['rows'][-1]['ms'],120)
+        self.assertEqual(all_rows['rows'][-1]['cells'][1], '2/2 · 100.0%')
+
     def test_rank_tables_separate_control(self):
         from apps.products.euro_training_history import ranking_stats
         def photo(control):
@@ -271,6 +284,8 @@ class PanelTests(TestCase):
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_edge',None,None,'saved'))
             self.client.post(self.url,dict(action='catalog_joint',token='saved'),**self.local)
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_joint',None,None,'saved'))
+            self.client.post(self.url,dict(action='catalog_wide',token='saved'),**self.local)
+            self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_wide',None,None,'saved'))
             self.client.post(self.url,dict(action='catalog_ranks',token='saved'),**self.local)
             self.assertEqual(thread.call_args.kwargs['args'][1:], ('catalog_ranks',None,None,'saved'))
             self.client.post(self.url,dict(action='catalog_register',token='saved'),**self.local)

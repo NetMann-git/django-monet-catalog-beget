@@ -6,6 +6,7 @@ window.loadFaces = signatures => {
   }));
 };
 window.measure = async ([jpeg, truth, models, compare, mode]) => {
+  const started=performance.now();
   const img = new Image();
   img.src = (jpeg.startsWith('iVBOR') ? 'data:image/png;base64,' : 'data:image/jpeg;base64,') + jpeg;
   await img.decode();
@@ -13,7 +14,7 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
   canvas.width = canvas.height = size;
   const legacy=mode==='old';
   const prepared = window.euroPrepare(img, canvas, legacy);
-  const registration=mode==='register' || mode==='audit';
+  const registration=mode==='wide' || mode==='register' || mode==='audit';
   const joint=registration || mode==='joint' || !mode ? window.euroJoint(img) : null;
   const trace=joint?.fine||{};
   const metal = joint || window.euroMetal(img,trace,legacy,!mode || mode==="373");
@@ -57,6 +58,23 @@ window.measure = async ([jpeg, truth, models, compare, mode]) => {
     }
     if(method===joint && !(compare && !mode && pass===0))rankDenominations(scores,joint);
     scores.sort((a,b) => b.rank - a.rank);
+    if(mode==='wide'){
+      const common=performance.now()-started;
+      const {stages,selected}=await expand377(img,prepared.ellipse,scores,all,joint,
+        row=>window.referenceData(row.id),true);
+      const passes=stages.map(s=>({
+        limit:s.limit,count:s.items.length,valid:s.valid,best:s.best,gap:s.gap,
+        time:Math.round(common+s.elapsed),ids:s.items.map(p=>p.row.id),
+        detail:s.matches.find(m=>m.id===truth)?.place||null,
+        available:s.matches.filter(m=>!m.unavailable).length
+      }));
+      const matches=selected.ordered.slice(0,8).map((r,i)=>{
+        const {preview,...fit}=selected.matches[r.place-1];
+        return {...fit,...(preview?preview():{}),final:i+1,total:r.points.margin};
+      });
+      return {initial:all.findIndex(p=>p.row.id===truth)+1,total:all.length,
+        refined:scores.findIndex(p=>p.row.id===truth)+1,passes,chosen:selected.limit,matches};
+    }
     if(registration){
       const ids=()=>scores.slice(0,5).map(p=>p.row.id);
       const position=()=>scores.findIndex(p=>p.row.id===truth)+1;

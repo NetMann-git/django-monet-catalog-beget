@@ -1,0 +1,12 @@
+<div class="eg-diag">
+<b>Предварительный отбор · место {{ reg.initial }} из {{ reg.total }}</b>
+<p>{% if reg.initial > 64 %}Эталон не прошёл даже в расширенный отбор. Требуется улучшить предварительный поиск.
+{% elif reg.initial > 32 %}Эталон исключён до сравнения деталей в версии 376. Доступен на проходе 64.
+{% elif reg.refined > 8 %}После сравнения деталей — место {{ reg.refined }} среди первых 32. Эталон не попал в восьмёрку.
+{% else %}После сравнения деталей — место {{ reg.refined }}. Эталон прошёл в восьмёрку.{% endif %}</p>
+<p>Авто · {{ reg.chosen }} · {% if not reg.selected.position %}эталон вне выбранного отбора{% elif reg.selected.hit %}правильный ответ{% else %}эталон в отборе, другой кандидат выше{% endif %}</p>
+<table style="width:100%"><thead><tr><th>Лимит</th><th>Совмещено</th><th>Место до → после</th><th>Первый ответ</th><th>Сходство / отрыв</th><th>мс</th></tr></thead>
+<tbody>{% for p in reg.passes %}<tr {% if p.limit == reg.chosen %}style="background:var(--selected-bg);font-weight:bold"{% endif %}><th>{{ p.limit }}{% if p.limit == reg.chosen %} · авто{% endif %}</th>
+<td>{{ p.available }}/{{ p.count }}</td><td>{{ p.detail|default:"—" }} → {{ p.position|default:"—" }}</td><td>{% if p.hit %}✓ {% endif %}{{ p.title }}</td>
+<td>{% if p.valid %}{{ p.best|floatformat:3 }} / {{ p.gap|floatformat:3 }}{% else %}Нет полного совмещения{% endif %}</td><td>{{ p.time }}</td></tr>{% endfor %}</tbody></table>
+</div>

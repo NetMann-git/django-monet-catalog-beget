@@ -50,6 +50,29 @@ def main():
         group[-1]['unavailable'] = True
         fallback = compare()
         assert not fallback['valid'] and all(ids[0] == 1 for ids in fallback['orders'].values())
+        # Exercise all 64 positions with controlled registration results.
+        source = (js / 'euro-match.js').read_text('utf8')
+        search = source[source.index('  async function expand377'):source.index('  function confidence')]
+        page.add_script_tag(content=search)
+        checks = page.evaluate("""async ()=>{
+          window.refine=p=>{p.score=p.rank;};
+          window.rankDenominations=()=>{};
+          const run=async(winner,audit,missing=-1)=>{
+            const calls=new Set();
+            const all=Array.from({length:80},(_,id)=>({row:{id},rank:.35-id*.001}));
+            window.euroRegister=async(img,e,batch)=>batch.map(({row},i)=>{
+              if(calls.has(row.id))throw Error('repeated fit');
+              calls.add(row.id);
+              return {place:i+1,similarity:row.id===winner ? .96 : .45,unavailable:row.id===missing};
+            });
+            const {selected,stages}=await expand377(null,{},all.slice(0,32),all,null,null,audit);
+            return [selected.limit,selected.items[0].row.id,calls.size,stages.length];
+          };
+          return [await run(7,false),await run(12,false),await run(24,false),
+            await run(62,false),await run(7,true),await run(12,true,11),await run(75,true)];
+        }""")
+        assert checks == [[8,7,8,1],[16,12,16,2],[32,24,32,3],[64,62,64,4],
+                          [8,7,64,4],[8,0,64,4],[64,0,64,4]], checks
         browser.close()
 
 

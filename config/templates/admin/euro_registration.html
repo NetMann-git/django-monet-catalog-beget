@@ -4,7 +4,7 @@
 {% if job.ranking %}
 {% include "admin/euro_ranks_table.html" with matches=row.registration.matches g=row.registration.weights %}
 {% endif %}
-<p>Место эталона среди 32 после сравнения деталей · {{ row.registration.old|default:"вне отбора" }} → {{ row.registration.place|default:"вне отбора" }}</p>
+{% if job.wide %}<p>Первые кандидаты автопоиска · глубина {{ row.registration.chosen }}</p>{% else %}<p>Место эталона среди 32 после сравнения деталей · {{ row.registration.old|default:"вне отбора" }} → {{ row.registration.place|default:"вне отбора" }}</p>{% endif %}
 <label>Выберите кандидата
 <select class="eg-choice">
 {% for m in row.registration.matches %}<option value="{{ forloop.counter0 }}">{% if job.ranking %}{{ m.ranks.margin }}{% else %}{{ m.final }}{% endif %}. {{ m.country }} · {{ m.title }}{% if m.correct %} ✓ Эталон{% endif %}</option>{% endfor %}
@@ -12,7 +12,7 @@
 {% for m in row.registration.matches %}
 <div class="eg-pair" {% if not forloop.first %}hidden{% endif %}>
 <h4>{{ m.country }} · {{ m.title }} {% if m.correct %}✓ Эталон{% endif %}</h4>
-{% if job.ranking %}<p>375 → 376 · место {{ m.ranks.original }} → {{ m.ranks.margin }} · итог <b>{{ m.points.margin|floatformat:4 }}</b></p>
+{% if job.wide %}<p>Место {{ m.place }} → {{ m.final }} · итог {{ m.total|floatformat:4 }}</p>{% elif job.ranking %}<p>375 → 376 · место {{ m.ranks.original }} → {{ m.ranks.margin }} · итог <b>{{ m.points.margin|floatformat:4 }}</b></p>
 {% else %}<p>Место {{ m.place }} → {{ m.final }} · баллы 374 {{ m.base|floatformat:4 }} + совмещение {{ m.bonus|floatformat:4 }} = <b>{{ m.total|floatformat:4 }}</b></p>{% endif %}
 {% if m.unavailable %}<p>Эталон недоступен. Сохранён порядок 374.</p>{% else %}
 <div class="eg-grid eg-four">

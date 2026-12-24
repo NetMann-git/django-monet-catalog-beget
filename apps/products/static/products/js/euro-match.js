@@ -258,6 +258,48 @@
     }
   }
 
+  // Keep the 376 shortlist unchanged. Only the last pass needs additional refinement.
+  async function expand377(img,ellipse,initial,all,geo,fetchRef,audit,active=()=>true,progress=()=>{}){
+    const stages=[], cache=new Map();
+    let selected, pool=initial, elapsed=0;
+    for(const limit of [8,16,32,64]){
+      const start=performance.now();
+      if(limit===64 && all.length>32){
+        pool=all.slice(0,64).map(item=>({...item}));
+        for(const item of pool.slice(32))refine(item);
+        rankDenominations(pool,geo);
+        pool.sort((a,b)=>b.rank-a.rank);
+      }
+      const group=pool.slice(0,limit);
+      progress(group.length);
+      const needed=group.filter(p=>!cache.has(p.row));
+      for(let i=0;ellipse && i<needed.length;i+=8){
+        if(!active())return null;
+        const batch=needed.slice(i,i+8);
+        const fits=await window.euroRegister(img,ellipse,batch.map(p=>({...p})),fetchRef,false,active,audit);
+        if(!active())return null;
+        for(const fit of fits)cache.set(batch[fit.place-1].row,fit);
+      }
+      const matches=group.map((p,i)=>({
+        ...(cache.get(p.row)||{unavailable:true}),id:p.row.id,place:i+1,base:p.rank
+      }));
+      const ranking=window.euroRank376(matches);
+      const ordered=ranking.rows.slice().sort((a,b)=>a.ranks.margin-b.ranks.margin);
+      const items=ordered.map(r=>group[r.place-1]);
+      const strong=ranking.valid && ranking.best>=.75 && ranking.gap>=.10 &&
+        matches[ordered[0].place-1].similarity===ranking.best;
+      elapsed+=performance.now()-start;
+      const stage={limit,items,matches,ordered,strong,elapsed,valid:ranking.valid,
+        best:ranking.best,gap:ranking.gap};
+      stages.push(stage);
+      if(!selected || (!selected.strong && !selected.locked && ranking.valid))selected=stage;
+      if(!audit && (strong || !ellipse || group.length===all.length || !ranking.valid))break;
+      if(!ranking.valid && !selected.strong)selected.locked=true;
+      if(selected.locked && !audit)break;
+    }
+    return {selected,stages};
+  }
+
   function confidence(scores) {
     const first=scores[0];
     if(scores.length===1) return 'Уверенность не оценена — только один эталон. Сверьте рисунок.';
@@ -391,18 +433,11 @@
       scores.sort((a,b)=>b.rank-a.rank);
       if(ellipse && window.euroRegister){
         status.textContent='Совмещаем фото с эталонами…';
-        const shortlist=scores.slice(0,8);
-        const compared=await window.euroRegister(img,ellipse,scores,undefined,false,()=>ticket===version);
-        if(ticket!==version)return;
-        const ranking=window.euroRank376(compared);
-        if(ranking.valid){
-          const ordered=ranking.rows.sort((a,b)=>a.ranks.margin-b.ranks.margin)
-            .map(r=>shortlist[r.place-1]);
-          scores.splice(0,ordered.length,...ordered);
-          if(ranking.effective>=.5){
-            verdict.textContent='Совмещение выделило один вариант. Проверьте номинал и год.';
-          }
-        }
+        const search=await expand377(img,ellipse,scores,aligned,geo,undefined,false,
+          ()=>ticket===version,n=>{status.textContent='Совмещаем фото · до '+n+' кандидатов…';});
+        if(ticket!==version || !search)return;
+        scores.splice(0,scores.length,...search.selected.items);
+        if(search.selected.strong)verdict.textContent='Совмещение выделило один вариант. Проверьте номинал и год.';
       }
       if(!verdict.textContent)verdict.textContent=confidence(scores);
       status.textContent='Проверено эталонов: '+pool.length+'. Нажмите на вариант для сравнения.';
