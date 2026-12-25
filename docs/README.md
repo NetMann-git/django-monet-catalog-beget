@@ -1801,3 +1801,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 382: moldova-republic-1992-2026
 
 Регулярные: 12; юбилейные: 5; выпуски: 98; фото: 34.
+
+## Шаг 383: denmark-frederik-viii-1906-1912
+
+Регулярные: 7; юбилейные: 1; выпуски: 24; фото: 16.
