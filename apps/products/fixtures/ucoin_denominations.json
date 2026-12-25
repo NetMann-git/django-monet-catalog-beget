@@ -7543,5 +7543,60 @@
         "source": "https://ru.ucoin.net/catalog/?country=georgia&period=159"
       }
     ]
+  },
+  {
+    "country_slug": "moldova",
+    "period_slug": "ucoin-115",
+    "currency": {
+      "slug": "moldovan-leu",
+      "name": "Молдавский лей"
+    },
+    "denominations": [
+      {
+        "slug": "1-ban",
+        "name": "1 бан",
+        "source": "https://bnm.md/en/content/coin-face-value-1-ban"
+      },
+      {
+        "slug": "5-bani",
+        "name": "5 бань",
+        "source": "https://bnm.md/en/content/coin-face-value-5-bani"
+      },
+      {
+        "slug": "10-bani",
+        "name": "10 бань",
+        "source": "https://bnm.md/en/content/coin-face-value-10-bani"
+      },
+      {
+        "slug": "25-bani",
+        "name": "25 бань",
+        "source": "https://bnm.md/en/content/coin-face-value-25-bani"
+      },
+      {
+        "slug": "50-bani",
+        "name": "50 бань",
+        "source": "https://bnm.md/en/content/coin-face-value-50-bani"
+      },
+      {
+        "slug": "1-leu",
+        "name": "1 лей",
+        "source": "https://bnm.md/en/content/coin-face-value-1-leu"
+      },
+      {
+        "slug": "2-lei",
+        "name": "2 лея",
+        "source": "https://bnm.md/en/content/coin-face-value-2-lei"
+      },
+      {
+        "slug": "5-lei",
+        "name": "5 леев",
+        "source": "https://bnm.md/en/content/coin-face-value-5-lei"
+      },
+      {
+        "slug": "10-lei",
+        "name": "10 леев",
+        "source": "https://bnm.md/en/content/coin-face-value-10-lei"
+      }
+    ]
   }
 ]
