@@ -17,7 +17,10 @@ def summary(uid,key):
     amount = cfg['amount']
     count = len(json.loads(job['plan'] or '[]'))
     total = count*amount
-    return dict(key=key,source=cfg.get('source'),date=job['created'],done=done,total=total,amount=amount,sources=count,
+    return dict(known=cfg.get('known',False),from380=cfg.get('from380',False),
+                pair='380 → 381' if cfg.get('known') else '378 → 380',
+                before='380' if cfg.get('known') else '378',after='381' if cfg.get('known') else '380',
+                key=key,source=cfg.get('source'),date=job['created'],done=done,total=total,amount=amount,sources=count,
                 finished=bool(total and done==total),message=job['message'],pause=job['pause'],
                 limit=cfg['limit'],kind=scale.KINDS[cfg['kind']],units=cfg['units'])
 
@@ -127,7 +130,16 @@ def report(uid,key,params):
         extra.update(labels=LABELS.values(), matrices=[table])
         if job['source']:
             extra['matrices'].insert(0,matrix(visible,True))
-            extra['comparison']=comparison(visible)
+            result=extra['comparison']=comparison(visible)
+            if job['known']:
+                for item,score,name in zip(extra['matrices'],result['scores'],('380','381')):
+                    item['name']=score['name']=name
+                before=sum(r['previous']['ms'] for r in visible)
+                after=sum(r['ms'] for r in visible)
+                if before and after:
+                    result.update(ratio=f'{before/after:.2f}',delta=f'{100*(after-before)/before:+.1f}')
+                if not job['from380']:
+                    result['mismatch']=0
         if job['finished']:
             path = scale.path_for(uid,key)
             extra['duplicates']=collisions(visible,fingerprints(path,path.stat().st_mtime_ns))
@@ -141,7 +153,7 @@ def report(uid,key,params):
     statuses.update(country='Другая страна',wrong_unit='Та же страна, другой номинал',
                     design='Тот же номинал, другой эталон',outside='Вне отбора',duplicate='Одинаковые JPEG разных номиналов')
     if job['source']:
-        statuses.update(fixed='Исправлено',lost='Новые ошибки',changed='Смена ответа',before='Ошибки 378')
+        statuses.update(fixed='Исправлено',lost='Новые ошибки',changed='Смена ответа',before='Ошибки '+job['before'])
     status = params.get('status','errors')
     if status not in statuses:
         status = 'errors'

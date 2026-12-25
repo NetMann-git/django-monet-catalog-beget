@@ -84,29 +84,35 @@ def render_finder(request, helper=None, wanted=None, writer=False):
     if commemorative:
         value = 200
     base = "denomination__currency_system"
-    types = CoinType.objects.filter(
+    catalog = CoinType.objects.filter(
         Q(denomination__currency_system__slug="euro") |
         Q(denomination__currency_system__period__name="Европейский союз (Евро)"),
-        category=CoinType.Category.COMMEMORATIVE if commemorative else CoinType.Category.REGULAR,
     ).exclude(denomination__currency_system__period__country__slug="eu").select_related(
         base + "__period__country").order_by("pk")
+    regular = catalog.filter(category=CoinType.Category.REGULAR)
+    types = catalog.filter(category=CoinType.Category.COMMEMORATIVE) if commemorative else regular
     if value:
         types = types.prefetch_related(Prefetch("issues", queryset=CoinIssue.objects.only(
             "coin_type_id", "year").order_by(), to_attr="releases"))
     faces, variants, years, countries = {}, [], set(), {}
-    for coin in types:
+    for coin in regular:
         unit = cents(coin.denomination)
-        if unit not in VALUES or (value and unit != value):
+        if unit not in VALUES:
+            continue
+        period = coin.denomination.currency_system.period
+        score = (period.country.slug == "germany", coin.issue_range[-4:], coin.pk)
+        if unit in faces and faces[unit][0] >= score:
+            continue
+        reverse = next((p for p in coin_photos(coin, period) if p["side"] == "reverse"), None)
+        if reverse:
+            faces[unit] = score, reverse
+    for coin in types if value else ():
+        unit = cents(coin.denomination)
+        if unit != value:
             continue
         period = coin.denomination.currency_system.period
         country = period.country
         sides = {p["side"]: p for p in coin_photos(coin, period)}
-        if not value:
-            if sides.get("reverse"):
-                score = (country.slug == "germany", coin.issue_range[-4:], coin.pk)
-                if unit not in faces or faces[unit][0] < score:
-                    faces[unit] = score, sides["reverse"]
-            continue
         years_here = dates(coin)
         years.update(years_here)
         countries[country.slug] = country.name

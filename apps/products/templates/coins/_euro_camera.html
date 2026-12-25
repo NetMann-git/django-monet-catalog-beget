@@ -1,8 +1,18 @@
+<div class="ec-choice" hidden>
+<strong>Выберите номинал на стороне с цифрой</strong>
+<div role="group" aria-label="Номинал">
+{% for n,title,photo in units %}
+<button type="button" data-euro-unit="{{ n }}" aria-pressed="false">
+{% if photo %}<img src="{{ photo.url }}" alt="">{% endif %}{{ title }}</button>
+{% endfor %}
+</div>
+<small aria-live="polite">После выбора откроется съёмка.</small>
+</div>
 <div class="ec-actions" hidden>
-<button type="button" data-camera>Сфотографировать</button>
-<input type="file" accept="image/*" capture="environment" hidden>
-<button type="button" data-file>Выбрать фото</button>
-<input type="file" accept="image/*" hidden>
+<button type="button" disabled data-camera>Сфотографировать</button>
+<input disabled type="file" accept="image/*" capture="environment" hidden>
+<button type="button" disabled data-file>Выбрать фото</button>
+<input disabled type="file" accept="image/*" hidden>
 <button type="button" data-remove hidden>Убрать фото</button>
 <small role="status"></small>
 </div>

@@ -14,12 +14,12 @@
 <script defer src="{% static 'products/ocr360/tesseract.min.js' %}"></script>
 <script defer src="{% static 'products/js/euro-ocr.js' %}?v=360"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-capture.css' %}?v=358">
-<script defer src="{% static 'products/js/euro-capture.js' %}?v=380"></script>
+<script defer src="{% static 'products/js/euro-capture.js' %}?v=381"></script>
 <link rel="stylesheet" href="{% static 'products/css/euro-match.css' %}?v=361">
-<script defer src="{% static 'products/js/euro-metal.js' %}?v=380"></script>
-<script defer src="{% static 'products/js/euro-register.js' %}?v=380"></script>
-<script defer src="{% static 'products/js/euro-match.js' %}?v=380"></script>
-<link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=358">
+<script defer src="{% static 'products/js/euro-metal.js' %}?v=381"></script>
+<script defer src="{% static 'products/js/euro-register.js' %}?v=381"></script>
+<script defer src="{% static 'products/js/euro-match.js' %}?v=381"></script>
+<link rel="stylesheet" href="{% static 'products/css/euro-compare.css' %}?v=381">
 <script defer src="{% static 'products/js/euro-compare.js' %}?v=362"></script>
 {% if guest_mode %}
 <link rel="stylesheet" href="{% static 'products/css/helper-euro.css' %}?v=351">
@@ -27,7 +27,7 @@
 {% endif %}
 <link rel="stylesheet" href="{% static 'home/css/coin-home.css' %}?v=166">
 <link rel="stylesheet" href="{% static 'products/css/euro-finder.css' %}?v=355">
-<script defer src="{% static 'products/js/euro-finder.js' %}?v=362"></script>
+<script defer src="{% static 'products/js/euro-finder.js' %}?v=381"></script>
 {% endblock %}
 {% block content %}
 <div id="ef-message" role="status" style="position:sticky;top:6rem;z-index:2;background:white;text-align:center"></div>
@@ -41,11 +41,11 @@
 <section class="ec-panel" hidden aria-label="Фото своей монеты">
 <img class="ec-preview" hidden alt="Ваш снимок">
 <div><strong>Определить монету по фото</strong>
-<label class="em-unit">Номинал для распознавания
-<select id="em-unit"><option value="">Все номиналы</option>
+<label hidden>Номинал для распознавания
+<select id="em-unit"><option value="">Выберите номинал</option>
 {% for n,title,photo in units %}<option value="{{ n }}">{{ title }}</option>{% endfor %}
 </select></label>
-<label class="em-network"><input type="checkbox" id="em-metal" checked> Учитывать металл и край</label>
+<input type="hidden" id="em-metal">
 <label class="em-network"><input type="checkbox" id="em-network" disabled> Нейросетевое сравнение</label>
 {% include 'coins/_euro_camera.html' %}
 <small class="ec-hint">Снимите сторону с рисунком. Фото останется в этой вкладке.</small></div>

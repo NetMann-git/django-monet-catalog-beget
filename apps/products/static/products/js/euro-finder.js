@@ -62,14 +62,53 @@
     batch.checked = sessionStorage.getItem('ef.batch') === '1';
     keep.checked = sessionStorage.getItem('ef.keep') !== '0';
   } catch {}
+  const unit = document.querySelector('#em-unit');
+  function remember() {
+    try {
+      if(batch.checked && keep.checked && unit.value) sessionStorage.setItem('ef.unit381',unit.value);
+      else sessionStorage.removeItem('ef.unit381');
+    } catch {}
+  }
+  function showChoice() {
+    document.querySelectorAll('.ec-choice').forEach(group=>{
+      group.hidden=false;
+      group.querySelectorAll('[data-euro-unit]').forEach(button=>{
+        button.setAttribute('aria-pressed',String(button.dataset.euroUnit===unit.value));
+      });
+      group.querySelector('small').textContent=unit.value
+        ? unit.selectedOptions[0].text+' · Переверните монету и снимите сторону с рисунком.'
+        : 'После выбора откроется съёмка.';
+    });
+    document.querySelectorAll('.ec-actions input,.ec-actions [data-camera],.ec-actions [data-file]')
+      .forEach(control=>control.disabled=!unit.value);
+  }
+  try {
+    if(batch.checked && keep.checked)unit.value=sessionStorage.getItem('ef.unit381')||'';
+  } catch {}
+  document.addEventListener('click',event=>{
+    const button=event.target.closest('[data-euro-unit]');
+    if(!button || button.dataset.euroUnit===unit.value)return;
+    unit.value=button.dataset.euroUnit;
+    unit.dispatchEvent(new Event('change'));
+    remember();
+    sorting();
+  });
+  document.addEventListener('euro:next',()=>{
+    if(!batch.checked || !keep.checked)unit.value='';
+    remember();
+    sorting();
+  });
+  document.addEventListener('euro:refresh',showChoice);
   function sorting() {
+    showChoice();
     keep.parentElement.hidden = !batch.checked;
     document.querySelectorAll('.ef-next').forEach(button => {
-      button.hidden = !batch.checked || !content.querySelector('.ef-filters');
+      button.hidden = !batch.checked || !unit.value && !content.querySelector('.ef-filters');
     });
   }
   panel.addEventListener('change', () => {
     sorting();
+    remember();
     try {
       sessionStorage.setItem('ef.batch', batch.checked ? '1' : '0');
       sessionStorage.setItem('ef.keep', keep.checked ? '1' : '0');
@@ -80,6 +119,11 @@
         document.querySelector('.eg button:disabled') || content.hasAttribute('aria-busy')) return;
     const url = new URL(location.pathname, location.origin);
     if (new URL(location.href).searchParams.get('mode') === 'euro') url.searchParams.set('mode','euro');
+    if (!content.querySelector('.ef-filters')) {
+      document.dispatchEvent(new Event('euro:next'));
+      document.querySelector('.ec-panel').scrollIntoView({block:'center'});
+      return;
+    }
     if (keep.checked) {
       url.searchParams.set('value',content.querySelector('[name=value]').value);
       if (content.querySelector('[name=kind]')) url.searchParams.set('kind','jubilee');

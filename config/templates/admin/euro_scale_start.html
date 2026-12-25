@@ -19,6 +19,6 @@ document.querySelector('#es-count').textContent=n?'До '+n*Number(form.elements
 </script>
 {% if scale_history %}
 <h3>История масштабных проверок</h3>
-{% for s in scale_history %}<p><a href="?scale={{ s.key }}">{% if s.source %}378 → 380 · {% endif %}{{ s.date }} · {{ s.kind }} · {{ s.done }} / {{ s.total|default:"…" }} фото</a> · {% if s.finished %}Завершено{% elif s.message %}Требует внимания{% else %}Можно продолжить{% endif %}</p>{% endfor %}
+{% for s in scale_history %}<p><a href="?scale={{ s.key }}">{% if s.source %}{{ s.pair }} · {% endif %}{{ s.date }} · {{ s.kind }} · {{ s.done }} / {{ s.total|default:"…" }} фото</a> · {% if s.finished %}Завершено{% elif s.message %}Требует внимания{% else %}Можно продолжить{% endif %}</p>{% endfor %}
 {% endif %}
 </section>

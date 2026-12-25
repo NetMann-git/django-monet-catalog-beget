@@ -5,9 +5,7 @@
   const unit=document.querySelector('#em-unit');
   const verdict=box.querySelector('.em-confidence');
   unit.addEventListener('change',()=>{ if(current) search(current); });
-  document.addEventListener('euro:next',()=>{
-    if(!document.querySelector('#ef-keep')?.checked) unit.value='';
-  });
+
   const metal=document.querySelector('#em-metal'), hintMetal=document.querySelector('#em-metal-hint');
   metal?.addEventListener('change',()=>{if(current)search(current);});
   let current, version = 0, index;
@@ -454,6 +452,8 @@
   }
   async function search(img) {
     const ticket=++version;
+    const chosen=unit.value;
+    if(!chosen)img=null;
     current=img;
     list.replaceChildren();
     verdict.textContent='';
@@ -498,13 +498,13 @@
         }
         if (!index.length) { index=null; throw Error('index'); }
       }
-      const pool=index.filter(row=>!unit.value || String(row.unit)===unit.value);
+      const pool=index.filter(row=>String(row.unit)===chosen);
       if(!pool.length) {
-        status.textContent='Для этого номинала нет эталонов. Выберите «Все номиналы».';
+        status.textContent='Для этого номинала нет эталонов. Проверьте выбранный номинал.';
         return;
       }
       const geo=metal?.checked && !unit.value && window.euroJoint?.(img);
-      if(hintMetal) hintMetal.textContent=geo ? geo.text : unit.value ? 'Приоритет у выбранного номинала.' : '';
+      if(hintMetal) hintMetal.textContent=geo ? geo.text : unit.value ? 'Поиск только среди монет выбранного номинала.' : '';
       const aligned=[];
       for(let i=0;i<pool.length;i++) {
         if(i%20===0) {
@@ -537,15 +537,10 @@
       if(ellipse && window.euroRegister){
         status.textContent='Совмещаем фото с эталонами…';
         const search=await expand377(img,ellipse,scores,multi.merged,geo,undefined,false,
-          ()=>ticket===version,n=>{status.textContent='Совмещаем фото · до '+n+' кандидатов…';},false,true);
+          ()=>ticket===version,n=>{status.textContent='Совмещаем фото · до '+n+' кандидатов…';},false,false);
         if(ticket!==version || !search)return;
-        const final=denomination380(search.selected,geo);
-        scores.splice(0,scores.length,...final.items);
-        const tied=final.candidates.some((a,i)=>final.candidates.some((b,j)=>
-          j>i && a.unit!==b.unit && a.similarity>.75 && Math.abs(a.visual-b.visual)<.001 &&
-          Math.max(a.similarity,b.similarity)>=search.selected.best-.01));
-        if(tied)verdict.textContent='У нескольких номиналов совпадает рисунок. Выберите номинал с оборотной стороны.';
-        else if(search.selected.strong)verdict.textContent='Совмещение выделило один вариант. Проверьте номинал и год.';
+        scores.splice(0,scores.length,...search.selected.items);
+        if(search.selected.strong)verdict.textContent='Совмещение выделило один вариант. Проверьте номинал и год.';
       }
       if(!verdict.textContent)verdict.textContent=confidence(scores);
       status.textContent='Проверено эталонов: '+pool.length+'. Нажмите на вариант для сравнения.';

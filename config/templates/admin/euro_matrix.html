@@ -1,9 +1,13 @@
 {% if comparison %}
-<section><h2>Сравнение 378 → 380 · {% if filters.group == "control" %}контроль{% else %}все снимки{% endif %}</h2>
+<section><h2>Сравнение {{ j.pair }} · {% if filters.group == "control" %}контроль{% else %}все снимки{% endif %}</h2>
 {% include "admin/euro_scale_table.html" with caption="Версия" rows=comparison.scores %}
 <p>Первый ответ · исправлено <b>{{ comparison.fixed }}</b> · новых ошибок <b>{{ comparison.lost }}</b>. Номинал · исправлено <b>{{ comparison.denom_fixed }}</b> · новых ошибок <b>{{ comparison.denom_lost }}</b>.</p>
-<p>Один поиск на сохранённых JPEG. Версия 380 меняет порядок только внутри пятёрки. Время 380 включает общий поиск и уточнение. Топ-5 сохраняется.</p>
-{% if comparison.mismatch %}<p class="errornote">Первые ответы 378 отличаются от архивных на {{ comparison.mismatch }} снимках. Сравнение использует повторный расчёт 378.</p>{% endif %}
+{% if j.known %}
+<p>380 ищет среди всех номиналов. В 381 задан верный номинал, поэтому его совпадение гарантировано. Сравнивайте Топ-1 и Топ-5.</p>
+<p>Один JPEG, два поиска по очереди без OCR. Порядок чередуется. Время выбора человеком не учитывается.
+{% if comparison.ratio %}Изменение времени <b>{{ comparison.delta }}%</b> · отношение времени 380 к 381 <b>{{ comparison.ratio }}</b>.{% endif %}</p>
+{% else %}<p>Один поиск на сохранённых JPEG. Версия 380 меняет порядок только внутри пятёрки. Время 380 включает общий поиск и уточнение. Топ-5 сохраняется.</p>{% endif %}
+{% if comparison.mismatch %}<p class="errornote">Первые ответы {{ j.before }} отличаются от архивных на {{ comparison.mismatch }} снимках. Сравнение использует повторный расчёт {{ j.before }}.</p>{% endif %}
 <p><a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=fixed#gallery">Исправлено</a> · <a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=lost#gallery">Новые ошибки</a> · <a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=changed#gallery">Все изменения</a></p></section>
 {% endif %}
 {% if matrices %}

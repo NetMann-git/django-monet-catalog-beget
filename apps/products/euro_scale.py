@@ -164,8 +164,19 @@ def engine(refs, files, mode='scale'):
             return 'data:image/'+fmt+';base64,'+base64.b64encode(path.read_bytes()).decode()
 
         page.expose_function('referenceData',photo)
-        def recognize(blob):
-            return page.evaluate('a=>measure(a)',[base64.b64encode(blob).decode(),None,[model],True,mode])
+        def recognize(blob,unit=None,reverse=False):
+            args=[base64.b64encode(blob).decode(),None,[model],True]
+            if mode!='unit381':
+                return page.evaluate('a=>measure(a)',args+[mode])
+            # Only the second search gets the value the visitor would select.
+            runs = {}
+            for name in (('fixed381','base381') if reverse else ('base381','fixed381')):
+                runs[name]=page.evaluate('a=>measure(a)',args+[name,unit if name=='fixed381' else None])
+            known,base=runs['fixed381'],runs['base381']
+            if not known['order'] or any(int(refs[i]['unit'])!=unit for i in known['order']):
+                raise CommandError('Обнаружен ответ другого номинала.')
+            return dict(known,previous=base['order'],old_ms=base['ms'],candidates=[],
+                        reason='Выбран номинал · поиск только среди его эталонов')
         yield recognize
         browser.close()
 
@@ -220,15 +231,15 @@ def evaluate(db, config, plan, refs, files, recognize, progress):
         progress(pos+1,total,remaining)
 
 
-def compare_start(uid,source):
+def compare_start(uid,source,known=False):
     with database(path_for(uid,source)) as db:
         job = db.execute('SELECT * FROM job').fetchone()
         cfg = json.loads(job['config'])
         plan = json.loads(job['plan'] or '[]')
         count = db.execute('SELECT COUNT(*) FROM frames').fetchone()[0]
-        if cfg.get('source') or not plan or count!=len(plan)*cfg['amount']:
-            raise CommandError('Выберите завершённую исходную проверку шага 379.')
-    return start(uid,dict(cfg,source=source))
+        if (cfg.get('source') and not known) or cfg.get('known') or not plan or count!=len(plan)*cfg['amount']:
+            raise CommandError('Выберите завершённую проверку 379 или для сравнения с 381 также подойдёт отчёт 380.')
+    return start(uid,dict(cfg,source=source,known=known,from380=bool(cfg.get('source'))))
 
 
 def check_source(source,refs):
@@ -251,16 +262,16 @@ def check_source(source,refs):
     return plan,digest.hexdigest()
 
 
-def paired(db,source,refs,files,recognize,progress):
+def paired(db,source,refs,files,recognize,progress,known=False,from380=False):
     done = db.execute('SELECT COUNT(*) FROM frames').fetchone()[0]
     total = source.execute('SELECT COUNT(*) FROM frames').fetchone()[0]
     clock = time.monotonic()
     for num,raw,blob in source.execute('SELECT num,result,photo FROM frames WHERE num>? ORDER BY num',(done,)):
         if db.execute('SELECT pause FROM job').fetchone()[0]:
             return
-        result = recognize(blob)
         saved = json.loads(raw)
         target = saved['target']
+        result = recognize(blob,int(refs[target]['unit']),bool(num%2)) if known else recognize(blob)
         def describe(ids,ms):
             i = ids[0]
             return dict(first=i,answer=refs[i]['name']+' · '+refs[i]['title'],
@@ -272,7 +283,7 @@ def paired(db,source,refs,files,recognize,progress):
         row = saved.copy()
         row.update(new)
         row.update(previous=old,actual=int(refs[target]['unit']),valid=result['valid'],limit=result['limit'],
-                   baseline_match=old['answer']==saved['answer'],candidates=result['candidates'],
+                   baseline_match=(not known or from380) and old['answer']==saved['answer'],candidates=result['candidates'],
                    reason=result['reason'],photo_hash=variants.checksum(blob))
         with db:
             for i in {target,new['first'],old['first']}:
@@ -291,8 +302,9 @@ def compare_run(uid,db,job,config,refs,files,fingerprint,progress):
             raise CommandError('Изменились исходные кадры, индекс, алгоритм или веса. Начните новое сравнение.')
         with db:
             db.execute("UPDATE job SET plan=?,fingerprint=?,message=''",(json.dumps(plan),fingerprint))
-        with engine(refs,files,'paired') as recognize:
-            paired(db,source,refs,files,recognize,progress)
+        known = config.get('known',False)
+        with engine(refs,files,'unit381' if known else 'paired') as recognize:
+            paired(db,source,refs,files,recognize,progress,known,config.get('from380',False))
 
 
 def run(uid,key,progress):

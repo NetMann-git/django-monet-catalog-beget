@@ -175,7 +175,7 @@ def scale_action(request,uid,action):
     key = request.POST.get('scale','')
     if action=='scale_pause':
         scale.pause(uid,key)
-    elif action in ('scale_start','scale_resume','scale_compare'):
+    elif action in ('scale_start','scale_resume','scale_compare','scale_known'):
         if not _lock.acquire(False):
             messages.error(request,'Дождитесь остановки текущей операции.')
             return redirect(request.path)
@@ -183,6 +183,8 @@ def scale_action(request,uid,action):
         try:
             if action=='scale_start':
                 key = scale.start(uid,scale.options(request.POST))
+            elif action=='scale_known':
+                key = scale.compare_start(uid,key,known=True)
             elif action=='scale_compare':
                 key = scale.compare_start(uid,key)
             else:

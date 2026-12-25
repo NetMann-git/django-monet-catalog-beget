@@ -390,6 +390,30 @@ class PanelTests(TestCase):
         self.assertEqual(cell['gallery'].paginator.count,counts[0]*6)
         self.assertContains(self.client.get(self.url,dict(scale=paired_key),**self.local),'Матрица номиналов')
 
+        self.assertContains(self.client.get(self.url,dict(scale=paired_key),**self.local),'Сравнить 380 и 381 на этих 600 фото')
+        chosen_key=scale.compare_start(uid,paired_key,known=True)
+        seen=[]
+        @contextmanager
+        def chosen(refs,files,mode):
+            self.assertEqual(mode,'unit381')
+            def predict(blob,unit,reverse):
+                seen.append(blob)
+                self.assertEqual(reverse,bool(len(seen)%2))
+                ids=[i for i,r in enumerate(refs) if int(r['unit'])==unit]
+                return dict(previous=[1,0,2],order=ids,limit=8,valid=True,old_ms=12,ms=6,
+                            candidates=[],reason='selected')
+            yield predict
+        with patch.object(scale,'catalog',return_value=(refs,list(range(len(refs))),'a')), \
+                patch.object(scale,'engine',chosen),patch.object(scale,'thumbnail',return_value=b'jpg'), \
+                patch.object(scale.variants,'render',side_effect=AssertionError('regenerated')):
+            scale.run(uid,chosen_key,lambda n,*_:scale.pause(uid,chosen_key) if n==20 else None)
+            self.assertEqual(len(seen),20)
+            scale.pause(uid,chosen_key,False)
+            scale.run(uid,chosen_key,lambda *_:None)
+        self.assertEqual(seen,calls)
+        self.assertEqual(reports.report(uid,chosen_key,{})['comparison']['ratio'],'2.00')
+        self.assertContains(self.client.get(self.url,dict(scale=chosen_key),**self.local),'380 → 381')
+
     def test_scale_matrix_legacy(self):
         from apps.products import euro_scale_report as reports
         rows=[dict(num=i,unit=u,answer='Германия · 2 евроцента · Дубовая ветвь',country='Германия')

@@ -45,7 +45,9 @@ class EuroFinderTests(TestCase):
         page = self.client.get(self.url, {"value":100, "year":2015, "country":"spain"})
         self.assertNotContains(page, "old.jpg")
         self.assertContains(page, "Новый портрет")
-        self.assertNotContains(page, "common.jpg")
+        # Only the two denomination pickers use the common face.
+        self.assertContains(page, "common.jpg", count=2)
+        self.assertNotIn("common.jpg", page.content.decode().split('id="ef-results"')[1].split('id="ef-view"')[0])
         self.assertNotContains(page, "Юбилейный")
 
     def test_shared_image_combined_and_missing(self):
@@ -177,6 +179,10 @@ class EuroFinderTests(TestCase):
         for params in ({}, {"value":100}, {"kind":"jubilee"}):
             page = self.client.get(self.url, params)
             self.assertContains(page, 'id="em-unit"', count=1)
+            copies=2 if params else 1
+            self.assertContains(page,'data-euro-unit=',count=8*copies)
+            self.assertContains(page,'disabled data-camera',count=copies)
+            self.assertContains(page,'disabled data-file',count=copies)
             self.assertContains(page, 'class="em-confidence"', count=1)
             options = page.content.decode().split('id="em-unit">', 1)[1].split('</select>', 1)[0]
             self.assertEqual(options.count('<option'), 9)

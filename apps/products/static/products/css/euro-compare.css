@@ -19,3 +19,11 @@
 .ec-adjust label{flex:1 1 120px;font-size:14px;min-width:0}
 .ec-adjust input{display:block;width:100%;margin:0;accent-color:#155b54;height:32px}
 @media(max-width:480px){.ef .ec-actions button{flex:auto}.ec-pair b{font-size:14px}}
+
+.ec-choice{margin:.75rem 0;max-width:36rem}
+.ec-choice [role=group]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:.45rem 0}
+.ef .ec-choice button{display:grid;justify-items:center;align-content:center;gap:4px;min-height:44px;background:white;border:2px solid #d5dfdf;color:#193e42;font:600 clamp(11px,3vw,14px)/1.2 system-ui;cursor:pointer;border-radius:10px;padding:6px 1px}
+.ef .ec-choice button[aria-pressed=true]{background:#075e56;color:white;border-color:#075e56}
+.ef .ec-choice button:hover{border-color:#12887e}
+.ef .ec-choice button img{border-radius:50%;width:min(95%,64px);height:auto;aspect-ratio:1;object-fit:contain}
+.ec-actions button:disabled{opacity:.5;cursor:not-allowed}
