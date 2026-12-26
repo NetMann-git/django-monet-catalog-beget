@@ -1805,3 +1805,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 383: denmark-frederik-viii-1906-1912
 
 Регулярные: 7; юбилейные: 1; выпуски: 24; фото: 16.
+
+## Шаг 384: switzerland-confederation-1968-2026
+
+Регулярные: 12; юбилейные: 47; выпуски: 499; фото: 118.
