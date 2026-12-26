@@ -1,0 +1,4674 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "1-rappen",
+      "catalog_number": "KM# 3",
+      "fields": {
+        "title": "1 раппен · бронза, герб · 1917–1941",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1917–1941",
+        "metal": "Бронза",
+        "weight_g": "1.5",
+        "diameter_mm": "16",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 95 / Sn 4 / Zn 1",
+        "obverse_description": "Щит со швейцарским крестом, название страны и год.",
+        "reverse_description": "Номинал в венке."
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1941",
+            "mintage_unc": 12794000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1940",
+            "mintage_unc": 3027000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1939",
+            "mintage_unc": 10000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1938",
+            "mintage_unc": 5300000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1937",
+            "mintage_unc": 2400000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1936",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1934",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1933",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1932",
+            "mintage_unc": 5000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1931",
+            "mintage_unc": 5000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1930",
+            "mintage_unc": 2500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1929",
+            "mintage_unc": 4000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1928",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1927",
+            "mintage_unc": 1500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1926",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1925",
+            "mintage_unc": 2500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1924",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1921",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1920",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1919",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1918",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · бронза, герб · 1917",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/3-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1041970A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1041970-coin-switzerland-rappen-1938-bern-au-50-53-bronze-km-3-2",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/3-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1041970R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1041970-coin-switzerland-rappen-1938-bern-au-50-53-bronze-km-3-2",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "1-rappen",
+      "catalog_number": "KM# 3a",
+      "fields": {
+        "title": "1 раппен · цинк · 1942–1946",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1942–1946",
+        "metal": "Цинк",
+        "weight_g": "1.2",
+        "diameter_mm": "16",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Zn",
+        "obverse_description": "Щит со швейцарским крестом, название страны и год.",
+        "reverse_description": "Номинал в венке."
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · цинк · 1946",
+            "mintage_unc": 12063000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · цинк · 1945",
+            "mintage_unc": 2800000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · цинк · 1944",
+            "mintage_unc": 11825000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · цинк · 1943",
+            "mintage_unc": 8647000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · цинк · 1942",
+            "mintage_unc": 17969000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/3a-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/815468A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/815468-coin-switzerland-rappen-1943-bern-ef-40-45-zinc-km-3a",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/3a-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/815468R_832dc78f-a45b-443c-a8d3-6f500c642c11_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/815468-coin-switzerland-rappen-1943-bern-ef-40-45-zinc-km-3a",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "1-rappen",
+      "catalog_number": "KM# 46",
+      "fields": {
+        "title": "1 раппен · колос · 1948–1967",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1948–1967",
+        "metal": "Бронза",
+        "weight_g": "1.5",
+        "diameter_mm": "16",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 95 / Sn 4 / Zn 1",
+        "obverse_description": "Швейцарский крест, HELVETIA и год.",
+        "reverse_description": "Номинал, колос и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1967",
+            "mintage_unc": 3020000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1966",
+            "mintage_unc": 5030000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1963",
+            "mintage_unc": 15920000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1962",
+            "mintage_unc": 5010000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1959",
+            "mintage_unc": 5582000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1958",
+            "mintage_unc": 20142000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1957",
+            "mintage_unc": 15226000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1956",
+            "mintage_unc": 4960000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1955",
+            "mintage_unc": 5282000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1954",
+            "mintage_unc": 5175000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1953",
+            "mintage_unc": 5947000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1952",
+            "mintage_unc": 11520000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1951",
+            "mintage_unc": 22624000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1950",
+            "mintage_unc": 3610000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1949",
+            "mintage_unc": 11100000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 раппен · колос · 1948",
+            "mintage_unc": 10500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/46-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1530792A_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1530792-switzerland-1-rappen-croix-suisse-1955-bern-bronze-vf-30-35-km-46",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/46-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1530792R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1530792-switzerland-1-rappen-croix-suisse-1955-bern-bronze-vf-30-35-km-46",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "2-rappen",
+      "catalog_number": "KM# 4",
+      "fields": {
+        "title": "2 раппена · бронза, лёгкий тип · 1918–1931",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1918–1931",
+        "metal": "Бронза",
+        "weight_g": "2.5",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 95 / Sn 4 / Zn 1",
+        "obverse_description": "Щит со швейцарским крестом, название страны и год.",
+        "reverse_description": "Номинал в венке."
+      },
+      "issues": [
+        {
+          "year": 1931,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1931",
+            "mintage_unc": 1288000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1930",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1929",
+            "mintage_unc": 750000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1928",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1927",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1926",
+            "mintage_unc": 750000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1925",
+            "mintage_unc": 1250000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1920",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1919",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, лёгкий тип · 1918",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/4-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/225349A_723d365a-7f83-4546-8fdc-ac142d9d20c0.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/225349-switzerland-2-rappen-1925-bern-bronze-au-50-53-km-4-2",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/4-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/225349R_9ab81f97-2b0b-4c74-b085-dfe10da7b925_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/225349-switzerland-2-rappen-1925-bern-bronze-au-50-53-km-4-2",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "2-rappen",
+      "catalog_number": "KM# 4.2a",
+      "fields": {
+        "title": "2 раппена · бронза, тяжёлый тип · 1932–1941",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1932–1941",
+        "metal": "Бронза",
+        "weight_g": "3",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 95 / Sn 4 / Zn 1",
+        "obverse_description": "Щит со швейцарским крестом, название страны и год.",
+        "reverse_description": "Номинал в венке."
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, тяжёлый тип · 1941",
+            "mintage_unc": 3448000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, тяжёлый тип · 1938",
+            "mintage_unc": 1369000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, тяжёлый тип · 1937",
+            "mintage_unc": 1200000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, тяжёлый тип · 1936",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, тяжёлый тип · 1934",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, тяжёлый тип · 1933",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · бронза, тяжёлый тип · 1932",
+            "mintage_unc": 1500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/4.2a-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1306872A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1306872-switzerland-2-rappen-1938-bern-bronze-ef-40-45-km-4-2a",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/4.2a-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1306872R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1306872-switzerland-2-rappen-1938-bern-bronze-ef-40-45-km-4-2a",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "2-rappen",
+      "catalog_number": "KM# 4.2b",
+      "fields": {
+        "title": "2 раппена · цинк · 1942–1946",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1942–1946",
+        "metal": "Цинк",
+        "weight_g": "2.4",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Zn",
+        "obverse_description": "Щит со швейцарским крестом, название страны и год.",
+        "reverse_description": "Номинал в венке."
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · цинк · 1946",
+            "mintage_unc": 1393000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · цинк · 1945",
+            "mintage_unc": 3640000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · цинк · 1944",
+            "mintage_unc": 8086000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · цинк · 1943",
+            "mintage_unc": 4499000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · цинк · 1942",
+            "mintage_unc": 8954000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/4.2b-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/799186A_12b1137a-8e89-4dc9-ba8c-4f3f6e94ad26_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/799186-coin-switzerland-2-rappen-1943-bern-ef-40-45-zinc-km-4-2b",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/4.2b-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/799186R_7e098aa9-f58a-4b4f-a84e-a83693ca56a4_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/799186-coin-switzerland-2-rappen-1943-bern-ef-40-45-zinc-km-4-2b",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "2-rappen",
+      "catalog_number": "KM# 47",
+      "fields": {
+        "title": "2 раппена · колос · 1948–1967",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1948–1967",
+        "metal": "Бронза",
+        "weight_g": "3",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 95 / Sn 4 / Zn 1",
+        "obverse_description": "Швейцарский крест, HELVETIA и год.",
+        "reverse_description": "Номинал, колос и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1967",
+            "mintage_unc": 1510000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1966",
+            "mintage_unc": 2510000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1963",
+            "mintage_unc": 10065000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1958",
+            "mintage_unc": 6078000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1957",
+            "mintage_unc": 8099000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1955",
+            "mintage_unc": 2493000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1954",
+            "mintage_unc": 2539000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1953",
+            "mintage_unc": 2007000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1952",
+            "mintage_unc": 1916000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1951",
+            "mintage_unc": 9622000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 раппена · колос · 1948",
+            "mintage_unc": 10197000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/47-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/469530A_aae13031-c220-41e9-8464-c92dc6931306_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/469530-coin-switzerland-2-rappen-1958-bern-au-50-53-bronze-km-47",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/47-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/469530R_4481a2c3-e29f-4490-9ddf-a272f45dc531_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/469530-coin-switzerland-2-rappen-1958-bern-au-50-53-bronze-km-47",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-rappen",
+      "catalog_number": "KM# 26",
+      "fields": {
+        "title": "5 раппенов · медно-никелевый сплав · 1917–1967",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1917–1967",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "2",
+        "diameter_mm": "17.15",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 75 / Ni 25",
+        "obverse_description": "Голова Либертас вправо, название страны и год.",
+        "reverse_description": "Номинал в растительном венке; знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1967",
+            "mintage_unc": 13010000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1966",
+            "mintage_unc": 10010000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1965",
+            "mintage_unc": 1430000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1964",
+            "mintage_unc": 17080000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1963",
+            "mintage_unc": 29730000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1962",
+            "mintage_unc": 23840000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1959",
+            "mintage_unc": 11085000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1958",
+            "mintage_unc": 10217000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1957",
+            "mintage_unc": 10147000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1955",
+            "mintage_unc": 19943000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1954",
+            "mintage_unc": 8038000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1953",
+            "mintage_unc": 9131000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1952",
+            "mintage_unc": 4690000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1951",
+            "mintage_unc": 2141000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1950",
+            "mintage_unc": 920000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1949",
+            "mintage_unc": 4589000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1948",
+            "mintage_unc": 4710000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1947",
+            "mintage_unc": 5125000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1946",
+            "mintage_unc": 6179000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1945",
+            "mintage_unc": 985000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1944",
+            "mintage_unc": 9981000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1943",
+            "mintage_unc": 6591000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1942",
+            "mintage_unc": 5078000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1940",
+            "mintage_unc": 1416000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1931",
+            "mintage_unc": 5037000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1930",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1929",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1928",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1927",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1926",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1925",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1922",
+            "mintage_unc": 4000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1921",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1920",
+            "mintage_unc": 5000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1919",
+            "mintage_unc": 6000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1917,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · медно-никелевый сплав · 1917",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/26-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/581623A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/581623-coin-switzerland-5-rappen-1958-bern-au-50-53-copper-nickel-km-26",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/26-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/581623R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/581623-coin-switzerland-5-rappen-1958-bern-au-50-53-copper-nickel-km-26",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-rappen",
+      "catalog_number": "KM# 26a",
+      "fields": {
+        "title": "5 раппенов · латунь · 1918",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/switzerland-5-rappen-1918/?tid=8110",
+        "issue_range": "1918",
+        "metal": "Латунь",
+        "weight_g": "2",
+        "diameter_mm": "17.15",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 60 / Zn 40",
+        "obverse_description": "Голова Либертас вправо, название страны и год.",
+        "reverse_description": "Номинал в растительном венке; знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1918,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · латунь · 1918",
+            "mintage_unc": 6000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/26a-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/1143172A_1c39ac6e-a3b2-47cb-b580-d51b4cdc9572_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1143172-coin-switzerland-5-rappen-1918-bern-ef-40-45-brass-km-26a",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/26a-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/1143172R_9ad708dc-16e6-4e20-9058-8b1884efc10f_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1143172-coin-switzerland-5-rappen-1918-bern-ef-40-45-brass-km-26a",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-rappen",
+      "catalog_number": "KM# 26b",
+      "fields": {
+        "title": "5 раппенов · никель · 1932–1941",
+        "category": "1",
+        "source_url": "https://en.numista.com/170",
+        "issue_range": "1932–1941",
+        "metal": "Никель",
+        "weight_g": "2",
+        "diameter_mm": "17.15",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Ni",
+        "obverse_description": "Голова Либертас вправо, название страны и год.",
+        "reverse_description": "Номинал в растительном венке; знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · никель · 1941",
+            "mintage_unc": 3087000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · никель · 1940",
+            "mintage_unc": 1416000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · никель · 1939",
+            "mintage_unc": 10048000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · никель · 1938",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · никель · 1937",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · никель · 1936",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · никель · 1934",
+            "mintage_unc": 4000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · никель · 1933",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 раппенов · никель · 1932",
+            "mintage_unc": 6000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/26b-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/861589A_60a7455f-2f74-46bf-a57a-362c9d779beb_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/861589-coin-switzerland-5-rappen-1939-bern-au-50-53-nickel-km-26b",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/26b-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/861589R_af4b0c18-03b0-4ce9-b32a-1d69259feae4_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/861589-coin-switzerland-5-rappen-1939-bern-au-50-53-nickel-km-26b",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "10-rappen",
+      "catalog_number": "KM# 27",
+      "fields": {
+        "title": "10 раппенов · медно-никелевый сплав · 1919–1967",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1919–1967",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "3",
+        "diameter_mm": "19.15",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 75 / Ni 25",
+        "obverse_description": "Голова Либертас вправо, название страны и год.",
+        "reverse_description": "Номинал в растительном венке; знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1967",
+            "mintage_unc": 10000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1966",
+            "mintage_unc": 4025000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1965",
+            "mintage_unc": 14190000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1964",
+            "mintage_unc": 16340000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1962",
+            "mintage_unc": 34965000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1961",
+            "mintage_unc": 7949000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1960",
+            "mintage_unc": 4040000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1959",
+            "mintage_unc": 13053000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1958",
+            "mintage_unc": 10040000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1957",
+            "mintage_unc": 10092000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1955",
+            "mintage_unc": 11795000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1954",
+            "mintage_unc": 3200000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1953",
+            "mintage_unc": 6149000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1952",
+            "mintage_unc": 4451000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1951",
+            "mintage_unc": 3430000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1950",
+            "mintage_unc": 3200000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1949",
+            "mintage_unc": 2269000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1948",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1947",
+            "mintage_unc": 3152000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1946",
+            "mintage_unc": 4010000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1945",
+            "mintage_unc": 993000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1944",
+            "mintage_unc": 6133000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1943",
+            "mintage_unc": 3176000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1942",
+            "mintage_unc": 2110000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1940",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1931",
+            "mintage_unc": 2244000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1930",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1929",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1928",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1927",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1926",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1925",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1924",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1922",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1921",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1920",
+            "mintage_unc": 3500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · медно-никелевый сплав · 1919",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: общий тираж 6 млн; по uCoin 3 млн из латуни и 3 млн из медно-никелевого сплава."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/27-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/428871A_196acc0f-44e9-4bba-a10a-dce6f278eac7_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/428871-coin-switzerland-10-rappen-1958-bern-au-55-58-copper-nickel-km-27",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/27-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/428871R_75505789-00ed-413c-b306-d81a2370991e_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/428871-coin-switzerland-10-rappen-1958-bern-au-55-58-copper-nickel-km-27",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "10-rappen",
+      "catalog_number": "KM# 27a",
+      "fields": {
+        "title": "10 раппенов · латунь · 1918–1919",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/switzerland-10-rappen-1918-1919/?tid=8123",
+        "issue_range": "1918–1919",
+        "metal": "Латунь",
+        "weight_g": "3",
+        "diameter_mm": "19.15",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 60 / Zn 40",
+        "obverse_description": "Голова Либертас вправо, название страны и год.",
+        "reverse_description": "Номинал в растительном венке; знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · латунь · 1919",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: общий тираж 6 млн; по uCoin 3 млн из латуни и 3 млн из медно-никелевого сплава."
+          }
+        },
+        {
+          "year": 1918,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · латунь · 1918",
+            "mintage_unc": 6000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/27a-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/58314A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/58314-coin-switzerland-10-rappen-1919-bern-au-50-53-brass-km-27a",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/27a-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/58314R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/58314-coin-switzerland-10-rappen-1919-bern-au-50-53-brass-km-27a",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "10-rappen",
+      "catalog_number": "KM# 27b",
+      "fields": {
+        "title": "10 раппенов · никель · 1932–1939",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1932–1939",
+        "metal": "Никель",
+        "weight_g": "3",
+        "diameter_mm": "19.15",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Ni",
+        "obverse_description": "Голова Либертас вправо, название страны и год.",
+        "reverse_description": "Номинал в растительном венке; знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · никель · 1939",
+            "mintage_unc": 10022000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · никель · 1938",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · никель · 1937",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · никель · 1936",
+            "mintage_unc": 1500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · никель · 1934",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · никель · 1933",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 раппенов · никель · 1932",
+            "mintage_unc": 3500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/27b-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/502985A_4e099c4e-1645-44f6-a037-f8f38f7a501a_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/502985-coin-switzerland-10-rappen-1933-bern-ef-40-45-nickel-km-27b",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/27b-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/502985R_286a4742-5be6-4ca9-8b79-3f7a8abfe551_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/502985-coin-switzerland-10-rappen-1933-bern-ef-40-45-nickel-km-27b",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "20-rappen",
+      "catalog_number": "KM# 29",
+      "fields": {
+        "title": "20 раппенов · никель · 1919–1938",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1919–1938",
+        "metal": "Никель",
+        "weight_g": "4",
+        "diameter_mm": "21.05",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Ni",
+        "obverse_description": "Голова Либертас вправо, название страны и год.",
+        "reverse_description": "Номинал в растительном венке; знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1938",
+            "mintage_unc": 2805000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1936",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1934",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1933",
+            "mintage_unc": 1500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1932",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1931",
+            "mintage_unc": 2250000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1930",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1929",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1927",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1926",
+            "mintage_unc": 1500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1925",
+            "mintage_unc": 1500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1924",
+            "mintage_unc": 1100000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1921",
+            "mintage_unc": 2500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1920",
+            "mintage_unc": 3100000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1919,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · никель · 1919",
+            "mintage_unc": 1500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/29-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/638479A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/638479-switzerland-20-rappen-1938-bern-nickel-au-50-53-km-29",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/29-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/638479R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/638479-switzerland-20-rappen-1938-bern-nickel-au-50-53-km-29",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "20-rappen",
+      "catalog_number": "KM# 29a",
+      "fields": {
+        "title": "20 раппенов · медно-никелевый сплав · 1939–1967",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1939–1967",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "4",
+        "diameter_mm": "21.05",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "composition": "Cu 75 / Ni 25",
+        "obverse_description": "Голова Либертас вправо, название страны и год.",
+        "reverse_description": "Номинал в растительном венке; знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1967",
+            "mintage_unc": 8995000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1966",
+            "mintage_unc": 10785000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1965",
+            "mintage_unc": 15005000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1964",
+            "mintage_unc": 14370000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1963",
+            "mintage_unc": 9020000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1962",
+            "mintage_unc": 30145000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1961",
+            "mintage_unc": 8234000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1960",
+            "mintage_unc": 15469000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1959",
+            "mintage_unc": 10136000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1958",
+            "mintage_unc": 5037000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1957",
+            "mintage_unc": 2535000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1956",
+            "mintage_unc": 5111000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1955",
+            "mintage_unc": 9103000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1954",
+            "mintage_unc": 1504000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1953",
+            "mintage_unc": 6958000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1952",
+            "mintage_unc": 3075000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1951",
+            "mintage_unc": 3640000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1950",
+            "mintage_unc": 5970000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1947",
+            "mintage_unc": 5131000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1945",
+            "mintage_unc": 1992000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1944",
+            "mintage_unc": 7139000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1943",
+            "mintage_unc": 10173000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 раппенов · медно-никелевый сплав · 1939",
+            "mintage_unc": 8100000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/29a-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/522195A_d7d2e02d-9361-4212-ab6b-3fcf37cfe011_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/522195-coin-switzerland-20-rappen-1958-bern-au-50-53-copper-nickel-km-29a",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/29a-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/522195R_7b6370fc-65d8-49ec-8938-51e866190d49_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/522195-coin-switzerland-20-rappen-1958-bern-au-50-53-copper-nickel-km-29a",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "half-franc",
+      "catalog_number": "KM# 23",
+      "fields": {
+        "title": "½ франка · 1920–1967",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1920–1967",
+        "metal": "Серебро 0.835",
+        "weight_g": "2.5",
+        "diameter_mm": "18.2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "obverse_description": "Стоящая Гельвеция с копьём и щитом; звёзды по периметру.",
+        "reverse_description": "Номинал и год в венке; знак B."
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1967",
+            "mintage_unc": 16096000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1966",
+            "mintage_unc": 10008000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1965",
+            "mintage_unc": 17920000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1964",
+            "mintage_unc": 22720000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1963",
+            "mintage_unc": 25168000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1962",
+            "mintage_unc": 18272000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1961",
+            "mintage_unc": 6906000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1960",
+            "mintage_unc": 14528000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1959",
+            "mintage_unc": 12581000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1958",
+            "mintage_unc": 11558000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1957",
+            "mintage_unc": 12085000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1956",
+            "mintage_unc": 4250000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1955",
+            "mintage_unc": 1320000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1953",
+            "mintage_unc": 3567000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1952",
+            "mintage_unc": 14023000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1951",
+            "mintage_unc": 8530000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1950",
+            "mintage_unc": 7148000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1948",
+            "mintage_unc": 6113000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1946",
+            "mintage_unc": 6817000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1945",
+            "mintage_unc": 4928000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1944",
+            "mintage_unc": 7455000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1943",
+            "mintage_unc": 4573000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1942",
+            "mintage_unc": 2969000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1941",
+            "mintage_unc": 200000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1940",
+            "mintage_unc": 2002000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1939",
+            "mintage_unc": 1001000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1937",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1936",
+            "mintage_unc": 400000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1934",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1932",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1931",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1929",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1928",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1921",
+            "mintage_unc": 6000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "½ франка · 1920",
+            "mintage_unc": 5400000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/23-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/411020A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/411020-coin-switzerland-1-2-franc-1958-bern-ms-63-silver-km-23",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/23-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/411020R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/411020-coin-switzerland-1-2-franc-1958-bern-ms-63-silver-km-23",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 24",
+      "fields": {
+        "title": "1 франк · 1920–1967",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/switzerland-1-franc-1875-1967/?tid=8168",
+        "issue_range": "1920–1967",
+        "metal": "Серебро 0.835",
+        "weight_g": "5",
+        "diameter_mm": "23.2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "obverse_description": "Стоящая Гельвеция с копьём и щитом; звёзды по периметру.",
+        "reverse_description": "Номинал и год в венке; знак B."
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1967",
+            "mintage_unc": 2088000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1966",
+            "mintage_unc": 3032000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1965",
+            "mintage_unc": 5032000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1964",
+            "mintage_unc": 12560000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1963",
+            "mintage_unc": 13476000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1962",
+            "mintage_unc": 6220000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1961",
+            "mintage_unc": 6549000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1960",
+            "mintage_unc": 3523000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1959",
+            "mintage_unc": 1859000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1958",
+            "mintage_unc": 3580000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1957",
+            "mintage_unc": 6421000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1956,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1956",
+            "mintage_unc": 2500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1955",
+            "mintage_unc": 194000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1953",
+            "mintage_unc": 786000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1952",
+            "mintage_unc": 2853000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1947",
+            "mintage_unc": 624000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1946",
+            "mintage_unc": 2539000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1945",
+            "mintage_unc": 7794000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1944",
+            "mintage_unc": 6225000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1943",
+            "mintage_unc": 3526000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1940",
+            "mintage_unc": 2003000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1939",
+            "mintage_unc": 2106000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1937",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1936",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1934",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1932",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1931",
+            "mintage_unc": 1000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1928",
+            "mintage_unc": 1500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1921",
+            "mintage_unc": 3800000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "1 франк · 1920",
+            "mintage_unc": 3300000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/24-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/380112A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/380112-coin-switzerland-franc-1963-bern-ms-60-62-silver-km-24",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/24-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/380112R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/380112-coin-switzerland-franc-1963-bern-ms-60-62-silver-km-24",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "2-francs",
+      "catalog_number": "KM# 21",
+      "fields": {
+        "title": "2 франка · 1920–1967",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/switzerland-2-francs-1874-1967/?tid=8198",
+        "issue_range": "1920–1967",
+        "metal": "Серебро 0.835",
+        "weight_g": "10",
+        "diameter_mm": "27.4",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "obverse_description": "Стоящая Гельвеция с копьём и щитом; звёзды по периметру.",
+        "reverse_description": "Номинал и год в венке; знак B."
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1967",
+            "mintage_unc": 4132000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1965",
+            "mintage_unc": 8526000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1964",
+            "mintage_unc": 4558000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1963",
+            "mintage_unc": 8030000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1961",
+            "mintage_unc": 4653000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1960",
+            "mintage_unc": 1980000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1959,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1959",
+            "mintage_unc": 2905000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1958",
+            "mintage_unc": 650000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1957",
+            "mintage_unc": 2298000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1955",
+            "mintage_unc": 1032000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1953",
+            "mintage_unc": 438000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1948",
+            "mintage_unc": 920000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1947",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1946",
+            "mintage_unc": 1629000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1945,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1945",
+            "mintage_unc": 1134000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1944",
+            "mintage_unc": 6276000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1943",
+            "mintage_unc": 2089000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1941",
+            "mintage_unc": 1192000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1940",
+            "mintage_unc": 2503000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1939",
+            "mintage_unc": 1455000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1937",
+            "mintage_unc": 250000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1936",
+            "mintage_unc": 250000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1932",
+            "mintage_unc": 250000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1931",
+            "mintage_unc": 500000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1928",
+            "mintage_unc": 750000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1922",
+            "mintage_unc": 400000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1921",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "2 франка · 1920",
+            "mintage_unc": 2300000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/21-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1184701A_a1446f91-c0c4-46d5-b9d0-3aaecb7c6400.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1184701-switzerland-2-francs-1958-bern-silver-ms-63-km-21",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/21-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1184701R_3bd115dd-2ac7-4e4a-bd77-5b69cbeaa2c8_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1184701-switzerland-2-francs-1958-bern-silver-ms-63-km-21",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 37",
+      "fields": {
+        "title": "5 франков · большой тип · 1922–1923",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1922–1923",
+        "metal": "Серебро 0.900",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Надпись",
+        "composition": "Ag 90 / Cu 10",
+        "obverse_description": "Голова швейцарского пастуха вправо, название страны.",
+        "reverse_description": "Щит со швейцарским крестом, альпийские растения, номинал и год.",
+        "edge_inscription": "DOMINUS PROVIDEBIT"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · большой тип · 1923",
+            "mintage_unc": 11300000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · большой тип · 1922",
+            "mintage_unc": 2400000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/37-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1121239A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1121239-switzerland-5-francs-1923-bern-silver-ef-40-45-km-37",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/37-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1121239R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1121239-switzerland-5-francs-1923-bern-silver-ef-40-45-km-37",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 38",
+      "fields": {
+        "title": "5 франков · большой тип · 1924–1928",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1924–1928",
+        "metal": "Серебро 0.900",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Надпись",
+        "composition": "Ag 90 / Cu 10",
+        "obverse_description": "Голова швейцарского пастуха вправо, название страны.",
+        "reverse_description": "Щит со швейцарским крестом, альпийские растения, номинал и год.",
+        "edge_inscription": "DOMINUS PROVIDEBIT"
+      },
+      "issues": [
+        {
+          "year": 1928,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · большой тип · 1928",
+            "mintage_unc": 24000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · большой тип · 1926",
+            "mintage_unc": 2000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · большой тип · 1925",
+            "mintage_unc": 2830000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · большой тип · 1924",
+            "mintage_unc": 182000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/38-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/450484A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/450484-coin-switzerland-5-francs-1925-bern-au-55-58-silver-km-38",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/38-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/450484R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/450484-coin-switzerland-5-francs-1925-bern-au-55-58-silver-km-38",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 40",
+      "fields": {
+        "title": "5 франков · малый тип · 1931–1967",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1931–1967",
+        "metal": "Серебро 0.835",
+        "weight_g": "15",
+        "diameter_mm": "31.45",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Надпись",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "obverse_description": "Голова швейцарского пастуха вправо, название страны.",
+        "reverse_description": "Щит со швейцарским крестом, альпийские растения, номинал и год.",
+        "edge_inscription": "DOMINUS PROVIDEBIT"
+      },
+      "issues": [
+        {
+          "year": 1967,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1967",
+            "mintage_unc": 13817000,
+            "mintage_note": "Swissmint: тираж монет с датой 1967; часть отчеканена в 1968 году."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1966",
+            "mintage_unc": 9016000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1965",
+            "mintage_unc": 5021000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1954",
+            "mintage_unc": 6600000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1953",
+            "mintage_unc": 3403000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1952,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1952",
+            "mintage_unc": 155000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1951,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1951",
+            "mintage_unc": 1096000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1950,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1950",
+            "mintage_unc": 482000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1949",
+            "mintage_unc": 407000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1948,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1948",
+            "mintage_unc": 416000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1940",
+            "mintage_unc": 1601000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1939",
+            "mintage_unc": 2197000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1937",
+            "mintage_unc": 645000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1935",
+            "mintage_unc": 3000000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1933",
+            "mintage_unc": 5900000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1932",
+            "mintage_unc": 10580000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · малый тип · 1931",
+            "mintage_unc": 3520000,
+            "mintage_note": "Swissmint: отчётный тираж, округление до тысячи для массовых выпусков."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/40-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1167720A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1167720-switzerland-5-francs-1967-bern-silver-ms-60-62-km-40",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/40-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1167720R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1167720-switzerland-5-francs-1967-bern-silver-ms-60-62-km-40",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "10-francs",
+      "catalog_number": "KM# 36",
+      "fields": {
+        "title": "10 франков · врёнели · 1922",
+        "category": "1",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1922",
+        "metal": "Золото 0.900",
+        "weight_g": "3.226",
+        "diameter_mm": "19",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "composition": "Au 90 / Cu 10",
+        "obverse_description": "Голова Гельвеции влево, горы на заднем плане.",
+        "reverse_description": "Швейцарский крест в лучах, номинал и год; ветви."
+      },
+      "issues": [
+        {
+          "year": 1922,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "10 франков · врёнели · 1922",
+            "mintage_unc": 1020000,
+            "mintage_note": "Swissmint: точное число отчеканенных золотых монет."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/36-obverse.jpg",
+          "source": "https://img.ma-shops.com/saive/pic/combined21965.jpg",
+          "credit": "Philippe Saive / MA-Shops",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.ma-shops.com/saive/item.php?id=21965",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/36-reverse.jpg",
+          "source": "https://img.ma-shops.com/saive/pic/combined21965.jpg",
+          "credit": "Philippe Saive / MA-Shops",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.ma-shops.com/saive/item.php?id=21965",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "20-francs",
+      "catalog_number": "KM# 35",
+      "fields": {
+        "title": "20 франков · врёнели · 1922–1949",
+        "category": "1",
+        "source_url": "https://en.numista.com/7497",
+        "issue_range": "1922–1949",
+        "metal": "Золото 0.900",
+        "weight_g": "6.452",
+        "diameter_mm": "21",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Звёзды / надпись",
+        "composition": "Au 90 / Cu 10",
+        "obverse_description": "Голова Гельвеции влево, горы на заднем плане.",
+        "reverse_description": "Номинал и год; швейцарский крест и растительный орнамент.",
+        "edge_inscription": "22 звезды; 1947–1949 AD LEGEM ANNI MCMXXXI"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Берн",
+          "variety": "B, AD LEGEM ANNI MCMXXXI",
+          "fields": {
+            "title": "20 франков · врёнели · 1949",
+            "mintage_unc": 10000000,
+            "mintage_note": "Swissmint: точное число отчеканенных золотых монет."
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "Берн",
+          "variety": "B, AD LEGEM ANNI MCMXXXI",
+          "fields": {
+            "title": "20 франков · врёнели · 1947",
+            "mintage_unc": 9200000,
+            "mintage_note": "Swissmint: точное число отчеканенных золотых монет."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Берн",
+          "variety": "L B",
+          "fields": {
+            "title": "20 франков · врёнели · 1935",
+            "mintage_unc": 20008813,
+            "mintage_note": "Swissmint: чеканка 1945–1947 с датой L 1935."
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 франков · врёнели · 1935",
+            "mintage_unc": 175000,
+            "mintage_note": "Swissmint: точное число отчеканенных золотых монет."
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 франков · врёнели · 1930",
+            "mintage_unc": 3371764,
+            "mintage_note": "Swissmint: точное число отчеканенных золотых монет."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 франков · врёнели · 1927",
+            "mintage_unc": 5015000,
+            "mintage_note": "Swissmint: точное число отчеканенных золотых монет."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 франков · врёнели · 1926",
+            "mintage_unc": 50000,
+            "mintage_note": "Swissmint: точное число отчеканенных золотых монет."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 франков · врёнели · 1925",
+            "mintage_unc": 400000,
+            "mintage_note": "Swissmint: точное число отчеканенных золотых монет."
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "20 франков · врёнели · 1922",
+            "mintage_unc": 2783678,
+            "mintage_note": "Swissmint: точное число отчеканенных золотых монет."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/35-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1540100A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1540100-switzerland-20-francs-1935-bern-gold-au-55-58-km-35-1",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/35-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1540100R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1540100-switzerland-20-francs-1935-bern-gold-au-55-58-km-35-1",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 41",
+      "fields": {
+        "title": "5 франков · Фонд вооружения · 1936",
+        "category": "2",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1936",
+        "metal": "Серебро 0.835",
+        "weight_g": "15",
+        "diameter_mm": "31.45",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "obverse_description": "Сидящая девушка с мечом и голубем.",
+        "reverse_description": "Квадрат с крестом, девиз, номинал и год.",
+        "edge": "Надпись",
+        "edge_inscription": "DOMINUS PROVIDEBIT"
+      },
+      "issues": [
+        {
+          "year": 1936,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · Фонд вооружения · 1936",
+            "mintage_unc": 200000,
+            "mintage_note": "Swissmint: точный официальный тираж юбилейной монеты."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/41-obverse.jpg",
+          "source": "https://katzauction.b-cdn.net/imgs/230/225P_AIK12.jpg",
+          "credit": "Katz Auction",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://katzauction.com/lot/1376228",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/41-reverse.jpg",
+          "source": "https://katzauction.b-cdn.net/imgs/230/225P_AIK12.jpg",
+          "credit": "Katz Auction",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://katzauction.com/lot/1376228",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 42",
+      "fields": {
+        "title": "5 франков · 600 лет битве при Лаупене · 1939",
+        "category": "2",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1939",
+        "metal": "Серебро 0.835",
+        "weight_g": "15",
+        "diameter_mm": "31.45",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "obverse_description": "Воин с пращой, название страны.",
+        "reverse_description": "Швейцарский крест, номинал, дата и надпись LAUPEN.",
+        "edge": "Надпись",
+        "edge_inscription": "DOMINUS PROVIDEBIT"
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · 600 лет битве при Лаупене · 1939",
+            "mintage_unc": 30600,
+            "mintage_note": "Swissmint: точный официальный тираж юбилейной монеты."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/42-obverse.jpg",
+          "source": "https://katzauction.b-cdn.net/imgs/225/225P_AMS26.jpg",
+          "credit": "Katz Auction",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://katzauction.com/lot/1335637",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/42-reverse.jpg",
+          "source": "https://katzauction.b-cdn.net/imgs/225/225P_AMS26.jpg",
+          "credit": "Katz Auction",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://katzauction.com/lot/1335637",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 43",
+      "fields": {
+        "title": "5 франков · Национальная выставка в Цюрихе · 1939",
+        "category": "2",
+        "source_url": "https://en.numista.com/12902",
+        "issue_range": "1939",
+        "metal": "Серебро 0.835",
+        "weight_g": "19.5",
+        "diameter_mm": "33.6",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "obverse_description": "Швейцарский герб, название выставки, номинал и срок обмена.",
+        "reverse_description": "Фигуры людей, лошадь и плуг; ARBEIT GEMEINSCHAFT."
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "Ле-Локль, Huguenin",
+          "variety": "HF, матовая чеканка",
+          "fields": {
+            "title": "5 франков · Национальная выставка в Цюрихе · 1939",
+            "mintage_unc": 250,
+            "mintage_note": "Numista: HMZ 2-1223d; матовая разновидность."
+          }
+        },
+        {
+          "year": 1939,
+          "mint": "Ле-Локль, Huguenin",
+          "variety": "HF",
+          "fields": {
+            "title": "5 франков · Национальная выставка в Цюрихе · 1939",
+            "mintage_unc": 60000,
+            "mintage_note": "Numista: тираж обычного выпуска выставочной монеты."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/43-obverse.jpg",
+          "source": "https://katzauction.b-cdn.net/imgs/169/157c_bsd6.jpg",
+          "credit": "Katz Auction",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://katzauction.com/lot/1001776",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/43-reverse.jpg",
+          "source": "https://katzauction.b-cdn.net/imgs/169/157c_bsd6.jpg",
+          "credit": "Katz Auction",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://katzauction.com/lot/1001776",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 44",
+      "fields": {
+        "title": "5 франков · 650-летие Швейцарской конфедерации · 1941",
+        "category": "2",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1941",
+        "metal": "Серебро 0.835",
+        "weight_g": "15",
+        "diameter_mm": "31.45",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "obverse_description": "Три конфедерата разных эпох приносят клятву верности.",
+        "reverse_description": "Номинал, даты 1291 и 1941, крест и надпись.",
+        "edge": "Надпись",
+        "edge_inscription": "DOMINUS PROVIDEBIT"
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · 650-летие Швейцарской конфедерации · 1941",
+            "mintage_unc": 100150,
+            "mintage_note": "Swissmint: точный официальный тираж юбилейной монеты."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/44-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/57594A_1024x.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/57594-coin-switzerland-5-francs-1941-bern-au-55-58-silver-km-44",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/44-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/57594R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/57594-coin-switzerland-5-francs-1941-bern-au-55-58-silver-km-44",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 45",
+      "fields": {
+        "title": "5 франков · 500 лет битве при Санкт-Якобе · 1944",
+        "category": "2",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1944",
+        "metal": "Серебро 0.835",
+        "weight_g": "15",
+        "diameter_mm": "31.45",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "obverse_description": "Фигура воина с оружием.",
+        "reverse_description": "Номинал, название события и даты.",
+        "edge": "Надпись",
+        "edge_inscription": "DOMINUS PROVIDEBIT"
+      },
+      "issues": [
+        {
+          "year": 1944,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · 500 лет битве при Санкт-Якобе · 1944",
+            "mintage_unc": 101680,
+            "mintage_note": "Swissmint: точный официальный тираж юбилейной монеты."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/45-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/656876A_e7144819-79be-4e84-8c0b-58afbe056046.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/656876-coin-switzerland-5-francs-1944-bern-ms-60-62-silver-km-45",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/45-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/656876R_6e5e2ecc-b9ea-4f65-a922-4704fbf18304_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/656876-coin-switzerland-5-francs-1944-bern-ms-60-62-silver-km-45",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 48",
+      "fields": {
+        "title": "5 франков · 100-летие федеральной конституции · 1948",
+        "category": "2",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1948",
+        "metal": "Серебро 0.835",
+        "weight_g": "15",
+        "diameter_mm": "31.45",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "obverse_description": "Женская фигура, олицетворяющая конфедерацию, вручает юноше ветвь.",
+        "reverse_description": "Номинал, даты 1848 и 1948, латинская надпись.",
+        "edge": "Надпись",
+        "edge_inscription": "DOMINUS PROVIDEBIT"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · 100-летие федеральной конституции · 1948",
+            "mintage_unc": 500400,
+            "mintage_note": "Swissmint: точный официальный тираж юбилейной монеты."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/48-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1184666A_f520a17a-a973-4222-a426-46a8ac2d4eaf.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1184666-switzerland-5-francs-1948-bern-silver-au-55-58-km-48",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/48-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1184666R_233b47b6-0538-468d-8a86-bcf366ec6b97_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1184666-switzerland-5-francs-1948-bern-silver-au-55-58-km-48",
+          "note": "Типовое изображение."
+        }
+      }
+    },
+    {
+      "country": "switzerland",
+      "period": "ucoin-62",
+      "currency": "swiss-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 51",
+      "fields": {
+        "title": "5 франков · 100-летие Красного Креста · 1963",
+        "category": "2",
+        "source_url": "https://www.swissmint.ch/dam/en/sd-web/uF2jYPYeBoNC/Pr%C3%A4geliste-2026.pdf",
+        "issue_range": "1963",
+        "metal": "Серебро 0.835",
+        "weight_g": "15",
+        "diameter_mm": "31.45",
+        "composition": "Ag 83.5 / Cu 16.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "obverse_description": "Медсестра и двое раненых на носилках; даты 1863 и 1963.",
+        "reverse_description": "Номинал в центре, название страны по окружности.",
+        "edge": "Надпись",
+        "edge_inscription": "DOMINUS PROVIDEBIT"
+      },
+      "issues": [
+        {
+          "year": 1963,
+          "mint": "Берн",
+          "variety": "B",
+          "fields": {
+            "title": "5 франков · 100-летие Красного Креста · 1963",
+            "mintage_unc": 623000,
+            "mintage_note": "Swissmint: точный официальный тираж юбилейной монеты."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/switzerland/confederation-1917-1967/51-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1201644A_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1201644-switzerland-5-francs-1963-bern-silver-ef-40-45-km-51",
+          "note": "Типовое изображение."
+        },
+        "reverse": {
+          "path": "coins/switzerland/confederation-1917-1967/51-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/files/1201644R_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1201644-switzerland-5-francs-1963-bern-silver-ef-40-45-km-51",
+          "note": "Типовое изображение."
+        }
+      }
+    }
+  ]
+}

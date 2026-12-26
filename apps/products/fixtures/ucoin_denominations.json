@@ -7683,5 +7683,70 @@
         "source": "https://en.ucoin.net/catalog/?country=denmark&period=373"
       }
     ]
+  },
+  {
+    "country_slug": "switzerland",
+    "period_slug": "ucoin-62",
+    "currency": {
+      "slug": "swiss-franc",
+      "name": "Швейцарский франк"
+    },
+    "denominations": [
+      {
+        "slug": "1-rappen",
+        "name": "1 раппен",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "2-rappen",
+        "name": "2 раппена",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "5-rappen",
+        "name": "5 раппенов",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "10-rappen",
+        "name": "10 раппенов",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "20-rappen",
+        "name": "20 раппенов",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "half-franc",
+        "name": "½ франка",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "2-francs",
+        "name": "2 франка",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "5-francs",
+        "name": "5 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "10-francs",
+        "name": "10 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      },
+      {
+        "slug": "20-francs",
+        "name": "20 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=switzerland&period=62"
+      }
+    ]
   }
 ]

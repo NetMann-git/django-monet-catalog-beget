@@ -1809,3 +1809,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 384: switzerland-confederation-1968-2026
 
 Регулярные: 12; юбилейные: 47; выпуски: 499; фото: 118.
+
+## Шаг 385: switzerland-confederation-1917-1967
+
+Регулярные: 23; юбилейные: 7; выпуски: 340; фото: 60.
