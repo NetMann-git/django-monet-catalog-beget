@@ -2,7 +2,13 @@
 <section><h2>Сравнение {{ j.pair }} · {% if filters.group == "control" %}контроль{% else %}все снимки{% endif %}</h2>
 {% include "admin/euro_scale_table.html" with caption="Версия" rows=comparison.scores %}
 <p>Первый ответ · исправлено <b>{{ comparison.fixed }}</b> · новых ошибок <b>{{ comparison.lost }}</b>. Номинал · исправлено <b>{{ comparison.denom_fixed }}</b> · новых ошибок <b>{{ comparison.denom_lost }}</b>.</p>
-{% if j.known %}
+{% if j.geometry %}
+<p>Одинаковый номинал и вес сети 0,12. Время 394 включает первый проход 381, оценку контуров и повторы без OCR. Изменение среднего времени {{ comparison.delta }}%.</p>
+<p><a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=retry#gallery">Повторный поиск · {{ comparison.retried }}</a> ·
+<a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=replaced#gallery">Принят другой контур · {{ comparison.replaced }}</a> ·
+<a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=historical#gallery">Ошибки архива 381 · {{ comparison.archived }}</a> · из них верных теперь {{ comparison.rescued }}.</p>
+<p>Исправления и потери считаются относительно первого прохода на этом запуске. Для источника 388 расхождения повтора сверяются с обычным режимом 388.</p>
+{% elif j.known %}
 <p>380 ищет среди всех номиналов. В 381 задан верный номинал, поэтому его совпадение гарантировано. Сравнивайте Топ-1 и Топ-5.</p>
 <p>Один JPEG, два поиска по очереди без OCR. Порядок чередуется. Время выбора человеком не учитывается.
 {% if comparison.ratio %}Изменение времени <b>{{ comparison.delta }}%</b> · отношение времени 380 к 381 <b>{{ comparison.ratio }}</b>.{% endif %}</p>

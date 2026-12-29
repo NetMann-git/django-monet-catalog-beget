@@ -156,6 +156,8 @@ def engine(refs, files, mode='scale'):
         browser = pw.chromium.launch()
         page = browser.new_page(offline=True)
         bench.prepare(page,model,refs)
+        if mode=='geometry394':
+            page.add_script_tag(content=(bench.JS/'coin-geometry.js').read_text('utf8'))
 
         @lru_cache(maxsize=48)
         def photo(i):
@@ -166,6 +168,11 @@ def engine(refs, files, mode='scale'):
         page.expose_function('referenceData',photo)
         def recognize(blob,unit=None,reverse=False):
             args=[base64.b64encode(blob).decode(),None,[model],True]
+            if mode=='geometry394':
+                result=page.evaluate('a=>measure(a)',args+[mode,unit])
+                if any(int(refs[i]['unit'])!=unit for i in result['order']+result['previous']):
+                    raise CommandError('Ответ другого номинала.')
+                return result
             if mode=='network388':
                 # Rotate all six permutations. Never send the expected ID to the browser.
                 import itertools
@@ -250,12 +257,23 @@ def compare_start(uid,source,known=False):
     return start(uid,dict(cfg,source=source,known=known,from380=bool(cfg.get('source'))))
 
 
+def geometry_start(uid,source):
+    with database(path_for(uid,source)) as db:
+        job=db.execute('SELECT * FROM job').fetchone()
+        cfg=json.loads(job['config'])
+        total=len(json.loads(job['plan'] or '[]'))*cfg['amount']
+        if (not cfg.get('known') or cfg.get('geometry') or not total or
+                db.execute('SELECT count(*) FROM frames').fetchone()[0]!=total):
+            raise CommandError('Выберите завершённый отчёт 381 или 388.')
+    return start(uid,dict(cfg,source=source,geometry=True,experiment=False,from380=True))
+
+
 def network_start(uid,source):
     with database(path_for(uid,source)) as db:
         job = db.execute('SELECT * FROM job').fetchone()
         cfg = json.loads(job['config'])
         total = len(json.loads(job['plan'] or '[]'))*cfg['amount']
-        if (not cfg.get('known') or cfg.get('experiment') or not total or
+        if (cfg.get('geometry') or not cfg.get('known') or cfg.get('experiment') or not total or
                 db.execute('SELECT count(*) FROM frames').fetchone()[0]!=total):
             raise CommandError('Выберите завершённое сравнение 380 → 381.')
     return start(uid,dict(cfg,source=source,experiment=True))
@@ -333,6 +351,11 @@ def paired(db,source,refs,files,recognize,progress,known=False,from380=False,exp
             old = describe(result['previous'],result['old_ms'])
             new = describe(result['order'],result['ms'])
             row = saved.copy()
+            if 'geometry' in result:
+                row['geometry']=result['geometry']
+                row['archive_error']=not saved.get('archive',saved)['hit']
+                row.pop('modes',None)
+                row.pop('archive',None)
             row.update(new)
             row.update(previous=old,actual=int(refs[target]['unit']),valid=result['valid'],limit=result['limit'],
                        baseline_match=(not known or from380) and old['answer']==saved['answer'],candidates=result['candidates'],
@@ -350,6 +373,9 @@ def compare_run(uid,db,job,config,refs,files,fingerprint,progress):
     with database(path_for(uid,config['source'])) as source:
         source.execute('PRAGMA query_only=ON')
         plan,digest = check_source(source,refs)
+        if config.get('geometry'):
+            module=Path(__file__).parent/'static/products/js/coin-geometry.js'
+            fingerprint+=hashlib.sha256(module.read_bytes()).hexdigest()
         fingerprint += digest
         if job['plan'] and job['fingerprint']!=fingerprint:
             raise CommandError('Изменились исходные кадры, индекс, алгоритм или веса. Начните новое сравнение.')
@@ -358,6 +384,8 @@ def compare_run(uid,db,job,config,refs,files,fingerprint,progress):
         known = config.get('known',False)
         experiment = config.get('experiment',False)
         mode = 'network388' if experiment else ('unit381' if known else 'paired')
+        if config.get('geometry'):
+            mode='geometry394'
         with engine(refs,files,mode) as recognize:
             paired(db,source,refs,files,recognize,progress,known,config.get('from380',False),experiment)
 

@@ -17,9 +17,9 @@ def summary(uid,key):
     amount = cfg['amount']
     count = len(json.loads(job['plan'] or '[]'))
     total = count*amount
-    return dict(experiment=cfg.get('experiment'),known=cfg.get('known',False),from380=cfg.get('from380',False),
-                pair='388 · Влияние нейросети' if cfg.get('experiment') else '380 → 381' if cfg.get('known') else '378 → 380',
-                before='380' if cfg.get('known') else '378',after='381' if cfg.get('known') else '380',
+    return dict(geometry=cfg.get('geometry'),experiment=cfg.get('experiment'),known=cfg.get('known',False),from380=cfg.get('from380',False),
+                pair='381 → 394' if cfg.get('geometry') else '388 · Влияние нейросети' if cfg.get('experiment') else '380 → 381' if cfg.get('known') else '378 → 380',
+                before='381' if cfg.get('geometry') else '380' if cfg.get('known') else '378',after='394' if cfg.get('geometry') else '381' if cfg.get('known') else '380',
                 key=key,source=cfg.get('source'),date=job['created'],done=done,total=total,amount=amount,sources=count,
                 finished=bool(total and done==total),message=job['message'],pause=job['pause'],
                 limit=cfg['limit'],kind=scale.KINDS[cfg['kind']],units=cfg['units'])
@@ -158,7 +158,12 @@ def report(uid,key,params):
             extra['matrices'].insert(0,matrix(visible,True))
             result=extra['comparison']=comparison(visible)
             if job['known']:
-                for item,score,name in zip(extra['matrices'],result['scores'],('380','381')):
+                if job['geometry']:
+                    result.update(retried=sum(bool(r['geometry']['attempts']) for r in visible),
+                                  replaced=sum(r['geometry']['chosen']!='Исходный' for r in visible),
+                                  archived=sum(r['archive_error'] for r in visible),
+                                  rescued=sum(r['archive_error'] and r['hit'] for r in visible))
+                for item,score,name in zip(extra['matrices'],result['scores'],(job['before'],job['after'])):
                     item['name']=score['name']=name
                 before=sum(r['previous']['ms'] for r in visible)
                 after=sum(r['ms'] for r in visible)
@@ -186,6 +191,8 @@ def report(uid,key,params):
                         differs='Разные ответы',drift='Расхождение с архивом',
                         fixed='Исправлено хотя бы одним режимом',lost='Новая ошибка хотя бы в одном режиме',
                         incomplete='Неполное совмещение',all='Все снимки')
+    if job['geometry']:
+        statuses.update(retry='Повторный поиск',replaced='Принят другой контур',historical='Ошибки архива 381')
     status = params.get('status','archive' if job['experiment'] else 'errors')
     if status not in statuses:
         status = 'errors'
@@ -202,6 +209,9 @@ def report(uid,key,params):
                          differs=r['differs'],drift=r['drift'],incomplete=any(not m['valid'] for m in r['modes']),
                          fixed=not base['hit'] and (off['hit'] or boost['hit']),
                          lost=base['hit'] and not (off['hit'] and boost['hit']))
+        if job['geometry']:
+            flags.update(retry=r['geometry']['attempts'],replaced=r['geometry']['chosen']!='Исходный',
+                         historical=r['archive_error'])
         if not flags[status]:
             continue
         prediction = r['previous'] if r.get('previous') and params.get('matrix')=='before' else r
@@ -217,5 +227,5 @@ def report(uid,key,params):
     query = params.copy()
     query.pop('page',None)
     return dict(**extra,scale_job=job,overall=overall,tables=tables,filters=params,statuses=statuses,status=status,
-                gallery=Paginator(filtered,24 if job['experiment'] else 12).get_page(params.get('page')),query=urlencode(query),
+                gallery=Paginator(filtered,24 if job['experiment'] or job['geometry'] else 12).get_page(params.get('page')),query=urlencode(query),
                 incomplete=sum(not r['valid'] for r in rows))

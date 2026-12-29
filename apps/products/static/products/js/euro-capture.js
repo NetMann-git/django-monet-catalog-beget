@@ -168,7 +168,7 @@
     return value;
   }
   window.euroRefined=refined;
-  window.euroPrepare=(img,out,legacy=false)=>{
+  window.euroPrepare=(img,out,legacy=false,override=null)=>{
     const work=document.createElement('canvas');
     const scale=300/Math.max(img.naturalWidth,img.naturalHeight);
     work.width=Math.round(img.naturalWidth*scale);
@@ -176,7 +176,7 @@
     const ctx=work.getContext('2d');
     ctx.fillStyle='white';ctx.fillRect(0,0,work.width,work.height);
     ctx.drawImage(img,0,0,work.width,work.height);
-    const e=!legacy && (refined(img) || window.euroOutline(img) || window.euroOutline(img,true));
+    const e=override || !legacy && (refined(img) || window.euroOutline(img) || window.euroOutline(img,true));
     const info=e ? {found:true,ready:true,x:e.x*scale,y:e.y*scale,a:e.r*scale,b:e.minor*scale,angle:e.angle} : inspect(work);
     const target=out.getContext('2d',{willReadFrequently:true});
     target.fillStyle='#eee';target.fillRect(0,0,240,240);

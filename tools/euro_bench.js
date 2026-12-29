@@ -16,7 +16,7 @@ window.measure = async ([jpeg, truth, models, compare, mode, unit381, weight]) =
   const prepared = window.euroPrepare(img, canvas, legacy);
   const registration=mode==='base381'||mode==='paired' || mode==='scale' || mode==='multi' || mode==='wide' || mode==='register' || mode==='audit';
   const experiment=mode==="network388";
-  const fixed=experiment||mode==='fixed381';
+  const fixed=mode==="geometry394"||experiment||mode==='fixed381';
   const joint=registration || mode==='joint' || !mode ? window.euroJoint(img) : null;
   const trace=joint?.fine||{};
   const metal = fixed ? {bonus:()=>0} : joint || window.euroMetal(img,trace,legacy,!mode || mode==="373");
@@ -71,6 +71,16 @@ window.measure = async ([jpeg, truth, models, compare, mode, unit381, weight]) =
       initial.sort((a,b)=>b.rank-a.rank);
       const {selected}=await expand377(img,prepared.ellipse,initial,merged,joint,
         row=>window.referenceData(row.id),false,()=>true,()=>{},false,mode==='paired'||mode==='base381');
+      if(mode==='geometry394'){
+        const old_ms=Math.round(performance.now()-started);
+        const retry=await retryGeometry(img,prepared.ellipse,selected,pool,true,()=>null,
+          row=>window.referenceData(row.id),()=>true,()=>{});
+        if(retry.report.error)throw Error(retry.report.error);
+        const final=retry.selected;
+        return {previous:selected.items.map(p=>p.row.id),order:final.items.map(p=>p.row.id),
+          old_ms,ms:Math.round(performance.now()-started),limit:final.limit,valid:final.valid,
+          geometry:retry.report,candidates:[],reason:'Контур · '+retry.report.chosen};
+      }
       if(experiment){
         const ms=Math.round(performance.now()-started);
         return {ms,limit:selected.limit,valid:selected.valid,ellipse:!!prepared.ellipse,

@@ -397,6 +397,62 @@
     return decision;
   }
 
+  // Shared by the public finder and the offline benchmark. Only photo evidence
+  // can replace the original result. No target ID enters this decision.
+  async function retryGeometry(img,ellipse,base,pool,enabled,info,fetchRef,active,notify){
+    const leader=s=>s?.matches[s.ordered[0]?.place-1]?.similarity??0;
+    const attempts=[];
+    let selected=base,choice=null;
+    const initial=leader(base);
+    const report={initial,attempts,options:[],chosen:'Исходный',similarity:initial};
+    try{
+      const geometry=window.coinGeometry(img,ellipse,window.euroFitRim,window.euroOutline);
+      report.options=geometry.options;
+      if(ellipse && initial>=.50)return {selected,choice,report};
+      for(const option of geometry.choices.slice(0,2)){
+        if(!active())return null;
+        notify(option.name);
+        const canvas=document.createElement('canvas');
+        canvas.width=canvas.height=240;
+        const prepared=window.euroPrepare(img,canvas,false,option.e);
+        const queries=[...scan(prepared.image)];
+        try{queries.push(...scan(img));}catch{}
+        const all=[];
+        for(let i=0;i<pool.length;i++){
+          if(i%40===0){
+            await new Promise(resolve=>setTimeout(resolve,0));
+            if(!active())return null;
+          }
+          const row=pool[i];
+          const item={row,info:info(row),material:0,...align(row.vector,queries)};
+          item.adjustment=enabled ? .12*(neuralScore(item)-.5):0;
+          item.preliminary=item.base+item.adjustment+(item.info?.bonus||0);
+          all.push(item);
+        }
+        all.sort((a,b)=>b.preliminary-a.preliminary);
+        const multi=await multi378(img,option.e,all,active);
+        if(!multi||!active())return null;
+        const scores=multi.merged.slice(0,32);
+        for(const item of scores)refine(item);
+        rankDenominations(scores,null);
+        scores.sort((a,b)=>b.rank-a.rank);
+        const search=await expand377(img,option.e,scores,multi.merged,null,fetchRef,false,active);
+        if(!search||!active())return null;
+        const candidate=search.selected,value=leader(candidate);
+        attempts.push({name:option.name,value,quality:option.quality,valid:candidate.valid});
+        if(candidate.valid && value>=.50 && value>report.similarity+.07 &&
+           value>=candidate.best-.001 && candidate.gap>=.04){
+          selected=candidate;choice=option;
+          report.chosen=choice.name;report.similarity=value;
+          if(candidate.strong)break;
+        }
+      }
+    }catch(error){
+      report.error=String(error.message||error).slice(0,120);
+    }
+    return {selected,choice,report};
+  }
+
   function confidence(scores) {
     const first=scores[0];
     if(scores.length===1) return 'Уверенность не оценена — только один эталон. Сверьте рисунок.';
@@ -534,12 +590,23 @@
       }
       rankDenominations(scores,geo);
       scores.sort((a,b)=>b.rank-a.rank);
-      if(ellipse && window.euroRegister){
+      if(window.euroRegister){
         status.textContent='Совмещаем фото с эталонами…';
         const search=await expand377(img,ellipse,scores,multi.merged,geo,undefined,false,
           ()=>ticket===version,n=>{status.textContent='Совмещаем фото · до '+n+' кандидатов…';},false,false);
         if(ticket!==version || !search)return;
-        scores.splice(0,scores.length,...search.selected.items);
+        const retry=await retryGeometry(img,ellipse,search.selected,pool,enabled,evidence,undefined,
+          ()=>ticket===version,name=>{status.textContent='Уточняем контур · '+name.toLowerCase()+'…';});
+        if(!retry||ticket!==version)return;
+        if(retry.choice){
+          search.selected=retry.selected;
+          window.euroPrepare(img,preview.querySelector('canvas'),false,retry.choice.e);
+          preview.hidden=false;
+          preview.querySelector('p').textContent='Контур уточнён · '+retry.choice.name.toLowerCase();
+        }
+        if(ellipse||retry.choice)scores.splice(0,scores.length,...search.selected.items);
+        if(retry.report.similarity<.35 && pool.length>1)
+          verdict.textContent='Слабое совпадение. Проверьте рисунок или переснимите монету на контрастном фоне.';
         if(search.selected.strong)verdict.textContent='Совмещение выделило один вариант. Проверьте номинал и год.';
       }
       if(!verdict.textContent)verdict.textContent=confidence(scores);

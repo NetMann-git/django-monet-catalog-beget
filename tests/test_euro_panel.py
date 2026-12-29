@@ -457,6 +457,35 @@ class PanelTests(TestCase):
             self.assertContains(page,f'data-wrong="?scale={study}&amp;asset=ref&amp;num={row["archive"]["first"]}"')
         self.assertContains(self.client.get(self.url,dict(scale=study,group='control'),**self.local),'только контроль')
 
+        self.assertContains(page,'Сравнить контуры 381 и 394')
+        geo=scale.geometry_start(uid,study)
+        seen=[]
+        @contextmanager
+        def geometry(refs,files,mode):
+            self.assertEqual(mode,'geometry394')
+            def predict(blob,unit,reverse):
+                seen.append(blob)
+                ids=[i for i,r in enumerate(refs) if int(r['unit'])==unit]
+                return dict(previous=ids,order=ids,limit=8,valid=True,old_ms=10,ms=12,
+                            geometry=dict(initial=.1,similarity=.85,chosen='Цвет',options=[],
+                                          attempts=[dict(name='Цвет',value=.85,valid=True)]),
+                            candidates=[],reason='Цвет')
+            yield predict
+        with patch.object(scale,'catalog',return_value=(refs,list(range(len(refs))),'a')), \
+                patch.object(scale,'engine',geometry),patch.object(scale,'thumbnail',return_value=b'jpg'), \
+                patch.object(scale.variants,'render',side_effect=AssertionError('regenerated')):
+            scale.run(uid,geo,lambda n,*_:scale.pause(uid,geo) if n==13 else None)
+            self.assertEqual(seen,calls[:13])
+            scale.pause(uid,geo,False)
+            scale.run(uid,geo,lambda *_:None)
+        self.assertEqual(seen,calls)
+        result=reports.report(uid,geo,{'status':'historical'})
+        self.assertEqual(result['comparison']['retried'],600)
+        self.assertEqual(result['gallery'].paginator.count,info['gallery'].paginator.count)
+        self.assertContains(self.client.get(self.url,dict(scale=geo),**self.local),'381 → 394')
+        with self.assertRaises(scale.CommandError):
+            scale.geometry_start(uid,geo)
+
     def test_scale_matrix_legacy(self):
         from apps.products import euro_scale_report as reports
         rows=[dict(num=i,unit=u,answer='Германия · 2 евроцента · Дубовая ветвь',country='Германия')
