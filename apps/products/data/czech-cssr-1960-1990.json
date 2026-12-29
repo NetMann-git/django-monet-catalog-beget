@@ -1,0 +1,2337 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "1-haler",
+      "catalog_number": "KM# 51",
+      "fields": {
+        "title": "1 геллер · 1962–1986",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-1-heller-1962-1986/?tid=4624",
+        "issue_range": "1962–1986",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "weight_g": "0.5",
+        "diameter_mm": "16",
+        "thickness_mm": "1",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 1 в обрамлении листьев липы, звезда."
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 геллер · 1986",
+            "mintage_unc": 3360000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 геллер · 1963",
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1962; отдельно не суммировать. uCoin также указывает Proof без числа."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 геллер · 1962",
+            "mintage_unc": 20056000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/51-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:1_haler_CSK_(1962-1986).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/51-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:1_haler_CSK_(1962-1986).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "3-halere",
+      "catalog_number": "KM# 52",
+      "fields": {
+        "title": "3 геллера · 1962–1963",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-3-hellers-1962-1963/?tid=4627",
+        "issue_range": "1962–1963",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "weight_g": "0.66",
+        "diameter_mm": "18",
+        "thickness_mm": "1",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 3 в венке из листьев липы, звезда."
+      },
+      "issues": [
+        {
+          "year": 1963,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "3 геллера · 1963",
+            "mintage_unc": 5130000
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "3 геллера · 1962",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Редкий выпуск; uCoin указывает наборы и Proof, точное число не установлено."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/52-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:3_halere_CSK_(1962-1963).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/52-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:3_halere_CSK_(1962-1963).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "5-haleru",
+      "catalog_number": "KM# 53",
+      "fields": {
+        "title": "5 геллеров · первый тип · 1962–1976",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-5-hellers-1962-1976/?tid=4629",
+        "issue_range": "1962–1976",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "weight_g": "0.8",
+        "diameter_mm": "20",
+        "thickness_mm": "1",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 5 в венке из листьев липы, звезда."
+      },
+      "issues": [
+        {
+          "year": 1976,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1976",
+            "mintage_unc": 15550000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1975",
+            "mintage_unc": 15510000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1974",
+            "mintage_unc": 15510000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1973",
+            "mintage_unc": 10140000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1972",
+            "mintage_unc": 10090000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1970",
+            "mintage_unc": 5090000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1967",
+            "mintage_unc": 20770000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1966",
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1962; отдельно не суммировать. Numista также указывает Proof."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1963",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1962; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · первый тип · 1962",
+            "mintage_unc": 55150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/53-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:5_haleru_CSK_(1962-1976).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/53-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:5_haleru_CSK_(1962-1976).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "5-haleru",
+      "catalog_number": "KM# 86",
+      "fields": {
+        "title": "5 геллеров · второй тип · 1977–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-5-hellers-1977-1990/?tid=4639",
+        "issue_range": "1977–1990",
+        "metal": "Алюминий",
+        "composition": "Al 97,6%, Mg 2%, Mn 0,4% (Numista)",
+        "weight_g": "0.75",
+        "diameter_mm": "16.2",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 5 h, звезда над цифрой."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1990",
+            "mintage_unc": 13950000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1989",
+            "mintage_unc": 110000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1988",
+            "mintage_unc": 8029999,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 8030000. uCoin: наборы около 29000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1987",
+            "mintage_unc": 520000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1986",
+            "mintage_unc": 20020000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 20000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1985",
+            "mintage_bu": 39791,
+            "mintage_note": "Numista: только в наборах, 39791 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1984",
+            "mintage_bu": 39957,
+            "mintage_note": "Numista: только в наборах, 39957 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1983",
+            "mintage_bu": 60000,
+            "mintage_note": "Numista: только в наборах, 60000 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1982",
+            "mintage_bu": 53847,
+            "mintage_note": "Numista: только в наборах, 53847 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1981",
+            "mintage_bu": 66160,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: общий наборный тираж, качество не разделено. uCoin отмечает Proof без точного числа."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1980",
+            "mintage_bu": 50600,
+            "mintage_note": "Numista: только в наборах, 50600 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1979",
+            "mintage_unc": 72380000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1978",
+            "mintage_unc": 51110000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · второй тип · 1977",
+            "mintage_unc": 26710000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/86-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:5_haleru_CSK_(1977-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/86-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:5_haleru_CSK_(1977-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "10-haleru",
+      "catalog_number": "KM# 49.1",
+      "fields": {
+        "title": "10 геллеров · первый тип · 1961–1971",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-10-hellers-1961-1971/?tid=4653",
+        "issue_range": "1961–1971",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "weight_g": "1.17",
+        "diameter_mm": "22",
+        "thickness_mm": "1.2",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 10 в венке из листьев липы, звезда."
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1971",
+            "mintage_unc": 30450000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1970",
+            "mintage_unc": 50005000,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 50000000."
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1969",
+            "mintage_unc": 80000000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1968",
+            "mintage_unc": 37275000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1967",
+            "mintage_unc": 46990000,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 47000000."
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1966",
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1965",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1964",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Кремница",
+          "variety": "KM# 49.2, аверс 50 геллеров",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1963",
+            "mintage_unc": 3600,
+            "mintage_note": "Numista: редкая перепутка штемпелей, 3600 шт."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Кремница",
+          "variety": "KM# 49.1, обычный аверс",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1963",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1962",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · первый тип · 1961",
+            "mintage_unc": 314480000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/49.1-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_hellers_1966,_CSSR_(obverse).jpg",
+          "credit": "Wikimedia Commons / Person or Persons Unknown",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Типовое фото. JPEG."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/49.1-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_hellers_1966,_CSSR_(reverse).jpg",
+          "credit": "Wikimedia Commons / Person or Persons Unknown",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Типовое фото. JPEG."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "10-haleru",
+      "catalog_number": "KM# 80",
+      "fields": {
+        "title": "10 геллеров · второй тип · 1974–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-10-hellers-1974-1990/?tid=4664",
+        "issue_range": "1974–1990",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "weight_g": "0.9",
+        "diameter_mm": "18.2",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 10 h, звезда над цифрами."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1990",
+            "mintage_unc": 25220000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1989",
+            "mintage_unc": 50300000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1988",
+            "mintage_unc": 47479999,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 47480000. uCoin: наборы около 29000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1987",
+            "mintage_unc": 30030000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1986",
+            "mintage_unc": 87260000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 20000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1985",
+            "mintage_unc": 92929791,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 92930000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1984",
+            "mintage_unc": 40369957,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 40370000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1983",
+            "mintage_unc": 50560000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1982",
+            "mintage_unc": 74568847,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 74570000. uCoin: наборы около 53000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1981",
+            "mintage_unc": 43616160,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 43616000."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1980",
+            "mintage_unc": 31280600,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 31280000. uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1979",
+            "mintage_unc": 30240000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1978",
+            "mintage_unc": 62620000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1977",
+            "mintage_unc": 151760000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1976",
+            "mintage_unc": 182000000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1975",
+            "mintage_unc": 41002000,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 41000000."
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · второй тип · 1974",
+            "mintage_unc": 11470000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/80-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_haleru_CSK_(1974-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/80-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_haleru_CSK_(1974-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "20-haleru",
+      "catalog_number": "KM# 74",
+      "fields": {
+        "title": "20 геллеров · 1972–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-20-hellers-1972-1990/?tid=4681",
+        "issue_range": "1972–1990",
+        "metal": "Никелевая латунь",
+        "composition": "Cu 79%, Zn 20%, Ni 1% (Numista)",
+        "weight_g": "2.6",
+        "diameter_mm": "19.5",
+        "thickness_mm": "1.2",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 20 h, звезда над цифрами."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1990",
+            "mintage_unc": 15030000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1989",
+            "mintage_unc": 29980000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1988",
+            "mintage_unc": 18259999,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 18260000. uCoin: наборы около 29000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1987",
+            "mintage_unc": 26975000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1986",
+            "mintage_unc": 37055000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 20000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1985",
+            "mintage_unc": 40454791,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 40455000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1984",
+            "mintage_unc": 33684957,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 33685000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1983",
+            "mintage_unc": 50160000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1982",
+            "mintage_unc": 41238847,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 41239000. uCoin: наборы около 53000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1981",
+            "mintage_unc": 35126160,
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 35126000."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1980",
+            "mintage_unc": 52300600,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 52301000. uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1979",
+            "mintage_unc": 12120000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1978",
+            "mintage_unc": 30095000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1977",
+            "mintage_unc": 30655000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1976",
+            "mintage_unc": 30540000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1975",
+            "mintage_unc": 30025000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1974",
+            "mintage_unc": 24795000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1973",
+            "mintage_unc": 39095000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1972",
+            "mintage_unc": 25820000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/74-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:20_haleru_CSK_(1972-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/74-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:20_haleru_CSK_(1972-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "25-haleru",
+      "catalog_number": "KM# 54",
+      "fields": {
+        "title": "25 геллеров · 1962–1964",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-25-hellers-1962-1964/?tid=4700",
+        "issue_range": "1962–1964",
+        "metal": "Алюминий",
+        "composition": "Алюминий",
+        "weight_g": "1.43",
+        "diameter_mm": "24",
+        "thickness_mm": "1.2",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 25 в венке из листьев липы, звезда."
+      },
+      "issues": [
+        {
+          "year": 1964,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "25 геллеров · 1964",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1962; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "25 геллеров · 1963",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1962; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "25 геллеров · 1962",
+            "mintage_unc": 69880000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/54-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:25_haleru_CSK_(1962-1964).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/54-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:25_haleru_CSK_(1962-1964).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "50-haleru",
+      "catalog_number": "KM# 55.1",
+      "fields": {
+        "title": "50 геллеров · первый тип · 1963–1971",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-50-hellers-1963-1971/?tid=4703",
+        "issue_range": "1963–1971",
+        "metal": "Томбак",
+        "composition": "Cu 90%, Zn 10% (Numista)",
+        "weight_g": "3",
+        "diameter_mm": "21.5",
+        "thickness_mm": "1.3",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 50 в венке из листьев липы, звезда."
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · первый тип · 1971",
+            "mintage_unc": 20800000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · первый тип · 1970",
+            "mintage_unc": 31536000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Кремница",
+          "variety": "KM# 55.2, без точек",
+          "fields": {
+            "title": "50 геллеров · первый тип · 1969",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: аверс от 10 геллеров; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Кремница",
+          "variety": "KM# 55.1, обычный аверс",
+          "fields": {
+            "title": "50 геллеров · первый тип · 1969",
+            "mintage_unc": 9876000,
+            "mintage_note": "Numista: обычный вариант."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · первый тип · 1965",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1963; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · первый тип · 1964",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1963; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · первый тип · 1963",
+            "mintage_unc": 80560000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/55.1-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:50_haleru_CSK_(1963-1971).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/55.1-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:50_haleru_CSK_(1963-1971).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "50-haleru",
+      "catalog_number": "KM# 89",
+      "fields": {
+        "title": "50 геллеров · второй тип · 1978–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-50-hellers-1978-1990/?tid=4709",
+        "issue_range": "1978–1990",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "3.2",
+        "diameter_mm": "20.8",
+        "thickness_mm": "1.4",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 50 h, звезда над цифрами."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1990",
+            "mintage_unc": 7742000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1989",
+            "mintage_unc": 13030000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1988",
+            "mintage_unc": 5089999,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 29000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1987",
+            "mintage_unc": 5138000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1986",
+            "mintage_unc": 10020000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 20000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1985",
+            "mintage_unc": 10467791,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1984",
+            "mintage_unc": 16207957,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1983",
+            "mintage_unc": 16168000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1982",
+            "mintage_unc": 14261847,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 53000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1981",
+            "mintage_bu": 66160,
+            "mintage_note": "Numista: только в наборах, 66160 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1980",
+            "mintage_bu": 50600,
+            "mintage_note": "Numista: только в наборах, 50600 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1979",
+            "mintage_unc": 76116000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · второй тип · 1978",
+            "mintage_unc": 40480000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/89-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:50_haleru_CSK_(1978-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/89-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:50_haleru_CSK_(1978-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "1-koruna",
+      "catalog_number": "KM# 50",
+      "fields": {
+        "title": "1 крона · 1961–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-1-koruna-1961-1990/?tid=4722",
+        "issue_range": "1961–1990",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "weight_g": "4",
+        "diameter_mm": "23",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Женщина сажает веточку липы, номинал 1."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1990",
+            "mintage_unc": 19368000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1989",
+            "mintage_unc": 1038000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1988",
+            "mintage_bu": 29999,
+            "mintage_note": "Numista: только в наборах, 29999 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1987",
+            "mintage_bu": 30000,
+            "mintage_note": "Numista: только в наборах, 30000 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1986",
+            "mintage_unc": 2789000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 20000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1985",
+            "mintage_unc": 10545751,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 10546000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1984",
+            "mintage_unc": 9732957,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 9733000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1983",
+            "mintage_unc": 4758000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1982",
+            "mintage_unc": 17162847,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 17163000. uCoin: наборы около 53000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1981",
+            "mintage_unc": 7179160,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 7179000."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1980",
+            "mintage_unc": 24512600,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 24513000. uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1979",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1980; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1977",
+            "mintage_unc": 10434000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1976",
+            "mintage_unc": 14211000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1975",
+            "mintage_unc": 6657000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1971",
+            "mintage_unc": 10152000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1970",
+            "mintage_unc": 31036000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1969",
+            "mintage_unc": 21820000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1968",
+            "mintage_unc": 10696000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1967",
+            "mintage_unc": 7924000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1966",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1965",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1964",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1963",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1962",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1961; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1961,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1961",
+            "mintage_unc": 146946000,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 146964000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/50-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:1_koruna_CSK_(1961-1990).png",
+          "credit": "Wikimedia Commons / Krokodyl, Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/50-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:1_koruna_CSK_(1961-1990).png",
+          "credit": "Wikimedia Commons / Krokodyl, Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "2-koruny",
+      "catalog_number": "KM# 75",
+      "fields": {
+        "title": "2 кроны · 1972–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-2-koruny-1972-1990/?tid=4748",
+        "issue_range": "1972–1990",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "edge": "Орнамент; известны варианты гурта",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Серп, молот и звезда в стилизованном листе липы, номинал 2 Kčs."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1990",
+            "mintage_unc": 10672000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1989",
+            "mintage_unc": 9092000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1988",
+            "mintage_bu": 29999,
+            "mintage_note": "Numista: только в наборах, 29999 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1987",
+            "mintage_bu": 30000,
+            "mintage_note": "Numista: только в наборах, 30000 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1986",
+            "mintage_unc": 10262000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 20000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1985",
+            "mintage_unc": 6771791,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 6772000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1984",
+            "mintage_unc": 8633957,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 8634000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1983",
+            "mintage_unc": 10190000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1982",
+            "mintage_unc": 8107847,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 8108000. uCoin: наборы около 53000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1981",
+            "mintage_unc": 17264160,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 17264000."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Кремница",
+          "variety": "обычный гурт",
+          "fields": {
+            "title": "2 кроны · 1980",
+            "mintage_unc": 14942600,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: известен гурт как у 5 крон; отдельный тираж неизвестен. uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Кремница",
+          "variety": "гурт как у 5 крон",
+          "fields": {
+            "title": "2 кроны · 1980",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: вариант известен; отдельный тираж не установлен. Не прибавлять к основному тиражу."
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1977",
+            "mintage_unc": 4201000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1976",
+            "mintage_unc": 1100000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1975",
+            "mintage_unc": 35094000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Кремница",
+          "variety": "обычный гурт",
+          "fields": {
+            "title": "2 кроны · 1974",
+            "mintage_unc": 27957000,
+            "mintage_note": "Numista: известен гурт как у 5 крон; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Кремница",
+          "variety": "гурт как у 5 крон",
+          "fields": {
+            "title": "2 кроны · 1974",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: вариант известен; отдельный тираж не установлен. Не прибавлять к основному тиражу."
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Кремница",
+          "variety": "обычный гурт",
+          "fields": {
+            "title": "2 кроны · 1973",
+            "mintage_unc": 21087000,
+            "mintage_note": "Numista: известен гурт как у 5 крон; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Кремница",
+          "variety": "гурт как у 5 крон",
+          "fields": {
+            "title": "2 кроны · 1973",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: вариант известен; отдельный тираж не установлен. Не прибавлять к основному тиражу."
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 кроны · 1972",
+            "mintage_unc": 20344000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/75-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/181763A_8c2af3df-245d-4ea7-b6b6-74f3ca6fca4d_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/181763-coin-czechoslovakia-2-koruny-1990-ms-63-copper-nickel-km-75",
+          "note": "Типовое фото. Для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/75-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/181763R_2965e375-df48-461c-b99c-2c57612f3c45_2048x2048@2x.progressive.jpg",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/181763-coin-czechoslovakia-2-koruny-1990-ms-63-copper-nickel-km-75",
+          "note": "Типовое фото. Для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "3-koruny",
+      "catalog_number": "KM# 57",
+      "fields": {
+        "title": "3 кроны · 1965–1969",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-3-koruny-1965-1969/?tid=4765",
+        "issue_range": "1965–1969",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "5.5",
+        "diameter_mm": "23.5",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "edge": "Орнамент",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Пять листьев липы на знамени, номинал 3 Kčs."
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "3 кроны · 1969",
+            "mintage_unc": 10080000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "3 кроны · 1968",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "3 кроны · 1966",
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: тираж включён в 1965; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "3 кроны · 1965",
+            "mintage_unc": 15000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/57-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:3_koruny_CSK_(1965-1969).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/57-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:3_koruny_CSK_(1965-1969).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-37",
+      "currency": "czechoslovak-koruna",
+      "denomination": "5-korun",
+      "catalog_number": "KM# 60",
+      "fields": {
+        "title": "5 крон · 1966–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-5-korun-1966-1990/?tid=4769",
+        "issue_range": "1966–1990",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "7",
+        "diameter_mm": "26",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "edge": "Орнамент (волны)",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб ЧССР: чешский лев со словацким щитом; название страны и год.",
+        "reverse_description": "Номинал 5 Kčs, цветок и стилизованные подъёмные краны."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1990",
+            "mintage_unc": 2783000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1989",
+            "mintage_unc": 5039000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 30000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1988",
+            "mintage_bu": 29999,
+            "mintage_note": "Numista: только в наборах, 29999 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1987",
+            "mintage_bu": 30000,
+            "mintage_note": "Numista: только в наборах, 30000 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1986",
+            "mintage_bu": 20000,
+            "mintage_note": "Numista: только в наборах, 20000 шт.; BU по классификации uCoin."
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1985",
+            "mintage_unc": 6763791,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 6764000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1984",
+            "mintage_unc": 6856957,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 6857000. uCoin: наборы около 39000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1983",
+            "mintage_unc": 6704000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1982",
+            "mintage_unc": 6903847,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 6904000. uCoin: наборы около 53000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1981",
+            "mintage_unc": 8620160,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 8620000."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1980",
+            "mintage_unc": 12558600,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: уточнённый тираж, uCoin указывает 12559000. uCoin: наборы около 50000; не прибавлены к тиражу Numista, чтобы не учитывать дважды."
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1979",
+            "mintage_unc": 9219000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1978",
+            "mintage_unc": 5317000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1975",
+            "mintage_unc": 17158000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1974",
+            "mintage_unc": 20053000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1973",
+            "mintage_unc": 15620000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1970",
+            "mintage_unc": 10073000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Кремница",
+          "variety": "прямая дата",
+          "fields": {
+            "title": "5 крон · 1969",
+            "mintage_unc": 5486000,
+            "mintage_note": "Numista: известна также дата полукругом без отдельного тиража."
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Кремница",
+          "variety": "дата полукругом",
+          "fields": {
+            "title": "5 крон · 1969",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: вариант известен; отдельный тираж не установлен. Не прибавлять к основному тиражу."
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1968",
+            "mintage_unc": 14120000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1967",
+            "mintage_unc": 4544000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · 1966",
+            "mintage_unc": 6383000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/60-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:5_korun_CSK_(1966-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/cssr-1960-1990/60-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:5_korun_CSK_(1966-1990).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    }
+  ]
+}
