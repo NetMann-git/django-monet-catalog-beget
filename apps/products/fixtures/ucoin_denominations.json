@@ -7923,5 +7923,65 @@
         "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=37"
       }
     ]
+  },
+  {
+    "country_slug": "czech_republic",
+    "period_slug": "ucoin-207",
+    "currency": {
+      "slug": "czechoslovak-koruna",
+      "name": "Чехословацкая крона"
+    },
+    "denominations": [
+      {
+        "slug": "1-haler",
+        "name": "1 геллер",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      },
+      {
+        "slug": "3-halere",
+        "name": "3 геллера",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      },
+      {
+        "slug": "5-haleru",
+        "name": "5 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      },
+      {
+        "slug": "10-haleru",
+        "name": "10 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      },
+      {
+        "slug": "20-haleru",
+        "name": "20 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      },
+      {
+        "slug": "25-haleru",
+        "name": "25 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      },
+      {
+        "slug": "50-haleru",
+        "name": "50 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      },
+      {
+        "slug": "1-koruna",
+        "name": "1 крона",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      },
+      {
+        "slug": "2-koruny",
+        "name": "2 кроны",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      },
+      {
+        "slug": "5-korun",
+        "name": "5 крон",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
+      }
+    ]
   }
 ]
