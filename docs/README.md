@@ -1813,3 +1813,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 385: switzerland-confederation-1917-1967
 
 Регулярные: 23; юбилейные: 7; выпуски: 340; фото: 60.
+
+## Шаг 386: czech-republic-1993-2026
+
+Регулярные: 10; юбилейные: 8; выпуски: 262; фото: 36.
