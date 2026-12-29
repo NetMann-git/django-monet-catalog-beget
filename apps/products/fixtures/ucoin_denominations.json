@@ -8073,5 +8073,85 @@
         "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=172"
       }
     ]
+  },
+  {
+    "country_slug": "kazakhstan",
+    "period_slug": "ucoin-108",
+    "currency": {
+      "slug": "kazakhstani-tenge",
+      "name": "Казахстанский тенге"
+    },
+    "denominations": [
+      {
+        "slug": "2-tiyn",
+        "name": "2 тиын",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "5-tiyn",
+        "name": "5 тиын",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "10-tiyn",
+        "name": "10 тиын",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "20-tiyn",
+        "name": "20 тиын",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "50-tiyn",
+        "name": "50 тиын",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "1-tenge",
+        "name": "1 тенге",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "2-tenge",
+        "name": "2 тенге",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "3-tenge",
+        "name": "3 тенге",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "5-tenge",
+        "name": "5 тенге",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "10-tenge",
+        "name": "10 тенге",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "20-tenge",
+        "name": "20 тенге",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "50-tenge",
+        "name": "50 тенге",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "100-tenge",
+        "name": "100 тенге",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      },
+      {
+        "slug": "200-tenge",
+        "name": "200 тенге",
+        "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
+      }
+    ]
   }
 ]
