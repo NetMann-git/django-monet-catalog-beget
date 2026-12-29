@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "czech_republic",
+      "period": "ucoin-213",
+      "currency": "bohemian-and-moravian-koruna",
+      "denomination": "10-haleru",
+      "catalog_number": "KM# 1",
+      "fields": {
+        "title": "10 геллеров · 1940–1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/bohemia_moravia-10-hellers-1940-1944/?tid=28905",
+        "issue_range": "1940–1944",
+        "metal": "Цинк",
+        "composition": "Цинк",
+        "weight_g": "1.88",
+        "diameter_mm": "17",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Коронованный чешский лев; название протектората по-немецки и по-чешски и год.",
+        "reverse_description": "Карлов мост в Праге, волны, номинал 10."
+      },
+      "issues": [
+        {
+          "year": 1944,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1944",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1943",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1942",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1941",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1940",
+            "mintage_unc": 82114000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: общий тираж 1940–1944, не отдельный год. uCoin отмечает BU без отдельного тиража."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/bohemia-moravia-1939-1945/1-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_haleru_CEK_(1940-1944).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/bohemia-moravia-1939-1945/1-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_haleru_CEK_(1940-1944).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-213",
+      "currency": "bohemian-and-moravian-koruna",
+      "denomination": "20-haleru",
+      "catalog_number": "KM# 2",
+      "fields": {
+        "title": "20 геллеров · 1940–1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/bohemia_moravia-20-hellers-1940-1944/?tid=28910",
+        "issue_range": "1940–1944",
+        "metal": "Цинк",
+        "composition": "Цинк",
+        "weight_g": "2.63",
+        "diameter_mm": "20",
+        "thickness_mm": "1.25",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Коронованный чешский лев; название протектората по-немецки и по-чешски и год.",
+        "reverse_description": "Номинал 20, колосья, серп и липовая ветвь."
+      },
+      "issues": [
+        {
+          "year": 1944,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1944",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1943",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1942",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1941",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1940",
+            "mintage_unc": 106526000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: общий тираж 1940–1944, не отдельный год. uCoin указывает 106525000; принято значение Numista 106526000. uCoin отмечает BU без отдельного тиража."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/bohemia-moravia-1939-1945/2-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:20_haleru_CEK_(1940-1944).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/bohemia-moravia-1939-1945/2-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:20_haleru_CEK_(1940-1944).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-213",
+      "currency": "bohemian-and-moravian-koruna",
+      "denomination": "50-haleru",
+      "catalog_number": "KM# 3",
+      "fields": {
+        "title": "50 геллеров · 1940–1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/bohemia_moravia-50-hellers-1940-1944/?tid=28915",
+        "issue_range": "1940–1944",
+        "metal": "Цинк",
+        "composition": "Цинк",
+        "weight_g": "3.7",
+        "diameter_mm": "22",
+        "thickness_mm": "1.4",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Коронованный чешский лев; название протектората по-немецки и по-чешски и год.",
+        "reverse_description": "Номинал 50, веточки липы и колосья."
+      },
+      "issues": [
+        {
+          "year": 1944,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1944",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1943",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1942",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1941",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1940; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1940,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1940",
+            "mintage_unc": 53270000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: общий тираж 1940–1944, не отдельный год. uCoin отмечает BU без отдельного тиража."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/bohemia-moravia-1939-1945/3-obverse.jpg",
+          "source": "https://zbiory.mnk.pl/en/catalog/454859",
+          "credit": "Muzeum Narodowe w Krakowie",
+          "terms": "CC0 / общественное достояние",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "MNK VII-P-44048, 1941. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/bohemia-moravia-1939-1945/3-reverse.jpg",
+          "source": "https://zbiory.mnk.pl/en/catalog/454859",
+          "credit": "Muzeum Narodowe w Krakowie",
+          "terms": "CC0 / общественное достояние",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "MNK VII-P-44048, 1941. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-213",
+      "currency": "bohemian-and-moravian-koruna",
+      "denomination": "1-koruna",
+      "catalog_number": "KM# 4",
+      "fields": {
+        "title": "1 крона · 1941–1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/bohemia_moravia-1-koruna-1941-1944/?tid=28921",
+        "issue_range": "1941–1944",
+        "metal": "Цинк",
+        "composition": "Цинк",
+        "weight_g": "4.5",
+        "diameter_mm": "23",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Коронованный чешский лев; название протектората по-немецки и по-чешски.",
+        "reverse_description": "Номинал 1, веточки липы и год."
+      },
+      "issues": [
+        {
+          "year": 1944,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1944",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1941; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1943",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1941; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1942",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: включено в общий тираж 1941; раздельное число неизвестно. uCoin отмечает BU без отдельного тиража."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "Лиса-над-Лабем (Vichr a spol.)",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1941",
+            "mintage_unc": 102817000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Numista: общий тираж 1941–1944, не отдельный год. uCoin отмечает BU без отдельного тиража."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/bohemia-moravia-1939-1945/4-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:1_koruna_CEK_(1941-1944).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/bohemia-moravia-1939-1945/4-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:1_koruna_CEK_(1941-1944).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    }
+  ]
+}

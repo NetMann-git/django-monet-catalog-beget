@@ -7983,5 +7983,35 @@
         "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=207"
       }
     ]
+  },
+  {
+    "country_slug": "czech_republic",
+    "period_slug": "ucoin-213",
+    "currency": {
+      "slug": "bohemian-and-moravian-koruna",
+      "name": "Крона Богемии и Моравии"
+    },
+    "denominations": [
+      {
+        "slug": "10-haleru",
+        "name": "10 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=213"
+      },
+      {
+        "slug": "20-haleru",
+        "name": "20 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=213"
+      },
+      {
+        "slug": "50-haleru",
+        "name": "50 геллеров",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=213"
+      },
+      {
+        "slug": "1-koruna",
+        "name": "1 крона",
+        "source": "https://ru.ucoin.net/catalog/?country=czech_republic&period=213"
+      }
+    ]
   }
 ]
