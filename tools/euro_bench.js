@@ -5,7 +5,7 @@ window.loadFaces = signatures => {
     id, unit, country, title, signature:s, vector: features(Uint8Array.from(atob(s), c => c.charCodeAt(0)))
   }));
 };
-window.measure = async ([jpeg, truth, models, compare, mode, unit381]) => {
+window.measure = async ([jpeg, truth, models, compare, mode, unit381, weight]) => {
   const started=performance.now();
   const img = new Image();
   img.src = (jpeg.startsWith('iVBOR') ? 'data:image/png;base64,' : 'data:image/jpeg;base64,') + jpeg;
@@ -15,7 +15,8 @@ window.measure = async ([jpeg, truth, models, compare, mode, unit381]) => {
   const legacy=mode==='old';
   const prepared = window.euroPrepare(img, canvas, legacy);
   const registration=mode==='base381'||mode==='paired' || mode==='scale' || mode==='multi' || mode==='wide' || mode==='register' || mode==='audit';
-  const fixed=mode==='fixed381';
+  const experiment=mode==="network388";
+  const fixed=experiment||mode==='fixed381';
   const joint=registration || mode==='joint' || !mode ? window.euroJoint(img) : null;
   const trace=joint?.fine||{};
   const metal = fixed ? {bonus:()=>0} : joint || window.euroMetal(img,trace,legacy,!mode || mode==="373");
@@ -49,7 +50,7 @@ window.measure = async ([jpeg, truth, models, compare, mode, unit381]) => {
     const method=triple?methods[pass]:metal;
     Object.assign(network, weights);
     const all = pairs.map(item => {
-      const adjustment = .12 * (neuralScore(item) - .5);
+      const adjustment = experiment && weight===0 ? 0 : (experiment ? weight : .12) * (neuralScore(item) - .5);
       const material = compare && !mode && pass===0 ? 0 : method.bonus(item.row.unit);
       return {...item, adjustment, material, preliminary: item.base + adjustment + material};
     }).sort((a,b) => b.preliminary - a.preliminary);
@@ -70,6 +71,14 @@ window.measure = async ([jpeg, truth, models, compare, mode, unit381]) => {
       initial.sort((a,b)=>b.rank-a.rank);
       const {selected}=await expand377(img,prepared.ellipse,initial,merged,joint,
         row=>window.referenceData(row.id),false,()=>true,()=>{},false,mode==='paired'||mode==='base381');
+      if(experiment){
+        const ms=Math.round(performance.now()-started);
+        return {ms,limit:selected.limit,valid:selected.valid,ellipse:!!prepared.ellipse,
+          order:selected.items.map(p=>p.row.id),
+          details:selected.items.map(p=>({pre:merged.indexOf(p)+1,delta:p.adjustment,
+            similarity:selected.matches.find(m=>m.id===p.row.id)?.similarity??null})),
+          shortlist:merged.map(p=>p.row.id)};
+      }
       if(mode==='base381'){
         const {items}=denomination380(selected,joint);
         return {order:items.map(p=>p.row.id),ms:Math.round(performance.now()-started)};

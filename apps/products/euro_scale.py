@@ -166,6 +166,14 @@ def engine(refs, files, mode='scale'):
         page.expose_function('referenceData',photo)
         def recognize(blob,unit=None,reverse=False):
             args=[base64.b64encode(blob).decode(),None,[model],True]
+            if mode=='network388':
+                # Rotate all six permutations. Never send the expected ID to the browser.
+                import itertools
+                order = list(itertools.permutations((0, 1, 2)))[reverse % 6]
+                result = [None]*3
+                for pos in order:
+                    result[pos] = page.evaluate('a=>measure(a)',args+[mode,unit,(0,.12,.24)[pos]])
+                return result
             if mode!='unit381':
                 return page.evaluate('a=>measure(a)',args+[mode])
             # Only the second search gets the value the visitor would select.
@@ -242,6 +250,39 @@ def compare_start(uid,source,known=False):
     return start(uid,dict(cfg,source=source,known=known,from380=bool(cfg.get('source'))))
 
 
+def network_start(uid,source):
+    with database(path_for(uid,source)) as db:
+        job = db.execute('SELECT * FROM job').fetchone()
+        cfg = json.loads(job['config'])
+        total = len(json.loads(job['plan'] or '[]'))*cfg['amount']
+        if (not cfg.get('known') or cfg.get('experiment') or not total or
+                db.execute('SELECT count(*) FROM frames').fetchone()[0]!=total):
+            raise CommandError('Выберите завершённое сравнение 380 → 381.')
+    return start(uid,dict(cfg,source=source,experiment=True))
+
+
+def diagnose_network(run,target,describe,refs):
+    ids = run['order']
+    if (not ids or len(ids)!=len(set(ids)) or len(ids)!=len(run['details']) or
+            any(not 0<=i<len(refs) or refs[i]['unit']!=refs[target]['unit'] for i in ids)):
+        raise CommandError('Неверные кандидаты в сравнении нейросети.')
+    result = describe(ids,run['ms'])
+    pos = result['position']
+    pre = run['shortlist'].index(target)+1
+    if result['hit']:
+        reason = 'Верно'
+    elif not run['ellipse']:
+        reason = 'Не найден эллипс, совмещение недоступно'
+    elif not pos:
+        reason = 'Эталон вне первых 64 до сравнения деталей' if pre>64 else 'Эталон не вошёл в итоговый отбор'
+    elif not run['valid']:
+        reason = 'Неполное совмещение кандидатов'
+    else:
+        reason = 'Эталон уступил при ранжировании'
+    return dict(result,pre=pre,valid=run['valid'],limit=run['limit'],reason=reason,
+                winner=run['details'][0],expected=run['details'][pos-1] if pos else None)
+
+
 def check_source(source,refs):
     job = source.execute('SELECT * FROM job').fetchone()
     plan = json.loads(job['plan'])
@@ -262,7 +303,7 @@ def check_source(source,refs):
     return plan,digest.hexdigest()
 
 
-def paired(db,source,refs,files,recognize,progress,known=False,from380=False):
+def paired(db,source,refs,files,recognize,progress,known=False,from380=False,experiment=False):
     done = db.execute('SELECT COUNT(*) FROM frames').fetchone()[0]
     total = source.execute('SELECT COUNT(*) FROM frames').fetchone()[0]
     clock = time.monotonic()
@@ -271,22 +312,34 @@ def paired(db,source,refs,files,recognize,progress,known=False,from380=False):
             return
         saved = json.loads(raw)
         target = saved['target']
-        result = recognize(blob,int(refs[target]['unit']),bool(num%2)) if known else recognize(blob)
+        if experiment:
+            runs = recognize(blob,int(refs[target]['unit']),num-1)
+        else:
+            result = recognize(blob,int(refs[target]['unit']),bool(num%2)) if known else recognize(blob)
         def describe(ids,ms):
             i = ids[0]
             return dict(first=i,answer=refs[i]['name']+' · '+refs[i]['title'],
                         predicted=int(refs[i]['unit']),position=ids.index(target)+1 if target in ids else None,
                         hit=target==i,near=target in ids[:5],denom=refs[i]['unit']==refs[target]['unit'],
                         same_country=refs[i]['country']==refs[target]['country'],ms=ms)
-        old = describe(result['previous'],result['old_ms'])
-        new = describe(result['order'],result['ms'])
-        row = saved.copy()
-        row.update(new)
-        row.update(previous=old,actual=int(refs[target]['unit']),valid=result['valid'],limit=result['limit'],
-                   baseline_match=(not known or from380) and old['answer']==saved['answer'],candidates=result['candidates'],
-                   reason=result['reason'],photo_hash=variants.checksum(blob))
+        if experiment:
+            modes = [diagnose_network(run,target,describe,refs) for run in runs]
+            new = modes[1]
+            row = {k:saved[k] for k in ('target','country','unit','title','kind','tilt','lighting','quality','control','actual')}
+            row.update(new,modes=modes,archive={k:saved[k] for k in ('first','answer','hit','position')},
+                       photo_hash=variants.checksum(blob))
+            thumbnails = {target,saved['first'],*(r['first'] for r in modes)}
+        else:
+            old = describe(result['previous'],result['old_ms'])
+            new = describe(result['order'],result['ms'])
+            row = saved.copy()
+            row.update(new)
+            row.update(previous=old,actual=int(refs[target]['unit']),valid=result['valid'],limit=result['limit'],
+                       baseline_match=(not known or from380) and old['answer']==saved['answer'],candidates=result['candidates'],
+                       reason=result['reason'],photo_hash=variants.checksum(blob))
+            thumbnails = {target,new['first'],old['first']}
         with db:
-            for i in {target,new['first'],old['first']}:
+            for i in thumbnails:
                 if not db.execute('SELECT 1 FROM thumbs WHERE idx=?',(i,)).fetchone():
                     db.execute('INSERT INTO thumbs VALUES(?,?)',(i,thumbnail(files[i])))
             db.execute('INSERT INTO frames VALUES(?,?,?)',(num,json.dumps(row,ensure_ascii=False),blob))
@@ -303,8 +356,10 @@ def compare_run(uid,db,job,config,refs,files,fingerprint,progress):
         with db:
             db.execute("UPDATE job SET plan=?,fingerprint=?,message=''",(json.dumps(plan),fingerprint))
         known = config.get('known',False)
-        with engine(refs,files,'unit381' if known else 'paired') as recognize:
-            paired(db,source,refs,files,recognize,progress,known,config.get('from380',False))
+        experiment = config.get('experiment',False)
+        mode = 'network388' if experiment else ('unit381' if known else 'paired')
+        with engine(refs,files,mode) as recognize:
+            paired(db,source,refs,files,recognize,progress,known,config.get('from380',False),experiment)
 
 
 def run(uid,key,progress):

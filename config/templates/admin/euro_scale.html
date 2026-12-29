@@ -22,6 +22,11 @@
 {% elif j.finished %}<form method="post">{% csrf_token %}<input type="hidden" name="scale" value="{{ j.key }}">
 <button type="submit" class="button" style="background:#126554;color:white" name="action" value="scale_compare">Сравнить 378 и 380 на этих {{ j.done }} фото</button>
 <p>Создаётся отдельная запись. Старый отчёт и снимки сохраняются.</p></form>{% endif %}
+{% if j.finished and j.known and not j.experiment %}
+<form method="post">{% csrf_token %}<input type="hidden" name="scale" value="{{ j.key }}">
+<button type="submit" class="button" name="action" value="scale_network">Сравнить три режима нейросети на этих {{ j.done }} фото</button>
+<p>Создаётся отдельная проверка на сохранённых JPEG. Обучение и генерация не запускаются.</p></form>
+{% endif %}
 {% if j.finished and not j.known %}
 <form method="post">{% csrf_token %}<input type="hidden" name="scale" value="{{ j.key }}">
 <button type="submit" class="button" name="action" value="scale_known">Сравнить 380 и 381 на этих {{ j.done }} фото</button>
@@ -33,6 +38,9 @@
 {% elif not busy %}<button class="button" name="action" value="scale_resume">Продолжить проверку</button>{% else %}Дождитесь окончания другой проверки.{% endif %}</form>{% endif %}
 </section>
 {% if j.done %}
+{% if j.experiment %}
+{% include "admin/euro_network_report.html" %}
+{% else %}
 <h2>Точность {% if j.source %}{{ j.after }}{% else %}378{% endif %} · {% if j.finished %}итог{% else %}промежуточный результат{% endif %}</h2>
 {% include "admin/euro_scale_table.html" with rows=overall caption="Набор" %}
 <p>Искусственные снимки. Контроль выделен по тем же эталонам, что при разбиении каталога для обучения. Исходные изображения могли быть известны модели. Результат на фото с телефона может отличаться.</p>
@@ -42,6 +50,7 @@
 <h3>Подробная статистика · {% if filters.group == "control" %}только контроль{% else %}все снимки{% endif %}</h3>
 {% for t in tables %}<details><summary>{{ t.label }}</summary>{% include "admin/euro_scale_table.html" with rows=t.rows caption=t.label %}</details>{% endfor %}
 <p class="help">Наклон оценён по сжатию при генерации. Освещение учитывает добавленный блик. Качество JPEG задано при сохранении снимка.</p>
+{% endif %}
 <section id="gallery"><h2>Галерея · {{ gallery.paginator.count }} фото</h2>
 {% if filters.a %}<p>Матрица {% if filters.matrix == "before" or not j.source %}{{ j.before }}{% else %}{{ j.after }}{% endif %} · настоящий номинал {{ filters.a }} ц. → ответ {{ filters.b }} ц. <a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=all#gallery">Убрать отбор ячейки</a></p>{% endif %}
 <form method="get" class="filters" action="#gallery"><input type="hidden" name="scale" value="{{ j.key }}"><input type="hidden" name="group" value="{{ filters.group }}">
@@ -50,14 +59,24 @@
 {% for t in tables %}<label>{{ t.label }}<select name="{{ t.field }}"><option value="">Все</option>{% for s in t.rows %}<option {% if t.value == s.name %}selected{% endif %}>{{ s.name }}</option>{% endfor %}</select></label>{% endfor %}
 <label>№ фото<input type="number" min="1" name="num" value="{{ filters.num }}" style="width:80px"></label>
 <button class="button">Показать</button><a href="?scale={{ j.key }}#gallery">Сбросить</a></form></section>
-{% for r in gallery %}<article><h3>№{{ r.num }} · {{ r.country }} · {{ r.unit }}{% if r.control %} · контроль{% endif %} · {% if r.hit %}верно{% elif r.position %}место {{ r.position }}{% else %}вне отбора{% endif %}</h3>
+{% for r in gallery %}<article><h3>№{{ r.num }} · {{ r.country }} · {{ r.unit }}{% if r.control %} · контроль{% endif %} · {% if j.experiment %}обычный режим · {% endif %}{% if r.hit %}верно{% elif r.position %}место {{ r.position }}{% else %}вне отбора{% endif %}</h3>
+{% if j.experiment %}
+<p>{{ r.tilt }} · {{ r.lighting }} · {{ r.quality }} · в архиве 381 первый ответ «{{ r.archive.answer }}»{% if r.drift %} · при повторе изменился{% endif %}</p>
+<div style="overflow:auto"><table><thead><tr><th>Режим</th><th>Эталон до отбора → итог</th><th>Лимит кандидатов</th><th>Сходство лидера / эталона</th><th>Поправка сети для эталона</th><th>мс</th><th>Диагностика</th></tr></thead>
+<tbody>{% for m in r.modes %}<tr><th>{{ m.name }}</th><td>{{ m.pre }} → {{ m.position|default:"—" }}</td><td>{{ m.limit }}</td>
+<td>{{ m.winner.similarity|floatformat:4|default:"—" }} / {{ m.expected.similarity|floatformat:4|default:"—" }}</td>
+<td>{{ m.expected.delta|floatformat:4|default:"—" }}</td><td>{{ m.ms }}</td><td>{{ m.reason }}{% if not m.valid %} · расчёт неполный{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+{% else %}
 <p>{{ r.tilt }} · {{ r.lighting }} · {{ r.quality }} · лимит {{ r.limit }} · {{ r.ms }} мс{% if not r.valid %} · неполное совмещение{% endif %}</p>
+{% endif %}
 {% if r.duplicate %}<p>Одинаковые JPEG с разными номиналами · № {{ r.duplicate }}</p>{% endif %}
 {% if r.previous %}<p>{{ j.pair }} · место {{ r.previous.position|default:"—" }} → {{ r.position|default:"—" }} · {{ r.reason }}{% if r.fixed %} · Исправлено{% elif r.lost %} · Новая ошибка{% endif %}</p>{% endif %}
 <div class="pictures" {% if r.previous %}style="grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr))"{% endif %}>
 <figure>Снимок<a href="?scale={{ j.key }}&amp;asset=photo&amp;num={{ r.num }}" target="_blank" rel="noopener"><img loading="lazy" alt="Фото {{ r.num }}" src="?scale={{ j.key }}&amp;asset=photo&amp;num={{ r.num }}"></a></figure>
 {% if r.previous %}<figure>Ответ {{ j.before }}<img loading="lazy" alt="Ответ {{ j.before }}" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.previous.first }}">{{ r.previous.answer }}</figure>{% endif %}
-<figure>{% if r.previous %}Ответ {{ j.after }}{% else %}Первый ответ{% endif %}<img loading="lazy" alt="Первый ответ" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.first }}">{{ r.answer }}</figure>
+{% if j.experiment %}
+{% for m in r.modes %}<figure>{{ m.name }}<img loading="lazy" alt="{{ m.name }}" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ m.first }}">{{ m.answer }}</figure>{% endfor %}
+{% else %}<figure>{% if r.previous %}Ответ {{ j.after }}{% else %}Первый ответ{% endif %}<img loading="lazy" alt="Первый ответ" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.first }}">{{ r.answer }}</figure>{% endif %}
 <figure>Правильный эталон<img loading="lazy" alt="Эталон" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.target }}">{{ r.title }}</figure>
 </div>
 {% if r.candidates %}<details><summary>Как уточнялся номинал</summary>

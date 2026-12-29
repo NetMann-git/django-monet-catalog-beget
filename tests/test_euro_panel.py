@@ -414,6 +414,42 @@ class PanelTests(TestCase):
         self.assertEqual(reports.report(uid,chosen_key,{})['comparison']['ratio'],'2.00')
         self.assertContains(self.client.get(self.url,dict(scale=chosen_key),**self.local),'380 → 381')
 
+        page=self.client.get(self.url,dict(scale=chosen_key),**self.local)
+        self.assertContains(page,'Сравнить три режима нейросети на этих 600 фото')
+        with self.assertRaises(scale.CommandError):
+            scale.network_start(uid,paired_key)
+        study=scale.network_start(uid,chosen_key)
+        before=hashlib.sha256(scale.path_for(uid,chosen_key).read_bytes()).digest()
+        replayed=[]
+        @contextmanager
+        def triple(refs,files,mode):
+            self.assertEqual(mode,'network388')
+            def predict(blob,unit,sequence):
+                self.assertEqual(sequence,len(replayed))
+                replayed.append(blob)
+                ids=[i for i,r in enumerate(refs) if int(r['unit'])==unit]
+                return [dict(order=order,shortlist=ids,ms=10+i,limit=8,valid=True,ellipse=True,
+                             details=[dict(delta=0,similarity=.5)]*len(order))
+                        for i,order in enumerate([ids[::-1],ids,ids])]
+            yield predict
+        with patch.object(scale,'catalog',return_value=(refs,list(range(len(refs))),'a')), \
+                patch.object(scale,'engine',triple),patch.object(scale,'thumbnail',return_value=b'jpg'), \
+                patch.object(scale.variants,'render',side_effect=AssertionError('regenerated')):
+            scale.run(uid,study,lambda n,*_:scale.pause(uid,study) if n==13 else None)
+            self.assertEqual(replayed,calls[:13])
+            scale.pause(uid,study,False)
+            scale.run(uid,study,lambda *_:None)
+        self.assertEqual(replayed,calls)
+        self.assertEqual(before,hashlib.sha256(scale.path_for(uid,chosen_key).read_bytes()).digest())
+        info=reports.report(uid,study,{})
+        self.assertEqual(info['network']['drift'],0)
+        self.assertEqual(info['gallery'].paginator.count,reports.report(uid,chosen_key,{'status':'errors'})['gallery'].paginator.count)
+        lines=info['network']['groups'][0]['lines']
+        self.assertEqual([x['ms'] for x in lines],[10,11,12])
+        self.assertEqual(lines[1]['lost'],0)
+        self.assertContains(self.client.get(self.url,dict(scale=study),**self.local),'Усиленный')
+        self.assertContains(self.client.get(self.url,dict(scale=study,group='control'),**self.local),'только контроль')
+
     def test_scale_matrix_legacy(self):
         from apps.products import euro_scale_report as reports
         rows=[dict(num=i,unit=u,answer='Германия · 2 евроцента · Дубовая ветвь',country='Германия')

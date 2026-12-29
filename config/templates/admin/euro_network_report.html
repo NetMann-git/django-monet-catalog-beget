@@ -1,0 +1,14 @@
+<section>
+<h2>Влияние нейросети · {% if filters.group == "control" %}только контроль{% else %}все снимки{% endif %}</h2>
+<p><a href="?scale={{ j.key }}">Все группы</a> · <a href="?scale={{ j.key }}&amp;group=control">Только контроль</a></p>
+<p>На каждом JPEG номинал задан. Время включает распознавание с готовым индексом без OCR. Порядок трёх проходов чередуется. Исправления и новые ошибки считаются относительно повторного обычного прохода 381.</p>
+{% for group in network.groups %}
+<h3>{{ group.label }}</h3>
+<div style="overflow:auto"><table><thead><tr><th>Вес сети</th><th>Топ-1</th><th>Топ-5</th><th>Среднее, мс</th><th>Исправлено</th><th>Новых ошибок</th><th>Неполных</th></tr></thead>
+<tbody>{% for m in group.lines %}<tr><th>{{ m.name }}</th><td>{{ m.hit }}</td><td>{{ m.near }}</td><td>{{ m.ms }}</td><td>{{ m.fixed }}</td><td>{{ m.lost }}</td><td>{{ m.incomplete }}</td></tr>{% endfor %}</tbody></table></div>
+{% endfor %}
+<p><a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=archive#gallery">Ошибки исходного 381 · {{ network.errors }}</a> ·
+<a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=drift#gallery">Расхождения повтора с архивом · {{ network.drift }}</a> ·
+<a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=differs#gallery">Разные ответы режимов</a></p>
+<p>В галерее указано место правильного эталона до сравнения деталей и после совмещения. Прочерк означает отсутствие результата. Сходство измеряет корреляцию рельефа. Диагностика показывает этап ошибки. На реальных фотографиях точность может отличаться.</p>
+</section>

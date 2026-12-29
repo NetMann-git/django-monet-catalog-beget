@@ -17,8 +17,8 @@ def summary(uid,key):
     amount = cfg['amount']
     count = len(json.loads(job['plan'] or '[]'))
     total = count*amount
-    return dict(known=cfg.get('known',False),from380=cfg.get('from380',False),
-                pair='380 → 381' if cfg.get('known') else '378 → 380',
+    return dict(experiment=cfg.get('experiment'),known=cfg.get('known',False),from380=cfg.get('from380',False),
+                pair='388 · Влияние нейросети' if cfg.get('experiment') else '380 → 381' if cfg.get('known') else '378 → 380',
                 before='380' if cfg.get('known') else '378',after='381' if cfg.get('known') else '380',
                 key=key,source=cfg.get('source'),date=job['created'],done=done,total=total,amount=amount,sources=count,
                 finished=bool(total and done==total),message=job['message'],pause=job['pause'],
@@ -107,6 +107,30 @@ def comparison(rows):
                 mismatch=sum(not r['baseline_match'] for r in rows))
 
 
+NETWORK_NAMES = ('Без сети · 0', 'Обычный · 0,12', 'Усиленный · 0,24')
+
+
+def network_report(rows):
+    for row in rows:
+        for name,run in zip(NETWORK_NAMES,row['modes']):
+            run['name']=name
+        row['differs']=len({r['first'] for r in row['modes']})>1
+        row['drift']=row['first']!=row['archive']['first']
+    groups=[]
+    for label,subset in [('Все снимки группы',rows)]+[
+            (kind,[r for r in rows if r['kind']==kind]) for kind in sorted({r['kind'] for r in rows})]:
+        lines=[]
+        for i,name in enumerate(NETWORK_NAMES):
+            runs=[r['modes'][i] for r in subset]
+            lines.append(dict(metrics(name,runs),
+                fixed=sum(x['hit'] and not r['hit'] for x,r in zip(runs,subset)),
+                lost=sum(not x['hit'] and r['hit'] for x,r in zip(runs,subset)),
+                incomplete=sum(not x['valid'] for x in runs)))
+        groups.append(dict(label=label,lines=lines))
+    return dict(groups=groups,errors=sum(not r['archive']['hit'] for r in rows),
+                drift=sum(r['drift'] for r in rows))
+
+
 def report(uid,key,params):
     job = summary(uid,key)
     with scale.database(scale.path_for(uid,key)) as db:
@@ -123,7 +147,9 @@ def report(uid,key,params):
     if params.get('group')=='control':
         visible = [r for r in rows if r['control']]
     extra = {}
-    if visible:
+    if job['experiment']:
+        extra['network']=network_report(visible)
+    elif visible:
         table = matrix(visible)
         if not job['source']:
             table['name']='378'
@@ -154,7 +180,13 @@ def report(uid,key,params):
                     design='Тот же номинал, другой эталон',outside='Вне отбора',duplicate='Одинаковые JPEG разных номиналов')
     if job['source']:
         statuses.update(fixed='Исправлено',lost='Новые ошибки',changed='Смена ответа',before='Ошибки '+job['before'])
-    status = params.get('status','errors')
+    if job['experiment']:
+        statuses = dict(archive='Ошибки исходного 381',errors='Ошибки обычного режима',
+                        off='Ошибки без сети',boost='Ошибки усиленного режима',
+                        differs='Разные ответы',drift='Расхождение с архивом',
+                        fixed='Исправлено хотя бы одним режимом',lost='Новая ошибка хотя бы в одном режиме',
+                        incomplete='Неполное совмещение',all='Все снимки')
+    status = params.get('status','archive' if job['experiment'] else 'errors')
     if status not in statuses:
         status = 'errors'
     filtered = []
@@ -164,9 +196,15 @@ def report(uid,key,params):
                      wrong_unit=r['same_country'] and not r['denom'],design=r['denom'] and not r['hit'],
                      outside=not r['position'],duplicate=r.get('duplicate'),fixed=r.get('fixed'),
                      lost=r.get('lost'),changed=r.get('changed'),before=not r.get('previous',{}).get('hit'))
+        if job['experiment']:
+            off,base,boost=r['modes']
+            flags.update(archive=not r['archive']['hit'],off=not off['hit'],boost=not boost['hit'],
+                         differs=r['differs'],drift=r['drift'],incomplete=any(not m['valid'] for m in r['modes']),
+                         fixed=not base['hit'] and (off['hit'] or boost['hit']),
+                         lost=base['hit'] and not (off['hit'] and boost['hit']))
         if not flags[status]:
             continue
-        prediction = r['previous'] if job['source'] and params.get('matrix')=='before' else r
+        prediction = r['previous'] if r.get('previous') and params.get('matrix')=='before' else r
         if params.get('a') and str(r['actual'])!=params['a']:
             continue
         if params.get('b') and str(prediction['predicted'])!=params['b']:
@@ -179,5 +217,5 @@ def report(uid,key,params):
     query = params.copy()
     query.pop('page',None)
     return dict(**extra,scale_job=job,overall=overall,tables=tables,filters=params,statuses=statuses,status=status,
-                gallery=Paginator(filtered,12).get_page(params.get('page')),query=urlencode(query),
+                gallery=Paginator(filtered,24 if job['experiment'] else 12).get_page(params.get('page')),query=urlencode(query),
                 incomplete=sum(not r['valid'] for r in rows))
