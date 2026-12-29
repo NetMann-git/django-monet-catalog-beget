@@ -1891,3 +1891,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 395: kazakhstan-republic-1991-2026
 
 Регулярные: 39; юбилейные: 217; выпуски: 349; фото: 512.
+
+## Шаг 396: croatia-republic-1993-2022
+
+Регулярные: 19; юбилейные: 31; выпуски: 298; фото: 100.

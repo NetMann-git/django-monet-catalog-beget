@@ -8153,5 +8153,65 @@
         "source": "https://ru.ucoin.net/catalog/?country=kazakhstan&period=108"
       }
     ]
+  },
+  {
+    "country_slug": "croatia",
+    "period_slug": "ucoin-29",
+    "currency": {
+      "slug": "croatian-kuna",
+      "name": "Хорватская куна"
+    },
+    "denominations": [
+      {
+        "slug": "1-lipa",
+        "name": "1 липа",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      },
+      {
+        "slug": "2-lipa",
+        "name": "2 липы",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      },
+      {
+        "slug": "5-lipa",
+        "name": "5 лип",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      },
+      {
+        "slug": "10-lipa",
+        "name": "10 лип",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      },
+      {
+        "slug": "20-lipa",
+        "name": "20 лип",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      },
+      {
+        "slug": "50-lipa",
+        "name": "50 лип",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      },
+      {
+        "slug": "1-kuna",
+        "name": "1 куна",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      },
+      {
+        "slug": "2-kuna",
+        "name": "2 куны",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      },
+      {
+        "slug": "5-kuna",
+        "name": "5 кун",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      },
+      {
+        "slug": "25-kuna",
+        "name": "25 кун",
+        "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
+      }
+    ]
   }
 ]
