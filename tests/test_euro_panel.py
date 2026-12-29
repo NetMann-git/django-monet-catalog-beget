@@ -447,7 +447,14 @@ class PanelTests(TestCase):
         lines=info['network']['groups'][0]['lines']
         self.assertEqual([x['ms'] for x in lines],[10,11,12])
         self.assertEqual(lines[1]['lost'],0)
-        self.assertContains(self.client.get(self.url,dict(scale=study),**self.local),'Усиленный')
+        page=self.client.get(self.url,dict(scale=study,status='archive',force='1'),**self.local)
+        self.assertContains(page,'Усиленный')
+        self.assertContains(page,'Совместить все ошибки 381')
+        self.assertContains(page,'euro-forced.js')
+        self.assertNotContains(self.client.get(self.url,dict(scale=chosen_key),**self.local),'euro-forced.js')
+        for row in info['gallery']:
+            self.assertContains(page,f'data-right="?scale={study}&amp;asset=ref&amp;num={row["target"]}"')
+            self.assertContains(page,f'data-wrong="?scale={study}&amp;asset=ref&amp;num={row["archive"]["first"]}"')
         self.assertContains(self.client.get(self.url,dict(scale=study,group='control'),**self.local),'только контроль')
 
     def test_scale_matrix_legacy(self):

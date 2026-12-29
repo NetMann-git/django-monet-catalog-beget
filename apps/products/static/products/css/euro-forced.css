@@ -1,0 +1,12 @@
+#forced391 .button,.forced391 button{display:inline-block;margin:4px 0;padding:9px 13px;border:0;border-radius:6px;background:#126659;color:#fff;cursor:pointer;white-space:normal;height:auto}
+.forced391{border:1px solid var(--hairline-color);padding:10px;border-radius:10px}
+.forced391 .force-controls:not([hidden]),.forced391 .force-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:center}
+.forced391 canvas{width:100%;max-width:320px;cursor:crosshair;margin:auto}
+.forced391 input{width:100%;margin:6px 0}
+.forced391 .force-grid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:8px}
+.forced391 .force-grid img{max-width:320px;margin:0 auto 5px}
+.forced391 .force-stack{position:relative;max-width:320px;margin:auto}
+.forced391 .force-stack img+img{position:absolute;inset:0}
+.forced391 h4{margin:18px 0 6px}
+.forced391 [data-output]{overflow-wrap:anywhere}
+@media(max-width:640px){.forced391 .force-controls:not([hidden]){grid-template-columns:1fr}.forced391 .force-grid{grid-template-columns:1fr 1fr}}

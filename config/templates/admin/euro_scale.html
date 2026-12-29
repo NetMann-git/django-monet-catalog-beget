@@ -1,5 +1,12 @@
 {% extends "admin/base_site.html" %}
+{% load static %}
 {% block extrahead %}{{ block.super }}{% if active %}<meta http-equiv="refresh" content="5">{% endif %}
+{% if scale_job.experiment and scale_job.finished %}
+<link rel="stylesheet" href="{% static 'products/css/euro-forced.css' %}?v=391">
+<script defer src="{% static 'products/js/euro-capture.js' %}?v=381"></script>
+<script defer src="{% static 'products/js/euro-register.js' %}?v=381"></script>
+<script defer src="{% static 'products/js/euro-forced.js' %}?v=391"></script>
+{% endif %}
 <style>
 .es{max-width:1060px}.es section,.es article{border:1px solid var(--hairline-color);padding:16px;border-radius:12px;margin:16px 0}.es progress{width:100%;height:22px;accent-color:#147565}
 .es details{margin:12px 0}.es summary{cursor:pointer;color:var(--link-fg);font-weight:bold;padding:6px 0}
@@ -51,6 +58,18 @@
 {% for t in tables %}<details><summary>{{ t.label }}</summary>{% include "admin/euro_scale_table.html" with rows=t.rows caption=t.label %}</details>{% endfor %}
 <p class="help">Наклон оценён по сжатию при генерации. Освещение учитывает добавленный блик. Качество JPEG задано при сохранении снимка.</p>
 {% endif %}
+{% if j.experiment and j.finished %}
+<section id="forced391">
+<h2>Принудительное совмещение · ошибки 381</h2>
+<p>Сравниваем исходный снимок с правильным эталоном и первым ответом из архива 381 независимо от отбора. Используются сохранённые миниатюры эталонов. Оценки могут отличаться от расчёта на оригиналах. Статистика не меняется.</p>
+<a class="button" href="?scale={{ j.key }}&amp;status=archive&amp;force=1#forced391">Совместить все ошибки 381</a>
+<button type="button" class="button" data-start391>Совместить ошибки на странице</button>
+<p role="status" data-progress391></p>
+<div style="overflow:auto" hidden data-table391>
+<table><thead><tr><th>Фото</th><th>Место до отбора</th><th>Контур</th><th>Правильный</th><th>Ответ 381</th><th>Разница</th></tr></thead><tbody></tbody></table>
+<p>Сравнение по архивным изображениям. Положительная разница означает большее сходство с правильным эталоном.</p></div>
+</section>
+{% endif %}
 <section id="gallery"><h2>Галерея · {{ gallery.paginator.count }} фото</h2>
 {% if filters.a %}<p>Матрица {% if filters.matrix == "before" or not j.source %}{{ j.before }}{% else %}{{ j.after }}{% endif %} · настоящий номинал {{ filters.a }} ц. → ответ {{ filters.b }} ц. <a href="?scale={{ j.key }}&amp;group={{ filters.group }}&amp;status=all#gallery">Убрать отбор ячейки</a></p>{% endif %}
 <form method="get" class="filters" action="#gallery"><input type="hidden" name="scale" value="{{ j.key }}"><input type="hidden" name="group" value="{{ filters.group }}">
@@ -79,6 +98,25 @@
 {% else %}<figure>{% if r.previous %}Ответ {{ j.after }}{% else %}Первый ответ{% endif %}<img loading="lazy" alt="Первый ответ" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.first }}">{{ r.answer }}</figure>{% endif %}
 <figure>Правильный эталон<img loading="lazy" alt="Эталон" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.target }}">{{ r.title }}</figure>
 </div>
+{% if j.experiment and j.finished and not r.archive.hit %}
+<details class="forced391" id="forced-{{ r.num }}" data-number="{{ r.num }}" data-pre="{{ r.pre }}" data-photo="?scale={{ j.key }}&amp;asset=photo&amp;num={{ r.num }}"
+ data-right="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.target }}"
+ data-wrong="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.archive.first }}">
+<summary>Совместить фото №{{ r.num }} с правильным эталоном и ответом 381</summary>
+<p>Обычный режим 388 · {{ r.reason }}. Предварительное место эталона {{ r.pre }}.</p>
+<p data-status role="status"></p>
+<div class="force-controls" hidden>
+<canvas width="320" height="320" aria-label="Исходный снимок и начальный контур"></canvas>
+<div><strong>Начальный контур</strong><p data-seed></p>
+<p>Если линия смещена, нажмите на центр монеты и уточните размер. Алгоритм дополнительно уточняет край.</p>
+<label>Диаметр, % кадра<input type="range" min="25" max="100" step="0.1" data-radius></label>
+<label>Сжатие по малой оси, %<input type="range" min="40" max="100" step="0.1" data-ratio></label>
+<label>Угол оси<input type="range" min="-180" max="180" step="0.5" data-angle></label>
+<button type="button" data-repeat>Повторить с этим контуром</button>
+<button type="button" data-reset>Сбросить</button></div></div>
+<div data-output></div>
+</details>
+{% endif %}
 {% if r.candidates %}<details><summary>Как уточнялся номинал</summary>
 <div style="overflow:auto"><table><thead><tr><th>Кандидат</th><th>Балл 378</th><th>Сходство</th><th>Центр</th><th>Звёзды и надписи</th><th>Ободок</th><th>Металл и форма</th><th>Уточнение</th></tr></thead>
 <tbody>{% for c in r.candidates %}<tr><td>{{ c.title }}</td><td>{{ c.original|floatformat:4 }}</td><td>{{ c.similarity|floatformat:4 }}</td><td>{{ c.center|floatformat:4 }}</td><td>{{ c.outer|floatformat:4 }}</td><td>{{ c.rim|floatformat:4|default:"—" }}</td><td>{{ c.metal|floatformat:4 }}</td><td>{{ c.total|floatformat:4 }}</td></tr>{% endfor %}</tbody></table></div>
