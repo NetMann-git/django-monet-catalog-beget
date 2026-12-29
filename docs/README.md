@@ -1864,3 +1864,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 392: czech-bohemia-moravia-1939-1945
 
 Регулярные: 4; юбилейные: 0; выпуски: 19; фото: 8.
+
+## Шаг 393: czech-first-republic-1919-1938
+
+Регулярные: 12; юбилейные: 2; выпуски: 78; фото: 28.

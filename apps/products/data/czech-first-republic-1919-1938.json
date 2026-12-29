@@ -1,0 +1,1321 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "2-halere",
+      "catalog_number": "KM# 5",
+      "fields": {
+        "title": "2 геллера · 1923–1925",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-2-hellers-1923-1925/?tid=24889",
+        "issue_range": "1923–1925",
+        "metal": "Цинк",
+        "composition": "Цинк",
+        "weight_g": "2",
+        "diameter_mm": "17",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Карлов мост в Праге, волны, номинал 2."
+      },
+      "issues": [
+        {
+          "year": 1925,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 геллера · 1925",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 геллера · 1924",
+            "mintage_unc": 17300000
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "2 геллера · 1923",
+            "mintage_unc": 2700000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/5-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Czechos%C5%82owackie_2_halerze_1923_awers.jpg",
+          "credit": "Wikimedia Commons / Gonzuchna",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Типовое фото. JPEG."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/5-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Czechos%C5%82owackie_2_halerze_1923_rewers.jpg",
+          "credit": "Wikimedia Commons / Gonzuchna",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Типовое фото. JPEG."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "5-haleru",
+      "catalog_number": "KM# 6",
+      "fields": {
+        "title": "5 геллеров · 1923–1938",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-5-hellers-1923-1938/?tid=24892",
+        "issue_range": "1923–1938",
+        "metal": "Латунь",
+        "composition": "Cu 92%, Zn 8%",
+        "weight_g": "1.7",
+        "diameter_mm": "16.2",
+        "thickness_mm": "1",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Карлов мост в Праге, волны, номинал 5."
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1938",
+            "mintage_unc": 14244000,
+            "mintage_note": "uCoin и Numista: 14244000 шт.; чешские каталоги приводят 10996000. Расхождение источников, точный итог требует архивной сверки."
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1932",
+            "mintage_unc": 3556000
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1931",
+            "mintage_unc": 7448000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1930",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1929",
+            "mintage_unc": 12680000
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1928",
+            "mintage_unc": 5320000
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1927",
+            "mintage_unc": 8916000
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1926",
+            "mintage_unc": 1084000
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1925",
+            "mintage_unc": 12000000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1924",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Numista: известно около 10 экземпляров; это не подтверждённый тираж. Часто встречаются подделки."
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 геллеров · 1923",
+            "mintage_unc": 37800000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/6-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Czechos%C5%82owackie_5_halerzy_1923_awers.jpg",
+          "credit": "Wikimedia Commons / Gonzuchna",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Типовое фото. JPEG."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/6-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Czechos%C5%82owackie_5_halerzy_1923_rewers.jpg",
+          "credit": "Wikimedia Commons / Gonzuchna",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Типовое фото. JPEG."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "10-haleru",
+      "catalog_number": "KM# 3",
+      "fields": {
+        "title": "10 геллеров · 1922–1938",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-10-hellers-1922-1938/?tid=24924",
+        "issue_range": "1922–1938",
+        "metal": "Латунь",
+        "composition": "Cu 92%, Zn 8%",
+        "weight_g": "1.96",
+        "diameter_mm": "18",
+        "thickness_mm": "1",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Карлов мост в Праге, волны, номинал 10."
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1938",
+            "mintage_unc": 21400000,
+            "mintage_note": "uCoin и Numista: 21400000 шт.; чешские каталоги приводят 15400000. Расхождение источников, точный итог требует архивной сверки."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1937",
+            "mintage_unc": 20200000,
+            "mintage_note": "uCoin и два чешских источника: 20200000; Numista приводит 20020000."
+          }
+        },
+        {
+          "year": 1936,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1936",
+            "mintage_unc": 8560000
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1935",
+            "mintage_unc": 3420000
+          }
+        },
+        {
+          "year": 1934,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1934",
+            "mintage_unc": 13200000
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1933",
+            "mintage_unc": 4190000
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1932",
+            "mintage_unc": 11280000
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1931",
+            "mintage_unc": 6740000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1930",
+            "mintage_unc": 6980000
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1929",
+            "mintage_unc": 5710000
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1928",
+            "mintage_unc": 14290000
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1927",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1926",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1925",
+            "mintage_unc": 24680000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1924",
+            "mintage_unc": 5320000
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1923",
+            "mintage_unc": 24000000
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 геллеров · 1922",
+            "mintage_unc": 6000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/3-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_haleru_CSK_(1922-1938).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/3-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_haleru_CSK_(1922-1938).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "20-haleru",
+      "catalog_number": "KM# 1",
+      "fields": {
+        "title": "20 геллеров · 1921–1938",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-20-hellers-1921-1938/?tid=24944",
+        "issue_range": "1921–1938",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "3.33",
+        "diameter_mm": "20",
+        "thickness_mm": "1.4",
+        "shape": "Круглая",
+        "edge": "Гладкий",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Номинал 20, колосья, серп и липовая ветвь."
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1938",
+            "mintage_unc": 18787000,
+            "mintage_note": "uCoin и Numista: 18787000 шт.; чешские каталоги приводят 2212000. Расхождение источников, точный итог требует архивной сверки."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1937",
+            "mintage_unc": 8208000
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1933",
+            "mintage_unc_unknown": true,
+            "mintage_note": "uCoin и Numista: выпуск известен, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1931",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1930",
+            "mintage_unc_unknown": true,
+            "mintage_note": "uCoin и Numista: выпуск известен, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1929",
+            "mintage_unc": 4225000
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1928",
+            "mintage_unc": 14018000
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1927",
+            "mintage_unc": 11757000
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1926",
+            "mintage_unc": 14825000
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1925",
+            "mintage_unc": 4244000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1924",
+            "mintage_unc": 20931000
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1922",
+            "mintage_unc": 9100000
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 геллеров · 1921",
+            "mintage_unc": 40000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/1-obverse.jpg",
+          "source": "https://zbiory.mnk.pl/en/catalog/605765",
+          "credit": "Muzeum Narodowe w Krakowie",
+          "terms": "Общественное достояние",
+          "terms_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "note": "MNK VII-P-53497. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/1-reverse.jpg",
+          "source": "https://zbiory.mnk.pl/en/catalog/605765",
+          "credit": "Muzeum Narodowe w Krakowie",
+          "terms": "Общественное достояние",
+          "terms_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "note": "MNK VII-P-53497. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "25-haleru",
+      "catalog_number": "KM# 16",
+      "fields": {
+        "title": "25 геллеров · 1933",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-25-hellers-1933/?tid=24958",
+        "issue_range": "1933",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Номинал 25, стилизованные линии."
+      },
+      "issues": [
+        {
+          "year": 1933,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "25 геллеров · 1933",
+            "mintage_unc": 22711000,
+            "mintage_note": "Монеты с датой 1933 чеканились и позже; 22711000 — общий тираж. Пробный 1932 не включён."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/16-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:25_haleru_CSK_(1933).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/16-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:25_haleru_CSK_(1933).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "50-haleru",
+      "catalog_number": "KM# 2",
+      "fields": {
+        "title": "50 геллеров · 1921–1931",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-50-hellers-1921-1931/?tid=24959",
+        "issue_range": "1921–1931",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "5",
+        "diameter_mm": "22",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Номинал 50, колосья и липовые веточки."
+      },
+      "issues": [
+        {
+          "year": 1931,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1931",
+            "mintage_unc": 6000000
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1927",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1926",
+            "mintage_unc": 1585000
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1925",
+            "mintage_unc": 1415000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1924",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1922",
+            "mintage_unc": 37000000
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "50 геллеров · 1921",
+            "mintage_unc": 3000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/2-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:50_haleru_CSK_(1921-1931).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/2-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:50_haleru_CSK_(1921-1931).png",
+          "credit": "Wikimedia Commons / Arvedui89",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "1-koruna",
+      "catalog_number": "KM# 4",
+      "fields": {
+        "title": "1 крона · 1922–1938",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-1-koruna-1922-1938/?tid=24966",
+        "issue_range": "1922–1938",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "6.66",
+        "diameter_mm": "25",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Женщина со снопом и серпом, номинал 1."
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1938",
+            "mintage_unc": 8582000,
+            "mintage_note": "uCoin и Numista: 8582000 шт.; чешские каталоги приводят 6582000. Расхождение источников, точный итог требует архивной сверки."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1937",
+            "mintage_unc": 3806000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1930",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1929",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1925",
+            "mintage_unc": 8574000
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1924",
+            "mintage_unc": 21041000
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1923",
+            "mintage_unc": 15385000
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "1 крона · 1922",
+            "mintage_unc": 50000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/4-obverse.jpg",
+          "source": "https://zbiory.mnk.pl/en/catalog/47058",
+          "credit": "Muzeum Narodowe w Krakowie",
+          "terms": "Общественное достояние",
+          "terms_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "note": "MNK VII-P-24834. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/4-reverse.jpg",
+          "source": "https://zbiory.mnk.pl/en/catalog/47058",
+          "credit": "Muzeum Narodowe w Krakowie",
+          "terms": "Общественное достояние",
+          "terms_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "note": "MNK VII-P-24834. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "5-korun",
+      "catalog_number": "KM# 10",
+      "fields": {
+        "title": "5 крон · медно-никелевая · 1925–1927",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-5-korun-1925-1927/?tid=24974",
+        "issue_range": "1925–1927",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "weight_g": "10",
+        "diameter_mm": "30",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Завод и номинал 5 Kč."
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · медно-никелевая · 1927",
+            "mintage_unc": 4613500
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · медно-никелевая · 1926",
+            "mintage_unc": 8912000
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · медно-никелевая · 1925",
+            "mintage_unc": 16474500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/10-obverse.jpg",
+          "source": "https://zbiory.mnk.pl/en/catalog/47192",
+          "credit": "Muzeum Narodowe w Krakowie",
+          "terms": "Общественное достояние",
+          "terms_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "note": "MNK VII-P-24836. Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/10-reverse.jpg",
+          "source": "https://zbiory.mnk.pl/en/catalog/47192",
+          "credit": "Muzeum Narodowe w Krakowie",
+          "terms": "Общественное достояние",
+          "terms_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "note": "MNK VII-P-24836. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "5-korun",
+      "catalog_number": "KM# 11",
+      "fields": {
+        "title": "5 крон · серебро · 1928–1932",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-5-korun-1928-1932/?tid=24977",
+        "issue_range": "1928–1932",
+        "metal": "Серебро 500",
+        "composition": "Ag 50%, Cu 50%",
+        "weight_g": "7",
+        "diameter_mm": "27",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "edge": "Орнамент",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Завод и номинал 5 Kč."
+      },
+      "issues": [
+        {
+          "year": 1932,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · серебро · 1932",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · серебро · 1931",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · серебро · 1930",
+            "mintage_unc": 10429000
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · серебро · 1929",
+            "mintage_unc": 12861000
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · серебро · 1928",
+            "mintage_unc": 1710000,
+            "mintage_note": "Известны разновидности орнамента гурта; указан суммарный тираж."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/11-obverse.jpg",
+          "source": "https://img1.one.bid/img/10700/3376425_1b.jpg?1793651319",
+          "credit": "Pesek Auctions / OneBid",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-5-korun-1929-kremnitz/3717556",
+          "note": "Типовое фото. Для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/11-reverse.jpg",
+          "source": "https://img1.one.bid/img/10700/3376425_2b.jpg?1793651319",
+          "credit": "Pesek Auctions / OneBid",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-5-korun-1929-kremnitz/3717556",
+          "note": "Типовое фото. Для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "5-korun",
+      "catalog_number": "KM# 11a",
+      "fields": {
+        "title": "5 крон · никель · 1937–1938",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-5-korun-1937-1938/?tid=24982",
+        "issue_range": "1937–1938",
+        "metal": "Никель",
+        "composition": "Никель",
+        "weight_g": "7",
+        "diameter_mm": "27",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "edge": "Орнамент",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии: чешский лев со словацким щитом, название республики и год.",
+        "reverse_description": "Завод и номинал 5 Kč."
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · никель · 1938",
+            "mintage_unc": 17200000,
+            "mintage_note": "uCoin и Numista: 17200000 шт.; чешские каталоги приводят 12225000. Расхождение источников, точный итог требует архивной сверки."
+          }
+        },
+        {
+          "year": 1937,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "5 крон · никель · 1937",
+            "mintage_unc": 36000,
+            "mintage_note": "uCoin и Numista: 36000; чешские каталоги называют тираж неизвестным. Очень редкая дата."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/11a-obverse.jpg",
+          "source": "https://img1.one.bid/img/10700/3376440_1b.jpg?1793651582",
+          "credit": "Pesek Auctions / OneBid",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-5-korun-1938-kremnitz/3717571",
+          "note": "Типовое фото. Для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/11a-reverse.jpg",
+          "source": "https://img1.one.bid/img/10700/3376440_2b.jpg?1793651582",
+          "credit": "Pesek Auctions / OneBid",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-5-korun-1938-kremnitz/3717571",
+          "note": "Типовое фото. Для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "10-korun",
+      "catalog_number": "KM# 15",
+      "fields": {
+        "title": "10 крон · 1930–1933",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-10-korun-1930-1933/?tid=24984",
+        "issue_range": "1930–1933",
+        "metal": "Серебро 700",
+        "composition": "Ag 70%, Cu 30%",
+        "weight_g": "10",
+        "diameter_mm": "30",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Государственный герб Чехословакии, название республики и дата.",
+        "reverse_description": "Сидящая женщина, ветвь липы и номинал 10 Kč."
+      },
+      "issues": [
+        {
+          "year": 1933,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · 1933",
+            "mintage_unc": 915000
+          }
+        },
+        {
+          "year": 1932,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · 1932",
+            "mintage_unc": 11447500
+          }
+        },
+        {
+          "year": 1931,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · 1931",
+            "mintage_unc": 6689000
+          }
+        },
+        {
+          "year": 1930,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · 1930",
+            "mintage_unc": 4949000
+          }
+        }
+      ],
+      "photos": {
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/15-reverse.jpg",
+          "source": "https://img1.one.bid/img/10822/3204693_1b.jpg?1794919002",
+          "credit": "OneBid / фото аукциона",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-10-korun-kremnica-1932/3760008",
+          "note": "Типовое фото. Для локальной проверки."
+        },
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/15-obverse.jpg",
+          "source": "https://img1.one.bid/img/10822/3204693_2b.jpg?1794919002",
+          "credit": "OneBid / фото аукциона",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-10-korun-kremnica-1932/3760008",
+          "note": "Типовое фото. Для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "20-korun",
+      "catalog_number": "KM# 17",
+      "fields": {
+        "title": "20 крон · 1933–1934",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-20-korun-1933-1934/?tid=24989",
+        "issue_range": "1933–1934",
+        "metal": "Серебро 700",
+        "composition": "Ag 70%, Cu 30%",
+        "weight_g": "12",
+        "diameter_mm": "34",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "edge": "Орнамент",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Государственный герб Чехословакии, название республики и дата.",
+        "reverse_description": "Три фигуры, олицетворяющие промышленность, земледелие и торговлю; номинал 20 Kč."
+      },
+      "issues": [
+        {
+          "year": 1934,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 крон · 1934",
+            "mintage_unc": 3280000
+          }
+        },
+        {
+          "year": 1933,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 крон · 1933",
+            "mintage_unc": 2280000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/17-obverse.jpg",
+          "source": "https://img1.one.bid/img/9909/3085647_1b.jpg?1780488442",
+          "credit": "OneBid / фото аукциона",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-kremnica-20-korun-1934/3436409",
+          "note": "Типовое фото. Для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/17-reverse.jpg",
+          "source": "https://img1.one.bid/img/9909/3085647_2b.jpg?1780488442",
+          "credit": "OneBid / фото аукциона",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-kremnica-20-korun-1934/3436409",
+          "note": "Типовое фото. Для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "10-korun",
+      "catalog_number": "KM# 12",
+      "fields": {
+        "title": "10 крон · 10 лет независимости · 1928",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-10-korun-1928/?tid=24988",
+        "issue_range": "1928",
+        "metal": "Серебро 700",
+        "composition": "Ag 70%, Cu 30%",
+        "weight_g": "10",
+        "diameter_mm": "30",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "edge": "Рубчатый",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Герб Чехословакии, юбилейная дата: 28 октября 1918–1928; номинал.",
+        "reverse_description": "Портрет Томаша Гаррига Масарика вправо."
+      },
+      "issues": [
+        {
+          "year": 1928,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "10 крон · 10 лет независимости · 1928",
+            "mintage_unc": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/12-reverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_Korun_Tom%C3%A1%C5%A1_Masaryk_1928.png",
+          "credit": "Wikimedia Commons / Windrain",
+          "terms": "CC0",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        },
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/12-obverse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:10_Korun_Tom%C3%A1%C5%A1_Masaryk_1928.png",
+          "credit": "Wikimedia Commons / Windrain",
+          "terms": "CC0",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "note": "Разделено на стороны; JPEG. Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "czech_republic",
+      "period": "ucoin-172",
+      "currency": "czechoslovak-koruna",
+      "denomination": "20-korun",
+      "catalog_number": "KM# 18",
+      "fields": {
+        "title": "20 крон · памяти президента Масарика · 1937",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/czechoslovakia-20-korun-1937/?tid=24991",
+        "issue_range": "1937",
+        "metal": "Серебро 700",
+        "composition": "Ag 70%, Cu 30%",
+        "weight_g": "12",
+        "diameter_mm": "34",
+        "thickness_mm": "1.3",
+        "shape": "Круглая",
+        "edge": "Орнамент",
+        "orientation": "Медальное (0°)",
+        "obverse_description": "Государственный герб Чехословакии, название республики и дата.",
+        "reverse_description": "Портрет Томаша Гаррига Масарика вправо, годы жизни 1850–1937."
+      },
+      "issues": [
+        {
+          "year": 1937,
+          "mint": "Кремница",
+          "variety": "",
+          "fields": {
+            "title": "20 крон · памяти президента Масарика · 1937",
+            "mintage_unc": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "reverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/18-reverse.jpg",
+          "source": "https://img1.one.bid/img/10700/3376437_1b.jpg?1793651530",
+          "credit": "Pesek Auctions / OneBid",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-20-korun-1937-kremnitz/3717568",
+          "note": "Типовое фото. Для локальной проверки."
+        },
+        "obverse": {
+          "path": "coins/czech_republic/first-republic-1919-1938/18-obverse.jpg",
+          "source": "https://img1.one.bid/img/10700/3376437_2b.jpg?1793651530",
+          "credit": "Pesek Auctions / OneBid",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://onebid.cz/cs/mince-ceskoslovensko-20-korun-1937-kremnitz/3717568",
+          "note": "Типовое фото. Для локальной проверки."
+        }
+      }
+    }
+  ]
+}
