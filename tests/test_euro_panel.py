@@ -534,6 +534,55 @@ class PanelTests(TestCase):
             self.assertIn(s.hashlib.sha256(b'old').digest(),s.previous_images(uid))
             self.assertEqual(len(s.previous_images(uid)),193)
 
+    def test_phone_photos(self):
+        import io
+        from contextlib import contextmanager
+        from django.core.files.uploadedfile import SimpleUploadedFile
+        from PIL import Image
+        from apps.products import euro_real as real, euro_scale as s, euro_scale_report as reports
+        refs=[dict(unit=20,name='Ватикан',country='va',title='Тип '+str(i),
+                   label='20 центов',jubilee=False,url='/media/a.jpg') for i in range(2)]
+        def photo(color):
+            buf=io.BytesIO()
+            Image.new('RGB',(180,150),color).save(buf,'JPEG')
+            return SimpleUploadedFile('test.jpg',buf.getvalue())
+        def send(colors,labels=('0','1'),stamp='abc'):
+            return self.client.post(self.url,dict(action='scale_real',stamp=stamp,target=labels,
+                                    photos=[photo(c) for c in colors]),**self.local)
+        uid=self.user.pk
+        calls=[]
+        @contextmanager
+        def fake(refs,files,mode):
+            self.assertEqual(mode,'geometry394')
+            def predict(blob,unit):
+                calls.append(unit)
+                return dict(order=[1,0],previous=[0],limit=8,valid=True,ms=11,
+                            geometry=dict(attempts=[],chosen='Исходный'))
+            yield predict
+        with patch.object(real,'catalog',return_value=(refs,[0,1],'abc')), \
+                patch.object(s,'engine',fake),patch.object(s,'thumbnail',return_value=b'pic'), \
+                patch('apps.products.euro_training_panel.threading.Thread') as thread:
+            thread.return_value.start.side_effect=lambda:thread.call_args.kwargs['target'](*thread.call_args.kwargs['args'])
+            self.assertContains(self.client.get(self.url,dict(real=1),**self.local),'Выберите снимки')
+            self.assertEqual(send(['red','red']).status_code,400)
+            self.assertEqual(send(['red','blue'],('1','8')).status_code,400)
+            self.assertEqual(send(['red','blue'],stamp='stale').status_code,400)
+            self.assertFalse(reports.listing(uid))
+            response=send(['red','blue'])
+            self.assertEqual(response.status_code,302)
+            self.assertEqual(calls,[20,20])
+            key=reports.listing(uid)[0]['key']
+            result=reports.report(uid,key,{})
+            self.assertEqual(result['overall'][0]['hit'],'1/2 · 50.0%')
+            self.assertEqual(result['overall'][0]['near'],'2/2 · 100.0%')
+            self.assertEqual(reports.report(uid,key,{'status':'errors'})['gallery'].paginator.count,1)
+            page=self.client.get(response.url,**self.local)
+            self.assertContains(page,'Первые пять ответов')
+            self.assertNotContains(page,'Искусственные снимки')
+            self.assertNotContains(page,'Сравнить 378')
+            with self.assertRaises(s.CommandError):
+                s.geometry_start(uid,key)
+
     def test_scale_matrix_legacy(self):
         from apps.products import euro_scale_report as reports
         rows=[dict(num=i,unit=u,answer='Германия · 2 евроцента · Дубовая ветвь',country='Германия')

@@ -17,10 +17,10 @@ def summary(uid,key):
     amount = cfg['amount']
     count = len(json.loads(job['plan'] or '[]'))
     total = count*amount
-    return dict(direct=cfg.get("direct"),seed=cfg.get("seed"),geometry=cfg.get('geometry'),experiment=cfg.get('experiment'),known=cfg.get('known',False),from380=cfg.get('from380',False),
+    return dict(real=cfg.get("real"),direct=cfg.get("direct"),seed=cfg.get("seed"),geometry=cfg.get('geometry'),experiment=cfg.get('experiment'),known=cfg.get('known',False),from380=cfg.get('from380',False),
                 pair='381 → 394' if cfg.get('geometry') else '388 · Влияние нейросети' if cfg.get('experiment') else '380 → 381' if cfg.get('known') else '378 → 380',
                 before='381' if cfg.get('geometry') else '380' if cfg.get('known') else '378',after='394' if cfg.get('geometry') else '381' if cfg.get('known') else '380',
-                key=key,source=cfg.get('source'),date=job['created'],done=done,total=total,amount=amount,sources=count,
+                key=key,source=cfg.get('source'),date=job['created'],done=done,total=total,amount=amount,sources=len(set(json.loads(job['plan']))) if cfg.get('real') and job['plan'] else count,
                 finished=bool(total and done==total),message=job['message'],pause=job['pause'],
                 limit=cfg['limit'],kind=scale.KINDS[cfg['kind']],units=cfg['units'])
 
@@ -142,9 +142,12 @@ def report(uid,key,params):
     overall = [metrics('Все снимки', rows),metrics('Контроль', [r for r in rows if r['control']])]
     fields = [('country','Страна'),('unit','Номинал'),('kind','Вид чекана'),
               ('tilt','Наклон'),('lighting','Освещение'),('quality','Качество JPEG')]
+    if job['real']:
+        fields=fields[:3]
+        overall=overall[:1]
     tables=[]
     visible = rows
-    if params.get('group')=='control':
+    if not job['real'] and params.get('group')=='control':
         visible = [r for r in rows if r['control']]
     extra = {}
     if job['experiment']:
@@ -197,7 +200,10 @@ def report(uid,key,params):
         statuses.pop('historical',None)
         extra.update(retried=sum(bool(r['geometry']['attempts']) for r in visible),
                      replaced=sum(r['geometry']['chosen']!='Исходный' for r in visible))
-    status = params.get('status','archive' if job['experiment'] else 'errors')
+    if job['real']:
+        for name in ('unit','wrong_unit','duplicate'):
+            statuses.pop(name,None)
+    status = params.get('status','all' if job['real'] else 'archive' if job['experiment'] else 'errors')
     if status not in statuses:
         status = 'errors'
     filtered = []

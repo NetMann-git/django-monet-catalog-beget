@@ -1,0 +1,80 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<style>
+#phone411{max-width:980px}#phone411 article{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border:1px solid var(--hairline-color);padding:14px;border-radius:12px;margin:14px 0}
+#phone411 img{height:150px;width:150px;object-fit:contain;background:#8881;border-radius:8px}
+#phone411 .fields{flex:1 1 270px;min-width:0;overflow-wrap:anywhere}#phone411 select{width:100%;margin-bottom:8px}
+#phone411 footer{position:sticky;bottom:0;background:var(--body-bg);padding:14px 0;border-top:1px solid var(--hairline-color)}
+#phone411 button{margin:4px;padding:9px;cursor:pointer}#phone411 .remove{color:var(--error-fg)}
+@media(max-width:650px){#phone411 img{width:100%;height:130px}#phone411 article>a{width:45%}#phone411 .fields{order:3;flex-basis:100%}}
+</style>
+<form id="phone411" method="post" enctype="multipart/form-data">{% csrf_token %}
+<p><a href="{{ request.path }}">← Обучение и история проверок</a></p>
+<h2>1. Выберите снимки национальной стороны</h2>
+<p>Одна монета целиком на каждом фото. До 50 файлов JPEG, PNG или WebP, до 20 МБ каждый и 250 МБ вместе. Для HEIC сначала сохраните копию в JPEG.</p>
+<p>Снимки сохраняются на этом ПК в истории проверки без EXIF. Обучение и отправка на Beget отключены.</p>
+<input type="file" accept="image/jpeg,image/png,image/webp" multiple id="files411">
+<h2>2. Укажите правильный эталон для каждого фото</h2>
+<p>Нажмите на фото для увеличения. Алгоритм узнает только номинал. Если нужного выпуска нет, уберите снимок из проверки.</p>
+<input type="hidden" name="stamp" value="{{ stamp }}"><input type="hidden" name="action" value="scale_real">
+<section id="cards411"></section>
+<footer><span id="count411" aria-live="polite"></span> <button type="submit" class="button default" disabled>Проверить алгоритмом 394</button><div role="alert"></div></footer>
+</form>
+<template id="row411"><article>
+<a target="_blank" rel="noopener"><img alt="Снимок"></a>
+<div class="fields"><strong></strong><br>
+<label>Номинал<select required></select></label>
+<label>Страна<select required></select></label>
+<label>Эталон<select required name="target"></select></label>
+<button type="button" class="copy">Как у предыдущего</button>
+<button type="button" class="remove">Убрать</button></div>
+<a target="_blank" rel="noopener" hidden><img alt="Правильный эталон"></a>
+</article></template>
+{{ choices|json_script:"choices411" }}
+<script>
+(()=>{
+const refs=JSON.parse(document.querySelector('#choices411').textContent);
+const form=document.querySelector('#phone411'),cards=document.querySelector('#cards411'),input=document.querySelector('#files411');
+const submit=form.querySelector('[type=submit]'),err=form.querySelector('[role=alert]');
+const units=[...new Map(refs.map(r=>[r.unit,r.label]))].sort((a,b)=>a[0]-b[0]);
+function fill(el,list){el.replaceChildren(new Option('Выберите…',''));for(const [v,t] of list)el.add(new Option(t,v));el.disabled=!list.length}
+function refresh(){
+ const all=[...cards.children],done=all.filter(a=>a.querySelector('[name=target]').value).length;
+ all.forEach((a,i)=>{a.querySelector('strong').textContent='№'+(i+1)+' · '+a.file.name;
+ a.querySelector('.copy').disabled=!i||!all[i-1].querySelector('[name=target]').value});
+ document.querySelector('#count411').textContent='Размечено '+done+' из '+all.length;
+ submit.disabled=!done||done!==all.length;
+}
+function add(file){
+ const a=document.querySelector('#row411').content.firstElementChild.cloneNode(true);
+ a.file=file;
+ const [src,ref]=a.querySelectorAll('a'),[unit,country,target]=a.querySelectorAll('select');
+ src.href=URL.createObjectURL(file);src.firstElementChild.src=src.href;
+ function update(){ref.hidden=target.value==='';if(!ref.hidden){ref.href=refs[target.value].url;ref.firstElementChild.src=ref.href}refresh()}
+ country.onchange=()=>{fill(target,refs.filter(r=>r.unit===+unit.value&&r.country===country.value).map(r=>[r.idx,r.title]));update()};
+ unit.onchange=()=>{fill(country,[...new Set(refs.filter(r=>r.unit===+unit.value).map(r=>r.country))].sort((x,y)=>x.localeCompare(y,'ru')).map(x=>[x,x]));country.onchange()};
+ target.onchange=update;
+ a.querySelector('.copy').onclick=()=>{const old=a.previousElementSibling.querySelectorAll('select');[unit,country,target].forEach((el,i)=>{el.value=old[i].value;el.onchange()})};
+ a.querySelector('.remove').onclick=()=>{URL.revokeObjectURL(src.href);a.remove();refresh()};
+ cards.append(a);fill(unit,units);unit.onchange();
+}
+input.onchange=()=>{
+ const files=[...input.files];input.value='';err.textContent='';
+ if(cards.children.length+files.length>50||files.some(f=>f.size>20*1024**2)||[...files,...Array.from(cards.children,a=>a.file)].reduce((s,f)=>s+f.size,0)>250*1024**2){err.textContent='Превышен лимит количества или размера файлов.';return}
+ files.forEach(add);
+};
+form.onsubmit=async e=>{
+ e.preventDefault();if(submit.disabled)return;
+ const data=new FormData(form);
+ for(const a of cards.children)data.append('photos',a.file);
+ submit.disabled=true;input.disabled=true;cards.inert=true;err.textContent='Загрузка и проверка снимков…';
+ try{
+ const res=await fetch(location.pathname,{method:'POST',body:data,headers:{'X-Requested-With':'XMLHttpRequest'}});
+ if(res.redirected&&new URL(res.url).searchParams.has('scale')){location.replace(res.url);return}
+ err.textContent=res.status===400?(await res.json()).error:'Проверьте доступ и историю проверок перед повтором.';
+ }catch{err.textContent='Связь прервалась. Проверьте историю перед повтором.'}
+ input.disabled=false;cards.inert=false;refresh()
+};
+})();
+</script>
+{% endblock %}

@@ -1,3 +1,7 @@
+<section style="padding:18px;border:1px solid var(--hairline-color);border-radius:12px;margin:16px 0">
+<h2>Реальные фотографии · 394</h2>
+<p>До 50 снимков с телефона. Укажите правильные ответы и проверьте точность без обучения.</p>
+<p><a class="button" href="?real=1">Выбрать фотографии и эталоны</a></p></section>
 <section style="border:1px solid var(--hairline-color);padding:16px;border-radius:12px">
 <h2>Прямая проверка · алгоритм 394</h2>
 <p>Весь каталог · оба вида чекана · 6 новых случайных снимков каждого эталона. Номинал задан. Предыдущие наборы сохраняются.</p>
@@ -26,6 +30,6 @@ document.querySelector('#es-count').textContent=n?'До '+n*Number(form.elements
 </script>
 {% if scale_history %}
 <h3>История масштабных проверок</h3>
-{% for s in scale_history %}<p><a href="?scale={{ s.key }}">{% if s.direct %}394 · новый набор · {% elif s.source %}{{ s.pair }} · {% endif %}{{ s.date }} · {{ s.kind }} · {{ s.done }} / {{ s.total|default:"…" }} фото</a> · {% if s.finished %}Завершено{% elif s.message %}Требует внимания{% else %}Можно продолжить{% endif %}</p>{% endfor %}
+{% for s in scale_history %}<p><a href="?scale={{ s.key }}">{% if s.real %}394 · реальные фото · {% elif s.direct %}394 · новый набор · {% elif s.source %}{{ s.pair }} · {% endif %}{{ s.date }} · {{ s.kind }} · {{ s.done }} / {{ s.total|default:"…" }} фото</a> · {% if s.finished %}Завершено{% elif s.message %}Требует внимания{% else %}Можно продолжить{% endif %}</p>{% endfor %}
 {% endif %}
 </section>

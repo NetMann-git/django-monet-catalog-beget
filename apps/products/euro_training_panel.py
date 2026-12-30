@@ -10,10 +10,11 @@ from django.conf import settings
 from django.contrib import admin, messages
 from . import euro_model_versions as versions
 from . import euro_variants as variants
+from . import euro_real as real
 from . import euro_scale as scale, euro_scale_report as reports
 from zipfile import ZipFile
 from django.core.management import CommandError
-from django.http import HttpResponseForbidden, HttpResponse, Http404
+from django.http import JsonResponse, HttpResponseForbidden, HttpResponse, Http404
 from django.shortcuts import redirect
 from django.template.response import TemplateResponse
 from . import euro_training_history as history
@@ -165,7 +166,8 @@ def scale_worker(uid,key):
     def progress(done,total,eta):
         _jobs[uid] = dict(running=True,scale=key,eta=f'{eta//60} мин {eta%60} с')
     try:
-        scale.run(uid,key,progress)
+        runner = real.run if reports.summary(uid,key).get('real') else scale.run
+        runner(uid,key,progress)
     finally:
         _jobs[uid] = {}
         _lock.release()
@@ -175,13 +177,17 @@ def scale_action(request,uid,action):
     key = request.POST.get('scale','')
     if action=='scale_pause':
         scale.pause(uid,key)
-    elif action in ('scale_direct','scale_start','scale_resume','scale_compare','scale_known','scale_network','scale_geometry'):
+    elif action in ('scale_real','scale_direct','scale_start','scale_resume','scale_compare','scale_known','scale_network','scale_geometry'):
         if not _lock.acquire(False):
+            if action=='scale_real':
+                return JsonResponse(dict(error='Дождитесь остановки текущей операции.'),status=400)
             messages.error(request,'Дождитесь остановки текущей операции.')
             return redirect(request.path)
         launched = False
         try:
-            if action=='scale_direct':
+            if action=='scale_real':
+                key = real.create(uid,request)
+            elif action=='scale_direct':
                 key = scale.direct_start(uid)
             elif action=='scale_start':
                 key = scale.start(uid,scale.options(request.POST))
@@ -199,6 +205,8 @@ def scale_action(request,uid,action):
             threading.Thread(target=scale_worker,args=(uid,key),daemon=True).start()
             launched = True
         except (CommandError, OSError, RuntimeError, scale.sqlite3.Error) as exc:
+            if action=='scale_real':
+                return JsonResponse(dict(error=str(exc)),status=400)
             messages.error(request,str(exc))
             return redirect(request.path)
         finally:
@@ -219,6 +227,13 @@ def panel(request):
     uid = request.user.pk
     if request.method=='POST' and request.POST.get('action','').startswith('scale_'):
         return scale_action(request,uid,request.POST['action'])
+    if request.method=='GET' and 'real' in request.GET:
+        try:
+            context = dict(admin.site.each_context(request),title='Реальные фотографии · 394',**real.choices())
+        except (CommandError,OSError) as exc:
+            messages.error(request,str(exc))
+            return redirect(request.path)
+        return TemplateResponse(request,'admin/euro_real.html',context)
     if request.method=='GET' and 'scale' in request.GET:
         key = request.GET['scale']
         if 'asset' in request.GET:
@@ -228,6 +243,8 @@ def panel(request):
         context = dict(admin.site.each_context(request),title='Проверка распознавания · 378',
                        active=active,eta=state.get('eta'),busy=_lock.locked())
         context.update(reports.report(uid,key,request.GET))
+        if context['scale_job'].get('real'):
+            context['title']='Реальные фотографии · 394'
         return TemplateResponse(request,'admin/euro_scale.html',context)
     if request.method == 'GET' and 'variant' in request.GET:
         try:

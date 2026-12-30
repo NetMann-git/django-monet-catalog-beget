@@ -19,8 +19,8 @@
 {% block content %}
 <div class="es">{% with j=scale_job %}
 <p><a href="{{ request.path }}">← Все проверки и выбор эталонов</a></p>
-<section><h2>{% if j.direct %}Прямая проверка 394 · {% elif j.source %}{{ j.pair }} · {% endif %}{{ j.date }} · {{ j.kind }}</h2>
-<p>Запрошено эталонов — {{ j.limit|default:"все" }} · снимков на эталон — {{ j.amount }}. Номиналы в центах — {{ j.units|join:", " }}.</p>
+<section><h2>{% if j.real %}Фото с телефона · 394 · {% elif j.direct %}Прямая проверка 394 · {% elif j.source %}{{ j.pair }} · {% endif %}{{ j.date }} · {{ j.kind }}</h2>
+{% if j.real %}<p>Ответы указаны вручную. В поиск передаётся только номинал.</p>{% else %}<p>Запрошено эталонов — {{ j.limit|default:"все" }} · снимков на эталон — {{ j.amount }}. Номиналы в центах — {{ j.units|join:", " }}.</p>{% endif %}
 <h3>{% if j.finished %}Завершено{% elif active %}{% if j.pause %}Останавливаем после текущего кадра{% elif not j.total %}Проверяем индекс и фотографии{% else %}Идёт проверка{% endif %}{% else %}Проверка остановлена{% endif %}</h3>
 <progress aria-label="Обработано фотографий" {% if j.total %}value="{{ j.done }}" max="{{ j.total }}"{% endif %}></progress>
 <p aria-live="polite"><b>{{ j.done }} / {{ j.total|default:"…" }} фото</b>{% if j.total %} · {% widthratio j.done j.total 100 %}% · {{ j.sources }} эталонов{% endif %}{% if active and eta and not j.pause %} · осталось примерно {{ eta }}{% endif %}</p>
@@ -55,14 +55,14 @@
 {% else %}
 <h2>Точность {% if j.source or j.direct %}{{ j.after }}{% else %}378{% endif %} · {% if j.finished %}итог{% else %}промежуточный результат{% endif %}</h2>
 {% include "admin/euro_scale_table.html" with rows=overall caption="Набор" %}
-<p>Искусственные снимки. Контроль выделен по тем же эталонам, что при разбиении каталога для обучения. Исходные изображения могли быть известны модели. Результат на фото с телефона может отличаться.</p>
+{% if not j.real %}<p>Искусственные снимки. Контроль выделен по тем же эталонам, что при разбиении каталога для обучения. Исходные изображения могли быть известны модели. Результат на фото с телефона может отличаться.</p>{% endif %}
 <p>Неполных совмещений — {{ incomplete }}. Они включены в статистику. Время учитывает распознавание в браузере без создания и сохранения фото.</p>
-<p><a href="?scale={{ j.key }}">Все группы</a> · <a href="?scale={{ j.key }}&amp;group=control">Только контроль</a></p>
-{% if j.direct %}<p>Номинал задан заранее. Повторный поиск — {{ retried }}, принят другой контур — {{ replaced }}. Код набора <code style="overflow-wrap:anywhere">{{ j.seed }}</code></p>{% else %}
+{% if not j.real %}<p><a href="?scale={{ j.key }}">Все группы</a> · <a href="?scale={{ j.key }}&amp;group=control">Только контроль</a></p>{% endif %}
+{% if j.direct %}<p>Номинал задан заранее. Повторный поиск — {{ retried }}, принят другой контур — {{ replaced }}. {% if not j.real %}Код набора <code style="overflow-wrap:anywhere">{{ j.seed }}</code>{% endif %}</p>{% else %}
 {% include "admin/euro_matrix.html" %}{% endif %}
 <h3>Подробная статистика · {% if filters.group == "control" %}только контроль{% else %}все снимки{% endif %}</h3>
 {% for t in tables %}<details><summary>{{ t.label }}</summary>{% include "admin/euro_scale_table.html" with rows=t.rows caption=t.label %}</details>{% endfor %}
-<p class="help">Наклон оценён по сжатию при генерации. Освещение учитывает добавленный блик. Качество JPEG задано при сохранении снимка.</p>
+{% if not j.real %}<p class="help">Наклон оценён по сжатию при генерации. Освещение учитывает добавленный блик. Качество JPEG задано при сохранении снимка.</p>{% endif %}
 {% endif %}
 {% if j.experiment and j.finished %}
 <section id="forced391">
@@ -92,7 +92,7 @@
 <td>{{ m.winner.similarity|floatformat:4|default:"—" }} / {{ m.expected.similarity|floatformat:4|default:"—" }}</td>
 <td>{{ m.expected.delta|floatformat:4|default:"—" }}</td><td>{{ m.ms }}</td><td>{{ m.reason }}{% if not m.valid %} · расчёт неполный{% endif %}</td></tr>{% endfor %}</tbody></table></div>
 {% else %}
-<p>{{ r.tilt }} · {{ r.lighting }} · {{ r.quality }} · лимит {{ r.limit }} · {{ r.ms }} мс{% if not r.valid %} · неполное совмещение{% endif %}</p>
+{% if j.real %}<details><summary>Первые пять ответов</summary><ol>{% for t in r.best %}<li>{{ t }}</li>{% endfor %}</ol></details>{% endif %}<p>{% if not j.real %}{{ r.tilt }} · {{ r.lighting }} · {{ r.quality }} · {% endif %}лимит {{ r.limit }} · {{ r.ms }} мс{% if not r.valid %} · неполное совмещение{% endif %}</p>
 {% endif %}
 {% if r.geometry %}
 <p>Сходство лидера {{ r.geometry.initial|floatformat:4 }} → {{ r.geometry.similarity|floatformat:4 }} · принят контур «{{ r.geometry.chosen }}»{% if r.archive_error %} · ошибка архива 381{% endif %}</p>
@@ -108,7 +108,7 @@
 {% if r.previous %}<figure>Ответ {{ j.before }}<img loading="lazy" alt="Ответ {{ j.before }}" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.previous.first }}">{{ r.previous.answer }}</figure>{% endif %}
 {% if j.experiment %}
 {% for m in r.modes %}<figure>{{ m.name }}<img loading="lazy" alt="{{ m.name }}" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ m.first }}">{{ m.answer }}</figure>{% endfor %}
-{% else %}<figure>{% if r.previous %}Ответ {{ j.after }}{% else %}Первый ответ{% endif %}<img loading="lazy" alt="Первый ответ" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.first }}">{{ r.answer }}</figure>{% endif %}
+{% elif r.first == None %}<figure>Нет ответа</figure>{% else %}<figure>{% if r.previous %}Ответ {{ j.after }}{% else %}Первый ответ{% endif %}<img loading="lazy" alt="Первый ответ" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.first }}">{{ r.answer }}</figure>{% endif %}
 <figure>Правильный эталон<img loading="lazy" alt="Эталон" src="?scale={{ j.key }}&amp;asset=ref&amp;num={{ r.target }}">{{ r.title }}</figure>
 </div>
 {% if j.experiment and j.finished and not r.archive.hit %}
