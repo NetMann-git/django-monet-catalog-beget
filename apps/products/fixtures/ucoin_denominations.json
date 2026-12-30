@@ -8613,5 +8613,65 @@
         "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
       }
     ]
+  },
+  {
+    "country_slug": "israel",
+    "period_slug": "ucoin-264",
+    "currency": {
+      "slug": "israeli-lira",
+      "name": "Израильская лира"
+    },
+    "denominations": [
+      {
+        "slug": "1-prutah",
+        "name": "1 прута",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      },
+      {
+        "slug": "5-prutah",
+        "name": "5 прут",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      },
+      {
+        "slug": "10-prutah",
+        "name": "10 прут",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      },
+      {
+        "slug": "25-mils",
+        "name": "25 мил",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      },
+      {
+        "slug": "25-prutah",
+        "name": "25 прут",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      },
+      {
+        "slug": "50-prutah",
+        "name": "50 прут",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      },
+      {
+        "slug": "100-prutah",
+        "name": "100 прут",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      },
+      {
+        "slug": "250-prutah",
+        "name": "250 прут",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      },
+      {
+        "slug": "500-prutah",
+        "name": "500 прут",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      },
+      {
+        "slug": "1-lira",
+        "name": "1 лира",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
+      }
+    ]
   }
 ]

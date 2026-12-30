@@ -1,0 +1,1099 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "1-prutah",
+      "catalog_number": "KM# 9",
+      "fields": {
+        "title": "1 прута · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-1-prutah-1949/?tid=36201",
+        "issue_range": "1949",
+        "metal": "Алюминий",
+        "composition": "Al 97%, Mg 3%",
+        "weight_g": "1.3",
+        "diameter_mm": "21",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "якорь, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "с жемчужиной",
+          "fields": {
+            "mintage_unc": 2600000,
+            "mintage_note": "SHEQEL: 2 600 000; Numista: 2 660 000.",
+            "title": "1 прута · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (Heaton)",
+          "variety": "без жемчужины",
+          "fields": {
+            "mintage_unc": 2500000,
+            "title": "1 прута · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "proof",
+          "fields": {
+            "mintage_proof": 25000,
+            "title": "1 прута · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-9-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/4fc01660-6c9e-41c3-a1fe-41bdcc8881e5.jpg?v=1770041545",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-1-pruta-coin-anchor-olive-branch-km9-1949",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-9-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/4bb9f4ab-4a9c-4ad2-92a5-b07169679974.jpg?v=1770041545",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-1-pruta-coin-anchor-olive-branch-km9-1949",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "5-prutah",
+      "catalog_number": "KM# 10",
+      "fields": {
+        "title": "5 прут · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-5-prutah-1949/?tid=36202",
+        "issue_range": "1949",
+        "metal": "Бронза",
+        "composition": "Cu 95%, Sn 3%, Zn 2%",
+        "weight_g": "3.2",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "четырёхструнная лира, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "с жемчужиной",
+          "fields": {
+            "mintage_unc": 5020000,
+            "mintage_note": "SHEQEL: 5 020 000; Numista: 5 070 000. Israel Mint указывает максимум 5 млн.",
+            "title": "5 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (Heaton)",
+          "variety": "без жемчужины",
+          "fields": {
+            "mintage_unc": 5000000,
+            "title": "5 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "proof",
+          "fields": {
+            "mintage_proof": 25000,
+            "title": "5 прут · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-10-obverse.jpg",
+          "source": "https://en.israelmint.com/media/catalog/product/cache/dd4850ad4231b6306bceadf38a0bbeed/6/1/61005p-2.jpg?___store=default",
+          "credit": "Israel Mint",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://en.israelmint.com/default/611949005pz1e.html",
+          "note": "Кадрирование оригинала без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-10-reverse.jpg",
+          "source": "https://en.israelmint.com/media/catalog/product/cache/dd4850ad4231b6306bceadf38a0bbeed/6/1/61005p-1.jpg?___store=default",
+          "credit": "Israel Mint",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://en.israelmint.com/default/611949005pz1e.html",
+          "note": "Кадрирование оригинала без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "10-prutah",
+      "catalog_number": "KM# 11",
+      "fields": {
+        "title": "10 прут · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-10-prutah-1949/?tid=36203",
+        "issue_range": "1949",
+        "metal": "Бронза",
+        "composition": "Cu 95%, Sn 3%, Zn 2%",
+        "weight_g": "6.1",
+        "diameter_mm": "27",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "двуручная амфора, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей.",
+        "thickness_mm": "1.52"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "с жемчужиной",
+          "fields": {
+            "mintage_unc": 7428000,
+            "mintage_note": "SHEQEL и Numista: ICI; uCoin относит тираж к Холону.",
+            "title": "10 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (Heaton)",
+          "variety": "без жемчужины",
+          "fields": {
+            "mintage_unc": 7500000,
+            "title": "10 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "proof",
+          "fields": {
+            "mintage_proof": 20000,
+            "title": "10 прут · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-11-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Pruta-Coin-Amphora-KM11-1949-2.jpg?v=1739477770",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-pruta-coin-amphora-km11-1949",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-11-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Pruta-Coin-Amphora-KM11-1949.jpg?v=1739477766",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-pruta-coin-amphora-km11-1949",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "10-prutah",
+      "catalog_number": "KM# 17",
+      "fields": {
+        "title": "10 прут · 1952",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-10-prutah-1952/?tid=36204",
+        "issue_range": "1952",
+        "metal": "Алюминий",
+        "composition": "Al 97%, Mg 3%",
+        "weight_g": "1.6",
+        "diameter_mm": "24.5",
+        "shape": "Фестончатая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "кувшин с одной ручкой, ветви и название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1952,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 26042000,
+            "title": "10 прут · 1952"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-17-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Pruta-Coin-Palm-Branches-Jug-KM17-1952-4.jpg?v=1760257427",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-pruta-coin-palm-branches-jug-km17-1952",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-17-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Pruta-Coin-Palm-Branches-Jug-KM17-1952-3.jpg?v=1760257427",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-pruta-coin-palm-branches-jug-km17-1952",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "10-prutah",
+      "catalog_number": "KM# 20",
+      "fields": {
+        "title": "10 прут · 1957",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-10-prutah-1957/?tid=36205",
+        "issue_range": "1957",
+        "metal": "Алюминий",
+        "composition": "Al 97%, Mg 3%",
+        "weight_g": "1.6",
+        "diameter_mm": "24.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "кувшин с одной ручкой и ветви.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1957,
+          "mint": "Тель-Авив",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1000000,
+            "mintage_note": "Масса 1,6 г по SHEQEL и Numista; uCoin указывает 2,8 г.",
+            "title": "10 прут · 1957"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-20-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Pruta-Coin-Amphora-KM20-1957-2.jpg?v=1739485820",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-pruta-coin-amphora-km20-1957",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-20-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Pruta-Coin-Amphora-KM20-1957.jpg?v=1739485816",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-pruta-coin-amphora-km20-1957",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "10-prutah",
+      "catalog_number": "KM# 20a",
+      "fields": {
+        "title": "10 прут · медное покрытие · 1957",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-10-prutah-1957/?tid=36206",
+        "issue_range": "1957",
+        "metal": "Алюминий с медным покрытием",
+        "composition": "алюминий, медное покрытие",
+        "weight_g": "1.6",
+        "diameter_mm": "24.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "кувшин с одной ручкой и ветви.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1957,
+          "mint": "Тель-Авив",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1088000,
+            "title": "10 прут · 1957"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-20a-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Pruta-Coin-Amphora-KM20a-1957-2.jpg?v=1739485827",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-pruta-coin-amphora-km20a-1957",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-20a-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Pruta-Coin-Amphora-KM20a-1957.jpg?v=1739485823",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-pruta-coin-amphora-km20a-1957",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "25-mils",
+      "catalog_number": "KM# 8",
+      "fields": {
+        "title": "25 мил · 1948–1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-25-mils-1948-1949/?tid=36786",
+        "issue_range": "1948–1949",
+        "metal": "Алюминий",
+        "composition": "алюминий",
+        "weight_g": "3.5",
+        "diameter_mm": "30",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "гроздь винограда, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей.",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1948,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 42650,
+            "mintage_note": "Bank of Israel: Иерусалим; SHEQEL сообщает о чеканке в Холоне. Атрибуция двора спорная.",
+            "title": "25 мил · 1948"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Холон / Иерусалим",
+          "variety": "общий тираж",
+          "fields": {
+            "mintage_unc": 650000,
+            "mintage_note": "Открытое и закрытое звено, прямой срез листьев: общий тираж SHEQEL и Numista; uCoin 650 001. Отдельные количества неизвестны.",
+            "title": "25 мил · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-8-obverse.jpg",
+          "source": "https://media1.allnumis.com/15985/17-05-2021/_15985_48582223c80adcL.jpg",
+          "credit": "Allnumis",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.allnumis.com/coins-catalog/israel/republic-mill-1948-1949/25-mils-1948-46365",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-8-reverse.jpg",
+          "source": "https://media1.allnumis.com/15985/17-05-2021/_15985_48584871c80adcL.jpg",
+          "credit": "Allnumis",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.allnumis.com/coins-catalog/israel/republic-mill-1948-1949/25-mils-1948-46365",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "25-prutah",
+      "catalog_number": "KM# 12",
+      "fields": {
+        "title": "25 прут · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-25-prutah-1949/?tid=36278",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "2.8",
+        "diameter_mm": "19.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "гроздь винограда, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей.",
+        "thickness_mm": "1.32"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "с жемчужиной",
+          "fields": {
+            "mintage_unc": 10500000,
+            "title": "25 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (Heaton)",
+          "variety": "без жемчужины",
+          "fields": {
+            "mintage_unc": 2500000,
+            "title": "25 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "proof",
+          "fields": {
+            "mintage_proof": 20000,
+            "title": "25 прут · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-12-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/5f27b612-f1f1-4682-8ce8-84d4a44b0ff7.jpg?v=1770036711",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-25-pruta-coin-grapes-wreath-km12-1949",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-12-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/51f5955e-57f9-4870-a51b-a5718da3b106.jpg?v=1770036711",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-25-pruta-coin-grapes-wreath-km12-1949",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "25-prutah",
+      "catalog_number": "KM# 12a",
+      "fields": {
+        "title": "25 прут · 1954",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-25-prutah-1954/?tid=36279",
+        "issue_range": "1954",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "сталь, никелевое покрытие",
+        "weight_g": "2.5",
+        "diameter_mm": "19.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "гроздь винограда, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1954,
+          "mint": "Тель-Авив",
+          "variety": "магнитная",
+          "fields": {
+            "mintage_unc": 3697347,
+            "mintage_note": "Масса 2,5 г по Numista и uCoin; SHEQEL указывает 2,8 г.",
+            "title": "25 прут · 1954"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-12a-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-25-Pruta-Coin-Grapes-Olive-Branch-KM12a-1954-2.jpg?v=1739485813",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-25-pruta-coin-grapes-olive-branch-km12a-1954",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-12a-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-25-Pruta-Coin-Grapes-Olive-Branch-KM12a-1954.jpg?v=1739485809",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-25-pruta-coin-grapes-olive-branch-km12a-1954",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "50-prutah",
+      "catalog_number": "KM# 13.1",
+      "fields": {
+        "title": "50 прут · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-50-prutah-1949/?tid=36280",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "5.6",
+        "diameter_mm": "23.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "виноградная лоза с листом, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей.",
+        "thickness_mm": "1.76"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "с жемчужиной",
+          "fields": {
+            "mintage_unc": 6020000,
+            "mintage_note": "SHEQEL приводит 6 020 000; точное распределение работы между британскими дворами спорно.",
+            "title": "50 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (Heaton)",
+          "variety": "без жемчужины",
+          "fields": {
+            "mintage_unc": 6000000,
+            "title": "50 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "proof",
+          "fields": {
+            "mintage_proof": 20000,
+            "title": "50 прут · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-13.1-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-50-Pruta-Coin-Grape-Olive-Branch-KM13_1-1949-1954.jpg?v=1739465030",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-50-pruta-coin-grape-olive-branch-km13-1-1949-1954",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-13.1-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-50-Pruta-Coin-Grape-Olive-Branch-KM13_1-1949-1954-2.jpg?v=1739465033",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-50-pruta-coin-grape-olive-branch-km13-1-1949-1954",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "50-prutah",
+      "catalog_number": "KM# 13",
+      "fields": {
+        "title": "50 прут · 1954",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-50-prutah-1954/?tid=36281",
+        "issue_range": "1954",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "5.6",
+        "diameter_mm": "23.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный или гладкий",
+        "obverse_description": "виноградная лоза с листом, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1954,
+          "mint": "Тель-Авив",
+          "variety": "рифлёный гурт · KM# 13.1",
+          "fields": {
+            "mintage_unc": 250000,
+            "title": "50 прут · 1954"
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Тель-Авив",
+          "variety": "гладкий гурт · KM# 13.2",
+          "fields": {
+            "mintage_unc": 4500000,
+            "title": "50 прут · 1954"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-13-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/132710A_c3f8ee48-4786-4085-8b0b-b344be9502b8.jpg?v=1744812341",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/132710-israel-50-pruta-5714-1954-heaton-copper-nickel-au-55-58",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-13-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/132710R_daec5232-7404-4e67-9001-7a8c9973b887.jpg?v=1744812342",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/132710-israel-50-pruta-5714-1954-heaton-copper-nickel-au-55-58",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "50-prutah",
+      "catalog_number": "KM# 13.2a",
+      "fields": {
+        "title": "50 прут · 1954",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-50-prutah-1954/?tid=36282",
+        "issue_range": "1954",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "сталь, никелевое покрытие",
+        "weight_g": "5",
+        "diameter_mm": "23.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "виноградная лоза с листом, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1954,
+          "mint": "Тель-Авив",
+          "variety": "магнитная",
+          "fields": {
+            "mintage_unc": 17773663,
+            "mintage_note": "SHEQEL и uCoin: 17 773 663; Numista: 17 773 633.",
+            "title": "50 прут · 1954"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-13.2a-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-50-Pruta-Coin-Grapes-KM13_2a-1954.jpg?v=1739477959",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-50-pruta-coin-grapes-km13-2a-1954",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-13.2a-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-50-Pruta-Coin-Grapes-KM13_2a-1954-2.jpg?v=1739477963",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-50-pruta-coin-grapes-km13-2a-1954",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "100-prutah",
+      "catalog_number": "KM# 14",
+      "fields": {
+        "title": "100 прут · 1949–1955",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-100-prutah-1949-1955/?tid=36283",
+        "issue_range": "1949–1955",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "11.3",
+        "diameter_mm": "28.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "финиковая пальма, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей."
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI / Heaton)",
+          "variety": "общий тираж",
+          "fields": {
+            "mintage_unc": 6042000,
+            "mintage_note": "ICI 3 042 000; Heaton 3 000 000. Неотличимые монеты объединены.",
+            "title": "100 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "proof",
+          "fields": {
+            "mintage_proof": 20000,
+            "title": "100 прут · 1949"
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "Тель-Авив",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 5867674,
+            "title": "100 прут · 1955"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-14-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-100-Pruta-Coin-Palm-Tree-Wreath-KM14-1949-1955-2.jpg?v=1739477926",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-100-pruta-coin-palm-tree-wreath-km14-1949-1955",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-14-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-100-Pruta-Coin-Palm-Tree-Wreath-KM14-1949-1955.jpg?v=1739477922",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-100-pruta-coin-palm-tree-wreath-km14-1949-1955",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "100-prutah",
+      "catalog_number": "KM# 18",
+      "fields": {
+        "title": "100 прут · 1954",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-100-prutah-1954/?tid=36285",
+        "issue_range": "1954",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "сталь, никелевое покрытие",
+        "weight_g": "7.3",
+        "diameter_mm": "25.6",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "финиковая пальма, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей.",
+        "thickness_mm": "2.27"
+      },
+      "issues": [
+        {
+          "year": 1954,
+          "mint": "Тель-Авив",
+          "variety": "большой венок",
+          "fields": {
+            "mintage_unc": 700000,
+            "mintage_note": "SHEQEL: чеканка в Тель-Авиве, штемпель Берна.",
+            "title": "100 прут · 1954"
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "Утрехт",
+          "variety": "малый венок · KM# 19",
+          "fields": {
+            "mintage_unc": 20000,
+            "mintage_note": "KM# 19 в других каталогах; у uCoin под KM# 18.",
+            "title": "100 прут · 1954"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-18-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/132713A_aebc7cfa-9dfc-447a-9c64-f3b3722a68d3.jpg?v=1744816457",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/fr/products/132713-israel-100-pruta-5714-1954-tel-aviv-nickel-clad-steel-ms-63",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-18-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/132713R_3a36af76-0388-4a7d-b184-88ce36f65a41.jpg?v=1744816457",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/fr/products/132713-israel-100-pruta-5714-1954-tel-aviv-nickel-clad-steel-ms-63",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "250-prutah",
+      "catalog_number": "KM# 15",
+      "fields": {
+        "title": "250 прут · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-250-prutah-1949/?tid=36287",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "14.1",
+        "diameter_mm": "32.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "три связанные пальмовые ветви и название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей.",
+        "thickness_mm": "2.1"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Бирмингем (ICI, Кингс-Нортон)",
+          "variety": "с жемчужиной",
+          "fields": {
+            "mintage_unc": 1496000,
+            "title": "250 прут · 1949"
+          }
+        },
+        {
+          "year": 1949,
+          "mint": "Бирмингем (Heaton)",
+          "variety": "без жемчужины",
+          "fields": {
+            "mintage_unc": 524000,
+            "title": "250 прут · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-15-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/58a7bc74-3d13-4127-90f8-8414be52058a.jpg?v=1770032537",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-250-pruta-coin-palm-branch-olive-branch-km15-1949",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-15-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/37fee52c-c62b-4bff-ae02-a80d852753db.jpg?v=1770032537",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-250-pruta-coin-palm-branch-olive-branch-km15-1949",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "250-prutah",
+      "catalog_number": "KM# 15a",
+      "fields": {
+        "title": "250 прут · серебро · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-250-prutah-1949/?tid=36289",
+        "issue_range": "1949",
+        "metal": "Серебро",
+        "composition": "Ag 50%, Cu 37,5%, Ni 12,5%",
+        "weight_g": "14.4",
+        "diameter_mm": "32.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "три связанные пальмовые ветви и название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей.",
+        "thickness_mm": "2.25"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Бирмингем (Heaton)",
+          "variety": "H",
+          "fields": {
+            "mintage_unc": 44125,
+            "mintage_note": "Выпуск из серебра, в обращение не поступил по NGC. В uCoin отнесён к типам регулярного чекана.",
+            "title": "250 прут · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-15a-obverse.jpg",
+          "source": "https://en.israelmint.com/media/catalog/product/cache/dd4850ad4231b6306bceadf38a0bbeed/6/1/61250p-2.jpg?___store=default",
+          "credit": "Israel Mint",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://en.israelmint.com/default/611949250psku.html",
+          "note": "Кадрирование оригинала без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-15a-reverse.jpg",
+          "source": "https://en.israelmint.com/media/catalog/product/cache/dd4850ad4231b6306bceadf38a0bbeed/6/1/61250p-1.jpg?___store=default",
+          "credit": "Israel Mint",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://en.israelmint.com/default/611949250psku.html",
+          "note": "Кадрирование оригинала без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "500-prutah",
+      "catalog_number": "KM# 16",
+      "fields": {
+        "title": "500 прут · 1949",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-500-prutah-1949/?tid=36288",
+        "issue_range": "1949",
+        "metal": "Серебро",
+        "composition": "Ag 50%, Cu 37,5%, Ni 12,5%",
+        "weight_g": "25",
+        "diameter_mm": "37.1",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "посох с тремя бутонами граната, название страны.",
+        "reverse_description": "номинал, дата по еврейскому календарю и венок из оливковых ветвей.",
+        "thickness_mm": "3"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "Бирмингем (Heaton)",
+          "variety": "",
+          "fields": {
+            "mintage_bu": 33812,
+            "mintage_note": "Дата монеты 1949, выпуск 1952. Numista/NGC: 33 812; Israel Mint: максимум 34 000; SHEQEL: 44 125. Диаметр 37,1 мм по Bank of Israel; uCoin 38 мм.",
+            "title": "500 прут · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-16-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/44228A_48ab2356-cfad-46f7-a766-3186301c0851.jpg?v=1691695410",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/pt/products/44228-israel-500-pruta-1949-km-16-au-55-58-silver-37-1-25-14",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-16-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/44228R_b5466f4e-b95b-4593-b639-5a65879529b2.jpg?v=1691695410",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/pt/products/44228-israel-500-pruta-1949-km-16-au-55-58-silver-37-1-25-14",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-264",
+      "currency": "israeli-lira",
+      "denomination": "1-lira",
+      "catalog_number": "KM# 22",
+      "fields": {
+        "title": "1 лира · ханука, тора — свет · 1958",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/israel-1-lira-1958/?tid=36809",
+        "issue_range": "1958",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "14",
+        "diameter_mm": "32",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "менора между двумя восьмиконечными звёздами, надпись «тора — свет».",
+        "reverse_description": "номинал, название страны, 1958 и еврейская дата 5719."
+      },
+      "issues": [
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "обычный выпуск",
+          "fields": {
+            "mintage_bu": 149594,
+            "mintage_note": "Фактический тираж Israel Mint; Bank of Israel приводит план 250 000.",
+            "title": "1 лира · 1958"
+          }
+        },
+        {
+          "year": 1958,
+          "mint": "Берн",
+          "variety": "proof",
+          "fields": {
+            "mintage_proof": 5000,
+            "title": "1 лира · 1958"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1948-1959/km-22-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/1145941A_f9e1e467-7b31-483b-945f-dc5d5af44464.jpg?v=1693964977",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1145941-coin-israel-lira-1958-berne-hanukkah-law-is-light-ef-40-45",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1948-1959/km-22-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/1145941R_7254c395-f375-4800-83a0-8ff831dbb6cc.jpg?v=1693964977",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1145941-coin-israel-lira-1958-berne-hanukkah-law-is-light-ef-40-45",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    }
+  ]
+}
