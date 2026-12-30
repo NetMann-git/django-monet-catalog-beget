@@ -9008,5 +9008,50 @@
         "source": "https://en.ucoin.net/catalog/?country=france&period=188"
       }
     ]
+  },
+  {
+    "country_slug": "luxembourg",
+    "period_slug": "ucoin-164",
+    "currency": {
+      "slug": "luxembourg-franc",
+      "name": "Люксембургский франк"
+    },
+    "denominations": [
+      {
+        "slug": "25-centimes",
+        "name": "25 сантимов",
+        "source": "https://en.ucoin.net/catalog/?country=luxembourg&period=164"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://en.ucoin.net/catalog/?country=luxembourg&period=164"
+      },
+      {
+        "slug": "5-francs",
+        "name": "5 франков",
+        "source": "https://en.ucoin.net/catalog/?country=luxembourg&period=164"
+      },
+      {
+        "slug": "10-francs",
+        "name": "10 франков",
+        "source": "https://en.ucoin.net/catalog/?country=luxembourg&period=164"
+      },
+      {
+        "slug": "20-francs",
+        "name": "20 франков",
+        "source": "https://en.ucoin.net/catalog/?country=luxembourg&period=164"
+      },
+      {
+        "slug": "50-francs",
+        "name": "50 франков",
+        "source": "https://en.ucoin.net/catalog/?country=luxembourg&period=164"
+      },
+      {
+        "slug": "100-francs",
+        "name": "100 франков",
+        "source": "https://en.ucoin.net/catalog/?country=luxembourg&period=164"
+      }
+    ]
   }
 ]

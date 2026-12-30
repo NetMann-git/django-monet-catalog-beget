@@ -1,0 +1,1291 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "25-centimes",
+      "catalog_number": "KM# 45a",
+      "fields": {
+        "title": "25 сантимов · герб со львом · 1965–1972",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-25-centimes-1954-1972/?tid=22661",
+        "issue_range": "1965–1972",
+        "metal": "Алюминий",
+        "composition": "алюминий 97%, магний 3%",
+        "weight_g": "0.76",
+        "diameter_mm": "19",
+        "thickness_mm": "1.29",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°), медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "коронованный щит с люксембургским львом, название страны.",
+        "reverse_description": "номинал, год, дубовая ветвь."
+      },
+      "issues": [
+        {
+          "year": 1965,
+          "mint": "брюссель",
+          "variety": "медальное соотношение сторон (0°)",
+          "fields": {
+            "title": "25 сантимов · 1965 · медальное соотношение сторон (0°)",
+            "mintage_unc_unknown": true,
+            "mintage_note": "KM#45a.2; N#254; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "title": "25 сантимов · 1965 · монетное соотношение сторон (180°)",
+            "mintage_unc": 2000000,
+            "mintage_note": "Numista N#254: 2 000 000; uCoin не приводит точный тираж. KM#45a.1; общий тираж года, разделение по ориентации неизвестно."
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "брюссель",
+          "variety": "медальное соотношение сторон (0°)",
+          "fields": {
+            "title": "25 сантимов · 1967 · медальное соотношение сторон (0°)",
+            "mintage_unc_unknown": true,
+            "mintage_note": "KM#45a.2; N#254; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "title": "25 сантимов · 1967 · монетное соотношение сторон (180°)",
+            "mintage_unc": 3000000,
+            "mintage_note": "KM#45a.1; общий тираж года, разделение по ориентации неизвестно."
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "title": "25 сантимов · 1968 · монетное соотношение сторон (180°)",
+            "mintage_unc": 600000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "title": "25 сантимов · 1970 · монетное соотношение сторон (180°)",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "title": "25 сантимов · 1972 · монетное соотношение сторон (180°)",
+            "mintage_unc": 4000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-45a-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-25-Centimes-Charlotte-KM45a-1954-1972-3.jpg?v=1739417331",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-25-centimes-charlotte-km45a-1954-1972",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-45a-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-25-Centimes-Charlotte-KM45a-1954-1972-4.jpg?v=1739417333",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-25-centimes-charlotte-km45a-1954-1972",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 55",
+      "fields": {
+        "title": "1 франк · тип без iml · 1965–1984",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-1-franc-1965-1984/?tid=22124",
+        "issue_range": "1965–1984",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медь 75%, никель 25%",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.62",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет великого герцога жана влево, титул, подпись гравёров.",
+        "reverse_description": "номинал под короной, ветви, год."
+      },
+      "issues": [
+        {
+          "year": 1965,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1965",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1966",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1968",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1970",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1972",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1973",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1976",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1977",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1978",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1979",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1980",
+            "mintage_unc": 4000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1981",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1982",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1983",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1984",
+            "mintage_unc": 3000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-55-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-1-Franc-Prince-Jean-KM55-1965-1984-2.jpg?v=1739388802",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-1-franc-prince-jean-km55-1965-1984",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-55-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-1-Franc-Prince-Jean-KM55-1965-1984.jpg?v=1739388799",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-1-franc-prince-jean-km55-1965-1984",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 59",
+      "fields": {
+        "title": "1 франк · тип с iml · 1986–1987",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-1-franc-1986-1987/?tid=22139",
+        "issue_range": "1986–1987",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медь 75%, никель 25%",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.62",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет великого герцога жана влево, титул, подпись гравёров.",
+        "reverse_description": "номинал под короной, ветви, год и знак iml."
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1986",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "брюссель",
+          "variety": "полированная заготовка",
+          "fields": {
+            "title": "1 франк · 1986 · полированная заготовка",
+            "mintage_unc_unknown": true,
+            "mintage_note": "N#252, L#310-2; точный тираж и категория качества не установлены."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1987",
+            "mintage_unc": 3000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-59-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/762803e5-d06e-4e6c-be08-51447c2308f0.jpg?v=1787637718",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-1-franc-coin-prince-jean-km59-1986-1987",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-59-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/91df72c2-a67b-4866-8334-e84bc1ff809e.jpg?v=1787637718",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-1-franc-coin-prince-jean-km59-1986-1987",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 63",
+      "fields": {
+        "title": "1 франк · малая стальная монета · 1988–1995",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-1-franc-1988-1995/?tid=22141",
+        "issue_range": "1988–1995",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "сталь, никель",
+        "weight_g": "2.75",
+        "diameter_mm": "18",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "портрет великого герцога жана влево, титул, инициалы jnl.",
+        "reverse_description": "номинал под короной, год, iml, название страны."
+      },
+      "issues": [
+        {
+          "year": 1988,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1988",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1989",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1990",
+            "mintage_unc": 25010000,
+            "mintage_note": "общий тираж года включает наборы; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1991",
+            "mintage_unc": 10010000,
+            "mintage_note": "общий тираж года включает наборы; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1992",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1993",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1994",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1995",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-63-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-1-Franc-Prince-Jean-KM63-1988-1995-6.jpg?v=1739388205",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-1-franc-prince-jean-km63-1988-1995",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-63-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-1-Franc-Prince-Jean-KM63-1988-1995-5.jpg?v=1739388201",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-1-franc-prince-jean-km63-1988-1995",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 56",
+      "fields": {
+        "title": "5 франков · медно-никелевый тип · 1971–1981",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-5-francs-1971-1981/?tid=22149",
+        "issue_range": "1971–1981",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медь 75%, никель 25%",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет великого герцога жана влево, титул, подпись гравёров.",
+        "reverse_description": "корона над номиналом, дубовые ветви, год."
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1971",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1976",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1979",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1981",
+            "mintage_unc": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-56-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-5-Francs-Prince-Jean-KM56-1971-1981-4.jpg?v=1739394586",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-5-francs-prince-jean-km56-1971-1981",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-56-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-5-Francs-Prince-Jean-KM56-1971-1981-5.jpg?v=1739394589",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-5-francs-prince-jean-km56-1971-1981",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 60",
+      "fields": {
+        "title": "5 франков · бронза, венок · 1986–1988",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-5-francs-1986-1988/?tid=22153",
+        "issue_range": "1986–1988",
+        "metal": "Алюминиево-никелевая бронза",
+        "composition": "медь 92%, алюминий 6%, никель 2%",
+        "weight_g": "5.5",
+        "diameter_mm": "24",
+        "thickness_mm": "1.82",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "портрет великого герцога жана влево, титул, подпись гравёров.",
+        "reverse_description": "корона, номинал, дубовые ветви, год и iml."
+      },
+      "issues": [
+        {
+          "year": 1986,
+          "mint": "брюссель",
+          "variety": "узкий кант",
+          "fields": {
+            "title": "5 франков · 1986 · узкий кант",
+            "mintage_unc": 9000000,
+            "mintage_note": "общий тираж 1986, раздельные тиражи канта неизвестны; N#249."
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "брюссель",
+          "variety": "широкий кант",
+          "fields": {
+            "title": "5 франков · 1986 · широкий кант",
+            "mintage_unc_unknown": true,
+            "mintage_note": "KM#60.2; N#249; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "брюссель",
+          "variety": "широкий кант",
+          "fields": {
+            "title": "5 франков · 1987 · широкий кант",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "брюссель",
+          "variety": "широкий кант",
+          "fields": {
+            "title": "5 франков · 1988 · широкий кант",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-60-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/bb073647-5a94-485e-b815-7eae3849999d.jpg?v=1787638521",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-5-francs-prince-jean-km60-1986-1988",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-60-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/033ae313-3410-4e67-92bb-510dabae6ad8.jpg?v=1787638521",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-5-francs-prince-jean-km60-1986-1988",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 65",
+      "fields": {
+        "title": "5 франков · бронза, надпись lëtzebuerg · 1989–1995",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-5-francs-1989-1995/?tid=22155",
+        "issue_range": "1989–1995",
+        "metal": "Алюминиево-никелевая бронза",
+        "composition": "медь 92%, алюминий 6%, никель 2%",
+        "weight_g": "5.5",
+        "diameter_mm": "24",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "портрет великого герцога жана влево, титул, подпись гравёров.",
+        "reverse_description": "корона над номиналом, год, iml, название страны."
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1989",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1990",
+            "mintage_unc": 4010000,
+            "mintage_note": "общий тираж года включает наборы; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1991",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1992",
+            "mintage_bu": 20000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1993",
+            "mintage_bu": 17500,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1994",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1995",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-65-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-5-Francs-Prince-Jean-KM65-1989-1995-2.jpg?v=1739394622",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-5-francs-prince-jean-km65-1989-1995",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-65-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-5-Francs-Prince-Jean-KM65-1989-1995.jpg?v=1739394618",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-5-francs-prince-jean-km65-1989-1995",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "10-francs",
+      "catalog_number": "KM# 57",
+      "fields": {
+        "title": "10 франков · никелевый тип · 1971–1980",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-10-francs-1971-1980/?tid=22163",
+        "issue_range": "1971–1980",
+        "metal": "Никель",
+        "composition": "никель",
+        "weight_g": "8",
+        "diameter_mm": "27",
+        "thickness_mm": "1.92",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "портрет великого герцога жана влево, титул, подпись гравёров.",
+        "reverse_description": "корона над номиналом, растительный орнамент, год."
+      },
+      "issues": [
+        {
+          "year": 1971,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · 1971",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · 1972",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · 1974",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · 1976",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · 1977",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · 1978",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · 1979",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 франков · 1980",
+            "mintage_unc": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-57-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-10-Francs-Coin-Prince-Jean-KM57-1971-1980-4.jpg?v=1739443783",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-10-francs-coin-prince-jean-km57-1971-1980",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-57-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-10-Francs-Coin-Prince-Jean-KM57-1971-1980-3.jpg?v=1739443780",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-10-francs-coin-prince-jean-km57-1971-1980",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "20-francs",
+      "catalog_number": "KM# 58",
+      "fields": {
+        "title": "20 франков · тип с венком · 1980–1983",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-20-francs-1980-1983/?tid=22171",
+        "issue_range": "1980–1983",
+        "metal": "Алюминиево-никелевая бронза",
+        "composition": "медь 92%, никель 6%, алюминий 2%",
+        "weight_g": "8.5",
+        "diameter_mm": "25.65",
+        "thickness_mm": "2.33",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Орнаментированный",
+        "obverse_description": "портрет великого герцога жана влево, титул, подпись гравёров.",
+        "reverse_description": "корона над номиналом, ветви, год и знаки чеканки."
+      },
+      "issues": [
+        {
+          "year": 1980,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1980",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1981",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1982",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1983",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-58-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-20-Francs-Prince-Jean-KM58-1980-1983-5.jpg?v=1739389360",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-20-francs-prince-jean-km58-1980-1983",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-58-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-20-Francs-Prince-Jean-KM58-1980-1983-6.jpg?v=1739389364",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-20-francs-prince-jean-km58-1980-1983",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "20-francs",
+      "catalog_number": "KM# 67",
+      "fields": {
+        "title": "20 франков · тип с надписью lëtzebuerg · 1990–1995",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-20-francs-1990-1995/?tid=22175",
+        "issue_range": "1990–1995",
+        "metal": "Алюминиево-никелевая бронза",
+        "composition": "медь 92%, никель 6%, алюминий 2%",
+        "weight_g": "8.5",
+        "diameter_mm": "25.65",
+        "thickness_mm": "2.33",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий с вдавленными точками",
+        "obverse_description": "портрет великого герцога жана влево, титул, подпись гравёров.",
+        "reverse_description": "корона над номиналом, год, iml, название страны."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1990",
+            "mintage_unc": 1110000,
+            "mintage_note": "общий тираж года включает наборы; отдельно не суммировать."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1991",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1992",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1993",
+            "mintage_bu": 11500,
+            "mintage_note": "Numista/Prifix: 11 500; uCoin: 9 500. Только наборы."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1994",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "20 франков · 1995",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-67-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-20-Francs-Coin-Prince-Jean-1990-1995-2.jpg?v=1739456274",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-20-francs-coin-prince-jean-1990-1995",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-67-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-20-Francs-Coin-Prince-Jean-1990-1995.jpg?v=1739456270",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-20-francs-coin-prince-jean-1990-1995",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "50-francs",
+      "catalog_number": "KM# 62",
+      "fields": {
+        "title": "50 франков · тип без надписи lëtzebuerg · 1987–1989",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-50-francs-1987-1989/?tid=22181",
+        "issue_range": "1987–1989",
+        "metal": "Никель",
+        "composition": "никель",
+        "weight_g": "7",
+        "diameter_mm": "22.75",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет великого герцога жана влево, титул, инициалы гравёров.",
+        "reverse_description": "корона над номиналом, год и iml."
+      },
+      "issues": [
+        {
+          "year": 1987,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1987",
+            "mintage_unc": 3000000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1988",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1989",
+            "mintage_unc": 1200000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-62-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/32faba25-bb28-448b-a702-a132b25f6166.jpg?v=1787639111",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-50-francs-coin-prince-jean-km62-1987-1989",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-62-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/8ef8e0b7-8a99-4221-9915-4ac0f3523c6e.jpg?v=1787639111",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-50-francs-coin-prince-jean-km62-1987-1989",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "50-francs",
+      "catalog_number": "KM# 66",
+      "fields": {
+        "title": "50 франков · тип с надписью lëtzebuerg · 1989–1995",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-50-francs-1989-1995/?tid=22184",
+        "issue_range": "1989–1995",
+        "metal": "Никель",
+        "composition": "никель",
+        "weight_g": "7",
+        "diameter_mm": "22.75",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет великого герцога жана влево, титул, инициалы гравёров.",
+        "reverse_description": "корона над номиналом, год, iml, название страны."
+      },
+      "issues": [
+        {
+          "year": 1989,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1989",
+            "mintage_unc": 2000000,
+            "mintage_note": "Numista/Prifix: 2 000 000; uCoin дополнительно указывает 10 000 BU, не подтверждено отдельным тиражом."
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1990",
+            "mintage_unc": 2000000,
+            "mintage_bu": 10000,
+            "mintage_note": "Numista/Prifix: общий тираж 2 010 000; uCoin разбивает 2 000 000 и 10 000 BU."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1991",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1992",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1993",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1994",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 франков · 1995",
+            "mintage_bu": 10000,
+            "mintage_note": "выпуск только в наборах."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-66-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-50-Francs-Coin-Prince-Jean-KM66-1989-1995-2.jpg?v=1739443997",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-50-francs-coin-prince-jean-km66-1989-1995",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-66-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-50-Francs-Coin-Prince-Jean-KM66-1989-1995.jpg?v=1739443994",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-50-francs-coin-prince-jean-km66-1989-1995",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-164",
+      "currency": "luxembourg-franc",
+      "denomination": "100-francs",
+      "catalog_number": "KM# 54",
+      "fields": {
+        "title": "100 франков · серебряный выпуск 1964 · 1964",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/luxembourg-100-francs-1964/?tid=50782",
+        "issue_range": "1964",
+        "metal": "Серебро",
+        "composition": "серебро 835 пробы",
+        "weight_g": "18",
+        "diameter_mm": "33.1",
+        "thickness_mm": "2.6",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет великого герцога жана влево, титул, подпись гравёров.",
+        "reverse_description": "большой герб люксембурга с короной, львами и мантией, год и номинал."
+      },
+      "issues": [
+        {
+          "year": 1964,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "100 франков · 1964",
+            "mintage_unc": 50000,
+            "mintage_note": "Numista N#12413; отчеканено в брюсселе."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-54-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/100_Francs_-_Jean_of_Luxemburg_1964.png",
+          "credit": "Wikimedia Commons / Windrain",
+          "terms": "CC0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:100_Francs_-_Jean_of_Luxemburg_1964.png",
+          "note": "типовое фото, разделено на стороны без увеличения; jpeg."
+        },
+        "reverse": {
+          "path": "coins/luxembourg/jean-1964-1999/km-54-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/100_Francs_-_Jean_of_Luxemburg_1964.png",
+          "credit": "Wikimedia Commons / Windrain",
+          "terms": "CC0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:100_Francs_-_Jean_of_Luxemburg_1964.png",
+          "note": "типовое фото, разделено на стороны без увеличения; jpeg."
+        }
+      }
+    }
+  ]
+}
