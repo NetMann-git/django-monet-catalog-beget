@@ -8968,5 +8968,45 @@
         "source": "https://en.ucoin.net/catalog/?country=france&period=73"
       }
     ]
+  },
+  {
+    "country_slug": "france",
+    "period_slug": "ucoin-188",
+    "currency": {
+      "slug": "french-franc",
+      "name": "Французский франк"
+    },
+    "denominations": [
+      {
+        "slug": "10-centimes",
+        "name": "10 сантимов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=188"
+      },
+      {
+        "slug": "20-centimes",
+        "name": "20 сантимов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=188"
+      },
+      {
+        "slug": "50-centimes",
+        "name": "50 сантимов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=188"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=188"
+      },
+      {
+        "slug": "2-francs",
+        "name": "2 франка",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=188"
+      },
+      {
+        "slug": "5-francs",
+        "name": "5 франков",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=188"
+      }
+    ]
   }
 ]

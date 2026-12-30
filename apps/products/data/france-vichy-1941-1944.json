@@ -1,0 +1,771 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "france",
+      "period": "ucoin-188",
+      "currency": "french-franc",
+      "denomination": "10-centimes",
+      "catalog_number": "KM# 898",
+      "fields": {
+        "title": "10 сантимов · большой модуль, 21 мм · 1941–1943",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/france-10-centimes-1941-1943/?tid=26546",
+        "issue_range": "1941–1943",
+        "metal": "Цинк",
+        "composition": "цинк",
+        "weight_g": "2.5",
+        "diameter_mm": "21",
+        "thickness_mm": "1.5",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "два колоса по сторонам центрального отверстия, надпись état français.",
+        "reverse_description": "номинал, год, две дубовые ветви вокруг отверстия."
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "париж",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1941",
+            "mintage_unc": 70860000
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "париж",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1942",
+            "mintage_unc": 139598400,
+            "mintage_note": "Numista N#704: 139 598 400; uCoin округляет до 139 598 000."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "париж",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1943",
+            "mintage_unc": 48957600
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/france/vichy-1941-1944/km-898-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/FRA-10cen1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / ShadowRiki",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:FRA-10cen1941.jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        },
+        "reverse": {
+          "path": "coins/france/vichy-1941-1944/km-898-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/FRA-10cen1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / ShadowRiki",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:FRA-10cen1941.jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        }
+      }
+    },
+    {
+      "country": "france",
+      "period": "ucoin-188",
+      "currency": "french-franc",
+      "denomination": "10-centimes",
+      "catalog_number": "KM# 903",
+      "fields": {
+        "title": "10 сантимов · малый модуль, 17 мм · 1943–1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/france-10-centimes-1943-1944/?tid=26549",
+        "issue_range": "1943–1944",
+        "metal": "Цинк",
+        "composition": "цинк",
+        "weight_g": "1.5",
+        "diameter_mm": "17",
+        "thickness_mm": "1.25",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "два колоса по сторонам центрального отверстия, надпись état français.",
+        "reverse_description": "номинал, год, две дубовые ветви вокруг отверстия."
+      },
+      "issues": [
+        {
+          "year": 1943,
+          "mint": "париж",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1943",
+            "mintage_unc": 24638000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "париж",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1944",
+            "mintage_unc": 58463350,
+            "mintage_note": "Numista N#1140: 58 463 350; uCoin: 58 463 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/france/vichy-1941-1944/km-903-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/da/FRA-10cen1944.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / ShadowRiki",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:FRA-10cen1944.jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        },
+        "reverse": {
+          "path": "coins/france/vichy-1941-1944/km-903-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/da/FRA-10cen1944.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / ShadowRiki",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:FRA-10cen1944.jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        }
+      }
+    },
+    {
+      "country": "france",
+      "period": "ucoin-188",
+      "currency": "french-franc",
+      "denomination": "20-centimes",
+      "catalog_number": "KM# 899",
+      "fields": {
+        "title": "20 сантимов · номинал словом vingt · 1941",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/france-20-centimes-1941/?tid=26551",
+        "issue_range": "1941",
+        "metal": "Цинк",
+        "composition": "цинк",
+        "weight_g": "3.5",
+        "diameter_mm": "24",
+        "thickness_mm": "1.3",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "два колоса по сторонам центрального отверстия, надпись état français.",
+        "reverse_description": "номинал, год, две дубовые ветви вокруг отверстия."
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "париж",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · 1941",
+            "mintage_unc": 54044000,
+            "mintage_note": "Numista N#888: париж, номинал словом vingt."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/france/vichy-1941-1944/km-899-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Pi%C3%A8ce_de_20_centimes_en_zinc_de_l%27Etat_fran%C3%A7ais%2C_1941%2C_NM2810%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Paris Musées / musée Carnavalet",
+          "terms": "CC0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_centimes_en_zinc_de_l%27Etat_fran%C3%A7ais,_1941,_NM2810(2).jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        },
+        "reverse": {
+          "path": "coins/france/vichy-1941-1944/km-899-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/7/75/Pi%C3%A8ce_de_20_centimes_en_zinc_de_l%27Etat_fran%C3%A7ais%2C_1941%2C_NM2810.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Paris Musées / musée Carnavalet",
+          "terms": "CC0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_20_centimes_en_zinc_de_l%27Etat_fran%C3%A7ais,_1941,_NM2810.jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        }
+      }
+    },
+    {
+      "country": "france",
+      "period": "ucoin-188",
+      "currency": "french-franc",
+      "denomination": "20-centimes",
+      "catalog_number": "KM# 900",
+      "fields": {
+        "title": "20 сантимов · номинал цифрами, цинк · 1941–1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/france-20-centimes-1941-1944/?tid=26552",
+        "issue_range": "1941–1944",
+        "metal": "Цинк",
+        "composition": "цинк",
+        "weight_g": "3.6",
+        "diameter_mm": "24.5",
+        "thickness_mm": "1.6",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "два колоса по сторонам центрального отверстия, надпись état français.",
+        "reverse_description": "номинал, год, две дубовые ветви вокруг отверстия."
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "париж",
+          "variety": "толстая заготовка, мелкие насечки гурта",
+          "fields": {
+            "title": "20 сантимов · 1941 · толстая заготовка, мелкие насечки гурта",
+            "mintage_unc": 31397000,
+            "mintage_note": "общий тираж 1941, включая крупные насечки; отдельные тиражи неизвестны."
+          }
+        },
+        {
+          "year": 1941,
+          "mint": "париж",
+          "variety": "толстая заготовка, крупные насечки гурта",
+          "fields": {
+            "title": "20 сантимов · 1941 · толстая заготовка, крупные насечки гурта",
+            "mintage_unc_unknown": true,
+            "mintage_note": "отдельный тираж неизвестен; N#706."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "париж",
+          "variety": "толстая заготовка",
+          "fields": {
+            "title": "20 сантимов · 1942 · толстая заготовка",
+            "mintage_unc": 112868000
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "париж",
+          "variety": "толстая заготовка",
+          "fields": {
+            "title": "20 сантимов · 1943 · толстая заготовка",
+            "mintage_unc": 64088000,
+            "mintage_note": "тираж года по N#706; uCoin 64 138 000; деление по толщине не установлено."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "париж",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "20 сантимов · 1943 · тонкая заготовка",
+            "mintage_unc_unknown": true,
+            "mintage_note": "N#151958; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "париж",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "20 сантимов · 1944 · тонкая заготовка",
+            "mintage_unc": 5249855,
+            "mintage_note": "N#151958: 5 249 855; uCoin 5 250 000. Толстый тип 1944 не подтверждён."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/france/vichy-1941-1944/km-900-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/d0/2015-06-04_16-56-23_piece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Thomas Bresson",
+          "terms": "CC BY 3.0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:2015-06-04_16-56-23_piece.jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        },
+        "reverse": {
+          "path": "coins/france/vichy-1941-1944/km-900-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/d0/2015-06-04_16-56-23_piece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Thomas Bresson",
+          "terms": "CC BY 3.0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:2015-06-04_16-56-23_piece.jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        }
+      }
+    },
+    {
+      "country": "france",
+      "period": "ucoin-188",
+      "currency": "french-franc",
+      "denomination": "20-centimes",
+      "catalog_number": "KM# 900.2a",
+      "fields": {
+        "title": "20 сантимов · железо, магнитная · 1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/france-20-centimes-1944/?tid=26555",
+        "issue_range": "1944",
+        "metal": "Железо",
+        "composition": "железо",
+        "weight_g": "3",
+        "diameter_mm": "24",
+        "thickness_mm": "1.35",
+        "shape": "Круглая с отверстием",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "два колоса по сторонам центрального отверстия, надпись état français.",
+        "reverse_description": "номинал, год, две дубовые ветви вокруг отверстия."
+      },
+      "issues": [
+        {
+          "year": 1944,
+          "mint": "париж",
+          "variety": "",
+          "fields": {
+            "title": "20 сантимов · 1944",
+            "mintage_unc": 695000,
+            "mintage_note": "N#1148; железный выпуск, не путать с цинковым."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/france/vichy-1941-1944/km-900.2a-obverse.jpg",
+          "source": "https://images3.cgb.fr/images/moderne/fmd_147370.jpg",
+          "credit": "CGB",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/20-centimes-fer-1944-f-154-3-ttb54,fmd_147370,a.html",
+          "note": "фото точного типа; водяной знак сохранён, локальная проверка."
+        },
+        "reverse": {
+          "path": "coins/france/vichy-1941-1944/km-900.2a-reverse.jpg",
+          "source": "https://images3.cgb.fr/images/moderne/fmd_147370.jpg",
+          "credit": "CGB",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/20-centimes-fer-1944-f-154-3-ttb54,fmd_147370,a.html",
+          "note": "фото точного типа; водяной знак сохранён, локальная проверка."
+        }
+      }
+    },
+    {
+      "country": "france",
+      "period": "ucoin-188",
+      "currency": "french-franc",
+      "denomination": "50-centimes",
+      "catalog_number": "KM# 914",
+      "fields": {
+        "title": "50 сантимов · тип базора · 1942–1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/france-50-centimes-1942-1944/?tid=26640",
+        "issue_range": "1942–1944",
+        "metal": "Алюминий",
+        "composition": "алюминий 95%, магний 5%",
+        "weight_g": "0.8",
+        "diameter_mm": "18",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "двулезвийный топор (франциска) между колосьями, надпись état français.",
+        "reverse_description": "номинал и год между дубовыми ветвями, девиз travail famille patrie."
+      },
+      "issues": [
+        {
+          "year": 1942,
+          "mint": "париж",
+          "variety": "толстая заготовка, кресты на точках",
+          "fields": {
+            "title": "50 сантимов · 1942 · толстая заготовка, кресты на точках",
+            "mintage_unc": 180000,
+            "mintage_note": "Numista N#18131; пробная чеканка 300 экз. не включена."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "париж",
+          "variety": "толстая заготовка, обычные точки",
+          "fields": {
+            "title": "50 сантимов · 1942 · толстая заготовка, обычные точки",
+            "mintage_unc": 129758321,
+            "mintage_note": "N#18131; у uCoin для 1942 указан иной тираж 50 134 000."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "париж",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "50 сантимов · 1942 · тонкая заготовка",
+            "mintage_unc_unknown": true,
+            "mintage_note": "отдельный тираж неизвестен; N#300."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "париж",
+          "variety": "толстая заготовка",
+          "fields": {
+            "title": "50 сантимов · 1943 · толстая заготовка",
+            "mintage_unc_unknown": true,
+            "mintage_note": "N#18131; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "париж",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "50 сантимов · 1943 · тонкая заготовка",
+            "mintage_unc": 84501703,
+            "mintage_note": "N#300; uCoin: 84 462 000; разделение по толщине не подтверждено."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "бомон-ле-роже",
+          "variety": "знак B · тонкая заготовка",
+          "fields": {
+            "title": "50 сантимов · 1943 · знак B · тонкая заготовка",
+            "mintage_unc": 21916000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "париж",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "50 сантимов · 1944 · тонкая заготовка",
+            "mintage_unc": 57569782,
+            "mintage_note": "N#300; uCoin повторяет тираж другого года (84 462 000)."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "бомон-ле-роже",
+          "variety": "знак B · тонкая заготовка",
+          "fields": {
+            "title": "50 сантимов · 1944 · знак B · тонкая заготовка",
+            "mintage_unc": 27334000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "кастельсарразен",
+          "variety": "знак C · тонкая заготовка",
+          "fields": {
+            "title": "50 сантимов · 1944 · знак C · тонкая заготовка",
+            "mintage_unc": 27176356,
+            "mintage_note": "N#300; uCoin: 27 213 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/france/vichy-1941-1944/km-914-obverse.jpg",
+          "source": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/CAR/manz_carnm02804_002.jpg?itok=QPlrS3oE",
+          "credit": "Paris Musées / musée Carnavalet",
+          "terms": "CC0",
+          "terms_url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/piece-de-50-centimes-en-aluminium-de-l-etat-francais-1942-0",
+          "note": "музейный экземпляр; кадрирование без увеличения."
+        },
+        "reverse": {
+          "path": "coins/france/vichy-1941-1944/km-914-reverse.jpg",
+          "source": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/CAR/manz_carnm02804_001.jpg?itok=KPHLoUv1",
+          "credit": "Paris Musées / musée Carnavalet",
+          "terms": "CC0",
+          "terms_url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/piece-de-50-centimes-en-aluminium-de-l-etat-francais-1942-0",
+          "note": "музейный экземпляр; кадрирование без увеличения."
+        }
+      }
+    },
+    {
+      "country": "france",
+      "period": "ucoin-188",
+      "currency": "french-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 902",
+      "fields": {
+        "title": "1 франк · тип базора · 1942–1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/france-1-franc-1942-1944/?tid=27037",
+        "issue_range": "1942–1944",
+        "metal": "Алюминий",
+        "composition": "алюминий",
+        "weight_g": "1.6",
+        "diameter_mm": "23",
+        "thickness_mm": "1.85",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "двулезвийный топор (франциска) между колосьями, надпись état français.",
+        "reverse_description": "номинал и год между дубовыми ветвями, девиз travail famille patrie."
+      },
+      "issues": [
+        {
+          "year": 1942,
+          "mint": "париж",
+          "variety": "толстая заготовка, обычные точки",
+          "fields": {
+            "title": "1 франк · 1942 · толстая заготовка, обычные точки",
+            "mintage_unc": 152143791,
+            "mintage_note": "N#18132; общий тираж года, отдельно разновидности не суммировать."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "париж",
+          "variety": "толстая заготовка, кресты на точках",
+          "fields": {
+            "title": "1 франк · 1942 · толстая заготовка, кресты на точках",
+            "mintage_unc_unknown": true,
+            "mintage_note": "N#18132; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1942,
+          "mint": "париж",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "1 франк · 1942 · тонкая заготовка",
+            "mintage_unc_unknown": true,
+            "mintage_note": "N#298; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "париж",
+          "variety": "толстая заготовка",
+          "fields": {
+            "title": "1 франк · 1943 · толстая заготовка",
+            "mintage_unc_unknown": true,
+            "mintage_note": "N#18132; отдельный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "париж",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "1 франк · 1943 · тонкая заготовка",
+            "mintage_unc": 205563897,
+            "mintage_note": "N#298; общий тираж года без разделения по толщине."
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "бомон-ле-роже",
+          "variety": "знак B · тонкая заготовка",
+          "fields": {
+            "title": "1 франк · 1943 · знак B · тонкая заготовка",
+            "mintage_unc": 68082000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "париж",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "1 франк · 1944 · тонкая заготовка",
+            "mintage_unc": 73213850,
+            "mintage_note": "N#298: 73 213 850; uCoin: 50 605 000."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "бомон-ле-роже",
+          "variety": "знак B · тонкая заготовка",
+          "fields": {
+            "title": "1 франк · 1944 · знак B · тонкая заготовка",
+            "mintage_unc": 13622075
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "кастельсарразен",
+          "variety": "знак C · большая буква C далеко от топора",
+          "fields": {
+            "title": "1 франк · 1944 · знак C · большая буква C далеко от топора",
+            "mintage_unc": 74859005,
+            "mintage_note": "N#298; тираж двора, включая разновидности знака C."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "кастельсарразен",
+          "variety": "знак C · большая буква C близко к топору",
+          "fields": {
+            "title": "1 франк · 1944 · знак C · большая буква C близко к топору",
+            "mintage_unc_unknown": true,
+            "mintage_note": "N#298, второй вариант положения знака; собственный тираж неизвестен."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "кастельсарразен",
+          "variety": "знак C · малая буква C",
+          "fields": {
+            "title": "1 франк · 1944 · знак C · малая буква C",
+            "mintage_unc_unknown": true,
+            "mintage_note": "N#298; отдельный тираж неизвестен."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/france/vichy-1941-1944/km-902-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/5/55/Pi%C3%A8ce_de_1_franc_en_aluminium_de_l%27Etat_fran%C3%A7ais%2C_1944%2C_NM2797%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Paris Musées / musée Carnavalet",
+          "terms": "CC0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_1_franc_en_aluminium_de_l%27Etat_fran%C3%A7ais,_1944,_NM2797(2).jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        },
+        "reverse": {
+          "path": "coins/france/vichy-1941-1944/km-902-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Pi%C3%A8ce_de_1_franc_en_aluminium_de_l%27Etat_fran%C3%A7ais%2C_1944%2C_NM2797.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Paris Musées / musée Carnavalet",
+          "terms": "CC0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Pi%C3%A8ce_de_1_franc_en_aluminium_de_l%27Etat_fran%C3%A7ais,_1944,_NM2797.jpg",
+          "note": "типовое фото, кадрирование без увеличения; jpeg."
+        }
+      }
+    },
+    {
+      "country": "france",
+      "period": "ucoin-188",
+      "currency": "french-franc",
+      "denomination": "2-francs",
+      "catalog_number": "KM# 904",
+      "fields": {
+        "title": "2 франка · тип базора · 1943–1944",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/france-2-francs-1943-1944/?tid=27040",
+        "issue_range": "1943–1944",
+        "metal": "Алюминий",
+        "composition": "алюминий",
+        "weight_g": "2.2",
+        "diameter_mm": "27",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "двулезвийный топор (франциска) между колосьями, надпись état français.",
+        "reverse_description": "номинал и год между дубовыми ветвями, девиз travail famille patrie."
+      },
+      "issues": [
+        {
+          "year": 1943,
+          "mint": "париж",
+          "variety": "",
+          "fields": {
+            "title": "2 франка · 1943",
+            "mintage_unc": 114573271
+          }
+        },
+        {
+          "year": 1943,
+          "mint": "бомон-ле-роже",
+          "variety": "знак B",
+          "fields": {
+            "title": "2 франка · 1943 · знак B",
+            "mintage_unc": 34131000
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "париж",
+          "variety": "",
+          "fields": {
+            "title": "2 франка · 1944",
+            "mintage_unc": 25545825,
+            "mintage_note": "N#299; uCoin: 25 546 000."
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "бомон-ле-роже",
+          "variety": "знак B",
+          "fields": {
+            "title": "2 франка · 1944 · знак B",
+            "mintage_unc": 10297863
+          }
+        },
+        {
+          "year": 1944,
+          "mint": "кастельсарразен",
+          "variety": "знак C",
+          "fields": {
+            "title": "2 франка · 1944 · знак C",
+            "mintage_unc": 8825500,
+            "mintage_note": "N#299: 8 825 500; uCoin: 19 470 000, расхождение."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/france/vichy-1941-1944/km-904-obverse.jpg",
+          "source": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/CAR/manz_carnm02794_002.jpg?itok=k7qkNZlI",
+          "credit": "Paris Musées / musée Carnavalet",
+          "terms": "CC0",
+          "terms_url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/piece-de-2-francs-en-aluminium-de-l-etat-francais-1943-0",
+          "note": "музейный экземпляр; кадрирование без увеличения."
+        },
+        "reverse": {
+          "path": "coins/france/vichy-1941-1944/km-904-reverse.jpg",
+          "source": "https://apicollections.parismusees.paris.fr/sites/default/files/styles/4k/collections/atoms/images/CAR/manz_carnm02794_001.jpg?itok=YyQGxzoF",
+          "credit": "Paris Musées / musée Carnavalet",
+          "terms": "CC0",
+          "terms_url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/piece-de-2-francs-en-aluminium-de-l-etat-francais-1943-0",
+          "note": "музейный экземпляр; кадрирование без увеличения."
+        }
+      }
+    },
+    {
+      "country": "france",
+      "period": "ucoin-188",
+      "currency": "french-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 901",
+      "fields": {
+        "title": "5 франков · портрет петена, не выпущены в обращение · 1941",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/france-5-francs-1941/?tid=68028",
+        "issue_range": "1941",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медь, никель",
+        "weight_g": "4",
+        "diameter_mm": "22",
+        "thickness_mm": "1.55",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет филиппа петена влево, титул главы французского государства.",
+        "reverse_description": "номинал, год, маршальский жезл и две франциски, девиз travail famille patrie."
+      },
+      "issues": [
+        {
+          "year": 1941,
+          "mint": "париж",
+          "variety": "не поступили в обращение",
+          "fields": {
+            "title": "5 франков · 1941 · не поступили в обращение",
+            "mintage_bu": 13782000,
+            "mintage_note": "тираж чеканки по N#1191 и CGB; монеты не выпускались в обращение, основная часть уничтожена. uCoin указывает тираж в BU."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/france/vichy-1941-1944/km-901-obverse.jpg",
+          "source": "https://images3.cgb.fr/images/moderne/fmd_512040.jpg",
+          "credit": "CGB",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/5-francs-petain-1941-f-338-2-sup58,fmd_512040,a.html",
+          "note": "фото точного типа; водяной знак сохранён, локальная проверка."
+        },
+        "reverse": {
+          "path": "coins/france/vichy-1941-1944/km-901-reverse.jpg",
+          "source": "https://images3.cgb.fr/images/moderne/fmd_512040.jpg",
+          "credit": "CGB",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/5-francs-petain-1941-f-338-2-sup58,fmd_512040,a.html",
+          "note": "фото точного типа; водяной знак сохранён, локальная проверка."
+        }
+      }
+    }
+  ]
+}
