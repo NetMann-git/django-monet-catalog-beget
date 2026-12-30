@@ -10,6 +10,7 @@
 </style>
 <form id="phone411" method="post" enctype="multipart/form-data">{% csrf_token %}
 <p><a href="{{ request.path }}">← Обучение и история проверок</a></p>
+{% include "admin/coin_wifi.html" %}
 <h2>1. Выберите снимки национальной стороны</h2>
 <p>Одна монета целиком на каждом фото. До 50 файлов JPEG, PNG или WebP, до 20 МБ каждый и 250 МБ вместе. Для HEIC сначала сохраните копию в JPEG.</p>
 <p>Снимки сохраняются на этом ПК в истории проверки без EXIF. Обучение и отправка на Beget отключены.</p>
@@ -43,7 +44,7 @@ function refresh(){
  all.forEach((a,i)=>{a.querySelector('strong').textContent='№'+(i+1)+' · '+a.file.name;
  a.querySelector('.copy').disabled=!i||!all[i-1].querySelector('[name=target]').value});
  document.querySelector('#count411').textContent='Размечено '+done+' из '+all.length;
- submit.disabled=!done||done!==all.length;
+ submit.disabled=!!id||!done||done!==all.length;
 }
 function add(file){
  const a=document.querySelector('#row411').content.firstElementChild.cloneNode(true);
@@ -58,6 +59,7 @@ function add(file){
  a.querySelector('.remove').onclick=()=>{URL.revokeObjectURL(src.href);a.remove();refresh()};
  cards.append(a);fill(unit,units);unit.onchange();
 }
+{% include "admin/coin_wifi_script.html" %}
 input.onchange=()=>{
  const files=[...input.files];input.value='';err.textContent='';
  if(cards.children.length+files.length>50||files.some(f=>f.size>20*1024**2)||[...files,...Array.from(cards.children,a=>a.file)].reduce((s,f)=>s+f.size,0)>250*1024**2){err.textContent='Превышен лимит количества или размера файлов.';return}

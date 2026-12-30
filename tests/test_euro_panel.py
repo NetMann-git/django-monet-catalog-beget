@@ -583,6 +583,59 @@ class PanelTests(TestCase):
             with self.assertRaises(s.CommandError):
                 s.geometry_start(uid,key)
 
+    def test_wifi_receiver(self):
+        import io
+        import ipaddress
+        import http.client
+        import threading
+        import time
+        from PIL import Image
+        from apps.products import coin_wifi as wifi
+        # The port is ephemeral, and the tests never bind a LAN interface.
+        network = ipaddress.ip_network('127.0.0.0/8')
+        s = wifi.Receiver('127.0.0.1',network,(1,'s'),(1,20),port=0)
+        t = threading.Thread(target=s.listen,daemon=True)
+        t.start()
+        self.addCleanup(t.join,2)
+        self.addCleanup(s.photos.clear)
+        self.addCleanup(setattr,s,'active',False)
+        def post(path,key,blob=b'',unit='20',origin=None):
+            c = http.client.HTTPConnection('127.0.0.1',s.server_port,timeout=3)
+            try:
+                c.request('POST',path,blob,{'X-Camera':key,'X-Unit':unit,'Origin':origin or s.origin})
+                response = c.getresponse()
+                return response.status,json.loads(response.read())
+            finally:
+                c.close()
+        ticket=s.ticket
+        self.assertEqual(post('/pair','wrong')[0],403)
+        self.assertEqual(post('/pair',ticket,origin='http://elsewhere')[0],403)
+        status,pair=post('/pair',ticket)
+        self.assertEqual(status,200)
+        token=pair['token']
+        self.assertEqual(post('/pair',ticket)[0],403)
+        self.assertEqual(post('/admin/',token)[0],403)
+        self.assertEqual(post('/photo',ticket)[0],403)
+        self.assertEqual(post('/photo',token,b'not an image')[0],400)
+        buf=io.BytesIO()
+        Image.new('RGB',(250,250),'blue').save(buf,'JPEG')
+        self.assertEqual(post('/photo',token,buf.getvalue(),'200')[0],400)
+        self.assertEqual(post('/photo',token,buf.getvalue()),(200,dict(num=1)))
+        self.assertTrue(post('/photo',token,buf.getvalue())[1]['duplicate'])
+        self.assertEqual(len(s.photos),1)
+        self.assertEqual(s.photos[0][0],20)
+        s.expires=time.monotonic()-1
+        self.assertFalse(s.live())
+
+    def test_wifi_panel(self):
+        from apps.products import coin_wifi as wifi
+        page=self.client.post(self.url,{'wifi':'list'},HTTP_HOST='localhost',REMOTE_ADDR='192.168.1.8')
+        self.assertEqual(page.status_code,403)
+        with patch.object(wifi,'interfaces',return_value={}):
+            self.assertEqual(self.client.post(self.url,{'wifi':'list'},**self.local).json()['addresses'],[])
+            self.assertEqual(self.client.post(self.url,{'wifi':'start','ip':'0.0.0.0'},**self.local).status_code,400)
+        self.assertEqual(self.client.post(self.url,{'wifi':'poll','id':'bad'},**self.local).status_code,403)
+
     def test_scale_matrix_legacy(self):
         from apps.products import euro_scale_report as reports
         rows=[dict(num=i,unit=u,answer='Германия · 2 евроцента · Дубовая ветвь',country='Германия')

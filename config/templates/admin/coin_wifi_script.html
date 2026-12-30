@@ -1,0 +1,57 @@
+const wifi=document.querySelector('#wifi412'),find=q=>wifi.querySelector(q);
+const openWifi=find('[data-open]'),choice=find('[data-choice]'),addresses=find('select'),start=find('[data-start]'),qr=find('img'),state=find('[role=status]'),stop=find('[data-stop]');
+let id='',pos=0,stopping=false,reading=false,timer;
+async function api(action){
+ const body=new URLSearchParams({wifi:action,ip:addresses.value,id,pos:String(pos),csrfmiddlewaretoken:form.querySelector('[name=csrfmiddlewaretoken]').value});
+ const response=await fetch(location.pathname,{method:'POST',body});
+ if(!response.headers.get('content-type')?.includes('application/json'))throw Error('Проверьте вход в локальную админку.');
+ const data=await response.json();
+ if(!response.ok){const e=Error(data.error);e.closed=response.status===403;throw e}
+ return data
+}
+openWifi.onclick=async()=>{
+ openWifi.disabled=true;
+ try{
+  const {addresses:list}=await api('list');addresses.replaceChildren();
+  if(!list.length)throw Error('Нет частного IPv4. Проверьте подключение к роутеру.');
+  for(const [ip,name] of list)addresses.add(new Option(name+' · '+ip,ip));
+  choice.hidden=false;openWifi.hidden=true;state.textContent='Выберите подключение к тому же роутеру, что и у телефона.';
+ }catch(e){state.textContent=e.message}
+ finally{openWifi.disabled=false}
+};
+function finish(text){
+ id='';clearTimeout(timer);qr.hidden=stop.hidden=true;qr.removeAttribute('src');openWifi.hidden=false;
+ state.textContent=text;input.disabled=false;refresh()
+}
+async function poll(){
+ if(!id||reading)return;
+ reading=true;let delay=1800;
+ try{
+  const d=await api(stopping?'stop':'poll');
+  if(d.paired||!d.active){qr.hidden=true;qr.removeAttribute('src')}
+  if(d.jpeg){
+   const bytes=Uint8Array.from(atob(d.jpeg),c=>c.charCodeAt(0));
+   if(cards.children.length>=50||Array.from(cards.children,a=>a.file.size).reduce((a,b)=>a+b,0)+bytes.length>250*1024**2){
+    stopping=true;state.textContent='Набор заполнен. Уберите лишний снимок для получения остальных.';return
+   }
+   add(new File([bytes],'Телефон '+(pos+1)+'.jpg',{type:'image/jpeg'}));
+   const u=cards.lastElementChild.querySelector('select');u.value=String(d.unit);u.onchange();pos++;
+   if(pos<d.count)delay=20
+  }
+  if(!d.active&&pos>=d.count){
+   await api('clear');finish('Приём завершён. Получено фото — '+pos+'. Укажите эталоны и запустите проверку.');return
+  }
+  state.textContent=(d.paired?'Телефон подключён. ':'Сканируйте код камерой телефона. ')+'Получено '+pos+' из '+d.count+' · осталось '+Math.ceil(d.seconds/60)+' мин. Перед проверкой завершите приём.';
+ }catch(e){if(e.closed)finish(e.message);else state.textContent='Нет связи с приёмником. '+e.message}
+ finally{reading=false;if(id)timer=setTimeout(poll,delay)}
+}
+start.onclick=async()=>{
+ start.disabled=true;
+ try{
+  const d=await api('start');id=d.id;pos=0;stopping=false;
+  qr.src='data:image/png;base64,'+d.qr;qr.hidden=stop.hidden=false;choice.hidden=true;input.disabled=true;refresh();poll()
+ }catch(e){state.textContent=e.message}
+ finally{start.disabled=false}
+};
+stop.onclick=()=>{stopping=true;state.textContent='Завершаем приём…';clearTimeout(timer);poll()};
+window.addEventListener('beforeunload',event=>{if(id){event.preventDefault();event.returnValue=''}});

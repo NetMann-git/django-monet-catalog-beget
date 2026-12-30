@@ -1,0 +1,73 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOONeta · Съёмка</title>
+<style>
+body{font:17px/1.45 system-ui;color:#183748;background:#f3f6f7;margin:0 auto;padding:18px;max-width:480px}
+h1{font-size:24px;margin:6px 0}small{font-weight:bold;letter-spacing:2px;color:#116653}
+#values{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:12px 0}
+button,.take{font:inherit;font-weight:600;background:white;color:#114638;border:1px solid #b1c9c4;border-radius:12px;padding:12px 0;text-align:center}
+button[aria-pressed=true],.take,#send{background:#116653;color:white}
+.take,#send,#next{display:block;width:100%;margin:12px 0}
+[hidden]{display:none!important}img{width:100%;max-height:38vh;object-fit:contain}
+#status{background:white;border-radius:10px;padding:12px}button:disabled{opacity:.55}
+</style>
+<small>MOONeta</small><h1>Съёмка монеты</h1>
+<p id="status" role="status">Подключаемся к компьютеру…</p>
+<main hidden><div id="values"></div><label><input id="keep" type="checkbox" checked> Сохранить номинал</label>
+<p>Снимите национальную сторону целиком. Оставьте небольшой отступ по краям.</p>
+<img hidden alt="Ваш снимок"><input hidden type="file" id="camera" accept="image/*" capture="environment">
+<label hidden for="camera" class="take">Сфотографировать</label>
+<button hidden id="send">Отправить на ПК</button><button hidden id="next">Следующая монета</button></main>
+<script>
+const $=q=>document.querySelector(q), msg=$('#status'), main=$('main'),camera=$('#camera'),preview=$('img'),take=$('.take'),send=$('#send'),next=$('#next');
+let unit=0,file,token=sessionStorage.cameraKey;
+const ticket=location.hash.slice(1);
+history.replaceState(null,'','/');
+async function post(path,key,body){
+ const res=await fetch(path,{method:'POST',headers:{'X-Camera':key,'X-Unit':String(unit)},body});
+ const data=await res.json();
+ if(!res.ok)throw Error(data.error||'Ссылка использована или сеанс закрыт. Запросите новый QR-код.');
+ return data
+}
+async function connect(){
+ if(ticket){
+  const pair=await post('/pair',ticket);token=sessionStorage.cameraKey=pair.token;
+  sessionStorage.units=JSON.stringify(pair.units);
+ }
+ if(!token)throw Error('Отсканируйте QR-код на ПК.');
+ main.hidden=false;msg.textContent='Подключено. Выберите номинал.';
+ for(const n of JSON.parse(sessionStorage.units)){
+  const b=document.createElement('button');b.textContent=n<100?n+' ц.':n/100+' €';
+  b.onclick=()=>{unit=n;for(const el of $('#values').children)el.setAttribute('aria-pressed',el===b);if(next.hidden)take.hidden=false};
+  $('#values').append(b)
+ }
+}
+connect().catch(e=>msg.textContent=e.message);
+camera.onchange=async()=>{
+ const src=camera.files[0];camera.value='';if(!src)return;
+ const url=URL.createObjectURL(src);take.hidden=send.hidden=preview.hidden=true;
+ try{
+  const im=new Image();im.src=url;await im.decode();
+  const c=document.createElement('canvas'),k=Math.min(1,1800/Math.max(im.width,im.height));
+  c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);
+  c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+  file=await new Promise(resolve=>c.toBlob(resolve,'image/jpeg',.95));if(!file)throw Error();
+  URL.revokeObjectURL(preview.src);preview.src=URL.createObjectURL(file);
+  preview.hidden=send.hidden=false;take.textContent='Переснять';msg.textContent='Проверьте снимок и номинал.';
+ }catch{msg.textContent='Камера не смогла прочитать фото. Попробуйте JPEG.'}
+ finally{URL.revokeObjectURL(url);take.hidden=false}
+};
+send.onclick=async()=>{
+ send.disabled=true;main.inert=true;msg.textContent='Передача…';
+ try{
+  const d=await post('/photo',token,file);
+  msg.textContent=(d.duplicate?'Уже принято':'На ПК принято')+' · №'+d.num;
+  send.hidden=take.hidden=true;next.hidden=false
+ }catch(e){msg.textContent=e.message+' Проверьте соединение и список на ПК.'}
+ finally{send.disabled=false;main.inert=false}
+};
+next.onclick=()=>{
+ next.hidden=preview.hidden=true;URL.revokeObjectURL(preview.src);file=null;take.textContent='Сфотографировать';
+ if(!$('#keep').checked){unit=0;for(const b of $('#values').children)b.setAttribute('aria-pressed',false)}
+ take.hidden=!unit;msg.textContent=unit?'Готово к съёмке.':'Выберите номинал.'
+};
+</script></html>

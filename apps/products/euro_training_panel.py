@@ -225,6 +225,9 @@ def panel(request):
     if not request.user.is_superuser or not state:
         return HttpResponseForbidden('Нужны локальный суперпользователь и настроенная синхронизация коллекции.')
     uid = request.user.pk
+    if request.method=='POST' and 'wifi' in request.POST:
+        from .coin_wifi import control
+        return control(request)
     if request.method=='POST' and request.POST.get('action','').startswith('scale_'):
         return scale_action(request,uid,request.POST['action'])
     if request.method=='GET' and 'real' in request.GET:
