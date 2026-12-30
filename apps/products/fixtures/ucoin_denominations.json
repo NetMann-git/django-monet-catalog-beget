@@ -8558,5 +8558,60 @@
         "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
       }
     ]
+  },
+  {
+    "country_slug": "israel",
+    "period_slug": "ucoin-246",
+    "currency": {
+      "slug": "israeli-lira",
+      "name": "Израильская лира"
+    },
+    "denominations": [
+      {
+        "slug": "1-agora",
+        "name": "1 агора",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
+      },
+      {
+        "slug": "5-agorot",
+        "name": "5 агорот",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
+      },
+      {
+        "slug": "10-agorot",
+        "name": "10 агорот",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
+      },
+      {
+        "slug": "25-agorot",
+        "name": "25 агорот",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
+      },
+      {
+        "slug": "1-2-lira",
+        "name": "½ лиры",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
+      },
+      {
+        "slug": "1-lira",
+        "name": "1 лира",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
+      },
+      {
+        "slug": "5-lirot",
+        "name": "5 лир",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
+      },
+      {
+        "slug": "10-lirot",
+        "name": "10 лир",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
+      },
+      {
+        "slug": "25-lirot",
+        "name": "25 лир",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=246"
+      }
+    ]
   }
 ]
