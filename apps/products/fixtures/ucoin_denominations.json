@@ -8798,5 +8798,40 @@
         "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
       }
     ]
+  },
+  {
+    "country_slug": "serbia",
+    "period_slug": "ucoin-119",
+    "currency": {
+      "slug": "serbian-dinar",
+      "name": "Сербский динар"
+    },
+    "denominations": [
+      {
+        "slug": "1-dinar",
+        "name": "1 динар",
+        "source": "https://en.ucoin.net/catalog/?country=serbia&period=119"
+      },
+      {
+        "slug": "2-dinara",
+        "name": "2 динара",
+        "source": "https://en.ucoin.net/catalog/?country=serbia&period=119"
+      },
+      {
+        "slug": "5-dinara",
+        "name": "5 динаров",
+        "source": "https://en.ucoin.net/catalog/?country=serbia&period=119"
+      },
+      {
+        "slug": "10-dinara",
+        "name": "10 динаров",
+        "source": "https://en.ucoin.net/catalog/?country=serbia&period=119"
+      },
+      {
+        "slug": "20-dinara",
+        "name": "20 динаров",
+        "source": "https://en.ucoin.net/catalog/?country=serbia&period=119"
+      }
+    ]
   }
 ]

@@ -1935,3 +1935,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 406: finland-republic-1918-1962
 
 Регулярные: 32; юбилейные: 0; выпуски: 231; фото: 64.
+
+## Шаг 407: serbia-republic-2003-2026
+
+Регулярные: 22; юбилейные: 1; выпуски: 77; фото: 46.
