@@ -8503,5 +8503,60 @@
         "source": "https://en.ucoin.net/catalog/?country=israel&period=66"
       }
     ]
+  },
+  {
+    "country_slug": "israel",
+    "period_slug": "ucoin-171",
+    "currency": {
+      "slug": "israeli-shekel",
+      "name": "Израильский шекель (1980–1985)"
+    },
+    "denominations": [
+      {
+        "slug": "1-new-agora",
+        "name": "1 новая агора",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
+      },
+      {
+        "slug": "5-new-agorot",
+        "name": "5 новых агорот",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
+      },
+      {
+        "slug": "10-new-agorot",
+        "name": "10 новых агорот",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
+      },
+      {
+        "slug": "1-2-sheqel",
+        "name": "½ шекеля",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
+      },
+      {
+        "slug": "1-sheqel",
+        "name": "1 шекель",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
+      },
+      {
+        "slug": "5-sheqalim",
+        "name": "5 шекелей",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
+      },
+      {
+        "slug": "10-sheqalim",
+        "name": "10 шекелей",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
+      },
+      {
+        "slug": "50-sheqalim",
+        "name": "50 шекелей",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
+      },
+      {
+        "slug": "100-sheqalim",
+        "name": "100 шекелей",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=171"
+      }
+    ]
   }
 ]

@@ -1,0 +1,1655 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "1-new-agora",
+      "catalog_number": "KM# 106",
+      "fields": {
+        "title": "1 новая агора · регулярный чекан · 1980–1982",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-1-new-agora-1980-1982/?tid=23690",
+        "issue_range": "1980–1982",
+        "metal": "Алюминий",
+        "composition": "Al 97%, Mg 3%.",
+        "weight_g": "0.6",
+        "diameter_mm": "15",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Финиковая пальма; название страны на иврите и арабском.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "1.42"
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "1 новая агора · 1982",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Виннипег",
+          "variety": "",
+          "fields": {
+            "title": "1 новая агора · 1981",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Виннипег",
+          "variety": "",
+          "fields": {
+            "title": "1 новая агора · 1980",
+            "mintage_unc": 110000000,
+            "mintage_note": "Отчеканено 200 млн, 90 млн переплавлены; в каталоге остаток 110 млн."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-106-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-1-New-Agora-Coin-Palm-Tree-KM106-1980-1985-4.jpg?v=1760257429",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-1-new-agora-coin-palm-tree-km106-1980-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-106-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-1-New-Agora-Coin-Palm-Tree-KM106-1980-1985-2.jpg?v=1760257429",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-1-new-agora-coin-palm-tree-km106-1980-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "1-new-agora",
+      "catalog_number": "KM# 106p",
+      "fields": {
+        "title": "1 новая агора · пьедфорт · 1981–1984",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-1-new-agora-1981-1984/?tid=46239",
+        "issue_range": "1981–1984",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав.",
+        "weight_g": "4.2",
+        "diameter_mm": "15",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Финиковая пальма; название страны на иврите и арабском. Утолщённая заготовка со знаком звезды Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Знак звезды Давида."
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "1 новая агора · 1984",
+            "mintage_proof": 15572,
+            "mintage_note": "Numista: 15 572; uCoin: 25 000."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "1 новая агора · 1983",
+            "mintage_proof": 17177,
+            "mintage_note": "Тираж по uCoin и Numista."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "1 новая агора · 1982",
+            "mintage_proof": 18735,
+            "mintage_note": "По uCoin и Numista 18 735."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "1 новая агора · 1981",
+            "mintage_proof": 30217,
+            "mintage_note": "Numista: 30 217; BOI и uCoin: 35 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-106p-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250a.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-106p-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "5-new-agorot",
+      "catalog_number": "KM# 107",
+      "fields": {
+        "title": "5 новых агорот · регулярный чекан · 1980–1984",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-5-new-agorot-1980-1984/?tid=23693",
+        "issue_range": "1980–1984",
+        "metal": "Алюминий",
+        "composition": "Al 97%, Mg 3%.",
+        "weight_g": "0.9",
+        "diameter_mm": "18.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Государственный герб с менорой и оливковыми ветвями.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "1.48"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "",
+          "variety": "",
+          "fields": {
+            "title": "5 новых агорот · 1984",
+            "mintage_unc_unknown": true,
+            "mintage_note": "uCoin указывает выпуск без тиража; другие источники не подтверждают объём или отдельную чеканку."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "5 новых агорот · 1982",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Виннипег",
+          "variety": "",
+          "fields": {
+            "title": "5 новых агорот · 1981",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Виннипег",
+          "variety": "",
+          "fields": {
+            "title": "5 новых агорот · 1980",
+            "mintage_unc": 69532000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-107-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-5-New-Agorot-Coin-Olive-Branch-KM107-1980-1985.jpg?v=1760211826",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-5-new-agorot-coin-olive-branch-km107-1980-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-107-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-5-New-Agorot-Coin-Olive-Branch-KM107-1980-1985-2.jpg?v=1760211826",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-5-new-agorot-coin-olive-branch-km107-1980-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "5-new-agorot",
+      "catalog_number": "KM# 107p",
+      "fields": {
+        "title": "5 новых агорот · пьедфорт · 1981–1984",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-5-new-agorot-1981-1984/?tid=46240",
+        "issue_range": "1981–1984",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав.",
+        "weight_g": "6.3",
+        "diameter_mm": "18.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Государственный герб с менорой и оливковыми ветвями. Утолщённая заготовка со знаком звезды Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Знак звезды Давида."
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "5 новых агорот · 1984",
+            "mintage_proof": 15572,
+            "mintage_note": "Numista: 15 572; uCoin: 25 000."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "5 новых агорот · 1983",
+            "mintage_proof": 17177,
+            "mintage_note": "Тираж по uCoin и Numista."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "5 новых агорот · 1982",
+            "mintage_proof": 19735,
+            "mintage_note": "Numista: 19 735; uCoin: 18 735. Расхождение в источниках."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "5 новых агорот · 1981",
+            "mintage_proof": 30217,
+            "mintage_note": "Numista: 30 217; BOI и uCoin: 35 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-107p-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250a.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-107p-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "10-new-agorot",
+      "catalog_number": "KM# 108",
+      "fields": {
+        "title": "10 новых агорот · регулярный чекан · 1980–1984",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-10-new-agorot-1980-1984/?tid=23814",
+        "issue_range": "1980–1984",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 92%, Ni 8%.",
+        "weight_g": "2.1",
+        "diameter_mm": "16",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Три граната и государственный герб.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "1.38"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "10 новых агорот · 1984",
+            "mintage_unc": 500000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "10 новых агорот · 1983",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "10 новых агорот · 1982",
+            "mintage_unc": 23000000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Штутгарт / Париж / Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "10 новых агорот · 1981",
+            "mintage_unc": 241160000,
+            "mintage_note": "Штутгарт 123 млн, Париж 90 млн, Иерусалим 28 160 000 по SHEQEL и отчёту BOI. Есть варианты буквы ח; отдельные тиражи не установлены."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Виннипег",
+          "variety": "",
+          "fields": {
+            "title": "10 новых агорот · 1980",
+            "mintage_unc": 167932000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-108-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-New-Agorot-Coin-Grenadine-Fruit-KM108-1980-1985-4.jpg?v=1760254992",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-new-agorot-coin-grenadine-fruit-km108-1980-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-108-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-New-Agorot-Coin-Grenadine-Fruit-KM108-1980-1985-3.jpg?v=1760254992",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-new-agorot-coin-grenadine-fruit-km108-1980-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "10-new-agorot",
+      "catalog_number": "KM# 108p",
+      "fields": {
+        "title": "10 новых агорот · пьедфорт · 1981–1984",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-10-new-agorot-1981-1984/?tid=46241",
+        "issue_range": "1981–1984",
+        "metal": "Бронза",
+        "composition": "Бронза (по каталогу выпуска).",
+        "weight_g": "4.6",
+        "diameter_mm": "16",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Три граната и государственный герб. Утолщённая заготовка со знаком звезды Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Знак звезды Давида.",
+        "thickness_mm": "2.9"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "10 новых агорот · 1984",
+            "mintage_proof": 15572,
+            "mintage_note": "Numista: 15 572; uCoin: 25 000."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "10 новых агорот · 1983",
+            "mintage_proof": 17177,
+            "mintage_note": "Тираж по uCoin и Numista."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "10 новых агорот · 1982",
+            "mintage_proof": 18735,
+            "mintage_note": "По uCoin и Numista 18 735."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "10 новых агорот · 1981",
+            "mintage_proof": 30217,
+            "mintage_note": "Numista: 30 217; BOI и uCoin: 35 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-108p-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250a.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-108p-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "1-2-sheqel",
+      "catalog_number": "KM# 109",
+      "fields": {
+        "title": "½ шекеля · регулярный чекан · 1980–1984",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-1-2-sheqel-1980-1984/?tid=23820",
+        "issue_range": "1980–1984",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%.",
+        "weight_g": "3",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Рычащий лев и государственный герб.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "1.34"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "½ шекеля · 1984",
+            "mintage_unc": 250000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "½ шекеля · 1983",
+            "mintage_unc": 250000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "½ шекеля · 1982",
+            "mintage_unc": 18808484
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Париж / Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "½ шекеля · 1981",
+            "mintage_unc": 53272000,
+            "mintage_note": "Париж 15 296 000; Иерусалим 37 976 000."
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Берн",
+          "variety": "",
+          "fields": {
+            "title": "½ шекеля · 1980",
+            "mintage_unc": 52308000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-109-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-12-Sheqel-Coin-Lion-Olive-Branch-Star-KM109-1980-1985-2.jpg?v=1739452355",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-1-2-sheqel-coin-lion-olive-branch-star-km109-1980-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-109-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-12-Sheqel-Coin-Lion-Olive-Branch-Star-KM109-1980-1985.jpg?v=1739452352",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-1-2-sheqel-coin-lion-olive-branch-star-km109-1980-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "1-2-sheqel",
+      "catalog_number": "KM# 109p",
+      "fields": {
+        "title": "½ шекеля · пьедфорт · 1981–1984",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-1-2-sheqel-1981-1984/?tid=46242",
+        "issue_range": "1981–1984",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав.",
+        "weight_g": "6.8",
+        "diameter_mm": "20",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Рычащий лев и государственный герб. Утолщённая заготовка со знаком звезды Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Знак звезды Давида."
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "½ шекеля · 1984",
+            "mintage_proof": 15572,
+            "mintage_note": "Numista: 15 572; uCoin: 25 000."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "½ шекеля · 1983",
+            "mintage_proof": 17177,
+            "mintage_note": "Тираж по uCoin и Numista."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "½ шекеля · 1982",
+            "mintage_proof": 21735,
+            "mintage_note": "Numista: 21 735; uCoin: 18 735. Расхождение в источниках."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "½ шекеля · 1981",
+            "mintage_proof": 30217,
+            "mintage_note": "Numista: 30 217; BOI и uCoin: 35 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-109p-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250a.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-109p-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "1-sheqel",
+      "catalog_number": "KM# 111",
+      "fields": {
+        "title": "1 шекель · регулярный чекан · 1981–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-1-sheqel-1981-1985/?tid=23825",
+        "issue_range": "1981–1985",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%.",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередование гладких и рубчатых участков",
+        "obverse_description": "Древний кубок; надпись «шекель Израиля».",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "1.8"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "1 шекель · 1985",
+            "mintage_unc": 500000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Виннипег / Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "1 шекель · 1984",
+            "mintage_unc": 32205000,
+            "mintage_note": "Виннипег 30 млн, Иерусалим 2 205 000."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "1 шекель · 1983",
+            "mintage_unc": 26360200
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Париж",
+          "variety": "",
+          "fields": {
+            "title": "1 шекель · 1982",
+            "mintage_unc": 15850000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Париж / Берн / Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "1 шекель · 1981",
+            "mintage_unc": 154540000,
+            "mintage_note": "Париж 99 млн, Берн 15 570 000, Иерусалим 39 970 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-111-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-1-Sheqel-Coin-KM111-1981-1985-2.jpg?v=1739357614",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-1-sheqel-coin-km111-1981-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-111-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-1-Sheqel-Coin-KM111-1981-1985.jpg?v=1739357612",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-1-sheqel-coin-km111-1981-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "1-sheqel",
+      "catalog_number": "KM# 111p",
+      "fields": {
+        "title": "1 шекель · пьедфорт · 1981–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-1-sheqel-1981-1985/?tid=46243",
+        "issue_range": "1981–1985",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав.",
+        "weight_g": "11.1",
+        "diameter_mm": "23",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередование гладких и рубчатых участков",
+        "obverse_description": "Древний кубок; надпись «шекель Израиля». Утолщённая заготовка со знаком звезды Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Знак звезды Давида.",
+        "thickness_mm": "3.5"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "1 шекель · 1985",
+            "mintage_proof": 14768,
+            "mintage_note": "Numista: 14 768; uCoin: 15 000."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "1 шекель · 1984",
+            "mintage_proof": 15572,
+            "mintage_note": "Numista: 15 572; uCoin: 25 000."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "1 шекель · 1983",
+            "mintage_proof": 17177,
+            "mintage_note": "Тираж по uCoin и Numista."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "1 шекель · 1982",
+            "mintage_proof": 19735,
+            "mintage_note": "Numista: 19 735; uCoin: 18 735. Расхождение в источниках."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "1 шекель · 1981",
+            "mintage_proof": 30217,
+            "mintage_note": "Numista: 30 217; BOI и uCoin: 35 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-111p-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250a.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-111p-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71250.jpg?v=1711587225",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/5-coin-40th-anniversary-piedfort-proof-mint-set-1981-israel",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "5-sheqalim",
+      "catalog_number": "KM# 118",
+      "fields": {
+        "title": "5 шекелей · регулярный чекан · 1982–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-5-sheqalim-1982-1985/?tid=23830",
+        "issue_range": "1982–1985",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 92%, Al 6%, Ni 2%.",
+        "weight_g": "6.1",
+        "diameter_mm": "24",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Два рога изобилия с лентой и герб.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "1.96"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "5 шекелей · 1985",
+            "mintage_unc": 250005
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Сантьяго / Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "5 шекелей · 1984",
+            "mintage_unc": 17389400,
+            "mintage_note": "Сантьяго 9 млн, Иерусалим 8 389 400."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "5 шекелей · 1983",
+            "mintage_unc": 994000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Сантьяго / Париж",
+          "variety": "",
+          "fields": {
+            "title": "5 шекелей · 1982",
+            "mintage_unc": 30000000,
+            "mintage_note": "Сантьяго 18 млн, Париж 12 млн."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-118-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-5-Sheqalim-Coin-Cornucopia-Ribbon-KM118-1982-1985-2.jpg?v=1739485875",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-5-sheqalim-coin-cornucopia-ribbon-km118-1982-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-118-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-5-Sheqalim-Coin-Cornucopia-Ribbon-KM118-1982-1985.jpg?v=1739485872",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-5-sheqalim-coin-cornucopia-ribbon-km118-1982-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "5-sheqalim",
+      "catalog_number": "KM# 118p",
+      "fields": {
+        "title": "5 шекелей · пьедфорт · 1982–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-5-sheqalim-1982-1985/?tid=46244",
+        "issue_range": "1982–1985",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 92%, Al 6%, Ni 2%.",
+        "weight_g": "13",
+        "diameter_mm": "24",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Два рога изобилия с лентой и герб. Утолщённая заготовка со знаком звезды Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Знак звезды Давида.",
+        "thickness_mm": "3.8"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "5 шекелей · 1985",
+            "mintage_proof": 14768,
+            "mintage_note": "Numista: 14 768; uCoin: 15 000."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "5 шекелей · 1984",
+            "mintage_proof": 15572,
+            "mintage_note": "Numista: 15 572; uCoin: 25 000."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "5 шекелей · 1983",
+            "mintage_proof": 17177,
+            "mintage_note": "Тираж по uCoin и Numista."
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "5 шекелей · 1982",
+            "mintage_proof": 20735,
+            "mintage_note": "Numista: 20 735; uCoin: 18 735. Расхождение в источниках."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-118p-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71245c_1_f6af4c94-ea1d-44a6-9594-f67aa475a43b.jpg?v=1711645815",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/6-coin-34th-anniversary-piefort-proof-mint-set-1982-israel-1",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-118p-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0447/1750/6710/files/w71245b_1_74ba9059-dfba-43ef-8623-f0d107ae968c.jpg?v=1711645814",
+          "credit": "NumisMall",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numismall.com/products/6-coin-34th-anniversary-piefort-proof-mint-set-1982-israel-1",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "10-sheqalim",
+      "catalog_number": "KM# 119",
+      "fields": {
+        "title": "10 шекелей · регулярный чекан · 1982–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-10-sheqalim-1982-1985/?tid=23834",
+        "issue_range": "1982–1985",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%.",
+        "weight_g": "8",
+        "diameter_mm": "26",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Древняя галера и герб.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Штутгарт / Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "10 шекелей · 1985",
+            "mintage_unc": 25864436,
+            "mintage_note": "Штутгарт 10 млн, Иерусалим 15 864 436."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "10 шекелей · 1984",
+            "mintage_unc": 31950200
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "10 шекелей · 1983",
+            "mintage_unc": 17850750
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Штутгарт / Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "10 шекелей · 1982",
+            "mintage_unc": 36084123,
+            "mintage_note": "Штутгарт 18 млн, Иерусалим 18 084 123."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-119-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Sheqalim-Coin-Ancient-Galley-KM119-1982-1985-4.jpg?v=1739452376",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-sheqalim-coin-ancient-galley-km119-1982-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-119-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Sheqalim-Coin-Ancient-Galley-KM119-1982-1985-3.jpg?v=1739452373",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-sheqalim-coin-ancient-galley-km119-1982-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "10-sheqalim",
+      "catalog_number": "KM# 119p",
+      "fields": {
+        "title": "10 шекелей · пьедфорт · 1983–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-10-sheqalim-1983-1985/?tid=46245",
+        "issue_range": "1983–1985",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав.",
+        "weight_g": "16.5",
+        "diameter_mm": "26",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Древняя галера и герб. Утолщённая заготовка со знаком звезды Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Знак звезды Давида.",
+        "thickness_mm": "3.9"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "10 шекелей · 1985",
+            "mintage_proof": 14768,
+            "mintage_note": "Numista: 14 768; uCoin: 15 000."
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "10 шекелей · 1984",
+            "mintage_proof": 15572,
+            "mintage_note": "Numista: 15 572; uCoin: 25 000."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Рим",
+          "variety": "✡",
+          "fields": {
+            "title": "10 шекелей · 1983",
+            "mintage_proof": 17177,
+            "mintage_note": "Тираж по uCoin и Numista."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-119p-obverse.jpg",
+          "source": "https://img.ma-shops.de/mjim/pic/3168_img_0755_2.jpg",
+          "credit": "MA-Shops / MJIM",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.ma-shops.de/mjim/item.php?id=3168",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-119p-reverse.jpg",
+          "source": "https://img.ma-shops.de/mjim/pic/3168_img_0754_2.jpg",
+          "credit": "MA-Shops / MJIM",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.ma-shops.de/mjim/item.php?id=3168",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "50-sheqalim",
+      "catalog_number": "KM# 139",
+      "fields": {
+        "title": "50 шекелей · регулярный чекан · 1984–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-50-sheqalim-1984-1985/?tid=23838",
+        "issue_range": "1984–1985",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 92%, Al 6%, Ni 2%.",
+        "weight_g": "9",
+        "diameter_mm": "28",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Древняя монета с лулавом и этрогами; герб.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "50 шекелей · 1985",
+            "mintage_unc": 1000100
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "50 шекелей · 1984",
+            "mintage_unc": 13993658
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-139-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/04bb5f8c-e5fd-402e-820d-f5c9bf5dd4df.jpg?v=1770032526",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-50-sheqalim-coin-lulav-star-etrogim-km139-1984-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-139-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/0e10202a-6b69-42b2-a45d-8a8c7cd5dec2.jpg?v=1770032526",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-50-sheqalim-coin-lulav-star-etrogim-km139-1984-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "50-sheqalim",
+      "catalog_number": "KM# 139p",
+      "fields": {
+        "title": "50 шекелей · пьедфорт · 1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-50-sheqalim-1985/?tid=46309",
+        "issue_range": "1985",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 92%, Al 6%, Ni 2%.",
+        "weight_g": "19.5",
+        "diameter_mm": "28",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Древняя монета с лулавом и этрогами; герб. Утолщённая заготовка со знаком звезды Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Знак звезды Давида.",
+        "thickness_mm": "4.4"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "50 шекелей · 1985",
+            "mintage_proof": 14768,
+            "mintage_note": "Numista: 14 768; uCoin: 15 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-139p-obverse.jpg",
+          "source": "https://img.ma-shops.de/mjim/pic/3168_img_0755_2.jpg",
+          "credit": "MA-Shops / MJIM",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.ma-shops.de/mjim/item.php?id=3168",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-139p-reverse.jpg",
+          "source": "https://img.ma-shops.de/mjim/pic/3168_img_0754_2.jpg",
+          "credit": "MA-Shops / MJIM",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.ma-shops.de/mjim/item.php?id=3168",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "100-sheqalim",
+      "catalog_number": "KM# 143",
+      "fields": {
+        "title": "100 шекелей · регулярный чекан · 1984–1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-100-sheqalim-1984-1985/?tid=23840",
+        "issue_range": "1984–1985",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%.",
+        "weight_g": "10.8",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Древняя монета с семисвечником и герб.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "100 шекелей · 1985",
+            "mintage_unc": 19637806
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Канберра / Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "100 шекелей · 1984",
+            "mintage_unc": 30028433,
+            "mintage_note": "Иерусалим 15 028 433; иностранный двор 15 млн. Numista: Канберра, SHEQEL: Виннипег; требуется сверка."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-143-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-100-Sheqalim-Coin-Candelbrum-KM143-1984-1985-2.jpg?v=1739452401",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-100-sheqalim-coin-candelbrum-km143-1984-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-143-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-100-Sheqalim-Coin-Candelbrum-KM143-1984-1985.jpg?v=1739452398",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-100-sheqalim-coin-candelbrum-km143-1984-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "100-sheqalim",
+      "catalog_number": "KM# 143p",
+      "fields": {
+        "title": "100 шекелей · пьедфорт · 1985",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/israel-100-sheqalim-1985/?tid=46310",
+        "issue_range": "1985",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав.",
+        "weight_g": "23.3",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Древняя монета с семисвечником и герб. Утолщённая заготовка со знаком звезды Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Знак звезды Давида.",
+        "thickness_mm": "4.6"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Берн",
+          "variety": "✡",
+          "fields": {
+            "title": "100 шекелей · 1985",
+            "mintage_proof": 14768,
+            "mintage_note": "Numista: 14 768; uCoin: 15 000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-143p-obverse.jpg",
+          "source": "https://img.ma-shops.de/mjim/pic/3168_img_0755_2.jpg",
+          "credit": "MA-Shops / MJIM",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.ma-shops.de/mjim/item.php?id=3168",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-143p-reverse.jpg",
+          "source": "https://img.ma-shops.de/mjim/pic/3168_img_0754_2.jpg",
+          "credit": "MA-Shops / MJIM",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.ma-shops.de/mjim/item.php?id=3168",
+          "note": "Фото из набора, кадрирование без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "10-sheqalim",
+      "catalog_number": "KM# 134",
+      "fields": {
+        "title": "10 шекелей · ханука · 1984",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/israel-10-sheqalim-1984/?tid=23842",
+        "issue_range": "1984",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%.",
+        "weight_g": "8",
+        "diameter_mm": "26",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Древняя галера и герб.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Малый светильник ханукии и надпись HANUKKA.",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "10 шекелей · 1984",
+            "mintage_unc": 2000000,
+            "mintage_note": "Дата на монете 5744 (1984); начальный выпуск Хануки в конце 1983 г."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-134-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/0f80ff48-160f-4dae-a24d-3d8774ffa518.jpg?v=1770041721",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-sheqalim-hanukkah-ship-km134-1984",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-134-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/d05af633-ca00-4216-9035-5e3c4d4d0155.jpg?v=1770041721",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-sheqalim-hanukkah-ship-km134-1984",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "10-sheqalim",
+      "catalog_number": "KM# 137",
+      "fields": {
+        "title": "10 шекелей · теодор герцль · 1984",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/israel-10-sheqalim-1984/?tid=23843",
+        "issue_range": "1984",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%.",
+        "weight_g": "8",
+        "diameter_mm": "26",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Профиль Теодора Герцля на фоне повторяющейся надписи с его именем.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "2"
+      },
+      "issues": [
+        {
+          "year": 1984,
+          "mint": "Берн",
+          "variety": "",
+          "fields": {
+            "title": "10 шекелей · 1984",
+            "mintage_unc": 2002500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-137-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Sheqalim-Theodor-Herzl-KM137-1984-4.jpg?v=1739377895",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-sheqalim-theodor-herzl-km137-1984",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-137-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-10-Sheqalim-Theodor-Herzl-KM137-1984-3.jpg?v=1739377891",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-10-sheqalim-theodor-herzl-km137-1984",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "50-sheqalim",
+      "catalog_number": "KM# 147",
+      "fields": {
+        "title": "50 шекелей · давид бен-гурион · 1985",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/israel-50-sheqalim-1985/?tid=23844",
+        "issue_range": "1985",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 92%, Al 6%, Ni 2%.",
+        "weight_g": "9",
+        "diameter_mm": "28",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Портрет Давида Бен-Гуриона на фоне повторяющейся надписи.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Париж",
+          "variety": "",
+          "fields": {
+            "title": "50 шекелей · 1985",
+            "mintage_unc": 1000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-147-obverse.jpg",
+          "source": "https://en.israelmint.com/media/catalog/product/cache/dd4850ad4231b6306bceadf38a0bbeed/6/3/631984050sbpu-3.jpg?___store=default",
+          "credit": "Israel Coins and Medals Corp.",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://en.israelmint.com/default/631984050sbpu.html",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-147-reverse.jpg",
+          "source": "https://en.israelmint.com/media/catalog/product/cache/dd4850ad4231b6306bceadf38a0bbeed/6/3/63050s-1.jpg?___store=default",
+          "credit": "Israel Coins and Medals Corp.",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://en.israelmint.com/default/631984050sbpu.html",
+          "note": "Реверс по изображению того же номинала на странице выпуска Israel Mint; рисунок реверса совпадает."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "100-sheqalim",
+      "catalog_number": "KM# 146",
+      "fields": {
+        "title": "100 шекелей · ханука · 1985",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/israel-100-sheqalim-1985/?tid=23845",
+        "issue_range": "1985",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%.",
+        "weight_g": "10.8",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Древняя монета с семисвечником и герб.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны. Малый светильник ханукии и надпись HANUKKA.",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Иерусалим",
+          "variety": "",
+          "fields": {
+            "title": "100 шекелей · 1985",
+            "mintage_unc": 2000000,
+            "mintage_note": "Дата на монете 5745 (1985); выпуск начат в 1984 г."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-146-obverse.jpg",
+          "source": "https://media1.allnumis.com/74/100-sheqalim-1985-je5745-hanukka_74_645517470a26dca58L.jpg",
+          "credit": "Allnumis",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.allnumis.com/coins-catalog/israel/republic-agora-and-shekel-1980-1985-commemorative/100-sheqalim-1985-je5745-hanukka-15993",
+          "note": "Типовое фото. Без увеличения. Ограниченное разрешение."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-146-reverse.jpg",
+          "source": "https://media1.allnumis.com/74/100-sheqalim-1985-je5745-hanukka_74_645894050eed518a8L.jpg",
+          "credit": "Allnumis",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.allnumis.com/coins-catalog/israel/republic-agora-and-shekel-1980-1985-commemorative/100-sheqalim-1985-je5745-hanukka-15993",
+          "note": "Типовое фото. Без увеличения. Ограниченное разрешение."
+        }
+      }
+    },
+    {
+      "country": "israel",
+      "period": "ucoin-171",
+      "currency": "israeli-shekel",
+      "denomination": "100-sheqalim",
+      "catalog_number": "KM# 151",
+      "fields": {
+        "title": "100 шекелей · зеэв жаботинский · 1985",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/israel-100-sheqalim-1985/?tid=23846",
+        "issue_range": "1985",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%.",
+        "weight_g": "10.8",
+        "diameter_mm": "29",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Профиль Зеэва Жаботинского на фоне звёзд Давида.",
+        "reverse_description": "Номинал, дата по еврейскому календарю и название страны.",
+        "thickness_mm": "2.2"
+      },
+      "issues": [
+        {
+          "year": 1985,
+          "mint": "Париж",
+          "variety": "",
+          "fields": {
+            "title": "100 шекелей · 1985",
+            "mintage_unc": 2000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/israel/state-1980-1985/km-151-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-100-Sheqalim-Coin-Zeev-Jabotinsky-Davids-Star-KM151-1985.jpg?v=1739485762",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-100-sheqalim-coin-zeev-jabotinsky-davids-star-km151-1985",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/israel/state-1980-1985/km-151-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Israel-100-Sheqalim-Coin-Zeev-Jabotinsky-Davids-Star-KM151-1985-2.jpg?v=1739485765",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/israel-100-sheqalim-coin-zeev-jabotinsky-davids-star-km151-1985",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    }
+  ]
+}
