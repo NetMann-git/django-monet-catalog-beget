@@ -1,0 +1,2243 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "1-ban",
+      "catalog_number": "KM# 189",
+      "fields": {
+        "title": "1 бан · герб без короны · 2005–2017",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-1-ban-2005-2017/?tid=14348",
+        "issue_range": "2005–2017",
+        "metal": "Сталь с латунным покрытием",
+        "composition": "Сталь, покрытие латунью.",
+        "weight_g": "2.4",
+        "diameter_mm": "16.8",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб Румынии без короны, надпись ROMANIA, звёзды и год.",
+        "reverse_description": "Номинал 1 BAN."
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2017",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2016",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 250,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2015",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 250,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2014",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 500,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2013",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2012",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2011",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2010",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2009",
+            "mintage_proof": 1000,
+            "mintage_note": "Выпуск только в наборе. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2008",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2007",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2006",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2005",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 2000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/km-189-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-1-Ban-Eagle-KM189-2005-2017-2.jpg?v=1739409988",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-1-ban-eagle-km189-2005-2017",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/km-189-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-1-Ban-Eagle-KM189-2005-2017.jpg?v=1739409984",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-1-ban-eagle-km189-2005-2017",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "1-ban",
+      "catalog_number": "UC# 1",
+      "fields": {
+        "title": "1 бан · герб с короной · 2018–2026",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-1-ban-2018-2026/?tid=79615",
+        "issue_range": "2018–2026",
+        "metal": "Сталь с латунным покрытием",
+        "composition": "Сталь, покрытие латунью.",
+        "weight_g": "2.4",
+        "diameter_mm": "16.8",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб Румынии с короной, надпись ROMANIA, звёзды и год.",
+        "reverse_description": "Номинал 1 BAN."
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 2000,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборы: 1 000 proof-like (22.06), 2 000 BU (14.12)."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like: 1 000 по отчёту BNR; в Numista указано 5 000."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2024",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2023",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2022",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2021",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2020",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2019",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 бан · 2018",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-1-obverse.jpg",
+          "source": "https://bancnote.net/image/catalog/MonedeRO/UC/ROM_UC1_2019_B.jpg",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://bancnote.net/uc1",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-1-reverse.jpg",
+          "source": "https://bancnote.net/image/catalog/MonedeRO/UC/ROM_UC1_2019_F.jpg",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://bancnote.net/uc1",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "5-bani",
+      "catalog_number": "KM# 190",
+      "fields": {
+        "title": "5 бани · герб без короны · 2005–2017",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-5-bani-2005-2017/?tid=14354",
+        "issue_range": "2005–2017",
+        "metal": "Сталь с медным покрытием",
+        "composition": "Сталь, покрытие медью.",
+        "weight_g": "2.81",
+        "diameter_mm": "18.2",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Герб Румынии без короны, надпись ROMANIA, звёзды и год.",
+        "reverse_description": "Номинал 5 BANI."
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2017",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2016",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 250,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2015",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 250,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2014",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 500,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2013",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2012",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2011",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2010",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2009",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2008",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2007",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2006",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2005",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 2000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/km-190-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-5-Bani-Eagle-KM190-2005-2017-2.jpg?v=1739382569",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-5-bani-eagle-km190-2005-2017",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/km-190-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-5-Bani-Eagle-KM190-2005-2017.jpg?v=1739382566",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-5-bani-eagle-km190-2005-2017",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "5-bani",
+      "catalog_number": "UC# 2",
+      "fields": {
+        "title": "5 бани · герб с короной · 2018–2026",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-5-bani-2018-2026/?tid=79616",
+        "issue_range": "2018–2026",
+        "metal": "Сталь с медным покрытием",
+        "composition": "Сталь, покрытие медью.",
+        "weight_g": "2.81",
+        "diameter_mm": "18.2",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "Герб Румынии с короной, надпись ROMANIA, звёзды и год.",
+        "reverse_description": "Номинал 5 BANI."
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 2000,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборы: 1 000 proof-like (22.06), 2 000 BU (14.12)."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like: 1 000 по отчёту BNR; в Numista указано 5 000."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2024",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2023",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2022",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2021",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2020",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2019",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 бани · 2018",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-2-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/1345524A.jpg?v=1690087650",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1345524-coin-romania-5-bani-2018",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-2-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/1345524R.jpg?v=1690087650",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1345524-coin-romania-5-bani-2018",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "10-bani",
+      "catalog_number": "KM# 191",
+      "fields": {
+        "title": "10 бани · герб без короны · 2005–2017",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-10-bani-2005-2017/?tid=14360",
+        "issue_range": "2005–2017",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4",
+        "diameter_mm": "20.4",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередование гладких и рубчатых участков",
+        "obverse_description": "Герб Румынии без короны, надпись ROMANIA, звёзды и год.",
+        "reverse_description": "Номинал 10 BANI."
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2017",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2016",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 250,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2015",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 250,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2014",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 500,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2013",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2012",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2011",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2010",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2009",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2008",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2007",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2006",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2005",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 2000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/km-191-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/959177A_58c66b58-a650-4ac9-83f0-add4cd6a5e19.jpg?v=1689879325",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/959177-coin-romania-10-bani-2011-bucharest-ms-63-nickel-plated-steel-km-191",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/km-191-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/959177R_910d156a-752d-4e72-b3d8-7ebb6c2ccc24.jpg?v=1689879325",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/959177-coin-romania-10-bani-2011-bucharest-ms-63-nickel-plated-steel-km-191",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "10-bani",
+      "catalog_number": "UC# 3",
+      "fields": {
+        "title": "10 бани · герб с короной · 2018–2026",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-10-bani-2018-2026/?tid=79617",
+        "issue_range": "2018–2026",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4",
+        "diameter_mm": "20.4",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Чередование гладких и рубчатых участков",
+        "obverse_description": "Герб Румынии с короной, надпись ROMANIA, звёзды и год.",
+        "reverse_description": "Номинал 10 BANI."
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 2000,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборы: 1 000 proof-like (22.06), 2 000 BU (14.12)."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like: 1 000 по отчёту BNR; в Numista указано 5 000."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2024",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2023",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2022",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2021",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2020",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2019",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 бани · 2018",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-3-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-10-Bani-Eagle-Crown-2018-2021.jpg?v=1739379743",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-10-bani-eagle-crown-2018-2021",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-3-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-10-Bani-Eagle-Crown-2018-2021-2.jpg?v=1739379746",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-10-bani-eagle-crown-2018-2021",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "KM# 192",
+      "fields": {
+        "title": "50 бани · герб без короны · 2005–2017",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2005-2017/?tid=14368",
+        "issue_range": "2005–2017",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Герб Румынии без короны, надпись ROMANIA, звёзды и год.",
+        "reverse_description": "Номинал 50 BANI."
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2017",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2016",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 250,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2015",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 250,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2014",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 500,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2013",
+            "mintage_proof": 1000,
+            "mintage_note": "Выпуск только в наборе. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2012",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2011",
+            "mintage_proof": 1000,
+            "mintage_note": "Выпуск только в наборе. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2010",
+            "mintage_proof": 1000,
+            "mintage_note": "Выпуск только в наборе. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2009,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2009",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2008,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2008",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2007,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2007",
+            "mintage_proof": 1000,
+            "mintage_note": "Выпуск только в наборе. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2006,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2006",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2005",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 2000,
+            "mintage_note": "Обычный тираж не опубликован. Наборный тираж по Numista (Proof); отдельно BU не суммируется."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/km-192-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/223224A_bf24ff83-2b68-4a73-8d6f-c71d5a468de1.jpg?v=1744846404",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/223224-coin-romania-50-bani-2005-bucharest-ms-64-nickel-brass-km-192",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/km-192-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/223224R_8c102a3f-89be-4aea-8c9e-f33512aace1e.jpg?v=1744846404",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/223224-coin-romania-50-bani-2005-bucharest-ms-64-nickel-brass-km-192",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 4",
+      "fields": {
+        "title": "50 бани · герб с короной · 2018–2026",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2018-2026/?tid=79618",
+        "issue_range": "2018–2026",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Герб Румынии с короной, надпись ROMANIA, звёзды и год.",
+        "reverse_description": "Номинал 50 BANI."
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2026",
+            "mintage_unc_unknown": true,
+            "mintage_bu": 2000,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Наборы: 1 000 proof-like (22.06), 2 000 BU (14.12)."
+          }
+        },
+        {
+          "year": 2025,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2025",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like: 1 000 по отчёту BNR; в Numista указано 5 000."
+          }
+        },
+        {
+          "year": 2024,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2024",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2023,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2023",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2022,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2022",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 5000,
+            "mintage_note": "Обычный тираж не опубликован. Набор proof-like."
+          }
+        },
+        {
+          "year": 2021,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2021",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2020,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2020",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2019",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2018",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Обычный тираж не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-4-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Romania%2C_50_bani_2018%2C_avers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Máté Bikfalvi",
+          "terms": "CC0",
+          "terms_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-4-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Romania%2C_50_bani_2018%2C_revers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Máté Bikfalvi",
+          "terms": "CC0",
+          "terms_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "KM# 259",
+      "fields": {
+        "title": "50 бани · 100 лет первому полёту самолёта Аурела Влайку · 2010–2016",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2010-2016/?tid=14374",
+        "issue_range": "2010–2016",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Портрет Аурела Влайку, самолёт, даты 1882, 1910 и 1913."
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2016",
+            "mintage_bu": 250,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2015",
+            "mintage_bu": 250,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2014",
+            "mintage_bu": 500,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2013",
+            "mintage_bu": 1000,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2012",
+            "mintage_bu": 1000,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2011",
+            "mintage_bu": 1000,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2010",
+            "mintage_unc": 1000000,
+            "mintage_bu": 1000
+          }
+        },
+        {
+          "year": 2010,
+          "mint": "Бухарест",
+          "variety": "Proof · монетное (180°)",
+          "fields": {
+            "title": "50 бани · 2010",
+            "mintage_proof": 5000,
+            "mintage_note": "Отдельный нумизматический выпуск; монетное расположение сторон (180°)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/km-259-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/e/ef/50_de_bani_-_Aurel_Vlaicu_%282010%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Alin2808",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Aurel_Vlaicu_(2010).png",
+          "note": "Обрезка парного фото без увеличения."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/km-259-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/e/ef/50_de_bani_-_Aurel_Vlaicu_%282010%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Alin2808",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Aurel_Vlaicu_(2010).png",
+          "note": "Обрезка парного фото без увеличения."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "KM# 260",
+      "fields": {
+        "title": "50 бани · 625 лет началу правления Мирчи Старого · 2011–2016",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2011-2016/?tid=14400",
+        "issue_range": "2011–2016",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Портрет Мирчи Старого, даты 1386–1418."
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2016",
+            "mintage_bu": 250,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2015",
+            "mintage_bu": 250,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2014",
+            "mintage_bu": 500,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2013",
+            "mintage_bu": 1000,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2012",
+            "mintage_bu": 1000,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2011,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2011",
+            "mintage_unc": 5000000,
+            "mintage_bu": 1000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/km-260-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/f/fb/50_de_bani_-_Mircea_cel_B%C4%83tr%C3%A2n_-_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Razvan Socol",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Mircea_cel_B%C4%83tr%C3%A2n_-_2011.JPG",
+          "note": "Обрезка парного фото без увеличения."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/km-260-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/f/fb/50_de_bani_-_Mircea_cel_B%C4%83tr%C3%A2n_-_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Razvan Socol",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Mircea_cel_B%C4%83tr%C3%A2n_-_2011.JPG",
+          "note": "Обрезка парного фото без увеличения."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "KM# 287",
+      "fields": {
+        "title": "50 бани · 500 лет началу правления Нягое Басараба · 2012–2016",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2012-2014/?tid=16151",
+        "issue_range": "2012–2016",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Портрет Нягое Басараба и монастырь Куртя-де-Арджеш."
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2016",
+            "mintage_bu": 250,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2015",
+            "mintage_bu": 250,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2014",
+            "mintage_bu": 500,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2013,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2013",
+            "mintage_bu": 1000,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2012,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2012",
+            "mintage_unc": 1000000,
+            "mintage_bu": 1000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/km-287-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/f/f9/50_de_bani_-_Neagoe_Basarab_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Razvan Socol",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Neagoe_Basarab_(2012).jpg",
+          "note": "Обрезка парного фото без увеличения."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/km-287-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/f/f9/50_de_bani_-_Neagoe_Basarab_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Razvan Socol",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Neagoe_Basarab_(2012).jpg",
+          "note": "Обрезка парного фото без увеличения."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 100",
+      "fields": {
+        "title": "50 бани · 650 лет началу правления Владислава I Влайку · 2014–2016",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2014/?tid=35069",
+        "issue_range": "2014–2016",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Портрет Владислава I Влайку, монета его эпохи, дата 1364."
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2016",
+            "mintage_bu": 250,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2015",
+            "mintage_bu": 250,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2014,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2014",
+            "mintage_unc": 1000000,
+            "mintage_bu": 500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-100-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/50_de_bani_-_Vladislav_I_Vlaicu_%282014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Razvan Socol",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Vladislav_I_Vlaicu_(2014).jpg",
+          "note": "Обрезка парного фото без увеличения."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-100-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/50_de_bani_-_Vladislav_I_Vlaicu_%282014%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Razvan Socol",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Vladislav_I_Vlaicu_(2014).jpg",
+          "note": "Обрезка парного фото без увеличения."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 101",
+      "fields": {
+        "title": "50 бани · 10 лет деноминации лея · 2015–2016",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2015/?tid=49489",
+        "issue_range": "2015–2016",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Здание Национального банка Румынии, 2005, юбилейная надпись."
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2016",
+            "mintage_bu": 250,
+            "mintage_note": "Год набора, не обязательно дата на монете."
+          }
+        },
+        {
+          "year": 2015,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2015",
+            "mintage_unc": 1000000,
+            "mintage_bu": 250
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-101-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Moneda_50_bani_denominare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Stefan horatiu",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "note": "Обрезка парного фото без увеличения."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-101-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Moneda_50_bani_denominare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Stefan horatiu",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "note": "Обрезка парного фото без увеличения."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 102",
+      "fields": {
+        "title": "50 бани · 575 лет назначению Яноша Хуньяди воеводой Трансильвании · 2016",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2016/?tid=57202",
+        "issue_range": "2016",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Портрет Яноша Хуньяди, даты 1441–1456."
+      },
+      "issues": [
+        {
+          "year": 2016,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2016",
+            "mintage_unc": 1000000,
+            "mintage_bu": 250
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-102-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/50_de_bani_-_Iancu_de_Hunedoara_%282016%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Alin2808",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Iancu_de_Hunedoara_(2016).png",
+          "note": "Обрезка парного фото без увеличения."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-102-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/50_de_bani_-_Iancu_de_Hunedoara_%282016%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Alin2808",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Iancu_de_Hunedoara_(2016).png",
+          "note": "Обрезка парного фото без увеличения."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 103",
+      "fields": {
+        "title": "50 бани · 10 лет вступлению в Европейский союз · 2017",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2017/?tid=71964",
+        "issue_range": "2017",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Карта Европейского союза и юбилейная надпись."
+      },
+      "issues": [
+        {
+          "year": 2017,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2017",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2017,
+          "mint": "Бухарест",
+          "variety": "N в круге · монетное (180°)",
+          "fields": {
+            "title": "50 бани · 2017",
+            "mintage_proof": 1000,
+            "mintage_note": "Отдельный нумизматический выпуск; монетное расположение сторон (180°)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-103-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-50-Bani-European-Union-KM362-2017.jpg?v=1739393224",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-50-bani-european-union-km362-2017",
+          "note": "На фото вариант N (Proof)."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-103-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-50-Bani-European-Union-KM362-2017-2.jpg?v=1739393227",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-50-bani-european-union-km362-2017",
+          "note": "На фото вариант N (Proof)."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 105",
+      "fields": {
+        "title": "50 бани · 100 лет Великому объединению · 2018",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2018/?tid=81036",
+        "issue_range": "2018",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Пять деятелей Великого объединения, дата 1 декабря 1918."
+      },
+      "issues": [
+        {
+          "year": 2018,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2018",
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2018,
+          "mint": "Бухарест",
+          "variety": "N в круге · монетное (180°)",
+          "fields": {
+            "title": "50 бани · 2018",
+            "mintage_proof": 5000,
+            "mintage_note": "Отдельный нумизматический выпуск; монетное расположение сторон (180°)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-105-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-50-Bani-Stefan-Cicio-Pop-Gheorghe-Pop-de-Basesti-Iuliu-Maniu-Vasile-Goldis-Iuliu-Hossu-Alba-Lulia-Great-Union-KM425-2018-2.jpg?v=1739382687",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-50-bani-%C8%99tefan-cicio-pop-gheorghe-pop-de-base%C8%99ti-iuliu-maniu-vasile-goldi%C8%99-iuliu-hossu-alba-lulia-great-union-km425-2018",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-105-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-50-Bani-Stefan-Cicio-Pop-Gheorghe-Pop-de-Basesti-Iuliu-Maniu-Vasile-Goldis-Iuliu-Hossu-Alba-Lulia-Great-Union-KM425-2018.jpg?v=1739382683",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-50-bani-%C8%99tefan-cicio-pop-gheorghe-pop-de-base%C8%99ti-iuliu-maniu-vasile-goldi%C8%99-iuliu-hossu-alba-lulia-great-union-km425-2018",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 109",
+      "fields": {
+        "title": "50 бани · Визит папы Франциска в Румынию · 2019",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2019/?tid=85340",
+        "issue_range": "2019",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Портрет папы Франциска и папский герб, даты визита."
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2019",
+            "mintage_unc": 1000000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "N в круге · монетное (180°)",
+          "fields": {
+            "title": "50 бани · 2019",
+            "mintage_proof": 10000,
+            "mintage_note": "Отдельный нумизматический выпуск; монетное расположение сторон (180°)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-109-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/50_de_bani_-_Papa_Francisc_%282019%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Alin2808",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Papa_Francisc_(2019).png",
+          "note": "Обрезка парного фото без увеличения."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-109-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/50_de_bani_-_Papa_Francisc_%282019%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Alin2808",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Papa_Francisc_(2019).png",
+          "note": "Обрезка парного фото без увеличения."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 110",
+      "fields": {
+        "title": "50 бани · Фердинанд I Объединитель · 2019",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2019/?tid=87174",
+        "issue_range": "2019",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Портрет короля Фердинанда I и надпись FERDINAND I INTREGITORUL."
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2019",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "N в круге · монетное (180°)",
+          "fields": {
+            "title": "50 бани · 2019",
+            "mintage_proof": 50000,
+            "mintage_note": "Отдельный нумизматический выпуск; монетное расположение сторон (180°)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-110-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/50_de_bani_-_Ferdinand_I_%282019%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Alin2808",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Ferdinand_I_(2019).png",
+          "note": "Обрезка парного фото без увеличения."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-110-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/50_de_bani_-_Ferdinand_I_%282019%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Alin2808",
+          "terms": "Общественное достояние (по источнику).",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:50_de_bani_-_Ferdinand_I_(2019).png",
+          "note": "Обрезка парного фото без увеличения."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 111",
+      "fields": {
+        "title": "50 бани · Королева Мария · 2019",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2019/?tid=89215",
+        "issue_range": "2019",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Портрет королевы Марии, REGINA MARIA."
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2019",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "N в круге · монетное (180°)",
+          "fields": {
+            "title": "50 бани · 2019",
+            "mintage_proof": 50000,
+            "mintage_note": "Отдельный нумизматический выпуск; монетное расположение сторон (180°)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-111-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-50-Bani-Queen-Maria-King-Ferdinand-I-2019-2_9a5857cc.jpg?v=1740277697",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-50-bani-queen-maria-king-ferdinand-i-2020",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-111-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-50-Bani-Queen-Maria-King-Ferdinand-I-2019_a251f02d.jpg?v=1740277692",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-50-bani-queen-maria-king-ferdinand-i-2020",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 112",
+      "fields": {
+        "title": "50 бани · 30 лет румынской революции · 2019",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2019/?tid=90378",
+        "issue_range": "2019",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Революционные события декабря 1989 года, надпись REVOLUTIA ROMANA DIN DECEMBRIE 1989."
+      },
+      "issues": [
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2019",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 2019,
+          "mint": "Бухарест",
+          "variety": "N в круге · монетное (180°)",
+          "fields": {
+            "title": "50 бани · 2019",
+            "mintage_proof": 50000,
+            "mintage_note": "Отдельный нумизматический выпуск; монетное расположение сторон (180°)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-112-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-50-Bani-Romanian-Revolution-Anniversary-2019.jpg?v=1739379730",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-50-bani-romanian-revolution-anniversary-2019",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-112-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-50-Bani-Romanian-Revolution-Anniversary-2019-2.jpg?v=1739379734",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-50-bani-romanian-revolution-anniversary-2019",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-113",
+      "currency": "romanian-leu",
+      "denomination": "50-bani",
+      "catalog_number": "UC# 456",
+      "fields": {
+        "title": "50 бани · 150 лет со дня рождения Константина Брынкуши · 2026",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-50-bani-2026/?tid=197203",
+        "issue_range": "2026",
+        "metal": "Медно-никелево-цинковый сплав",
+        "composition": "Cu 80%, Zn 15%, Ni 5%.",
+        "weight_g": "6.1",
+        "diameter_mm": "23.75",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись ROMANIA (повторяется)",
+        "obverse_description": "Номинал 50 BANI, герб, ROMANIA и год выпуска.",
+        "reverse_description": "Портрет Константина Брынкуши, даты 1876–1957."
+      },
+      "issues": [
+        {
+          "year": 2026,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 бани · 2026",
+            "mintage_unc": 5000000,
+            "mintage_bu": 2000,
+            "mintage_note": "Обычный выпуск 16.11.2026; 2 000 в наборе от 14.12.2026."
+          }
+        },
+        {
+          "year": 2026,
+          "mint": "Бухарест",
+          "variety": "N в круге · монетное (180°)",
+          "fields": {
+            "title": "50 бани · 2026",
+            "mintage_proof": 10000,
+            "mintage_note": "Отдельный нумизматический выпуск; монетное расположение сторон (180°)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-2005-2026/uc-456-obverse.jpg",
+          "source": "https://glek.app/u/bnr/circ-comm-2026-1-a.webp?v=1",
+          "credit": "BNR / Glek",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://glek.app/ro/coins/202101744-constantin-brancusi-150-de-ani-de-la-nastere",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-2005-2026/uc-456-reverse.jpg",
+          "source": "https://glek.app/u/bnr/circ-comm-2026-1-r.webp?v=1",
+          "credit": "BNR / Glek",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://glek.app/ro/coins/202101744-constantin-brancusi-150-de-ani-de-la-nastere",
+          "note": "Типовое фото."
+        }
+      }
+    }
+  ]
+}

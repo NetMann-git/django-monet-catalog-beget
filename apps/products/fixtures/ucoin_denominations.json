@@ -8213,5 +8213,35 @@
         "source": "https://ru.ucoin.net/catalog/?country=croatia&period=29"
       }
     ]
+  },
+  {
+    "country_slug": "romania",
+    "period_slug": "ucoin-113",
+    "currency": {
+      "slug": "romanian-leu",
+      "name": "Румынский лей"
+    },
+    "denominations": [
+      {
+        "slug": "1-ban",
+        "name": "1 бан",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=113"
+      },
+      {
+        "slug": "5-bani",
+        "name": "5 бани",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=113"
+      },
+      {
+        "slug": "10-bani",
+        "name": "10 бани",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=113"
+      },
+      {
+        "slug": "50-bani",
+        "name": "50 бани",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=113"
+      }
+    ]
   }
 ]

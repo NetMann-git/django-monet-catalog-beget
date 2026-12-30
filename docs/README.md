@@ -1895,3 +1895,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 396: croatia-republic-1993-2022
 
 Регулярные: 19; юбилейные: 31; выпуски: 298; фото: 100.
+
+## Шаг 397: romania-republic-2005-2026
+
+Регулярные: 8; юбилейные: 13; выпуски: 127; фото: 42.
