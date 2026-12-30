@@ -1927,3 +1927,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 404: israel-state-1948-1959
 
 Регулярные: 17; юбилейные: 1; выпуски: 35; фото: 36.
+
+## Шаг 405: finland-republic-1963-2001
+
+Регулярные: 18; юбилейные: 5; выпуски: 251; фото: 46.

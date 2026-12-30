@@ -8673,5 +8673,60 @@
         "source": "https://en.ucoin.net/catalog/?country=israel&period=264"
       }
     ]
+  },
+  {
+    "country_slug": "finland",
+    "period_slug": "ucoin-120",
+    "currency": {
+      "slug": "finnish-markka",
+      "name": "Финская марка"
+    },
+    "denominations": [
+      {
+        "slug": "1-penni",
+        "name": "1 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
+      },
+      {
+        "slug": "5-pennia",
+        "name": "5 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
+      },
+      {
+        "slug": "10-pennia",
+        "name": "10 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
+      },
+      {
+        "slug": "20-pennia",
+        "name": "20 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
+      },
+      {
+        "slug": "50-pennia",
+        "name": "50 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
+      },
+      {
+        "slug": "1-markka",
+        "name": "1 марка",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
+      },
+      {
+        "slug": "5-markkaa",
+        "name": "5 марок",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
+      },
+      {
+        "slug": "10-markkaa",
+        "name": "10 марок",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
+      },
+      {
+        "slug": "25-markkaa",
+        "name": "25 марок",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
+      }
+    ]
   }
 ]

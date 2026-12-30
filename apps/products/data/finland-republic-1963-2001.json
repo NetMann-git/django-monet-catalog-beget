@@ -1,0 +1,3323 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "1-penni",
+      "catalog_number": "KM# 44",
+      "fields": {
+        "title": "1 пенни · бронза · 1963–1969",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-1-penni-1963-1969/?tid=15026",
+        "issue_range": "1963–1969",
+        "metal": "Бронза",
+        "composition": "Cu 97%, Zn 2,5%, Sn 0,5%",
+        "weight_g": "1.58",
+        "diameter_mm": "15.72",
+        "thickness_mm": "1.11",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "петлеобразный крест святого ханнеса, название страны и год.",
+        "reverse_description": "номинал между двумя орнаментальными элементами."
+      },
+      "issues": [
+        {
+          "year": 1969,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1969",
+            "mintage_unc": 51748000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1968",
+            "mintage_unc": 73416000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1967",
+            "mintage_unc": 62792000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1966",
+            "mintage_unc": 36880000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1965",
+            "mintage_unc": 43112000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1964",
+            "mintage_unc": 49300000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Хельсинки / Ленинград",
+          "variety": "общий тираж",
+          "fields": {
+            "title": "1 пенни · 1963",
+            "mintage_unc": 171333000,
+            "mintage_note": "uCoin 171 333 000; Numista и Suomenmarkat приводят 171 330 000. Отдельные тиражи двух дворов не дублируются."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-44-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-1-Penni-Saint-Hannes-Cross-KM44-1963-1969-3.jpg?v=1739436721",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-1-penni-saint-hannes-cross-km44-1963-1969",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-44-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-1-Penni-Saint-Hannes-Cross-KM44-1963-1969-2.jpg?v=1739436717",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-1-penni-saint-hannes-cross-km44-1963-1969",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "1-penni",
+      "catalog_number": "KM# 44a",
+      "fields": {
+        "title": "1 пенни · алюминий · 1969–1979",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-1-penni-1969-1979/?tid=15034",
+        "issue_range": "1969–1979",
+        "metal": "Алюминий",
+        "composition": "алюминиевый сплав",
+        "weight_g": "0.45",
+        "diameter_mm": "15.72",
+        "thickness_mm": "1",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "петлеобразный крест святого ханнеса, название страны и год.",
+        "reverse_description": "номинал между двумя орнаментальными элементами."
+      },
+      "issues": [
+        {
+          "year": 1979,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1979",
+            "mintage_unc": 33388000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1978",
+            "mintage_unc": 90132000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1977",
+            "mintage_unc": 61393000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1976",
+            "mintage_unc": 34965000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1975",
+            "mintage_unc": 111906000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1974",
+            "mintage_unc": 100132000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1973",
+            "mintage_unc": 115532000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1972",
+            "mintage_unc": 95096000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1971",
+            "mintage_unc": 70240000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1970",
+            "mintage_unc": 85140000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "1 пенни · 1969",
+            "mintage_unc": 28524000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-44a-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-1-Penni-Saint-Hannes-Cross-KM44a-1969-1979-3.jpg?v=1739436095",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-1-penni-saint-hannes-cross-km44a-1969-1979",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-44a-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-1-Penni-Saint-Hannes-Cross-KM44a-1969-1979-2.jpg?v=1739436091",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-1-penni-saint-hannes-cross-km44a-1969-1979",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "5-pennia",
+      "catalog_number": "KM# 45",
+      "fields": {
+        "title": "5 пенни · бронза · 1963–1977",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-5-pennia-1963-1977/?tid=15048",
+        "issue_range": "1963–1977",
+        "metal": "Бронза",
+        "composition": "Cu 97%, Zn 2,5%, Sn 0,5%",
+        "weight_g": "2.6",
+        "diameter_mm": "18",
+        "thickness_mm": "1.35",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "петлеобразный крест святого ханнеса, название страны и год.",
+        "reverse_description": "номинал между двумя орнаментальными элементами."
+      },
+      "issues": [
+        {
+          "year": 1977,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1977",
+            "mintage_unc": 1489000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1976",
+            "mintage_unc": 25551000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1975",
+            "mintage_unc": 25010000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1974",
+            "mintage_unc": 21530000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1973",
+            "mintage_unc": 25644000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1972",
+            "mintage_unc": 24122000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1971",
+            "mintage_unc": 20010000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1970",
+            "mintage_unc": 13772000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1969",
+            "mintage_unc": 3598000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1968",
+            "mintage_unc": 6144000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1967",
+            "mintage_unc": 9968000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1966",
+            "mintage_unc": 8064000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1965",
+            "mintage_unc": 10264000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1964",
+            "mintage_unc": 4634000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1963",
+            "mintage_unc": 60360000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-45-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-5-Pennia-Saint-Hannes-Cross-KM45-1963-1977-2.jpg?v=1739437134",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-5-pennia-saint-hannes-cross-km45-1963-1977",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-45-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-5-Pennia-Saint-Hannes-Cross-KM45-1963-1977.jpg?v=1739437129",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-5-pennia-saint-hannes-cross-km45-1963-1977",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "5-pennia",
+      "catalog_number": "KM# 45a",
+      "fields": {
+        "title": "5 пенни · алюминий · 1977–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-5-pennia-1977-1990/?tid=15063",
+        "issue_range": "1977–1990",
+        "metal": "Алюминий",
+        "composition": "Al 97,5%, Mg 2,5%",
+        "weight_g": "0.8",
+        "diameter_mm": "18",
+        "thickness_mm": "1.43",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "петлеобразный крест святого ханнеса, название страны и год.",
+        "reverse_description": "номинал между двумя орнаментальными элементами."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Вантаа",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1990",
+            "mintage_unc": 2506000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Вантаа",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1989",
+            "mintage_unc": 2200000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Вантаа",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1988",
+            "mintage_unc": 33005000,
+            "mintage_note": "Монетный двор переехал из Хельсинки в Вантаа в 1988 г.; точная площадка выпуска не уточнена."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1987",
+            "mintage_unc": 2020000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1986",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1985",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1984",
+            "mintage_unc": 25001000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1983",
+            "mintage_unc": 33885000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1982",
+            "mintage_unc": 10012000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1981",
+            "mintage_unc": 2044000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1980",
+            "mintage_unc": 60026000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1979",
+            "mintage_unc": 40042000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1978",
+            "mintage_unc": 26112000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Хельсинки",
+          "variety": "",
+          "fields": {
+            "title": "5 пенни · 1977",
+            "mintage_unc": 30552000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-45a-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-5-Pennia-Saint-Hannes-Cross-KM45a-1977-1990-4.jpg?v=1739436486",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-5-pennia-saint-hannes-cross-km45a-1977-1990",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-45a-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-5-Pennia-Saint-Hannes-Cross-KM45a-1977-1990-3.jpg?v=1739436482",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-5-pennia-saint-hannes-cross-km45a-1977-1990",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "10-pennia",
+      "catalog_number": "KM# 46",
+      "fields": {
+        "title": "10 пенни · 1963–1982",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-10-pennia-1963-1982/?tid=15103",
+        "issue_range": "1963–1982",
+        "metal": "Алюминиевая бронза",
+        "composition": "алюминиевая бронза",
+        "weight_g": "3",
+        "diameter_mm": "20",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "гербовый лев с мечом и саблей, год и название страны.",
+        "reverse_description": "номинал, сосна и надпись penniä."
+      },
+      "issues": [
+        {
+          "year": 1982,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "10 пенни · 1982",
+            "mintage_unc": 35548000,
+            "mintage_note": "Толстые и тонкие цифры даты; общий тираж 35 548 000, отдельные количества не подтверждены."
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "10 пенни · 1981",
+            "mintage_unc": 30036000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "10 пенни · 1980",
+            "mintage_unc": 23654000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "10 пенни · 1979",
+            "mintage_unc": 13072000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "10 пенни · 1978",
+            "mintage_unc": 10062000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "10 пенни · 1977",
+            "mintage_unc": 10043000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "10 пенни · 1976",
+            "mintage_unc": 10063000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1975",
+            "mintage_unc": 15064000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1974",
+            "mintage_unc": 8930000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1973",
+            "mintage_unc": 9196000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1972",
+            "mintage_unc": 19900000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1971",
+            "mintage_unc": 15026000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1970",
+            "mintage_unc": 3996000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1969",
+            "mintage_unc": 5046000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1968",
+            "mintage_unc": 3004000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1967",
+            "mintage_unc": 1050000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1966",
+            "mintage_unc": 3094000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1965",
+            "mintage_unc": 4524000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1964",
+            "mintage_unc": 6926000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "10 пенни · 1963",
+            "mintage_unc": 38420000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-46-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-10-Pennia-Tree-KM46-1963-1982.jpg?v=1739436959",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-10-pennia-tree-km46-1963-1982",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-46-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-10-Pennia-Tree-KM46-1963-1982-2.jpg?v=1739436962",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-10-pennia-tree-km46-1963-1982",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "10-pennia",
+      "catalog_number": "KM# 46a",
+      "fields": {
+        "title": "10 пенни · алюминий · 1983–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-10-pennia-1983-1990/?tid=15123",
+        "issue_range": "1983–1990",
+        "metal": "Алюминий",
+        "composition": "алюминиевый сплав",
+        "weight_g": "1",
+        "diameter_mm": "20",
+        "thickness_mm": "1.57",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "гербовый лев с мечом и саблей, год и название страны.",
+        "reverse_description": "номинал, сосна и надпись penniä."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1990",
+            "mintage_unc": 2254000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1989",
+            "mintage_unc": 2400000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1988",
+            "mintage_unc": 23197000,
+            "mintage_note": "Монетный двор переехал из Хельсинки в Вантаа в 1988 г.; точная площадка выпуска не уточнена."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1987",
+            "mintage_unc": 8654000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "10 пенни · 1987",
+            "mintage_unc": 1400000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "10 пенни · 1986",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "10 пенни · 1985",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "10 пенни · 1984",
+            "mintage_unc": 20061000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "10 пенни · 1983",
+            "mintage_unc": 6320000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "10 пенни · 1983",
+            "mintage_unc": 4191000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-46a-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-10-Pennia-Tree-KM46a-1983-1990.jpg?v=1739436327",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-10-pennia-tree-km46a-1983-1990",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-46a-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-10-Pennia-Tree-KM46a-1983-1990-2.jpg?v=1739436332",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-10-pennia-tree-km46a-1983-1990",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "10-pennia",
+      "catalog_number": "KM# 65",
+      "fields": {
+        "title": "10 пенни · 1990–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-10-pennia-1990-2001/?tid=15133",
+        "issue_range": "1990–2001",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "1.8",
+        "diameter_mm": "16.3",
+        "thickness_mm": "1",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "ландыш, suomi finland, год.",
+        "reverse_description": "номинал и пчелиные соты."
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 2001",
+            "mintage_unc": 25000000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 2000",
+            "mintage_unc": 114903000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1999",
+            "mintage_unc": 46375000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1998",
+            "mintage_unc": 95322000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1997",
+            "mintage_unc": 43406000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1996",
+            "mintage_unc": 123000000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1995",
+            "mintage_unc": 85000000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1994",
+            "mintage_unc": 59946000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1993",
+            "mintage_unc": 56206000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1992",
+            "mintage_unc": 136131000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1991",
+            "mintage_unc": 263899000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 пенни · 1990",
+            "mintage_unc": 338100000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-65-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-10-Pennia-Lily-of-The-Valley-Honeycombs-KM65-1990-2001-5.jpg?v=1760181307",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-10-pennia-lily-of-the-valley-honeycombs-km65-1990-2001",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-65-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-10-Pennia-Lily-of-The-Valley-Honeycombs-KM65-1990-2001-2.jpg?v=1760181307",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-10-pennia-lily-of-the-valley-honeycombs-km65-1990-2001",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "20-pennia",
+      "catalog_number": "KM# 47",
+      "fields": {
+        "title": "20 пенни · 1963–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-20-pennia-1963-1990/?tid=15145",
+        "issue_range": "1963–1990",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 93%, Al 5%, Ni 2%",
+        "weight_g": "4.5",
+        "diameter_mm": "22",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "гербовый лев с мечом и саблей, год и название страны.",
+        "reverse_description": "номинал, сосна и надпись penniä."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "20 пенни · 1990",
+            "mintage_unc": 9168000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "20 пенни · 1989",
+            "mintage_unc": 40695000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "20 пенни · 1988",
+            "mintage_unc": 13853000,
+            "mintage_note": "Монетный двор переехал из Хельсинки в Вантаа в 1988 г.; точная площадка выпуска не уточнена."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "M",
+          "fields": {
+            "title": "20 пенни · 1987",
+            "mintage_unc": 25670000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "20 пенни · 1987",
+            "mintage_unc": 1200000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "20 пенни · 1986",
+            "mintage_unc": 20001000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "20 пенни · 1985",
+            "mintage_unc": 15004000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "20 пенни · 1984",
+            "mintage_unc": 20029000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "20 пенни · 1983",
+            "mintage_unc": 7113000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "20 пенни · 1983",
+            "mintage_unc": 12889000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "20 пенни · 1982",
+            "mintage_unc": 35050000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "20 пенни · 1981",
+            "mintage_unc": 30002000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "20 пенни · 1980",
+            "mintage_unc": 20047000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "20 пенни · 1979",
+            "mintage_unc": 7513000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "20 пенни · 1978",
+            "mintage_unc": 10014000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "20 пенни · 1977",
+            "mintage_unc": 10063000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "20 пенни · 1976",
+            "mintage_unc": 20058000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1975",
+            "mintage_unc": 12068000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1974",
+            "mintage_unc": 12705000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1973",
+            "mintage_unc": 9462000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1972",
+            "mintage_unc": 10001000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1971",
+            "mintage_unc": 5150000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1970",
+            "mintage_unc": 230000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1969",
+            "mintage_unc": 201000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1968",
+            "mintage_unc": 1330000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1967",
+            "mintage_unc": 1716000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1966",
+            "mintage_unc": 4085000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1965",
+            "mintage_unc": 5704000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1964",
+            "mintage_unc": 4248000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "20 пенни · 1963",
+            "mintage_unc": 39970000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-47-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-20-Pennia-Pine-Tree-KM47-1963-1990-34.jpg?v=1760181304",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-20-pennia-pine-tree-km47-1963-1990",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-47-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-20-Pennia-Pine-Tree-KM47-1963-1990-35.jpg?v=1760181304",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-20-pennia-pine-tree-km47-1963-1990",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "50-pennia",
+      "catalog_number": "KM# 48",
+      "fields": {
+        "title": "50 пенни · 1963–1990",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-50-pennia-1963-1990/?tid=15174",
+        "issue_range": "1963–1990",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 93%, Al 5%, Ni 2%",
+        "weight_g": "5.5",
+        "diameter_mm": "25",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "гербовый лев с мечом и саблей, год и название страны.",
+        "reverse_description": "номинал, сосна и надпись penniä."
+      },
+      "issues": [
+        {
+          "year": 1990,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1990",
+            "mintage_unc": 5391000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1989",
+            "mintage_unc": 10651000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1988",
+            "mintage_unc": 14735000,
+            "mintage_note": "Монетный двор переехал из Хельсинки в Вантаа в 1988 г.; точная площадка выпуска не уточнена."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1987",
+            "mintage_unc": 4305000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "50 пенни · 1987",
+            "mintage_unc": 700000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "50 пенни · 1986",
+            "mintage_unc": 9002000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "50 пенни · 1985",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "50 пенни · 1984",
+            "mintage_unc": 3006000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "50 пенни · 1983",
+            "mintage_unc": 4043999,
+            "mintage_note": "4 043 999 по uCoin; Coinz приводит 4 043 000."
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "50 пенни · 1983",
+            "mintage_unc": 1016000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "50 пенни · 1982",
+            "mintage_unc": 5042000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "50 пенни · 1981",
+            "mintage_unc": 20031000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "50 пенни · 1980",
+            "mintage_unc": 5349000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "50 пенни · 1979",
+            "mintage_unc": 8004000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "50 пенни · 1978",
+            "mintage_unc": 8048000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "50 пенни · 1977",
+            "mintage_unc": 8077000,
+            "mintage_note": "8 077 000 по uCoin; Coinz приводит 8 007 000."
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "50 пенни · 1976",
+            "mintage_unc": 7022000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1975",
+            "mintage_unc": 4305000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1974",
+            "mintage_unc": 5049000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1973",
+            "mintage_unc": 5428000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1972",
+            "mintage_unc": 7892000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1971",
+            "mintage_unc": 10003000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1970",
+            "mintage_unc": 2250000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1969",
+            "mintage_unc": 1341000
+          }
+        },
+        {
+          "year": 1968,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1968",
+            "mintage_unc": 816000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1967",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1966",
+            "mintage_unc": 1051000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1965",
+            "mintage_unc": 1667000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1964",
+            "mintage_unc": 3101000
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "50 пенни · 1963",
+            "mintage_unc": 17316000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-48-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-50-Pennia-Tree-KM48-1963-1990-2.jpg?v=1739389223",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-50-pennia-tree-km48-1963-1990",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-48-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-50-Pennia-Tree-KM48-1963-1990-3.jpg?v=1739389227",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-50-pennia-tree-km48-1963-1990",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "50-pennia",
+      "catalog_number": "KM# 66",
+      "fields": {
+        "title": "50 пенни · 1990–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-50-pennia-1990-2001/?tid=15202",
+        "issue_range": "1990–2001",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "3.3",
+        "diameter_mm": "19.7",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рифлёный",
+        "obverse_description": "медведь, suomi finland, год.",
+        "reverse_description": "номинал и стилизованный мох."
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 2001",
+            "mintage_unc": 200000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 2000",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1999",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1998",
+            "mintage_unc": 3345500,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1997",
+            "mintage_unc": 524000,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1996",
+            "mintage_unc": 17000000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1995",
+            "mintage_unc": 1048000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1994",
+            "mintage_unc": 3005000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1993",
+            "mintage_unc": 10066000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1992",
+            "mintage_unc": 58996000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1991",
+            "mintage_unc": 90480000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "50 пенни · 1990",
+            "mintage_unc": 70459000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-66-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-50-Pennia-Brown-Bear-Polytrichum-commune-KM66-1990-2001-2.jpg?v=1739436387",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-50-pennia-brown-bear-polytrichum-commune-km66-1990-2001",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-66-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-50-Pennia-Brown-Bear-Polytrichum-commune-KM66-1990-2001.jpg?v=1760193847",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-50-pennia-brown-bear-polytrichum-commune-km66-1990-2001",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "1-markka",
+      "catalog_number": "KM# 49",
+      "fields": {
+        "title": "1 марка · серебро 350 · 1964–1968",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-1-markka-1964-1968/?tid=15219",
+        "issue_range": "1964–1968",
+        "metal": "Серебро",
+        "composition": "Ag 35%, Cu 57%, Zn 8%",
+        "weight_g": "6.4",
+        "diameter_mm": "24",
+        "thickness_mm": "1.79",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "С надписью",
+        "obverse_description": "гербовый лев с мечом и саблей, год и название страны.",
+        "reverse_description": "номинал на фоне стилизованных деревьев."
+      },
+      "issues": [
+        {
+          "year": 1968,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1968",
+            "mintage_unc": 3063000
+          }
+        },
+        {
+          "year": 1967,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1967",
+            "mintage_unc": 6249000
+          }
+        },
+        {
+          "year": 1966,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1966",
+            "mintage_unc": 15183000
+          }
+        },
+        {
+          "year": 1965,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1965",
+            "mintage_unc": 15107000
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1964",
+            "mintage_unc": 9999000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-49-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/418469A_50d0bc2a-7cbb-4bef-9234-56e818f6ed7b.jpg?v=1692490286",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/418469-finland-markka-1965-au-55-58-silver-km-49",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-49-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/418469R_fcc9f1bc-9628-4040-9ded-65055aa1e8b9.jpg?v=1692490286",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/418469-finland-markka-1965-au-55-58-silver-km-49",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "1-markka",
+      "catalog_number": "KM# 49a",
+      "fields": {
+        "title": "1 марка · 1969–1993",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-1-markka-1969-1993/?tid=15253",
+        "issue_range": "1969–1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "6.1",
+        "diameter_mm": "24",
+        "thickness_mm": "1.79",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "С надписью",
+        "obverse_description": "гербовый лев с мечом и саблей, год и название страны.",
+        "reverse_description": "номинал на фоне стилизованных деревьев."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1993",
+            "mintage_unc": 1036000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1992",
+            "mintage_unc": 3628000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1991",
+            "mintage_unc": 15026000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1990",
+            "mintage_unc": 50305000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1989",
+            "mintage_unc": 37520000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1988",
+            "mintage_unc": 27535000,
+            "mintage_note": "Монетный двор переехал из Хельсинки в Вантаа в 1988 г.; точная площадка выпуска не уточнена."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1987",
+            "mintage_unc": 9303000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "1 марка · 1987",
+            "mintage_unc": 700000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "1 марка · 1986",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "1 марка · 1985",
+            "mintage_unc": 19001000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "1 марка · 1984",
+            "mintage_unc": 15000000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "1 марка · 1983",
+            "mintage_unc": 8074999
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "1 марка · 1983",
+            "mintage_unc": 11927000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "1 марка · 1982",
+            "mintage_unc": 30001000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "1 марка · 1981",
+            "mintage_unc": 32003000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "1 марка · 1980",
+            "mintage_unc": 19306000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "1 марка · 1979",
+            "mintage_unc": 11311000
+          }
+        },
+        {
+          "year": 1978,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "1 марка · 1978",
+            "mintage_unc": 10022000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "1 марка · 1977",
+            "mintage_unc": 10077000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "1 марка · 1976",
+            "mintage_unc": 12048000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1975",
+            "mintage_unc": 11523000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1974",
+            "mintage_unc": 18065000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1973",
+            "mintage_unc": 17060000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1972",
+            "mintage_unc": 19885000
+          }
+        },
+        {
+          "year": 1971,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1971",
+            "mintage_unc": 19676000
+          }
+        },
+        {
+          "year": 1970,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1970",
+            "mintage_unc": 12255000
+          }
+        },
+        {
+          "year": 1969,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "1 марка · 1969",
+            "mintage_unc": 1308000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-49a-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/389674A_f7d94fcc-b546-4d56-bf4c-91baaa1d79a1.jpg?v=1689135211",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/389674-coin-finland-markka-1991-au-50-53-copper-nickel-km-49a",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-49a-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/389674R_0ac7458d-7069-40e9-ae0d-b20c169c0c07.jpg?v=1689135211",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/389674-coin-finland-markka-1991-au-50-53-copper-nickel-km-49a",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "1-markka",
+      "catalog_number": "KM# 76",
+      "fields": {
+        "title": "1 марка · 1993–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-1-markka-1993-2001/?tid=15277",
+        "issue_range": "1993–2001",
+        "metal": "Алюминиевая бронза",
+        "composition": "алюминиевая бронза",
+        "weight_g": "5",
+        "diameter_mm": "22.25",
+        "thickness_mm": "1.94",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "гербовый лев в круге, suomi finland, год.",
+        "reverse_description": "номинал и орнамент из переплетённых линий."
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 2001",
+            "mintage_unc": 200000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 2000",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1999",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1998",
+            "mintage_unc": 33955200,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1997",
+            "mintage_unc": 23775200,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1996",
+            "mintage_unc": 21000000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1995",
+            "mintage_unc": 40008000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1994",
+            "mintage_unc": 152011000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 1993",
+            "mintage_unc": 91588000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-76-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-1-Markka-KM76-1993-2001.jpg?v=1739389058",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-1-markka-km76-1993-2001",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-76-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-1-Markka-KM76-1993-2001-2.jpg?v=1739389062",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-1-markka-km76-1993-2001",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "1-markka",
+      "catalog_number": "KM# 76a",
+      "fields": {
+        "title": "1 марка · медно-никелевый вариант · 1993",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-1-markka-1993/?tid=86068",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "4.5",
+        "diameter_mm": "22.25",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "гербовый лев в круге, suomi finland, год.",
+        "reverse_description": "номинал и орнамент из переплетённых линий."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "Вантаа",
+          "variety": "M · в наборах",
+          "fields": {
+            "title": "1 марка · 1993",
+            "mintage_bu": 100000,
+            "mintage_note": "Выпущена только в наборах, медно-никелевый вариант."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-76a-obverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2026/11/1markka1993b.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/product/1-markka-1993-cuni/",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-76a-reverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2026/11/1markka1993.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/product/1-markka-1993-cuni/",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "5-markkaa",
+      "catalog_number": "KM# 53",
+      "fields": {
+        "title": "5 марок · ледокол, крупная цифра · 1972–1978",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-5-markkaa-1972-1978/?tid=15286",
+        "issue_range": "1972–1978",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 93%, Al 5%, Ni 2%",
+        "weight_g": "8",
+        "diameter_mm": "26.3",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "С надписью",
+        "obverse_description": "ледокол среди льдин, название страны на финском и шведском, год.",
+        "reverse_description": "номинал на фоне стилизованной стаи перелётных птиц."
+      },
+      "issues": [
+        {
+          "year": 1978,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "5 марок · 1978",
+            "mintage_unc": 300000
+          }
+        },
+        {
+          "year": 1977,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "5 марок · 1977",
+            "mintage_unc": 300000
+          }
+        },
+        {
+          "year": 1976,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "5 марок · 1976",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 1975,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "5 марок · 1975",
+            "mintage_unc": 300000
+          }
+        },
+        {
+          "year": 1974,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "5 марок · 1974",
+            "mintage_unc": 300000
+          }
+        },
+        {
+          "year": 1973,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "5 марок · 1973",
+            "mintage_unc": 2188000
+          }
+        },
+        {
+          "year": 1972,
+          "mint": "Хельсинки",
+          "variety": "S",
+          "fields": {
+            "title": "5 марок · 1972",
+            "mintage_unc": 400000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-53-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/199529A.jpg?v=1751023620",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/199529-finland-5-markkaa-1972-aluminum-bronze-au-50-53-km-53",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-53-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/199529R.jpg?v=1751023621",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/199529-finland-5-markkaa-1972-aluminum-bronze-au-50-53-km-53",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "5-markkaa",
+      "catalog_number": "KM# 57",
+      "fields": {
+        "title": "5 марок · ледокол, малая цифра · 1979–1993",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-5-markkaa-1979-1993/?tid=15293",
+        "issue_range": "1979–1993",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 93%, Al 5%, Ni 2%",
+        "weight_g": "8",
+        "diameter_mm": "26.3",
+        "thickness_mm": "2.2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "С надписью",
+        "obverse_description": "ледокол среди льдин, название страны на финском и шведском, год.",
+        "reverse_description": "номинал на фоне стилизованной стаи перелётных птиц."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1993",
+            "mintage_unc": 911000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1992",
+            "mintage_unc": 547000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1991",
+            "mintage_unc": 9910000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1990",
+            "mintage_unc": 9925000
+          }
+        },
+        {
+          "year": 1989,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1989",
+            "mintage_unc": 10175000
+          }
+        },
+        {
+          "year": 1988,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1988",
+            "mintage_unc": 3042000,
+            "mintage_note": "Монетный двор переехал из Хельсинки в Вантаа в 1988 г.; точная площадка выпуска не уточнена."
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1987",
+            "mintage_unc": 2348000
+          }
+        },
+        {
+          "year": 1987,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "5 марок · 1987",
+            "mintage_unc": 660000
+          }
+        },
+        {
+          "year": 1986,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "5 марок · 1986",
+            "mintage_unc": 5006000
+          }
+        },
+        {
+          "year": 1985,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "5 марок · 1985",
+            "mintage_unc": 8005000
+          }
+        },
+        {
+          "year": 1984,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "5 марок · 1984",
+            "mintage_unc": 15001000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "5 марок · 1983",
+            "mintage_unc": 8776000
+          }
+        },
+        {
+          "year": 1983,
+          "mint": "Хельсинки",
+          "variety": "N",
+          "fields": {
+            "title": "5 марок · 1983",
+            "mintage_unc": 11230000
+          }
+        },
+        {
+          "year": 1982,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "5 марок · 1982",
+            "mintage_unc": 3004000
+          }
+        },
+        {
+          "year": 1981,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "5 марок · 1981",
+            "mintage_unc": 1009000
+          }
+        },
+        {
+          "year": 1980,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "5 марок · 1980",
+            "mintage_unc": 501000
+          }
+        },
+        {
+          "year": 1979,
+          "mint": "Хельсинки",
+          "variety": "K",
+          "fields": {
+            "title": "5 марок · 1979",
+            "mintage_unc": 2005000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-57-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-5-Markkaa-Icebreaker-Varma-KM57-1979-1993-4.jpg?v=1739436272",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-5-markkaa-icebreaker-varma-km57-1979-1993",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-57-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-5-Markkaa-Icebreaker-Varma-KM57-1979-1993.jpg?v=1739436262",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-5-markkaa-icebreaker-varma-km57-1979-1993",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "5-markkaa",
+      "catalog_number": "KM# 73",
+      "fields": {
+        "title": "5 марок · 1992–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-5-markkaa-1992-2001/?tid=15306",
+        "issue_range": "1992–2001",
+        "metal": "Алюминиевая бронза",
+        "composition": "Cu 92%, Al 6%, Ni 2%",
+        "weight_g": "5.5",
+        "diameter_mm": "24.5",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "С надписью",
+        "obverse_description": "сайменская кольчатая нерпа, suomi finland, год.",
+        "reverse_description": "номинал, кувшинки и стрекоза."
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 2001",
+            "mintage_unc": 200000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 2000",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1999",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1998",
+            "mintage_unc": 813650,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1997",
+            "mintage_unc": 537700,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1996",
+            "mintage_unc": 7000000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1995",
+            "mintage_unc": 9016000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1994",
+            "mintage_unc": 19003000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1993",
+            "mintage_unc": 46034000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "5 марок · 1992",
+            "mintage_unc": 800000,
+            "mintage_note": "Предварительный выпуск в честь 75-летия независимости; общий тип с выпусками 1993–2001."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-73-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-5-Markkaa-Dragonfly-Lily-Pad-Lake-Saimaa-Ringed-Seal-KM73-1992-2001-2.jpg?v=1739436933",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-5-markkaa-dragonfly-lily-pad-lake-saimaa-ringed-seal-km73-1992-2001",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-73-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-5-Markkaa-Dragonfly-Lily-Pad-Lake-Saimaa-Ringed-Seal-KM73-1992-2001.jpg?v=1739436930",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-5-markkaa-dragonfly-lily-pad-lake-saimaa-ringed-seal-km73-1992-2001",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "10-markkaa",
+      "catalog_number": "KM# 77",
+      "fields": {
+        "title": "10 марок · 1993–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/finland-10-markkaa-1993-2001/?tid=15316",
+        "issue_range": "1993–2001",
+        "metal": "Биметалл",
+        "composition": "биметалл: центр из алюминиевой бронзы, кольцо из медно-никелевого сплава",
+        "weight_g": "8.8",
+        "diameter_mm": "27.25",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "глухарь, год, suomi finland.",
+        "reverse_description": "номинал и ветви рябины."
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 2001",
+            "mintage_unc": 200000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 2000",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 1999",
+            "mintage_unc": 100000,
+            "mintage_proof_unknown": true,
+            "mintage_note": "Proof существует, точный тираж не установлен."
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 1998",
+            "mintage_unc": 797713,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1997,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 1997",
+            "mintage_unc": 917607,
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 1996",
+            "mintage_unc": 3300000,
+            "mintage_proof": 1200
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 1995",
+            "mintage_unc": 4008000,
+            "mintage_proof": 3000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 1994",
+            "mintage_unc": 19979000,
+            "mintage_proof": 5000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 1993",
+            "mintage_unc": 30002000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-77-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-10-Markkaa-Capercaillie-Bird-Rowna-Branch-KM77-1993-2001-2.jpg?v=1739436647",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-10-markkaa-capercaillie-bird-rowna-branch-km77-1993-2001",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-77-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Coin-Finnish-10-Markkaa-Capercaillie-Bird-Rowna-Branch-KM77-1993-2001.jpg?v=1739436644",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-coin-finnish-10-markkaa-capercaillie-bird-rowna-branch-km77-1993-2001",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "1-markka",
+      "catalog_number": "KM# 106",
+      "fields": {
+        "title": "1 марка · память о финской марке · 2001",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/finland-1-markka-2001/?tid=34603",
+        "issue_range": "2001",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Cu 75%, Ni 25%",
+        "weight_g": "6.1",
+        "diameter_mm": "24",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "гербовый лев и надпись suomi finland.",
+        "reverse_description": "номинал, еловая ветвь и год."
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "1 марка · 2001",
+            "mintage_unc": 500000,
+            "mintage_note": "Отдельная памятная монета в пластиковой карточке; тираж 500 000 по Bank of Finland."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-106-obverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2024/02/1mk2001b.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/en/product/1-markkaa-2001-muistojeni-markka/",
+          "note": "Кадр из оригинальной памятной карточки без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-106-reverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2024/02/1mk2001.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/en/product/1-markkaa-2001-muistojeni-markka/",
+          "note": "Кадр из оригинальной памятной карточки без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "10-markkaa",
+      "catalog_number": "KM# 82",
+      "fields": {
+        "title": "10 марок · вступление в европейский союз · 1995",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/finland-10-markkaa-1995/?tid=15325",
+        "issue_range": "1995",
+        "metal": "Биметалл",
+        "composition": "центр: Cu 92%, Al 6%, Ni 2%; кольцо: медно-никелевый сплав",
+        "weight_g": "8.8",
+        "diameter_mm": "27.25",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "лебедь, звёзды и надпись EU, 1995.",
+        "reverse_description": "номинал, ветвь рябины."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 1995",
+            "mintage_unc": 500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-82-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Finnish-10-Markkaa-Coin-EU-membership-Swan-KM82-1995.jpg?v=1739484798",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-finnish-10-markkaa-coin-eu-membership-swan-km82-1995",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-82-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Finland-Finnish-10-Markkaa-Coin-EU-membership-Swan-KM82-1995-2.jpg?v=1739484800",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/finland-finnish-10-markkaa-coin-eu-membership-swan-km82-1995",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "10-markkaa",
+      "catalog_number": "KM# 91",
+      "fields": {
+        "title": "10 марок · председательство финляндии в ес · 1999",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/finland-10-markkaa-1999/?tid=34602",
+        "issue_range": "1999",
+        "metal": "Биметалл",
+        "composition": "биметалл: центр из алюминиевой бронзы, кольцо из медно-никелевого сплава",
+        "weight_g": "8.82",
+        "diameter_mm": "27.25",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "люди, стилизованный рисунок, EU 1999, suomi finland.",
+        "reverse_description": "номинал и ветвь рябины."
+      },
+      "issues": [
+        {
+          "year": 1999,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "10 марок · 1999",
+            "mintage_bu": 100000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-91-obverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2024/01/10mk1999.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/en/product/10-markkaa-1999-suomn-eu-puheenjohtajamaana/",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-91-reverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2024/01/10mk1999b.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/en/product/10-markkaa-1999-suomn-eu-puheenjohtajamaana/",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "25-markkaa",
+      "catalog_number": "KM# 85",
+      "fields": {
+        "title": "25 марок · 80 лет независимости · 1997",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/finland-25-markkaa-1997/?tid=34601",
+        "issue_range": "1997",
+        "metal": "Биметалл",
+        "composition": "центр: Cu 89%, Al 5%, Zn 5%, Sn 1%; кольцо: Cu 75%, Ni 25%",
+        "weight_g": "20.2",
+        "diameter_mm": "35",
+        "thickness_mm": "2.8",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "стилизованный пейзаж, suomi finland, 1917–1997.",
+        "reverse_description": "городской пейзаж над волнами, номинал."
+      },
+      "issues": [
+        {
+          "year": 1997,
+          "mint": "Вантаа",
+          "variety": "M L",
+          "fields": {
+            "title": "25 марок · 1997",
+            "mintage_bu": 100000,
+            "mintage_proof": 2000,
+            "mintage_note": "uCoin: BU 100 000 и proof 2 000; Numista: 2 000 prooflike. Bank of Finland указывает максимум 100 000, отчётность различается; не считать суммарным подтвержденным тиражом."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-85-obverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2024/01/25mk1997b.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/en/product/25-markkaa-1997-itsenaisyys-80-vuotta/",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-85-reverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2024/01/25mk1997.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/en/product/25-markkaa-1997-itsenaisyys-80-vuotta/",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    },
+    {
+      "country": "finland",
+      "period": "ucoin-120",
+      "currency": "finnish-markka",
+      "denomination": "25-markkaa",
+      "catalog_number": "KM# 96",
+      "fields": {
+        "title": "25 марок · чемпионат мира по лыжным видам спорта в лахти · 2001",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/finland-25-markkaa-2001/?tid=35271",
+        "issue_range": "2001",
+        "metal": "Биметалл",
+        "composition": "центр: Cu 89%, Al 5%, Zn 5%, Sn 1%; кольцо: Cu 75%, Ni 25%",
+        "weight_g": "20.2",
+        "diameter_mm": "35",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "стилизованная фигура на фоне пейзажа, hiihdon mm, 2001 lahti.",
+        "reverse_description": "стилизованное лицо со следами лыжных носков, номинал и suomi finland."
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Вантаа",
+          "variety": "M",
+          "fields": {
+            "title": "25 марок · 2001",
+            "mintage_bu": 100000,
+            "mintage_note": "Bank of Finland: 100 000. Numista и Cnumis характеризуют выпуск как prooflike."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/finland/republic-1963-2001/km-96-obverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2024/01/25mk2001b.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/en/product/25-markkaa-2001-hiihdon-mm-kisat-lahdessa/",
+          "note": "Типовое фото. Без увеличения."
+        },
+        "reverse": {
+          "path": "coins/finland/republic-1963-2001/km-96-reverse.jpg",
+          "source": "https://www.holmasto.fi/app/uploads/2024/01/25mk2001.jpg",
+          "credit": "Holmasto",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.holmasto.fi/en/product/25-markkaa-2001-hiihdon-mm-kisat-lahdessa/",
+          "note": "Типовое фото. Без увеличения."
+        }
+      }
+    }
+  ]
+}
