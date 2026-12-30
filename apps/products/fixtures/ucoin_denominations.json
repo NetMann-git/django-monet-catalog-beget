@@ -8833,5 +8833,80 @@
         "source": "https://en.ucoin.net/catalog/?country=serbia&period=119"
       }
     ]
+  },
+  {
+    "country_slug": "france",
+    "period_slug": "ucoin-58",
+    "currency": {
+      "slug": "french-franc",
+      "name": "Французский франк"
+    },
+    "denominations": [
+      {
+        "slug": "1-centime",
+        "name": "1 сантим",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "5-centimes",
+        "name": "5 сантимов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "10-centimes",
+        "name": "10 сантимов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "20-centimes",
+        "name": "20 сантимов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "50-centimes",
+        "name": "50 сантимов",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "1-2-franc",
+        "name": "½ франка",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "2-francs",
+        "name": "2 франка",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "5-francs",
+        "name": "5 франков",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "10-francs",
+        "name": "10 франков",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "20-francs",
+        "name": "20 франков",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "50-francs",
+        "name": "50 франков",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      },
+      {
+        "slug": "100-francs",
+        "name": "100 франков",
+        "source": "https://en.ucoin.net/catalog/?country=france&period=58"
+      }
+    ]
   }
 ]
