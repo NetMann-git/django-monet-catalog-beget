@@ -17,7 +17,7 @@ def summary(uid,key):
     amount = cfg['amount']
     count = len(json.loads(job['plan'] or '[]'))
     total = count*amount
-    return dict(geometry=cfg.get('geometry'),experiment=cfg.get('experiment'),known=cfg.get('known',False),from380=cfg.get('from380',False),
+    return dict(direct=cfg.get("direct"),seed=cfg.get("seed"),geometry=cfg.get('geometry'),experiment=cfg.get('experiment'),known=cfg.get('known',False),from380=cfg.get('from380',False),
                 pair='381 → 394' if cfg.get('geometry') else '388 · Влияние нейросети' if cfg.get('experiment') else '380 → 381' if cfg.get('known') else '378 → 380',
                 before='381' if cfg.get('geometry') else '380' if cfg.get('known') else '378',after='394' if cfg.get('geometry') else '381' if cfg.get('known') else '380',
                 key=key,source=cfg.get('source'),date=job['created'],done=done,total=total,amount=amount,sources=count,
@@ -152,7 +152,7 @@ def report(uid,key,params):
     elif visible:
         table = matrix(visible)
         if not job['source']:
-            table['name']='378'
+            table['name']='394' if job['direct'] else '378'
         extra.update(labels=LABELS.values(), matrices=[table])
         if job['source']:
             extra['matrices'].insert(0,matrix(visible,True))
@@ -193,6 +193,10 @@ def report(uid,key,params):
                         incomplete='Неполное совмещение',all='Все снимки')
     if job['geometry']:
         statuses.update(retry='Повторный поиск',replaced='Принят другой контур',historical='Ошибки архива 381')
+    if job['direct']:
+        statuses.pop('historical',None)
+        extra.update(retried=sum(bool(r['geometry']['attempts']) for r in visible),
+                     replaced=sum(r['geometry']['chosen']!='Исходный' for r in visible))
     status = params.get('status','archive' if job['experiment'] else 'errors')
     if status not in statuses:
         status = 'errors'
@@ -211,7 +215,7 @@ def report(uid,key,params):
                          lost=base['hit'] and not (off['hit'] and boost['hit']))
         if job['geometry']:
             flags.update(retry=r['geometry']['attempts'],replaced=r['geometry']['chosen']!='Исходный',
-                         historical=r['archive_error'])
+                         historical=r.get('archive_error'))
         if not flags[status]:
             continue
         prediction = r['previous'] if r.get('previous') and params.get('matrix')=='before' else r

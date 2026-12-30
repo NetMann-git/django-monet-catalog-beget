@@ -65,6 +65,45 @@ def options(post):
         raise CommandError('Проверьте параметры масштабной проверки.') from None
 
 
+def direct_start(uid):
+    return start(uid, dict(direct=True, geometry=True, known=True, seed=uuid.uuid4().hex,
+                           amount=6, limit=0, kind='all', units=list(UNITS)))
+
+
+def previous_images(uid):
+    """Stream JPEGs once, including completed frames of a paused run."""
+    from zipfile import ZipFile
+    seen = set()
+    archive = variants.dataset(uid)
+    if archive.is_file():
+        with ZipFile(archive) as z:
+            for name in z.namelist():
+                if name.lower().endswith(('.jpg', '.jpeg')):
+                    seen.add(hashlib.sha256(z.read(name)).digest())
+    for path in folder(uid).glob('*.sqlite3'):
+        if path.is_symlink() or not re.fullmatch('[a-f0-9]{32}', path.stem):
+            continue
+        with closing(sqlite3.connect(path.resolve().as_uri()+'?mode=ro', uri=True)) as db:
+            for photo, in db.execute('SELECT photo FROM frames'):
+                seen.add(hashlib.sha256(photo).digest())
+    return seen
+
+
+def fresh_frame(coin, seed, target, n, seen):
+    for attempt in range(12):
+        token = f'{seed}/{target}/{n}/{attempt}'.encode()
+        key = int.from_bytes(hashlib.sha256(token).digest()[:16], 'big')
+        # Preserve all six lighting profiles, vary their order and the rotation.
+        variant = n + int(seed[:8], 16) % 6 + 6 * (key % 60)
+        blob, params = variants.render(coin, key, variant)
+        digest = hashlib.sha256(blob).digest()
+        if digest not in seen:
+            seen.add(digest)
+            params.update(seed=str(key), variant=variant)
+            return blob, params
+    raise CommandError('Не удалось создать уникальный JPEG. Проверка приостановлена.')
+
+
 def start(uid, config):
     root = folder(uid)
     root.mkdir(mode=0o700, parents=True, exist_ok=True)
@@ -205,7 +244,7 @@ def thumbnail(path):
     return buf.getvalue()
 
 
-def evaluate(db, config, plan, refs, files, recognize, progress):
+def evaluate(db, config, plan, refs, files, recognize, progress, seen=None):
     amount = config['amount']
     total = len(plan)*amount
     done = db.execute('SELECT count(*) FROM frames').fetchone()[0]
@@ -223,8 +262,15 @@ def evaluate(db, config, plan, refs, files, recognize, progress):
                 raise CommandError('Фото не соответствует индексу. Проверьте локальный каталог.')
             coin = variants.face(files[target],int(r['unit'])==20)
             last = target
-        blob,params = variants.render(coin,int(sig[:16],16),n)
-        result = recognize(blob)
+        if config.get('direct'):
+            blob,params = fresh_frame(coin,config['seed'],target,n,seen)
+            result = recognize(blob,int(r['unit']))
+            result.pop('previous',None)
+            result.pop('old_ms',None)
+            result.update(actual=int(r['unit']),predicted=int(r['unit']))
+        else:
+            blob,params = variants.render(coin,int(sig[:16],16),n)
+            result = recognize(blob)
         order = result.pop('order')
         first = order[0]
         angle = math.degrees(math.acos(params['tilt']))
@@ -401,6 +447,9 @@ def run(uid,key,progress):
             refs,files,fingerprint = catalog()
             if config.get('source'):
                 return compare_run(uid,db,job,config,refs,files,fingerprint,progress)
+            if config.get('direct'):
+                module = Path(__file__).parent/'static/products/js/coin-geometry.js'
+                fingerprint += hashlib.sha256(module.read_bytes()).hexdigest()
             if job['plan']:
                 if job['fingerprint']!=fingerprint:
                     raise CommandError('Изменились каталог, фото, модель или алгоритм. Верните прежнюю версию либо начните новую проверку.')
@@ -410,8 +459,11 @@ def run(uid,key,progress):
             with db:
                 db.execute("UPDATE job SET plan=?,fingerprint=?,message=''",(json.dumps(plan),fingerprint))
             if not db.execute('SELECT pause FROM job').fetchone()[0]:
-                with engine(refs,files) as recognize:
-                    evaluate(db,config,plan,refs,files,recognize,progress)
+                direct = config.get('direct')
+                seen = previous_images(uid) if direct else None
+                runner = engine(refs,files,'geometry394') if direct else engine(refs,files)
+                with runner as recognize:
+                    evaluate(db,config,plan,refs,files,recognize,progress,seen)
         except Exception as exc:
             logger.exception('Ошибка локальной проверки 379')
             error = str(exc) if isinstance(exc,CommandError) else 'Проверьте Chromium, numpy, локальные файлы и свободное место. Подробности в консоли Django.'

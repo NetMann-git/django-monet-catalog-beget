@@ -175,13 +175,15 @@ def scale_action(request,uid,action):
     key = request.POST.get('scale','')
     if action=='scale_pause':
         scale.pause(uid,key)
-    elif action in ('scale_start','scale_resume','scale_compare','scale_known','scale_network','scale_geometry'):
+    elif action in ('scale_direct','scale_start','scale_resume','scale_compare','scale_known','scale_network','scale_geometry'):
         if not _lock.acquire(False):
             messages.error(request,'Дождитесь остановки текущей операции.')
             return redirect(request.path)
         launched = False
         try:
-            if action=='scale_start':
+            if action=='scale_direct':
+                key = scale.direct_start(uid)
+            elif action=='scale_start':
                 key = scale.start(uid,scale.options(request.POST))
             elif action=='scale_geometry':
                 key = scale.geometry_start(uid,key)

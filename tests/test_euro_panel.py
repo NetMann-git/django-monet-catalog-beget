@@ -486,6 +486,54 @@ class PanelTests(TestCase):
         with self.assertRaises(scale.CommandError):
             scale.geometry_start(uid,geo)
 
+    def test_direct_394_all_fresh_resume(self):
+        from apps.products import euro_scale as s, euro_scale_report as reports
+        from contextlib import contextmanager
+        from zipfile import ZipFile
+        uid = self.user.pk
+        archive = s.variants.dataset(uid)
+        archive.parent.mkdir(parents=True,exist_ok=True)
+        with ZipFile(archive,'w') as z:
+            z.writestr('photos/1.jpg',b'old')
+        old = archive.read_bytes()
+        refs = [dict(signature=str(i),unit=u,country='xx',name='Страна',title=str(i),
+                     label=str(u),jubilee=i%2) for i,u in enumerate(s.UNITS*2)]
+        seen = set()
+        @contextmanager
+        def fake(refs, files, mode):
+            self.assertEqual(mode,'geometry394')
+            def predict(blob,unit):
+                self.assertNotIn(blob,seen)
+                self.assertNotEqual(blob,b'old')
+                seen.add(blob)
+                return dict(order=[s.UNITS.index(unit)],previous=[0],old_ms=1,valid=True,
+                            geometry=dict(attempts=[],chosen='Исходный'),ms=2)
+            yield predict
+        def render(coin,seed,n):
+            return str(seed).encode(),dict(tilt=.9,quality=95,background=n%6)
+        with patch.object(s,'catalog',return_value=(refs,list(range(len(refs))),'a')), \
+                patch.object(s,'engine',fake),patch.object(s,'thumbnail',return_value=b'jpg'), \
+                patch.object(s.variants,'sample',side_effect=str),patch.object(s.variants,'face',return_value=1), \
+                patch.object(s.variants,'render',side_effect=render):
+            key = s.direct_start(uid)
+            s.run(uid,key,lambda n,*_:s.pause(uid,key) if n==3 else None)
+            self.assertEqual(reports.summary(uid,key)['done'],3)
+            s.pause(uid,key,False)
+            s.run(uid,key,lambda *_:None)
+            self.assertEqual(len(seen),96)
+            before = s.path_for(uid,key).read_bytes()
+            second = s.direct_start(uid)
+            s.run(uid,second,lambda *_:None)
+            self.assertEqual(len(seen),192)
+            self.assertEqual(before,s.path_for(uid,key).read_bytes())
+            self.assertEqual(old,archive.read_bytes())
+            result = reports.report(uid,key,{})
+            self.assertTrue(result['scale_job']['finished'])
+            self.assertNotIn('comparison',result)
+            self.assertContains(self.client.get(self.url,dict(scale=key),**self.local),'Точность 394')
+            self.assertIn(s.hashlib.sha256(b'old').digest(),s.previous_images(uid))
+            self.assertEqual(len(s.previous_images(uid)),193)
+
     def test_scale_matrix_legacy(self):
         from apps.products import euro_scale_report as reports
         rows=[dict(num=i,unit=u,answer='Германия · 2 евроцента · Дубовая ветвь',country='Германия')

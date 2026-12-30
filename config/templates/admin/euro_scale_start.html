@@ -1,3 +1,10 @@
+<section style="border:1px solid var(--hairline-color);padding:16px;border-radius:12px">
+<h2>Прямая проверка · алгоритм 394</h2>
+<p>Весь каталог · оба вида чекана · 6 новых случайных снимков каждого эталона. Номинал задан. Предыдущие наборы сохраняются.</p>
+<form method="post">{% csrf_token %}
+<button class="button" style="background:#126554;color:white;padding:10px 14px" name="action" value="scale_direct">Запустить 394 на всём каталоге</button></form>
+<p class="help">Каждый запуск создаёт новый набор. Для продолжения откройте запись в истории ниже.</p>
+</section>
 <section style="border:1px solid var(--hairline-color);padding:16px;border-radius:12px;margin:20px 0">
 <h2>Масштабная проверка · алгоритм 378</h2>
 <p>Создаёт отдельный набор и проверяет его на ПК. {% if catalog %}Текущий набор из {{ catalog.count }} фото сохранится.{% endif %} Обучение и синхронизация не запускаются.</p>
@@ -19,6 +26,6 @@ document.querySelector('#es-count').textContent=n?'До '+n*Number(form.elements
 </script>
 {% if scale_history %}
 <h3>История масштабных проверок</h3>
-{% for s in scale_history %}<p><a href="?scale={{ s.key }}">{% if s.source %}{{ s.pair }} · {% endif %}{{ s.date }} · {{ s.kind }} · {{ s.done }} / {{ s.total|default:"…" }} фото</a> · {% if s.finished %}Завершено{% elif s.message %}Требует внимания{% else %}Можно продолжить{% endif %}</p>{% endfor %}
+{% for s in scale_history %}<p><a href="?scale={{ s.key }}">{% if s.direct %}394 · новый набор · {% elif s.source %}{{ s.pair }} · {% endif %}{{ s.date }} · {{ s.kind }} · {{ s.done }} / {{ s.total|default:"…" }} фото</a> · {% if s.finished %}Завершено{% elif s.message %}Требует внимания{% else %}Можно продолжить{% endif %}</p>{% endfor %}
 {% endif %}
 </section>
