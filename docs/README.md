@@ -1907,3 +1907,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 399: romania-socialist-republic-1948-1989
 
 Регулярные: 33; юбилейные: 0; выпуски: 50; фото: 66.
+
+## Шаг 400: romania-kingdom-1930-1947
+
+Регулярные: 28; юбилейные: 1; выпуски: 50; фото: 58.
