@@ -8728,5 +8728,75 @@
         "source": "https://en.ucoin.net/catalog/?country=finland&period=120"
       }
     ]
+  },
+  {
+    "country_slug": "finland",
+    "period_slug": "ucoin-145",
+    "currency": {
+      "slug": "finnish-markka",
+      "name": "Финская марка"
+    },
+    "denominations": [
+      {
+        "slug": "1-penni",
+        "name": "1 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "5-pennia",
+        "name": "5 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "10-pennia",
+        "name": "10 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "25-pennia",
+        "name": "25 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "50-pennia",
+        "name": "50 пенни",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "1-markka",
+        "name": "1 марка",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "5-markkaa",
+        "name": "5 марок",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "10-markkaa",
+        "name": "10 марок",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "20-markkaa",
+        "name": "20 марок",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "50-markkaa",
+        "name": "50 марок",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "100-markkaa",
+        "name": "100 марок",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      },
+      {
+        "slug": "200-markkaa",
+        "name": "200 марок",
+        "source": "https://en.ucoin.net/catalog/?country=finland&period=145"
+      }
+    ]
   }
 ]
