@@ -8298,5 +8298,75 @@
         "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
       }
     ]
+  },
+  {
+    "country_slug": "romania",
+    "period_slug": "ucoin-149",
+    "currency": {
+      "slug": "romanian-leu",
+      "name": "Румынский лей"
+    },
+    "denominations": [
+      {
+        "slug": "1-ban",
+        "name": "1 бан",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "3-bani",
+        "name": "3 бани",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "5-bani",
+        "name": "5 бани",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "10-bani",
+        "name": "10 бани",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "15-bani",
+        "name": "15 бани",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "25-bani",
+        "name": "25 бани",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "50-bani",
+        "name": "50 бани",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "1-leu",
+        "name": "1 лей",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "2-lei",
+        "name": "2 лея",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "3-lei",
+        "name": "3 лея",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "5-lei",
+        "name": "5 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      },
+      {
+        "slug": "20-lei",
+        "name": "20 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=149"
+      }
+    ]
   }
 ]
