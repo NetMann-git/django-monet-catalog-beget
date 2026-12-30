@@ -1953,3 +1953,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 409: france-fifth-republic-1959-2002
 
 Регулярные: 18; юбилейные: 23; выпуски: 446; фото: 82.
+
+## Шаг 410: france-fourth-republic-1944-1959
+
+Регулярные: 16; юбилейные: 0; выпуски: 142; фото: 32.
