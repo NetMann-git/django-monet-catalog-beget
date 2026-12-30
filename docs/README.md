@@ -1899,3 +1899,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 397: romania-republic-2005-2026
 
 Регулярные: 8; юбилейные: 13; выпуски: 127; фото: 42.
+
+## Шаг 398: romania-republic-1990-2005
+
+Регулярные: 11; юбилейные: 10; выпуски: 100; фото: 42.

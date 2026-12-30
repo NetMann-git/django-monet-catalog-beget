@@ -1,0 +1,1877 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "1-leu",
+      "catalog_number": "KM# 113",
+      "fields": {
+        "title": "1 лей · монограмма BNR · 1992",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-1-leu-1992/?tid=18684",
+        "issue_range": "1992",
+        "metal": "Сталь с медным покрытием",
+        "composition": "Сталь, покрытие медью.",
+        "weight_g": "2.5",
+        "diameter_mm": "19",
+        "thickness_mm": "1.2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Монограмма BNR, ROMANIA и год.",
+        "reverse_description": "Номинал 1 LEU, дубовые листья и колосья."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 1992",
+            "mintage_unc": 60000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-113-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km113-1leu-1992-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-113-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km113-1leu-1992-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "1-leu",
+      "catalog_number": "KM# 115",
+      "fields": {
+        "title": "1 лей · герб Румынии · 1993–2006",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-1-leu-1993-2006/?tid=18685",
+        "issue_range": "1993–2006",
+        "metal": "Сталь с медным покрытием",
+        "composition": "Сталь, покрытие медью.",
+        "weight_g": "2.5",
+        "diameter_mm": "19",
+        "thickness_mm": "1.3",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб Румынии и год, разделённый щитом.",
+        "reverse_description": "Номинал 1 LEU, колосья и ROMANIA."
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 2006",
+            "mintage_proof": 1000,
+            "mintage_note": "Набор старого лея с новыми монетами; старый лей обращался до 31.12.2006."
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 2005",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 2004",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 2003",
+            "mintage_proof": 2000,
+            "mintage_note": "uCoin и Numista: 2 000; Romanian Coins для набора указывает 10 000. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 2002",
+            "mintage_proof": 1500,
+            "mintage_note": "Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · монетное (180°)",
+          "fields": {
+            "title": "1 лей · 2000",
+            "mintage_proof": 1000,
+            "mintage_note": "Первый набор 2000 года по Romanian Coins; монетное расположение."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · медальное (0°)",
+          "fields": {
+            "title": "1 лей · 2000",
+            "mintage_proof": 4500,
+            "mintage_note": "Numista/uCoin: 4 500; Romanian Coins указывает 5 000 наборов 2001 года с монетами 2000."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 1996",
+            "mintage_unc": 272000
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 1995",
+            "mintage_unc": 2000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 1994",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1 лей · 1993",
+            "mintage_unc": 61000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-115-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km115-1leu-1993-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-115-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km115-1leu-1993-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "5-lei",
+      "catalog_number": "KM# 114",
+      "fields": {
+        "title": "5 леев · герб Румынии · 1992–2005",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-5-lei-1992-2005/?tid=18711",
+        "issue_range": "1992–2005",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "3.35",
+        "diameter_mm": "21",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб Румынии и год.",
+        "reverse_description": "Номинал 5 LEI, дубовые листья и ROMANIA."
+      },
+      "issues": [
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 леев · 2005",
+            "mintage_proof_unknown": true,
+            "mintage_note": "uCoin указывает наборный выпуск, точный тираж и наличие в официальном наборе не подтверждены."
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 леев · 2004",
+            "mintage_proof_unknown": true,
+            "mintage_note": "uCoin указывает наборный выпуск, точный тираж и наличие в официальном наборе не подтверждены."
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 леев · 2003",
+            "mintage_proof": 2000,
+            "mintage_note": "uCoin и Numista: 2 000; Romanian Coins для набора указывает 10 000. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 леев · 2002",
+            "mintage_proof": 1500,
+            "mintage_note": "Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · монетное (180°)",
+          "fields": {
+            "title": "5 леев · 2000",
+            "mintage_proof": 1000,
+            "mintage_note": "Первый набор 2000 года по Romanian Coins; монетное расположение."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · медальное (0°)",
+          "fields": {
+            "title": "5 леев · 2000",
+            "mintage_proof": 4500,
+            "mintage_note": "Numista/uCoin: 4 500; Romanian Coins указывает 5 000 наборов 2001 года с монетами 2000."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 леев · 1995",
+            "mintage_unc": 25000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 леев · 1994",
+            "mintage_unc": 10000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 леев · 1993",
+            "mintage_unc": 70000000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5 леев · 1992",
+            "mintage_unc": 30000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-114-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-5-Lei-Coin-KM114-1992-2005-2.jpg?v=1739479576",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-5-lei-coin-km114-1992-2005",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-114-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-5-Lei-Coin-KM114-1992-2005.jpg?v=1739479572",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-5-lei-coin-km114-1992-2005",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 108",
+      "fields": {
+        "title": "10 леев · революция 1989 года · 1990–1992",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1990-1992/?tid=18728",
+        "issue_range": "1990–1992",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.6",
+        "diameter_mm": "23.1",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Волнистые линии и точки",
+        "obverse_description": "Флаг и оливковая ветвь; ROMANIA, 22 DECEMBRIE 1989.",
+        "reverse_description": "Номинал 10 LEI, оливковый венок и год."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1992",
+            "mintage_unc": 60000000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1991",
+            "mintage_unc": 31303000
+          }
+        },
+        {
+          "year": 1990,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1990",
+            "mintage_unc": 30000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-108-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/1251164A.jpg?v=1714510927",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1251164-romania-10-lei-1992-nickel-clad-steel-au-55-58-km-108",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-108-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/1251164R.jpg?v=1714510926",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1251164-romania-10-lei-1992-nickel-clad-steel-au-55-58-km-108",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 116",
+      "fields": {
+        "title": "10 леев · герб Румынии · 1993–2003",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1993-2003/?tid=18721",
+        "issue_range": "1993–2003",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.65",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Щит с гербом и год.",
+        "reverse_description": "Номинал 10 LEI, оливковые ветви и ROMANIA."
+      },
+      "issues": [
+        {
+          "year": 2003,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 2003",
+            "mintage_proof": 2000,
+            "mintage_note": "uCoin и Numista: 2 000; Romanian Coins для набора указывает 10 000. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 2002",
+            "mintage_proof": 1500,
+            "mintage_note": "Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · монетное (180°)",
+          "fields": {
+            "title": "10 леев · 2000",
+            "mintage_proof": 1000,
+            "mintage_note": "Первый набор 2000 года по Romanian Coins; монетное расположение."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · медальное (0°)",
+          "fields": {
+            "title": "10 леев · 2000",
+            "mintage_proof": 4500,
+            "mintage_note": "Numista/uCoin: 4 500; Romanian Coins указывает 5 000 наборов 2001 года с монетами 2000."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1995",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1994",
+            "mintage_unc": 7000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1993",
+            "mintage_unc": 6000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-116-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km116-10lei-1993-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-116-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km116-10lei-1993-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "20-lei",
+      "catalog_number": "KM# 109",
+      "fields": {
+        "title": "20 леев · Штефан III Великий · 1991–2003",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-20-lei-1991-2003/?tid=18741",
+        "issue_range": "1991–2003",
+        "metal": "Сталь с латунным покрытием",
+        "composition": "Сталь, покрытие латунью.",
+        "weight_g": "5",
+        "diameter_mm": "24",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Коронованный Штефан III Великий, ROMANIA.",
+        "reverse_description": "Номинал 20 LEI, орнамент и год."
+      },
+      "issues": [
+        {
+          "year": 2003,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "20 леев · 2003",
+            "mintage_proof": 2000,
+            "mintage_note": "uCoin и Numista: 2 000; Romanian Coins для набора указывает 10 000. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "20 леев · 2002",
+            "mintage_proof": 1500,
+            "mintage_note": "Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · монетное (180°)",
+          "fields": {
+            "title": "20 леев · 2000",
+            "mintage_proof": 1000,
+            "mintage_note": "Первый набор 2000 года по Romanian Coins; монетное расположение."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · медальное (0°)",
+          "fields": {
+            "title": "20 леев · 2000",
+            "mintage_proof": 4500,
+            "mintage_note": "Numista/uCoin: 4 500; Romanian Coins указывает 5 000 наборов 2001 года с монетами 2000."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "20 леев · 1996",
+            "mintage_unc": 500000
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "20 леев · 1995",
+            "mintage_unc": 8000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "20 леев · 1994",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "20 леев · 1993",
+            "mintage_unc": 33800000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "20 леев · 1992",
+            "mintage_unc": 48000000,
+            "mintage_note": "Известны варианты формы цифры 9."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "20 леев · 1991",
+            "mintage_unc": 43200000,
+            "mintage_note": "Известны варианты формы цифры 9."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-109-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km109-20lei-1991-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-109-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km109-20lei-1991-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "50-lei",
+      "catalog_number": "KM# 110",
+      "fields": {
+        "title": "50 леев · Александру Иоан Куза · 1991–2003",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-50-lei-1991-2003/?tid=18771",
+        "issue_range": "1991–2003",
+        "metal": "Сталь с латунным покрытием",
+        "composition": "Сталь, покрытие латунью.",
+        "weight_g": "5.9",
+        "diameter_mm": "26",
+        "thickness_mm": "1.62",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Портрет Александру Иоана Кузы, ROMANIA.",
+        "reverse_description": "Номинал 50 LEI, ветвь и год."
+      },
+      "issues": [
+        {
+          "year": 2003,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 леев · 2003",
+            "mintage_proof": 2000,
+            "mintage_note": "uCoin и Numista: 2 000; Romanian Coins для набора указывает 10 000. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 леев · 2002",
+            "mintage_proof": 1500,
+            "mintage_note": "Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · монетное (180°)",
+          "fields": {
+            "title": "50 леев · 2000",
+            "mintage_proof": 1000,
+            "mintage_note": "Первый набор 2000 года по Romanian Coins; монетное расположение."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · медальное (0°)",
+          "fields": {
+            "title": "50 леев · 2000",
+            "mintage_proof": 4500,
+            "mintage_note": "Numista/uCoin: 4 500; Romanian Coins указывает 5 000 наборов 2001 года с монетами 2000."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 леев · 1996",
+            "mintage_unc": 4900000
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 леев · 1995",
+            "mintage_unc": 20000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 леев · 1994",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 леев · 1993",
+            "mintage_unc": 34600000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 леев · 1992",
+            "mintage_unc": 70800000,
+            "mintage_note": "Общий тираж; существуют варианты толщины цифр 50 и формы 9."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "50 леев · 1991",
+            "mintage_unc": 29600000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-110-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km110-50lei-1991-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-110-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km110-50lei-1991-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "100-lei",
+      "catalog_number": "KM# 111",
+      "fields": {
+        "title": "100 леев · Михай Храбрый · 1991–2006",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-100-lei-1991-2006/?tid=18780",
+        "issue_range": "1991–2006",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "8.75",
+        "diameter_mm": "29",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Надпись ROMANIA *** (повторяется)",
+        "obverse_description": "Портрет Михая Храброго, ROMANIA.",
+        "reverse_description": "Номинал 100 LEI, ветви и год."
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 2006",
+            "mintage_proof": 1000,
+            "mintage_note": "Набор старого лея с новыми монетами; старый лей обращался до 31.12.2006."
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 2005",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 2004",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 2003",
+            "mintage_proof": 2000,
+            "mintage_note": "uCoin и Numista: 2 000; Romanian Coins для набора указывает 10 000. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 2002",
+            "mintage_proof": 1500,
+            "mintage_note": "Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · монетное (180°)",
+          "fields": {
+            "title": "100 леев · 2000",
+            "mintage_proof": 1000,
+            "mintage_note": "Первый набор 2000 года по Romanian Coins; монетное расположение."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · медальное (0°)",
+          "fields": {
+            "title": "100 леев · 2000",
+            "mintage_proof": 4500,
+            "mintage_note": "Numista/uCoin: 4 500; Romanian Coins указывает 5 000 наборов 2001 года с монетами 2000."
+          }
+        },
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 1996",
+            "mintage_unc": 11000000
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 1995",
+            "mintage_unc": 30000000
+          }
+        },
+        {
+          "year": 1994,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 1994",
+            "mintage_unc": 125000000
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 1993",
+            "mintage_unc": 78000000
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 1992",
+            "mintage_unc": 70500000
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "100 леев · 1991",
+            "mintage_unc": 12600000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-111-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/224925A_58d68b44-2cb3-4f24-af9c-dacbbe85fde7.jpg?v=1744853919",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/224925-romania-100-lei-1994-nickel-plated-steel-ms-63-km-111",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-111-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/224925R_c237e706-54c5-49be-a642-d8eff12bfa62.jpg?v=1744853919",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/224925-romania-100-lei-1994-nickel-plated-steel-ms-63-km-111",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "500-lei",
+      "catalog_number": "KM# 145",
+      "fields": {
+        "title": "500 леев · герб Румынии · 1999–2006",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-500-lei-1999-2006/?tid=18793",
+        "issue_range": "1999–2006",
+        "metal": "Алюминиево-магниевый сплав",
+        "composition": "Алюминий, магний.",
+        "weight_g": "3.7",
+        "diameter_mm": "25",
+        "thickness_mm": "3.2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Надпись ROMANIA ♦ (повторяется)",
+        "obverse_description": "Герб Румынии, растительный орнамент и год.",
+        "reverse_description": "Номинал 500 LEI, венок и ROMANIA."
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "500 леев · 2006",
+            "mintage_proof": 1000,
+            "mintage_note": "Набор старого лея с новыми монетами; старый лей обращался до 31.12.2006."
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "500 леев · 2005",
+            "mintage_proof": 1000,
+            "mintage_note": "Numista/uCoin: 1 000; справочник Romanian Coins указывает общий набор 2 000."
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "500 леев · 2004",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "500 леев · 2003",
+            "mintage_proof": 2000,
+            "mintage_note": "uCoin и Numista: 2 000; Romanian Coins для набора указывает 10 000. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "500 леев · 2002",
+            "mintage_proof": 1500,
+            "mintage_note": "Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "500 леев · 2000",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Точный тираж обращения не опубликован."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · монетное (180°)",
+          "fields": {
+            "title": "500 леев · 2000",
+            "mintage_proof": 1000,
+            "mintage_note": "Первый набор 2000 года по Romanian Coins; монетное расположение."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · медальное (0°)",
+          "fields": {
+            "title": "500 леев · 2000",
+            "mintage_proof": 4500,
+            "mintage_note": "Numista/uCoin: 4 500; Romanian Coins указывает 5 000 наборов 2001 года с монетами 2000."
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "500 леев · 1999",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Точный тираж обращения не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-145-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/225406A_8236994b-4aa9-4d41-8f17-5607ba9c979a.jpg?v=1744851170",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/225406-romania-500-lei-1999-aluminum-ms-65-70-km-145",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-145-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/225406R_bc775c6f-c298-43b7-881c-a07903811528.jpg?v=1744851170",
+          "credit": "NumisCorner",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/225406-romania-500-lei-1999-aluminum-ms-65-70-km-145",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "1000-lei",
+      "catalog_number": "KM# 153",
+      "fields": {
+        "title": "1000 леев · Константин Брынковяну · 2000–2006",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-1000-lei-2000-2006/?tid=18801",
+        "issue_range": "2000–2006",
+        "metal": "Алюминиево-магниевый сплав",
+        "composition": "Алюминий, магний.",
+        "weight_g": "2",
+        "diameter_mm": "22",
+        "thickness_mm": "2.1",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Чередование гладких и рубчатых участков",
+        "obverse_description": "Номинал 1000 LEI, герб и ROMANIA.",
+        "reverse_description": "Портрет Константина Брынковяну, имя и год."
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1000 леев · 2006",
+            "mintage_proof": 1000,
+            "mintage_note": "Набор старого лея с новыми монетами; старый лей обращался до 31.12.2006."
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1000 леев · 2005",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1000 леев · 2004",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 2000,
+            "mintage_note": "Точный тираж обращения не опубликован."
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1000 леев · 2003",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 2000,
+            "mintage_note": "Точный тираж обращения не опубликован. uCoin и Numista: 2 000; Romanian Coins для набора указывает 10 000. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1000 леев · 2002",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1500,
+            "mintage_note": "Точный тираж обращения не опубликован. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1000 леев · 2001",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Точный тираж обращения не опубликован."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "1000 леев · 2000",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Точный тираж обращения не опубликован."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · монетное (180°)",
+          "fields": {
+            "title": "1000 леев · 2000",
+            "mintage_proof": 1000,
+            "mintage_note": "Первый набор 2000 года по Romanian Coins; монетное расположение."
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Бухарест",
+          "variety": "Proof · медальное (0°)",
+          "fields": {
+            "title": "1000 леев · 2000",
+            "mintage_proof": 4500,
+            "mintage_note": "Numista/uCoin: 4 500; Romanian Coins указывает 5 000 наборов 2001 года с монетами 2000."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-153-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km153-1000lei-2000-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-153-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km153-1000lei-2000-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "5000-lei",
+      "catalog_number": "KM# 158",
+      "fields": {
+        "title": "5000 леев · герб Румынии · 2001–2006",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/romania-5000-lei-2001-2006/?tid=18808",
+        "issue_range": "2001–2006",
+        "metal": "Алюминий",
+        "composition": "Алюминий.",
+        "weight_g": "2.52",
+        "diameter_mm": "24",
+        "thickness_mm": "2.4",
+        "shape": "12-угольная",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб Румынии, стилизованные ветви и год.",
+        "reverse_description": "Номинал 5000 LEI и ROMANIA."
+      },
+      "issues": [
+        {
+          "year": 2006,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5000 леев · 2006",
+            "mintage_proof": 1000,
+            "mintage_note": "Набор старого лея с новыми монетами; старый лей обращался до 31.12.2006."
+          }
+        },
+        {
+          "year": 2005,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5000 леев · 2005",
+            "mintage_proof": 2000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5000 леев · 2004",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 2000,
+            "mintage_note": "Точный тираж обращения не опубликован."
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5000 леев · 2003",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 2000,
+            "mintage_note": "Точный тираж обращения не опубликован. uCoin и Numista: 2 000; Romanian Coins для набора указывает 10 000. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5000 леев · 2002",
+            "mintage_unc_unknown": true,
+            "mintage_proof": 1500,
+            "mintage_note": "Точный тираж обращения не опубликован. Наборная чеканка Proof."
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "5000 леев · 2001",
+            "mintage_unc_unknown": true,
+            "mintage_note": "Точный тираж обращения не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-158-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-5000-Lei-KM158-2001-2006-2.jpg?v=1739382551",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-5000-lei-km158-2001-2006",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-158-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-Coin-5000-Lei-KM158-2001-2006.jpg?v=1739382547",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-coin-5000-lei-km158-2001-2006",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 117",
+      "fields": {
+        "title": "10 леев · 50 лет ФАО · 1995",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1995/?tid=18731",
+        "issue_range": "1995",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "5.2",
+        "diameter_mm": "23.2",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб, две ветви, ромбы, номинал 10 LEI и 1995.",
+        "reverse_description": "Эмблема ФАО, колос, FIAT PANIS, даты 1945–1995."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "Бухарест",
+          "variety": "Без N",
+          "fields": {
+            "title": "10 леев · 1995",
+            "mintage_unc": 200000,
+            "mintage_note": "uCoin/Numista: 200 000 без N; публикация 1996 года сообщает 100 000 монет 10 леев без разбивки разновидностей."
+          }
+        },
+        {
+          "year": 1995,
+          "mint": "Бухарест",
+          "variety": "N в ромбе",
+          "fields": {
+            "title": "10 леев · 1995",
+            "mintage_bu": 30000,
+            "mintage_note": "Нумизматическая разновидность."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-117-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km117-10lei-1995-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Вариант N в ромбе."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-117-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km117-10lei-1995-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Вариант N в ромбе."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 120",
+      "fields": {
+        "title": "10 леев · Олимпиада в Атланте · плавание · 1996",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1996/?tid=18732",
+        "issue_range": "1996",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.65",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб, две лавровые ветви, ROMANIA, 10 LEI и 1996.",
+        "reverse_description": "Пловец, олимпийский огонь, надпись ATLANTA U.S.A."
+      },
+      "issues": [
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1996",
+            "mintage_bu": 10000,
+            "mintage_note": "Фактический каталожный тираж 10 000; разрешённый максимум 19 600."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-120-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km120-10lei-1996-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-120-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km120-10lei-1996-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 121",
+      "fields": {
+        "title": "10 леев · 100 лет современным Олимпийским играм · 1996",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1996/?tid=18733",
+        "issue_range": "1996",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.65",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб, две лавровые ветви, ROMANIA, 10 LEI и 1996.",
+        "reverse_description": "Четыре сцены: олимпийский огонь, античная церемония, бегун и юбилейная надпись."
+      },
+      "issues": [
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1996",
+            "mintage_bu": 10000,
+            "mintage_note": "Фактический каталожный тираж 10 000; разрешённый максимум 19 600."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-121-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km121-10lei-1996-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Общий для серии аверс; типовой реверс."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-121-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km121-10lei-1996-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Общий для серии аверс; типовой реверс."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 122",
+      "fields": {
+        "title": "10 леев · Олимпиада в Атланте · виндсёрфинг · 1996",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1996/?tid=18734",
+        "issue_range": "1996",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.65",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб, две лавровые ветви, ROMANIA, 10 LEI и 1996.",
+        "reverse_description": "Виндсёрфер на волнах, олимпийский огонь."
+      },
+      "issues": [
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1996",
+            "mintage_bu": 10000,
+            "mintage_note": "Фактический каталожный тираж 10 000; разрешённый максимум 19 600."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-122-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km122-10lei-1996-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Общий для серии аверс; типовой реверс."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-122-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km122-10lei-1996-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Общий для серии аверс; типовой реверс."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 123",
+      "fields": {
+        "title": "10 леев · Олимпиада в Атланте · парусный спорт · 1996",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1996/?tid=18735",
+        "issue_range": "1996",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.65",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб, две лавровые ветви, ROMANIA, 10 LEI и 1996.",
+        "reverse_description": "Яхта, олимпийский огонь, ATLANTA U.S.A."
+      },
+      "issues": [
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1996",
+            "mintage_bu": 10000,
+            "mintage_note": "Фактический каталожный тираж 10 000; разрешённый максимум 19 600."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-123-obverse.jpg",
+          "source": "https://www.delcampe.net/static/img_large/auction/002/598/277/499_002.jpg?v=2",
+          "credit": "Delcampe / bnk collectibles",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.delcampe.net/en_GB/collectables/coins-banknotes/coins/romania/romania-10-lei-1996-olympic-games-atlanta-sailboat-2598277499.html",
+          "note": "Обрезка фото без увеличения; аверс выровнен."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-123-reverse.jpg",
+          "source": "https://www.delcampe.net/static/img_large/auction/002/598/277/499_001.jpg?v=2",
+          "credit": "Delcampe / bnk collectibles",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.delcampe.net/en_GB/collectables/coins-banknotes/coins/romania/romania-10-lei-1996-olympic-games-atlanta-sailboat-2598277499.html",
+          "note": "Обрезка фото без увеличения; аверс выровнен."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 124",
+      "fields": {
+        "title": "10 леев · Олимпиада в Атланте · каноэ-двойки · 1996",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1996/?tid=18736",
+        "issue_range": "1996",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.65",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб, две лавровые ветви, ROMANIA, 10 LEI и 1996.",
+        "reverse_description": "Два гребца в каноэ, олимпийская символика."
+      },
+      "issues": [
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1996",
+            "mintage_bu": 10000,
+            "mintage_note": "Фактический каталожный тираж 10 000; разрешённый максимум 19 600."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-124-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km124-10lei-1996-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Общий для серии аверс; типовой реверс."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-124-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km124-10lei-1996-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Общий для серии аверс; типовой реверс."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 125",
+      "fields": {
+        "title": "10 леев · Олимпиада в Атланте · академическая гребля · 1996",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1996/?tid=18737",
+        "issue_range": "1996",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.65",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб, две лавровые ветви, ROMANIA, 10 LEI и 1996.",
+        "reverse_description": "Гребцы в длинной лодке, олимпийский огонь."
+      },
+      "issues": [
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1996",
+            "mintage_bu": 10000,
+            "mintage_note": "Фактический каталожный тираж 10 000; разрешённый максимум 19 600."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-125-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km125-10lei-1996-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Общий для серии аверс; типовой реверс."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-125-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km125-10lei-1996-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Общий для серии аверс; типовой реверс."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 126",
+      "fields": {
+        "title": "10 леев · Всемирный продовольственный саммит в Риме · 1996",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1996/?tid=18738",
+        "issue_range": "1996",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.65",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб, растительные мотивы, ROMANIA, 10 LEI, 1996.",
+        "reverse_description": "Знак продовольственного саммита, WORLD FOOD SUMMIT, ROME 1996."
+      },
+      "issues": [
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1996",
+            "mintage_unc": 50000,
+            "mintage_note": "uCoin: обычный выпуск; ряд источников относит тираж к BU."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-126-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km126-10lei-1996-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-126-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km126-10lei-1996-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "10-lei",
+      "catalog_number": "KM# 134",
+      "fields": {
+        "title": "10 леев · Чемпионат Европы по футболу · 1996",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-10-lei-1996/?tid=18740",
+        "issue_range": "1996",
+        "metal": "Сталь с никелевым покрытием",
+        "composition": "Сталь, покрытие никелем.",
+        "weight_g": "4.65",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "Герб, лавровые ветви, ROMANIA, 10 LEI, 1996.",
+        "reverse_description": "Футбольный мяч, игроки, EURO 1996, ANGLIA."
+      },
+      "issues": [
+        {
+          "year": 1996,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "10 леев · 1996",
+            "mintage_bu": 50000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-134-obverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km134-10lei-1996-avers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-134-reverse.jpg",
+          "source": "https://cumpar.bancnote.net/identifica-monede/assets/img/km134-10lei-1996-revers.webp",
+          "credit": "Bancnote.net",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://cumpar.bancnote.net/identifica-monede/",
+          "note": "Типовое фото."
+        }
+      }
+    },
+    {
+      "country": "romania",
+      "period": "ucoin-142",
+      "currency": "romanian-leu",
+      "denomination": "500-lei",
+      "catalog_number": "KM# 146",
+      "fields": {
+        "title": "500 леев · Полное солнечное затмение · 1999",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/romania-500-lei-1999/?tid=19259",
+        "issue_range": "1999",
+        "metal": "Алюминий",
+        "composition": "Алюминий.",
+        "weight_g": "3.6",
+        "diameter_mm": "25",
+        "thickness_mm": "3.2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Надпись ROMANIA ♦ (повторяется)",
+        "obverse_description": "Стилизованный диск Солнца, герб, ROMANIA, 500 LEI и 1999.",
+        "reverse_description": "Схематическое изображение затмения, ECLIPSA TOTALA DE SOARE, 11 AUGUST 1999."
+      },
+      "issues": [
+        {
+          "year": 1999,
+          "mint": "Бухарест",
+          "variety": "",
+          "fields": {
+            "title": "500 леев · 1999",
+            "mintage_unc": 4000000,
+            "mintage_proof": 3000,
+            "mintage_note": "3 000 экземпляров like proof по Numista и Romanian Coins."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/romania/republic-1990-2005/km-146-obverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-500-Lei-Coin-Solar-Eclipse-KM146-1999.jpg?v=1739488297",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-500-lei-coin-solar-eclipse-km146-1999",
+          "note": "Типовое фото."
+        },
+        "reverse": {
+          "path": "coins/romania/republic-1990-2005/km-146-reverse.jpg",
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Romania-500-Lei-Coin-Solar-Eclipse-KM146-1999-2.jpg?v=1739488300",
+          "credit": "Hobby of Kings",
+          "terms": "Публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/romania-500-lei-coin-solar-eclipse-km146-1999",
+          "note": "Типовое фото."
+        }
+      }
+    }
+  ]
+}

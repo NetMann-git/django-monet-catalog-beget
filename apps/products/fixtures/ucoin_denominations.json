@@ -8243,5 +8243,60 @@
         "source": "https://ru.ucoin.net/catalog/?country=romania&period=113"
       }
     ]
+  },
+  {
+    "country_slug": "romania",
+    "period_slug": "ucoin-142",
+    "currency": {
+      "slug": "romanian-leu",
+      "name": "Румынский лей"
+    },
+    "denominations": [
+      {
+        "slug": "1-leu",
+        "name": "1 лей",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
+      },
+      {
+        "slug": "5-lei",
+        "name": "5 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
+      },
+      {
+        "slug": "10-lei",
+        "name": "10 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
+      },
+      {
+        "slug": "20-lei",
+        "name": "20 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
+      },
+      {
+        "slug": "50-lei",
+        "name": "50 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
+      },
+      {
+        "slug": "100-lei",
+        "name": "100 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
+      },
+      {
+        "slug": "500-lei",
+        "name": "500 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
+      },
+      {
+        "slug": "1000-lei",
+        "name": "1000 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
+      },
+      {
+        "slug": "5000-lei",
+        "name": "5000 леев",
+        "source": "https://ru.ucoin.net/catalog/?country=romania&period=142"
+      }
+    ]
   }
 ]
