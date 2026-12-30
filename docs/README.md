@@ -1911,3 +1911,7 @@ if ($LASTEXITCODE -eq 0) { Get-Content "$out\report.txt" -Encoding UTF8 }
 ## Шаг 400: romania-kingdom-1930-1947
 
 Регулярные: 28; юбилейные: 1; выпуски: 50; фото: 58.
+
+## Шаг 401: israel-state-1985-2026
+
+Регулярные: 31; юбилейные: 40; выпуски: 434; фото: 142.

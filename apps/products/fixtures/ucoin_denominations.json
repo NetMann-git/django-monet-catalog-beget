@@ -8453,5 +8453,55 @@
         "source": "https://ru.ucoin.net/catalog/?country=romania&period=270"
       }
     ]
+  },
+  {
+    "country_slug": "israel",
+    "period_slug": "ucoin-66",
+    "currency": {
+      "slug": "israeli-shekel",
+      "name": "Новый израильский шекель"
+    },
+    "denominations": [
+      {
+        "slug": "1-agora",
+        "name": "1 агора",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=66"
+      },
+      {
+        "slug": "5-agorot",
+        "name": "5 агорот",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=66"
+      },
+      {
+        "slug": "10-agorot",
+        "name": "10 агорот",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=66"
+      },
+      {
+        "slug": "1-2-new-sheqel",
+        "name": "½ нового шекеля",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=66"
+      },
+      {
+        "slug": "1-new-sheqel",
+        "name": "1 новый шекель",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=66"
+      },
+      {
+        "slug": "2-new-sheqalim",
+        "name": "2 новых шекеля",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=66"
+      },
+      {
+        "slug": "5-new-sheqalim",
+        "name": "5 новых шекелей",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=66"
+      },
+      {
+        "slug": "10-new-sheqalim",
+        "name": "10 новых шекелей",
+        "source": "https://en.ucoin.net/catalog/?country=israel&period=66"
+      }
+    ]
   }
 ]
