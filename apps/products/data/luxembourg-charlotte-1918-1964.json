@@ -1,0 +1,1608 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "5-centimes",
+      "catalog_number": "KM# 30",
+      "fields": {
+        "title": "5 сантимов · железный · 1918–1922",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-5-centimes-1918-1922/?tid=49740",
+        "issue_range": "1918–1922",
+        "metal": "Железо",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "thickness_mm": "1.65",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "щит с короной и львом, название страны и год.",
+        "reverse_description": "номинал в венке из листьев."
+      },
+      "issues": [
+        {
+          "year": 1918,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1200000,
+            "title": "5 сантимов · 1918"
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 600000,
+            "title": "5 сантимов · 1921"
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 400000,
+            "title": "5 сантимов · 1922"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/416774A_e120b92c-10cf-47a5-9ac1-8db8c642dc10.jpg?v=1692485024",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/416774-luxembourg-charlotte-5-centimes-1922-au-55-58-iron-km-30",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-30-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/416774R_9e7bcb3d-fcd4-4451-b280-79b9c3bedafc.jpg?v=1692485024",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/416774-luxembourg-charlotte-5-centimes-1922-au-55-58-iron-km-30",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-30-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "5-centimes",
+      "catalog_number": "KM# 33",
+      "fields": {
+        "title": "5 сантимов · монограмма шарлотты · 1924",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-5-centimes-1924/?tid=48189",
+        "issue_range": "1924",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "2.5",
+        "diameter_mm": "18.1",
+        "thickness_mm": "1.4",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "коронованная монограмма шарлотты и название страны, год.",
+        "reverse_description": "номинал в венке из листьев."
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 3000000,
+            "title": "5 сантимов · 1924"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-5-Centimes-Coin-Charlotte-KM33-1924-2.jpg?v=1739483423",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-5-centimes-coin-charlotte-km33-1924",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-33-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-5-Centimes-Coin-Charlotte-KM33-1924.jpg?v=1739483419",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-5-centimes-coin-charlotte-km33-1924",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-33-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "5-centimes",
+      "catalog_number": "KM# 40",
+      "fields": {
+        "title": "5 сантимов · портрет шарлотты · 1930",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-5-centimes-1930/?tid=48187",
+        "issue_range": "1930",
+        "metal": "Бронза",
+        "weight_g": "2.5",
+        "diameter_mm": "19",
+        "thickness_mm": "1.24",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "портрет шарлотты влево, титул и дата.",
+        "reverse_description": "номинал между двумя растительными ветвями, звезда."
+      },
+      "issues": [
+        {
+          "year": 1930,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 5000000,
+            "title": "5 сантимов · 1930"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-5-Centimes-Coin-Grand-Duchess-Charlotte-1930-2.jpg?v=1739456154",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-5-centimes-coin-grand-duchess-charlotte-1930",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-40-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-5-Centimes-Coin-Grand-Duchess-Charlotte-1930.jpg?v=1739456150",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-5-centimes-coin-grand-duchess-charlotte-1930",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-40-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "10-centimes",
+      "catalog_number": "KM# 31",
+      "fields": {
+        "title": "10 сантимов · железный · 1918–1923",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-10-centimes-1918-1923/?tid=49743",
+        "issue_range": "1918–1923",
+        "metal": "Железо",
+        "weight_g": "3.2",
+        "diameter_mm": "20",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "щит с короной и львом, название страны и год.",
+        "reverse_description": "номинал в венке из листьев."
+      },
+      "issues": [
+        {
+          "year": 1918,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1603000,
+            "title": "10 сантимов · 1918"
+          }
+        },
+        {
+          "year": 1921,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 626000,
+            "title": "10 сантимов · 1921"
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 350000,
+            "title": "10 сантимов · 1923"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-10-Centimes-Coin-Marie-Adelaide-Charlotte-Iron-KM31-1918-1923-2.jpg?v=1739483818",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-10-centimes-coin-marie-adelaide-charlotte-iron-km31-1918-1923",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-31-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-10-Centimes-Coin-Marie-Adelaide-Charlotte-Iron-KM31-1918-1923.jpg?v=1739483815",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-10-centimes-coin-marie-adelaide-charlotte-iron-km31-1918-1923",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-31-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "10-centimes",
+      "catalog_number": "KM# 34",
+      "fields": {
+        "title": "10 сантимов · монограмма шарлотты · 1924",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-10-centimes-1924/?tid=48185",
+        "issue_range": "1924",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "3.2",
+        "diameter_mm": "21",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "коронованная монограмма шарлотты и название страны, год.",
+        "reverse_description": "номинал в венке из листьев."
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 3500000,
+            "title": "10 сантимов · 1924"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/40d1388b-d2b0-40c3-a96e-9ede2f5c1a97.jpg?v=1774878178",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-10-centimes-coin-copper-nickel-km-34-1924",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-34-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/c8ec9012-f97d-4b39-b70c-cef3cc8998a3.jpg?v=1774878178",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-10-centimes-coin-copper-nickel-km-34-1924",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-34-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "10-centimes",
+      "catalog_number": "KM# 41",
+      "fields": {
+        "title": "10 сантимов · портрет шарлотты · 1930",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-10-centimes-1930/?tid=48498",
+        "issue_range": "1930",
+        "metal": "Бронза",
+        "weight_g": "4",
+        "diameter_mm": "22",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "портрет шарлотты влево, титул и дата.",
+        "reverse_description": "номинал между двумя растительными ветвями, звезда."
+      },
+      "issues": [
+        {
+          "year": 1930,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 5000000,
+            "title": "10 сантимов · 1930"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-10-Centimes-Coin-Grand-Duchess-Charlotte-KM41-1930-2.jpg?v=1739456055",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-10-centimes-coin-grand-duchess-charlotte-km41-1930",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-41-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-10-Centimes-Coin-Grand-Duchess-Charlotte-KM41-1930.jpg?v=1739456051",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-10-centimes-coin-grand-duchess-charlotte-km41-1930",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-41-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "25-centimes",
+      "catalog_number": "KM# 32",
+      "fields": {
+        "title": "25 сантимов · железный · 1919–1922",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-25-centimes-1919-1922/?tid=48500",
+        "issue_range": "1919–1922",
+        "metal": "Железо",
+        "weight_g": "4.2",
+        "diameter_mm": "23",
+        "thickness_mm": "1.5",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "щит с короной и львом, название страны и год.",
+        "reverse_description": "номинал в венке из листьев."
+      },
+      "issues": [
+        {
+          "year": 1919,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 804000,
+            "title": "25 сантимов · 1919"
+          }
+        },
+        {
+          "year": 1920,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 800000,
+            "title": "25 сантимов · 1920"
+          }
+        },
+        {
+          "year": 1922,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 600000,
+            "title": "25 сантимов · 1922"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/416581A_b699a4d5-7d3f-49b4-a66b-56ab3c912d51.jpg?v=1692484181",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/416581-luxembourg-charlotte-25-centimes-1919-ef-40-45-iron-km-32",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-32-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/416581R_6e2aca9c-9b01-4a09-89b4-3f3076144641.jpg?v=1692484181",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/416581-luxembourg-charlotte-25-centimes-1919-ef-40-45-iron-km-32",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-32-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "25-centimes",
+      "catalog_number": "KM# 37",
+      "fields": {
+        "title": "25 сантимов · герб со львом · 1927",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-25-centimes-1927/?tid=48503",
+        "issue_range": "1927",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "5.5",
+        "diameter_mm": "25",
+        "thickness_mm": "1.4",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "щит с львом под короной, надпись с названием страны.",
+        "reverse_description": "номинал, год, дубовая ветвь."
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 2500000,
+            "title": "25 сантимов · 1927"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-25-Centimes-Coin-Grand-Duchess-Charlotte-1927-2.jpg?v=1739456200",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-25-centimes-coin-grand-duchess-charlotte-1927",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-37-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-25-Centimes-Coin-Grand-Duchess-Charlotte-1927.jpg?v=1739456197",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-25-centimes-coin-grand-duchess-charlotte-1927",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-37-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "25-centimes",
+      "catalog_number": "KM# 42",
+      "fields": {
+        "title": "25 сантимов · бронзовый · 1930",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-25-centimes-1930/?tid=48755",
+        "issue_range": "1930",
+        "metal": "Бронза",
+        "weight_g": "5.5",
+        "diameter_mm": "25",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "щит с львом под короной, надпись с названием страны.",
+        "reverse_description": "номинал, год, дубовая ветвь."
+      },
+      "issues": [
+        {
+          "year": 1930,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1000000,
+            "title": "25 сантимов · 1930"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/1040449A_32afa64c-99fe-43ff-9af3-fdec0912d25f.jpg?v=1693912605",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1040449-coin-luxembourg-charlotte-25-centimes-1930-au-50-53-bronze-km-42",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-42-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/1040449R_5b8cad06-9e66-4873-8adf-46af3b754bee.jpg?v=1693912605",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1040449-coin-luxembourg-charlotte-25-centimes-1930-au-50-53-bronze-km-42",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-42-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "25-centimes",
+      "catalog_number": "KM# 42a",
+      "fields": {
+        "title": "25 сантимов · мельхиор · 1938",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-25-centimes-1938/?tid=48504",
+        "issue_range": "1938",
+        "metal": "Мельхиор",
+        "weight_g": "5.5",
+        "diameter_mm": "25",
+        "thickness_mm": "1.57",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°), медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "щит с львом под короной, надпись с названием страны.",
+        "reverse_description": "номинал, год, дубовая ветвь.",
+        "composition": "мельхиор (медь, цинк, никель)"
+      },
+      "issues": [
+        {
+          "year": 1938,
+          "mint": "брюссель",
+          "variety": "медальное соотношение сторон (0°)",
+          "fields": {
+            "mintage_unc_unknown": true,
+            "mintage_note": "KM#42a.2; N#2261; отдельный тираж неизвестен.",
+            "title": "25 сантимов · 1938 · медальное соотношение сторон (0°)"
+          }
+        },
+        {
+          "year": 1938,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "mintage_unc": 2000000,
+            "mintage_note": "uCoin: 2 000 000; Numista N#2261: 2 001 400. раздельный тираж ориентаций не установлен.",
+            "title": "25 сантимов · 1938 · монетное соотношение сторон (180°)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/881196A_ff6bc2b5-ab43-4a25-9d0a-9ae7f6156e6f.jpg?v=1693726294",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/881196-coin-luxembourg-charlotte-25-centimes-1938-ef-40-45-copper-nickel",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-42a-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/881196R_c04587a5-809d-4532-9752-9d062ab78f9c.jpg?v=1693726295",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/881196-coin-luxembourg-charlotte-25-centimes-1938-ef-40-45-copper-nickel",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-42a-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "25-centimes",
+      "catalog_number": "KM# 45",
+      "fields": {
+        "title": "25 сантимов · бронзовый · 1946–1947",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-25-centimes-1946-1947/?tid=49747",
+        "issue_range": "1946–1947",
+        "metal": "Бронза",
+        "weight_g": "2.5",
+        "diameter_mm": "19",
+        "thickness_mm": "1.4",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Гладкий",
+        "obverse_description": "щит с львом под короной, надпись с названием страны.",
+        "reverse_description": "номинал, год, дубовая ветвь."
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1000000,
+            "title": "25 сантимов · 1946"
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1000000,
+            "title": "25 сантимов · 1947"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/25_centimes_Luxembourgish_franc_%281947%29_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Forbes72",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:25_centimes_Luxembourgish_franc_(1947)_front.JPG",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-45-obverse.jpg",
+          "note": "типовое фото, без увеличения; перевод в jpeg."
+        },
+        "reverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/25_centimes_Luxembourgish_franc_%281947%29_reverse.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Forbes72",
+          "terms": "CC BY-SA 4.0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:25_centimes_Luxembourgish_franc_(1947)_reverse.JPG",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-45-reverse.jpg",
+          "note": "типовое фото, без увеличения; перевод в jpeg."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "25-centimes",
+      "catalog_number": "KM# 45a",
+      "fields": {
+        "title": "25 сантимов · алюминиевый · 1954–1963",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-25-centimes-1954-1972/?tid=22661",
+        "issue_range": "1954–1963",
+        "metal": "Алюминий",
+        "weight_g": "0.76",
+        "diameter_mm": "19",
+        "thickness_mm": "1.29",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°), медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "щит с львом под короной, надпись с названием страны.",
+        "reverse_description": "номинал, год, дубовая ветвь.",
+        "composition": "алюминий 97%, магний 3%"
+      },
+      "issues": [
+        {
+          "year": 1954,
+          "mint": "брюссель",
+          "variety": "медальное соотношение сторон (0°)",
+          "fields": {
+            "mintage_unc_unknown": true,
+            "mintage_note": "KM#45a.2; N#254; отдельный тираж неизвестен. разновидность 1954 описана Prifix и Weiller, подтверждение экземпляра спорно.",
+            "title": "25 сантимов · 1954 · медальное соотношение сторон (0°)"
+          }
+        },
+        {
+          "year": 1954,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "mintage_unc": 7000000,
+            "mintage_note": "KM#45a.1; общий тираж года, разделение по ориентации неизвестно.",
+            "title": "25 сантимов · 1954 · монетное соотношение сторон (180°)"
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "mintage_unc": 3020000,
+            "title": "25 сантимов · 1957 · монетное соотношение сторон (180°)"
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "брюссель",
+          "variety": "медальное соотношение сторон (0°)",
+          "fields": {
+            "mintage_unc_unknown": true,
+            "mintage_note": "KM#45a.2; N#254; отдельный тираж неизвестен.",
+            "title": "25 сантимов · 1960 · медальное соотношение сторон (0°)"
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "mintage_unc": 3020000,
+            "mintage_note": "KM#45a.1; общий тираж года, разделение по ориентации неизвестно.",
+            "title": "25 сантимов · 1960 · монетное соотношение сторон (180°)"
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "брюссель",
+          "variety": "медальное соотношение сторон (0°)",
+          "fields": {
+            "mintage_unc_unknown": true,
+            "mintage_note": "KM#45a.2; N#254; отдельный тираж неизвестен.",
+            "title": "25 сантимов · 1963 · медальное соотношение сторон (0°)"
+          }
+        },
+        {
+          "year": 1963,
+          "mint": "брюссель",
+          "variety": "монетное соотношение сторон (180°)",
+          "fields": {
+            "mintage_unc": 4000000,
+            "mintage_note": "KM#45a.1; общий тираж года, разделение по ориентации неизвестно.",
+            "title": "25 сантимов · 1963 · монетное соотношение сторон (180°)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-25-Centimes-Charlotte-KM45a-1954-1972-2.jpg?v=1739417328",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-25-centimes-charlotte-km45a-1954-1972",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-45a-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-25-Centimes-Charlotte-KM45a-1954-1972.jpg?v=1739417325",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-25-centimes-charlotte-km45a-1954-1972",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-45a-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "50-centimes",
+      "catalog_number": "KM# 43",
+      "fields": {
+        "title": "50 сантимов · металлург · 1930",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-50-centimes-1930/?tid=48751",
+        "issue_range": "1930",
+        "metal": "Никель",
+        "weight_g": "3.1",
+        "diameter_mm": "18.5",
+        "thickness_mm": "1.55",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "металлург за работой, год, название страны.",
+        "reverse_description": "номинал между колосьями."
+      },
+      "issues": [
+        {
+          "year": 1930,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 2000000,
+            "title": "50 сантимов · 1930"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/3f1b8ae9-8c92-4e9f-a2e1-8e4e3cee8c6b.jpg?v=1774870177",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-50-centimes-coin-helmeted-man-km-43-1930",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-43-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/0acdd733-7acc-4d69-9f6a-aa889eccfecf.jpg?v=1774870177",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-50-centimes-coin-helmeted-man-km-43-1930",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-43-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 35",
+      "fields": {
+        "title": "1 франк · металлург · 1924–1935",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-1-franc-1924-1935/?tid=48752",
+        "issue_range": "1924–1935",
+        "metal": "Никель",
+        "weight_g": "5.1",
+        "diameter_mm": "23",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "коронованная монограмма шарлотты и название страны.",
+        "reverse_description": "металлург за работой, год, номинал."
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 2000000,
+            "title": "1 франк · 1924"
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 2000000,
+            "title": "1 франк · 1928"
+          }
+        },
+        {
+          "year": 1935,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1000000,
+            "title": "1 франк · 1935"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-1-Franc-Coin-Grand-Duchess-Charlotte-1924-1935-2.jpg?v=1739456082",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-1-franc-coin-grand-duchess-charlotte-1924-1935",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-35-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-1-Franc-Coin-Grand-Duchess-Charlotte-1924-1935.jpg?v=1739456079",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-1-franc-coin-grand-duchess-charlotte-1924-1935",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-35-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 44",
+      "fields": {
+        "title": "1 франк · жница · 1939",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-1-franc-1939/?tid=49756",
+        "issue_range": "1939",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "6.5",
+        "diameter_mm": "24",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "коронованная монограмма шарлотты и название страны.",
+        "reverse_description": "женщина со снопом, номинал и год."
+      },
+      "issues": [
+        {
+          "year": 1939,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 5000000,
+            "title": "1 франк · 1939"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-1-Franc-Coin-Charlotte-KM44-1939-2.jpg?v=1739483457",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-1-franc-coin-charlotte-km44-1939",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-44-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-1-Franc-Coin-Charlotte-KM44-1939.jpg?v=1739483454",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-1-franc-coin-charlotte-km44-1939",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-44-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 46.1",
+      "fields": {
+        "title": "1 франк · металлург, большой модуль · 1946–1947",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-1-franc-1946-1947/?tid=49757",
+        "issue_range": "1946–1947",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "металлург за работой, год, название страны.",
+        "reverse_description": "коронованная монограмма шарлотты и название страны, номинал.",
+        "composition": "медь 75%, никель 25%"
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 4000000,
+            "title": "1 франк · 1946"
+          }
+        },
+        {
+          "year": 1947,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 2000000,
+            "title": "1 франк · 1947"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-1-Franc-Coin-Charlotte-KM46_1-1946-1947.jpg?v=1739443750",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-1-franc-coin-charlotte-km46-1-1946-1947",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-46-1-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-1-Franc-Coin-Charlotte-KM46_1-1946-1947-2.jpg?v=1739443753",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-1-franc-coin-charlotte-km46-1-1946-1947",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-46-1-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 46.2",
+      "fields": {
+        "title": "1 франк · металлург, малый модуль · 1952–1964",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-1-franc-1952-1964/?tid=49759",
+        "issue_range": "1952–1964",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "4",
+        "diameter_mm": "21",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "металлург за работой, год, название страны.",
+        "reverse_description": "коронованная монограмма шарлотты и название страны, номинал.",
+        "composition": "медь 75%, никель 25%"
+      },
+      "issues": [
+        {
+          "year": 1952,
+          "mint": "брюссель",
+          "variety": "KM#46.2 (тип 1)",
+          "fields": {
+            "mintage_unc": 5000000,
+            "mintage_note": "N#251: положение металлурга и легенды изменено с 1953 года.",
+            "title": "1 франк · 1952 · KM#46.2 (тип 1)"
+          }
+        },
+        {
+          "year": 1953,
+          "mint": "брюссель",
+          "variety": "KM#46.3 (тип 2)",
+          "fields": {
+            "mintage_unc": 2000000,
+            "mintage_note": "N#251: положение металлурга и легенды изменено с 1953 года.",
+            "title": "1 франк · 1953 · KM#46.3 (тип 2)"
+          }
+        },
+        {
+          "year": 1955,
+          "mint": "брюссель",
+          "variety": "KM#46.3 (тип 2)",
+          "fields": {
+            "mintage_unc": 1000000,
+            "mintage_note": "N#251: положение металлурга и легенды изменено с 1953 года.",
+            "title": "1 франк · 1955 · KM#46.3 (тип 2)"
+          }
+        },
+        {
+          "year": 1957,
+          "mint": "брюссель",
+          "variety": "KM#46.3 (тип 2)",
+          "fields": {
+            "mintage_unc": 2000000,
+            "mintage_note": "N#251: положение металлурга и легенды изменено с 1953 года.",
+            "title": "1 франк · 1957 · KM#46.3 (тип 2)"
+          }
+        },
+        {
+          "year": 1960,
+          "mint": "брюссель",
+          "variety": "KM#46.3 (тип 2)",
+          "fields": {
+            "mintage_unc": 2000000,
+            "mintage_note": "N#251: положение металлурга и легенды изменено с 1953 года.",
+            "title": "1 франк · 1960 · KM#46.3 (тип 2)"
+          }
+        },
+        {
+          "year": 1962,
+          "mint": "брюссель",
+          "variety": "KM#46.3 (тип 2)",
+          "fields": {
+            "mintage_unc": 2000000,
+            "mintage_note": "N#251: положение металлурга и легенды изменено с 1953 года.",
+            "title": "1 франк · 1962 · KM#46.3 (тип 2)"
+          }
+        },
+        {
+          "year": 1964,
+          "mint": "брюссель",
+          "variety": "KM#46.3 (тип 2)",
+          "fields": {
+            "mintage_unc": 2000000,
+            "mintage_note": "N#251: положение металлурга и легенды изменено с 1953 года.",
+            "title": "1 франк · 1964 · KM#46.3 (тип 2)"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-1-Franc-Charlotte-KM46_2-1952-1964.jpg?v=1739389524",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-1-franc-charlotte-km46-2-1952-1964",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-46-2-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки. образец 1955 года (KM#46.3)."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-Coin-Luxembourger-1-Franc-Charlotte-KM46_2-1952-1964-2.jpg?v=1739389528",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-coin-luxembourger-1-franc-charlotte-km46-2-1952-1964",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-46-2-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки. образец 1955 года (KM#46.3)."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "2-francs",
+      "catalog_number": "KM# 36",
+      "fields": {
+        "title": "2 франка · металлург · 1924",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-2-francs-1924/?tid=49766",
+        "issue_range": "1924",
+        "metal": "Никель",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "thickness_mm": "2.35",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "коронованная монограмма шарлотты и название страны.",
+        "reverse_description": "металлург за работой, год, номинал."
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1000000,
+            "title": "2 франка · 1924"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/468804R_244067b4-11d9-47bb-9e9f-78e472e64801.jpg?v=1692636997",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/468804-luxembourg-charlotte-2-francs-1924-ef-40-45-nickel-km-36",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-36-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/468804A_80580393-6eaf-4254-99df-a22002c39655.jpg?v=1692636997",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/468804-luxembourg-charlotte-2-francs-1924-ef-40-45-nickel-km-36",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-36-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 38",
+      "fields": {
+        "title": "5 франков · серебряный · 1929",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-5-francs-1929/?tid=49767",
+        "issue_range": "1929",
+        "metal": "Серебро",
+        "weight_g": "8",
+        "diameter_mm": "27.8",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет шарлотты влево, титул и дата.",
+        "reverse_description": "герб со шлемом и номинал.",
+        "composition": "серебро 0.625"
+      },
+      "issues": [
+        {
+          "year": 1929,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 2000000,
+            "mintage_note": "отчёт монетного двора США за 1930 г., стр. 194: подтверждён общий тираж 1929 г.",
+            "title": "5 франков · 1929"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/1184461A.jpg?v=1707580919",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1184461-luxembourg-charlotte-5-francs-1929-au-55-58-silver-km-38",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-38-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/1184461R.jpg?v=1707580919",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1184461-luxembourg-charlotte-5-francs-1929-au-55-58-silver-km-38",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-38-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 50",
+      "fields": {
+        "title": "5 франков · портрет шарлотты · 1949",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-5-francs-1949/?tid=49768",
+        "issue_range": "1949",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "7",
+        "diameter_mm": "25.5",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет шарлотты влево, титул и дата.",
+        "reverse_description": "номинал под короной между ветвями роз.",
+        "composition": "медь 75%, никель 25%"
+      },
+      "issues": [
+        {
+          "year": 1949,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 2000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin отмечает BU без отдельного тиража.",
+            "title": "5 франков · 1949"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/79229A_794d311a-1452-4366-9a88-45f8798fb60c.jpg?v=1691833389",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/79229-luxembourg-charlotte-5-francs-1949-au-50-53-copper-nickel-km-50",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-50-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/79229R_86f5ab11-ed42-4b51-81a4-fa772c85e0a9.jpg?v=1691833389",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/79229-luxembourg-charlotte-5-francs-1949-au-50-53-copper-nickel-km-50",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-50-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "5-francs",
+      "catalog_number": "KM# 51",
+      "fields": {
+        "title": "5 франков · портрет шарлотты · 1962",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-5-francs-1962/?tid=49769",
+        "issue_range": "1962",
+        "metal": "Медно-никелевый сплав",
+        "weight_g": "6",
+        "diameter_mm": "24",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет шарлотты вправо, титул и дата.",
+        "reverse_description": "коронованный щит со львом, номинал.",
+        "composition": "медь 75%, никель 25%"
+      },
+      "issues": [
+        {
+          "year": 1962,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 2000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "uCoin отмечает BU без отдельного тиража.",
+            "title": "5 франков · 1962"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-5-Francs-Coin-Charlotte-KM51-1962-2.jpg?v=1760196939",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-5-francs-coin-charlotte-km51-1962",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-51-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0573/6018/7554/files/Luxembourg-5-Francs-Coin-Charlotte-KM51-1962-4.jpg?v=1739443957",
+          "credit": "Hobby of Kings",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.hobbyofkings.com/products/luxembourg-5-francs-coin-charlotte-km51-1962",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-51-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "10-francs",
+      "catalog_number": "KM# 39",
+      "fields": {
+        "title": "10 франков · серебряный · 1929",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-10-francs-1929/?tid=49770",
+        "issue_range": "1929",
+        "metal": "Серебро",
+        "weight_g": "13.5",
+        "diameter_mm": "31",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет шарлотты влево, титул и дата.",
+        "reverse_description": "герб со шлемом и номинал.",
+        "composition": "серебро 0.750"
+      },
+      "issues": [
+        {
+          "year": 1929,
+          "mint": "штутгарт",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 1000000,
+            "mintage_bu_unknown": true,
+            "mintage_note": "отчёт монетного двора США за 1930 г., стр. 194: подтверждён общий тираж 1929 г. uCoin отмечает BU без отдельного тиража.",
+            "title": "10 франков · 1929"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/10_Francs_-_Charlotte_of_Luxemburg_1929.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Windrain",
+          "terms": "CC0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:10_Francs_-_Charlotte_of_Luxemburg_1929.png",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-39-obverse.jpg",
+          "note": "типовое фото, без увеличения; обрезка исходного изображения на стороны."
+        },
+        "reverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/10_Francs_-_Charlotte_of_Luxemburg_1929.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "credit": "Wikimedia Commons / Windrain",
+          "terms": "CC0",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:10_Francs_-_Charlotte_of_Luxemburg_1929.png",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-39-reverse.jpg",
+          "note": "типовое фото, без увеличения; обрезка исходного изображения на стороны."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "100-francs",
+      "catalog_number": "KM# 52",
+      "fields": {
+        "title": "100 франков · портрет шарлотты · 1963",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-100-francs-1963/?tid=50781",
+        "issue_range": "1963",
+        "metal": "Серебро",
+        "weight_g": "18",
+        "diameter_mm": "33.1",
+        "thickness_mm": "2.6",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет шарлотты вправо, титул и дата.",
+        "reverse_description": "большой герб, номинал.",
+        "composition": "серебро 0.835"
+      },
+      "issues": [
+        {
+          "year": 1963,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "mintage_unc": 50000,
+            "title": "100 франков · 1963"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/837348A_e9e0a994-2b74-40b1-8297-2bc87100b3aa.jpg?v=1693562236",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/837348-coin-luxembourg-100-francs-1963-au-55-58-silver-km-52",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-52-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/837348R_ad0917bd-a8ba-4e36-9139-827f92da8173.jpg?v=1693562236",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/837348-coin-luxembourg-100-francs-1963-au-55-58-silver-km-52",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-52-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "20-francs",
+      "catalog_number": "KM# 47",
+      "fields": {
+        "title": "20 франков · 600-летие гибели иоганна люксембургского · 1946",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-20-francs-1946/?tid=49771",
+        "issue_range": "1946",
+        "metal": "Серебро",
+        "weight_g": "8.5",
+        "diameter_mm": "27",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет наследного принца жана влево, номинал.",
+        "reverse_description": "всадник с мечом и щитом, даты 1346–1946.",
+        "composition": "серебро 0.835"
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "брюссель",
+          "variety": "первоначальный чекан",
+          "fields": {
+            "mintage_unc": 100000,
+            "mintage_proof": 100,
+            "mintage_note": "Numista N#4191: первоначальный тираж; proof 100. uCoin: 100 000 BU и 100 proof.",
+            "title": "20 франков · 1946 · первоначальный чекан"
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "брюссель",
+          "variety": "повторный чекан 1964",
+          "fields": {
+            "mintage_proof": 2000,
+            "mintage_note": "Numista N#4191: повторная чеканка 1964 года с датой 1946 на монете.",
+            "title": "20 франков · 1946 · повторный чекан 1964"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/407122A_c72a9518-557e-4683-b834-eea7617deb99.jpg?v=1692447507",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/407122-luxembourg-charlotte-20-francs-1946-luxembourg-au-55-58-silver-km-47",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-47-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/407122R_09f4b2e0-af89-46e9-850f-3c491bfb26d4.jpg?v=1692447507",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/407122-luxembourg-charlotte-20-francs-1946-luxembourg-au-55-58-silver-km-47",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-47-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "50-francs",
+      "catalog_number": "KM# 48",
+      "fields": {
+        "title": "50 франков · 600-летие гибели иоганна люксембургского · 1946",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-50-francs-1946/?tid=49772",
+        "issue_range": "1946",
+        "metal": "Серебро",
+        "weight_g": "12.5",
+        "diameter_mm": "30",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет наследного принца жана влево, номинал.",
+        "reverse_description": "всадник с мечом и щитом, даты 1346–1946.",
+        "composition": "серебро 0.835"
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "брюссель",
+          "variety": "первоначальный чекан",
+          "fields": {
+            "mintage_unc": 100000,
+            "mintage_proof": 100,
+            "mintage_note": "Numista N#12411: первоначальный тираж; proof 100. uCoin: 100 000 BU и 100 proof.",
+            "title": "50 франков · 1946 · первоначальный чекан"
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "брюссель",
+          "variety": "повторный чекан 1964",
+          "fields": {
+            "mintage_unc": 2000,
+            "mintage_note": "Numista N#12411: повторная чеканка 1964 года с датой 1946 на монете.",
+            "title": "50 франков · 1946 · повторный чекан 1964"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/496098R_12ba5e51-5ffb-4d3e-8c9a-984cfbfaabea.jpg?v=1692743733",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/496098-coin-luxembourg-charlotte-50-francs-1946-au-50-53-silver-km-48",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-48-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/products/496098A_598b133c-ca89-4f31-ae4a-f498f92c034b.jpg?v=1692743733",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/496098-coin-luxembourg-charlotte-50-francs-1946-au-50-53-silver-km-48",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-48-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    },
+    {
+      "country": "luxembourg",
+      "period": "ucoin-343",
+      "currency": "luxembourg-franc",
+      "denomination": "100-francs",
+      "catalog_number": "KM# 49",
+      "fields": {
+        "title": "100 франков · 600-летие гибели иоганна люксембургского · 1946",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/luxembourg-100-francs-1946/?tid=49773",
+        "issue_range": "1946",
+        "metal": "Серебро",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "2.7",
+        "shape": "Круглая",
+        "orientation": "Монетное (180°)",
+        "edge": "Рифлёный",
+        "obverse_description": "портрет наследного принца жана влево, номинал.",
+        "reverse_description": "всадник с мечом и щитом, даты 1346–1946.",
+        "composition": "серебро 0.835"
+      },
+      "issues": [
+        {
+          "year": 1946,
+          "mint": "брюссель",
+          "variety": "первоначальный чекан",
+          "fields": {
+            "mintage_unc": 98000,
+            "mintage_proof": 100,
+            "mintage_note": "Numista N#12412: первоначальный тираж; proof 100. uCoin: 100 000 BU и 100 proof. для 100 франков 100 000 включает 2 000 повторных.",
+            "title": "100 франков · 1946 · первоначальный чекан"
+          }
+        },
+        {
+          "year": 1946,
+          "mint": "брюссель",
+          "variety": "повторный чекан 1964",
+          "fields": {
+            "mintage_unc": 2000,
+            "mintage_note": "Numista N#12412: повторная чеканка 1964 года с датой 1946 на монете.",
+            "title": "100 франков · 1946 · повторный чекан 1964"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/1200763A.jpg?v=1727884965",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1200763-luxembourg-jean-100-francs-1946-silver-ef-40-45-km-49",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-49-obverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        },
+        "reverse": {
+          "source": "https://cdn.shopify.com/s/files/1/0637/1655/7029/files/1200763R.jpg?v=1727884965",
+          "credit": "NumisCorner",
+          "terms": "публикация с разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/1200763-luxembourg-jean-100-francs-1946-silver-ef-40-45-km-49",
+          "path": "coins/luxembourg/charlotte-1918-1964/km-49-reverse.jpg",
+          "note": "типовое фото, без увеличения; для локальной проверки."
+        }
+      }
+    }
+  ]
+}

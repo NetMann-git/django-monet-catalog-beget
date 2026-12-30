@@ -9053,5 +9053,70 @@
         "source": "https://en.ucoin.net/catalog/?country=luxembourg&period=164"
       }
     ]
+  },
+  {
+    "country_slug": "luxembourg",
+    "period_slug": "ucoin-343",
+    "currency": {
+      "slug": "luxembourg-franc",
+      "name": "Люксембургский франк"
+    },
+    "denominations": [
+      {
+        "slug": "5-centimes",
+        "name": "5 сантимов",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "10-centimes",
+        "name": "10 сантимов",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "25-centimes",
+        "name": "25 сантимов",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "50-centimes",
+        "name": "50 сантимов",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "2-francs",
+        "name": "2 франка",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "5-francs",
+        "name": "5 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "10-francs",
+        "name": "10 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "100-francs",
+        "name": "100 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "20-francs",
+        "name": "20 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      },
+      {
+        "slug": "50-francs",
+        "name": "50 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
+      }
+    ]
   }
 ]

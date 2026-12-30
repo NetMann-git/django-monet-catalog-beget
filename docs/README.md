@@ -2003,3 +2003,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 414: luxembourg-jean-1964-1999
 
 Регулярные: 13; юбилейные: 0; выпуски: 77; фото: 26.
+
+## Шаг 415: luxembourg-charlotte-1918-1964
+
+Регулярные: 23; юбилейные: 3; выпуски: 52; фото: 52.
