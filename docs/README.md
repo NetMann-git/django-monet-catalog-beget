@@ -2071,3 +2071,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 428: guernsey-pound-decimal-1968-2026
 
 Регулярные: 38; юбилейные: 390; выпуски: 523; фото: 856.
+
+## Шаг 429: germany-military-coinage-1940-1949
+
+Регулярные: 5; юбилейные: 0; выпуски: 33; фото: 10.

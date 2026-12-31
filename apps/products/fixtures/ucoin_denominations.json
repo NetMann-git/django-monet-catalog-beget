@@ -9798,5 +9798,30 @@
         "source": "https://ru.ucoin.net/coin/guernsey-5-pounds-1995/?tid=45449"
       }
     ]
+  },
+  {
+    "country_slug": "third_reich",
+    "period_slug": "ucoin-96",
+    "currency": {
+      "slug": "german-reichsmark",
+      "name": "Немецкая рейхсмарка"
+    },
+    "denominations": [
+      {
+        "slug": "1-reichspfennig",
+        "name": "1 рейхспфенниг",
+        "source": "https://ru.ucoin.net/coin/third_reich-1-reichspfennig-1945-1946/?tid=12581"
+      },
+      {
+        "slug": "5-reichspfennig",
+        "name": "5 рейхспфеннигов",
+        "source": "https://ru.ucoin.net/coin/third_reich-5-reichspfennig-1940-1941/?tid=41373"
+      },
+      {
+        "slug": "10-reichspfennig",
+        "name": "10 рейхспфеннигов",
+        "source": "https://ru.ucoin.net/coin/third_reich-10-reichspfennig-1940-1941/?tid=41375"
+      }
+    ]
   }
 ]
