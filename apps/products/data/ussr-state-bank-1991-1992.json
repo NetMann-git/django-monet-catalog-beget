@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "ussr",
+      "period": "ucoin-28",
+      "currency": "soviet-ruble",
+      "denomination": "10-kopeks",
+      "catalog_number": "Y# 296",
+      "fields": {
+        "title": "10 копеек · 1991",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/ussr-10-kopeks-1991/?tid=3536",
+        "issue_range": "1991",
+        "metal": "Сталь с латунным покрытием",
+        "composition": "сталь, латунная плакировка",
+        "weight_g": "2",
+        "diameter_mm": "17.9",
+        "thickness_mm": "1.25",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "спасская башня и купол сенатского дворца московского кремля; название госбанка ссср.",
+        "reverse_description": "номинал, колос и дубовая ветвь; знак монетного двора и год выпуска."
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "москва",
+          "variety": "м",
+          "fields": {
+            "title": "10 копеек · 1991",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж не опубликован; uCoin указывает медное покрытие, российские справочники — латунную плакировку."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-296-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/58/63/82158/227989_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/10-kopeek-1991-m-gkchp-82158/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-296-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/58/63/82158/227988_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/10-kopeek-1991-m-gkchp-82158/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "ussr",
+      "period": "ucoin-28",
+      "currency": "soviet-ruble",
+      "denomination": "50-kopeks",
+      "catalog_number": "Y# 292",
+      "fields": {
+        "title": "50 копеек · 1991",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/ussr-50-kopeks-1991/?tid=3537",
+        "issue_range": "1991",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "weight_g": "2.3",
+        "diameter_mm": "18",
+        "thickness_mm": "1.25",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "спасская башня и купол сенатского дворца московского кремля; название госбанка ссср.",
+        "reverse_description": "номинал, колос и дубовая ветвь; знак монетного двора и год выпуска."
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "ленинград",
+          "variety": "л",
+          "fields": {
+            "title": "50 копеек · 1991",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "раздельный тираж по монетному двору и качеству не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-292-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/44/02/92844/265472_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/50-kopeek-1991-l-gkchp-92844/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-292-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/44/02/92844/265471_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/50-kopeek-1991-l-gkchp-92844/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "ussr",
+      "period": "ucoin-28",
+      "currency": "soviet-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 293",
+      "fields": {
+        "title": "1 рубль · 1991",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/ussr-1-ruble-1991/?tid=3538",
+        "issue_range": "1991",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "weight_g": "3.75",
+        "diameter_mm": "21",
+        "thickness_mm": "1.45",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "obverse_description": "спасская башня и купол сенатского дворца московского кремля; название госбанка ссср.",
+        "reverse_description": "номинал, колос и дубовая ветвь; знак монетного двора и год выпуска."
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "ленинград",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1991",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "раздельный тираж по монетному двору и качеству не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-293-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/19/01/704719/2502643_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/1-rubl-1991-lmd-gkchp-704719/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-293-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/19/01/704719/2502644_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/1-rubl-1991-lmd-gkchp-704719/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "ussr",
+      "period": "ucoin-28",
+      "currency": "soviet-ruble",
+      "denomination": "5-rubles",
+      "catalog_number": "Y# 294",
+      "fields": {
+        "title": "5 рублей · 1991",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/ussr-5-rubles-1991/?tid=3539",
+        "issue_range": "1991",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "weight_g": "5.25",
+        "diameter_mm": "24",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "спасская башня и купол сенатского дворца московского кремля; название госбанка ссср.",
+        "reverse_description": "номинал, колос и дубовая ветвь; знак монетного двора и год выпуска."
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "ленинград",
+          "variety": "",
+          "fields": {
+            "title": "5 рублей · 1991",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "раздельный тираж по монетному двору и качеству не опубликован."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "5 рублей · 1991",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "раздельный тираж по монетному двору и качеству не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-294-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/44/91/651044/2296717_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/5-rublej-1991-lmd-651044/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-294-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/44/91/651044/2296716_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/5-rublej-1991-lmd-651044/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "ussr",
+      "period": "ucoin-28",
+      "currency": "soviet-ruble",
+      "denomination": "10-rubles",
+      "catalog_number": "Y# 295",
+      "fields": {
+        "title": "10 рублей · 1991–1992",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/ussr-10-rubles-1991-1992/?tid=3540",
+        "issue_range": "1991–1992",
+        "metal": "Биметалл",
+        "composition": "центр — медный сплав, кольцо — медно-никелевый сплав",
+        "weight_g": "6.25",
+        "diameter_mm": "25",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "спасская башня и купол сенатского дворца московского кремля; название госбанка ссср.",
+        "reverse_description": "номинал, колос и дубовая ветвь; знак монетного двора и год выпуска."
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "ленинград",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1991",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "раздельный тираж по монетному двору и качеству не опубликован."
+          }
+        },
+        {
+          "year": 1991,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1991",
+            "mintage_bu_unknown": true,
+            "mintage_note": "редкая монета ммд; раздельный тираж по качеству неизвестен."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "ленинград",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1992",
+            "mintage_bu_unknown": true,
+            "mintage_note": "редкая монета с датой 1992; точный тираж не установлен."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-295-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/52/70/511952/1855794_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/10-rublej-1991-lmd-511952/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-295-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/52/70/511952/1855795_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/gkchp/10-rublej-1991-lmd-511952/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "ussr",
+      "period": "ucoin-28",
+      "currency": "soviet-ruble",
+      "denomination": "5-rubles",
+      "catalog_number": "Y# 280",
+      "fields": {
+        "title": "5 рублей · Рыбный филин · 1991",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/ussr-5-rubles-1991/?tid=3543",
+        "issue_range": "1991",
+        "metal": "Биметалл",
+        "composition": "центр — латунь, кольцо — медно-никелевый сплав",
+        "weight_g": "6.25",
+        "diameter_mm": "25",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "номинал, ветви, знак монетного двора, дата и надпись «государственный банк ссср».",
+        "reverse_description": "животное рыбный филин, название серии «красная книга ссср»."
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "ленинград",
+          "variety": "",
+          "fields": {
+            "title": "5 рублей · 1991",
+            "mintage_unc": 500000,
+            "mintage_bu": 50000,
+            "mintage_note": "550 000 всего: 500 000 обычного качества и 50 000 улучшенного (uCoin, Coinstrail; общий тираж monetnik)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-280-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/17/44/662217/2339168_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/jubilejnye/5-rublej-1991-krasnaya-662217/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-280-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/17/44/662217/2339167_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/jubilejnye/5-rublej-1991-krasnaya-662217/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "ussr",
+      "period": "ucoin-28",
+      "currency": "soviet-ruble",
+      "denomination": "5-rubles",
+      "catalog_number": "Y# 281",
+      "fields": {
+        "title": "5 рублей · Винторогий козёл · 1991",
+        "category": "2",
+        "source_url": "https://ru.ucoin.net/coin/ussr-5-rubles-1991/?tid=3542",
+        "issue_range": "1991",
+        "metal": "Биметалл",
+        "composition": "центр — латунь, кольцо — медно-никелевый сплав",
+        "weight_g": "6.25",
+        "diameter_mm": "25",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "номинал, ветви, знак монетного двора, дата и надпись «государственный банк ссср».",
+        "reverse_description": "животное винторогий козёл, название серии «красная книга ссср»."
+      },
+      "issues": [
+        {
+          "year": 1991,
+          "mint": "ленинград",
+          "variety": "",
+          "fields": {
+            "title": "5 рублей · 1991",
+            "mintage_unc": 500000,
+            "mintage_bu": 50000,
+            "mintage_note": "550 000 всего: 500 000 обычного качества и 50 000 улучшенного (uCoin; общий тираж monetnik и raritetus)."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-281-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/08/45/616008/2185534_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/jubilejnye/5-rublej-1991-krasnaya-616008/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/ussr/state-bank-1991-1992/y-281-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/08/45/616008/2185535_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/sssr/jubilejnye/5-rublej-1991-krasnaya-616008/",
+          "note": "оригинальная фотография, без искусственного увеличения."
+        }
+      }
+    }
+  ]
+}

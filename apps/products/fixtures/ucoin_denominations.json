@@ -9503,5 +9503,40 @@
         "source": "https://ru.ucoin.net/coin/russia-100-rubles-1992/?tid=3517"
       }
     ]
+  },
+  {
+    "country_slug": "ussr",
+    "period_slug": "ucoin-28",
+    "currency": {
+      "slug": "soviet-ruble",
+      "name": "Советский рубль"
+    },
+    "denominations": [
+      {
+        "slug": "10-kopeks",
+        "name": "10 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-10-kopeks-1991/?tid=3536"
+      },
+      {
+        "slug": "50-kopeks",
+        "name": "50 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-50-kopeks-1991/?tid=3537"
+      },
+      {
+        "slug": "1-ruble",
+        "name": "1 рубль",
+        "source": "https://ru.ucoin.net/coin/ussr-1-ruble-1991/?tid=3538"
+      },
+      {
+        "slug": "5-rubles",
+        "name": "5 рублей",
+        "source": "https://ru.ucoin.net/coin/ussr-5-rubles-1991/?tid=3539"
+      },
+      {
+        "slug": "10-rubles",
+        "name": "10 рублей",
+        "source": "https://ru.ucoin.net/coin/ussr-10-rubles-1991-1992/?tid=3540"
+      }
+    ]
   }
 ]
