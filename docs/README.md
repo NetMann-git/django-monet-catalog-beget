@@ -2043,3 +2043,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 421: yugoslavia-kingdom-1918-1941
 
 Регулярные: 20; юбилейные: 0; выпуски: 35; фото: 40.
+
+## Шаг 422: russia-russian-federation-1997-2026
+
+Регулярные: 20; юбилейные: 343; выпуски: 645; фото: 726.

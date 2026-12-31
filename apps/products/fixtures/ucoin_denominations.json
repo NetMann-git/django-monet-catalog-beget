@@ -9398,5 +9398,65 @@
         "source": "https://en.ucoin.net/coin/yugoslavia-4-dukat-1931-1933/?tid=82691"
       }
     ]
+  },
+  {
+    "country_slug": "russia",
+    "period_slug": "ucoin-12",
+    "currency": {
+      "slug": "russian-ruble",
+      "name": "Российский рубль"
+    },
+    "denominations": [
+      {
+        "slug": "1-kopek",
+        "name": "1 копейка",
+        "source": "https://en.ucoin.net/coin/russia-1-kopek-1997-2026/?tid=1928"
+      },
+      {
+        "slug": "5-kopeks",
+        "name": "5 копеек",
+        "source": "https://en.ucoin.net/coin/russia-5-kopeks-1997-2026/?tid=1949"
+      },
+      {
+        "slug": "10-kopeks",
+        "name": "10 копеек",
+        "source": "https://en.ucoin.net/coin/russia-10-kopeks-2006-2026/?tid=1961"
+      },
+      {
+        "slug": "50-kopeks",
+        "name": "50 копеек",
+        "source": "https://en.ucoin.net/coin/russia-50-kopeks-2006-2026/?tid=2001"
+      },
+      {
+        "slug": "1-ruble",
+        "name": "1 рубль",
+        "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5709-0001"
+      },
+      {
+        "slug": "2-rubles",
+        "name": "2 рубля",
+        "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5710-0018"
+      },
+      {
+        "slug": "5-rubles",
+        "name": "5 рублей",
+        "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5712-0051"
+      },
+      {
+        "slug": "10-rubles",
+        "name": "10 рублей",
+        "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5714-0117"
+      },
+      {
+        "slug": "25-rubles",
+        "name": "25 рублей",
+        "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5715-0005"
+      },
+      {
+        "slug": "50-rubles",
+        "name": "50 рублей",
+        "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5716-0002"
+      }
+    ]
   }
 ]
