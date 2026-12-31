@@ -9823,5 +9823,55 @@
         "source": "https://ru.ucoin.net/coin/third_reich-10-reichspfennig-1940-1941/?tid=41375"
       }
     ]
+  },
+  {
+    "country_slug": "third_reich",
+    "period_slug": "ucoin-95",
+    "currency": {
+      "slug": "german-reichsmark",
+      "name": "Немецкая рейхсмарка"
+    },
+    "denominations": [
+      {
+        "slug": "1-reichsmark",
+        "name": "1 рейхсмарка",
+        "source": "https://ru.ucoin.net/coin/third_reich-1-reichsmark-1933-1939/?tid=12628"
+      },
+      {
+        "slug": "2-reichsmark",
+        "name": "2 рейхсмарки",
+        "source": "https://ru.ucoin.net/coin/third_reich-2-reichsmark-1933/?tid=12637"
+      },
+      {
+        "slug": "5-reichsmark",
+        "name": "5 рейхсмарок",
+        "source": "https://ru.ucoin.net/coin/third_reich-5-reichsmark-1933/?tid=12645"
+      },
+      {
+        "slug": "50-reichspfennig",
+        "name": "50 рейхспфеннигов",
+        "source": "https://ru.ucoin.net/coin/third_reich-50-reichspfennig-1935/?tid=12613"
+      },
+      {
+        "slug": "1-reichspfennig",
+        "name": "1 рейхспфенниг",
+        "source": "https://ru.ucoin.net/coin/third_reich-1-reichspfennig-1936-1940/?tid=12569"
+      },
+      {
+        "slug": "2-reichspfennig",
+        "name": "2 рейхспфеннига",
+        "source": "https://ru.ucoin.net/coin/third_reich-2-reichspfennig-1936-1940/?tid=12582"
+      },
+      {
+        "slug": "5-reichspfennig",
+        "name": "5 рейхспфеннигов",
+        "source": "https://ru.ucoin.net/coin/third_reich-5-reichspfennig-1936-1939/?tid=12587"
+      },
+      {
+        "slug": "10-reichspfennig",
+        "name": "10 рейхспфеннигов",
+        "source": "https://ru.ucoin.net/coin/third_reich-10-reichspfennig-1936-1939/?tid=12599"
+      }
+    ]
   }
 ]
