@@ -2047,3 +2047,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 422: russia-russian-federation-1997-2026
 
 Регулярные: 20; юбилейные: 343; выпуски: 645; фото: 726.
+
+## Шаг 423: russia-bank-russia-1992-1996
+
+Регулярные: 12; юбилейные: 49; выпуски: 78; фото: 122.

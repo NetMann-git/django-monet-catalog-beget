@@ -1,0 +1,3460 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 311",
+      "fields": {
+        "title": "1 рубль · 1992",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-1-ruble-1992/?tid=3509",
+        "issue_range": "1992",
+        "metal": "Сталь с латунным покрытием",
+        "composition": "сталь с латунным покрытием",
+        "weight_g": "3.3",
+        "diameter_mm": "19.45",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "двуглавый орёл, надпись «банк россии».",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "м",
+          "fields": {
+            "title": "1 рубль · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "ммд",
+          "fields": {
+            "title": "1 рубль · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "л",
+          "fields": {
+            "title": "1 рубль · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-311-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/15/97/974215/3512238_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/1-rubl-1992-mmd-974215/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-311-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/15/97/974215/3512237_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/1-rubl-1992-mmd-974215/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 303",
+      "fields": {
+        "title": "1 рубль · суверенитет России · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0001",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.80",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "собор василия блаженного, спасская башня, эмблема банка, номинал и год.",
+        "reverse_description": "памятная композиция: суверенитет России."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1992",
+            "mintage_bu": 600000,
+            "mintage_proof": 400000,
+            "mintage_note": "каталожный номер банка россии 5009-0001. пруф-лайк учтён в поле proof по годовому каталогу банка россии. uCoin указывает 700/300 тыс.; выбран официальный каталог 600/400 тыс."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-303-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0001",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-303-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0001r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 305",
+      "fields": {
+        "title": "1 рубль · Якуб Колас · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0004",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.80",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "собор василия блаженного, спасская башня, эмблема банка, номинал и год.",
+        "reverse_description": "памятная композиция: Якуб Колас."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1992",
+            "mintage_bu": 600000,
+            "mintage_proof": 400000,
+            "mintage_note": "каталожный номер банка россии 5009-0004. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-305-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0004",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-305-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0004r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 306",
+      "fields": {
+        "title": "1 рубль · Павел Нахимов · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0002",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.80",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "собор василия блаженного, спасская башня, эмблема банка, номинал и год.",
+        "reverse_description": "памятная композиция: Павел Нахимов."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1992",
+            "mintage_bu": 600000,
+            "mintage_proof": 400000,
+            "mintage_note": "каталожный номер банка россии 5009-0002. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-306-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0002",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-306-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0002r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 320",
+      "fields": {
+        "title": "1 рубль · Янка Купала · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0003",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.80",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "собор василия блаженного, спасская башня, эмблема банка, номинал и год.",
+        "reverse_description": "памятная композиция: Янка Купала."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1992",
+            "mintage_bu": 600000,
+            "mintage_proof": 400000,
+            "mintage_note": "каталожный номер банка россии 5009-0003. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-320-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0003",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-320-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0003r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 321",
+      "fields": {
+        "title": "1 рубль · Н. И. Лобачевский · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0005",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.80",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: Н. И. Лобачевский."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1992",
+            "mintage_bu": 600000,
+            "mintage_proof": 400000,
+            "mintage_note": "расхождение: карточка цб и uCoin — 600 тыс. БА; uCoin — 400 тыс. пруф-лайк; каталог цб 1992 — 150/350 тыс. приведены данные карточки и uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-321-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0005",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-321-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0005r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 319",
+      "fields": {
+        "title": "1 рубль · В. И. Вернадский · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0006",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.8",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.3",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: В. И. Вернадский."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5009-0006. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "без знака монетного двора",
+          "fields": {
+            "title": "1 рубль · 1993",
+            "mintage_proof_unknown": true,
+            "mintage_note": "известна разновидность без знака монетного двора; отдельный тираж не установлен, не прибавлять к общему тиражу."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-319-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0006",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-319-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0006r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 325",
+      "fields": {
+        "title": "1 рубль · Г. Р. Державин · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0007",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.8",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.3",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: Г. Р. Державин."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5009-0007. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-325-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0007",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-325-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0007r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 326",
+      "fields": {
+        "title": "1 рубль · К. А. Тимирязев · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0009",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.8",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.3",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: К. А. Тимирязев."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5009-0009. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-326-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0009",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-326-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0009r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 327",
+      "fields": {
+        "title": "1 рубль · В. В. Маяковский · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0008",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.8",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.3",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: В. В. Маяковский."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5009-0008. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-327-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/19/04/287419/1054847_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/do-1992/1-rubl-1993-mmd-100-letie-287419/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-327-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/19/04/287419/1054848_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/do-1992/1-rubl-1993-mmd-100-letie-287419/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 347",
+      "fields": {
+        "title": "1 рубль · А. П. Бородин · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0011",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.8",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.3",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: А. П. Бородин."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5009-0011. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-347-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0011",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-347-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0011r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "1-ruble",
+      "catalog_number": "Y# 348",
+      "fields": {
+        "title": "1 рубль · И. С. Тургенев · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5009-0010",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "12.8",
+        "diameter_mm": "31.00",
+        "thickness_mm": "2.3",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «один рубль» (дважды)",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: И. С. Тургенев."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "1 рубль · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5009-0010. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-348-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0010",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-348-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5009-0010r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 297",
+      "fields": {
+        "title": "3 рубля · международный год космоса · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0002",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "собор василия блаженного, спасская башня, эмблема банка, номинал и год.",
+        "reverse_description": "памятная композиция: международный год космоса."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1992",
+            "mintage_bu": 600000,
+            "mintage_proof": 400000,
+            "mintage_note": "каталожный номер банка россии 5011-0002. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-297-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0002",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-297-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0002r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 298",
+      "fields": {
+        "title": "3 рубля · битва на Чудском озере · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0001",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "собор василия блаженного, спасская башня, эмблема банка, номинал и год.",
+        "reverse_description": "памятная композиция: битва на Чудском озере."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1992",
+            "mintage_bu": 600000,
+            "mintage_proof": 400000,
+            "mintage_note": "каталожный номер банка россии 5011-0001. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-298-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0001",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-298-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0001r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 304",
+      "fields": {
+        "title": "3 рубля · северный конвой · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0003",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "собор василия блаженного, спасская башня, эмблема банка, номинал и год.",
+        "reverse_description": "памятная композиция: северный конвой."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1992",
+            "mintage_proof": 400000,
+            "mintage_note": "каталожный номер банка россии 5011-0003. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-304-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/96/39/493896/1761825_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/drugie/3-rublya-1992-lmd-493896/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-304-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/96/39/493896/1761826_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/drugie/3-rublya-1992-lmd-493896/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 317",
+      "fields": {
+        "title": "3 рубля · победа демократии · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0004",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "собор василия блаженного, спасская башня, эмблема банка, номинал и год.",
+        "reverse_description": "памятная композиция: победа демократии."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1992",
+            "mintage_bu": 600000,
+            "mintage_proof": 400000,
+            "mintage_note": "каталожный номер банка россии 5011-0004. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-317-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0004",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-317-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0004r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 318",
+      "fields": {
+        "title": "3 рубля · Сталинградская битва · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0005",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: Сталинградская битва."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5011-0005. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-318-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0005",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-318-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0005r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 328",
+      "fields": {
+        "title": "3 рубля · Курская дуга · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0006",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: Курская дуга."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5011-0006. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-328-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0006",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-328-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0006r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 340",
+      "fields": {
+        "title": "3 рубля · освобождение Киева · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0007",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: освобождение Киева."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5011-0007. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-340-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0007",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-340-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0007r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 341",
+      "fields": {
+        "title": "3 рубля · освобождение Ленинграда · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0008",
+        "issue_range": "1994",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "номинал, название банка, год выпуска и знак монетного двора.",
+        "reverse_description": "памятная композиция: освобождение Ленинграда."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1994",
+            "mintage_proof": 250000,
+            "mintage_note": "каталожный номер банка россии 5011-0008. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-341-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0008",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-341-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0008r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 346",
+      "fields": {
+        "title": "3 рубля · освобождение Севастополя · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0010",
+        "issue_range": "1994",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "номинал, название банка, год выпуска и знак монетного двора.",
+        "reverse_description": "памятная композиция: освобождение Севастополя."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1994",
+            "mintage_proof": 250000,
+            "mintage_note": "каталожный номер банка россии 5011-0010. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-346-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0010",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-346-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0010r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 362",
+      "fields": {
+        "title": "3 рубля · открытие второго фронта · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0011",
+        "issue_range": "1994",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "номинал, название банка, год выпуска и знак монетного двора.",
+        "reverse_description": "памятная композиция: открытие второго фронта."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1994",
+            "mintage_proof": 250000,
+            "mintage_note": "каталожный номер банка россии 5011-0011. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-362-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0011",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-362-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0011r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 365",
+      "fields": {
+        "title": "3 рубля · партизанское движение · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0009",
+        "issue_range": "1994",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "номинал, название банка, год выпуска и знак монетного двора.",
+        "reverse_description": "памятная композиция: партизанское движение."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1994",
+            "mintage_proof": 250000,
+            "mintage_note": "каталожный номер банка россии 5011-0009. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-365-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0009",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-365-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0009r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 366",
+      "fields": {
+        "title": "3 рубля · освобождение Белграда · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0012",
+        "issue_range": "1994",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.00",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "номинал, название банка, год выпуска и знак монетного двора.",
+        "reverse_description": "памятная композиция: освобождение Белграда."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1994",
+            "mintage_proof": 250000,
+            "mintage_note": "каталожный номер банка россии 5011-0012. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-366-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0012",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-366-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0012r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 378",
+      "fields": {
+        "title": "3 рубля · освобождение Варшавы · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0013",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: освобождение Варшавы."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0013. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-378-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0013",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-378-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0013r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 379",
+      "fields": {
+        "title": "3 рубля · освобождение Будапешта · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0014",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: освобождение Будапешта."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0014. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-379-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0014",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-379-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0014r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 380",
+      "fields": {
+        "title": "3 рубля · освобождение Кенигсберга · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0015",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: освобождение Кенигсберга."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0015. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-380-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0015",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-380-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0015r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 381",
+      "fields": {
+        "title": "3 рубля · освобождение Вены · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0016",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: освобождение Вены."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0016. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-381-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0016",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-381-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0016r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 382",
+      "fields": {
+        "title": "3 рубля · встреча на Эльбе · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0017",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: встреча на Эльбе."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0017. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-382-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0017",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-382-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0017r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 383",
+      "fields": {
+        "title": "3 рубля · освобождение Берлина · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0019",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: освобождение Берлина."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0019. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-383-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0019",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-383-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0019r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 384",
+      "fields": {
+        "title": "3 рубля · капитуляция Германии · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0020",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: капитуляция Германии."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0020. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-384-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0020",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-384-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0020r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 385",
+      "fields": {
+        "title": "3 рубля · освобождение Праги · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0018",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: освобождение Праги."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0018. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-385-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0018",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-385-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0018r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 386",
+      "fields": {
+        "title": "3 рубля · разгром Квантунской армии · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0021",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: разгром Квантунской армии."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0021. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-386-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0021",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-386-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0021r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "3-rubles",
+      "catalog_number": "Y# 387",
+      "fields": {
+        "title": "3 рубля · капитуляция Японии · 1995",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0022",
+        "issue_range": "1995",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "14.35",
+        "diameter_mm": "33.0",
+        "thickness_mm": "2.30",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «три рубля» (дважды)",
+        "obverse_description": "сенатский дворец и спасская башня, название банка, номинал и год.",
+        "reverse_description": "памятная композиция: капитуляция Японии."
+      },
+      "issues": [
+        {
+          "year": 1995,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "3 рубля · 1995",
+            "mintage_proof": 200000,
+            "mintage_note": "каталожный номер банка россии 5011-0022. качество пруф-лайк."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-387-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0022",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-387-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5011-0022r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "5-rubles",
+      "catalog_number": "Y# 312",
+      "fields": {
+        "title": "5 рублей · 1992",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-5-rubles-1992/?tid=3510",
+        "issue_range": "1992",
+        "metal": "Сталь с латунным покрытием",
+        "composition": "сталь с латунным покрытием",
+        "weight_g": "4.1",
+        "diameter_mm": "21.9",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "двуглавый орёл, надпись «банк россии».",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "м",
+          "fields": {
+            "title": "5 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "ммд",
+          "fields": {
+            "title": "5 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "л",
+          "fields": {
+            "title": "5 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-312-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/69/70/112869/337928_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/5-rublej-1992-mmd-112869/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-312-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/69/70/112869/337927_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/5-rublej-1992-mmd-112869/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "5-rubles",
+      "catalog_number": "Y# 322",
+      "fields": {
+        "title": "5 рублей · мавзолей-мечеть Ахмеда Ясави · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5012-0001",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "19.80",
+        "diameter_mm": "35.00",
+        "thickness_mm": "2.60",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «пять рублей» (дважды)",
+        "obverse_description": "номинал, колос и дубовая ветвь; надписи «казакстан» и «банк россии», 1992.",
+        "reverse_description": "памятная композиция: мавзолей-мечеть Ахмеда Ясави."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "5 рублей · 1992",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5012-0001. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-322-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5012-0001",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-322-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5012-0001r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "5-rubles",
+      "catalog_number": "Y# 324",
+      "fields": {
+        "title": "5 рублей · Троице-Сергиева лавра · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5012-0002",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "19.8",
+        "diameter_mm": "35.00",
+        "thickness_mm": "2.8",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «пять рублей» (дважды)",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: Троице-Сергиева лавра."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "5 рублей · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5012-0002. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-324-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5012-0002",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-324-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5012-0002r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "5-rubles",
+      "catalog_number": "Y# 339",
+      "fields": {
+        "title": "5 рублей · древний Мерв · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5012-0003",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "мельхиор",
+        "weight_g": "19.8",
+        "diameter_mm": "35.00",
+        "thickness_mm": "2.8",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Надпись: «пять рублей» (дважды)",
+        "obverse_description": "номинал, растительные ветви, надписи «туркменистан» и «банк россии», 1993.",
+        "reverse_description": "памятная композиция: древний Мерв."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "5 рублей · 1993",
+            "mintage_bu": 150000,
+            "mintage_proof": 350000,
+            "mintage_note": "каталожный номер банка россии 5012-0003. пруф-лайк учтён в поле proof по годовому каталогу банка россии."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-339-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5012-0003",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-339-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5012-0003r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "10-rubles",
+      "catalog_number": "Y# 313",
+      "fields": {
+        "title": "10 рублей · 1992–1993 · медно-никелевая",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-10-rubles-1992-1993/?tid=3511",
+        "issue_range": "1992–1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "weight_g": "3.75",
+        "diameter_mm": "21",
+        "thickness_mm": "1.45",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "рубчатый (1992), гладкий (1993)",
+        "obverse_description": "двуглавый орёл, надпись «банк россии».",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin.",
+            "edge": "рубчатый"
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin.",
+            "edge": "рубчатый"
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "гладкий гурт",
+          "fields": {
+            "title": "10 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin.",
+            "edge": "гладкий"
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "гладкий гурт",
+          "fields": {
+            "title": "10 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin.",
+            "edge": "гладкий"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-313-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/36/82/578236/2043213_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/10-rublej-1992-lmd-578236/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-313-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/36/82/578236/2043214_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/10-rublej-1992-lmd-578236/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "10-rubles",
+      "catalog_number": "Y# 313a",
+      "fields": {
+        "title": "10 рублей · 1992–1993 · стальная",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-10-rubles-1992-1993/?tid=3512",
+        "issue_range": "1992–1993",
+        "metal": "Сталь с медно-никелевым покрытием",
+        "composition": "сталь с медно-никелевым покрытием",
+        "weight_g": "3.5",
+        "diameter_mm": "21.1",
+        "thickness_mm": "1.45",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "двуглавый орёл, надпись «банк россии».",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-313a-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/06/42/3906/279913_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/10-rublej-1993-mmd-3906/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-313a-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/06/42/3906/279912_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/10-rublej-1993-mmd-3906/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "10-rubles",
+      "catalog_number": "Y# 307",
+      "fields": {
+        "title": "10 рублей · краснозобая казарка · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5514-0002",
+        "issue_range": "1992",
+        "metal": "Биметалл",
+        "composition": "кольцо — нейзильбер, центр — латунь",
+        "weight_g": "6.25",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "номинал, название банка, год выпуска и знак монетного двора.",
+        "reverse_description": "памятная композиция: краснозобая казарка."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1992",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5514-0002."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-307-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5514-0002",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-307-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5514-0002r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "10-rubles",
+      "catalog_number": "Y# 308",
+      "fields": {
+        "title": "10 рублей · амурский тигр · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5514-0001",
+        "issue_range": "1992",
+        "metal": "Биметалл",
+        "composition": "кольцо — нейзильбер, центр — латунь",
+        "weight_g": "6.25",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "номинал, название банка, год выпуска и знак монетного двора.",
+        "reverse_description": "памятная композиция: амурский тигр."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1992",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5514-0001."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-308-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5514-0001",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-308-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5514-0001r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "10-rubles",
+      "catalog_number": "Y# 309",
+      "fields": {
+        "title": "10 рублей · среднеазиатская кобра · 1992",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5514-0003",
+        "issue_range": "1992",
+        "metal": "Биметалл",
+        "composition": "кольцо — нейзильбер, центр — латунь",
+        "weight_g": "6.25",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "номинал, название банка, год выпуска и знак монетного двора.",
+        "reverse_description": "памятная композиция: среднеазиатская кобра."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "10 рублей · 1992",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5514-0003."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-309-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5514-0003",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-309-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5514-0003r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "20-rubles",
+      "catalog_number": "Y# 314",
+      "fields": {
+        "title": "20 рублей · 1992",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-20-rubles-1992/?tid=3513",
+        "issue_range": "1992",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "weight_g": "5.25",
+        "diameter_mm": "24",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, надпись «банк россии».",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "20 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "20 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-314-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/14/95/94814/273236_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/20-rublej-1992-mmd-94814/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-314-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/14/95/94814/273235_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/20-rublej-1992-mmd-94814/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "20-rubles",
+      "catalog_number": "UC# 999",
+      "fields": {
+        "title": "20 рублей · 1993 · медно-никелевая",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-20-rubles-1993/?tid=55566",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "weight_g": "5",
+        "diameter_mm": "24.2",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "гладкий (ммд), прерывисто-рубчатый (лмд)",
+        "obverse_description": "двуглавый орёл, надпись «банк россии».",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "гладкий гурт",
+          "fields": {
+            "title": "20 рублей · 1993",
+            "mintage_bu_unknown": true,
+            "mintage_note": "редкая немагнитная разновидность; отдельный тираж не установлен; особенности гурта по monetnik.",
+            "edge": "гладкий"
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "прерывисто-рубчатый гурт",
+          "fields": {
+            "title": "20 рублей · 1993",
+            "mintage_bu_unknown": true,
+            "mintage_note": "редкая немагнитная разновидность; отдельный тираж не установлен; особенности гурта по monetnik.",
+            "edge": "рубчатый с гладкими участками"
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/uc-999-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/65/64/719365/2547512_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/20-rublej-1993-mmd-719365/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/uc-999-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/65/64/719365/2547510_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/20-rublej-1993-mmd-719365/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "20-rubles",
+      "catalog_number": "Y# 314a",
+      "fields": {
+        "title": "20 рублей · 1993 · стальная",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-20-rubles-1993/?tid=3514",
+        "issue_range": "1993",
+        "metal": "Сталь с медно-никелевым покрытием",
+        "composition": "сталь с медно-никелевым покрытием",
+        "weight_g": "5",
+        "diameter_mm": "24.2",
+        "thickness_mm": "1.6",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "двуглавый орёл, надпись «банк россии».",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "20 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-314a-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/69/88/55369/157814_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/20-rublej-1993-mmd-55369/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-314a-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/69/88/55369/157813_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/20-rublej-1993-mmd-55369/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 315",
+      "fields": {
+        "title": "50 рублей · 1992",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-50-rubles-1992/?tid=3515",
+        "issue_range": "1992",
+        "metal": "Би-металл: центр - алюминиевая бронза, кольцо - медно-никелевый сплав",
+        "composition": "би-металл: центр - алюминиевая бронза, кольцо - медно-никелевый сплав",
+        "weight_g": "6.25",
+        "diameter_mm": "25",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, надпись «банк россии», обозначение номинала прописью.",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-315-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/20/25/976720/3515001_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/50-rublej-1992-lmd-976720/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-315-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/20/25/976720/3515000_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/50-rublej-1992-lmd-976720/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 329.1",
+      "fields": {
+        "title": "50 рублей · 1993 · бронзовая",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-50-rubles-1993/?tid=3516",
+        "issue_range": "1993",
+        "metal": "Алюминиевая бронза",
+        "composition": "алюминиевая бронза",
+        "weight_g": "6.3",
+        "diameter_mm": "25",
+        "thickness_mm": "2",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, надпись «банк россии», обозначение номинала прописью.",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-329-1-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/98/41/95898/276970_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/50-rublej-1993-lmd-95898/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-329-1-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/98/41/95898/276969_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/50-rublej-1993-lmd-95898/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 329.2",
+      "fields": {
+        "title": "50 рублей · 1993 · стальная",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-50-rubles-1993/?tid=42019",
+        "issue_range": "1993",
+        "metal": "Сталь с латунным покрытием",
+        "composition": "сталь с латунным покрытием",
+        "weight_g": "5.3",
+        "diameter_mm": "25",
+        "thickness_mm": "1.8",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "obverse_description": "двуглавый орёл, надпись «банк россии», обозначение номинала прописью.",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "монеты датированы 1993 г.; фактическая чеканка стального варианта — 1995 г. тираж не опубликован."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "монеты датированы 1993 г.; фактическая чеканка стального варианта — 1995 г. тираж не опубликован."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-329-2-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/13/40/974213/3509264_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/50-rublej-1993-mmd-974213/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-329-2-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/13/40/974213/3509263_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/50-rublej-1993-mmd-974213/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 330",
+      "fields": {
+        "title": "50 рублей · гималайский медведь · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0001",
+        "issue_range": "1993",
+        "metal": "Биметалл",
+        "composition": "кольцо — нейзильбер, центр — латунь",
+        "weight_g": "6.25",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: гималайский медведь."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1993",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0001."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-330-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/83/78/296083/1085060_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-296083/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-330-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/83/78/296083/1085061_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-296083/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 331",
+      "fields": {
+        "title": "50 рублей · туркменский эублефар · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0004",
+        "issue_range": "1993",
+        "metal": "Биметалл",
+        "composition": "кольцо — нейзильбер, центр — латунь",
+        "weight_g": "6.25",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: туркменский эублефар."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1993",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0004."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-331-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/57/24/613157/2161032_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-613157/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-331-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/57/24/613157/2161031_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-613157/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 332",
+      "fields": {
+        "title": "50 рублей · кавказский тетерев · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0003",
+        "issue_range": "1993",
+        "metal": "Биметалл",
+        "composition": "кольцо — нейзильбер, центр — латунь",
+        "weight_g": "6.25",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: кавказский тетерев."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1993",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0003."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-332-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/61/66/613161/2161040_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-613161/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-332-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/61/66/613161/2161039_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-613161/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 333",
+      "fields": {
+        "title": "50 рублей · дальневосточный аист · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0002",
+        "issue_range": "1993",
+        "metal": "Биметалл",
+        "composition": "кольцо — нейзильбер, центр — латунь",
+        "weight_g": "6.25",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: дальневосточный аист."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1993",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0002."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-333-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/61/27/886361/3130413_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-886361/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-333-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/61/27/886361/3130412_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-886361/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 334",
+      "fields": {
+        "title": "50 рублей · черноморская афалина · 1993",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0005",
+        "issue_range": "1993",
+        "metal": "Биметалл",
+        "composition": "кольцо — нейзильбер, центр — латунь",
+        "weight_g": "6.25",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.75",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: черноморская афалина."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1993",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0005."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-334-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/94/02/551294/1964436_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-551294/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-334-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/94/02/551294/1964437_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/jubilejnye/krasnaya-kniga/50-rublej-1993-lmd-551294/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 367",
+      "fields": {
+        "title": "50 рублей · песчаный слепыш · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0008",
+        "issue_range": "1994",
+        "metal": "Биметалл",
+        "composition": "кольцо — медно-никелевый сплав, центр — латунь",
+        "weight_g": "6.1",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: песчаный слепыш."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1994",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0008. состав и гурт уточнены по Escande и uCoin; карточка цб указывает обратный порядок металлов и 252 рифления."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-367-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0008",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-367-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0008r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 368",
+      "fields": {
+        "title": "50 рублей · зубр · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0007",
+        "issue_range": "1994",
+        "metal": "Биметалл",
+        "composition": "кольцо — медно-никелевый сплав, центр — латунь",
+        "weight_g": "6.1",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: зубр."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1994",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0007. состав и гурт уточнены по Escande и uCoin; карточка цб указывает обратный порядок металлов и 252 рифления."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-368-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0007",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-368-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0007r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 369",
+      "fields": {
+        "title": "50 рублей · джейран · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0006",
+        "issue_range": "1994",
+        "metal": "Биметалл",
+        "composition": "кольцо — медно-никелевый сплав, центр — латунь",
+        "weight_g": "6.1",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: джейран."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1994",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0006. состав и гурт уточнены по Escande и uCoin; карточка цб указывает обратный порядок металлов и 252 рифления."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-369-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0006",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-369-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0006r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 370",
+      "fields": {
+        "title": "50 рублей · сапсан · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0009",
+        "issue_range": "1994",
+        "metal": "Биметалл",
+        "composition": "кольцо — медно-никелевый сплав, центр — латунь",
+        "weight_g": "6.1",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: сапсан."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1994",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0009. состав и гурт уточнены по Escande и uCoin; карточка цб указывает обратный порядок металлов и 252 рифления."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-370-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0009",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-370-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0009r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "50-rubles",
+      "catalog_number": "Y# 371",
+      "fields": {
+        "title": "50 рублей · фламинго · 1994",
+        "category": "2",
+        "source_url": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5516-0010",
+        "issue_range": "1994",
+        "metal": "Биметалл",
+        "composition": "кольцо — медно-никелевый сплав, центр — латунь",
+        "weight_g": "6.1",
+        "diameter_mm": "25.00",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, обозначение номинала, название банка и год.",
+        "reverse_description": "памятная композиция: фламинго."
+      },
+      "issues": [
+        {
+          "year": 1994,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "50 рублей · 1994",
+            "mintage_unc": 300000,
+            "mintage_note": "каталожный номер банка россии 5516-0010. состав и гурт уточнены по Escande и uCoin; карточка цб указывает обратный порядок металлов и 252 рифления."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-371-obverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0010",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-371-reverse.jpg",
+          "source": "https://www.cbr.ru/dzi/?tilesources=5516-0010r",
+          "credit": "банк россии",
+          "terms": "условия банка россии: указание источника.",
+          "terms_url": "https://www.cbr.ru/About/",
+          "note": "официальное изображение; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "100-rubles",
+      "catalog_number": "Y# 316",
+      "fields": {
+        "title": "100 рублей · 1992",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-100-rubles-1992/?tid=3517",
+        "issue_range": "1992",
+        "metal": "Би-металл: центр - медно-никелевый сплав, кольцо - алюминиевая бронза",
+        "composition": "би-металл: центр - медно-никелевый сплав, кольцо - алюминиевая бронза",
+        "weight_g": "6.3",
+        "diameter_mm": "25",
+        "thickness_mm": "1.95",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, надпись «банк россии», обозначение номинала прописью.",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1992,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "100 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1992,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "100 рублей · 1992",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-316-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/85/27/307385/1121956_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/100-rublej-1992-mmd-307385/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-316-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/85/27/307385/1121957_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/100-rublej-1992-mmd-307385/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    },
+    {
+      "country": "russia",
+      "period": "ucoin-27",
+      "currency": "russian-ruble",
+      "denomination": "100-rubles",
+      "catalog_number": "Y# 338",
+      "fields": {
+        "title": "100 рублей · 1993",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/russia-100-rubles-1993/?tid=3518",
+        "issue_range": "1993",
+        "metal": "Медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "weight_g": "7.3",
+        "diameter_mm": "27",
+        "thickness_mm": "1.9",
+        "shape": "Круглая",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый с гладкими участками",
+        "obverse_description": "двуглавый орёл, надпись «банк россии», обозначение номинала прописью.",
+        "reverse_description": "номинал, растительный орнамент, год и знак монетного двора."
+      },
+      "issues": [
+        {
+          "year": 1993,
+          "mint": "москва",
+          "variety": "",
+          "fields": {
+            "title": "100 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        },
+        {
+          "year": 1993,
+          "mint": "санкт-петербург",
+          "variety": "",
+          "fields": {
+            "title": "100 рублей · 1993",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true,
+            "mintage_note": "тираж по монетному двору и качеству не опубликован; разновидность по uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-338-obverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/17/11/974017/3508693_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/100-rublej-1993-mmd-974017/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        },
+        "reverse": {
+          "path": "coins/russia/bank-russia-1992-1996/y-338-reverse.jpg",
+          "source": "https://cdn.monetnik.ru/storage/market-lot/17/11/974017/3508692_big.jpg",
+          "credit": "monetnik.ru",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/rossii/hodyachka/do-denominacii/100-rublej-1993-mmd-974017/",
+          "note": "оригинальная фотография; без искусственного увеличения."
+        }
+      }
+    }
+  ]
+}

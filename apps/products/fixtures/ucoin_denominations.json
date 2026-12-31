@@ -9458,5 +9458,50 @@
         "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5716-0002"
       }
     ]
+  },
+  {
+    "country_slug": "russia",
+    "period_slug": "ucoin-27",
+    "currency": {
+      "slug": "russian-ruble",
+      "name": "Российский рубль"
+    },
+    "denominations": [
+      {
+        "slug": "1-ruble",
+        "name": "1 рубль",
+        "source": "https://ru.ucoin.net/coin/russia-1-ruble-1992/?tid=3509"
+      },
+      {
+        "slug": "3-rubles",
+        "name": "3 рубля",
+        "source": "https://www.cbr.ru/cash_circulation/memorable_coins/coins_base/ShowCoins/?cat_num=5011-0002"
+      },
+      {
+        "slug": "5-rubles",
+        "name": "5 рублей",
+        "source": "https://ru.ucoin.net/coin/russia-5-rubles-1992/?tid=3510"
+      },
+      {
+        "slug": "10-rubles",
+        "name": "10 рублей",
+        "source": "https://ru.ucoin.net/coin/russia-10-rubles-1992-1993/?tid=3511"
+      },
+      {
+        "slug": "20-rubles",
+        "name": "20 рублей",
+        "source": "https://ru.ucoin.net/coin/russia-20-rubles-1992/?tid=3513"
+      },
+      {
+        "slug": "50-rubles",
+        "name": "50 рублей",
+        "source": "https://ru.ucoin.net/coin/russia-50-rubles-1992/?tid=3515"
+      },
+      {
+        "slug": "100-rubles",
+        "name": "100 рублей",
+        "source": "https://ru.ucoin.net/coin/russia-100-rubles-1992/?tid=3517"
+      }
+    ]
   }
 ]
