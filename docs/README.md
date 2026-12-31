@@ -2035,3 +2035,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 419: yugoslavia-socialist-1945-1992
 
 Регулярные: 47; юбилейные: 12; выпуски: 175; фото: 118.
+
+## Шаг 420: serbia-german-occupation-1941-1945
+
+Регулярные: 4; юбилейные: 0; выпуски: 4; фото: 8.

@@ -9303,5 +9303,35 @@
         "source": "https://en.numista.com/17435"
       }
     ]
+  },
+  {
+    "country_slug": "serbia",
+    "period_slug": "ucoin-398",
+    "currency": {
+      "slug": "serbian-dinar",
+      "name": "Сербский динар"
+    },
+    "denominations": [
+      {
+        "slug": "50-para",
+        "name": "50 пара",
+        "source": "https://en.ucoin.net/coin/serbia-50-para-1942/?tid=50758"
+      },
+      {
+        "slug": "1-dinar",
+        "name": "1 динар",
+        "source": "https://en.ucoin.net/coin/serbia-1-dinar-1942/?tid=50755"
+      },
+      {
+        "slug": "2-dinara",
+        "name": "2 динара",
+        "source": "https://en.ucoin.net/coin/serbia-2-dinara-1942/?tid=50756"
+      },
+      {
+        "slug": "10-dinara",
+        "name": "10 динаров",
+        "source": "https://en.ucoin.net/coin/serbia-10-dinara-1943/?tid=50757"
+      }
+    ]
   }
 ]
