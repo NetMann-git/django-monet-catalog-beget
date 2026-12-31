@@ -9663,5 +9663,45 @@
         "source": "https://ru.ucoin.net/coin/ussr-1-ruble-1924/?tid=8703"
       }
     ]
+  },
+  {
+    "country_slug": "ussr",
+    "period_slug": "ucoin-65",
+    "currency": {
+      "slug": "soviet-ruble",
+      "name": "Советский рубль"
+    },
+    "denominations": [
+      {
+        "slug": "10-kopeks",
+        "name": "10 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-10-kopeks-1921-1923/?tid=8921"
+      },
+      {
+        "slug": "15-kopeks",
+        "name": "15 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-15-kopeks-1921-1923/?tid=8924"
+      },
+      {
+        "slug": "20-kopeks",
+        "name": "20 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-20-kopeks-1921-1923/?tid=8927"
+      },
+      {
+        "slug": "50-kopeks",
+        "name": "50 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-50-kopeks-1921-1922/?tid=8930"
+      },
+      {
+        "slug": "1-ruble",
+        "name": "1 рубль",
+        "source": "https://ru.ucoin.net/coin/ussr-1-ruble-1921-1922/?tid=8932"
+      },
+      {
+        "slug": "1-chervonets",
+        "name": "1 червонец",
+        "source": "https://ru.ucoin.net/coin/ussr-1-chervonets-1923/?tid=8934"
+      }
+    ]
   }
 ]
