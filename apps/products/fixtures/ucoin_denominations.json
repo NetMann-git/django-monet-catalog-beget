@@ -9603,5 +9603,65 @@
         "source": "https://ru.ucoin.net/coin/ussr-5-kopeks-1961-1991/?tid=3907"
       }
     ]
+  },
+  {
+    "country_slug": "ussr",
+    "period_slug": "ucoin-64",
+    "currency": {
+      "slug": "soviet-ruble",
+      "name": "Советский рубль"
+    },
+    "denominations": [
+      {
+        "slug": "1-2-kopek",
+        "name": "½ копейки",
+        "source": "https://ru.ucoin.net/coin/ussr-1-2-kopek-1925-1928/?tid=8690"
+      },
+      {
+        "slug": "1-kopek",
+        "name": "1 копейка",
+        "source": "https://ru.ucoin.net/coin/ussr-1-kopek-1924-1925/?tid=8693"
+      },
+      {
+        "slug": "2-kopeks",
+        "name": "2 копейки",
+        "source": "https://ru.ucoin.net/coin/ussr-2-kopeks-1924-1925/?tid=8695"
+      },
+      {
+        "slug": "3-kopeks",
+        "name": "3 копейки",
+        "source": "https://ru.ucoin.net/coin/ussr-3-kopeks-1924/?tid=8697"
+      },
+      {
+        "slug": "5-kopeks",
+        "name": "5 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-5-kopeks-1924/?tid=8698"
+      },
+      {
+        "slug": "10-kopeks",
+        "name": "10 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-10-kopeks-1924-1931/?tid=8818"
+      },
+      {
+        "slug": "15-kopeks",
+        "name": "15 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-15-kopeks-1924-1931/?tid=8850"
+      },
+      {
+        "slug": "20-kopeks",
+        "name": "20 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-20-kopeks-1924-1931/?tid=8889"
+      },
+      {
+        "slug": "1-poltinnik",
+        "name": "1 полтинник",
+        "source": "https://ru.ucoin.net/coin/ussr-1-poltinnik-1924-1927/?tid=8699"
+      },
+      {
+        "slug": "1-ruble",
+        "name": "1 рубль",
+        "source": "https://ru.ucoin.net/coin/ussr-1-ruble-1924/?tid=8703"
+      }
+    ]
   }
 ]
