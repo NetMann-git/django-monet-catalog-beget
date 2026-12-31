@@ -11,6 +11,7 @@ from .coin_collection import attach_type_collection, type_collection_action, wit
 from .coin_denominations import denomination_name_order, denomination_value
 from .coin_flags import COUNTRY_FLAGS
 from .coin_periods import period_order
+from . import shared_periods as shared
 from .coin_photos import COMBINED_PHOTO_SIDE, coin_face_cover, coin_photos
 from .models import CoinIssue, CoinType, Continent, Country, Period
 
@@ -23,7 +24,11 @@ def catalog_period_counts(coins):
     }
 
 
-def catalog_country_groups(include_counts=False, period_counts=None, filtered=False):
+def catalog_country_groups(include_counts=False, period_counts=None, filtered=False, coins=None):
+    mapping = shared.links()
+    cache = {}
+    if coins is None:
+        coins = CoinType.objects.all()
     continents = list(Continent.objects.all())
     countries = Country.objects.prefetch_related("periods")
     if include_counts and period_counts is None:
@@ -33,16 +38,21 @@ def catalog_country_groups(include_counts=False, period_counts=None, filtered=Fa
     for country in sorted(countries, key=lambda item: (
         item.name.casefold().replace("ё", "е"), item.name.casefold(), item.pk,
     )):
-        country.catalog_periods = sorted(country.periods.all(), key=period_order)
+        aliases = mapping.get(country.slug, {})
+        periods = {p.slug:p for p in country.periods.all()}
+        for slug,link in aliases.items():
+            if slug not in periods:
+                periods[slug] = link.display(country,slug)
+        country.catalog_periods = sorted(periods.values(), key=period_order)
         if period_counts is not None:
+            for period in country.catalog_periods:
+                link = aliases.get(period.slug)
+                period.coin_count = (shared.shared_count(link,period_counts,coins,cache)
+                                     if link else period_counts.get(period.pk,0))
             if filtered:
-                country.catalog_periods = [
-                    period for period in country.catalog_periods if period.pk in period_counts
-                ]
+                country.catalog_periods = [p for p in country.catalog_periods if p.coin_count]
                 if not country.catalog_periods:
                     continue
-            for period in country.catalog_periods:
-                period.coin_count = period_counts.get(period.pk, 0)
             country.coin_count = sum(period.coin_count for period in country.catalog_periods)
         country.flag_code = COUNTRY_FLAGS.get(country.slug)
         grouped.get(country.continent_id, unassigned).append(country)
@@ -107,7 +117,7 @@ def directory_filters(params):
 def index(request):
     coins, filters, filtered = directory_filters(request.GET)
     period_counts = catalog_period_counts(coins)
-    groups, unassigned = catalog_country_groups(period_counts=period_counts, filtered=filtered)
+    groups, unassigned = catalog_country_groups(period_counts=period_counts, filtered=filtered, coins=coins)
     return render(request, "coins/index.html", {
         "groups": groups,
         "unassigned": unassigned,
@@ -165,16 +175,25 @@ def search_denomination_order(coin, descending):
 
 
 def period_detail(request, country_slug, period_slug):
-    period = get_object_or_404(
-        Period.objects.select_related("country__continent").prefetch_related("currency_systems__denominations"),
-        country__slug=country_slug,
-        slug=period_slug,
-    )
-    coin_types = CoinType.objects.filter(denomination__currency_system__period=period)
+    link = shared.links(period_slug).get(country_slug,{}).get(period_slug)
+    periods = Period.objects.select_related("country__continent").prefetch_related("currency_systems__denominations")
+    if link:
+        source = get_object_or_404(periods,pk=link.source)
+        if link.local:
+            period = get_object_or_404(Period.objects.select_related("country__continent"),pk=link.local)
+        else:
+            country = get_object_or_404(Country.objects.select_related("continent"),slug=country_slug)
+            period = link.display(country,period_slug)
+    else:
+        source = period = get_object_or_404(periods,country__slug=country_slug,slug=period_slug)
+    base_types = CoinType.objects.filter(denomination__currency_system__period=source)
     period_issues = CoinIssue.objects.filter(
-        coin_type__denomination__currency_system__period=period,
-        year__isnull=False,
+        coin_type__denomination__currency_system__period=source, year__isnull=False,
     )
+    if link and link.window:
+        base_types = base_types.filter(link.condition())
+        period_issues = period_issues.filter(year__range=link.window)
+    coin_types = base_types
     issue_years = list(period_issues.order_by("-year").values_list("year", flat=True).distinct())
     year_options = {str(year): year for year in issue_years}
     year = year_options.get(request.GET.get("year", ""))
@@ -190,7 +209,7 @@ def period_detail(request, country_slug, period_slug):
             issues = issues.filter(year__lte=year_to)
         coin_types = coin_types.filter(pk__in=issues.order_by().values("coin_type_id"))
 
-    metals = list(CoinType.objects.filter(denomination__currency_system__period=period)
+    metals = list(base_types
                   .exclude(metal="").order_by("metal").values_list("metal", flat=True).distinct())
     metal = request.GET.get("metal", "")
     if metal in metals:
@@ -225,7 +244,13 @@ def period_detail(request, country_slug, period_slug):
     if sort not in {"asc", "desc", "year-asc", "year-desc"}:
         sort = "asc"
     denomination_id = request.GET.get("denomination", "")
-    currencies = period.currency_systems.all()
+    currencies = source.currency_systems.all()
+    if link:
+        from django.db.models import Prefetch
+        from .models import Denomination
+        visible = Denomination.objects.filter(pk__in=base_types.order_by().values('denomination_id'))
+        currencies = (source.currency_systems.filter(pk__in=visible.order_by().values('currency_system_id'))
+                      .prefetch_related(None).prefetch_related(Prefetch('denominations',queryset=visible)))
     denomination_options = [
         denomination for currency in currencies for denomination in currency.denominations.all()
     ]
@@ -251,7 +276,7 @@ def period_detail(request, country_slug, period_slug):
     page = Paginator(visible_types, 6).get_page(
         request.GET.get("page")
     )
-    cards = [{"coin": coin, "photos": coin_face_cover(coin, period)} for coin in page]
+    cards = [{"coin": coin, "photos": coin_face_cover(coin, source)} for coin in page]
     page_filters = request.GET.copy()
     page_filters.pop("page", None)
     tab_filters = page_filters.copy()
@@ -388,10 +413,19 @@ def catalog_filters(params):
         })
         return value
 
+    mapping = shared.links()
+    windows = {}
+    aliases = {}
     for name, label, field, title_field in COIN_FILTER_HIERARCHY:
-        if name == "period":
+        if name == "country":
+            options = shared.country_options(mapping)
+        elif name == "period":
             period_ids = coins.order_by().values(field).distinct()
             periods = Period.objects.filter(pk__in=period_ids).only("name", "catalog_years")
+            for period in periods:
+                link = aliases.get(period.pk)
+                if link:
+                    period.catalog_years = link.entry['years']
             options = (
                 (period.pk, f"{period.name} · {period.catalog_years}" if period.catalog_years else period.name)
                 for period in sorted(periods, key=period_order)
@@ -415,9 +449,17 @@ def catalog_filters(params):
             options = coins.order_by(title_field, field).values_list(field, title_field).distinct()
         value = add_filter(name, label, options)
         if value is not None:
-            coins = coins.filter(**{field: value})
+            if name == "country":
+                scope,windows = shared.country_scope(value,mapping)
+                aliases = {link.source:link for link in mapping.get(value,{}).values()}
+                coins = coins.filter(scope)
+            else:
+                coins = coins.filter(**{field: value})
 
     years = CoinIssue.objects.filter(coin_type__in=coins, year__isnull=False)
+    for source_id,window in windows.items():
+        years = years.exclude(Q(coin_type__denomination__currency_system__period_id=source_id)
+                              & ~Q(year__range=window))
     year_options = years.order_by("-year").values_list("year", flat=True).distinct()
     year = add_filter("year", "Год выпуска", ((year, str(year)) for year in year_options))
     if year is not None:

@@ -1,7 +1,7 @@
 <ul class="coin-sidebar__periods">
   {% for period in country.catalog_periods %}
     <li>
-      <a href="{% url 'coin_period' country.slug period.slug %}"{% if period.pk == current_period.pk %} aria-current="page"{% endif %}>
+      <a href="{% url 'coin_period' country.slug period.slug %}"{% if country.pk == current_period.country_id and period.pk == current_period.pk %} aria-current="page"{% endif %}>
         <span>{{ period.name }}{% if period.catalog_years %}<small>{{ period.catalog_years }}</small>{% endif %}</span>
         <span class="coin-sidebar__count"><span class="coin-home__sr">Типов монет: </span>{{ period.coin_count }}</span>
       </a>
