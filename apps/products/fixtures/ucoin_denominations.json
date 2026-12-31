@@ -9158,5 +9158,75 @@
         "source": "https://ru.ucoin.net/catalog/?country=liechtenstein&period=609"
       }
     ]
+  },
+  {
+    "country_slug": "yugoslavia",
+    "period_slug": "ucoin-124",
+    "currency": {
+      "slug": "yugoslav-dinar",
+      "name": "Югославский динар"
+    },
+    "denominations": [
+      {
+        "slug": "1-para",
+        "name": "1 пара",
+        "source": "https://en.ucoin.net/coin/yugoslavia-1-para-1994/?tid=16112"
+      },
+      {
+        "slug": "5-para",
+        "name": "5 пара",
+        "source": "https://ru.ucoin.net/coin/yugoslavia-5-para-1996/?tid=16115"
+      },
+      {
+        "slug": "10-para",
+        "name": "10 пара",
+        "source": "https://en.ucoin.net/coin/yugoslavia-10-para-1996-1998/?tid=16118"
+      },
+      {
+        "slug": "50-para",
+        "name": "50 пара",
+        "source": "https://en.ucoin.net/coin/yugoslavia-50-para-2000/?tid=16127"
+      },
+      {
+        "slug": "1-dinar",
+        "name": "1 динар",
+        "source": "https://ru.ucoin.net/coin/yugoslavia-1-dinar-2000-2002/?tid=16132"
+      },
+      {
+        "slug": "1-novi-dinar",
+        "name": "1 новый динар",
+        "source": "https://en.ucoin.net/coin/yugoslavia-1-novi-dinar-1996-1999/?tid=16130"
+      },
+      {
+        "slug": "2-dinara",
+        "name": "2 динара",
+        "source": "https://ru.ucoin.net/coin/yugoslavia-2-dinara-2000-2002/?tid=16134"
+      },
+      {
+        "slug": "5-dinara",
+        "name": "5 динаров",
+        "source": "https://en.ucoin.net/coin/yugoslavia-5-dinara-2000-2002/?tid=16136"
+      },
+      {
+        "slug": "10-dinara",
+        "name": "10 динаров",
+        "source": "https://ru.ucoin.net/coin/yugoslavia-10-dinara-1993/?tid=16146"
+      },
+      {
+        "slug": "50-dinara",
+        "name": "50 динаров",
+        "source": "https://ru.ucoin.net/coin/yugoslavia-50-dinara-1993/?tid=16147"
+      },
+      {
+        "slug": "100-dinara",
+        "name": "100 динаров",
+        "source": "https://en.ucoin.net/coin/yugoslavia-100-dinara-1993/?tid=16148"
+      },
+      {
+        "slug": "500-dinara",
+        "name": "500 динаров",
+        "source": "https://ru.ucoin.net/coin/yugoslavia-500-dinara-1993/?tid=16149"
+      }
+    ]
   }
 ]

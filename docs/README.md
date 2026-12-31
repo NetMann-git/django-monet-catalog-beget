@@ -2011,3 +2011,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 416: liechtenstein-franc-1924-2024
 
 Регулярные: 8; юбилейные: 0; выпуски: 8; фото: 16.
+
+## Шаг 417: yugoslavia-federal-republic-1992-2003
+
+Регулярные: 28; юбилейные: 0; выпуски: 39; фото: 56.
