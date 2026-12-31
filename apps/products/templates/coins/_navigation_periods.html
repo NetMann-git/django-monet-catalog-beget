@@ -1,8 +1,13 @@
 <ul class="coin-sidebar__periods">
   {% for period in country.catalog_periods %}
     <li>
+      {% if country.slug == "eu" %}
+      <a href="{% url 'coin_period' period.country.slug period.slug %}"{% if period.pk == current_period.pk %} aria-current="page"{% endif %}>
+        <span>{{ period.country.name }}{% if period.catalog_years %}<small>{{ period.catalog_years }}</small>{% endif %}</span>
+      {% else %}
       <a href="{% url 'coin_period' country.slug period.slug %}"{% if country.pk == current_period.country_id and period.pk == current_period.pk %} aria-current="page"{% endif %}>
         <span>{{ period.name }}{% if period.catalog_years %}<small>{{ period.catalog_years }}</small>{% endif %}</span>
+      {% endif %}
         <span class="coin-sidebar__count"><span class="coin-home__sr">Типов монет: </span>{{ period.coin_count }}</span>
       </a>
     </li>

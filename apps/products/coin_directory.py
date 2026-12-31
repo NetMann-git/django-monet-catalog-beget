@@ -35,15 +35,24 @@ def catalog_country_groups(include_counts=False, period_counts=None, filtered=Fa
         period_counts = catalog_period_counts(CoinType.objects.all())
     grouped = {continent.pk: [] for continent in continents}
     unassigned = []
-    for country in sorted(countries, key=lambda item: (
+    ordered = sorted(countries, key=lambda item: (
         item.name.casefold().replace("ё", "е"), item.name.casefold(), item.pk,
-    )):
+    ))
+    # The EU is a directory of national euro periods, not a separate issuer.
+    euro_periods = [
+        period for issuer in ordered if issuer.slug != "eu"
+        for period in issuer.periods.all() if period.name == "Европейский союз (Евро)"
+    ]
+    for country in ordered:
         aliases = mapping.get(country.slug, {})
         periods = {p.slug:p for p in country.periods.all()}
         for slug,link in aliases.items():
             if slug not in periods:
                 periods[slug] = link.display(country,slug)
-        country.catalog_periods = sorted(periods.values(), key=period_order)
+        if country.slug == "eu":
+            country.catalog_periods = euro_periods
+        else:
+            country.catalog_periods = sorted(periods.values(), key=period_order)
         if period_counts is not None:
             for period in country.catalog_periods:
                 link = aliases.get(period.slug)
