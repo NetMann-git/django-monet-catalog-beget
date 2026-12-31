@@ -9703,5 +9703,100 @@
         "source": "https://ru.ucoin.net/coin/ussr-1-chervonets-1923/?tid=8934"
       }
     ]
+  },
+  {
+    "country_slug": "guernsey",
+    "period_slug": "ucoin-277",
+    "currency": {
+      "slug": "guernsey-pound",
+      "name": "Гернсийский фунт"
+    },
+    "denominations": [
+      {
+        "slug": "1-2-new-penny",
+        "name": "½ нового пенни",
+        "source": "https://ru.ucoin.net/coin/guernsey-1-2-new-penny-1971/?tid=38906"
+      },
+      {
+        "slug": "1-2-penny",
+        "name": "½ пенни",
+        "source": "https://ru.ucoin.net/coin/guernsey-1-2-penny-1979/?tid=38905"
+      },
+      {
+        "slug": "1-new-penny",
+        "name": "1 новый пенни",
+        "source": "https://ru.ucoin.net/coin/guernsey-1-new-penny-1971/?tid=38909"
+      },
+      {
+        "slug": "1-penny",
+        "name": "1 пенни",
+        "source": "https://ru.ucoin.net/coin/guernsey-1-penny-1977-1981/?tid=38910"
+      },
+      {
+        "slug": "2-new-pence",
+        "name": "2 новых пенса",
+        "source": "https://ru.ucoin.net/coin/guernsey-2-new-pence-1971/?tid=38926"
+      },
+      {
+        "slug": "2-pence",
+        "name": "2 пенса",
+        "source": "https://ru.ucoin.net/coin/guernsey-2-pence-1977-1981/?tid=38927"
+      },
+      {
+        "slug": "5-new-pence",
+        "name": "5 новых пенсов",
+        "source": "https://ru.ucoin.net/coin/guernsey-5-new-pence-1968-1971/?tid=38949"
+      },
+      {
+        "slug": "5-pence",
+        "name": "5 пенсов",
+        "source": "https://ru.ucoin.net/coin/guernsey-5-pence-1977-1982/?tid=38950"
+      },
+      {
+        "slug": "10-new-pence",
+        "name": "10 новых пенсов",
+        "source": "https://ru.ucoin.net/coin/guernsey-10-new-pence-1968-1971/?tid=38968"
+      },
+      {
+        "slug": "10-pence",
+        "name": "10 пенсов",
+        "source": "https://ru.ucoin.net/coin/guernsey-10-pence-1977-1984/?tid=38969"
+      },
+      {
+        "slug": "20-pence",
+        "name": "20 пенсов",
+        "source": "https://ru.ucoin.net/coin/guernsey-20-pence-1982-1983/?tid=39017"
+      },
+      {
+        "slug": "50-new-pence",
+        "name": "50 новых пенсов",
+        "source": "https://ru.ucoin.net/coin/guernsey-50-new-pence-1969-1971/?tid=39936"
+      },
+      {
+        "slug": "50-pence",
+        "name": "50 пенсов",
+        "source": "https://ru.ucoin.net/coin/guernsey-50-pence-1979-1984/?tid=39939"
+      },
+      {
+        "slug": "1-pound",
+        "name": "1 фунт",
+        "source": "https://ru.ucoin.net/coin/guernsey-1-pound-1981/?tid=39954"
+      },
+      {
+        "slug": "2-pounds",
+        "name": "2 фунта",
+        "source": "https://ru.ucoin.net/coin/guernsey-2-pounds-1997/?tid=41450"
+      },
+      {
+        "slug": "25-pence",
+        "name": "25 пенсов",
+        "source": "https://ru.ucoin.net/coin/guernsey-25-pence-1972/?tid=39032"
+      },
+      {
+        "slug": "5-pounds",
+        "name": "5 фунтов",
+        "source": "https://ru.ucoin.net/coin/guernsey-5-pounds-1995/?tid=45449"
+      }
+    ]
   }
 ]
