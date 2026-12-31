@@ -9118,5 +9118,45 @@
         "source": "https://ru.ucoin.net/catalog/?country=luxembourg&period=343"
       }
     ]
+  },
+  {
+    "country_slug": "liechtenstein",
+    "period_slug": "ucoin-609",
+    "currency": {
+      "slug": "liechtenstein-franc",
+      "name": "Лихтенштейнский франк"
+    },
+    "denominations": [
+      {
+        "slug": "half-franc",
+        "name": "½ франка",
+        "source": "https://ru.ucoin.net/catalog/?country=liechtenstein&period=609"
+      },
+      {
+        "slug": "1-franc",
+        "name": "1 франк",
+        "source": "https://ru.ucoin.net/catalog/?country=liechtenstein&period=609"
+      },
+      {
+        "slug": "2-francs",
+        "name": "2 франка",
+        "source": "https://ru.ucoin.net/catalog/?country=liechtenstein&period=609"
+      },
+      {
+        "slug": "5-francs",
+        "name": "5 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=liechtenstein&period=609"
+      },
+      {
+        "slug": "10-francs",
+        "name": "10 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=liechtenstein&period=609"
+      },
+      {
+        "slug": "20-francs",
+        "name": "20 франков",
+        "source": "https://ru.ucoin.net/catalog/?country=liechtenstein&period=609"
+      }
+    ]
   }
 ]
