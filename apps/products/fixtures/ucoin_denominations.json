@@ -9333,5 +9333,70 @@
         "source": "https://en.ucoin.net/coin/serbia-10-dinara-1943/?tid=50757"
       }
     ]
+  },
+  {
+    "country_slug": "yugoslavia",
+    "period_slug": "ucoin-278",
+    "currency": {
+      "slug": "yugoslav-dinar",
+      "name": "Югославский динар"
+    },
+    "denominations": [
+      {
+        "slug": "5-para",
+        "name": "5 пара",
+        "source": "https://en.ucoin.net/coin/yugoslavia-5-para-1920/?tid=38821"
+      },
+      {
+        "slug": "10-para",
+        "name": "10 пара",
+        "source": "https://en.ucoin.net/coin/yugoslavia-10-para-1920/?tid=38822"
+      },
+      {
+        "slug": "25-para",
+        "name": "25 пара",
+        "source": "https://en.ucoin.net/coin/yugoslavia-25-para-1938/?tid=38828"
+      },
+      {
+        "slug": "50-para",
+        "name": "50 пара",
+        "source": "https://en.ucoin.net/coin/yugoslavia-50-para-1938/?tid=38829"
+      },
+      {
+        "slug": "1-dinar",
+        "name": "1 динар",
+        "source": "https://en.ucoin.net/coin/yugoslavia-1-dinar-1938/?tid=38830"
+      },
+      {
+        "slug": "2-dinara",
+        "name": "2 динара",
+        "source": "https://en.ucoin.net/coin/yugoslavia-2-dinara-1938/?tid=60438"
+      },
+      {
+        "slug": "10-dinara",
+        "name": "10 динаров",
+        "source": "https://en.ucoin.net/coin/yugoslavia-10-dinara-1938/?tid=39218"
+      },
+      {
+        "slug": "1-dukat",
+        "name": "1 дукат",
+        "source": "https://en.ucoin.net/coin/yugoslavia-1-dukat-1931-1934/?tid=82681"
+      },
+      {
+        "slug": "20-dinara",
+        "name": "20 динаров",
+        "source": "https://en.ucoin.net/coin/yugoslavia-20-dinara-1938/?tid=39220"
+      },
+      {
+        "slug": "50-dinara",
+        "name": "50 динаров",
+        "source": "https://en.ucoin.net/coin/yugoslavia-50-dinara-1938/?tid=39222"
+      },
+      {
+        "slug": "4-dukat",
+        "name": "4 дуката",
+        "source": "https://en.ucoin.net/coin/yugoslavia-4-dukat-1931-1933/?tid=82691"
+      }
+    ]
   }
 ]

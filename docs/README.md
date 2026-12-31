@@ -2039,3 +2039,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 420: serbia-german-occupation-1941-1945
 
 Регулярные: 4; юбилейные: 0; выпуски: 4; фото: 8.
+
+## Шаг 421: yugoslavia-kingdom-1918-1941
+
+Регулярные: 20; юбилейные: 0; выпуски: 35; фото: 40.
