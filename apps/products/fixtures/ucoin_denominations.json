@@ -9538,5 +9538,70 @@
         "source": "https://ru.ucoin.net/coin/ussr-10-rubles-1991-1992/?tid=3540"
       }
     ]
+  },
+  {
+    "country_slug": "ussr",
+    "period_slug": "ucoin-32",
+    "currency": {
+      "slug": "soviet-ruble",
+      "name": "Советский рубль"
+    },
+    "denominations": [
+      {
+        "slug": "10-kopeks",
+        "name": "10 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-10-kopeks-1967/?tid=4187"
+      },
+      {
+        "slug": "15-kopeks",
+        "name": "15 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-15-kopeks-1967/?tid=4188"
+      },
+      {
+        "slug": "20-kopeks",
+        "name": "20 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-20-kopeks-1967/?tid=4189"
+      },
+      {
+        "slug": "50-kopeks",
+        "name": "50 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-50-kopeks-1967/?tid=4190"
+      },
+      {
+        "slug": "1-ruble",
+        "name": "1 рубль",
+        "source": "https://ru.ucoin.net/coin/ussr-1-ruble-1965/?tid=4186"
+      },
+      {
+        "slug": "3-rubles",
+        "name": "3 рубля",
+        "source": "https://ru.ucoin.net/coin/ussr-3-rubles-1987/?tid=4220"
+      },
+      {
+        "slug": "5-rubles",
+        "name": "5 рублей",
+        "source": "https://ru.ucoin.net/coin/ussr-5-rubles-1987/?tid=4221"
+      },
+      {
+        "slug": "1-kopek",
+        "name": "1 копейка",
+        "source": "https://ru.ucoin.net/coin/ussr-1-kopek-1961-1991/?tid=3901"
+      },
+      {
+        "slug": "2-kopeks",
+        "name": "2 копейки",
+        "source": "https://ru.ucoin.net/coin/ussr-2-kopeks-1961-1991/?tid=3902"
+      },
+      {
+        "slug": "3-kopeks",
+        "name": "3 копейки",
+        "source": "https://ru.ucoin.net/coin/ussr-3-kopeks-1961-1991/?tid=3905"
+      },
+      {
+        "slug": "5-kopeks",
+        "name": "5 копеек",
+        "source": "https://ru.ucoin.net/coin/ussr-5-kopeks-1961-1991/?tid=3907"
+      }
+    ]
   }
 ]
