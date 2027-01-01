@@ -10633,5 +10633,75 @@
         "source": "https://en.ucoin.net/coin/vietnam-20-dong-1989/?tid=24512"
       }
     ]
+  },
+  {
+    "country_slug": "vietnam",
+    "period_slug": "ucoin-539",
+    "currency": {
+      "slug": "south-vietnamese-dong",
+      "name": "южновьетнамский донг"
+    },
+    "denominations": [
+      {
+        "slug": "1-xu",
+        "name": "1 су",
+        "source": "https://en.ucoin.net/coin/south_vietnam-1-xu-1975/?tid=75207"
+      },
+      {
+        "slug": "2-xu",
+        "name": "2 су",
+        "source": "https://ru.ucoin.net/coin/south_vietnam-2-xu-1975/?tid=62277"
+      },
+      {
+        "slug": "5-xu",
+        "name": "5 су",
+        "source": "https://en.ucoin.net/coin/south_vietnam-5-xu-1975/?tid=75208"
+      },
+      {
+        "slug": "10-su",
+        "name": "10 су",
+        "source": "https://ru.ucoin.net/coin/south_vietnam-10-su-1953/?tid=62257"
+      },
+      {
+        "slug": "20-su",
+        "name": "20 су",
+        "source": "https://en.ucoin.net/coin/south_vietnam-20-su-1953/?tid=62258"
+      },
+      {
+        "slug": "50-xu",
+        "name": "50 су (xu)",
+        "source": "https://ru.ucoin.net/coin/south_vietnam-50-xu-1953/?tid=62259"
+      },
+      {
+        "slug": "50-su",
+        "name": "50 су (su)",
+        "source": "https://en.ucoin.net/coin/south_vietnam-50-su-1960/?tid=62260"
+      },
+      {
+        "slug": "1-dong",
+        "name": "1 донг",
+        "source": "https://en.ucoin.net/coin/south_vietnam-1-dong-1960/?tid=62262"
+      },
+      {
+        "slug": "5-dong",
+        "name": "5 донгов",
+        "source": "https://en.ucoin.net/coin/south_vietnam-5-dong-1966/?tid=62266"
+      },
+      {
+        "slug": "10-dong",
+        "name": "10 донгов",
+        "source": "https://en.ucoin.net/coin/south_vietnam-10-dong-1964/?tid=62268"
+      },
+      {
+        "slug": "20-dong",
+        "name": "20 донгов",
+        "source": "https://en.ucoin.net/coin/south_vietnam-20-dong-1968/?tid=62274"
+      },
+      {
+        "slug": "50-dong",
+        "name": "50 донгов",
+        "source": "https://en.ucoin.net/coin/south_vietnam-50-dong-1975/?tid=62273"
+      }
+    ]
   }
 ]
