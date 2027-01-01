@@ -2248,3 +2248,7 @@ python manage.py check_additional_issues --settings=config.settings.dev
 ## Шаг 453: afghanistan-second-afghani-2003-2014
 
 Регулярные: 3; юбилейные: 0; выпуски: 6; фото: 6.
+
+## Шаг 454: afghanistan-first-afghani-1925-2002
+
+Регулярные: 61; юбилейные: 9; выпуски: 137; фото: 140.
