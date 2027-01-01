@@ -10323,5 +10323,75 @@
         "source": "https://en.ucoin.net/coin/turkey-100000-lira-1999-2000/?tid=16452"
       }
     ]
+  },
+  {
+    "country_slug": "turkey",
+    "period_slug": "ucoin-141",
+    "currency": {
+      "slug": "turkish-lira",
+      "name": "Турецкая лира"
+    },
+    "denominations": [
+      {
+        "slug": "10-para",
+        "name": "10 пара",
+        "source": "https://en.ucoin.net/coin/turkey-10-para-1940-1942/?tid=46397"
+      },
+      {
+        "slug": "1-kurus",
+        "name": "1 куруш",
+        "source": "https://en.ucoin.net/coin/turkey-1-kurus-1935-1937/?tid=46400"
+      },
+      {
+        "slug": "2-5-kurus",
+        "name": "2½ куруша",
+        "source": "https://en.ucoin.net/coin/turkey-2-5-kurus-1948-1951/?tid=46479"
+      },
+      {
+        "slug": "5-kurus",
+        "name": "5 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-5-kurus-1935-1943/?tid=46415"
+      },
+      {
+        "slug": "10-kurus",
+        "name": "10 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-10-kurus-1935-1940/?tid=46429"
+      },
+      {
+        "slug": "25-kurus",
+        "name": "25 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-25-kurus-1935-1937/?tid=46483"
+      },
+      {
+        "slug": "50-kurus",
+        "name": "50 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-50-kurus-1935-1937/?tid=46494"
+      },
+      {
+        "slug": "100-kurus",
+        "name": "100 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-100-kurus-1934/?tid=46499"
+      },
+      {
+        "slug": "1-lira",
+        "name": "1 лира",
+        "source": "https://en.ucoin.net/coin/turkey-1-lira-1937-1939/?tid=46500"
+      },
+      {
+        "slug": "2-5-lira",
+        "name": "2½ лиры",
+        "source": "https://en.ucoin.net/coin/turkey-2-1-2-lira-1960-1968/?tid=18638"
+      },
+      {
+        "slug": "5-lira",
+        "name": "5 лир",
+        "source": "https://en.ucoin.net/coin/turkey-5-lira-1974-1979/?tid=18668"
+      },
+      {
+        "slug": "10-lira",
+        "name": "10 лир",
+        "source": "https://en.ucoin.net/coin/turkey-10-lira-1960/?tid=57147"
+      }
+    ]
   }
 ]
