@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "germany",
+      "period": "ucoin-471",
+      "currency": "german-mark",
+      "denomination": "1-kopek",
+      "catalog_number": "KM# 21",
+      "fields": {
+        "title": "1 копейка · 1916",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/germany-1-kopek-1916/?tid=56561",
+        "issue_range": "1916",
+        "metal": "Железо",
+        "composition": "железо",
+        "weight_g": "2.9",
+        "diameter_mm": "21.5",
+        "thickness_mm": "1.3",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "description": "оккупационная монета германской военной администрации ober ost для обращения на занятых территориях российской империи; km# 21, jaeger 601. Номиналы выражены в копейках острубля; в uCoin период отнесён к немецкой марке.",
+        "obverse_description": "надпись в четыре строки, дубовые ветви, точечный ободок и знак монетного двора.",
+        "reverse_description": "номинал кириллицей и дата внутри железного креста с точечным контуром.",
+        "obverse_legend": "GEBIET\nDES\nOBERBEFEHLSHABERS\nOST",
+        "reverse_legend": "1\nКОПѢЙКА\n1916"
+      },
+      "issues": [
+        {
+          "year": 1916,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "1 копейка · 1916 A",
+            "mintage_unc": 11942046,
+            "mintage_note": "тираж подтверждён uCoin, numista и oldgermancoins. известна чеканка proof, количество не установлено.",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "1 копейка · 1916 J",
+            "mintage_unc": 7682000,
+            "mintage_note": "тираж подтверждён uCoin, numista и oldgermancoins. известна чеканка proof, количество не установлено.",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/M%C3%BCnzen_Ober_Ost.JPG",
+          "credit": "Wikimedia Commons / Hermann Junghans",
+          "terms": "CC BY-SA 3.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "note": "кадрирование группового фото; производное изображение CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:M%C3%BCnzen_Ober_Ost.JPG",
+          "path": "coins/germany/military-coinage-1916-1916/km-21-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/M%C3%BCnzen_Ober_Ost.JPG",
+          "credit": "Wikimedia Commons / Hermann Junghans",
+          "terms": "CC BY-SA 3.0",
+          "terms_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "note": "кадрирование группового фото; производное изображение CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:M%C3%BCnzen_Ober_Ost.JPG",
+          "path": "coins/germany/military-coinage-1916-1916/km-21-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-471",
+      "currency": "german-mark",
+      "denomination": "2-kopeks",
+      "catalog_number": "KM# 22",
+      "fields": {
+        "title": "2 копейки · 1916",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/germany-2-kopeks-1916/?tid=56650",
+        "issue_range": "1916",
+        "metal": "Железо",
+        "composition": "железо",
+        "weight_g": "5.8",
+        "diameter_mm": "24",
+        "thickness_mm": "1.9",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "description": "оккупационная монета германской военной администрации ober ost для обращения на занятых территориях российской империи; km# 22, jaeger 602. Номиналы выражены в копейках острубля; в uCoin период отнесён к немецкой марке.",
+        "obverse_description": "надпись в четыре строки, дубовые ветви, точечный ободок и знак монетного двора.",
+        "reverse_description": "номинал кириллицей и дата внутри железного креста с точечным контуром.",
+        "obverse_legend": "GEBIET\nDES\nOBERBEFEHLSHABERS\nOST",
+        "reverse_legend": "2\nКОПѢЙКИ\n1916"
+      },
+      "issues": [
+        {
+          "year": 1916,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "2 копейки · 1916 A",
+            "mintage_unc": 6972574,
+            "mintage_note": "тираж подтверждён uCoin, numista и oldgermancoins.",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "2 копейки · 1916 J",
+            "mintage_unc": 8017000,
+            "mintage_note": "тираж подтверждён uCoin, numista и oldgermancoins.",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/da/2_Kopeken_1916_Ober_Ost_FH.jpg",
+          "credit": "Wikimedia Commons / Florian Horsthemke, Hofer Antikschmuck Berlin",
+          "terms": "CC BY 3.0",
+          "terms_url": "https://creativecommons.org/licenses/by/3.0/",
+          "note": "кадрирование фото двух сторон. https://commons.wikimedia.org/wiki/File:2_Kopeken_1916_Ober_Ost_FH.jpg",
+          "path": "coins/germany/military-coinage-1916-1916/km-22-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/da/2_Kopeken_1916_Ober_Ost_FH.jpg",
+          "credit": "Wikimedia Commons / Florian Horsthemke, Hofer Antikschmuck Berlin",
+          "terms": "CC BY 3.0",
+          "terms_url": "https://creativecommons.org/licenses/by/3.0/",
+          "note": "кадрирование фото двух сторон. https://commons.wikimedia.org/wiki/File:2_Kopeken_1916_Ober_Ost_FH.jpg",
+          "path": "coins/germany/military-coinage-1916-1916/km-22-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-471",
+      "currency": "german-mark",
+      "denomination": "3-kopeks",
+      "catalog_number": "KM# 23",
+      "fields": {
+        "title": "3 копейки · 1916",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/germany-3-kopeks-1916/?tid=56651",
+        "issue_range": "1916",
+        "metal": "Железо",
+        "composition": "железо",
+        "weight_g": "8.7",
+        "diameter_mm": "27.5",
+        "thickness_mm": "2",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "description": "оккупационная монета германской военной администрации ober ost для обращения на занятых территориях российской империи; km# 23, jaeger 603. Номиналы выражены в копейках острубля; в uCoin период отнесён к немецкой марке.",
+        "obverse_description": "надпись в четыре строки, дубовые ветви, точечный ободок и знак монетного двора.",
+        "reverse_description": "номинал кириллицей и дата внутри железного креста с точечным контуром.",
+        "obverse_legend": "GEBIET\nDES\nOBERBEFEHLSHABERS\nOST",
+        "reverse_legend": "3\nКОПѢЙКИ\n1916"
+      },
+      "issues": [
+        {
+          "year": 1916,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "3 копейки · 1916 A",
+            "mintage_unc": 8670000,
+            "mintage_note": "тираж подтверждён uCoin, numista и oldgermancoins.",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1916,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "3 копейки · 1916 J",
+            "mintage_unc": 7903000,
+            "mintage_note": "тираж подтверждён uCoin, numista и oldgermancoins.",
+            "mintage_bu_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/86/32/394986/1405341_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/carskie/nikolaj-2/3-kopejki-1916-a-394986/",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/military-coinage-1916-1916/km-23-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/86/32/394986/1405343_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/carskie/nikolaj-2/3-kopejki-1916-a-394986/",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/military-coinage-1916-1916/km-23-reverse.jpg"
+        }
+      }
+    }
+  ]
+}

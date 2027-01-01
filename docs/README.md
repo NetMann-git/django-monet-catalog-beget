@@ -2097,3 +2097,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 434: germany-weimar-mark-1919-1925
 
 Регулярные: 6; юбилейные: 1; выпуски: 62; фото: 14.
+
+## Шаг 435: germany-military-coinage-1916-1916
+
+Регулярные: 3; юбилейные: 0; выпуски: 6; фото: 6.

@@ -10003,5 +10003,30 @@
         "source": "https://ru.ucoin.net/coin/germany-1-mark-1924-1925/?tid=22910"
       }
     ]
+  },
+  {
+    "country_slug": "germany",
+    "period_slug": "ucoin-471",
+    "currency": {
+      "slug": "german-mark",
+      "name": "Немецкая марка"
+    },
+    "denominations": [
+      {
+        "slug": "1-kopek",
+        "name": "1 копейка",
+        "source": "https://ru.ucoin.net/coin/germany-1-kopek-1916/?tid=56561"
+      },
+      {
+        "slug": "2-kopeks",
+        "name": "2 копейки",
+        "source": "https://ru.ucoin.net/coin/germany-2-kopeks-1916/?tid=56650"
+      },
+      {
+        "slug": "3-kopeks",
+        "name": "3 копейки",
+        "source": "https://ru.ucoin.net/coin/germany-3-kopeks-1916/?tid=56651"
+      }
+    ]
   }
 ]
