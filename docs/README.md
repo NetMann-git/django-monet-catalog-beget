@@ -2244,3 +2244,7 @@ python manage.py check_additional_issues --settings=config.settings.dev
 ## Шаг 452: vietnam-north-vietnam-1945-1975
 
 Регулярные: 8; юбилейные: 0; выпуски: 15; фото: 16.
+
+## Шаг 453: afghanistan-second-afghani-2003-2014
+
+Регулярные: 3; юбилейные: 0; выпуски: 6; фото: 6.

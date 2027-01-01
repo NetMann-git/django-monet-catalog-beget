@@ -10748,5 +10748,30 @@
         "source": "https://en.ucoin.net/coin/vietnam-2-dong-1946/?tid=62256"
       }
     ]
+  },
+  {
+    "country_slug": "afghanistan",
+    "period_slug": "ucoin-250",
+    "currency": {
+      "slug": "afghan-afghani",
+      "name": "афганский афгани"
+    },
+    "denominations": [
+      {
+        "slug": "1-afghani",
+        "name": "1 афгани",
+        "source": "https://en.ucoin.net/coin/afghanistan-1-afghani-2004-2005/?tid=34358"
+      },
+      {
+        "slug": "2-afghanis",
+        "name": "2 афгани",
+        "source": "https://en.ucoin.net/coin/afghanistan-2-afghanis-2004-2005/?tid=34360"
+      },
+      {
+        "slug": "5-afghanis",
+        "name": "5 афгани",
+        "source": "https://en.ucoin.net/coin/afghanistan-5-afghanis-2004-2005/?tid=34362"
+      }
+    ]
   }
 ]
