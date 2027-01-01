@@ -10108,5 +10108,80 @@
         "source": "https://ru.ucoin.net/coin/gibraltar-3-pounds-2013/?tid=62018"
       }
     ]
+  },
+  {
+    "country_slug": "turkey",
+    "period_slug": "ucoin-55",
+    "currency": {
+      "slug": "turkish-lira",
+      "name": "Турецкая лира"
+    },
+    "denominations": [
+      {
+        "slug": "1-new-kurus",
+        "name": "1 новый куруш",
+        "source": "https://en.ucoin.net/coin/turkey-1-new-kurus-2005-2008/?tid=5670"
+      },
+      {
+        "slug": "1-kurus",
+        "name": "1 куруш",
+        "source": "https://en.ucoin.net/coin/turkey-1-kurus-2009-2022/?tid=5696"
+      },
+      {
+        "slug": "5-new-kurus",
+        "name": "5 новых курушей",
+        "source": "https://en.ucoin.net/coin/turkey-5-new-kurus-2005-2008/?tid=5674"
+      },
+      {
+        "slug": "5-kurus",
+        "name": "5 курушей",
+        "source": "https://ru.ucoin.net/coin/turkey-5-kurus-2009-2022/?tid=5697"
+      },
+      {
+        "slug": "10-new-kurus",
+        "name": "10 новых курушей",
+        "source": "https://en.ucoin.net/coin/turkey-10-new-kurus-2005-2008/?tid=5678"
+      },
+      {
+        "slug": "10-kurus",
+        "name": "10 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-10-kurus-2009-2022/?tid=5698"
+      },
+      {
+        "slug": "25-new-kurus",
+        "name": "25 новых курушей",
+        "source": "https://en.ucoin.net/coin/turkey-25-new-kurus-2005-2008/?tid=5682"
+      },
+      {
+        "slug": "25-kurus",
+        "name": "25 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-25-kurus-2009-2022/?tid=5699"
+      },
+      {
+        "slug": "50-new-kurus",
+        "name": "50 новых курушей",
+        "source": "https://en.ucoin.net/coin/turkey-50-new-kurus-2005-2008/?tid=5687"
+      },
+      {
+        "slug": "50-kurus",
+        "name": "50 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-50-kurus-2009-2022/?tid=5700"
+      },
+      {
+        "slug": "1-new-lira",
+        "name": "1 новая лира",
+        "source": "https://ru.ucoin.net/coin/turkey-1-new-lira-2005-2008/?tid=5691"
+      },
+      {
+        "slug": "1-lira",
+        "name": "1 лира",
+        "source": "https://en.ucoin.net/coin/turkey-1-lira-2009-2022/?tid=5701"
+      },
+      {
+        "slug": "5-lira",
+        "name": "5 лир",
+        "source": "https://en.ucoin.net/coin/turkey-5-lira-2024-2026/?tid=171948"
+      }
+    ]
   }
 ]
