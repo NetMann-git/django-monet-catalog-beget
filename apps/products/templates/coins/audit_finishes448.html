@@ -1,0 +1,30 @@
+{% load l10n %}<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOONeta · Сверка выпусков</title>
+<style>
+*{box-sizing:border-box}body{max-width:1160px;margin:auto;padding:3%;background:#faf6ee;color:#322218;font:16px/1.5 system-ui}h1{font: bold 32px Georgia}h2{font-size:19px}section,.stats div{background:white;border:1px solid #dfd4c2;border-radius:12px;padding:16px;margin:12px 0}section{content-visibility:auto;contain-intrinsic-size:auto 380px}.stats{display:flex;gap:12px;flex-wrap:wrap}.stats div{flex:auto}b{color:#844023}small{display:block;color:#624f42}input,select{font:inherit;padding:9px;max-width:100%;margin:4px;border:1px solid #ab977f;border-radius:7px}nav{background:#f4eadb;padding:8px;position:sticky;top:0;z-index:2}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:9px;border-bottom:1px solid #ede5d9;text-align:left}td:nth-child(n+3):nth-child(-n+5){white-space:nowrap}footer{margin-top:12px}.wrap{overflow:auto}tfoot{background:#e5f3ed;color:#154539}details{margin-top:8px}summary{cursor:pointer}section[data-state=review] tfoot{background:#fff1cf;color:#64420f}@media(max-width:650px){nav{position:static}section{padding:9px}table{font-size:14px}.stats{gap:4px}.stats div{margin:0}}
+</style>
+<header>MOONeta.ru · Каталог монет · 448</header>
+<h1>Можно ли объединить выпуски?</h1>
+<p>{% if archive %}Срез пакетов импорта JSON. Повторы одного ключа учтены один раз. ID и связи доступны только при проверке базы.{% else %}Срез базы данных. Числа связей относятся ко всем владельцам. Резервы и цели считаются по записям.{% endif %} Данные не изменены.</p>
+<p>Всего выпусков <strong>{{ total }}</strong> · одиночных {{ single }} · без типа {{ orphan }} · групп с несколькими строками {{ groups|length }}</p>
+<div class="stats">{% for label,n,size in stats %}<div><b>{{ label }}</b><br>{{ n }} групп · {{ size }} строк</div>{% endfor %}</div>
+<details open><summary>Как читать отчёт</summary>
+<p>В группе совпадают тип, год и двор. Одиночные выпуски и записи без типа исключены из сравнения. Знак «+» означает неизвестный тираж, тире — нет сведений. Общий тираж не распределяется по столбцам.</p>
+<p>Зелёная строка — возможное объединение по заполненным полям. Жёлтая — только иллюстрация на случай подтверждения одинаковых разновидностей. Для евро проверьте знаки двора и мастера. Наличие разных признаков или повторение столбца блокирует объединение группы целиком. Никакие записи и связи не переносятся.</p></details>
+<nav><input id="q" type="search" placeholder="Страна, номер, год, ID" aria-label="Поиск"><select id="state" aria-label="Решение"><option value="">Все группы</option><option value="candidate">Кандидаты</option><option value="review">Нужна проверка</option><option value="keep">Оставить отдельно</option></select><strong id="count"></strong></nav>
+{% localize off %}{% for g in groups %}{% with a=g.rows.0 %}
+<section data-state="{{ g.state }}"><b>{{ g.label }}</b>
+<h2>{{ a.country }} · {{ a.type_title }} · {{ a.number }} · {{ a.year|default:"Без года" }}</h2>
+<small>{{ a.period }} · Двор — {{ a.mint|default:"не указан" }}{% if not archive %} · Тип №{{ a.type_id }}{% endif %}</small>
+<p>{{ g.why }}</p>
+<div class="wrap"><table><thead><tr><th>Выпуск</th><th>Разновидность</th><th>UNC</th><th>BU</th><th>Proof</th><th>{% if archive %}Источник{% else %}Связи{% endif %}</th></tr></thead>
+<tbody>{% for r in g.rows %}<tr><td>{% if archive %}№{{ forloop.counter }}{% else %}ID {{ r.id }}{% endif %}</td><td>{{ r.variety|default:"—" }}<small>{{ r.title }}</small></td>{% for cell in r.cells %}<td>{{ cell }}</td>{% endfor %}<td><small>{% if archive %}{{ r.sources|join:", " }}{% else %}{{ r.links|default:"—" }}{% endif %}</small></td></tr>{% endfor %}</tbody>
+{% if g.preview %}<tfoot><tr><th colspan="2">{% if g.state == 'review' %}Если различий нет{% else %}Предпросмотр{% endif %} · {{ g.rows|length }} → 1</th>{% for cell in g.preview %}<td>{{ cell }}</td>{% endfor %}<td></td></tr></tfoot>{% endif %}</table></div>
+<details><summary>Примечания и параметры выпусков</summary>{% for r in g.rows %}<p>{{ r.variety|default:"—" }} · {{ r.mintage_note|default:"Без примечания" }}<small>Общий тираж {{ r.mintage|default_if_none:"—"|default:"—" }} · {{ r.metal }} {{ r.composition }} · Гурт {{ r.edge|default:"—" }} · Форма {{ r.shape|default:"—" }} · Масса {{ r.weight_g|default:"—" }} · Диаметр {{ r.diameter_mm|default:"—" }} · Толщина {{ r.thickness_mm|default:"—" }}</small></p>{% endfor %}</details></section>
+{% endwith %}{% endfor %}{% endlocalize %}
+<script>
+const q=document.querySelector('#q'),s=document.querySelector('#state'),items=Array.from(document.querySelectorAll('section'),el=>[el,el.textContent.toLowerCase()]);
+function filter(){let n=0;const words=q.value.toLowerCase().trim().split(/\s+/);for(const [el,t] of items){el.hidden=!!((s.value&&s.value!==el.dataset.state)||!words.every(w=>t.includes(w)));if(!el.hidden)n++}document.querySelector('#count').textContent='Групп — '+n}
+q.oninput=s.onchange=filter;filter()
+</script></html>
