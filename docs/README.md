@@ -2093,3 +2093,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 433: germany-weimar-rentenmark-1923-1929
 
 Регулярные: 5; юбилейные: 0; выпуски: 57; фото: 10.
+
+## Шаг 434: germany-weimar-mark-1919-1925
+
+Регулярные: 6; юбилейные: 1; выпуски: 62; фото: 14.

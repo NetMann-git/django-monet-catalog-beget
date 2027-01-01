@@ -9968,5 +9968,40 @@
         "source": "https://ru.ucoin.net/coin/germany-50-rentenpfennig-1923-1924/?tid=21752"
       }
     ]
+  },
+  {
+    "country_slug": "germany",
+    "period_slug": "ucoin-155",
+    "currency": {
+      "slug": "german-mark",
+      "name": "Немецкая марка"
+    },
+    "denominations": [
+      {
+        "slug": "50-pfennig",
+        "name": "50 пфеннигов",
+        "source": "https://ru.ucoin.net/coin/germany-50-pfennig-1919-1922/?tid=22394"
+      },
+      {
+        "slug": "3-mark",
+        "name": "3 марки",
+        "source": "https://ru.ucoin.net/coin/germany-3-mark-1922/?tid=22398"
+      },
+      {
+        "slug": "200-mark",
+        "name": "200 марок",
+        "source": "https://ru.ucoin.net/coin/germany-200-mark-1923/?tid=22401"
+      },
+      {
+        "slug": "500-mark",
+        "name": "500 марок",
+        "source": "https://ru.ucoin.net/coin/germany-500-mark-1923/?tid=22402"
+      },
+      {
+        "slug": "1-mark",
+        "name": "1 марка",
+        "source": "https://ru.ucoin.net/coin/germany-1-mark-1924-1925/?tid=22910"
+      }
+    ]
   }
 ]
