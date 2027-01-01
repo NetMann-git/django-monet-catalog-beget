@@ -12,6 +12,7 @@ from apps.products.coin_photos import (
     ALTERNATE_PHOTO_SIDES, COMBINED_PHOTO_SIDE, PHOTO_SIDES, media_photo_path,
 )
 from apps.products.models import CoinIssue, CoinType, Denomination
+from apps.products.varieties447 import guard_import
 
 
 UNKNOWN_MINTAGE_FIELDS = {"mintage_unc_unknown", "mintage_bu_unknown", "mintage_proof_unknown"}
@@ -145,6 +146,7 @@ class Command(BaseCommand):
             lookup = {"year": issue["year"], "mint": issue.get("mint", ""), "variety": issue.get("variety", "")}
             if type(lookup["year"]) is not int or any(not isinstance(lookup[name], str) for name in ISSUE_KEY[1:]):
                 raise ValueError("Год выпуска должен быть целым числом, двор и разновидность — строками.")
+            guard_import(coin, key, lookup)
             issue_key = tuple(lookup.values())
             if issue_key in issue_keys:
                 raise ValueError(f"Повтор выпуска {issue_key}.")
