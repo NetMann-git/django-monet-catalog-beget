@@ -10393,5 +10393,55 @@
         "source": "https://en.ucoin.net/coin/turkey-10-lira-1960/?tid=57147"
       }
     ]
+  },
+  {
+    "country_slug": "turkey",
+    "period_slug": "ucoin-341",
+    "currency": {
+      "slug": "turkish-lira",
+      "name": "Турецкая лира"
+    },
+    "denominations": [
+      {
+        "slug": "100-para",
+        "name": "100 пара",
+        "source": "https://en.ucoin.net/coin/turkey-100-para-1924-1925/?tid=46388"
+      },
+      {
+        "slug": "5-kurus",
+        "name": "5 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-5-kurus-1924-1925/?tid=46379"
+      },
+      {
+        "slug": "10-kurus",
+        "name": "10 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-10-kurus-1924-1925/?tid=46382"
+      },
+      {
+        "slug": "25-kurus",
+        "name": "25 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-25-kurus-1925/?tid=46385"
+      },
+      {
+        "slug": "50-kurus",
+        "name": "50 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-50-kurus-1926-1929/?tid=91326"
+      },
+      {
+        "slug": "100-kurus",
+        "name": "100 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-100-kurus-1926-1929/?tid=91327"
+      },
+      {
+        "slug": "250-kurus",
+        "name": "250 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-250-kurus-1926-1929/?tid=91328"
+      },
+      {
+        "slug": "500-kurus",
+        "name": "500 курушей",
+        "source": "https://en.ucoin.net/coin/turkey-500-kurus-1925-1929/?tid=91329"
+      }
+    ]
   }
 ]

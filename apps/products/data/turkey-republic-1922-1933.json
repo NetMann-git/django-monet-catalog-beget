@@ -1,0 +1,1085 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "100-para",
+      "catalog_number": "KM# 830",
+      "fields": {
+        "title": "100 пара · 1924–1925",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-100-para-1924-1925/?tid=46388",
+        "issue_range": "1924–1925",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "description": "первые монеты турецкой республики. KM# 830. дата по солнечному календарю руми, не по лунной хиджре; 1340 = 1924, 1341 = 1925.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "19",
+        "thickness_mm": "1.07",
+        "obverse_description": "надпись «турецкая республика» османским письмом, колос и дата.",
+        "reverse_description": "номинал, полумесяц со звездой и дубовая ветвь.",
+        "obverse_legend": "توركيه جمهوريتى",
+        "reverse_legend": "١٠٠ پارة"
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "100 пара · 1924 (руми 1340)",
+            "mintage_unc": 1798026,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. дата на монете по руми: 1340."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "100 пара · 1925 (руми 1341)",
+            "mintage_unc": 5582846,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. дата на монете по руми: 1341."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/23/639/23639346-1/turkey-100-para-1925.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-100-para-1924-1925/?tid=46388",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-830-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/23/639/23639346-2/turkey-100-para-1925.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-100-para-1924-1925/?tid=46388",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-830-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "100-para",
+      "catalog_number": "KM# 834",
+      "fields": {
+        "title": "100 пара · 1926–1928",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-100-para-1926-1928/?tid=46390",
+        "issue_range": "1926–1928",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "description": "первые монеты турецкой республики. KM# 834. дата по григорианскому календарю, арабскими цифрами; османское письмо. ориентация: Numista указывает медальную, uCoin — монетную.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2",
+        "diameter_mm": "19",
+        "thickness_mm": "1.1",
+        "obverse_description": "надпись «турецкая республика» османским письмом, колос и дата.",
+        "reverse_description": "номинал, полумесяц со звездой и дубовая ветвь.",
+        "obverse_legend": "توركيه جمهوريتى",
+        "reverse_legend": "١٠٠ پارة"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "100 пара · 1926",
+            "mintage_unc": 4388266,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "100 пара · 1928",
+            "mintage_unc": 4000,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/23/639/23639862-1/turkey-100-para-1926.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-100-para-1926-1928/?tid=46390",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-834-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/23/639/23639862-2/turkey-100-para-1926.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-100-para-1926-1928/?tid=46390",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-834-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "5-kurus",
+      "catalog_number": "KM# 831",
+      "fields": {
+        "title": "5 курушей · 1924–1925",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-5-kurus-1924-1925/?tid=46379",
+        "issue_range": "1924–1925",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "description": "первые монеты турецкой республики. KM# 831. дата по солнечному календарю руми, не по лунной хиджре; 1340 = 1924, 1341 = 1925.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.92",
+        "diameter_mm": "22.5",
+        "thickness_mm": "1.4",
+        "obverse_description": "надпись «турецкая республика» османским письмом, колос и дата.",
+        "reverse_description": "номинал, полумесяц со звездой и дубовая ветвь.",
+        "obverse_legend": "توركيه جمهوريتى",
+        "reverse_legend": "٥ غروش"
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "5 курушей · 1924 (руми 1340)",
+            "mintage_unc": 5023238,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. дата на монете по руми: 1340. в Numista некоторые значения округлены; сохранен точный тираж uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "5 курушей · 1925 (руми 1341)",
+            "mintage_unc": 23544591,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. дата на монете по руми: 1341. в Numista некоторые значения округлены; сохранен точный тираж uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://antiklopedi.org/images/5%20kuru%C5%9F%20arka-25-09-2025-13-51-28.webp",
+          "credit": "Antiklopedi",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://antiklopedi.org/tr/product/5-kurus-r1340-m1924",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-831-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://antiklopedi.org/images/5%20kuru%C5%9F%20%C3%B6n-25-09-2025-13-51-28.webp",
+          "credit": "Antiklopedi",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://antiklopedi.org/tr/product/5-kurus-r1340-m1924",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-831-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "5-kurus",
+      "catalog_number": "KM# 835",
+      "fields": {
+        "title": "5 курушей · 1926–1928",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-5-kurus-1926-1928/?tid=46381",
+        "issue_range": "1926–1928",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "description": "первые монеты турецкой республики. KM# 835. дата по григорианскому календарю, арабскими цифрами; османское письмо.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4",
+        "diameter_mm": "22.8",
+        "thickness_mm": "1.5",
+        "obverse_description": "надпись «турецкая республика» османским письмом, колос и дата.",
+        "reverse_description": "номинал, полумесяц со звездой и дубовая ветвь.",
+        "obverse_legend": "توركيه جمهوريتى",
+        "reverse_legend": "٥ غروش"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "5 курушей · 1926",
+            "mintage_unc": 355910,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "5 курушей · 1928",
+            "mintage_unc": 2000,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://antiklopedi.org/images/5%20kuru%C5%9F%20arka-25-09-2025-14-23-31.webp",
+          "credit": "Antiklopedi",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://antiklopedi.org/tr/product/5-kurus-m1926",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-835-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://antiklopedi.org/images/5%20kuru%C5%9F%20%C3%B6n-25-09-2025-14-23-31.webp",
+          "credit": "Antiklopedi",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://antiklopedi.org/tr/product/5-kurus-m1926",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-835-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "10-kurus",
+      "catalog_number": "KM# 832",
+      "fields": {
+        "title": "10 курушей · 1924–1925",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-10-kurus-1924-1925/?tid=46382",
+        "issue_range": "1924–1925",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "description": "первые монеты турецкой республики. KM# 832. дата по солнечному календарю руми, не по лунной хиджре; 1340 = 1924, 1341 = 1925.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.6",
+        "diameter_mm": "27.3",
+        "thickness_mm": "1.9",
+        "obverse_description": "надпись «турецкая республика» османским письмом, колос и дата.",
+        "reverse_description": "номинал, полумесяц со звездой и дубовая ветвь.",
+        "obverse_legend": "توركيه جمهوريتى",
+        "reverse_legend": "١٠ غروش"
+      },
+      "issues": [
+        {
+          "year": 1924,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "10 курушей · 1924 (руми 1340)",
+            "mintage_unc": 4836483,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. дата на монете по руми: 1340. в Numista некоторые значения округлены; сохранен точный тираж uCoin."
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "10 курушей · 1925 (руми 1341)",
+            "mintage_unc": 14223098,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. дата на монете по руми: 1341. в Numista некоторые значения округлены; сохранен точный тираж uCoin."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/19/866/19866997-1/turkey-10-kurus-1925.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-10-kurus-1924-1925/?tid=46382",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-832-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/19/866/19866997-2/turkey-10-kurus-1925.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-10-kurus-1924-1925/?tid=46382",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-832-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "10-kurus",
+      "catalog_number": "KM# 836",
+      "fields": {
+        "title": "10 курушей · 1926–1928",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-10-kurus-1926-1928/?tid=46384",
+        "issue_range": "1926–1928",
+        "metal": "Алюминиевая бронза",
+        "composition": "Алюминиевая бронза",
+        "description": "первые монеты турецкой республики. KM# 836. дата по григорианскому календарю, арабскими цифрами; османское письмо.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.3",
+        "diameter_mm": "27",
+        "thickness_mm": "1.7",
+        "obverse_description": "надпись «турецкая республика» османским письмом, колос и дата.",
+        "reverse_description": "номинал, полумесяц со звездой и дубовая ветвь.",
+        "obverse_legend": "توركيه جمهوريتى",
+        "reverse_legend": "١٠ غروش"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "10 курушей · 1926",
+            "mintage_unc": 855982,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "10 курушей · 1928",
+            "mintage_unc": 1000,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/84/119/84119805-1/turkey-10-kurus-1928.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-10-kurus-1926-1928/?tid=46384",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-836-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/84/119/84119805-2/turkey-10-kurus-1928.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-10-kurus-1926-1928/?tid=46384",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-836-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "25-kurus",
+      "catalog_number": "KM# 833",
+      "fields": {
+        "title": "25 курушей · 1925",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-25-kurus-1925/?tid=46385",
+        "issue_range": "1925",
+        "metal": "Никель",
+        "composition": "Никель",
+        "description": "первые монеты турецкой республики. KM# 833. дата по солнечному календарю руми, не по лунной хиджре; 1340 = 1924, 1341 = 1925. ориентация: Numista указывает медальную, uCoin — монетную.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "10",
+        "diameter_mm": "30",
+        "thickness_mm": "2",
+        "obverse_description": "надпись «турецкая республика» османским письмом, колос и дата.",
+        "reverse_description": "номинал, полумесяц со звездой и дубовая ветвь.",
+        "obverse_legend": "توركيه جمهوريتى",
+        "reverse_legend": "٢٥ غروش"
+      },
+      "issues": [
+        {
+          "year": 1925,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "25 курушей · 1925 (руми 1341)",
+            "mintage_unc": 4972686,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. дата на монете по руми: 1341."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://antiklopedi.org/images/25%20kuru%C5%9F%20arka-25-09-2025-13-55-12.webp",
+          "credit": "Antiklopedi",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://antiklopedi.org/tr/product/25-kurus-r1341-m1925",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-833-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://antiklopedi.org/images/25%20kuru%C5%9F%20%C3%B6n-25-09-2025-13-55-12.webp",
+          "credit": "Antiklopedi",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://antiklopedi.org/tr/product/25-kurus-r1341-m1925",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-833-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "25-kurus",
+      "catalog_number": "KM# 837",
+      "fields": {
+        "title": "25 курушей · 1926–1928",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-25-kurus-1926-1928/?tid=46386",
+        "issue_range": "1926–1928",
+        "metal": "Никель",
+        "composition": "Никель",
+        "description": "первые монеты турецкой республики. KM# 837. дата по григорианскому календарю, арабскими цифрами; османское письмо. ориентация: Numista указывает медальную, uCoin — монетную.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "10",
+        "diameter_mm": "30",
+        "thickness_mm": "2",
+        "obverse_description": "надпись «турецкая республика» османским письмом, колос и дата.",
+        "reverse_description": "номинал, полумесяц со звездой и дубовая ветвь.",
+        "obverse_legend": "توركيه جمهوريتى",
+        "reverse_legend": "٢٥ غروش"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "25 курушей · 1926",
+            "mintage_unc": 26869,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "25 курушей · 1928",
+            "mintage_unc": 5794000,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://antiklopedi.org/images/25%20kuru%C5%9F%20arka-25-09-2025-14-24-40.webp",
+          "credit": "Antiklopedi",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://antiklopedi.org/tr/product/25-kurus-m1926",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-837-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://antiklopedi.org/images/25%20kuru%C5%9F%20%C3%B6n-25-09-2025-14-24-40.webp",
+          "credit": "Antiklopedi",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://antiklopedi.org/tr/product/25-kurus-m1926",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-837-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "25-kurus",
+      "catalog_number": "KM# 840",
+      "fields": {
+        "title": "25 курушей · 1926–1929 · золото, meskuk",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-25-kurus-1926-1929/?tid=91325",
+        "issue_range": "1926–1929",
+        "metal": "Золото 0.917",
+        "composition": "Золото 0.917",
+        "description": "первые монеты турецкой республики. KM# 840. анкарское золото; uCoin относит к регулярным монетам, в других каталогах — специальные золотые выпуски. надпись «Анкара, 23 апреля 1336» напоминает об открытии великого национального собрания 23 апреля 1920 года.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.8",
+        "diameter_mm": "15",
+        "thickness_mm": "0.6",
+        "obverse_description": "Анкара, звезда и полумесяц, дата 23 апреля 1336.",
+        "reverse_description": "название республики и год выпуска внутри венка.",
+        "obverse_legend": "انقَرَه\n٢٣ نيسان\n١٣٣٦",
+        "reverse_legend": "توركيه جمهوريتى"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "25 курушей · 1926",
+            "mintage_unc": 4539,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "25 курушей · 1927",
+            "mintage_unc_unknown": true,
+            "mintage_note": "uCoin и Numista — 14 000, İzmir Nümismatik Derneği — 14 231; расхождение, точный тираж не установлен. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "25 курушей · 1928",
+            "mintage_unc": 8424,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "25 курушей · 1929",
+            "mintage_unc_unknown": true,
+            "mintage_note": "год выпуска подтвержден каталогами; тираж неизвестен. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinvarieties.com/images/3/37/Turkey_S59-2465.jpg",
+          "credit": "SINCONA / CoinVarieties",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://coinvarieties.com/index.php/Turkey_1928_25_kurush",
+          "note": "сторона выделена из общего фото, без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-840-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://coinvarieties.com/images/3/37/Turkey_S59-2465.jpg",
+          "credit": "SINCONA / CoinVarieties",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://coinvarieties.com/index.php/Turkey_1928_25_kurush",
+          "note": "сторона выделена из общего фото, без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-840-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "25-kurus",
+      "catalog_number": "KM# 844",
+      "fields": {
+        "title": "25 курушей · 1927–1928 · золото, ziynet (monnaie de luxe)",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-25-kurus-1927-1928/?tid=91320",
+        "issue_range": "1927–1928",
+        "metal": "Золото 0.917",
+        "composition": "Золото 0.917",
+        "description": "первые монеты турецкой республики. KM# 844. анкарское золото; uCoin относит к регулярным монетам, в других каталогах — специальные золотые выпуски. широкий тонкий тип ziynet (monnaie de luxe).",
+        "edge": "",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "1.75",
+        "diameter_mm": "23",
+        "obverse_description": "название республики, полумесяц со звездой, растительный орнамент.",
+        "reverse_description": "надпись «Анкара» и год выпуска в декоративном обрамлении."
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "25 курушей · 1927",
+            "mintage_unc": 4103,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "25 курушей · 1928",
+            "mintage_unc": 4549,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://coinvarieties.com/images/3/35/Turkey_S59-2462.jpg",
+          "credit": "SINCONA / CoinVarieties",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://coinvarieties.com/index.php/Turkey_1927_25_kurush_Fr-201",
+          "note": "сторона выделена из общего фото, без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-844-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://coinvarieties.com/images/3/35/Turkey_S59-2462.jpg",
+          "credit": "SINCONA / CoinVarieties",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://coinvarieties.com/index.php/Turkey_1927_25_kurush_Fr-201",
+          "note": "сторона выделена из общего фото, без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-844-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "50-kurus",
+      "catalog_number": "KM# 841",
+      "fields": {
+        "title": "50 курушей · 1926–1929 · золото, meskuk",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-50-kurus-1926-1929/?tid=91326",
+        "issue_range": "1926–1929",
+        "metal": "Золото 0.917",
+        "composition": "Золото 0.917",
+        "description": "первые монеты турецкой республики. KM# 841. анкарское золото; uCoin относит к регулярным монетам, в других каталогах — специальные золотые выпуски. надпись «Анкара, 23 апреля 1336» напоминает об открытии великого национального собрания 23 апреля 1920 года.",
+        "edge": "",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.61",
+        "diameter_mm": "17.5",
+        "obverse_description": "Анкара, звезда и полумесяц, дата 23 апреля 1336.",
+        "reverse_description": "название республики и год выпуска внутри венка.",
+        "obverse_legend": "انقَرَه\n٢٣ نيسان\n١٣٣٦",
+        "reverse_legend": "توركيه جمهوريتى"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "50 курушей · 1926",
+            "mintage_unc": 2168,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "50 курушей · 1927",
+            "mintage_unc": 2116,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "50 курушей · 1928",
+            "mintage_unc": 2431,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "50 курушей · 1929",
+            "mintage_unc_unknown": true,
+            "mintage_note": "год выпуска подтвержден каталогами; тираж неизвестен. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://media.liveauctiongroup.net/i/55078/44912258_1.jpg?v=8DA351FE6176E20",
+          "credit": "Stephen Album Rare Coins",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.sarc.auction/TURKEY-Republic-AV-50-kurush-3-59g-Ankara-1927-EF_i44912258",
+          "note": "сторона выделена из общего фото, без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-841-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://media.liveauctiongroup.net/i/55078/44912258_1.jpg?v=8DA351FE6176E20",
+          "credit": "Stephen Album Rare Coins",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.sarc.auction/TURKEY-Republic-AV-50-kurush-3-59g-Ankara-1927-EF_i44912258",
+          "note": "сторона выделена из общего фото, без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-841-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "100-kurus",
+      "catalog_number": "KM# 842",
+      "fields": {
+        "title": "100 курушей · 1926–1929 · золото, meskuk",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-100-kurus-1926-1929/?tid=91327",
+        "issue_range": "1926–1929",
+        "metal": "Золото 0.917",
+        "composition": "Золото 0.917",
+        "description": "первые монеты турецкой республики. KM# 842. анкарское золото; uCoin относит к регулярным монетам, в других каталогах — специальные золотые выпуски. надпись «Анкара, 23 апреля 1336» напоминает об открытии великого национального собрания 23 апреля 1920 года.",
+        "edge": "",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "7.22",
+        "diameter_mm": "22.5",
+        "obverse_description": "Анкара, звезда и полумесяц, дата 23 апреля 1336.",
+        "reverse_description": "название республики и год выпуска внутри венка.",
+        "obverse_legend": "انقَرَه\n٢٣ نيسان\n١٣٣٦",
+        "reverse_legend": "توركيه جمهوريتى"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "100 курушей · 1926",
+            "mintage_unc": 1073,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "100 курушей · 1927",
+            "mintage_unc_unknown": true,
+            "mintage_note": "год выпуска подтвержден каталогами; тираж неизвестен. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "100 курушей · 1928",
+            "mintage_unc": 920,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "100 курушей · 1929",
+            "mintage_unc_unknown": true,
+            "mintage_note": "год выпуска подтвержден каталогами; тираж неизвестен. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/78/282/78282426-1/turkey-100-kurus-1927.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-100-kurus-1926-1929/?tid=91327",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-842-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/78/282/78282426-2/turkey-100-kurus-1927.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-100-kurus-1926-1929/?tid=91327",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-842-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "250-kurus",
+      "catalog_number": "KM# 843",
+      "fields": {
+        "title": "250 курушей · 1926–1929 · золото, meskuk",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-250-kurus-1926-1929/?tid=91328",
+        "issue_range": "1926–1929",
+        "metal": "Золото 0.917",
+        "composition": "Золото 0.917",
+        "description": "первые монеты турецкой республики. KM# 843. анкарское золото; uCoin относит к регулярным монетам, в других каталогах — специальные золотые выпуски. надпись «Анкара, 23 апреля 1336» напоминает об открытии великого национального собрания 23 апреля 1920 года.",
+        "edge": "",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "18.04",
+        "diameter_mm": "27",
+        "obverse_description": "Анкара, звезда и полумесяц, дата 23 апреля 1336.",
+        "reverse_description": "название республики и год выпуска внутри венка.",
+        "obverse_legend": "انقَرَه\n٢٣ نيسان\n١٣٣٦",
+        "reverse_legend": "توركيه جمهوريتى"
+      },
+      "issues": [
+        {
+          "year": 1926,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "250 курушей · 1926",
+            "mintage_unc": 604,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "250 курушей · 1927",
+            "mintage_unc": 886,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "250 курушей · 1928",
+            "mintage_unc": 110,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "250 курушей · 1929",
+            "mintage_unc_unknown": true,
+            "mintage_note": "год выпуска подтвержден каталогами; тираж неизвестен. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/70/469/70469122-1/turkey-250-kurus-1927.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-250-kurus-1926-1929/?tid=91328",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-843-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/70/469/70469122-2/turkey-250-kurus-1927.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-250-kurus-1926-1929/?tid=91328",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-843-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "500-kurus",
+      "catalog_number": "KM# 839",
+      "fields": {
+        "title": "500 курушей · 1925–1929 · золото, meskuk",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-500-kurus-1925-1929/?tid=91329",
+        "issue_range": "1925–1929",
+        "metal": "Золото 0.917",
+        "composition": "Золото 0.917",
+        "description": "первые монеты турецкой республики. KM# 839. анкарское золото; uCoin относит к регулярным монетам, в других каталогах — специальные золотые выпуски. надпись «Анкара, 23 апреля 1336» напоминает об открытии великого национального собрания 23 апреля 1920 года. выпуск 1925 года (226 экз.) предназначался депутатам собрания.",
+        "edge": "",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "36.08",
+        "diameter_mm": "34.4",
+        "obverse_description": "Анкара, звезда и полумесяц, дата 23 апреля 1336.",
+        "reverse_description": "название республики и год выпуска внутри венка.",
+        "obverse_legend": "انقَرَه\n٢٣ نيسان\n١٣٣٦",
+        "reverse_legend": "توركيه جمهوريتى"
+      },
+      "issues": [
+        {
+          "year": 1925,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "500 курушей · 1925",
+            "mintage_unc": 226,
+            "mintage_note": "226 экземпляров для депутатов великого национального собрания; Numista N#88868 и uCoin. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1926,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "500 курушей · 1926",
+            "mintage_unc": 2268,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1927,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "500 курушей · 1927",
+            "mintage_unc": 4011,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "500 курушей · 1928",
+            "mintage_unc": 375,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "500 курушей · 1929",
+            "mintage_unc_unknown": true,
+            "mintage_note": "год выпуска подтвержден каталогами; тираж неизвестен. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/70/469/70469098-1/turkey-500-kurus-1927.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-500-kurus-1925-1929/?tid=91329",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-839-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/70/469/70469098-2/turkey-500-kurus-1927.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-500-kurus-1925-1929/?tid=91329",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-839-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-341",
+      "currency": "turkish-lira",
+      "denomination": "500-kurus",
+      "catalog_number": "KM# 848",
+      "fields": {
+        "title": "500 курушей · 1927–1928 · золото, ziynet (monnaie de luxe)",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-500-kurus-1927-1928/?tid=91330",
+        "issue_range": "1927–1928",
+        "metal": "Золото 0.917",
+        "composition": "Золото 0.917",
+        "description": "первые монеты турецкой республики. KM# 848. анкарское золото; uCoin относит к регулярным монетам, в других каталогах — специальные золотые выпуски. широкий тонкий тип ziynet (monnaie de luxe).",
+        "edge": "",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "35.08",
+        "diameter_mm": "49",
+        "obverse_description": "название республики, полумесяц со звездой, растительный орнамент.",
+        "reverse_description": "надпись «Анкара» и год выпуска в декоративном обрамлении."
+      },
+      "issues": [
+        {
+          "year": 1927,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "500 курушей · 1927",
+            "mintage_unc": 5097,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        },
+        {
+          "year": 1928,
+          "mint": "Анкара",
+          "variety": "",
+          "fields": {
+            "title": "500 курушей · 1928",
+            "mintage_unc": 2242,
+            "mintage_note": "тираж по uCoin; сверка с Numista, NGC и историческими каталогами. «Анкара» — обозначение на монете; некоторые аукционные источники указывают изготовление в Стамбуле."
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/86/509/86509826-1/turkey-500-kurus-1927.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-500-kurus-1927-1928/?tid=91330",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-848-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/86/509/86509826-2/turkey-500-kurus-1927.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-500-kurus-1927-1928/?tid=91330",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-1922-1933/km-848-reverse.jpg"
+        }
+      }
+    }
+  ]
+}
