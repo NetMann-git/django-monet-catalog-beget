@@ -10,6 +10,7 @@ from django.test import TestCase
 from apps.products.models import (Country, Period, CurrencySystem, Denomination, CoinType,
                                   CoinIssue, CoinIssueWish, CoinSpecimen)
 from apps.products.varieties447 import PLAN, guard_import
+from apps.products.plan449 import current_label
 
 
 class Varieties447Tests(TestCase):
@@ -87,7 +88,8 @@ class Varieties447Tests(TestCase):
         for r, issue in zip(PLAN, CoinIssue.objects.order_by('pk')):
             key = tuple(r['key'])
             lookup = dict(year=r['year'], mint=r['mint'], variety=r['new'])
-            matches = [i for i in coins[key] if all(i.get(k, '') == v for k,v in lookup.items())]
+            actual = dict(lookup, variety=current_label(key, lookup))
+            matches = [i for i in coins[key] if all(i.get(k, '') == v for k,v in actual.items())]
             self.assertEqual(len(matches), 1)
             self.assertTrue(r['amounts'].items() <= matches[0]['fields'].items())
             with self.assertRaises(ValueError):

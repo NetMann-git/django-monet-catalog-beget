@@ -7,6 +7,7 @@ from django.db import transaction
 
 from apps.products.models import CoinIssue, Denomination
 from apps.products.varieties447 import PLAN, ALIASES
+from apps.products.plan449 import current_label
 
 
 def locate(row):
@@ -18,9 +19,10 @@ def locate(row):
     )
     if len(parents) != 1:
         raise CommandError(f'{country} {number}: номинал не найден или неоднозначен.')
+    labels = (row["old"], row["new"], current_label(tuple(row["key"]), dict(row, variety=row["new"])))
     matches = CoinIssue.objects.select_for_update().filter(
         coin_type__denomination=parents[0], coin_type__catalog_number=number,
-        year=row['year'], mint=row['mint'], variety__in=[row['old'], row['new']],
+        year=row['year'], mint=row['mint'], variety__in=labels,
     )
     if len(matches) != 1:
         raise CommandError(f"{country} {number} {row['year']} {row['old']}: найдено {len(matches)}. Остановлено.")
@@ -28,7 +30,7 @@ def locate(row):
     amounts = {f'mintage_{kind}': None for kind in ('unc', 'bu', 'proof')}
     amounts.update({k + '_unknown': False for k in amounts})
     amounts.update(row['amounts'])
-    if (issue.mint != row['mint'] or issue.variety not in (row['old'], row['new'])
+    if (issue.mint != row['mint'] or issue.variety not in labels
             or any(getattr(issue, k) != v for k, v in amounts.items())):
         raise CommandError(f'ID {issue.pk}: расходятся двор, разновидность или тираж.')
     return issue
@@ -72,7 +74,7 @@ class Command(BaseCommand):
                         or before != [row['new'], '']):
                     raise CommandError(f'ID {pk}: копия не подходит или запись изменена.')
             else:
-                if issue.variety == row['new']:
+                if issue.variety != row["old"]:
                     continue
                 if issue.mintage_note not in ('', row['note']):
                     raise CommandError(f'ID {pk}: нестандартное примечание, сохранено без изменений.')
