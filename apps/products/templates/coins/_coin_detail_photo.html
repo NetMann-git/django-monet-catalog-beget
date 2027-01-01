@@ -5,6 +5,6 @@
   <figcaption>
     <strong>{{ photo.label }}</strong>
     {% if photo.note %}<span>{{ photo.note }}</span>{% endif %}
-    {% if photo.credit %}<small><a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></small>{% endif %}
+    {% if photo.credit %}<small>{% include "coins/_photo_credit.html" with photo=photo only %}</small>{% endif %}
   </figcaption>
 </figure>

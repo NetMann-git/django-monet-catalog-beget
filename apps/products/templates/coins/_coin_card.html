@@ -23,7 +23,7 @@
         {% if card.photos %}
           <ul class="coin-period-card__credits">
             {% for photo in card.photos %}
-              {% if photo.credit %}<li>{{ photo.label }} · <a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></li>{% endif %}
+              {% if photo.credit %}<li>{{ photo.label }} · {% include "coins/_photo_credit.html" with photo=photo only %}</li>{% endif %}
             {% endfor %}
           </ul>
         {% endif %}

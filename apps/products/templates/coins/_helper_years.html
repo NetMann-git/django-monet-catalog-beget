@@ -1,4 +1,4 @@
-{% load l10n %}
+{% load photo_credit l10n %}
 {% localize off %}
 <div id="hy" data-saved="{{ marked|yesno:'1,0' }}">
 <h1>Погодовка</h1>
@@ -55,7 +55,7 @@
 <div class="hy-faces">
 {% for photo in group.photos %}
 <a href="{{ photo.url }}" data-face="{{ photo.label }}" aria-haspopup="dialog"{% if photo.side == "edge" and not forloop.first %} class="hg-edge"{% endif %}>
-<img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit }}</small>{% endif %}</a>
+<img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit|credit_label:"Фото" }}</small>{% endif %}</a>
 {% empty %}Фото периода пока нет{% endfor %}
 </div>
 {% if group.photos %}

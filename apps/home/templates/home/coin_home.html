@@ -87,7 +87,7 @@
                     <dt>Масса</dt><dd>{% if coin.weight_g is not None %}{{ coin.weight_g|floatformat:"-4" }} г{% else %}—{% endif %}</dd>
                     {% if coin.edge %}<dt>Гурт</dt><dd>{{ coin.edge }}</dd>{% endif %}
                   </dl>
-                  {% if photo.credit %}<small class="coin-home__credit"><a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.terms_url }}">{{ photo.terms }}</a></small>{% endif %}
+                  {% if photo.credit %}<small class="coin-home__credit">{% include "coins/_photo_credit.html" with photo=photo only %}</small>{% endif %}
                   <a class="coin-home__more" href="{% url 'coin_type' coin.pk %}">Подробнее <span aria-hidden="true">→</span></a>
                 </div>
               </article>

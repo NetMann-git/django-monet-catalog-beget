@@ -1,4 +1,4 @@
-{% load static l10n %}
+{% load photo_credit static l10n %}
 {% localize off %}
 <section id="hc">
 {% if country %}
@@ -24,7 +24,7 @@
 <div class="hc-grid">
 {% for d in denoms %}<a href="?mode=check&country={{ country.pk }}&denom={{ d.pk }}">
 {% if d.cover %}<img src="{{ d.cover.url }}" loading="lazy" alt="{{ d.cover.label }}">{% else %}<span class="hc-blank">Нет фото</span>{% endif %}
-{{ d.name }}{% if d.cover.credit %}<small>{{ d.cover.credit }}</small>{% endif %}</a>{% endfor %}
+{{ d.name }}{% if d.cover.credit %}<small>{{ d.cover.credit|credit_label:"Фото" }}</small>{% endif %}</a>{% endfor %}
 </div>
 {% endfor %}
 {% elif not checked %}
@@ -49,7 +49,7 @@
 <div class="hy-title">{{ group.category }} · {{ group.title }}{% if group.variety %} · {{ group.variety }}{% endif %} {{ group.number }}</div>
 <div class="hy-faces">{% for photo in group.photos %}
 <a href="{{ photo.url }}" data-face="{{ photo.label }}" aria-haspopup="dialog"{% if photo.side == "edge" and not forloop.first %} class="hg-edge"{% endif %}>
-<img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit }}</small>{% endif %}</a>
+<img src="{{ photo.url }}" alt="{{ photo.label }}" loading="lazy">{{ photo.label }}{% if photo.credit %}<small> · {{ photo.credit|credit_label:"Фото" }}</small>{% endif %}</a>
 {% empty %}Фото периода пока нет{% endfor %}</div>
 {% if group.photos %}
 <div class="cg-open">{% include "coins/_guide_data.html" with photos=group.photos %}

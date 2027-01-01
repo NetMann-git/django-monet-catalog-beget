@@ -1,5 +1,5 @@
 {% extends "coins/base.html" %}
-{% load static l10n euro_local %}
+{% load photo_credit static l10n euro_local %}
 {% block title %}{% if commemorative %}Юбилейные 2 евро · {% endif %}Определитель монет евро{% if label %} · {{ label }}{% endif %}{% endblock %}
 {% block body_attributes %} class="coin-home"{% endblock %}
 {% block main_attributes %} class="coin-home__frame ef"{% endblock %}
@@ -116,7 +116,7 @@
 <div class="ef-card"><a href="?{% if guest_mode %}mode=euro&amp;{% endif %}value={{ n }}" class="ef-pick">
 {% if photo %}<img src="{{ photo.url }}" alt="Общая сторона · {{ title }}">{% else %}<span class="ef-placeholder">Нет фото</span>{% endif %}
 <strong>{{ title }}</strong></a>
-{% if photo.credit %}<small>{% if photo.source %}<a href="{{ photo.source }}" target="_blank" rel="noreferrer">{{ photo.credit }}</a>{% else %}{{ photo.credit }}{% endif %}</small>{% endif %}</div>
+{% if photo.credit %}<small>{% if photo.source %}<a href="{{ photo.source }}" target="_blank" rel="noreferrer">{{ photo.credit|credit_label:"Фото" }}</a>{% else %}{{ photo.credit|credit_label:"Фото" }}{% endif %}</small>{% endif %}</div>
 {% endfor %}
 </div>
 {% else %}
@@ -172,7 +172,7 @@
 {% endif %}
 <button type="button" class="ef-next" hidden>Следующая монета →</button>
 {% for coin in card.types %}<a class="ef-type" href="{% url 'coin_type' coin.pk %}">{% if commemorative %}Подробнее{% else %}{{ coin.title }}{% endif %}{% if card.types|length > 1 %} · {{ coin.issue_range }}{% endif %} →</a>{% endfor %}
-{% if card.face.credit %}<small>{% if card.face.source %}<a href="{{ card.face.source }}" rel="noreferrer" target="_blank">{{ card.face.credit }}</a>{% else %}{{ card.face.credit }}{% endif %}{% if card.face.terms_url %} · <a href="{{ card.face.terms_url }}" rel="noreferrer" target="_blank">Условия</a>{% endif %}</small>{% endif %}
+{% if card.face.credit %}<small>{% if card.face.source %}<a href="{{ card.face.source }}" rel="noreferrer" target="_blank">{{ card.face.credit|credit_label:"Фото" }}</a>{% else %}{{ card.face.credit|credit_label:"Фото" }}{% endif %}{% if card.face.terms_url %} · <a href="{{ card.face.terms_url }}" rel="noreferrer" target="_blank">Условия</a>{% endif %}</small>{% endif %}
 </div></article>
 {% empty %}<p>Подходящих выпусков нет. Уточните надпись или сбросьте фильтры.</p>{% endfor %}
 </div>
