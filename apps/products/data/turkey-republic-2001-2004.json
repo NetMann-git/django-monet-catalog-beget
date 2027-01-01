@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "turkey",
+      "period": "ucoin-97",
+      "currency": "turkish-lira",
+      "denomination": "5000-lira",
+      "catalog_number": "KM# 1029.2",
+      "fields": {
+        "title": "5 000 лир · 1998–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-5.000-lira-1998-2001/?tid=16430",
+        "issue_range": "1998–2001",
+        "metal": "Латунь",
+        "composition": "Латунь",
+        "description": "турецкая лира до деноминации 2005 года. KM# 1029.2. облегченная заготовка 3,48 г; весь тип отнесен к этому периоду в uCoin.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Монетное (180°)",
+        "weight_g": "3.48",
+        "diameter_mm": "19.48",
+        "thickness_mm": "1.2",
+        "obverse_description": "портрет Мустафы Кемаля Ататюрка.",
+        "obverse_legend": "TÜRKİYE CUMHURİYETİ",
+        "reverse_description": "номинал, полумесяц со звездой, тюльпан.",
+        "reverse_legend": "5000 LİRA"
+      },
+      "issues": [
+        {
+          "year": 1998,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "5 000 лир · 1998",
+            "mintage_note": "Numista N#814; сверка с uCoin.",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "5 000 лир · 1999",
+            "mintage_note": "Numista N#814; сверка с uCoin.",
+            "mintage_unc": 7621000
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "5 000 лир · 2000",
+            "mintage_note": "Numista N#814; сверка с uCoin.",
+            "mintage_unc": 1452000,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "5 000 лир · 2001",
+            "mintage_note": "Numista N#814; сверка с uCoin.",
+            "mintage_unc": 8758000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/68/25/231368/850893_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/aziya/turciya/tureckaya-respublika/turciya-5000lir-lira-1999-231368/",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1029-2-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/68/25/231368/850894_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/aziya/turciya/tureckaya-respublika/turciya-5000lir-lira-1999-231368/",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1029-2-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-97",
+      "currency": "turkish-lira",
+      "denomination": "10000-lira",
+      "catalog_number": "KM# 1027",
+      "fields": {
+        "title": "10 000 лир · 1997–2001",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-10000-lira-1997-2001/?tid=16435",
+        "issue_range": "1997–2001",
+        "metal": "Медь-цинк-никель",
+        "composition": "Медь-цинк-никель",
+        "description": "турецкая лира до деноминации 2005 года. KM# 1027. тонкая заготовка с буквами T.C. на гурте (KM# 1027.3 по Numista); не путать с KM# 1027.1 и 1027.2.",
+        "edge": "Рубчатый с надписью T.C. (6 повторов)",
+        "shape": "Круг",
+        "orientation": "Монетное (180°)",
+        "weight_g": "6.75",
+        "diameter_mm": "23.5",
+        "thickness_mm": "2.1",
+        "obverse_description": "портрет Мустафы Кемаля Ататюрка.",
+        "obverse_legend": "TÜRKİYE CUMHURİYETİ",
+        "reverse_description": "номинал, полумесяц со звездой, тюльпан.",
+        "reverse_legend": "10 BİN LİRA"
+      },
+      "issues": [
+        {
+          "year": 1997,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "10 000 лир · 1997",
+            "mintage_note": "Numista N#1326, только KM# 1027.3 (гурт T.C.); тиражи KM# 1027.1 и 1027.2 не входят.",
+            "mintage_unc_unknown": true,
+            "mintage_bu_unknown": true
+          }
+        },
+        {
+          "year": 1998,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "10 000 лир · 1998",
+            "mintage_note": "Numista N#1326, только KM# 1027.3 (гурт T.C.); тиражи KM# 1027.1 и 1027.2 не входят.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1999,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "10 000 лир · 1999",
+            "mintage_note": "Numista N#1326, только KM# 1027.3 (гурт T.C.); тиражи KM# 1027.1 и 1027.2 не входят.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 2000,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "10 000 лир · 2000",
+            "mintage_note": "Numista N#1326, только KM# 1027.3 (гурт T.C.); тиражи KM# 1027.1 и 1027.2 не входят.",
+            "mintage_unc": 8706000
+          }
+        },
+        {
+          "year": 2001,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "10 000 лир · 2001",
+            "mintage_note": "Numista N#1326, только KM# 1027.3 (гурт T.C.); тиражи KM# 1027.1 и 1027.2 не входят.",
+            "mintage_unc": 241000,
+            "mintage_bu_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/53/963/53963380-1/turkey-10000-lira-1999.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-10000-lira-1997-2001/?tid=16435",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1027-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/53/963/53963380-2/turkey-10000-lira-1999.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-10000-lira-1997-2001/?tid=16435",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1027-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-97",
+      "currency": "turkish-lira",
+      "denomination": "25000-lira",
+      "catalog_number": "KM# 1104",
+      "fields": {
+        "title": "25 000 лир · 2001–2004",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-25000-lira-2001-2004/?tid=12717",
+        "issue_range": "2001–2004",
+        "metal": "Медно-цинковый сплав",
+        "composition": "Медно-цинковый сплав",
+        "description": "турецкая лира до деноминации 2005 года. KM# 1104.",
+        "edge": "Гладкий",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "2.7",
+        "diameter_mm": "17",
+        "thickness_mm": "1.5",
+        "obverse_description": "портрет Мустафы Кемаля Ататюрка.",
+        "obverse_legend": "TÜRKİYE CUMHURİYETİ",
+        "reverse_description": "номинал, полумесяц со звездой.",
+        "reverse_legend": "25 BİN LİRA"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "25 000 лир · 2001",
+            "mintage_note": "Numista N#18628; сверка с uCoin.",
+            "mintage_unc": 9072000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "25 000 лир · 2002",
+            "mintage_note": "Numista N#18628; сверка с uCoin.",
+            "mintage_unc": 1390000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "25 000 лир · 2003",
+            "mintage_note": "Numista N#18628; сверка с uCoin.",
+            "mintage_unc": 794000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "25 000 лир · 2004",
+            "mintage_note": "6000 в наборах (BU по uCoin); отдельный тираж для обращения не указан.",
+            "mintage_bu": 6000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/46/63/110346/328974_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/aziya/turciya/tureckaya-respublika/turciya-25000-lir-25-bin-110346/",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1104-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/46/63/110346/328973_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/aziya/turciya/tureckaya-respublika/turciya-25000-lir-25-bin-110346/",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1104-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-97",
+      "currency": "turkish-lira",
+      "denomination": "50000-lira",
+      "catalog_number": "KM# 1105",
+      "fields": {
+        "title": "50 000 лир · 2001–2004",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-50000-lira-2001-2004/?tid=12720",
+        "issue_range": "2001–2004",
+        "metal": "Медь-цинк-никель",
+        "composition": "Медь-цинк-никель",
+        "description": "турецкая лира до деноминации 2005 года. KM# 1105.",
+        "edge": "Гладкий",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "3.2",
+        "diameter_mm": "17.5",
+        "thickness_mm": "1.5",
+        "obverse_description": "портрет Мустафы Кемаля Ататюрка.",
+        "obverse_legend": "TÜRKİYE CUMHURİYETİ",
+        "reverse_description": "номинал, полумесяц со звездой.",
+        "reverse_legend": "50 BİN LİRA"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "50 000 лир · 2001",
+            "mintage_note": "Numista N#1344; сверка с uCoin.",
+            "mintage_unc": 34754000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "50 000 лир · 2002",
+            "mintage_note": "Numista N#1344; сверка с uCoin.",
+            "mintage_unc": 99016000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "50 000 лир · 2003",
+            "mintage_note": "Numista N#1344; сверка с uCoin.",
+            "mintage_unc": 60849000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "50 000 лир · 2004",
+            "mintage_note": "Numista N#1344; сверка с uCoin.",
+            "mintage_unc": 35388000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/37/484/37484990-1/turkey-50000-lira-2002.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-50000-lira-2001-2004/?tid=12720",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1105-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/37/484/37484990-2/turkey-50000-lira-2002.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-50000-lira-2001-2004/?tid=12720",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1105-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-97",
+      "currency": "turkish-lira",
+      "denomination": "100000-lira",
+      "catalog_number": "KM# 1106",
+      "fields": {
+        "title": "100 000 лир · 2001–2004",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-100000-lira-2001-2004/?tid=12724",
+        "issue_range": "2001–2004",
+        "metal": "Медь-цинк-никель",
+        "composition": "Медь-цинк-никель",
+        "description": "турецкая лира до деноминации 2005 года. KM# 1106.",
+        "edge": "Гладкий",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4.6",
+        "diameter_mm": "21",
+        "thickness_mm": "1.5",
+        "obverse_description": "портрет Мустафы Кемаля Ататюрка.",
+        "obverse_legend": "TÜRKİYE CUMHURİYETİ",
+        "reverse_description": "номинал, полумесяц со звездой.",
+        "reverse_legend": "100 BİN LİRA"
+      },
+      "issues": [
+        {
+          "year": 2001,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "100 000 лир · 2001",
+            "mintage_note": "Numista N#1322; сверка с uCoin.",
+            "mintage_unc": 63055000
+          }
+        },
+        {
+          "year": 2002,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "100 000 лир · 2002",
+            "mintage_note": "Numista N#1322; сверка с uCoin.",
+            "mintage_unc": 165751000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "100 000 лир · 2003",
+            "mintage_note": "Numista N#1322; сверка с uCoin.",
+            "mintage_unc": 93458000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "100 000 лир · 2004",
+            "mintage_note": "Numista N#1322; сверка с uCoin.",
+            "mintage_unc": 79478000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/55/229/55229485-1/turkey-100000-lira-2002.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-100000-lira-2001-2004/?tid=12724",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1106-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/55/229/55229485-2/turkey-100000-lira-2002.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-100000-lira-2001-2004/?tid=12724",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1106-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-97",
+      "currency": "turkish-lira",
+      "denomination": "250000-lira",
+      "catalog_number": "KM# 1137",
+      "fields": {
+        "title": "250 000 лир · 2002–2004",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/turkey-250000-lira-2002-2004/?tid=12728",
+        "issue_range": "2002–2004",
+        "metal": "Медь-цинк-никель",
+        "composition": "Медь-цинк-никель",
+        "description": "турецкая лира до деноминации 2005 года. KM# 1137.",
+        "edge": "Рубчатый с надписью TC (6 повторов)",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6.42",
+        "diameter_mm": "23.4",
+        "thickness_mm": "1.9",
+        "obverse_description": "портрет Мустафы Кемаля Ататюрка.",
+        "obverse_legend": "TÜRKİYE CUMHURİYETİ",
+        "reverse_description": "номинал, полумесяц со звездой.",
+        "reverse_legend": "250 BİN LİRA"
+      },
+      "issues": [
+        {
+          "year": 2002,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "250 000 лир · 2002",
+            "mintage_note": "Numista N#1345; сверка с uCoin.",
+            "mintage_unc": 68740000
+          }
+        },
+        {
+          "year": 2003,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "250 000 лир · 2003",
+            "mintage_note": "Numista N#1345; сверка с uCoin.",
+            "mintage_unc": 75558000
+          }
+        },
+        {
+          "year": 2004,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "250 000 лир · 2004",
+            "mintage_note": "Numista N#1345; сверка с uCoin.",
+            "mintage_unc": 63806000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/55/229/55229342-1/turkey-250000-lira-2004.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-250000-lira-2002-2004/?tid=12728",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1137-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/55/229/55229342-2/turkey-250000-lira-2004.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-250000-lira-2002-2004/?tid=12728",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1137-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-97",
+      "currency": "turkish-lira",
+      "denomination": "500000-lira",
+      "catalog_number": "KM# 1161",
+      "fields": {
+        "title": "500 000 лир · 2002 · ФАО — овца",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/turkey-500000-lira-2002/?tid=12731",
+        "issue_range": "2002",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "description": "турецкая лира до деноминации 2005 года. KM# 1161.",
+        "edge": "Гладкий",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "4.6",
+        "diameter_mm": "21",
+        "thickness_mm": "1.8",
+        "obverse_description": "номинал, год, растительный венок.",
+        "obverse_legend": "TÜRKİYE CUMHURİYETİ\n500.000 LIRA\n2002",
+        "reverse_description": "сюжет: ФАО — овца.",
+        "reverse_legend": "KIMSENIN AÇ KALMAYACAGI BIR DÜNYA"
+      },
+      "issues": [
+        {
+          "year": 2002,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "500 000 лир · 2002",
+            "mintage_note": "301300 по Numista N#6391 и FAO Coins International Catalog (fiat-panis.de).",
+            "mintage_unc": 301300
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/27/750/27750306-1/turkey-500000-lira-2002.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-500000-lira-2002/?tid=12731",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1161-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/27/750/27750306-2/turkey-500000-lira-2002.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-500000-lira-2002/?tid=12731",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1161-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-97",
+      "currency": "turkish-lira",
+      "denomination": "750000-lira",
+      "catalog_number": "KM# 1162",
+      "fields": {
+        "title": "750 000 лир · 2002 · ФАО — ангорская коза",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/turkey-750000-lira-2002/?tid=12732",
+        "issue_range": "2002",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "description": "турецкая лира до деноминации 2005 года. KM# 1162.",
+        "edge": "Гладкий",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "6.4",
+        "diameter_mm": "23.5",
+        "thickness_mm": "2",
+        "obverse_description": "номинал, год, растительный венок.",
+        "obverse_legend": "TÜRKİYE CUMHURİYETİ\n750.000 LIRA\n2002",
+        "reverse_description": "сюжет: ФАО — ангорская коза.",
+        "reverse_legend": "KİMSENİN AÇ KALMAYACAĞI BİR DÜNYA"
+      },
+      "issues": [
+        {
+          "year": 2002,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "750 000 лир · 2002",
+            "mintage_note": "301300 по Numista N#6392 и FAO Coins International Catalog; 301300000 в uCoin не подтверждено.",
+            "mintage_unc": 301300
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/27/750/27750297-1/turkey-750000-lira-2002.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-750000-lira-2002/?tid=12732",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1162-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/27/750/27750297-2/turkey-750000-lira-2002.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/turkey-750000-lira-2002/?tid=12732",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1162-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "turkey",
+      "period": "ucoin-97",
+      "currency": "turkish-lira",
+      "denomination": "1000000-lira",
+      "catalog_number": "KM# 1163",
+      "fields": {
+        "title": "1 000 000 лир · 2002 · Юнус Эмре",
+        "category": "2",
+        "source_url": "https://en.ucoin.net/coin/turkey-1000000-lira-2002/?tid=12733",
+        "issue_range": "2002",
+        "metal": "Медно-никелевый сплав",
+        "composition": "Медно-никелевый сплав",
+        "description": "турецкая лира до деноминации 2005 года. KM# 1163.",
+        "edge": "Рубчатый",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "weight_g": "12",
+        "diameter_mm": "31.9",
+        "thickness_mm": "2.1",
+        "obverse_description": "номинал, год, растительный венок.",
+        "obverse_legend": "TÜRKİYE CUMHURİYETİ\n1.000.000 LIRA\n2002",
+        "reverse_description": "сюжет: Юнус Эмре.",
+        "reverse_legend": "1240 – 1320\nADIMIZ MİSKİNDİR BİZİM DÜŞMANIMIZ KİNDİR BİZİM\nYUNUS EMRE"
+      },
+      "issues": [
+        {
+          "year": 2002,
+          "mint": "Стамбул",
+          "variety": "",
+          "fields": {
+            "title": "1 000 000 лир · 2002",
+            "mintage_note": "точный тираж не установлен (uCoin, Numista N#9269).",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/81/35/932081/3326922_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/aziya/turciya/tureckaya-respublika/turciya-1000000-lir-lira-932081/",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1163-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/81/35/932081/3326923_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/aziya/turciya/tureckaya-respublika/turciya-1000000-lir-lira-932081/",
+          "note": "оригинальное изображение без увеличения.",
+          "path": "coins/turkey/republic-2001-2004/km-1163-reverse.jpg"
+        }
+      }
+    }
+  ]
+}
