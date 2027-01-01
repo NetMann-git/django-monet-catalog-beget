@@ -9873,5 +9873,65 @@
         "source": "https://ru.ucoin.net/coin/third_reich-10-reichspfennig-1936-1939/?tid=12599"
       }
     ]
+  },
+  {
+    "country_slug": "germany",
+    "period_slug": "ucoin-157",
+    "currency": {
+      "slug": "german-reichsmark",
+      "name": "Немецкая рейхсмарка"
+    },
+    "denominations": [
+      {
+        "slug": "1-reichspfennig",
+        "name": "1 рейхспфенниг",
+        "source": "https://ru.ucoin.net/coin/germany-1-reichspfennig-1924-1936/?tid=21761"
+      },
+      {
+        "slug": "2-reichspfennig",
+        "name": "2 рейхспфеннига",
+        "source": "https://ru.ucoin.net/coin/germany-2-reichspfennig-1924-1936/?tid=21863"
+      },
+      {
+        "slug": "5-reichspfennig",
+        "name": "5 рейхспфеннигов",
+        "source": "https://ru.ucoin.net/coin/germany-5-reichspfennig-1924-1936/?tid=21879"
+      },
+      {
+        "slug": "10-reichspfennig",
+        "name": "10 рейхспфеннигов",
+        "source": "https://ru.ucoin.net/coin/germany-10-reichspfennig-1924-1936/?tid=21922"
+      },
+      {
+        "slug": "50-reichspfennig",
+        "name": "50 рейхспфеннигов",
+        "source": "https://ru.ucoin.net/coin/germany-50-reichspfennig-1924-1925/?tid=22343"
+      },
+      {
+        "slug": "1-reichsmark",
+        "name": "1 рейхсмарка",
+        "source": "https://ru.ucoin.net/coin/germany-1-reichsmark-1925-1927/?tid=22356"
+      },
+      {
+        "slug": "2-reichsmark",
+        "name": "2 рейхсмарки",
+        "source": "https://ru.ucoin.net/coin/germany-2-reichsmark-1925-1931/?tid=22359"
+      },
+      {
+        "slug": "3-reichsmark",
+        "name": "3 рейхсмарки",
+        "source": "https://ru.ucoin.net/coin/germany-3-reichsmark-1925/?tid=22657"
+      },
+      {
+        "slug": "5-reichsmark",
+        "name": "5 рейхсмарок",
+        "source": "https://ru.ucoin.net/coin/germany-5-reichsmark-1925/?tid=22901"
+      },
+      {
+        "slug": "4-reichspfennig",
+        "name": "4 рейхспфеннига",
+        "source": "https://ru.ucoin.net/coin/germany-4-reichspfennig-1932/?tid=21878"
+      }
+    ]
   }
 ]
