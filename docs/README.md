@@ -2240,3 +2240,7 @@ python manage.py check_additional_issues --settings=config.settings.dev
 ## Шаг 451: vietnam-south-vietnam-1953-1975
 
 Регулярные: 19; юбилейные: 4; выпуски: 32; фото: 46.
+
+## Шаг 452: vietnam-north-vietnam-1945-1975
+
+Регулярные: 8; юбилейные: 0; выпуски: 15; фото: 16.

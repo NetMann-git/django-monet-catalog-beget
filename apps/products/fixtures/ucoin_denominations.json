@@ -10703,5 +10703,50 @@
         "source": "https://en.ucoin.net/coin/south_vietnam-50-dong-1975/?tid=62273"
       }
     ]
+  },
+  {
+    "country_slug": "vietnam",
+    "period_slug": "ucoin-538",
+    "currency": {
+      "slug": "vietnamese-dong",
+      "name": "вьетнамский донг"
+    },
+    "denominations": [
+      {
+        "slug": "1-xu",
+        "name": "1 су",
+        "source": "https://en.ucoin.net/coin/vietnam-1-xu-1958/?tid=62250"
+      },
+      {
+        "slug": "2-xu",
+        "name": "2 су",
+        "source": "https://en.ucoin.net/coin/vietnam-2-xu-1958/?tid=62251"
+      },
+      {
+        "slug": "5-xu",
+        "name": "5 су",
+        "source": "https://en.ucoin.net/coin/vietnam-5-xu-1958/?tid=62279"
+      },
+      {
+        "slug": "20-xu",
+        "name": "20 су",
+        "source": "https://en.ucoin.net/coin/vietnam-20-xu-1945/?tid=62253"
+      },
+      {
+        "slug": "5-hao",
+        "name": "5 хао",
+        "source": "https://en.ucoin.net/coin/vietnam-5-hao-1946/?tid=62254"
+      },
+      {
+        "slug": "1-dong",
+        "name": "1 донг",
+        "source": "https://en.ucoin.net/coin/vietnam-1-dong-1946/?tid=62255"
+      },
+      {
+        "slug": "2-dong",
+        "name": "2 донга",
+        "source": "https://en.ucoin.net/coin/vietnam-2-dong-1946/?tid=62256"
+      }
+    ]
   }
 ]
