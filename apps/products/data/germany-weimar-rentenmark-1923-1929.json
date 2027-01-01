@@ -1,0 +1,929 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "germany",
+      "period": "ucoin-156",
+      "currency": "german-rentenmark",
+      "denomination": "1-rentenpfennig",
+      "catalog_number": "KM# 30",
+      "fields": {
+        "title": "1 рентенпфенниг · 1923–1929",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/germany-1-rentenpfennig-1923-1929/?tid=21680",
+        "issue_range": "1923–1929",
+        "metal": "Бронза",
+        "composition": "бронза",
+        "weight_g": "2",
+        "diameter_mm": "17.4",
+        "thickness_mm": "1",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "description": "регулярная разменная монета рентенмарки. km# 30, jaeger 306. редкие экземпляры 1925 A и 1929 F отчеканены ошибочной парой штемпелей.",
+        "obverse_description": "номинал, название государства.",
+        "reverse_description": "связанный сноп колосьев, год по сторонам и знак монетного двора.",
+        "obverse_legend": "1\nDEUTSCHES REICH\nRENTENPFENNIG",
+        "reverse_legend": "",
+        "obverse_designer": "Reinhard Kullrich",
+        "reverse_designer": "Reinhard Kullrich"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1923 A",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 12628587,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1923 D",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 D. в uCoin приведена отдельная оценка; не суммируется.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "E — мульденхюттен",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1923 E",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 2200000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1923 F",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 F. в uCoin приведена отдельная оценка; не суммируется.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1923 G",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 G. в uCoin приведена отдельная оценка; не суммируется.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1923 J",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 1470000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1924 A",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 55273481,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1924 D",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 D.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 17539787,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "E — мульденхюттен",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1924 E",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 6838000,
+            "mintage_proof": 191
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1924 F",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 F.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 10346703,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1924 G",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 G.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 7366428,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1924 J",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 11024385,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1925 A",
+            "mintage_note": "тираж по jaeger. ошибочная пара штемпелей; отдельный тираж неизвестен, входит в отчётный тираж 1 рейхспфеннига.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1929,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "1 рентенпфенниг · 1929 F",
+            "mintage_note": "тираж по jaeger. ошибочная пара штемпелей; отдельный тираж неизвестен, входит в отчётный тираж 1 рейхспфеннига.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://i.ucoin.net/coin/29/207/29207902-1/germany-1-rentenpfennig-1924.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://ru.ucoin.net/coin/germany-1-rentenpfennig-1923-1929/?tid=21680",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-30-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://i.ucoin.net/coin/29/207/29207902-2/germany-1-rentenpfennig-1924.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://ru.ucoin.net/coin/germany-1-rentenpfennig-1923-1929/?tid=21680",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-30-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-156",
+      "currency": "german-rentenmark",
+      "denomination": "2-rentenpfennig",
+      "catalog_number": "KM# 31",
+      "fields": {
+        "title": "2 рентенпфеннига · 1923–1924",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/germany-2-rentenpfennig-1923-1924/?tid=21694",
+        "issue_range": "1923–1924",
+        "metal": "Бронза",
+        "composition": "бронза",
+        "weight_g": "3.3",
+        "diameter_mm": "20",
+        "thickness_mm": "1.45",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "edge": "Гладкий",
+        "description": "регулярная разменная монета рентенмарки. km# 31, jaeger 307. у 1924 E и J цифра 4 с основанием.",
+        "obverse_description": "номинал, название государства.",
+        "reverse_description": "связанный сноп колосьев, год по сторонам и знак монетного двора.",
+        "obverse_legend": "2\nDEUTSCHES REICH\nRENTENPFENNIG",
+        "reverse_legend": "",
+        "obverse_designer": "Reinhard Kullrich",
+        "reverse_designer": "Reinhard Kullrich"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1923 A",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 8587390,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1923 D",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 1489869,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1923 F",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 F.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1923 G",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 G.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1923 J",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 J.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1924 A",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 80864443,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1924 D",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 19899351,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "E — мульденхюттен",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1924 E",
+            "mintage_note": "тираж по jaeger. uCoin указывает 6595000, в jaeger — 10547000.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 10547000,
+            "mintage_proof": 185
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1924 F",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 F.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 14968933,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1924 G",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 G.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 10348945,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "2 рентенпфеннига · 1924 J",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 J.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 21196000,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/48/99/975748/3513026_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/evropa/germaniya/vejmarskaya-respublika/germaniya-2-975748/",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-31-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/48/99/975748/3513027_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/evropa/germaniya/vejmarskaya-respublika/germaniya-2-975748/",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-31-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-156",
+      "currency": "german-rentenmark",
+      "denomination": "5-rentenpfennig",
+      "catalog_number": "KM# 32",
+      "fields": {
+        "title": "5 рентенпфеннигов · 1923–1924",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/germany-5-rentenpfennig-1923-1924/?tid=21737",
+        "issue_range": "1923–1924",
+        "metal": "Алюминиевая бронза",
+        "composition": "алюминиевая бронза",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "thickness_mm": "1.42",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "description": "регулярная разменная монета рентенмарки. km# 32, jaeger 308. jaeger также отмечает редкую ошибочную чеканку 1925 F вне основных выпусков uCoin.",
+        "obverse_description": "номинал в ромбе, четыре дубовых листа, круговая надпись.",
+        "reverse_description": "шесть перекрещенных колосьев, знак монетного двора сверху, год внизу.",
+        "obverse_legend": "5\nDEUTSCHES REICH\nRENTENPFENNIG",
+        "reverse_legend": "",
+        "obverse_designer": "Waldemar Raemisch",
+        "reverse_designer": "Waldemar Raemisch"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1923 A",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 3083075,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1923 D",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 D.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1923 F",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 F.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1923 G",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 G.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1924 A",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 171965942,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1924 D",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 D.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 31162741,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "E — мульденхюттен",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1924 E",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 12206000,
+            "mintage_proof": 189
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1924 F",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 F.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 29031725,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1924 G",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 G.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 19216809,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "5 рентенпфеннигов · 1924 J",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 32332435,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/38/17/775038/2734081_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/evropa/germaniya/vejmarskaya-respublika/germaniya-5-775038/",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-32-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/38/17/775038/2734082_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/evropa/germaniya/vejmarskaya-respublika/germaniya-5-775038/",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-32-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-156",
+      "currency": "german-rentenmark",
+      "denomination": "10-rentenpfennig",
+      "catalog_number": "KM# 33",
+      "fields": {
+        "title": "10 рентенпфеннигов · 1923–1925",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/germany-10-rentenpfennig-1923-1925/?tid=21740",
+        "issue_range": "1923–1925",
+        "metal": "Алюминиевая бронза",
+        "composition": "алюминиевая бронза",
+        "weight_g": "3.92",
+        "diameter_mm": "21",
+        "thickness_mm": "1.69",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "description": "регулярная разменная монета рентенмарки. km# 33, jaeger 309. 1925 F — ошибочная пара штемпелей.",
+        "obverse_description": "номинал в ромбе, четыре дубовых листа, круговая надпись.",
+        "reverse_description": "шесть перекрещенных колосьев, знак монетного двора сверху, год внизу.",
+        "obverse_legend": "10\nDEUTSCHES REICH\nRENTENPFENNIG",
+        "reverse_legend": "",
+        "obverse_designer": "Waldemar Raemisch",
+        "reverse_designer": "Waldemar Raemisch"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1923 A",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 A.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1923 D",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 D.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1923 F",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 F.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1923 G",
+            "mintage_note": "тираж по jaeger. отдельный тираж неизвестен; входит в 1924 G.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1924 A",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 A.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 169956017,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1924 D",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 D.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 33893698,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "E — мульденхюттен",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1924 E",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 18679000,
+            "mintage_proof": 190
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1924 F",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 F.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 42237299,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1924 G",
+            "mintage_note": "тираж по jaeger. общий тираж включает 1923 G.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 18758288,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1924 J",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 33928168,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1925,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "10 рентенпфеннигов · 1925 F",
+            "mintage_note": "тираж по jaeger. ошибочная пара штемпелей; оценка jaeger около 12500, входит в тираж 10 рейхспфеннигов 1925 F; отдельно не суммируется.",
+            "mintage_bu_unknown": true,
+            "mintage_unc_unknown": true,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2015-06-06_11-21-48_monnaie.jpg",
+          "credit": "Wikimedia Commons / Thomas Bresson",
+          "terms": "CC BY 3.0",
+          "terms_url": "https://creativecommons.org/licenses/by/3.0/",
+          "note": "кадрирование и уменьшение; https://commons.wikimedia.org/wiki/File:2015-06-06_11-21-48_monnaie.jpg",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-33-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2015-06-06_11-21-48_monnaie.jpg",
+          "credit": "Wikimedia Commons / Thomas Bresson",
+          "terms": "CC BY 3.0",
+          "terms_url": "https://creativecommons.org/licenses/by/3.0/",
+          "note": "кадрирование и уменьшение; https://commons.wikimedia.org/wiki/File:2015-06-06_11-21-48_monnaie.jpg",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-33-reverse.jpg"
+        }
+      }
+    },
+    {
+      "country": "germany",
+      "period": "ucoin-156",
+      "currency": "german-rentenmark",
+      "denomination": "50-rentenpfennig",
+      "catalog_number": "KM# 34",
+      "fields": {
+        "title": "50 рентенпфеннигов · 1923–1924",
+        "category": "1",
+        "source_url": "https://ru.ucoin.net/coin/germany-50-rentenpfennig-1923-1924/?tid=21752",
+        "issue_range": "1923–1924",
+        "metal": "Алюминиевая бронза",
+        "composition": "алюминиевая бронза",
+        "weight_g": "5.17",
+        "diameter_mm": "24",
+        "thickness_mm": "1.65",
+        "shape": "Круг",
+        "orientation": "Медальное (0°)",
+        "edge": "Рубчатый",
+        "description": "регулярная разменная монета рентенмарки. km# 34, jaeger 310. изъятие из обращения началось в 1928 году; утратила силу 1 декабря 1929 года.",
+        "obverse_description": "номинал в ромбе, четыре дубовых листа, круговая надпись.",
+        "reverse_description": "шесть перекрещенных колосьев, знак монетного двора сверху, год внизу.",
+        "obverse_legend": "50\nDEUTSCHES REICH\nRENTENPFENNIG",
+        "reverse_legend": "",
+        "obverse_designer": "Waldemar Raemisch",
+        "reverse_designer": "Waldemar Raemisch"
+      },
+      "issues": [
+        {
+          "year": 1923,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1923 A",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 450861,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1923 D",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 191865,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1923 F",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 120000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1923 G",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 120000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1923,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1923 J",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 4000,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "A — берлин",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1924 A",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 117364604,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "D — мюнхен",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1924 D",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 30970627,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "E — мульденхюттен",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1924 E",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 14668000,
+            "mintage_proof": 190
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "F — штутгарт",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1924 F",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 21968181,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "G — карлсруэ",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1924 G",
+            "mintage_note": "тираж по jaeger.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 13348957,
+            "mintage_proof_unknown": true
+          }
+        },
+        {
+          "year": 1924,
+          "mint": "J — гамбург",
+          "variety": "",
+          "fields": {
+            "title": "50 рентенпфеннигов · 1924 J",
+            "mintage_note": "тираж по jaeger. uCoin указывает 17252000, в jaeger — 17779252.",
+            "mintage_bu_unknown": true,
+            "mintage_unc": 17779252,
+            "mintage_proof_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/54/53/883754/3114548_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/evropa/germaniya/vejmarskaya-respublika/germaniya-50-883754/",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-34-obverse.jpg"
+        },
+        "reverse": {
+          "source": "https://cdn.monetnik.ru/storage/market-lot/54/53/883754/3114546_big.jpg",
+          "credit": "Monetnik",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.monetnik.ru/monety/mira/evropa/germaniya/vejmarskaya-respublika/germaniya-50-883754/",
+          "note": "фото монеты данного типа без увеличения.",
+          "path": "coins/germany/weimar-rentenmark-1923-1929/km-34-reverse.jpg"
+        }
+      }
+    }
+  ]
+}

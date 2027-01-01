@@ -9933,5 +9933,40 @@
         "source": "https://ru.ucoin.net/coin/germany-4-reichspfennig-1932/?tid=21878"
       }
     ]
+  },
+  {
+    "country_slug": "germany",
+    "period_slug": "ucoin-156",
+    "currency": {
+      "slug": "german-rentenmark",
+      "name": "Немецкая рентенмарка"
+    },
+    "denominations": [
+      {
+        "slug": "1-rentenpfennig",
+        "name": "1 рентенпфенниг",
+        "source": "https://ru.ucoin.net/coin/germany-1-rentenpfennig-1923-1929/?tid=21680"
+      },
+      {
+        "slug": "2-rentenpfennig",
+        "name": "2 рентенпфеннига",
+        "source": "https://ru.ucoin.net/coin/germany-2-rentenpfennig-1923-1924/?tid=21694"
+      },
+      {
+        "slug": "5-rentenpfennig",
+        "name": "5 рентенпфеннигов",
+        "source": "https://ru.ucoin.net/coin/germany-5-rentenpfennig-1923-1924/?tid=21737"
+      },
+      {
+        "slug": "10-rentenpfennig",
+        "name": "10 рентенпфеннигов",
+        "source": "https://ru.ucoin.net/coin/germany-10-rentenpfennig-1923-1925/?tid=21740"
+      },
+      {
+        "slug": "50-rentenpfennig",
+        "name": "50 рентенпфеннигов",
+        "source": "https://ru.ucoin.net/coin/germany-50-rentenpfennig-1923-1924/?tid=21752"
+      }
+    ]
   }
 ]
