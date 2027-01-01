@@ -10443,5 +10443,65 @@
         "source": "https://en.ucoin.net/coin/turkey-500-kurus-1925-1929/?tid=91329"
       }
     ]
+  },
+  {
+    "country_slug": "turkey",
+    "period_slug": "ucoin-498",
+    "currency": {
+      "slug": "ottoman-lira",
+      "name": "Османская лира"
+    },
+    "denominations": [
+      {
+        "slug": "40-para",
+        "name": "40 пара",
+        "source": "https://en.ucoin.net/coin/ottoman_empire-40-para-1918/?tid=59452"
+      },
+      {
+        "slug": "2-kurus",
+        "name": "2 куруша",
+        "source": "https://en.ucoin.net/coin/ottoman_empire-2-kurus-1918/?tid=59453"
+      },
+      {
+        "slug": "5-kurus",
+        "name": "5 курушей",
+        "source": "https://en.ucoin.net/coin/ottoman_empire-5-kurus-1918/?tid=60051"
+      },
+      {
+        "slug": "10-kurus",
+        "name": "10 курушей",
+        "source": "https://en.ucoin.net/coin/ottoman_empire-10-kurus-1918/?tid=60052"
+      },
+      {
+        "slug": "20-kurus",
+        "name": "20 курушей",
+        "source": "https://en.ucoin.net/coin/ottoman_empire-20-kurus-1918/?tid=60053"
+      },
+      {
+        "slug": "25-kurus",
+        "name": "25 курушей",
+        "source": "https://en.ucoin.net/coin/ottoman_empire-25-kurus-1918/?tid=60054"
+      },
+      {
+        "slug": "50-kurus",
+        "name": "50 курушей",
+        "source": "https://en.ucoin.net/coin/ottoman_empire-50-kurus-1918/?tid=60659"
+      },
+      {
+        "slug": "100-kurus",
+        "name": "100 курушей",
+        "source": "https://en.ucoin.net/coin/ottoman_empire-100-kurus-1918/?tid=60660"
+      },
+      {
+        "slug": "250-kurus",
+        "name": "250 курушей",
+        "source": "https://en.numista.com/143147"
+      },
+      {
+        "slug": "500-kurus",
+        "name": "500 курушей",
+        "source": "https://en.ucoin.net/coin/ottoman_empire-500-kurus-1918/?tid=60665"
+      }
+    ]
   }
 ]

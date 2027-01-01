@@ -2131,3 +2131,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 442: turkey-republic-1922-1933
 
 Регулярные: 15; юбилейные: 0; выпуски: 40; фото: 30.
+
+## Шаг 443: turkey-sultan-mehmed-vi-1918-1922
+
+Регулярные: 14; юбилейные: 0; выпуски: 44; фото: 28.
