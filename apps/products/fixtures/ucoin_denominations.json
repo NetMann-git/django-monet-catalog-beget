@@ -10563,5 +10563,75 @@
         "source": "https://en.ucoin.net/coin/belgium-25-centimes-1908-1909/?tid=49071"
       }
     ]
+  },
+  {
+    "country_slug": "vietnam",
+    "period_slug": "ucoin-175",
+    "currency": {
+      "slug": "vietnamese-dong",
+      "name": "вьетнамский донг"
+    },
+    "denominations": [
+      {
+        "slug": "1-hao",
+        "name": "1 хао",
+        "source": "https://en.ucoin.net/coin/vietnam-1-hao-1976/?tid=24404"
+      },
+      {
+        "slug": "2-hao",
+        "name": "2 хао",
+        "source": "https://en.ucoin.net/coin/vietnam-2-hao-1976/?tid=24405"
+      },
+      {
+        "slug": "5-hao",
+        "name": "5 хао",
+        "source": "https://en.ucoin.net/coin/vietnam-5-hao-1976/?tid=24406"
+      },
+      {
+        "slug": "1-dong",
+        "name": "1 донг",
+        "source": "https://en.ucoin.net/coin/vietnam-1-dong-1976/?tid=24407"
+      },
+      {
+        "slug": "200-dong",
+        "name": "200 донгов",
+        "source": "https://en.ucoin.net/coin/vietnam-200-dong-2003/?tid=24536"
+      },
+      {
+        "slug": "500-dong",
+        "name": "500 донгов",
+        "source": "https://en.ucoin.net/coin/vietnam-500-dong-2003/?tid=24537"
+      },
+      {
+        "slug": "1000-dong",
+        "name": "1000 донгов",
+        "source": "https://en.ucoin.net/coin/vietnam-1000-dong-2003/?tid=24538"
+      },
+      {
+        "slug": "2000-dong",
+        "name": "2000 донгов",
+        "source": "https://en.ucoin.net/coin/vietnam-2000-dong-2003/?tid=24733"
+      },
+      {
+        "slug": "5000-dong",
+        "name": "5000 донгов",
+        "source": "https://en.ucoin.net/coin/vietnam-5000-dong-2003/?tid=24734"
+      },
+      {
+        "slug": "5-dong",
+        "name": "5 донгов",
+        "source": "https://en.ucoin.net/coin/vietnam-5-dong-1989/?tid=24408"
+      },
+      {
+        "slug": "10-dong",
+        "name": "10 донгов",
+        "source": "https://en.ucoin.net/coin/vietnam-10-dong-1986/?tid=24409"
+      },
+      {
+        "slug": "20-dong",
+        "name": "20 донгов",
+        "source": "https://en.ucoin.net/coin/vietnam-20-dong-1989/?tid=24512"
+      }
+    ]
   }
 ]

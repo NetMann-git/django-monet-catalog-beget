@@ -2143,3 +2143,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 445: belgium-leopold-ii-1865-1909
 
 Регулярные: 38; юбилейные: 2; выпуски: 248; фото: 80.
+
+## Шаг 446: vietnam-socialist-republic-1976-2012
+
+Регулярные: 9; юбилейные: 17; выпуски: 26; фото: 52.
