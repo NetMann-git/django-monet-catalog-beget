@@ -1,0 +1,26 @@
+{% load l10n %}
+<tr>
+  <td colspan="{% if groups450.varieties and has_legacy_mintage %}8{% elif groups450.varieties or has_legacy_mintage %}7{% else %}6{% endif %}">
+    <details data-additional>
+      <summary style="cursor:pointer;color:#75421e;font-weight:600">Дополнительные выпуски ({{ extra|length }}) · {{ issue.year|unlocalize }}</summary>
+      <table aria-label="Дополнительные выпуски {{ issue.year|unlocalize }}">
+        <thead><tr><th scope="col">Наборный выпуск</th><th scope="col">Моя коллекция</th></tr></thead>
+        <tbody>
+        {% for issue, info in extra %}
+          <tr id="issue-{{ issue.pk|unlocalize }}">
+            <th scope="row">
+              {{ info.name }} · {{ info.finish }}<br>
+              <small>Тираж набора · {{ info.count|floatformat:"0g" }} комплектов</small><br>
+              <a href="{{ info.source }}" target="_blank" rel="noopener noreferrer">Состав набора</a>
+            </th>
+            <td>
+              {% include "coins/_type_collection_controls.html" %}
+              {% if user.is_authenticated %}<p role="status" data-type-collection-status hidden></p>{% endif %}
+            </td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </details>
+  </td>
+</tr>

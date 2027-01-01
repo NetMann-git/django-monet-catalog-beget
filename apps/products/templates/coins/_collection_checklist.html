@@ -1,4 +1,4 @@
-{% load l10n %}
+{% load additional_issues l10n %}
 <section data-collection-checklist{% if quick_entry %} data-collection-entry{% endif %} class="coin-detail__panel" aria-labelledby="checklist-title">
   <h2 id="checklist-title">{% if quick_entry %}Добавить монету{% else %}Погодовка{% endif %}</h2>
   {% if quick_entry %}
@@ -52,7 +52,7 @@
                   </th>
                   <td>{{ period.country.name }} · {{ period.name }}</td>
                   {% if mode == "issues" %}
-                    <td>{{ issue.mint|default:"—" }}{% if issue.variety %} · {{ issue.variety }}{% endif %}</td>
+                    <td>{{ issue.mint|default:"—" }}{% if issue.variety %} · {{ issue|set_label }}{% endif %}</td>
                   {% endif %}
                   <td>
                     {% include "coins/_collection_cell.html" %}

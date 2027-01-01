@@ -1,4 +1,4 @@
-{% load l10n %}
+{% load additional_issues l10n %}
 <section data-collection-checklist class="coin-detail__panel" aria-labelledby="wishes-title">
   <h2 id="wishes-title">Хочу купить</h2>
   <form method="get" class="coin-collection__filters" data-collection-filters>
@@ -34,7 +34,7 @@
                 </th>
                 <td>{{ period.country.name }} · {{ period.name }}</td>
                 <td>{{ issue.year|default_if_none:"—"|unlocalize }}</td>
-                <td>{{ issue.mint|default:"—" }}{% if issue.variety %} · {{ issue.variety }}{% endif %}</td>
+                <td>{{ issue.mint|default:"—" }}{% if issue.variety %} · {{ issue|set_label }}{% endif %}</td>
                 <td>
                   {% if issue.owned_count %}Есть · {{ issue.owned_count }} экз.{% else %}Нет{% endif %}
                   {% include "coins/_wish_rank.html" with rank=row.priority %}

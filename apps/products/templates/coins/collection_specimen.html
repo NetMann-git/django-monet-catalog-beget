@@ -1,5 +1,5 @@
 {% extends "coins/collection_base.html" %}
-{% load l10n static %}
+{% load additional_issues l10n static %}
 {% block extra_head %}
 {{ block.super }}
 {% if photo_count %}
@@ -14,7 +14,7 @@
   {% if specimen.issue.coin_type_id %}<a href="{% url 'coin_collection_issue' specimen.issue_id %}">К экземплярам выпуска</a>{% endif %}
 </nav>
 <h1>Экземпляр №{{ specimen.pk|unlocalize }}</h1>
-<p>{{ specimen.issue.coin_type.title|default:specimen.issue.title }} · {{ specimen.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if specimen.issue.mint %} · {{ specimen.issue.mint }}{% endif %}{% if specimen.issue.variety %} · {{ specimen.issue.variety }}{% endif %}</p>
+<p>{{ specimen.issue.coin_type.title|default:specimen.issue.title }} · {{ specimen.issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if specimen.issue.mint %} · {{ specimen.issue.mint }}{% endif %}{% if specimen.issue.variety %} · {{ specimen.issue|set_label }}{% endif %}</p>
 {% for message in messages %}<p role="status">{{ message }}</p>{% endfor %}
 {% if exchange_received %}
   <p>Получен по обмену за <a href="{% url 'coin_collection_specimen' exchange_received.given_id %}">экземпляр №{{ exchange_received.given_id|unlocalize }}</a>.</p>

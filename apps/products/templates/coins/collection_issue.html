@@ -1,10 +1,10 @@
 {% extends "coins/collection_base.html" %}
-{% load l10n %}
+{% load additional_issues l10n %}
 {% block title %}Выпуск в коллекции{% endblock %}
 {% block content %}
 <p><a href="{% url 'coin_collection' %}?country={{ period.country.slug|urlencode }}&amp;period={{ period.pk|unlocalize }}">К погодовке периода</a></p>
 <h1>{{ issue.coin_type.title }}</h1>
-<p>{{ issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if issue.mint %} · {{ issue.mint }}{% endif %}{% if issue.variety %} · {{ issue.variety }}{% endif %}</p>
+<p>{{ issue.year|default_if_none:"Год неизвестен"|unlocalize }}{% if issue.mint %} · {{ issue.mint }}{% endif %}{% if issue.variety %} · {{ issue|set_label }}{% endif %}</p>
 <p><a href="{% url 'coin_type' issue.coin_type_id %}#issue-{{ issue.pk|unlocalize }}">Выпуск в каталоге</a></p>
 
 <section class="coin-detail__panel">

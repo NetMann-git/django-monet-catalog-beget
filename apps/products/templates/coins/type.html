@@ -1,11 +1,12 @@
 {% extends "coins/base.html" %}
-{% load static l10n %}
+{% load additional_issues static l10n %}
 {% block title %}{{ coin_type.title }} · {{ period.country.name }}{% endblock %}
 {% block body_attributes %} class="coin-home coin-detail-page"{% endblock %}
 {% block main_attributes %} class="coin-home__frame coin-directory__main"{% endblock %}
 {% block header %}{% include "home/_coin_header.html" %}{% endblock %}
 {% block footer %}{% include "home/_coin_footer.html" %}{% endblock %}
 {% block extra_head %}
+<script defer src="{% static 'products/js/additional-issues.js' %}"></script>
 {% if user.is_authenticated %}
 <script src="{% static 'products/js/coin-type-collection.js' %}?v=326" defer></script>
 {% endif %}
@@ -75,13 +76,14 @@
   <section id="issues" aria-labelledby="coin-issues-title" class="coin-detail__panel">
     <h2 id="coin-issues-title">Выпуски и тиражи</h2>
     {% if issues %}
+      {% additional_groups coin_type issues as groups450 %}
       <div class="coin-detail__table" role="region" aria-labelledby="coin-issues-title" tabindex="0">
         <table>
           <thead>
             <tr>
               <th scope="col" aria-sort="descending">Год <span aria-hidden="true">↓</span></th>
               <th scope="col">Монетный двор</th>
-              {% if has_varieties %}<th scope="col">Разновидность</th>{% endif %}
+              {% if groups450.varieties %}<th scope="col">Разновидность</th>{% endif %}
               <th scope="col">UNC</th>
               <th scope="col">BU</th>
               <th scope="col">Proof</th>
@@ -90,11 +92,11 @@
             </tr>
           </thead>
           <tbody>
-            {% for issue in issues %}
+            {% for issue, extra in groups450.rows %}
               <tr id="issue-{{ issue.pk|unlocalize }}">
                 <th scope="row">{{ issue.year|default_if_none:"—"|unlocalize }}</th>
                 <td>{{ issue.mint|default:"—" }}</td>
-                {% if has_varieties %}<td>{{ issue.variety|default:"—" }}</td>{% endif %}
+                {% if groups450.varieties %}<td>{{ issue.variety|default:"—" }}</td>{% endif %}
                 <td>{% if issue.mintage_unc is not None %}{{ issue.mintage_unc|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_unc_unknown or issue.mintage_note == "Количество неизвестно" %}+{% elif issue.mintage_note %}{{ issue.mintage_note }}{% else %}—{% endif %}</td>
                 <td>{% if issue.mintage_bu is not None %}{{ issue.mintage_bu|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_bu_unknown %}+{% else %}—{% endif %}</td>
                 <td>{% if issue.mintage_proof is not None %}{{ issue.mintage_proof|stringformat:"s"|floatformat:"0g" }}{% elif issue.mintage_proof_unknown %}+{% else %}—{% endif %}</td>
@@ -104,6 +106,7 @@
                   {% if user.is_authenticated %}<p role="status" data-type-collection-status hidden></p>{% endif %}
                 </td>
               </tr>
+              {% if extra %}{% include "coins/_additional_issues.html" %}{% endif %}
             {% endfor %}
           </tbody>
         </table>
