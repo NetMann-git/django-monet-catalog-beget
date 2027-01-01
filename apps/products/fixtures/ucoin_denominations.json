@@ -10238,5 +10238,90 @@
         "source": "https://en.ucoin.net/coin/turkey-1000000-lira-2002/?tid=12733"
       }
     ]
+  },
+  {
+    "country_slug": "turkey",
+    "period_slug": "ucoin-127",
+    "currency": {
+      "slug": "turkish-lira",
+      "name": "Турецкая лира"
+    },
+    "denominations": [
+      {
+        "slug": "1-lira",
+        "name": "1 лира",
+        "source": "https://en.ucoin.net/coin/turkey-1-lira-1981/?tid=17350"
+      },
+      {
+        "slug": "5-lira",
+        "name": "5 лир",
+        "source": "https://en.ucoin.net/coin/turkey-5-lira-1981/?tid=17348"
+      },
+      {
+        "slug": "10-lira",
+        "name": "10 лир",
+        "source": "https://en.ucoin.net/coin/turkey-10-lira-1981/?tid=17357"
+      },
+      {
+        "slug": "20-lira",
+        "name": "20 лир",
+        "source": "https://en.ucoin.net/coin/turkey-20-lira-1984/?tid=16370"
+      },
+      {
+        "slug": "25-lira",
+        "name": "25 лир",
+        "source": "https://en.ucoin.net/coin/turkey-25-lira-1985-1989/?tid=16371"
+      },
+      {
+        "slug": "50-lira",
+        "name": "50 лир",
+        "source": "https://en.ucoin.net/coin/turkey-50-lira-1984-1987/?tid=17362"
+      },
+      {
+        "slug": "100-lira",
+        "name": "100 лир",
+        "source": "https://en.ucoin.net/coin/turkey-100-lira-1984-1988/?tid=16380"
+      },
+      {
+        "slug": "500-lira",
+        "name": "500 лир",
+        "source": "https://en.ucoin.net/coin/turkey-500-lira-1989-1998/?tid=16387"
+      },
+      {
+        "slug": "1000-lira",
+        "name": "1 000 лир",
+        "source": "https://en.ucoin.net/coin/turkey-1000-lira-1990-1994/?tid=16397"
+      },
+      {
+        "slug": "2500-lira",
+        "name": "2 500 лир",
+        "source": "https://en.ucoin.net/coin/turkey-2500-lira-1991-1998/?tid=16416"
+      },
+      {
+        "slug": "5000-lira",
+        "name": "5 000 лир",
+        "source": "https://en.ucoin.net/coin/turkey-5.000-lira-1992-1994/?tid=16423"
+      },
+      {
+        "slug": "10000-lira",
+        "name": "10 000 лир",
+        "source": "https://en.ucoin.net/coin/turkey-10000-lira-1994-1997/?tid=16431"
+      },
+      {
+        "slug": "25000-lira",
+        "name": "25 000 лир",
+        "source": "https://en.ucoin.net/coin/turkey-25000-lira-1995-2000/?tid=16439"
+      },
+      {
+        "slug": "50000-lira",
+        "name": "50 000 лир",
+        "source": "https://en.ucoin.net/coin/turkey-50000-lira-1996-2000/?tid=16445"
+      },
+      {
+        "slug": "100000-lira",
+        "name": "100 000 лир",
+        "source": "https://en.ucoin.net/coin/turkey-100000-lira-1999-2000/?tid=16452"
+      }
+    ]
   }
 ]
