@@ -2135,3 +2135,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 443: turkey-sultan-mehmed-vi-1918-1922
 
 Регулярные: 14; юбилейные: 0; выпуски: 44; фото: 28.
+
+## Шаг 444: austria-austro-hungarian-krone-1892-1918
+
+Регулярные: 25; юбилейные: 6; выпуски: 237; фото: 62.
