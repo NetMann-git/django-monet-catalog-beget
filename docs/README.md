@@ -2101,3 +2101,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 435: germany-military-coinage-1916-1916
 
 Регулярные: 3; юбилейные: 0; выпуски: 6; фото: 6.
+
+## Шаг 436: gibraltar-pound-1967-2026
+
+Регулярные: 70; юбилейные: 637; выпуски: 1014; фото: 1414.

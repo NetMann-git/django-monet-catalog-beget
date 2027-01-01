@@ -10028,5 +10028,85 @@
         "source": "https://ru.ucoin.net/coin/germany-3-kopeks-1916/?tid=56651"
       }
     ]
+  },
+  {
+    "country_slug": "gibraltar",
+    "period_slug": "ucoin-274",
+    "currency": {
+      "slug": "gibraltar-pound",
+      "name": "Гибралтарский фунт"
+    },
+    "denominations": [
+      {
+        "slug": "1-penny",
+        "name": "1 пенни",
+        "source": "https://ru.ucoin.net/coin/gibraltar-1-penny-1988-1995/?tid=38574"
+      },
+      {
+        "slug": "2-pence",
+        "name": "2 пенса",
+        "source": "https://en.ucoin.net/coin/gibraltar-2-pence-1988-1995/?tid=38588"
+      },
+      {
+        "slug": "5-pence",
+        "name": "5 пенсов",
+        "source": "https://ru.ucoin.net/coin/gibraltar-5-pence-1988-1990/?tid=38602"
+      },
+      {
+        "slug": "10-pence",
+        "name": "10 пенсов",
+        "source": "https://ru.ucoin.net/coin/gibraltar-10-pence-1988-1991/?tid=38680"
+      },
+      {
+        "slug": "20-pence",
+        "name": "20 пенсов",
+        "source": "https://ru.ucoin.net/coin/gibraltar-20-pence-1988-1997/?tid=38695"
+      },
+      {
+        "slug": "1-crown",
+        "name": "1 крона",
+        "source": "https://ru.ucoin.net/coin/gibraltar-1-crown-1967-1970/?tid=62077"
+      },
+      {
+        "slug": "25-new-pence",
+        "name": "25 новых пенсов",
+        "source": "https://ru.ucoin.net/coin/gibraltar-25-new-pence-1971/?tid=38708"
+      },
+      {
+        "slug": "50-pence",
+        "name": "50 пенсов",
+        "source": "https://ru.ucoin.net/coin/gibraltar-50-pence-1988-1989/?tid=38711"
+      },
+      {
+        "slug": "1-2-crown",
+        "name": "1/2 кроны",
+        "source": "https://ru.ucoin.net/coin/gibraltar-1-2-crown-2015/?tid=88928"
+      },
+      {
+        "slug": "1-pound",
+        "name": "1 фунт",
+        "source": "https://ru.ucoin.net/coin/gibraltar-1-pound-1988-1997/?tid=38724"
+      },
+      {
+        "slug": "2-pounds",
+        "name": "2 фунта",
+        "source": "https://ru.ucoin.net/coin/gibraltar-2-pounds-1988-1997/?tid=38734"
+      },
+      {
+        "slug": "5-pounds",
+        "name": "5 фунтов",
+        "source": "https://ru.ucoin.net/coin/gibraltar-5-pounds-1988-1993/?tid=38742"
+      },
+      {
+        "slug": "1-royal",
+        "name": "1 роял",
+        "source": "https://ru.ucoin.net/coin/gibraltar-1-royal-1994/?tid=77355"
+      },
+      {
+        "slug": "3-pounds",
+        "name": "3 фунта",
+        "source": "https://ru.ucoin.net/coin/gibraltar-3-pounds-2013/?tid=62018"
+      }
+    ]
   }
 ]
