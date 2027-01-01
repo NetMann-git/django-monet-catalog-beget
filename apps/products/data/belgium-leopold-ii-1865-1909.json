@@ -1,0 +1,4315 @@
+{
+  "version": 1,
+  "coins": [
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-franc",
+      "catalog_number": "KM# 24",
+      "fields": {
+        "title": "5 франков · малый портрет · 1865–1876",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-francs-1865-1876/?tid=48658",
+        "issue_range": "1865–1876",
+        "metal": "серебро 0.900",
+        "composition": "серебро 0.900",
+        "description": "5 франков, малый портрет. монетный двор брюсселя. выпуск 1878 (единственный музейный экземпляр) не включен в обращение; неподтвержденный вариант 1869 без подписи исключен.",
+        "edge": "надпись",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "коронованный герб, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nLEOP WIENER",
+        "reverse_legend": "L'UNION FAIT LA FORCE\n5 F\n1871"
+      },
+      "issues": [
+        {
+          "year": 1865,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1865",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 152. тиражи крупного и малого портретов отдельно не подтверждены.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "F без точки",
+          "fields": {
+            "title": "5 франков · 1866 · F без точки",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 153. тиражи крупного и малого портретов отдельно не подтверждены.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "F с точкой",
+          "fields": {
+            "title": "5 франков · 1866 · F с точкой",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 153a. тиражи крупного и малого портретов отдельно не подтверждены.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "F без точки",
+          "fields": {
+            "title": "5 франков · 1867 · F без точки",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 154. тиражи крупного и малого портретов отдельно не подтверждены.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "F с точкой",
+          "fields": {
+            "title": "5 франков · 1867 · F с точкой",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 154a. тиражи крупного и малого портретов отдельно не подтверждены.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "F с точкой; крупная цифра 7",
+          "fields": {
+            "title": "5 франков · 1867 · F с точкой; крупная цифра 7",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 154b. тиражи крупного и малого портретов отдельно не подтверждены.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "положение гурта A; перегравировка 1868/67 (Morin 155b)",
+          "fields": {
+            "title": "5 франков · 1868 · положение гурта A; перегравировка 1868/67 (Morin 155b)",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 155. 6 751 000 — округленный общий тираж KM# 24 и KM# 25 по Krause; распределение источников расходится.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "положение гурта B",
+          "fields": {
+            "title": "5 франков · 1868 · положение гурта B",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 155a. 6 751 000 — округленный общий тираж KM# 24 и KM# 25 по Krause; распределение источников расходится.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1869,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1869",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 156.",
+            "mintage_unc": 12657542
+          }
+        },
+        {
+          "year": 1870,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1870",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 157. Numista 10 468 075, uCoin 10 486 000; расхождение, точный тираж не установлен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1871,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1871",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 158.",
+            "mintage_unc": 4783434
+          }
+        },
+        {
+          "year": 1872,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1872",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 159.",
+            "mintage_unc": 2045000
+          }
+        },
+        {
+          "year": 1873,
+          "mint": "брюссель",
+          "variety": "положение гурта A; PROTEGE 27 мм",
+          "fields": {
+            "title": "5 франков · 1873 · положение гурта A; PROTEGE 27 мм",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 160. общий тираж за год 22 340 959; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1873,
+          "mint": "брюссель",
+          "variety": "положение гурта A; PROTEGE 31 мм; звезды стоят на одном луче",
+          "fields": {
+            "title": "5 франков · 1873 · положение гурта A; PROTEGE 31 мм; звезды стоят на одном луче",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 160a. общий тираж за год 22 340 959; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1873,
+          "mint": "брюссель",
+          "variety": "положение гурта B; PROTEGE 31 мм",
+          "fields": {
+            "title": "5 франков · 1873 · положение гурта B; PROTEGE 31 мм",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 160b. общий тираж за год 22 340 959; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1874,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1874",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 161.",
+            "mintage_unc": 2400000
+          }
+        },
+        {
+          "year": 1875,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1875",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 162.",
+            "mintage_unc": 2980941
+          }
+        },
+        {
+          "year": 1876,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1876",
+            "mintage_note": "Numista N#276; сверка с uCoin. референс 163.",
+            "mintage_unc": 2159885
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-24-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/81/377/81377942-1/belgium-5-francs-1872.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-francs-1865-1876/?tid=48658",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-24-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/81/377/81377942-2/belgium-5-francs-1872.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-francs-1865-1876/?tid=48658",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-franc",
+      "catalog_number": "KM# 25",
+      "fields": {
+        "title": "5 франков · крупный портрет · 1865–1868",
+        "category": "1",
+        "source_url": "https://en.numista.com/24661",
+        "issue_range": "1865–1868",
+        "metal": "серебро 0.900",
+        "composition": "серебро 0.900",
+        "description": "5 франков, крупный портрет. монетный двор брюсселя.",
+        "edge": "надпись",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "25",
+        "diameter_mm": "37",
+        "thickness_mm": "3",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "коронованный герб, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nLEOP. WIENER",
+        "reverse_legend": "L'UNION FAIT LA FORCE\n5 F\n1868"
+      },
+      "issues": [
+        {
+          "year": 1865,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1865",
+            "mintage_note": "Numista N#24661; сверка с uCoin. референс 164. тиражи крупного и малого портретов отдельно не подтверждены.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1866",
+            "mintage_note": "Numista N#24661; сверка с uCoin. референс 165. тиражи крупного и малого портретов отдельно не подтверждены.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1867",
+            "mintage_note": "Numista N#24661; сверка с uCoin. референс 166. тиражи крупного и малого портретов отдельно не подтверждены.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 франков · 1868",
+            "mintage_note": "Numista N#24661; сверка с uCoin. референс 167. 6 751 000 — округленный общий тираж KM# 24 и KM# 25 по Krause; распределение источников расходится.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-25-obverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_1079038.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-royaume-de-belgique-leopold-ii-5-francs-signature-le-long-du-cou-1868-ttb,fwo_1079038,a.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-25-reverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_1079038.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-royaume-de-belgique-leopold-ii-5-francs-signature-le-long-du-cou-1868-ttb,fwo_1079038,a.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 26",
+      "fields": {
+        "title": "50 сантимов · французская легенда · 1866–1899",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-centimes-1866-1899/?tid=48579",
+        "issue_range": "1866–1899",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "50 сантимов, французская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "thickness_mm": "1.05",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "коронованный герб, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nL WIENER",
+        "reverse_legend": "L'UNION FAIT LA FORCE\n50 Cs\n1899"
+      },
+      "issues": [
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1866",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 180.",
+            "mintage_unc": 6806000
+          }
+        },
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1867",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 181.",
+            "mintage_unc": 1014000
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1868",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 182.",
+            "mintage_unc": 1075864
+          }
+        },
+        {
+          "year": 1881,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1881",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 183. общий тираж за год 200 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1881,
+          "mint": "брюссель",
+          "variety": "перегравировка 1881/61",
+          "fields": {
+            "title": "50 сантимов · 1881 · перегравировка 1881/61",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 183a. общий тираж за год 200 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1881,
+          "mint": "брюссель",
+          "variety": "перегравировка 1881/66",
+          "fields": {
+            "title": "50 сантимов · 1881 · перегравировка 1881/66",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 183b. общий тираж за год 200 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1886,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1886",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 184. общий тираж за год 1 250 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1886,
+          "mint": "брюссель",
+          "variety": "перегравировка 1886/66",
+          "fields": {
+            "title": "50 сантимов · 1886 · перегравировка 1886/66",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 184a. общий тираж за год 1 250 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1886,
+          "mint": "брюссель",
+          "variety": "перегравировка 1886/61",
+          "fields": {
+            "title": "50 сантимов · 1886 · перегравировка 1886/61",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 184b. общий тираж за год 1 250 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1898,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1898",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 186.",
+            "mintage_unc": 499000
+          }
+        },
+        {
+          "year": 1899,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1899",
+            "mintage_note": "Numista N#284; сверка с uCoin. референс 188.",
+            "mintage_unc": 500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-26-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/73/349/73349658-1/belgium-50-centimes-1899.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-50-centimes-1866-1899/?tid=48579",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-26-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/73/349/73349658-2/belgium-50-centimes-1899.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-50-centimes-1866-1899/?tid=48579",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 27",
+      "fields": {
+        "title": "50 сантимов · нидерландская легенда · 1866–1899",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-centimes-1886-1899/?tid=48586",
+        "issue_range": "1866–1899",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "50 сантимов, нидерландская легенда. монетный двор брюсселя. новодел с датой 1866 выделен отдельно.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "thickness_mm": "1.05",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "коронованный герб, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II KONING DER BELGEN\nL.WIENER",
+        "reverse_legend": "EENDRACHT MAAKT MACHT\n50 Cn\n1886"
+      },
+      "issues": [
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "новодел",
+          "fields": {
+            "title": "50 сантимов · 1866 · новодел",
+            "mintage_note": "Numista N#16053; сверка с uCoin. референс -.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1886,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1886",
+            "mintage_note": "Numista N#16053; сверка с uCoin. референс 185.",
+            "mintage_unc": 3750000
+          }
+        },
+        {
+          "year": 1898,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1898",
+            "mintage_note": "Numista N#16053; сверка с uCoin. референс 187.",
+            "mintage_unc": 501000
+          }
+        },
+        {
+          "year": 1899,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1899",
+            "mintage_note": "Numista N#16053; сверка с uCoin. референс 189.",
+            "mintage_unc": 500000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-27-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/000/77000874-1/belgium-50-centimes-1899.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-50-centimes-1886-1899/?tid=48586",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-27-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/000/77000874-2/belgium-50-centimes-1899.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-50-centimes-1886-1899/?tid=48586",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 28",
+      "fields": {
+        "title": "1 франк · французская легенда · 1866–1886",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-1-franc-1866-1886/?tid=48644",
+        "issue_range": "1866–1886",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "1 франк, французская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.3",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "коронованный герб, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nL WIENER",
+        "reverse_legend": "L'UNION FAIT LA FORCE\n1 F\n1867"
+      },
+      "issues": [
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1866",
+            "mintage_note": "Numista N#282; сверка с uCoin. референс 172.",
+            "mintage_unc": 3041000
+          }
+        },
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1867",
+            "mintage_note": "Numista N#282; сверка с uCoin. референс 173.",
+            "mintage_unc": 6652000
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1868",
+            "mintage_note": "Numista N#282; сверка с uCoin. референс 174.",
+            "mintage_unc": 675000
+          }
+        },
+        {
+          "year": 1869,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1869",
+            "mintage_note": "Numista N#282; сверка с uCoin. референс 175.",
+            "mintage_unc": 1393608
+          }
+        },
+        {
+          "year": 1881,
+          "mint": "брюссель",
+          "variety": "перегравировка 1881/67",
+          "fields": {
+            "title": "1 франк · 1881 · перегравировка 1881/67",
+            "mintage_note": "Numista N#282; сверка с uCoin. референс -. общий тираж за год 119 484; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1881,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1881",
+            "mintage_note": "Numista N#282; сверка с uCoin. референс 176. общий тираж за год 119 484; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1881,
+          "mint": "брюссель",
+          "variety": "перегравировка 1881/61",
+          "fields": {
+            "title": "1 франк · 1881 · перегравировка 1881/61",
+            "mintage_note": "Numista N#282; сверка с uCoin. референс 176a. общий тираж за год 119 484; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1886,
+          "mint": "брюссель",
+          "variety": "подпись без точки",
+          "fields": {
+            "title": "1 франк · 1886 · подпись без точки",
+            "mintage_note": "Numista N#282; сверка с uCoin. референс 177. общий тираж за год 1 250 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1886,
+          "mint": "брюссель",
+          "variety": "перегравировка 1886/66",
+          "fields": {
+            "title": "1 франк · 1886 · перегравировка 1886/66",
+            "mintage_note": "Numista N#282; сверка с uCoin. референс 177a. общий тираж за год 1 250 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-28-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/67/449/67449276-1/belgium-1-franc-1867.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-1-franc-1866-1886/?tid=48644",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-28-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/67/449/67449276-2/belgium-1-franc-1867.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-1-franc-1866-1886/?tid=48644",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 29",
+      "fields": {
+        "title": "1 франк · нидерландская легенда · 1886–1887",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-1-franc-1886-1887/?tid=48650",
+        "issue_range": "1886–1887",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "1 франк, нидерландская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.3",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "коронованный герб, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II KONING DER BELGEN\nL.WIENER",
+        "reverse_legend": "EENDRACHT MAAKT MACHT\n1 F\n1887"
+      },
+      "issues": [
+        {
+          "year": 1886,
+          "mint": "брюссель",
+          "variety": "L.WIENER",
+          "fields": {
+            "title": "1 франк · 1886 · L.WIENER",
+            "mintage_note": "Numista N#7140; сверка с uCoin. референс 178. общий тираж за год 1 026 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1886,
+          "mint": "брюссель",
+          "variety": "L WIENER",
+          "fields": {
+            "title": "1 франк · 1886 · L WIENER",
+            "mintage_note": "Numista N#7140; сверка с uCoin. референс 178a. общий тираж за год 1 026 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1887,
+          "mint": "брюссель",
+          "variety": "I. WIENER",
+          "fields": {
+            "title": "1 франк · 1887 · I. WIENER",
+            "mintage_note": "Numista N#7140; сверка с uCoin. референс 179b. общий тираж за год 2 724 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1887,
+          "mint": "брюссель",
+          "variety": "L.WIENER",
+          "fields": {
+            "title": "1 франк · 1887 · L.WIENER",
+            "mintage_note": "Numista N#7140; сверка с uCoin. референс 179. общий тираж за год 2 724 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1887,
+          "mint": "брюссель",
+          "variety": "L WIENER",
+          "fields": {
+            "title": "1 франк · 1887 · L WIENER",
+            "mintage_note": "Numista N#7140; сверка с uCoin. референс 179a. общий тираж за год 2 724 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-29-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/85/360/85360987-1/belgium-1-franc-1886.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-1-franc-1886-1887/?tid=48650",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-29-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/85/360/85360987-2/belgium-1-franc-1886.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-1-franc-1886-1887/?tid=48650",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "2-franc",
+      "catalog_number": "KM# 30",
+      "fields": {
+        "title": "2 франка · французская легенда · 1866–1868",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-2-francs-1866-1868/?tid=48653",
+        "issue_range": "1866–1868",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "2 франка, французская легенда. монетный двор брюсселя. различия размещения надписи и руки льва, креста на короне; варианты по Aernout.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "коронованный герб, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nL WIENER",
+        "reverse_legend": "L'UNION FAIT LA FORCE\n2 F\n1866"
+      },
+      "issues": [
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "LA# BFM-109 · без креста на короне",
+          "fields": {
+            "title": "2 франка · 1866 · LA# BFM-109 · без креста на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-109. общий тираж за год 1 942 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "LA# BFM-110 · с крестом на короне",
+          "fields": {
+            "title": "2 франка · 1866 · LA# BFM-110 · с крестом на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-110. общий тираж за год 1 942 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "LA# BFM-111 · с крестом на короне",
+          "fields": {
+            "title": "2 франка · 1866 · LA# BFM-111 · с крестом на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-111. общий тираж за год 1 942 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1866,
+          "mint": "брюссель",
+          "variety": "LA# BFM-112 · с крестом на короне",
+          "fields": {
+            "title": "2 франка · 1866 · LA# BFM-112 · с крестом на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-112. общий тираж за год 1 942 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "LA# BFM-109 · без креста на короне",
+          "fields": {
+            "title": "2 франка · 1867 · LA# BFM-109 · без креста на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-109. общий тираж за год 3 789 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "LA# BFM-111 · с крестом на короне",
+          "fields": {
+            "title": "2 франка · 1867 · LA# BFM-111 · с крестом на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-111. общий тираж за год 3 789 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "LA# BFM-112 · с крестом на короне",
+          "fields": {
+            "title": "2 франка · 1867 · LA# BFM-112 · с крестом на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-112. общий тираж за год 3 789 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "LA# BFM-109 · с крестом на короне",
+          "fields": {
+            "title": "2 франка · 1868 · LA# BFM-109 · с крестом на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-109. общий тираж за год 2 164 230; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "LA# BFM-109 · без креста на короне",
+          "fields": {
+            "title": "2 франка · 1868 · LA# BFM-109 · без креста на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-109. общий тираж за год 2 164 230; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "LA# BFM-111 · с крестом на короне",
+          "fields": {
+            "title": "2 франка · 1868 · LA# BFM-111 · с крестом на короне",
+            "mintage_note": "Numista N#277; сверка с uCoin. референс BFM-111. общий тираж за год 2 164 230; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-30-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/78/643/78643657-1/belgium-2-francs-1867.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-2-francs-1866-1868/?tid=48653",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-30-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/78/643/78643657-2/belgium-2-francs-1867.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-2-francs-1866-1868/?tid=48653",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "2-franc",
+      "catalog_number": "KM# 31",
+      "fields": {
+        "title": "2 франка · нидерландская легенда · 1887",
+        "category": "1",
+        "source_url": "https://en.numista.com/20448",
+        "issue_range": "1887",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "2 франка, нидерландская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "коронованный герб, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II KONING DER BELGEN\nL WIENER",
+        "reverse_legend": "EENDRACHT MAAKT MACHT\n2 F\n1887"
+      },
+      "issues": [
+        {
+          "year": 1887,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 франка · 1887",
+            "mintage_note": "Numista N#20448; сверка с uCoin.",
+            "mintage_unc": 150000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-31-obverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_388671.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-2-francs-leopold-ii-legende-flamande-1887-ttb-ttb-%2Cfwo_388671%2Ca.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-31-reverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_388671.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-2-francs-leopold-ii-legende-flamande-1887-ttb-ttb-%2Cfwo_388671%2Ca.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "20-franc",
+      "catalog_number": "KM# 32",
+      "fields": {
+        "title": "20 франков · грубая моделировка бороды · 1867–1870",
+        "category": "1",
+        "source_url": "https://en.numista.com/13801",
+        "issue_range": "1867–1870",
+        "metal": "золото 0.900",
+        "composition": "золото 0.900",
+        "description": "20 франков, грубая моделировка бороды. монетный двор брюсселя.",
+        "edge": "надпись",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "6.452",
+        "diameter_mm": "21",
+        "obverse_description": "портрет леопольда II вправо, круговая легенда.",
+        "reverse_description": "коронованный герб на мантии, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nL W\n1867",
+        "reverse_legend": "L'UNION FAIT LA FORCE\n20 FR."
+      },
+      "issues": [
+        {
+          "year": 1867,
+          "mint": "брюссель",
+          "variety": "тип 1; положение гурта A; семь положений цифры 7",
+          "fields": {
+            "title": "20 франков · 1867 · тип 1; положение гурта A; семь положений цифры 7",
+            "mintage_note": "Numista N#13801; сверка с uCoin. референс 141.",
+            "mintage_unc": 1341307
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "тип 1; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1868 · тип 1; положение гурта A",
+            "mintage_note": "Numista N#13801; сверка с uCoin. референс 142. общий тираж за год 1 381 749; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1868,
+          "mint": "брюссель",
+          "variety": "тип 2; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1868 · тип 2; положение гурта A",
+            "mintage_note": "Numista N#13801; сверка с uCoin. референс 142a. общий тираж за год 1 381 749; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1869,
+          "mint": "брюссель",
+          "variety": "тип 1; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1869 · тип 1; положение гурта A",
+            "mintage_note": "Numista N#13801; сверка с uCoin. референс 143. общий тираж за год 1 234 474; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1869,
+          "mint": "брюссель",
+          "variety": "тип 2; положение гурта B",
+          "fields": {
+            "title": "20 франков · 1869 · тип 2; положение гурта B",
+            "mintage_note": "Numista N#13801; сверка с uCoin. референс 143a. общий тираж за год 1 234 474; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1869,
+          "mint": "брюссель",
+          "variety": "тип 2; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1869 · тип 2; положение гурта A",
+            "mintage_note": "Numista N#13801; сверка с uCoin. референс 143b. общий тираж за год 1 234 474; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1870,
+          "mint": "брюссель",
+          "variety": "тип 1; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1870 · тип 1; положение гурта A",
+            "mintage_note": "Numista N#13801; сверка с uCoin. референс 144. 3 191 203 — годовой тираж 20 франков, разные портреты; распределение неизвестно.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-32-obverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/846613A_f96d6e41-4723-4027-bfd9-deaac77423c0.jpg?v=1693591538",
+          "credit": "NumisCorner",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/846613-coin-belgium-leopold-ii-20-francs-20-frank-1867-au-55-58-gold-km-32",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-32-reverse.jpg",
+          "source": "https://www.numiscorner.com/cdn/shop/products/846613R_3416486d-e8e8-40f7-b3e0-efa3753d5bc9_2048x2048@2x.progressive.jpg?v=1693591538",
+          "credit": "NumisCorner",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.numiscorner.com/products/846613-coin-belgium-leopold-ii-20-francs-20-frank-1867-au-55-58-gold-km-32",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "1-centime",
+      "catalog_number": "KM# 33",
+      "fields": {
+        "title": "1 сантим · французская легенда · 1869–1907",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-1-centime-1869-1907/?tid=48507",
+        "issue_range": "1869–1907",
+        "metal": "медь",
+        "composition": "медь",
+        "description": "1 сантим, французская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "2",
+        "diameter_mm": "16.5",
+        "thickness_mm": "1.3",
+        "obverse_description": "коронованная монограмма леопольда II, круговая легенда и год.",
+        "reverse_description": "сидящий лев с конституцией 1831 года, номинал.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\n1882",
+        "reverse_legend": "L'UNION FAIT LA FORCE\nCONSTITUTION BELGE 1831 *\n1 CENT.E\nBRAEMT F."
+      },
+      "issues": [
+        {
+          "year": 1869,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1869",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 219. общий тираж за год 5 064 341; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1869,
+          "mint": "брюссель",
+          "variety": "без подписи",
+          "fields": {
+            "title": "1 сантим · 1869 · без подписи",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс -. общий тираж за год 5 064 341; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1870,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1870",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 220.",
+            "mintage_unc": 3930000
+          }
+        },
+        {
+          "year": 1873,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1873",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 221.",
+            "mintage_unc": 2036317
+          }
+        },
+        {
+          "year": 1874,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1874",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 222.",
+            "mintage_unc": 3906728
+          }
+        },
+        {
+          "year": 1875,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1875",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 223.",
+            "mintage_unc": 2970461
+          }
+        },
+        {
+          "year": 1876,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1876",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 224.",
+            "mintage_unc": 2965939
+          }
+        },
+        {
+          "year": 1882,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1882",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 225. общий тираж за год 5 000 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1882,
+          "mint": "брюссель",
+          "variety": "круглая O в ROI",
+          "fields": {
+            "title": "1 сантим · 1882 · круглая O в ROI",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 225a. общий тираж за год 5 000 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1882,
+          "mint": "брюссель",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "1 сантим · 1882 · тонкая заготовка",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 225b. общий тираж за год 5 000 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1899,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1899",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 228.",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1901",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 230. общий тираж за год 3 742 800; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "1 сантим · 1901 · медальная ориентация",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс M/N. общий тираж за год 3 742 800; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "гибрид штемпелей: аверс французский, реверс нидерландский",
+          "fields": {
+            "title": "1 сантим · 1901 · гибрид штемпелей: аверс французский, реверс нидерландский",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс M/N. общий тираж за год 3 742 800; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "перегравировка 1901/801",
+          "fields": {
+            "title": "1 сантим · 1901 · перегравировка 1901/801",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 230a. общий тираж за год 3 742 800; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "1 сантим · 1901 · тонкая заготовка",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 230b. общий тираж за год 3 742 800; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1902",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 232. общий тираж за год 2 487 349; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "1 сантим · 1902 · медальная ориентация",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс M/N. общий тираж за год 2 487 349; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "перегравировка 1902/01",
+          "fields": {
+            "title": "1 сантим · 1902 · перегравировка 1902/01",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 232a. общий тираж за год 2 487 349; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "перегравировка 1902/802",
+          "fields": {
+            "title": "1 сантим · 1902 · перегравировка 1902/802",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 232b. общий тираж за год 2 487 349; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "без цифры 2",
+          "fields": {
+            "title": "1 сантим · 1902 · без цифры 2",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс -. общий тираж за год 2 487 349; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "1 сантим · 1902 · тонкая заготовка",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 232c. общий тираж за год 2 487 349; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "подпись: BRAEMT. F.",
+          "fields": {
+            "title": "1 сантим · 1902 · подпись: BRAEMT. F.",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 232d. общий тираж за год 2 487 349; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1907,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1907",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс 234. общий тираж за год 3 966 780; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1907,
+          "mint": "брюссель",
+          "variety": "перегравировка 1907/807",
+          "fields": {
+            "title": "1 сантим · 1907 · перегравировка 1907/807",
+            "mintage_note": "Numista N#517; сверка с uCoin. референс -. общий тираж за год 3 966 780; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-33-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/922/77922412-1/belgium-1-centime-1869.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-1-centime-1869-1907/?tid=48507",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-33-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/922/77922412-2/belgium-1-centime-1869.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-1-centime-1869-1907/?tid=48507",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "1-centime",
+      "catalog_number": "KM# 34",
+      "fields": {
+        "title": "1 сантим · нидерландская легенда · 1887–1907",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-1-centime-1887-1907/?tid=48515",
+        "issue_range": "1887–1907",
+        "metal": "медь",
+        "composition": "медь",
+        "description": "1 сантим, нидерландская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "2",
+        "diameter_mm": "16.5",
+        "thickness_mm": "1.3",
+        "obverse_description": "коронованная монограмма леопольда II, круговая легенда и год.",
+        "reverse_description": "сидящий лев с конституцией 1831 года, номинал.",
+        "obverse_legend": "LEOPOLD II KONING DER BELGEN ★★\n1894",
+        "reverse_legend": "EENDRACHT MAAKT MACHT\n1 CENTM.\nBELGISCHE GRONDWET 1831 *\nBRAEMT F."
+      },
+      "issues": [
+        {
+          "year": 1887,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1887",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 226. общий тираж за год 5 000 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1887,
+          "mint": "брюссель",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "1 сантим · 1887 · тонкая заготовка",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 226a. общий тираж за год 5 000 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1894,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1894",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 227.",
+            "mintage_unc": 5000000
+          }
+        },
+        {
+          "year": 1899,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1899",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 229.",
+            "mintage_unc": 2500000
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1901",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 231. общий тираж за год 3 738 457; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "1 сантим · 1901 · медальная ориентация",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс M/N. общий тираж за год 3 738 457; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "перегравировка 1901/801",
+          "fields": {
+            "title": "1 сантим · 1901 · перегравировка 1901/801",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 231a. общий тираж за год 3 738 457; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "перегравировка 1901/899",
+          "fields": {
+            "title": "1 сантим · 1901 · перегравировка 1901/899",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс -. общий тираж за год 3 738 457; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "1 сантим · 1901 · тонкая заготовка",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 231b. общий тираж за год 3 738 457; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1902",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 233. общий тираж за год 2 482 438; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "1 сантим · 1902 · медальная ориентация",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс M/N. общий тираж за год 2 482 438; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "перегравировка 1902/802",
+          "fields": {
+            "title": "1 сантим · 1902 · перегравировка 1902/802",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 233b. общий тираж за год 2 482 438; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "перегравировка 1902/901",
+          "fields": {
+            "title": "1 сантим · 1902 · перегравировка 1902/901",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 233a. общий тираж за год 2 482 438; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "1 сантим · 1902 · тонкая заготовка",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 233c. общий тираж за год 2 482 438; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1907,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 сантим · 1907",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс 235. общий тираж за год 3 966 780; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1907,
+          "mint": "брюссель",
+          "variety": "перегравировка 1907/807",
+          "fields": {
+            "title": "1 сантим · 1907 · перегравировка 1907/807",
+            "mintage_note": "Numista N#3195; сверка с uCoin. референс -. общий тираж за год 3 966 780; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-34-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/922/77922353-1/belgium-1-centime-1894.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-1-centime-1887-1907/?tid=48515",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-34-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/922/77922353-2/belgium-1-centime-1894.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-1-centime-1887-1907/?tid=48515",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "2-centime",
+      "catalog_number": "KM# 35",
+      "fields": {
+        "title": "2 сантима · французская легенда · 1869–1909",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-2-centimes-1869-1909/?tid=48520",
+        "issue_range": "1869–1909",
+        "metal": "медь",
+        "composition": "медь",
+        "description": "2 сантима, французская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "4",
+        "diameter_mm": "21.5",
+        "thickness_mm": "1.5",
+        "obverse_description": "коронованная монограмма леопольда II, круговая легенда и год.",
+        "reverse_description": "сидящий лев с конституцией 1831 года, номинал.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES ★\n1902",
+        "reverse_legend": "L'UNION FAIT LA FORCE\nCONSTITUTION\nBELGE\n1831\n*\n2 CENTs.\nBRAEMT.F"
+      },
+      "issues": [
+        {
+          "year": 1869,
+          "mint": "брюссель",
+          "variety": "гладкий гурт",
+          "fields": {
+            "title": "2 сантима · 1869 · гладкий гурт",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс -. общий тираж за год 2 971 930; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1869,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1869",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 206. общий тираж за год 2 971 930; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1870,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1870",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 207.",
+            "mintage_unc": 5653780
+          }
+        },
+        {
+          "year": 1871,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1871",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 208.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1873,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1873",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 209.",
+            "mintage_unc": 7490637
+          }
+        },
+        {
+          "year": 1874,
+          "mint": "брюссель",
+          "variety": "мелкая широкая дата",
+          "fields": {
+            "title": "2 сантима · 1874 · мелкая широкая дата",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс -. общий тираж за год 7 875 928; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1874,
+          "mint": "брюссель",
+          "variety": "крупная узкая дата",
+          "fields": {
+            "title": "2 сантима · 1874 · крупная узкая дата",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 210. общий тираж за год 7 875 928; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1875,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1875",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 211.",
+            "mintage_unc": 7931768
+          }
+        },
+        {
+          "year": 1876,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1876",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 212.",
+            "mintage_unc": 10471512
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "тонкая заготовка",
+          "fields": {
+            "title": "2 сантима · 1902 · тонкая заготовка",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс -. общий тираж за год 2 489 877; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1902",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 213. общий тираж за год 2 489 877; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "2 сантима · 1902 · медальная ориентация",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс M/N. общий тираж за год 2 489 877; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1905",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 215.",
+            "mintage_unc": 4981359
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "перегравировка 1909/609",
+          "fields": {
+            "title": "2 сантима · 1909 · перегравировка 1909/609",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс -. общий тираж за год 4 998 236; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1909",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 217. общий тираж за год 4 998 236; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "перегравировка 1909/905",
+          "fields": {
+            "title": "2 сантима · 1909 · перегравировка 1909/905",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 217a. общий тираж за год 4 998 236; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "перегравировка 1909/809",
+          "fields": {
+            "title": "2 сантима · 1909 · перегравировка 1909/809",
+            "mintage_note": "Numista N#516; сверка с uCoin. референс 217b. общий тираж за год 4 998 236; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-35-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/786/77786255-1/belgium-2-centimes-1875.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-2-centimes-1869-1909/?tid=48520",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-35-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/786/77786255-2/belgium-2-centimes-1875.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-2-centimes-1869-1909/?tid=48520",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "2-centime",
+      "catalog_number": "KM# 36",
+      "fields": {
+        "title": "2 сантима · нидерландская легенда · 1902–1909",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-2-centimes-1902-1909/?tid=48725",
+        "issue_range": "1902–1909",
+        "metal": "медь",
+        "composition": "медь",
+        "description": "2 сантима, нидерландская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "4",
+        "diameter_mm": "21.5",
+        "thickness_mm": "1.2",
+        "obverse_description": "коронованная монограмма леопольда II, круговая легенда и год.",
+        "reverse_description": "сидящий лев с конституцией 1831 года, номинал.",
+        "obverse_legend": "LEOPOLD II KONING DER BELGEN ★★\n・1905・",
+        "reverse_legend": "EENDRACHT MAAKT MACHT\nBELGISCHE GRONDWET 1831 *\n2 CENTN.\nBRAEMT.F"
+      },
+      "issues": [
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1902",
+            "mintage_note": "Numista N#6160; сверка с uCoin. референс 214.",
+            "mintage_unc": 2488114
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1905",
+            "mintage_note": "Numista N#6160; сверка с uCoin. референс 216. общий тираж за год 4 986 481; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "перегравировка 1905/02",
+          "fields": {
+            "title": "2 сантима · 1905 · перегравировка 1905/02",
+            "mintage_note": "Numista N#6160; сверка с uCoin. референс 216a. общий тираж за год 4 986 481; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 сантима · 1909",
+            "mintage_note": "Numista N#6160; сверка с uCoin. референс 218.",
+            "mintage_unc": 565062
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-36-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/73/063/73063894-1/belgium-2-centimes-1905.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-2-centimes-1902-1909/?tid=48725",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-36-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/73/063/73063894-2/belgium-2-centimes-1905.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-2-centimes-1902-1909/?tid=48725",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "20-franc",
+      "catalog_number": "KM# 37",
+      "fields": {
+        "title": "20 франков · тонкая моделировка бороды · 1870–1882",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-20-francs-1870-1882/?tid=48674",
+        "issue_range": "1870–1882",
+        "metal": "золото 0.900",
+        "composition": "золото 0.900",
+        "description": "20 франков, тонкая моделировка бороды. монетный двор брюсселя.",
+        "edge": "надпись",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "6.452",
+        "diameter_mm": "21",
+        "obverse_description": "портрет леопольда II вправо, круговая легенда.",
+        "reverse_description": "коронованный герб на мантии, девиз, номинал и год.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nL W\n1871",
+        "reverse_legend": "L'UNION FAIT LA FORCE\n20 FR"
+      },
+      "issues": [
+        {
+          "year": 1870,
+          "mint": "брюссель",
+          "variety": "тип 3; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1870 · тип 3; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 144a. 3 191 203 — годовой тираж 20 франков, разные портреты; распределение неизвестно.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1870,
+          "mint": "брюссель",
+          "variety": "тип 4; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1870 · тип 4; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 144b. 3 191 203 — годовой тираж 20 франков, разные портреты; распределение неизвестно.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1870,
+          "mint": "брюссель",
+          "variety": "аверс типа 1, реверс типа 4; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1870 · аверс типа 1, реверс типа 4; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 144c. 3 191 203 — годовой тираж 20 франков, разные портреты; распределение неизвестно.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1871,
+          "mint": "брюссель",
+          "variety": "длинная борода",
+          "fields": {
+            "title": "20 франков · 1871 · длинная борода",
+            "mintage_note": "Numista N#7499; сверка с uCoin. общий тираж за год 2 258 972; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1871,
+          "mint": "брюссель",
+          "variety": "тип 3; широкая дата; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1871 · тип 3; широкая дата; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 145. общий тираж за год 2 258 972; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1871,
+          "mint": "брюссель",
+          "variety": "тип 3; узкая дата; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1871 · тип 3; узкая дата; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 145a. общий тираж за год 2 258 972; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1871,
+          "mint": "брюссель",
+          "variety": "тип 4; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1871 · тип 4; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 145b. общий тираж за год 2 258 972; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1874,
+          "mint": "брюссель",
+          "variety": "тип 3; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1874 · тип 3; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 146. общий тираж за год 3 046 350; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1874,
+          "mint": "брюссель",
+          "variety": "тип 4; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1874 · тип 4; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 146a. общий тираж за год 3 046 350; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1875,
+          "mint": "брюссель",
+          "variety": "тип 4; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1875 · тип 4; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 147.",
+            "mintage_unc": 4134253
+          }
+        },
+        {
+          "year": 1876,
+          "mint": "брюссель",
+          "variety": "тип 4; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1876 · тип 4; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 148. общий тираж за год 2 069 682; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1876,
+          "mint": "брюссель",
+          "variety": "тип 4; положение гурта B",
+          "fields": {
+            "title": "20 франков · 1876 · тип 4; положение гурта B",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 148a. общий тираж за год 2 069 682; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1877,
+          "mint": "брюссель",
+          "variety": "тип 4; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1877 · тип 4; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 149.",
+            "mintage_unc": 5906070
+          }
+        },
+        {
+          "year": 1878,
+          "mint": "брюссель",
+          "variety": "тип 4; положение гурта A",
+          "fields": {
+            "title": "20 франков · 1878 · тип 4; положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 150.",
+            "mintage_unc": 2555400
+          }
+        },
+        {
+          "year": 1882,
+          "mint": "брюссель",
+          "variety": "1882/1872",
+          "fields": {
+            "title": "20 франков · 1882 · 1882/1872",
+            "mintage_note": "Numista N#7499; сверка с uCoin. общий тираж за год 522 310; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1882,
+          "mint": "брюссель",
+          "variety": "тип 4: положение гурта A",
+          "fields": {
+            "title": "20 франков · 1882 · тип 4: положение гурта A",
+            "mintage_note": "Numista N#7499; сверка с uCoin. референс 151. общий тираж за год 522 310; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-37-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/68/048/68048328-1/belgium-20-francs-1877.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-20-francs-1870-1882/?tid=48674",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-37-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/68/048/68048328-2/belgium-20-francs-1877.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-20-francs-1870-1882/?tid=48674",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 38",
+      "fields": {
+        "title": "1 франк · 50 лет независимости · 1880",
+        "category": "2",
+        "source_url": "https://en.numista.com/281",
+        "issue_range": "1880",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "1 франк, 50 лет независимости. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.4",
+        "obverse_description": "совмещенные портреты леопольда I и леопольда II вправо.",
+        "reverse_description": "коронованный герб, номинал, даты 1830 и 1880.",
+        "obverse_legend": "LEOPOLD I * LEOPOLD II\nL. WIENER",
+        "reverse_legend": "ROYAUME DE BELGIQUE\n1 F\n1830 1880"
+      },
+      "issues": [
+        {
+          "year": 1880,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "1 франк · 1880",
+            "mintage_note": "Numista N#281; сверка с uCoin.",
+            "mintage_unc": 545222
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-38-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Coin_BE_1F_50years_independance_obv_30.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_1F_50years_independance_obv_30.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-38-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/1/11/Coin_BE_1F_50years_independance_rev_30.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_1F_50years_independance_rev_30.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "2-franc",
+      "catalog_number": "KM# 39",
+      "fields": {
+        "title": "2 франка · 50 лет независимости · 1880",
+        "category": "2",
+        "source_url": "https://en.numista.com/280",
+        "issue_range": "1880",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "2 франка, 50 лет независимости. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "thickness_mm": "1.7",
+        "obverse_description": "совмещенные портреты леопольда I и леопольда II вправо.",
+        "reverse_description": "коронованный герб, номинал, даты 1830 и 1880.",
+        "obverse_legend": "LEOPOLD I ★ LEOPOLD II\nL. WIENER",
+        "reverse_legend": "ROYAUME DE BELGIQUE\n2 F\n1830 1880"
+      },
+      "issues": [
+        {
+          "year": 1880,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 франка · 1880",
+            "mintage_note": "Numista N#280; сверка с uCoin.",
+            "mintage_unc": 117647
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-39-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/Coin_BE_2F_50years_independance_obv_29.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_2F_50years_independance_obv_29.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-39-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Coin_BE_2F_50years_independance_rev_29.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_2F_50years_independance_rev_29.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-centime",
+      "catalog_number": "KM# 40",
+      "fields": {
+        "title": "5 сантимов · французская легенда · малый лев · 1894–1901",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-centimes-1894-1901/?tid=48542",
+        "issue_range": "1894–1901",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "5 сантимов, французская легенда · малый лев. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "obverse_description": "стоящий на задних лапах лев, девиз и год.",
+        "reverse_description": "номинал над звездой на узорчатом поле, круговая легенда.",
+        "obverse_legend": "L'UNION FAIT LA FORCE\nBRAEMT\n★ 1895 ★",
+        "reverse_legend": "❁ LEOPOLD II ROI DES BELGES\n5\nCENTIMES\n★"
+      },
+      "issues": [
+        {
+          "year": 1894,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1894",
+            "mintage_note": "Numista N#8025; сверка с uCoin. референс 244. общий тираж за год 3 110 953; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1894,
+          "mint": "брюссель",
+          "variety": "гибрид штемпелей: аверс французский, реверс нидерландский",
+          "fields": {
+            "title": "5 сантимов · 1894 · гибрид штемпелей: аверс французский, реверс нидерландский",
+            "mintage_note": "Numista N#8025; сверка с uCoin. референс 244a. общий тираж за год 3 110 953; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1895,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1895",
+            "mintage_note": "Numista N#8025; сверка с uCoin. референс 246. общий тираж за год 3 693 250; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1895,
+          "mint": "брюссель",
+          "variety": "гибрид штемпелей: аверс французский, реверс нидерландский",
+          "fields": {
+            "title": "5 сантимов · 1895 · гибрид штемпелей: аверс французский, реверс нидерландский",
+            "mintage_note": "Numista N#8025; сверка с uCoin. референс 246a. общий тираж за год 3 693 250; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1898,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1898",
+            "mintage_note": "Numista N#8025; сверка с uCoin. референс 248.",
+            "mintage_unc": 1004083
+          }
+        },
+        {
+          "year": 1900,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1900",
+            "mintage_note": "Numista N#8025; сверка с uCoin. референс 250.",
+            "mintage_unc": 1666128
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1901",
+            "mintage_note": "Numista N#8025; сверка с uCoin. референс 252.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-40-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/78/733/78733968-1/belgium-5-centimes-1895.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1894-1901/?tid=48542",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-40-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/78/733/78733968-2/belgium-5-centimes-1895.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1894-1901/?tid=48542",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-centime",
+      "catalog_number": "KM# 41",
+      "fields": {
+        "title": "5 сантимов · нидерландская легенда · малый лев · 1894–1900",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-centimes-1894-1900/?tid=48546",
+        "issue_range": "1894–1900",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "5 сантимов, нидерландская легенда · малый лев. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1.58",
+        "obverse_description": "стоящий на задних лапах лев, девиз и год.",
+        "reverse_description": "номинал над звездой на узорчатом поле, круговая легенда.",
+        "obverse_legend": "EENDRACHT MAAKT MACHT\nBRAEMT\n★ 1894 ★",
+        "reverse_legend": "❁ LEOPOLD II KONING DER BELGEN\n5\nCENTIEMEN\n★"
+      },
+      "issues": [
+        {
+          "year": 1894,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1894",
+            "mintage_note": "Numista N#6190; сверка с uCoin. референс 245.",
+            "mintage_unc": 1658000
+          }
+        },
+        {
+          "year": 1895,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1895",
+            "mintage_note": "Numista N#6190; сверка с uCoin. референс 247. общий тираж за год 4 957 405; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1895,
+          "mint": "брюссель",
+          "variety": "перегравировка 1895/94",
+          "fields": {
+            "title": "5 сантимов · 1895 · перегравировка 1895/94",
+            "mintage_note": "Numista N#6190; сверка с uCoin. референс 247a. общий тираж за год 4 957 405; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1898,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1898",
+            "mintage_note": "Numista N#6190; сверка с uCoin. референс 249.",
+            "mintage_unc": 985000
+          }
+        },
+        {
+          "year": 1900,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1900",
+            "mintage_note": "Numista N#6190; сверка с uCoin. референс 251.",
+            "mintage_unc": 1669735
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-41-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/74/444/74444290-1/belgium-5-centimes-1894.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1894-1900/?tid=48546",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-41-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/74/444/74444290-2/belgium-5-centimes-1894.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1894-1900/?tid=48546",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "10-centime",
+      "catalog_number": "KM# 42",
+      "fields": {
+        "title": "10 сантимов · французская легенда · 1894–1901",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-10-centimes-1894-1901/?tid=48573",
+        "issue_range": "1894–1901",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "10 сантимов, французская легенда. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "4.5",
+        "diameter_mm": "21",
+        "thickness_mm": "1.86",
+        "obverse_description": "стоящий на задних лапах лев, девиз и год.",
+        "reverse_description": "номинал над звездой на узорчатом поле, круговая легенда.",
+        "obverse_legend": "L'UNION FAIT LA FORCE\nBRAEMT\n★ 1901 ★",
+        "reverse_legend": "LEOPOLD II ROI DES BELGES\n10\nCENTIMES\n★"
+      },
+      "issues": [
+        {
+          "year": 1894,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1894",
+            "mintage_note": "Numista N#7142; сверка с uCoin. референс 236. общий тираж за год 11 886 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1894,
+          "mint": "брюссель",
+          "variety": "гибрид штемпелей: аверс французский, реверс нидерландский",
+          "fields": {
+            "title": "10 сантимов · 1894 · гибрид штемпелей: аверс французский, реверс нидерландский",
+            "mintage_note": "Numista N#7142; сверка с uCoin. референс 236a. общий тираж за год 11 886 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1895,
+          "mint": "брюссель",
+          "variety": "двойная цифра 5",
+          "fields": {
+            "title": "10 сантимов · 1895 · двойная цифра 5",
+            "mintage_note": "Numista N#7142; сверка с uCoin. референс -. общий тираж за год 736 218; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1895,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1895",
+            "mintage_note": "Numista N#7142; сверка с uCoin. референс 238. общий тираж за год 736 218; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1895,
+          "mint": "брюссель",
+          "variety": "перегравировка 1895/94",
+          "fields": {
+            "title": "10 сантимов · 1895 · перегравировка 1895/94",
+            "mintage_note": "Numista N#7142; сверка с uCoin. референс 238a. общий тираж за год 736 218; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1898,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1898",
+            "mintage_note": "Numista N#7142; сверка с uCoin. референс 240.",
+            "mintage_unc": 3499000
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1901",
+            "mintage_note": "Numista N#7142; сверка с uCoin. референс 242.",
+            "mintage_unc": 551995
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-42-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/82/011/82011845-1/belgium-10-centimes-1901.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1894-1901/?tid=48573",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-42-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/82/011/82011845-2/belgium-10-centimes-1901.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1894-1901/?tid=48573",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "10-centime",
+      "catalog_number": "KM# 43",
+      "fields": {
+        "title": "10 сантимов · нидерландская легенда · 1894–1901",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-10-centimes-1894-1901/?tid=48576",
+        "issue_range": "1894–1901",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "10 сантимов, нидерландская легенда. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "4.5",
+        "diameter_mm": "21",
+        "thickness_mm": "1.86",
+        "obverse_description": "стоящий на задних лапах лев, девиз и год.",
+        "reverse_description": "номинал над звездой на узорчатом поле, круговая легенда.",
+        "obverse_legend": "EENDRACHT MAAKT MACHT\nBRAEMT\n★ 1898 ★",
+        "reverse_legend": "LEOPOLD II KONING DER BELGEN\n10\nCENTIEMEN\n★"
+      },
+      "issues": [
+        {
+          "year": 1894,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1894",
+            "mintage_note": "Numista N#2744; сверка с uCoin. референс 237.",
+            "mintage_unc": 9209110
+          }
+        },
+        {
+          "year": 1895,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1895",
+            "mintage_note": "Numista N#2744; сверка с uCoin. референс 239. общий тираж за год 3 529 192; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1895,
+          "mint": "брюссель",
+          "variety": "перегравировка 1895/94",
+          "fields": {
+            "title": "10 сантимов · 1895 · перегравировка 1895/94",
+            "mintage_note": "Numista N#2744; сверка с uCoin. референс 239a. общий тираж за год 3 529 192; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1898,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1898",
+            "mintage_note": "Numista N#2744; сверка с uCoin. референс 241.",
+            "mintage_unc": 3499634
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1901",
+            "mintage_note": "Numista N#2744; сверка с uCoin. референс 243.",
+            "mintage_unc": 556414
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-43-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/78/375/78375497-1/belgium-10-centimes-1894.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1894-1901/?tid=48576",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-43-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/78/375/78375497-2/belgium-10-centimes-1894.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1894-1901/?tid=48576",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-centime",
+      "catalog_number": "KM# 44",
+      "fields": {
+        "title": "5 сантимов · французская легенда · крупный лев · 1901",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-centimes-1901/?tid=49012",
+        "issue_range": "1901",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "5 сантимов, французская легенда · крупный лев. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1.5",
+        "obverse_description": "стоящий на задних лапах лев, девиз и год.",
+        "reverse_description": "номинал над звездой на узорчатом поле, круговая легенда.",
+        "obverse_legend": "L'UNION FAIT LA FORCE\nBRAEMT\n★ 1901 ★",
+        "reverse_legend": "❁ LEOPOLD II ROI DES BELGES\n5 CENTIMES\n★"
+      },
+      "issues": [
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1901",
+            "mintage_note": "Numista N#12467; сверка с uCoin.",
+            "mintage_unc": 2494063
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-44-obverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_1098776.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-5-centimes-lion-legende-francaise-grand-lion-1901-sup,fwo_1098776,a.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-44-reverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_1098776.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-5-centimes-lion-legende-francaise-grand-lion-1901-sup,fwo_1098776,a.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-centime",
+      "catalog_number": "KM# 45",
+      "fields": {
+        "title": "5 сантимов · нидерландская легенда · крупный лев · 1901",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-centimes-1901/?tid=49014",
+        "issue_range": "1901",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "5 сантимов, нидерландская легенда · крупный лев. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "3",
+        "diameter_mm": "19",
+        "thickness_mm": "1.5",
+        "obverse_description": "стоящий на задних лапах лев, девиз и год.",
+        "reverse_description": "номинал над звездой на узорчатом поле, круговая легенда.",
+        "obverse_legend": "EENDRACHT MAAKT MACHT\nBRAEMT\n* 1901 *",
+        "reverse_legend": "LEOPOLD II KONING DER BELGEN\n5 CENTIEMEN"
+      },
+      "issues": [
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "вертикаль 5 под N",
+          "fields": {
+            "title": "5 сантимов · 1901 · вертикаль 5 под N",
+            "mintage_note": "Numista N#8020; сверка с uCoin. референс BFM-19. общий тираж за год 2 491 287; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "вертикаль 5 рядом с N",
+          "fields": {
+            "title": "5 сантимов · 1901 · вертикаль 5 рядом с N",
+            "mintage_note": "Numista N#8020; сверка с uCoin. референс BFM-19. общий тираж за год 2 491 287; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-45-obverse.jpg",
+          "source": "https://media.liveauctiongroup.net/i/71419/55888894_1.jpg?v=8DD6B03254792C0",
+          "credit": "PCGS TrueView / Stephen Album Rare Coins",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.sarc.auction/BELGIUM-Leopold-II-1865-1909-5-centimes-1901-PCGS-graded-MS64_i55888894",
+          "note": "сторона выделена из общего фото, без увеличения. PCGS 49209799."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-45-reverse.jpg",
+          "source": "https://media.liveauctiongroup.net/i/71419/55888894_1.jpg?v=8DD6B03254792C0",
+          "credit": "PCGS TrueView / Stephen Album Rare Coins",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.sarc.auction/BELGIUM-Leopold-II-1865-1909-5-centimes-1901-PCGS-graded-MS64_i55888894",
+          "note": "сторона выделена из общего фото, без увеличения. PCGS 49209799."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-centime",
+      "catalog_number": "KM# 46",
+      "fields": {
+        "title": "5 сантимов · французская легенда · мелкая дата · 1901–1903",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-centimes-1901-1903/?tid=49013",
+        "issue_range": "1901–1903",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "5 сантимов, французская легенда · мелкая дата. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "19",
+        "thickness_mm": "1.29",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "ROYAUME DE BELGIQUE *\n・1902・",
+        "reverse_legend": "5\nCES\nA. MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1901",
+            "mintage_note": "Numista N#8028; сверка с uCoin. референс 268.",
+            "mintage_unc": 202100
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1902",
+            "mintage_note": "Numista N#8028; сверка с uCoin. референс 269. общий тираж за год 1 416 017; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "перегравировка 1902/01",
+          "fields": {
+            "title": "5 сантимов · 1902 · перегравировка 1902/01",
+            "mintage_note": "Numista N#8028; сверка с uCoin. референс 269a. общий тираж за год 1 416 017; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1903,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1903",
+            "mintage_note": "Numista N#8028; сверка с uCoin. референс 271.",
+            "mintage_unc": 863878
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-46-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/73/417/73417533-1/belgium-5-centimes-1903.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1901-1903/?tid=49013",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-46-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/73/417/73417533-2/belgium-5-centimes-1903.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1901-1903/?tid=49013",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-centime",
+      "catalog_number": "KM# 47",
+      "fields": {
+        "title": "5 сантимов · нидерландская легенда · мелкая дата · 1902–1903",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-centimes-1902-1903/?tid=49017",
+        "issue_range": "1902–1903",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "5 сантимов, нидерландская легенда · мелкая дата. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "19",
+        "thickness_mm": "1.29",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "KONINKRIJK BELGIË *\n・1903・",
+        "reverse_legend": "5\nCEN\nA. MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "перегравировка 1902/01 (Morin 270a)",
+          "fields": {
+            "title": "5 сантимов · 1902 · перегравировка 1902/01 (Morin 270a)",
+            "mintage_note": "Numista N#4895; сверка с uCoin. референс 270.",
+            "mintage_unc": 1485467
+          }
+        },
+        {
+          "year": 1903,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1903",
+            "mintage_note": "Numista N#4895; сверка с uCoin. референс 272.",
+            "mintage_unc": 1001932
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-47-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/86/749/86749888-1/belgium-5-centimes-1903.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1902-1903/?tid=49017",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-47-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/86/749/86749888-2/belgium-5-centimes-1903.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1902-1903/?tid=49017",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "10-centime",
+      "catalog_number": "KM# 48",
+      "fields": {
+        "title": "10 сантимов · французская легенда · мелкая дата · 1901–1903",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-10-centimes-1901-1903/?tid=49057",
+        "issue_range": "1901–1903",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "10 сантимов, французская легенда · мелкая дата. монетный двор брюсселя. в 1903 чеканены варианты с мелкой и крупной датой, общий тираж указан в примечании.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "4",
+        "diameter_mm": "22",
+        "thickness_mm": "1.5",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "ROYAUME DE BELGIQUE *\n· 1902 ·",
+        "reverse_legend": "10\nCES\nA.MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1901",
+            "mintage_note": "Numista N#2675; сверка с uCoin. референс 257.",
+            "mintage_unc": 582377
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1902",
+            "mintage_note": "Numista N#2675; сверка с uCoin. референс 258. общий тираж за год 5 865 609; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "перегравировка 1902/01",
+          "fields": {
+            "title": "10 сантимов · 1902 · перегравировка 1902/01",
+            "mintage_note": "Numista N#2675; сверка с uCoin. референс 258a. общий тираж за год 5 865 609; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "10 сантимов · 1902 · медальная ориентация",
+            "mintage_note": "Numista N#2675; сверка с uCoin. референс M/N. общий тираж за год 5 865 609; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1903,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1903",
+            "mintage_note": "Numista N#2675; сверка с uCoin. референс 260. 763 387 — общий тираж KM# 48 и KM# 52.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-48-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/4/733/4733968-1/belgium-10-centimes-1901.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1901-1903/?tid=49057",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-48-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/4/733/4733968-2/belgium-10-centimes-1901.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1901-1903/?tid=49057",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "10-centime",
+      "catalog_number": "KM# 49",
+      "fields": {
+        "title": "10 сантимов · нидерландская легенда · мелкая дата · 1902–1903",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-10-centimes-1902-1903/?tid=49061",
+        "issue_range": "1902–1903",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "10 сантимов, нидерландская легенда · мелкая дата. монетный двор брюсселя. в 1903 чеканены варианты с мелкой и крупной датой, общий тираж указан в примечании.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "4",
+        "diameter_mm": "22",
+        "thickness_mm": "1.31",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "KONINKRIJK BELGIË ★★\n• 1903 •",
+        "reverse_legend": "10\nCEN\nA.MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1902",
+            "mintage_note": "Numista N#2674; сверка с uCoin. референс 259. общий тираж за год 1 560 041; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1902,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "10 сантимов · 1902 · медальная ориентация",
+            "mintage_note": "Numista N#2674; сверка с uCoin. референс M/N. общий тираж за год 1 560 041; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1903,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1903",
+            "mintage_note": "Numista N#2674; сверка с uCoin. референс 261. 5 658 303 — общий тираж KM# 49 и KM# 53.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-49-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/46/999/46999236-1/belgium-10-centimes-1903.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1902-1903/?tid=49061",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-49-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/46/999/46999236-2/belgium-10-centimes-1903.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1902-1903/?tid=49061",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 50",
+      "fields": {
+        "title": "50 сантимов · французская легенда · 1901",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-centimes-1901/?tid=49074",
+        "issue_range": "1901",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "50 сантимов, французская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "thickness_mm": "1.05",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "сидящий лев с конституцией, девиз, год и номинал.",
+        "reverse_legend": "L'UNION FAIT LA FORCE\n1901\n50 CS.\nVINÇOTTE"
+      },
+      "issues": [
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1901",
+            "mintage_note": "Numista N#1305; сверка с uCoin.",
+            "mintage_unc": 3000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-50-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/80/516/80516258-1/belgium-50-centimes-1901.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-50-centimes-1901/?tid=49074",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-50-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/80/516/80516258-2/belgium-50-centimes-1901.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-50-centimes-1901/?tid=49074",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 51",
+      "fields": {
+        "title": "50 сантимов · нидерландская легенда · 1901",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-centimes-1901/?tid=49075",
+        "issue_range": "1901",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "50 сантимов, нидерландская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "thickness_mm": "1.05",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "сидящий лев с конституцией, девиз, год и номинал.",
+        "reverse_legend": "EENDRACHT MAAKT MACHT\n1901\n50 CEN\nVINÇOTTE"
+      },
+      "issues": [
+        {
+          "year": 1901,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "50 сантимов · 1901",
+            "mintage_note": "Numista N#286; сверка с uCoin.",
+            "mintage_unc": 3000000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-51-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/88/286/88286603-1/belgium-50-centimes-1901.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-50-centimes-1901/?tid=49075",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-51-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/88/286/88286603-2/belgium-50-centimes-1901.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-50-centimes-1901/?tid=49075",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "10-centime",
+      "catalog_number": "KM# 52",
+      "fields": {
+        "title": "10 сантимов · французская легенда · крупная дата · 1903–1906",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-10-centimes-1904-1906/?tid=49063",
+        "issue_range": "1903–1906",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "10 сантимов, французская легенда · крупная дата. монетный двор брюсселя. в 1903 чеканены варианты с мелкой и крупной датой, общий тираж указан в примечании.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "4",
+        "diameter_mm": "22",
+        "thickness_mm": "1.4",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "ROYAUME DE BELGIQUE ★\n· 1904 ·",
+        "reverse_legend": "10\nCES\nA.MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1903,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1903",
+            "mintage_note": "Numista N#747; сверка с uCoin. референс 260a. 763 387 — общий тираж KM# 48 и KM# 52.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1904",
+            "mintage_note": "Numista N#747; сверка с uCoin. референс 262. общий тираж за год 16 354 035; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "10 сантимов · 1904 · медальная ориентация",
+            "mintage_note": "Numista N#747; сверка с uCoin. референс M/N. общий тираж за год 16 354 035; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1905",
+            "mintage_note": "Numista N#747; сверка с uCoin. референс 264. общий тираж за год 14 392 452; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "перегравировка 1905/04",
+          "fields": {
+            "title": "10 сантимов · 1905 · перегравировка 1905/04",
+            "mintage_note": "Numista N#747; сверка с uCoin. референс 264a. общий тираж за год 14 392 452; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "двойная цифра 6",
+          "fields": {
+            "title": "10 сантимов · 1906 · двойная цифра 6",
+            "mintage_note": "Numista N#747; сверка с uCoin. общий тираж за год 1 482 882; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "обычный чекан",
+          "fields": {
+            "title": "10 сантимов · 1906 · обычный чекан",
+            "mintage_note": "Numista N#747; сверка с uCoin. референс 266. общий тираж за год 1 482 882; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "перегравировка 1906/05",
+          "fields": {
+            "title": "10 сантимов · 1906 · перегравировка 1906/05",
+            "mintage_note": "Numista N#747; сверка с uCoin. референс 266a. общий тираж за год 1 482 882; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-52-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/81/832/81832090-1/belgium-10-centimes-1906.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1904-1906/?tid=49063",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-52-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/81/832/81832090-2/belgium-10-centimes-1906.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1904-1906/?tid=49063",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "10-centime",
+      "catalog_number": "KM# 53",
+      "fields": {
+        "title": "10 сантимов · нидерландская легенда · крупная дата · 1903–1906",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-10-centimes-1904-1906/?tid=49066",
+        "issue_range": "1903–1906",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "10 сантимов, нидерландская легенда · крупная дата. монетный двор брюсселя. в 1903 чеканены варианты с мелкой и крупной датой, общий тираж указан в примечании.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "4",
+        "diameter_mm": "22",
+        "thickness_mm": "1.31",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "KONINKRIJK BELGIË ★★\n• 1904 •",
+        "reverse_legend": "10\nCEN\nA.MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1903,
+          "mint": "брюссель",
+          "variety": "Mintage includes KM# 49",
+          "fields": {
+            "title": "10 сантимов · 1903 · Mintage includes KM# 49",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс 261a. 5 658 303 — общий тираж KM# 49 и KM# 53.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1904",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс 263. общий тираж за год 16 833 912; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "10 сантимов · 1904 · медальная ориентация",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс M/N. общий тираж за год 16 833 912; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1905",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс 265. общий тираж за год 13 758 239; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "перегравировка 1905/04",
+          "fields": {
+            "title": "10 сантимов · 1905 · перегравировка 1905/04",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс 265a. общий тираж за год 13 758 239; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "перегравировка 1905/03",
+          "fields": {
+            "title": "10 сантимов · 1905 · перегравировка 1905/03",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс M/N. общий тираж за год 13 758 239; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "10 сантимов · 1906",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс 267. общий тираж за год 2 016 857; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "перегравировка 1906/05",
+          "fields": {
+            "title": "10 сантимов · 1906 · перегравировка 1906/05",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс 267a. общий тираж за год 2 016 857; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "точка над центром 6; перегравировка 1906/05",
+          "fields": {
+            "title": "10 сантимов · 1906 · точка над центром 6; перегравировка 1906/05",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс M/N. общий тираж за год 2 016 857; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "точка над правой частью 6; перегравировка 1906/05",
+          "fields": {
+            "title": "10 сантимов · 1906 · точка над правой частью 6; перегравировка 1906/05",
+            "mintage_note": "Numista N#289; сверка с uCoin. референс M/N. общий тираж за год 2 016 857; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-53-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/586/77586649-1/belgium-10-centimes-1905.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1904-1906/?tid=49066",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-53-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/586/77586649-2/belgium-10-centimes-1905.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-10-centimes-1904-1906/?tid=49066",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-centime",
+      "catalog_number": "KM# 54",
+      "fields": {
+        "title": "5 сантимов · французская легенда · крупная дата · 1904–1907",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-centimes-1904-1907/?tid=49019",
+        "issue_range": "1904–1907",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "5 сантимов, французская легенда · крупная дата. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "19",
+        "thickness_mm": "1.18",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "ROYAUME DE BELGIQUE ★\n・1906・",
+        "reverse_legend": "5\nCES\nA. MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1904",
+            "mintage_note": "Numista N#2585; сверка с uCoin. референс 273.",
+            "mintage_unc": 5813932
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "подпись без точки",
+          "fields": {
+            "title": "5 сантимов · 1905 · подпись без точки",
+            "mintage_note": "Numista N#2585; сверка с uCoin. референс -. общий тираж за год 9 575 374; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "подпись с точкой",
+          "fields": {
+            "title": "5 сантимов · 1905 · подпись с точкой",
+            "mintage_note": "Numista N#2585; сверка с uCoin. референс 275. общий тираж за год 9 575 374; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "перегравировка 1905/04",
+          "fields": {
+            "title": "5 сантимов · 1905 · перегравировка 1905/04",
+            "mintage_note": "Numista N#2585; сверка с uCoin. референс 275a. общий тираж за год 9 575 374; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "\"WICHAUX\"; ошибка",
+          "fields": {
+            "title": "5 сантимов · 1905 · \"WICHAUX\"; ошибка",
+            "mintage_note": "Numista N#2585; сверка с uCoin. референс 275b. общий тираж за год 9 575 374; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1906",
+            "mintage_note": "Numista N#2585; сверка с uCoin. референс 277. общий тираж за год 8 463 239; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "перегравировка 1906/05",
+          "fields": {
+            "title": "5 сантимов · 1906 · перегравировка 1906/05",
+            "mintage_note": "Numista N#2585; сверка с uCoin. референс 277a. общий тираж за год 8 463 239; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1907,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1907",
+            "mintage_note": "Numista N#2585; сверка с uCoin. референс 279.",
+            "mintage_unc": 993028
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-54-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/47/000/47000455-1/belgium-5-centimes-1906.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1904-1907/?tid=49019",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-54-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/47/000/47000455-2/belgium-5-centimes-1906.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1904-1907/?tid=49019",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "5-centime",
+      "catalog_number": "KM# 55",
+      "fields": {
+        "title": "5 сантимов · нидерландская легенда · крупная дата · 1904–1907",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-5-centimes-1904-1907/?tid=49023",
+        "issue_range": "1904–1907",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "5 сантимов, нидерландская легенда · крупная дата. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "19",
+        "thickness_mm": "1.21",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "KONINKRIJK BELGIË ★★\n・1906・",
+        "reverse_legend": "5\nCEN\nA. MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1904",
+            "mintage_note": "Numista N#291; сверка с uCoin. референс 274.",
+            "mintage_unc": 5811667
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "перегравировка 1905/04 (Morin 276a)",
+          "fields": {
+            "title": "5 сантимов · 1905 · перегравировка 1905/04 (Morin 276a)",
+            "mintage_note": "Numista N#291; сверка с uCoin. референс 276. общий тираж за год 7 002 418; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1905,
+          "mint": "брюссель",
+          "variety": "без креста на короне",
+          "fields": {
+            "title": "5 сантимов · 1905 · без креста на короне",
+            "mintage_note": "Numista N#291; сверка с uCoin. референс 276b. общий тираж за год 7 002 418; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1906",
+            "mintage_note": "Numista N#291; сверка с uCoin. референс 278. общий тираж за год 11 015 564; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1906,
+          "mint": "брюссель",
+          "variety": "без креста на короне",
+          "fields": {
+            "title": "5 сантимов · 1906 · без креста на короне",
+            "mintage_note": "Numista N#291; сверка с uCoin. референс 278a. общий тираж за год 11 015 564; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1907,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "5 сантимов · 1907",
+            "mintage_note": "Numista N#291; сверка с uCoin. референс 280.",
+            "mintage_unc": 997965
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-55-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/58/831/58831916-1/belgium-5-centimes-1907.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1904-1907/?tid=49023",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-55-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/58/831/58831916-2/belgium-5-centimes-1907.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-5-centimes-1904-1907/?tid=49023",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 56",
+      "fields": {
+        "title": "1 франк · французская легенда · 1904–1909",
+        "category": "1",
+        "source_url": "https://en.numista.com/283",
+        "issue_range": "1904–1909",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "1 франк, французская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.45",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "номинал и год в венке из дуба и плюща.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nTH VINÇOTTE",
+        "reverse_legend": "1\nFRANC\n1909"
+      },
+      "issues": [
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "TH. VINÇOTTE (подпись с точкой)",
+          "fields": {
+            "title": "1 франк · 1904 · TH. VINÇOTTE (подпись с точкой)",
+            "mintage_note": "Numista N#283; сверка с uCoin. референс 198. общий тираж за год 803 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "TH VINÇOTTE (подпись без точки)",
+          "fields": {
+            "title": "1 франк · 1904 · TH VINÇOTTE (подпись без точки)",
+            "mintage_note": "Numista N#283; сверка с uCoin. референс 198a. общий тираж за год 803 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "TH. VINÇOTTE (подпись с точкой)",
+          "fields": {
+            "title": "1 франк · 1909 · TH. VINÇOTTE (подпись с точкой)",
+            "mintage_note": "Numista N#283; сверка с uCoin. референс 200. общий тираж за год 2 250 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "TH VINÇOTTE (подпись без точки)",
+          "fields": {
+            "title": "1 франк · 1909 · TH VINÇOTTE (подпись без точки)",
+            "mintage_note": "Numista N#283; сверка с uCoin. референс 200a. общий тираж за год 2 250 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-56-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Coin_BE_1F_Leopold_II_obv_FR_38.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_1F_Leopold_II_obv_FR_38.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-56-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Coin_BE_1F_Leopold_II_rev_FR_38.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_1F_Leopold_II_rev_FR_38.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "1-franc",
+      "catalog_number": "KM# 57",
+      "fields": {
+        "title": "1 франк · нидерландская легенда · 1904–1909",
+        "category": "1",
+        "source_url": "https://en.numista.com/5888",
+        "issue_range": "1904–1909",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "1 франк, нидерландская легенда. монетный двор брюсселя. варианты 1909 без точки в подписи и с медальной ориентацией различаются в справочниках.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "5",
+        "diameter_mm": "23",
+        "thickness_mm": "1.45",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "номинал и год в венке из дуба и плюща.",
+        "obverse_legend": "LEOPOLD II KONING DER BELGEN\nTH. VINÇOTTE",
+        "reverse_legend": "1\nFRANK\n1909"
+      },
+      "issues": [
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "TH. VINÇOTTE",
+          "fields": {
+            "title": "1 франк · 1904 · TH. VINÇOTTE",
+            "mintage_note": "Numista N#5888; сверка с uCoin. референс 199.",
+            "mintage_unc": 803000
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "1 франк · 1909 · медальная ориентация",
+            "mintage_note": "Numista N#5888; сверка с uCoin. референс -.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "TH. VINÇOTTE",
+          "fields": {
+            "title": "1 франк · 1909 · TH. VINÇOTTE",
+            "mintage_note": "Numista N#5888; сверка с uCoin. референс 201.",
+            "mintage_unc": 900000
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "TH VINÇOTTE",
+          "fields": {
+            "title": "1 франк · 1909 · TH VINÇOTTE",
+            "mintage_note": "Numista N#5888; сверка с uCoin. референс 201a.",
+            "mintage_unc": 1350000
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-57-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/4/41/Coin_BE_1F_Leopold_II_obv_NL_38.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_1F_Leopold_II_obv_NL_38.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-57-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Coin_BE_1F_Leopold_II_rev_NL_38.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_1F_Leopold_II_rev_NL_38.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "2-franc",
+      "catalog_number": "KM# 58",
+      "fields": {
+        "title": "2 франка · французская легенда · 1904–1909",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-2-francs-1904-1909/?tid=49084",
+        "issue_range": "1904–1909",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "2 франка, французская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "thickness_mm": "1.9",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "номинал и год в венке из дуба и плюща.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nTH.VINÇOTTE",
+        "reverse_legend": "2\nFRANCS\n1909"
+      },
+      "issues": [
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "TH.VINÇOTTE",
+          "fields": {
+            "title": "2 франка · 1904 · TH.VINÇOTTE",
+            "mintage_note": "Numista N#278; сверка с uCoin. референс 194. общий тираж за год 400 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "TH VINÇOTTE",
+          "fields": {
+            "title": "2 франка · 1904 · TH VINÇOTTE",
+            "mintage_note": "Numista N#278; сверка с uCoin. референс 194a. общий тираж за год 400 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "TH.VINÇOTTE",
+          "fields": {
+            "title": "2 франка · 1909 · TH.VINÇOTTE",
+            "mintage_note": "Numista N#278; сверка с uCoin. референс 196.",
+            "mintage_unc": 1087500
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-58-obverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_922331.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-royaume-de-belgique-leopold-ii-2-francs-legende-francaise-1909-ttb-%2Cfwo_922331%2Ca.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-58-reverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_922331.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-royaume-de-belgique-leopold-ii-2-francs-legende-francaise-1909-ttb-%2Cfwo_922331%2Ca.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "2-franc",
+      "catalog_number": "KM# 59",
+      "fields": {
+        "title": "2 франка · нидерландская легенда · 1904–1909",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-2-francs-1904-1909/?tid=49086",
+        "issue_range": "1904–1909",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "2 франка, нидерландская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "переменное",
+        "weight_g": "10",
+        "diameter_mm": "27",
+        "thickness_mm": "2.1",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "номинал и год в венке из дуба и плюща.",
+        "obverse_legend": "LEOPOLD II KONING DER BELGEN\nTH.VINÇOTTE",
+        "reverse_legend": "2\nFRANK\n1909"
+      },
+      "issues": [
+        {
+          "year": 1904,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 франка · 1904",
+            "mintage_note": "Numista N#279; сверка с uCoin. референс 195.",
+            "mintage_unc": 400000
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "2 франка · 1909",
+            "mintage_note": "Numista N#279; сверка с uCoin. референс 197. общий тираж за год 1 087 500; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "2 франка · 1909 · медальная ориентация",
+            "mintage_note": "Numista N#279; сверка с uCoin. референс M/N. общий тираж за год 1 087 500; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-59-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/86/125/86125910-1/belgium-2-francs-1904.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-2-francs-1904-1909/?tid=49086",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-59-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/86/125/86125910-2/belgium-2-francs-1904.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-2-francs-1904-1909/?tid=49086",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 60",
+      "fields": {
+        "title": "50 сантимов · французская легенда · 1907–1909",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-50-centimes-1907-1909/?tid=49076",
+        "issue_range": "1907–1909",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "50 сантимов, французская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "номинал и год в венке из дуба и плюща.",
+        "obverse_legend": "LEOPOLD II ROI DES BELGES\nTH. VINÇOTTE",
+        "reverse_legend": "50\nCENTs\n1909"
+      },
+      "issues": [
+        {
+          "year": 1907,
+          "mint": "брюссель",
+          "variety": "TH.VINÇOTTE",
+          "fields": {
+            "title": "50 сантимов · 1907 · TH.VINÇOTTE",
+            "mintage_note": "Numista N#285; сверка с uCoin. референс 202. общий тираж за год 545 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1907,
+          "mint": "брюссель",
+          "variety": "TH VINÇOTTE",
+          "fields": {
+            "title": "50 сантимов · 1907 · TH VINÇOTTE",
+            "mintage_note": "Numista N#285; сверка с uCoin. референс 202a. общий тираж за год 545 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "TH.VINÇOTTE",
+          "fields": {
+            "title": "50 сантимов · 1909 · TH.VINÇOTTE",
+            "mintage_note": "Numista N#285; сверка с uCoin. референс 204. общий тираж за год 2 503 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "TH VINÇOTTE",
+          "fields": {
+            "title": "50 сантимов · 1909 · TH VINÇOTTE",
+            "mintage_note": "Numista N#285; сверка с uCoin. референс 204a. общий тираж за год 2 503 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-60-obverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Coin_BE_50c_Leopold_II_obv_FR_39.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_50c_Leopold_II_obv_FR_39.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-60-reverse.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Coin_BE_50c_Leopold_II_rev_FR_39.png",
+          "credit": "Wikimedia Commons / Royal Mint of Belgium",
+          "terms": "общественное достояние",
+          "terms_url": "https://commons.wikimedia.org/wiki/File:Coin_BE_50c_Leopold_II_rev_FR_39.png",
+          "note": "скан монеты из коллекции монетного двора бельгии; уменьшено без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "50-centime",
+      "catalog_number": "KM# 61",
+      "fields": {
+        "title": "50 сантимов · нидерландская легенда · 1907–1909",
+        "category": "1",
+        "source_url": "https://en.numista.com/2139",
+        "issue_range": "1907–1909",
+        "metal": "серебро 0.835",
+        "composition": "серебро 0.835",
+        "description": "50 сантимов, нидерландская легенда. монетный двор брюсселя.",
+        "edge": "рубчатый",
+        "shape": "круг",
+        "orientation": "монетное (180°)",
+        "weight_g": "2.5",
+        "diameter_mm": "18",
+        "obverse_description": "портрет леопольда II влево, круговая легенда.",
+        "reverse_description": "номинал и год в венке из дуба и плюща.",
+        "obverse_legend": "LEOPOLD II KONING DER BELGEN\nTH. VINÇOTTE",
+        "reverse_legend": "50\nCENTn\n1909"
+      },
+      "issues": [
+        {
+          "year": 1907,
+          "mint": "брюссель",
+          "variety": "монетная ориентация",
+          "fields": {
+            "title": "50 сантимов · 1907 · монетная ориентация",
+            "mintage_note": "Numista N#2139; сверка с uCoin. референс 203.",
+            "mintage_unc": 545000
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "монетная ориентация",
+          "fields": {
+            "title": "50 сантимов · 1909 · монетная ориентация",
+            "mintage_note": "Numista N#2139; сверка с uCoin. общий тираж за год 2 510 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "медальная ориентация",
+          "fields": {
+            "title": "50 сантимов · 1909 · медальная ориентация",
+            "mintage_note": "Numista N#2139; сверка с uCoin. референс M/N. общий тираж за год 2 510 000; тираж разновидности неизвестен.",
+            "mintage_unc_unknown": true
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-61-obverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_965077.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-50-centiemen-centimes-leopold-ii-legende-en-flamand-1909-ttb%2Cfwo_965077%2Ca.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-61-reverse.jpg",
+          "source": "https://images3.cgb.fr/images/monde/fwo_965077.jpg",
+          "credit": "CGB Numismatics",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://www.cgb.fr/belgique-50-centiemen-centimes-leopold-ii-legende-en-flamand-1909-ttb%2Cfwo_965077%2Ca.html",
+          "note": "сторона выделена из общего фото, без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "25-centime",
+      "catalog_number": "KM# 62",
+      "fields": {
+        "title": "25 сантимов · французская легенда · 1908–1909",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-25-centimes-1908-1909/?tid=49071",
+        "issue_range": "1908–1909",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "25 сантимов, французская легенда. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "6.5",
+        "diameter_mm": "26",
+        "thickness_mm": "1.8",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "ROYAUME DE BELGIQUE *\n• 1909 •",
+        "reverse_legend": "25\nCES\nA.MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1908,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · 1908",
+            "mintage_note": "Numista N#288; сверка с uCoin. референс 254.",
+            "mintage_unc": 4006878
+          }
+        },
+        {
+          "year": 1909,
+          "mint": "брюссель",
+          "variety": "перегравировка 1909/08",
+          "fields": {
+            "title": "25 сантимов · 1909 · перегравировка 1909/08",
+            "mintage_note": "Numista N#288; сверка с uCoin. референс 256.",
+            "mintage_unc": 1998086
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-62-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/47/000/47000594-1/belgium-25-centimes-1908.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-25-centimes-1908-1909/?tid=49071",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-62-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/47/000/47000594-2/belgium-25-centimes-1908.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-25-centimes-1908-1909/?tid=49071",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    },
+    {
+      "country": "belgium",
+      "period": "ucoin-367",
+      "currency": "belgian-franc",
+      "denomination": "25-centime",
+      "catalog_number": "KM# 63",
+      "fields": {
+        "title": "25 сантимов · нидерландская легенда · 1908",
+        "category": "1",
+        "source_url": "https://en.ucoin.net/coin/belgium-25-centimes-1908/?tid=49073",
+        "issue_range": "1908",
+        "metal": "медно-никелевый сплав",
+        "composition": "медно-никелевый сплав",
+        "description": "25 сантимов, нидерландская легенда. монетный двор брюсселя.",
+        "edge": "гладкий",
+        "shape": "круг с отверстием",
+        "orientation": "монетное (180°)",
+        "weight_g": "6.5",
+        "diameter_mm": "26",
+        "thickness_mm": "1.65",
+        "obverse_description": "коронованная монограмма вокруг отверстия, название страны и год.",
+        "reverse_description": "номинал рядом с отверстием и ветвь.",
+        "obverse_legend": "KONINKRIJK BELGIË *\n• 1908 •",
+        "reverse_legend": "25\nCEN\nA. MICHAUX"
+      },
+      "issues": [
+        {
+          "year": 1908,
+          "mint": "брюссель",
+          "variety": "",
+          "fields": {
+            "title": "25 сантимов · 1908",
+            "mintage_note": "Numista N#5323; сверка с uCoin.",
+            "mintage_unc": 4011357
+          }
+        }
+      ],
+      "photos": {
+        "obverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-63-obverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/492/77492643-1/belgium-25-centimes-1908.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-25-centimes-1908/?tid=49073",
+          "note": "оригинальное изображение без увеличения."
+        },
+        "reverse": {
+          "path": "coins/belgium/leopold-ii-1865-1909/km-63-reverse.jpg",
+          "source": "https://i.ucoin.net/coin/77/492/77492643-2/belgium-25-centimes-1908.jpg",
+          "credit": "uCoin.net",
+          "terms": "публикация после разрешения правообладателя.",
+          "terms_url": "https://en.ucoin.net/coin/belgium-25-centimes-1908/?tid=49073",
+          "note": "оригинальное изображение без увеличения."
+        }
+      }
+    }
+  ]
+}

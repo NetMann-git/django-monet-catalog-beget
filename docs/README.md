@@ -2139,3 +2139,7 @@ Remove-NetFirewallRule -Name 'MOONetaCamera412'
 ## Шаг 444: austria-austro-hungarian-krone-1892-1918
 
 Регулярные: 25; юбилейные: 6; выпуски: 237; фото: 62.
+
+## Шаг 445: belgium-leopold-ii-1865-1909
+
+Регулярные: 38; юбилейные: 2; выпуски: 248; фото: 80.
