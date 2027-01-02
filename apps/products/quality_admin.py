@@ -1,5 +1,7 @@
 """Local read-only audit. Run history is separate from the catalog database."""
+import json
 import sqlite3
+from .quality_corrections import corrections
 from contextlib import closing
 from pathlib import Path
 
@@ -74,6 +76,7 @@ def scan(db):
         for pk in broken.values_list('pk',flat=True).iterator():
             add(0,'—','—','—',model._meta.label,'link',f'ID {pk} · нет связанной записи',model._meta.label)
     db.execute('UPDATE runs SET types=?, issues=? WHERE id=?',(CoinType.objects.count(),CoinIssue.objects.count(),run))
+    db.execute('INSERT INTO correction_runs VALUES (?,?)', (run, json.dumps(corrections(), ensure_ascii=False)))
     return run
 
 
@@ -103,6 +106,9 @@ def export(request,rows,fmt):
 def center(request):
     if not settings.DEBUG or not local_training(request):
         raise Http404
+    if request.method == "POST" and request.POST.get("action") == "compare465":
+        from .quality_compare import compare
+        return compare(request)
     folder=Path(getattr(settings,'CATALOG_QUALITY_DIR',Path.home()/'.mooneta-quality'))
     folder.mkdir(mode=0o700,parents=True,exist_ok=True)
     with closing(sqlite3.connect(folder/'history.sqlite3',timeout=15)) as db,db:
@@ -112,6 +118,7 @@ def center(request):
         CREATE TABLE IF NOT EXISTS findings(run INTEGER,pk INTEGER,country TEXT,period TEXT,kind TEXT,
           title TEXT,code TEXT,message TEXT,token TEXT);
         CREATE INDEX IF NOT EXISTS byrun ON findings(run);
+        CREATE TABLE IF NOT EXISTS correction_runs(run INTEGER PRIMARY KEY, report TEXT);
         CREATE TABLE IF NOT EXISTS reviewed(token TEXT PRIMARY KEY);
         """)
         if request.method=='POST' and request.POST.get('action')=='scan':
@@ -123,7 +130,11 @@ def center(request):
         if selected and not run:
             raise Http404
         rows=[]
+        archived=None
         if run:
+            saved=db.execute('SELECT report FROM correction_runs WHERE run=?',(run['id'],)).fetchone()
+            if saved:
+                archived=json.loads(saved[0])
             rows=[dict(x,label=LABELS[x['code']],level='error' if x['code'] in ERRORS else 'warning')
                   for x in db.execute("""SELECT f.*, r.token IS NOT NULL AS checked FROM findings f
                   LEFT JOIN reviewed r ON f.token=r.token WHERE f.run=? ORDER BY f.rowid""",(run['id'],))]
@@ -154,6 +165,7 @@ def center(request):
     page=Paginator(rows,40).get_page(q.get('page'))
     q.pop('page',None)
     return render(request,'admin/quality_center.html',dict(admin.site.each_context(request),
+        corrections=corrections(), archived_corrections=archived,
         title='Контроль качества каталога',runs=runs,run=run,filters=filters,summary=summary,
         page=page,query=q.urlencode(),state=state,reviewed=reviewed,errors=errors,
         total=sum(v for _,_,v in summary),q=q))

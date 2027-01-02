@@ -12,6 +12,11 @@
 .qc button{cursor:pointer}.qc .muted{opacity:.75}
 </style>
 <div class="qc">
+{% include "admin/quality_compare.html" %}
+<h2 id="fixes">Состояние исправлений · текущая база ПК</h2>
+<p>Проверяется при открытии страницы независимо от выбранной истории. <a href="?{% if run %}run={{ run.id|unlocalize }}{% endif %}#fixes">Проверить исправления снова</a></p>
+{% include "admin/quality_corrections.html" with groups=corrections %}
+<p>Прежнее состояние возможно после отката или до установки. При расхождениях проверьте подробности до синхронизации. Полная проверка сохраняет результат в истории.</p>
 <form method="post" class="bar" onsubmit="this.querySelector('button').disabled=true;this.querySelector('span').textContent='Идёт проверка каталога…'">
 {% csrf_token %}<input type="hidden" name="action" value="scan">
 <button class="button default">Проверить весь каталог</button><span role="status">Данные каталога и коллекций не изменяются.</span>
@@ -21,6 +26,8 @@
 {% for r in runs %}<option value="{{ r.id|unlocalize }}"{% if run.id == r.id %} selected{% endif %}>№{{ r.id }} · {{ r.stamp }} · {{ r.types }} типов</option>{% endfor %}
 </select></label><button class="button">Открыть</button></form>
 <h2>{{ run.stamp }} · {{ run.types }} типов · {{ run.issues }} выпусков</h2>
+<details><summary>Состояние исправлений на момент этой проверки</summary>
+{% if archived_corrections %}{% include "admin/quality_corrections.html" with groups=archived_corrections historical=True %}{% else %}<p>В этой записи нет снимка исправлений.</p>{% endif %}</details>
 <p>Архив результатов. Ссылки открывают текущие карточки. Ручные отметки действуют во всех проверках с теми же данными.</p>
 <form class="bar" method="get">
 <input type="hidden" name="run" value="{{ run.id|unlocalize }}">

@@ -98,6 +98,10 @@ def endpoint(request):
         if action.startswith("mirror_"):
             from .coin_mirror import api
             return reply(**api(user, private_dir(), data, auth["hash"]))
+        if action == "quality465":
+            require(user.is_superuser and data["username"] == user.get_username(), "Нужен ключ администратора Beget.")
+            from .quality_compare import page
+            return reply(batch=page(data["section"], data["cursor"]))
         if action == "catalog_check":
             from .coin_sync_catalog import inspect
             require(data["username"] == user.get_username(), "Другой владелец коллекции.")

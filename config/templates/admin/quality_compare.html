@@ -1,0 +1,82 @@
+<section id="compare465">
+<h2>Сверка каталогов ПК и Beget</h2>
+<p>Только чтение. На время проверки приостановите импорт и редактирование каталогов.</p>
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="compare465">
+<button type="submit" class="button">Сверить ПК и Beget</button>
+<button type="button" hidden>Скачать отчёт JSON</button></form>
+<p role="status"></p><div class="report"></div>
+</section>
+<style>
+#compare465 table{width:100%;table-layout:fixed}#compare465 td{overflow-wrap:anywhere;white-space:pre-wrap}
+#compare465 summary{cursor:pointer;padding:9px 0;font-weight:bold}
+</style>
+<script>
+(()=>{
+ const root=document.querySelector('#compare465'), form=root.querySelector('form'),
+ [start,save]=form.querySelectorAll('button'), status=root.querySelector('[role=status]'),
+ report=root.querySelector('.report');
+ function el(parent,tag,value){
+   const item=document.createElement(tag);
+   if(value!==undefined)item.textContent=value;
+   parent.append(item);return item;
+ }
+ function show({title,counts,rows}){
+   const part=el(report,'details');
+   el(part,'summary',title+' · ПК '+counts[0]+' · Beget '+counts[1]+' · замечаний '+rows.length);
+   if(!rows.length)return;
+   const filter=el(part,'input');filter.placeholder='Поиск по разделу';
+   const table=el(part,'table'),head=el(table,'tr');
+   for(const name of ['Запись','Поле или статус','ПК','Beget'])el(head,'th',name);
+   const body=el(table,'tbody'),more=el(part,'button','Показать ещё');
+   let list=rows,pos=0;
+   function draw(){
+     for(const values of list.slice(pos,pos+50)){
+       const tr=el(body,'tr');
+       values.forEach((v,i)=>el(tr,'td',i===0?v.join(' › '):typeof v==='string'?v:JSON.stringify(v,null,2)));
+     }
+     pos+=50;more.hidden=pos>=list.length;
+   }
+   more.onclick=draw;
+   filter.oninput=()=>{
+     list=rows.filter(r=>JSON.stringify(r).toLowerCase().includes(filter.value.toLowerCase()));
+     pos=0;body.replaceChildren();draw();
+   };
+   draw();
+ }
+ form.onsubmit=async e=>{
+   e.preventDefault();start.disabled=true;save.hidden=true;report.replaceChildren();
+   status.textContent='Подключение…';
+   const sections=[];
+   try{
+     const response=await fetch(location.href,{method:'POST',body:new FormData(form)});
+     if(!response.ok||!response.headers.get('Content-Type')?.includes('ndjson'))throw Error('Проверьте вход в админку и версию сайта.');
+     const reader=response.body.getReader(),decoder=new TextDecoder();
+     let buf='',complete=false;
+     while(true){
+       const {done,value}=await reader.read();
+       if(done)break;
+       buf+=decoder.decode(value,{stream:true});
+       const lines=buf.split('\n');buf=lines.pop();
+       for(const line of lines){
+         const data=JSON.parse(line);
+         if(data.error)throw Error(data.error);
+         if(data.progress)status.textContent=data.progress;
+         if(data.title){sections.push(data);show(data);}
+         if(data.done)complete=true;
+       }
+     }
+     if(!complete||sections.length!==8||buf)throw Error('Нет подтверждения завершения.');
+     const total=sections.reduce((n,s)=>n+s.rows.length,0);
+     status.textContent=total?'Завершено. Замечаний по полям и группам · '+total:'Завершено. Каталоги совпадают.';
+     const date=new Date().toISOString();
+     save.onclick=()=>{
+       const a=document.createElement('a');
+       a.href=URL.createObjectURL(new Blob([JSON.stringify({date,sections},null,2)],{type:'application/json'}));
+       a.download='mooneta-'+date.replaceAll(':','-')+'.json';a.click();
+       setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+     };save.hidden=false;
+   }catch(err){status.textContent='Сверка не завершена. '+err.message;}
+   finally{start.disabled=false;}
+ };
+})();
+</script>
