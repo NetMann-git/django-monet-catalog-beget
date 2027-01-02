@@ -2298,3 +2298,7 @@ python manage.py merge_issues457 --restore "$backup" --apply --settings=config.s
 
 * [5 агорот](https://en.numista.com/catalogue/entry.php?id=33746). Encyclopaedia Judaica, т. 5, Coins and Currency, The Agorah Series, исключает 1964 год из ежегодных полных наборов.
 * [5 лир](https://en.numista.com/3836). В [наборе 1978 года из шести монет](https://www.cgbfr.com/israel-serie-fdc-6-monnaies-an-5738-1978-fdc%2CEA_102_119_111_95_49_49_54_53_57_53_48%2Ca.html) старший номинал 1 лира. Отдельная наборная чеканка 5 лир за этот год не подтверждена.
+
+## Шаг 458: biot-elizabeth-ii-2009-2021
+
+Регулярные: 0; юбилейные: 41; выпуски: 41; фото: 82.

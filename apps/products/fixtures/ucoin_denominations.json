@@ -10993,5 +10993,40 @@
         "source": "https://en.ucoin.net/coin/bahrain-250-fils-1969-1983/?tid=48304"
       }
     ]
+  },
+  {
+    "country_slug": "biot",
+    "period_slug": "ucoin-716",
+    "currency": {
+      "slug": "pound-sterling",
+      "name": "фунт стерлингов"
+    },
+    "denominations": [
+      {
+        "slug": "50-pence",
+        "name": "50 пенсов",
+        "source": "https://en.numista.com/254396"
+      },
+      {
+        "slug": "2-pounds",
+        "name": "2 фунта",
+        "source": "https://en.numista.com/13470"
+      }
+    ]
+  },
+  {
+    "country_slug": "biot",
+    "period_slug": "ucoin-716",
+    "currency": {
+      "slug": "royal",
+      "name": "роял"
+    },
+    "denominations": [
+      {
+        "slug": "1-royal",
+        "name": "1 роял",
+        "source": "https://en.numista.com/317923"
+      }
+    ]
   }
 ]
