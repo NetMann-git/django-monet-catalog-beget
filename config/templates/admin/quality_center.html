@@ -1,0 +1,46 @@
+{% extends "admin/base_site.html" %}
+{% load l10n %}
+{% block content %}
+<style>
+.qc{max-width:1180px}.qc .bar{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:12px 0 20px}
+.qc label{display:grid;gap:5px}.qc select{max-width:min(330px,80vw)}
+.qc .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:7px;margin:15px 0}
+.qc .stats a{border:1px solid var(--hairline-color);padding:10px;border-radius:6px;display:flex;justify-content:space-between;gap:8px}
+.qc .stats a:hover,.qc .selected{background:var(--selected-bg)}
+.qc .error{border-inline-start:4px solid #c33}.qc .warning{border-inline-start:4px solid #ce8c18}
+.qc td{overflow-wrap:anywhere}.qc small{display:block;color:var(--body-quiet-color)}
+.qc button{cursor:pointer}.qc .muted{opacity:.75}
+</style>
+<div class="qc">
+<form method="post" class="bar" onsubmit="this.querySelector('button').disabled=true;this.querySelector('span').textContent='Идёт проверка каталога…'">
+{% csrf_token %}<input type="hidden" name="action" value="scan">
+<button class="button default">Проверить весь каталог</button><span role="status">Данные каталога и коллекций не изменяются.</span>
+</form>
+{% if run %}
+<form class="bar" method="get"><label>История проверок<select name="run">
+{% for r in runs %}<option value="{{ r.id|unlocalize }}"{% if run.id == r.id %} selected{% endif %}>№{{ r.id }} · {{ r.stamp }} · {{ r.types }} типов</option>{% endfor %}
+</select></label><button class="button">Открыть</button></form>
+<h2>{{ run.stamp }} · {{ run.types }} типов · {{ run.issues }} выпусков</h2>
+<p>Архив результатов. Ссылки открывают текущие карточки. Ручные отметки действуют во всех проверках с теми же данными.</p>
+<form class="bar" method="get">
+<input type="hidden" name="run" value="{{ run.id|unlocalize }}">
+{% for field,name,values,val in filters %}<label>{{ name }}<select name="{{ field }}"><option value="">Все</option>{% for v in values %}<option{% if v == val %} selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>{% endfor %}
+<label>Статус<select name="state"><option value="open">Не проверено</option><option value="checked"{% if state == 'checked' %} selected{% endif %}>Проверено вручную</option><option value="all"{% if state == 'all' %} selected{% endif %}>Все</option></select></label>
+<label>Уровень<select name="level"><option value="">Все</option><option value="error"{% if q.level == 'error' %} selected{% endif %}>Ошибки</option><option value="warning"{% if q.level == 'warning' %} selected{% endif %}>Предупреждения</option></select></label>
+<label>Проверка<select name="code"><option value="">Все</option>{% for k,v,n in summary %}<option value="{{ k }}"{% if q.code == k %} selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
+<button class="button">Показать</button><a href="?run={{ run.id|unlocalize }}">Сбросить</a></form>
+<h3>По выбранным странам, периодам, видам чекана и статусу</h3>
+<p>Замечаний <strong>{{ total }}</strong> · из них ошибок <strong>{{ errors }}</strong> · ручных отметок по всем статусам {{ reviewed }}</p>
+<div class="stats">{% for k,v,n in summary %}<a class="{% if k == q.code %}selected{% elif not n %}muted{% endif %}" href="{% querystring code=k level=None page=None %}#results">{{ v }} <strong>{{ n }}</strong></a>{% endfor %}</div>
+<p>Предупреждения требуют сверки с источниками. Отметка скрывает замечание из открытых, пока данные не изменились.</p>
+<div class="bar" id="results"><strong>В выборке {{ page.paginator.count }}</strong> Скачать все страницы выборки <a href="?{{ query }}&amp;format=html">HTML</a><a href="?{{ query }}&amp;format=xlsx">Excel</a></div>
+<div style="overflow:auto"><table style="width:100%"><thead><tr><th>Монета</th><th>Проверка</th><th>Подробности</th><th>Решение</th></tr></thead><tbody>
+{% for r in page %}<tr><td class="{{ r.level }}">{% if r.pk %}<a href="{% url 'coin_type' r.pk %}" target="_blank" rel="noopener">{{ r.title }}</a> · <a href="{% url 'admin:products_cointype_change' r.pk %}">В админке</a>{% else %}{{ r.title }}{% endif %}<small>{{ r.period }} · {{ r.kind }}</small></td>
+<td>{{ r.label }}<small>{% if r.level == 'error' %}Ошибка{% else %}Предупреждение{% endif %}</small></td><td>{{ r.message }}</td>
+<td><form method="post">{% csrf_token %}<input type="hidden" name="token" value="{{ r.token }}">{% if r.checked %}Проверено вручную <button name="action" value="undo">Вернуть</button>{% else %}<button name="action" value="mark">Проверено вручную</button>{% endif %}</form></td></tr>
+{% empty %}<tr><td colspan="4">В этой выборке замечаний нет.</td></tr>{% endfor %}
+</tbody></table></div>
+<p>{% if page.has_previous %}<a href="{% querystring page=page.previous_page_number %}#results">← Назад</a>{% endif %} Страница {{ page.number }} из {{ page.paginator.num_pages }} {% if page.has_next %}<a href="{% querystring page=page.next_page_number %}#results">Далее →</a>{% endif %}</p>
+{% else %}<p>Запустите первую проверку. Результаты сохранятся на этом компьютере.</p>{% endif %}
+</div>
+{% endblock %}

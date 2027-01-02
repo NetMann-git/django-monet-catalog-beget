@@ -96,6 +96,11 @@ class CoinIssueInline(admin.TabularInline):
 
 @admin.register(CoinType)
 class CoinTypeAdmin(admin.ModelAdmin):
+    def get_urls(self):
+        from django.urls import path
+        from .quality_admin import center
+        return [path('quality/', self.admin_site.admin_view(center), name='catalog_quality')] + super().get_urls()
+
     list_display = ("title", "denomination", "category", "metal", "catalog_number")
     list_filter = ("category",)
     list_select_related = ("denomination",)
