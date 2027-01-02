@@ -11028,5 +11028,75 @@
         "source": "https://en.numista.com/317923"
       }
     ]
+  },
+  {
+    "country_slug": "brunei",
+    "period_slug": "ucoin-209",
+    "currency": {
+      "slug": "brunei-dollar",
+      "name": "брунейский доллар"
+    },
+    "denominations": [
+      {
+        "slug": "1-sen",
+        "name": "1 сен",
+        "source": "https://en.ucoin.net/coin/brunei-1-sen-1994/?tid=28387"
+      },
+      {
+        "slug": "5-sen",
+        "name": "5 сен",
+        "source": "https://en.ucoin.net/coin/brunei-5-sen-1994/?tid=28432"
+      },
+      {
+        "slug": "10-sen",
+        "name": "10 сен",
+        "source": "https://en.ucoin.net/coin/brunei-10-sen-1994/?tid=28496"
+      },
+      {
+        "slug": "20-sen",
+        "name": "20 сен",
+        "source": "https://en.ucoin.net/coin/brunei-20-sen-1994/?tid=28579"
+      },
+      {
+        "slug": "50-sen",
+        "name": "50 сен",
+        "source": "https://en.ucoin.net/coin/brunei-50-sen-2017/?tid=75718"
+      },
+      {
+        "slug": "1-dollar",
+        "name": "1 доллар",
+        "source": "https://en.ucoin.net/coin/brunei-1-dollar-1994/?tid=28593"
+      },
+      {
+        "slug": "2-dollars",
+        "name": "2 доллара",
+        "source": "https://en.ucoin.net/coin/brunei-2-dollars-2000/?tid=101575"
+      },
+      {
+        "slug": "3-dollars",
+        "name": "3 доллара",
+        "source": "https://en.ucoin.net/coin/brunei-3-dollars-2003/?tid=176371"
+      },
+      {
+        "slug": "5-dollars",
+        "name": "5 долларов",
+        "source": "https://en.ucoin.net/coin/brunei-5-dollars-1994/?tid=83862"
+      },
+      {
+        "slug": "10-dollars",
+        "name": "10 долларов",
+        "source": "https://en.ucoin.net/coin/brunei-10-dollars-1994/?tid=83863"
+      },
+      {
+        "slug": "20-dollars",
+        "name": "20 долларов",
+        "source": "https://en.ucoin.net/coin/brunei-20-dollars-1988/?tid=129317"
+      },
+      {
+        "slug": "25-dollars",
+        "name": "25 долларов",
+        "source": "https://en.ucoin.net/coin/brunei-25-dollars-1992/?tid=182150"
+      }
+    ]
   }
 ]

@@ -2302,3 +2302,7 @@ python manage.py merge_issues457 --restore "$backup" --apply --settings=config.s
 ## Шаг 458: biot-elizabeth-ii-2009-2021
 
 Регулярные: 0; юбилейные: 41; выпуски: 41; фото: 82.
+
+## Шаг 459: brunei-state-1967-2024
+
+Регулярные: 38; юбилейные: 17; выпуски: 276; фото: 110.
