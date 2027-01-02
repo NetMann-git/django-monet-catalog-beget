@@ -11098,5 +11098,70 @@
         "source": "https://en.ucoin.net/coin/brunei-25-dollars-1992/?tid=182150"
       }
     ]
+  },
+  {
+    "country_slug": "bhutan",
+    "period_slug": "ucoin-429",
+    "currency": {
+      "slug": "bhutanese-ngultrum",
+      "name": "бутанский нгултрум"
+    },
+    "denominations": [
+      {
+        "slug": "5-chhertum",
+        "name": "5 четрумов",
+        "source": "https://en.ucoin.net/coin/bhutan-5-chhertum-1979/?tid=53099"
+      },
+      {
+        "slug": "10-chhertum",
+        "name": "10 четрумов",
+        "source": "https://en.ucoin.net/coin/bhutan-10-chetrums-1975/?tid=53787"
+      },
+      {
+        "slug": "25-chhertum",
+        "name": "25 четрумов",
+        "source": "https://en.ucoin.net/coin/bhutan-25-chhertum-1979/?tid=53793"
+      },
+      {
+        "slug": "50-chhertum",
+        "name": "50 четрумов",
+        "source": "https://en.ucoin.net/coin/bhutan-50-chhertum-1979/?tid=53794"
+      },
+      {
+        "slug": "1-ngultrum",
+        "name": "1 нгултрум",
+        "source": "https://en.ucoin.net/coin/bhutan-1-ngultrum-2008/?tid=53803"
+      },
+      {
+        "slug": "3-ngultrum",
+        "name": "3 нгултрума",
+        "source": "https://en.ucoin.net/coin/bhutan-3-ngultrums-1979/?tid=53799"
+      },
+      {
+        "slug": "20-chhertum",
+        "name": "20 четрумов",
+        "source": "https://en.ucoin.net/coin/bhutan-20-chetrums-1974/?tid=53789"
+      },
+      {
+        "slug": "5-ngultrum",
+        "name": "5 нгултрумов",
+        "source": "https://en.ucoin.net/coin/bhutan-5-ngultrums-2020/?tid=94919"
+      },
+      {
+        "slug": "10-ngultrum",
+        "name": "10 нгултрумов",
+        "source": "https://en.ucoin.net/coin/bhutan-10-ngultrums-2020/?tid=94920"
+      },
+      {
+        "slug": "50-ngultrum",
+        "name": "50 нгултрумов",
+        "source": "https://en.ucoin.net/coin/bhutan-50-ngultrums-1995/?tid=53801"
+      },
+      {
+        "slug": "100-ngultrum",
+        "name": "100 нгултрумов",
+        "source": "https://en.ucoin.net/coin/bhutan-100-ngultrums-2008/?tid=149565"
+      }
+    ]
   }
 ]
