@@ -2252,3 +2252,7 @@ python manage.py check_additional_issues --settings=config.settings.dev
 ## Шаг 454: afghanistan-first-afghani-1925-2002
 
 Регулярные: 61; юбилейные: 9; выпуски: 137; фото: 140.
+
+## Шаг 455: bangladesh-peoples-republic-1971-2022
+
+Регулярные: 29; юбилейные: 0; выпуски: 78; фото: 58.

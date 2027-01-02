@@ -10893,5 +10893,55 @@
         "source": "https://en.ucoin.net/coin/afghanistan-100-afghanis-1990/?tid=160708"
       }
     ]
+  },
+  {
+    "country_slug": "bangladesh",
+    "period_slug": "ucoin-201",
+    "currency": {
+      "slug": "bangladeshi-taka",
+      "name": "бангладешская така"
+    },
+    "denominations": [
+      {
+        "slug": "1-poisha",
+        "name": "1 пойша",
+        "source": "https://en.ucoin.net/coin/bangladesh-1-poisha-1974/?tid=27629"
+      },
+      {
+        "slug": "5-poisha",
+        "name": "5 пойш",
+        "source": "https://en.ucoin.net/coin/bangladesh-5-poisha-1977-1994/?tid=27636"
+      },
+      {
+        "slug": "10-poisha",
+        "name": "10 пойш",
+        "source": "https://en.ucoin.net/coin/bangladesh-10-poisha-1983-1994/?tid=27713"
+      },
+      {
+        "slug": "25-poisha",
+        "name": "25 пойш",
+        "source": "https://en.ucoin.net/coin/bangladesh-25-poisha-1977-1994/?tid=27752"
+      },
+      {
+        "slug": "50-poisha",
+        "name": "50 пойш",
+        "source": "https://en.ucoin.net/coin/bangladesh-50-poisha-2001/?tid=28246"
+      },
+      {
+        "slug": "1-taka",
+        "name": "1 така",
+        "source": "https://en.ucoin.net/coin/bangladesh-1-taka-2010-2014/?tid=28263"
+      },
+      {
+        "slug": "2-taka",
+        "name": "2 така",
+        "source": "https://en.ucoin.net/coin/bangladesh-2-taka-2013/?tid=94922"
+      },
+      {
+        "slug": "5-taka",
+        "name": "5 така",
+        "source": "https://en.ucoin.net/coin/bangladesh-5-taka-2012-2013/?tid=28274"
+      }
+    ]
   }
 ]
