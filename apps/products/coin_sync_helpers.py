@@ -60,7 +60,7 @@ def scope_names():
     return result
 
 
-def resolve(user, target):
+def resolve(user, target, before=None):
     from .coin_sync_wishes import matches, identity
     values, issues = target["values"], target["issues"]
     required, scopes, uids = set(), set(), set()
@@ -89,7 +89,13 @@ def resolve(user, target):
             required.add(parts[-1])
     require(not CoinHelper.objects.filter(public_id__in=uids).exclude(owner=user).exists(), STALE)
     require(set(issues) == required and all(identity(v) == k for k, v in issues.items()), CATALOG)
-    found = matches(list(issues.values()))
+    # Existing relations stay on their original PK. Only newly assigned
+    # references need resolving. Full replacement still checks every key.
+    if before is not None:
+        changed = {k for k,v in values.items() if before["values"].get(k) != v}
+        required = {k.split(":")[-1] for k in changed if not k.startswith("p:")}
+        scopes = {d for k in changed if k.startswith("p:") for d in values[k]["scope"]}
+    found = matches([issues[k] for k in required])
     require(set(found) == required, CATALOG)
     denoms = {}
     if scopes:
@@ -106,13 +112,13 @@ def check(user, package, lock=False):
     current = index(user, lock)
     require(sync.digest(current) == package["before"], STALE)
     if "target" in package:
-        resolve(user, package["target"])
+        resolve(user, package["target"], current)
     return current
 
 
 def write(user, home, package, before):
     target = package["target"]
-    ids, denoms = resolve(user, target)
+    ids, denoms = resolve(user, target, before)
     folder = home / "backups"
     folder.mkdir(mode=0o700, parents=True, exist_ok=True)
     backup = folder / f"before-helpers-{uuid4()}.json"
@@ -240,6 +246,8 @@ def prepare(request, home, users, remote, plan):
     require(all(sync.digest(snapshots[s]) == plan["before"][s] for s in SIDES), STALE)
     result = {s: deepcopy(snapshots[s]["values"]) for s in SIDES}
     for row in plan["rows"]:
+        if row.get("blocked"):
+            continue
         source = request.POST.get(row["field"], row["source"])
         if source == "skip":
             continue

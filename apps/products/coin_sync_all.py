@@ -41,14 +41,14 @@ def summary(report, rows):
     return result
 
 
-def success(request, state, pair, count, messages, applied, wanted, helper_count, local_wishes, local_helpers, images):
+def success(request, state, pair, count, messages, applied, wanted, helper_count, local_wishes, local_helpers, images, diagnosis=None):
     from .coin_rollback import capture
     home = settings.MOONETA_SYNC_CLIENT_DIR
     archive = capture(request.user, home, state["users"], pair["local"], local_wishes, local_helpers, images)
     sync.save(home / "baseline.json", dict(users=state["users"], pair=pair))
     when = timezone.localtime().strftime("%d.%m.%Y %H:%M")
     sync.save(home / "last-complete.json", dict(users=state["users"], time=when, snapshot=archive.name, generation=uuid4().hex))
-    response = panel(request, messages=messages, applied=applied,
+    response = panel(request, diagnosis=diagnosis, messages=messages, applied=applied,
                      message=f"Коллекция актуальна. Экземпляров · {len(pair['local']['specimens'])}. Фото · {count}. Хочу купить · {wanted}. Помощники · {helper_count}.")
     response["X-Last-Sync"] = when
     return response
@@ -87,16 +87,18 @@ def combined(request, state, key, prefix, verified, recovery=None):
         report = sync.review(sync.reconcile(fields), fields)
         for side, index in zip(SIDES, actual):
             require(set(index) == {r["sync_uuid"] for r in pair[side]["specimens"]}, STALE)
-        rows, equal, blocked = project(actual, report)
         wishlist = wishes.plan(user, home, users, remote)
         helper_plan = helpers.plan(user, home, users, remote)
+        from .coin_sync_catalog import compare
+        diagnosis = compare(remote, helper_plan, wishlist, report, pair)
+        rows, equal, blocked = project(actual, report)
         if not helper_plan["rows"] and not rows and not blocked and sync.identical(pair) and not wishlist["rows"] and not wishlist["duplicates"]:
             archive_stale()
             wishes.save_common(home, users, wishlist["pair"])
             helpers.checkpoint(home, users, helper_plan["snapshots"])
             return success(request, state, pair, equal, [], False, wishlist["common"],
                            helpers.count(helper_plan["snapshots"]), wishlist["pair"]["local"],
-                           helper_plan["snapshots"]["local"], actual[0])
+                           helper_plan["snapshots"]["local"], actual[0], diagnosis if diagnosis["problems"] else None)
         wishlist.pop("pair")
         helper_plan.pop("snapshots")
         cards = []
@@ -108,7 +110,7 @@ def combined(request, state, key, prefix, verified, recovery=None):
             cards.append(card)
         data = dict(helper_plan=helper_plan, snaps=snaps, report=report, rows=rows, wishlist=wishlist, fingerprint=sync.digest(actual))
         archive_stale()
-        return advance("confirm", data, recovered=bool(recovery), helper_plan=helper_plan, unified=True, report=report, cards=cards, wishlist=wishlist,
+        return advance("confirm", data, diagnosis=diagnosis, recovered=bool(recovery), helper_plan=helper_plan, unified=True, report=report, cards=cards, wishlist=wishlist,
                        summary=summary(report, rows), equal=equal, blocked=blocked,
                        conflicts=sum(bool(r["local"] and r["server"]) for r in rows),
                        deferred=sum(bool(r.get("defer")) for r in report["rows"]))

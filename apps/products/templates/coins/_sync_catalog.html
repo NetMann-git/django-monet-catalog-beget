@@ -1,0 +1,15 @@
+<div class="cs-catalog" style="border:1px solid #9997;border-radius:10px;padding:12px;margin:12px 0">
+<strong>Сопоставление каталогов · ПК ↔ Beget</strong>
+<div>Выпусков для проверки · {{ diagnosis.issues }}. Номиналов помощников · {{ diagnosis.scopes }}.</div>
+{% if diagnosis.problems %}
+<p class="cs-conflict">Замечаний · {{ diagnosis.problems|length }}. Отложено строк · {{ diagnosis.skipped }}.</p>
+{% if diagnosis.skipped %}<p data-catalog-skip>Проблемные строки останутся на своих местах до следующей сверки. Подтверждение применит только доступные изменения. Полная замена требует совпадения каталогов.</p>{% endif %}
+<details open><summary>Проблемные выпуски и номиналы</summary>
+<div style="max-height:28vh;overflow:auto" tabindex="0">
+{% for item in diagnosis.problems %}
+<article><b>{{ item.side }} · {{ item.label }}</b><div>{{ item.reason }}</div></article>
+{% endfor %}
+</div></details>
+<small>Указана сторона, где возникла проблема. У похожего выпуска показаны различия от искомого значения к найденному. Автоматической подмены нет.</small>
+{% else %}Для проверенных записей расхождений каталога нет.{% endif %}
+</div>

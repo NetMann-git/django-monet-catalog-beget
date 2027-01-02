@@ -98,6 +98,10 @@ def endpoint(request):
         if action.startswith("mirror_"):
             from .coin_mirror import api
             return reply(**api(user, private_dir(), data, auth["hash"]))
+        if action == "catalog_check":
+            from .coin_sync_catalog import inspect
+            require(data["username"] == user.get_username(), "Другой владелец коллекции.")
+            return reply(problems=inspect(data["issues"], data["scopes"]))
         if action == "helper_index":
             from .coin_sync_helpers import index
             require(data["username"] == user.get_username(), "Другой владелец помощников.")

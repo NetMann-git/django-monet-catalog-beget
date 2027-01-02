@@ -54,7 +54,8 @@
     vault.hidden = !saved;
     form.elements.device.required = !auth.hidden;
     if (!next || next === 'refresh' || next === 'preview') form.elements.device.value = '';
-    submit.textContent = labels[next];
+    submit.textContent = next === 'confirm' && result.querySelector('[data-catalog-skip]')
+      ? 'Отложить проблемные и продолжить' : labels[next];
     form.querySelector('section').scrollTop = 0;
   }
   document.querySelector('#cs-open').onclick = () => {

@@ -23,6 +23,7 @@
 <b>Beget</b> · обновить {{ server.updated }}, добавить {{ server.added }}{% if server.repeated %} (уже применено){% endif %}<br>
 Отложено {{ local.deferred }}</p>
 {% endif %}
+{% if diagnosis %}{% include "coins/_sync_catalog.html" %}{% endif %}
 {% if unified %}
 <table class="cs-summary"><thead><tr><th>Изменения</th><th>На ПК</th><th>На Beget</th><th>Конфликты</th></tr></thead>
 <tbody>
