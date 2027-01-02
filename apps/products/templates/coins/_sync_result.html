@@ -1,3 +1,13 @@
+{% if mirror_summary %}
+<h3>{{ origin }} → {{ dest }}</h3>
+<p>Источник {{ origin }} останется без изменений. На принимающей стороне ({{ dest }}) перед записью будет создана резервная копия.</p>
+<table class="cs-summary"><thead><tr><th>На {{ dest }}</th><th>Было</th><th>Станет</th><th>Добавить</th><th>Изменить</th><th>Удалить</th></tr></thead>
+<tbody>{% for label,before,after,added,updated,removed in mirror_summary %}
+<tr><th>{{ label }}</th><td>{{ before }}</td><td>{{ after }}</td><td>{{ added }}</td><td>{{ updated }}</td><td><strong>{{ removed }}</strong></td></tr>
+{% endfor %}</tbody></table>
+<p>Замена включает продажи и обмены. Ссылки удалённых помощников перестанут работать. Пресеты, вопросы и ключи доступа не копируются.</p>
+<label><input required type="checkbox" name="mirror_ok" value="1"> Заменить данные на {{ dest }} по образцу {{ origin }}, включая удаления</label>
+{% endif %}
 {% if stale_side %}
 <p><b>Незавершённая синхронизация</b> · {{ stale_side }}. Данные изменились, прежний пакет устарел.</p>
 <p>Часть изменений могла сохраниться. Новая сверка сравнит текущее состояние ПК и Beget. Старый пакет будет сохранён отдельно. Записи в базы не будет. Проверьте решения заново.</p>

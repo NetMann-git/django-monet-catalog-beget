@@ -95,6 +95,9 @@ def endpoint(request):
         if action in ("training_index", "training_batch"):
             from .euro_training_sync import api
             return reply(**api(user, data))
+        if action.startswith("mirror_"):
+            from .coin_mirror import api
+            return reply(**api(user, private_dir(), data, auth["hash"]))
         if action == "helper_index":
             from .coin_sync_helpers import index
             require(data["username"] == user.get_username(), "Другой владелец помощников.")

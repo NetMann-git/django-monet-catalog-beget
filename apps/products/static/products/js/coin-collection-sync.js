@@ -6,7 +6,14 @@
   const submit = form.querySelector('[type=submit]');
   const close = form.querySelector('header button');
   const status = form.querySelector('[role=status]');
-  const labels = {recheck: 'Начать новую сверку', confirm: 'Синхронизировать всё', preview: 'Проверить изменения', resolve: 'Проверить решения',
+  const mirror = form.querySelector('#cs-mirror');
+  mirror.onclick = event => {
+    const origin = event.target.dataset.origin;
+    if (!origin || submit.disabled || (!useSaved && !device.reportValidity())) return;
+    mirror.open = false;
+    send('mirror_' + origin);
+  };
+  const labels = {mirror_apply: 'Подтвердить замену', recheck: 'Начать новую сверку', confirm: 'Синхронизировать всё', preview: 'Проверить изменения', resolve: 'Проверить решения',
     apply: 'Подтвердить запись', refresh: 'Обновить коллекцию', '': 'Закрыть'};
   const vault = form.querySelector('#cs-vault');
   const change = form.querySelector('#cs-change');
@@ -41,6 +48,7 @@
   };
   function show(next) {
     stage = next;
+    mirror.hidden = !['preview', 'confirm'].includes(next);
     cancel.hidden = !next || next === 'refresh';
     auth.hidden = next !== 'preview' || useSaved;
     vault.hidden = !saved;
@@ -67,6 +75,15 @@
       window.location.reload();
     }
   };
+  function progress() {
+    if (stage !== 'confirm') return;
+    const pending = [...result.querySelectorAll('select[required]')].filter(s => !s.value);
+    status.textContent = pending.length ? 'Осталось решений · ' + pending.length : 'Все решения выбраны';
+  }
+  result.addEventListener('change', progress);
+  form.addEventListener('invalid', event => {
+    if (event.target === result.querySelector('select:invalid')) progress();
+  }, true);
   form.onsubmit = async event => {
     event.preventDefault();
     if (submit.disabled) return;
@@ -74,14 +91,22 @@
     send(stage);
   };
   async function send(action) {
-    const data = new FormData(form);
+    const data = new FormData();
+    for (const input of form.querySelectorAll('input[name]')) {
+      if (!input.disabled && (input.type !== 'checkbox' || input.checked)) data.append(input.name, input.value);
+    }
+    const decisions = {};
+    for (const select of result.querySelectorAll('select[name]')) {
+      decisions[select.name] = select.value;
+    }
+    if (action === 'confirm') data.set('decisions', JSON.stringify(decisions));
     data.set('mode', 'all');
     if (useSaved || action === 'forget') {
       data.delete('device');
       data.delete('remember');
       data.set('saved', '1');
     }
-    const writing = ['confirm', 'apply'].includes(action);
+    const writing = ['confirm', 'apply', 'mirror_apply'].includes(action);
     result.inert = true;
     cancel.disabled = change.disabled = forget.disabled = close.disabled = submit.disabled = true;
     device.disabled = true;
@@ -94,11 +119,11 @@
       while (true) {
         data.set('stage', action);
         const response = await fetch(form.action, {method: 'POST', body: data, redirect: 'error'});
-        if (!response.ok) throw Error();
+        if (!response.ok) throw Error('HTTP ' + response.status);
         const template = document.createElement('template');
         template.innerHTML = await response.text();
         const token = template.content.querySelector('input[name=token]');
-        if (!token) throw Error();
+        if (!token) throw Error('Ответ без результата. Проверьте вход на ПК.');
         const state = response.headers.get('X-Credential');
         if (state) {
           useSaved = saved = state === 'saved';
@@ -111,9 +136,12 @@
         const complete = response.headers.get('X-Last-Sync');
         if (complete) last.textContent = 'Последняя синхронизация · ' + complete;
         const next = token.dataset.next;
-        if (!['wishes', 'batch', 'verify'].includes(next)) {
+        if (!['wishes', 'batch', 'verify', 'mirror_batch'].includes(next)) {
           result.replaceChildren(template.content);
           show(action === 'forget' ? 'preview' : next);
+          if (next === 'preview' && result.querySelector('[role=alert]')) {
+            result.querySelector('[role=alert]').prepend('Этап ' + action + ' · ');
+          }
           if (writing && next === 'preview') {
             result.append(' Часть данных могла сохраниться. Повторите сверку.');
           }
@@ -124,10 +152,12 @@
         bar.value = next === 'wishes' ? 1 : Number(done) + 2;
         status.textContent = next === 'wishes' ? 'Желания и помощники…' : next === 'verify' ? 'Итоговая проверка…' : 'Фото · ' + done + ' из ' + total;
         data.set('token', token.value);
+        data.delete('decisions');
+        data.delete('mirror_ok');
         action = next;
       }
-    } catch {
-      result.textContent = 'Нет подтверждения. Повторите сверку для проверки обеих сторон.';
+    } catch (error) {
+      result.textContent = 'Этап ' + action + ' · ' + error.message + '. Нет подтверждения. Повторите сверку для проверки обеих сторон.';
       show('preview');
     } finally {
       bar.hidden = true;
@@ -136,6 +166,7 @@
       device.disabled = false;
       if (remember) remember.disabled = false;
       status.textContent = remembered ? 'Ключ сохранён' : '';
+      progress();
     }
   }
 })();

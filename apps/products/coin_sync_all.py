@@ -76,7 +76,7 @@ def combined(request, state, key, prefix, verified, recovery=None):
 
     def advance(next_stage, payload, **context):
         token = uuid4().hex
-        cache.set(prefix + token, (next_stage, sync.digest(sync.load(home / "baseline.json")), payload), 600)
+        cache.set(prefix + token, (next_stage, sync.digest(sync.load(home / "baseline.json")), payload), 3600 if next_stage == "confirm" else 600)
         return panel(request, token=token, stage=next_stage, **context)
 
     if stage == "preview":
@@ -115,7 +115,8 @@ def combined(request, state, key, prefix, verified, recovery=None):
 
     token = prefix + request.POST.get("token", "")
     entry = cache.get(token)
-    require(entry and entry[:2] == (stage, sync.digest(state)), STALE)
+    require(entry, "План устарел. Истёк срок, операция уже выполнена или процесс перезапущен. Начните новую сверку.")
+    require(entry[:2] == (stage, sync.digest(state)), STALE)
     data = entry[2]
     if stage == "confirm":
         packages, _ = build_packages(request, data["report"], data["snaps"], users)
@@ -206,7 +207,7 @@ def combined(request, state, key, prefix, verified, recovery=None):
                     for r in report["rows"])
         return panel(request, applied=applied, messages=messages,
                      message=f"Остались различия. Экземпляры · {count}. Фото · {len(rows)}. "
-                             f"Заблокировано фото · {blocked}. " + ("" if matched else "Есть различия у помощников. ") + "Повторите сверку.")
+                             f"Хочу купить · {wish_count}. Заблокировано фото · {blocked}. " + ("" if matched else "Есть различия у помощников. ") + "Повторите сверку.")
     else:
         require(False, STALE)
     total = len(data["selected"])

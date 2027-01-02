@@ -1,4 +1,5 @@
 """Loopback-only client for an existing step 273 checkpoint."""
+import json
 import re
 from threading import Lock
 from uuid import uuid4
@@ -46,8 +47,8 @@ def synchronize(request):
         return process(request, state)
     except CommandError as exc:
         return panel(request, error=str(exc))
-    except Exception:
-        return panel(request, error="Не удалось завершить операцию. Повторите сверку для проверки состояния.")
+    except Exception as exc:
+        return panel(request, error=f"Не удалось завершить операцию ({type(exc).__name__}). Повторите сверку для проверки состояния.")
     finally:
         lock.release()
 
@@ -112,6 +113,21 @@ def process(request, state):
         vault.credential(name, "write", key)
         request.credential_status = "saved"
     prefix = f"coin-sync:{request.user.pk}:{request.session.session_key}:"
+    if stage in ("mirror_server", "mirror_local", "mirror_apply", "mirror_batch"):
+        from .coin_mirror import process_mirror
+        return process_mirror(request, state, key, prefix + "mirror:")
+    if stage == "confirm" and "decisions" in request.POST:
+        try:
+            values = json.loads(request.POST["decisions"])
+        except ValueError:
+            raise CommandError("Повреждён список решений.") from None
+        sync.require(isinstance(values, dict) and all(
+            re.fullmatch(r"(?:photo|wish|helper)[0-9]+|[0-9a-f-]{36}/[a-z_]+", k)
+            and k not in request.POST and isinstance(v, str) for k, v in values.items()),
+            "Некорректный список решений.")
+        post = request.POST.copy()
+        post.update(values)
+        request.POST = post
     if stage == "recheck":
         from .coin_sync_all import combined
         token = prefix + request.POST.get("token", "")
