@@ -10943,5 +10943,55 @@
         "source": "https://en.ucoin.net/coin/bangladesh-5-taka-2012-2013/?tid=28274"
       }
     ]
+  },
+  {
+    "country_slug": "bahrain",
+    "period_slug": "ucoin-362",
+    "currency": {
+      "slug": "bahraini-dinar",
+      "name": "бахрейнский динар"
+    },
+    "denominations": [
+      {
+        "slug": "1-fils",
+        "name": "1 филс",
+        "source": "https://en.ucoin.net/coin/bahrain-1-fils-1965-1966/?tid=48253"
+      },
+      {
+        "slug": "5-fils",
+        "name": "5 филсов",
+        "source": "https://en.ucoin.net/coin/bahrain-5-fils-2010-2022/?tid=48313"
+      },
+      {
+        "slug": "10-fils",
+        "name": "10 филсов",
+        "source": "https://en.ucoin.net/coin/bahrain-10-fils-2010-2021/?tid=48341"
+      },
+      {
+        "slug": "25-fils",
+        "name": "25 филсов",
+        "source": "https://en.ucoin.net/coin/bahrain-25-fils-2009-2020/?tid=48348"
+      },
+      {
+        "slug": "50-fils",
+        "name": "50 филсов",
+        "source": "https://en.ucoin.net/coin/bahrain-50-fils-2009-2018/?tid=48354"
+      },
+      {
+        "slug": "100-fils",
+        "name": "100 филсов",
+        "source": "https://en.ucoin.net/coin/bahrain-100-fils-2014/?tid=65250"
+      },
+      {
+        "slug": "500-fils",
+        "name": "500 филсов",
+        "source": "https://en.ucoin.net/coin/bahrain-500-fils-2002/?tid=48474"
+      },
+      {
+        "slug": "250-fils",
+        "name": "250 филсов",
+        "source": "https://en.ucoin.net/coin/bahrain-250-fils-1969-1983/?tid=48304"
+      }
+    ]
   }
 ]

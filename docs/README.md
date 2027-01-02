@@ -2256,3 +2256,7 @@ python manage.py check_additional_issues --settings=config.settings.dev
 ## Шаг 455: bangladesh-peoples-republic-1971-2022
 
 Регулярные: 29; юбилейные: 0; выпуски: 78; фото: 58.
+
+## Шаг 456: bahrain-kingdom-1965-2022
+
+Регулярные: 25; юбилейные: 3; выпуски: 97; фото: 56.
