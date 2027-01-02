@@ -29,10 +29,10 @@ def expected(item):
     return {f:getattr(obj,f) for f in FIELDS}
 
 
-def locate():
-    require(len(PLAN)==len(INDEX)==50, 'Неверный план.')
+def locate(plan=PLAN, index=INDEX, total=50):
+    require(len(plan)==len(index)==total, 'Неверный план.')
     found = []
-    for g in PLAN:
+    for g in plan:
         country, period, currency, nominal, number = g['key']
         label = f"{country} {number} {g['year']}"
         coins = list(CoinType.objects.select_for_update().filter(
@@ -49,7 +49,7 @@ def locate():
             if set(by_name)=={i['variety'] for i in g[state]}:
                 break
         else:
-            raise CommandError(label+' · проверьте шаг 447, двор и разновидности.')
+            raise CommandError(label+' · проверьте исходные данные, двор и разновидности.')
         ordered = []
         for item in g[state]:
             row = by_name[item['variety']]
@@ -57,7 +57,7 @@ def locate():
                 require(getattr(row,field)==value, f'{label} ID {row.pk} · отличается {field}.')
             require(row.mint==g['mint'],label+' · отличается двор.')
             ordered.append(row)
-        if country=='slovenia' and state=='before':
+        if country in ('slovenia','israel') and state=='before':
             for field in PHYSICAL:
                 require(getattr(ordered[0],field)==getattr(ordered[1],field), label+' · отличается '+field)
             require(ordered[0].mintage is None, label+' · указан общий тираж.')
@@ -69,7 +69,7 @@ def snapshot(groups):
     ids = [r.pk for g,state,rows in groups for r in rows]
     require(len(ids)==len(set(ids)), 'Повтор ID.')
     result = {'issues': list(CoinIssue.objects.filter(pk__in=ids).order_by('pk').values())}
-    si = [r.pk for g,state,rows in groups if g['key'][0]=='slovenia' for r in rows]
+    si = [r.pk for g,state,rows in groups if g['key'][0] in ('slovenia','israel') for r in rows]
     for model in LINKS:
         query = model.objects.select_for_update().filter(issue_id__in=si).order_by('pk')
         if model==CoinSpecimen:
@@ -85,7 +85,7 @@ def single_delete(model,pk):
     require(count==1, f'Неожиданная зависимость {model.__name__} {pk}.')
 
 
-def transfer(main, extra, apply, log):
+def transfer(main, extra, apply, log, *, assign_bu=True):
     ids = (main,extra)
     def records(model,key):
         return {(getattr(x,key),x.issue_id):x for x in model.objects.select_for_update().filter(issue_id__in=ids)}
@@ -135,13 +135,14 @@ def transfer(main, extra, apply, log):
         elif apply:
             HelperHold.objects.filter(pk=b.pk).update(issue_id=main)
     if apply:
-        specs.filter(issue_id=extra, finish='').update(finish='BU')
+        if assign_bu:
+            specs.filter(issue_id=extra, finish='').update(finish='BU')
         specs.filter(issue_id=extra).update(issue_id=main)
         require(not any(m.objects.filter(issue_id=extra).exists() for m in LINKS),'Остались связи.')
         single_delete(CoinIssue,extra)
 
 
-def restore(data, current):
+def restore(data, current, *, find_groups=locate):
     require(data['after']==current,'После обновления данные изменились или копия от другой базы.')
     before = data['before']
     keep = {x['id'] for x in current['issues']}
@@ -165,7 +166,7 @@ def restore(data, current):
                     model.objects.filter(pk=pk).update(issue_id=row['issue_id'],finish=row['finish'])
                 else:
                     model.objects.filter(pk=pk).update(**{k:v for k,v in row.items() if k!='id'})
-    require(snapshot(locate())==before,'Проверка отката не пройдена.')
+    require(snapshot(find_groups())==before,'Проверка отката не пройдена.')
 
 
 class Command(BaseCommand):

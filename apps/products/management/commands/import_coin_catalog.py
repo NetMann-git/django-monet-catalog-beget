@@ -14,6 +14,7 @@ from apps.products.coin_photos import (
 from apps.products.models import CoinIssue, CoinType, Denomination
 from apps.products.varieties447 import guard_import
 from apps.products.plan449 import guard449
+from apps.products.plan457 import guard457
 
 
 UNKNOWN_MINTAGE_FIELDS = {"mintage_unc_unknown", "mintage_bu_unknown", "mintage_proof_unknown"}
@@ -149,6 +150,7 @@ class Command(BaseCommand):
                 raise ValueError("Год выпуска должен быть целым числом, двор и разновидность — строками.")
             guard_import(coin, key, lookup)
             guard449(coin, key, lookup)
+            guard457(key, lookup)
             issue_key = tuple(lookup.values())
             if issue_key in issue_keys:
                 raise ValueError(f"Повтор выпуска {issue_key}.")

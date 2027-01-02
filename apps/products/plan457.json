@@ -1,0 +1,88 @@
+[
+  {
+    "key": [
+      "israel",
+      "ucoin-246",
+      "israeli-lira",
+      "5-agorot",
+      "KM# 25"
+    ],
+    "year": 1964,
+    "mint": "Тель-Авив",
+    "before": [
+      {
+        "year": 1964,
+        "mint": "Тель-Авив",
+        "variety": "",
+        "fields": {
+          "title": "5 агорот · 1964",
+          "mintage_unc": 21451
+        }
+      },
+      {
+        "year": 1964,
+        "mint": "Тель-Авив",
+        "variety": "Коллекционный набор",
+        "fields": {
+          "title": "5 агорот · 1964",
+          "mintage_bu_unknown": true,
+          "mintage_note": "uCoin указывает BU без точного количества."
+        }
+      }
+    ],
+    "after": [
+      {
+        "year": 1964,
+        "mint": "Тель-Авив",
+        "variety": "",
+        "fields": {
+          "title": "5 агорот · 1964",
+          "mintage_unc": 21451
+        }
+      }
+    ]
+  },
+  {
+    "key": [
+      "israel",
+      "ucoin-246",
+      "israeli-lira",
+      "5-lirot",
+      "KM# 90"
+    ],
+    "year": 1978,
+    "mint": "Иерусалим",
+    "before": [
+      {
+        "year": 1978,
+        "mint": "Иерусалим",
+        "variety": "",
+        "fields": {
+          "title": "5 лир · 1978",
+          "mintage_unc": 8350000
+        }
+      },
+      {
+        "year": 1978,
+        "mint": "Иерусалим",
+        "variety": "Коллекционный набор",
+        "fields": {
+          "title": "5 лир · 1978",
+          "mintage_bu_unknown": true,
+          "mintage_note": "uCoin указывает BU без точного количества."
+        }
+      }
+    ],
+    "after": [
+      {
+        "year": 1978,
+        "mint": "Иерусалим",
+        "variety": "",
+        "fields": {
+          "title": "5 лир · 1978",
+          "mintage_unc": 8350000
+        }
+      }
+    ]
+  }
+]
