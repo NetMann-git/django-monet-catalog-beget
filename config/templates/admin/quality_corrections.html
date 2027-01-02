@@ -1,0 +1,19 @@
+<div style="overflow:auto">
+<table style="width:100%">
+<thead><tr><th>Шаг</th><th>Проверка</th><th>Подтверждено</th><th>Прежнее состояние</th><th>Проверить</th></tr></thead>
+<tbody>
+{% for g in groups %}
+<tr><th>{{ g.step }}</th><td>{{ g.title }}</td>
+<td><strong{% if g.problems %} class="error"{% endif %}>{{ g.ok }} из {{ g.total }}</strong></td>
+<td>{{ g.old }}</td><td>{{ g.review }}</td></tr>
+{% if g.problems %}
+<tr><td colspan="5"><details><summary>Расхождения · {{ g.problems|length }}</summary>
+{% for p in g.problems %}<p><b>{{ p.label }}</b><br>
+{% if p.old %}Прежнее состояние{% else %}Проверить вручную{% endif %} · {{ p.reason }}
+{% if p.ids %}<br>ID выпусков · {{ p.ids|join:", " }}{% endif %}
+{% if p.pk and not historical %} · <a href="{% url 'coin_type' p.pk %}" target="_blank" rel="noopener">Карточка типа</a>{% endif %}</p>
+{% endfor %}</details></td></tr>
+{% endif %}
+{% endfor %}
+</tbody></table>
+</div>
